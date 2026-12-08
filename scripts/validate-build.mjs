@@ -25,3 +25,6 @@ for(const c of standard.stages.flatMap(s=>s.criteria))assert.ok(methodology.incl
 for(const id of Object.keys(standard.sources))assert.ok(methodology.includes('id="source-'+id+'"'),'Missing methodology reference: '+id);
 for(const path of ['index.html','claims/LD-003/index.html','claims/LD-007/index.html']){const html=await Deno.readTextFile(new URL('../dist/'+path,import.meta.url));assert.ok(html.includes('methodology/#evaluation-standard'),'Missing prominent standard link: '+path);}
 console.log('Verified public evaluation standard and prominent links.');
+
+assert.ok(methodology.includes('id="conditional-prophecy"'),'Missing conditional prophecy discussion');
+assert.ok(methodology.includes('standard-conditional-table'),'Missing conditional outcome table');

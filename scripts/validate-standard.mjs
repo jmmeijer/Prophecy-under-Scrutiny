@@ -8,8 +8,9 @@ export async function validateStandard(data){
  const validSources=standard.sources;
  for(const s of Object.values(validSources)){assert.ok(s.title&&s.note&&s.role);assert.equal(new URL(s.url).protocol,'https:');}
  for(const c of criteria){assert.ok(c.title&&c.question&&c.standard&&c.qualification);assert.ok(c.source_ids.length);for(const id of c.source_ids)assert.ok(Object.hasOwn(validSources,id),'Unknown standard source: '+id);}
- for(const id of [...standard.attribution.source_ids,...standard.attribution.christian_source_ids,...standard.biblical.map(b=>b.id)])assert.ok(Object.hasOwn(validSources,id),'Unknown standard source: '+id);
+ for(const id of [...standard.attribution.source_ids,...standard.attribution.christian_source_ids,...standard.biblical.map(b=>b.id),...standard.conditional_case.source_ids])assert.ok(Object.hasOwn(validSources,id),'Unknown standard source: '+id);
  for(const e of standard.examples)assert.ok(data.claims.some(c=>c.id===e.claim_id),'Unknown example claim');
+ assert.equal(standard.conditional_case.columns.length,3);assert.ok(standard.conditional_case.rows.every(r=>r.length===3),'Conditional table row width');
  const statuses=new Set(standard.review.statuses.map(s=>s.id));
  for(const c of data.claims){
   const review=c.assessment.standard_review;

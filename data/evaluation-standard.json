@@ -103,14 +103,17 @@
           "id": "P4",
           "title": "Testability and failure conditions",
           "question": "What observation would count against this interpretation?",
-          "standard": "Specify success, failure and uncertainty conditions without altering them to accommodate the outcome. Distinguish a definite forecast from an open-ended possibility. For conditional predictions establish the antecedent and what would follow if it obtains.",
-          "qualification": "Do not impose a deadline absent from the text; such a forecast may remain pending and weakly testable. Symbolic readings must have constrained meanings; double fulfilment and added conditions require independent textual justification.",
+          "standard": "Specify success, failure and uncertainty conditions without altering them to accommodate the outcome. Distinguish a definite forecast from an open-ended possibility. For conditional predictions establish the antecedent and what would follow if it obtains. Identify the condition, its observable indicators and deadline, and the predicted consequence independently of the outcome. A conditional forecast 'if A, then B' can be contradicted when A occurs but B does not. When A does not occur, the forecast is not tested by that case. If the condition is unknown, the test remains indeterminate.",
+          "qualification": "Do not impose a deadline absent from the text; such a forecast may remain pending and weakly testable. Symbolic readings must have constrained meanings; double fulfilment and added conditions require independent textual justification. An implicit condition can be justified by genre, wording or independent historical context, but an exception introduced solely because a prediction failed is not an independent test. An unrestricted appeal to divine relenting, hidden repentance or unknown conditions that can accommodate every outcome makes the proposed predictive claim unfalsifiable.",
           "source_ids": [
             "gauch2022",
             "sep",
             "deut18",
             "jeremiah",
-            "jonah"
+            "jonah",
+            "conditional_pratt",
+            "conditional_hibbard",
+            "conditional_sep"
           ]
         }
       ]
@@ -137,13 +140,15 @@
           "title": "Complete and accurate correspondence",
           "question": "Does the observed outcome match the prediction as specified?",
           "standard": "Compare every material component, including timing, referents, quantities, order, and any established conditions. Report matches, mismatches and unavailable evidence separately. A partial match is not complete fulfilment.",
-          "qualification": "Do not demand incidental details that the text does not predict. Figurative expressions are assessed according to justified literary meaning. A genuinely conditional threat that is averted is not automatically a failed unconditional forecast, but neither counts as the threatened event occurring.",
+          "qualification": "Do not demand incidental details that the text does not predict. Figurative expressions are assessed according to justified literary meaning. A genuinely conditional threat that is averted is not automatically a failed unconditional forecast, but neither counts as the threatened event occurring. Distinguish the success of a warning in changing conduct from the accuracy of its announced forecast. In Jonah 3:4 the announced destruction is unqualified; in 3:10 the narrative says it did not occur. On a literal unconditional reading the announced outcome failed within the story. On a justified conditional reading the threatened outcome was not tested if repentance removed its antecedent. Neither reading constitutes a demonstrated fulfilment of the destruction prediction. The story's attribution of non-occurrence to divine mercy does not independently establish that destruction would otherwise have occurred.",
           "source_ids": [
             "gauch2022",
             "newman2003",
             "jeremiah",
             "jonah",
-            "deut18"
+            "deut18",
+            "conditional_pratt",
+            "conditional_hibbard"
           ]
         }
       ]
@@ -158,8 +163,8 @@
           "id": "E1",
           "title": "Risk and distinctiveness",
           "question": "How surprising would the stated outcome be given ordinary knowledge and observations available when the prediction was made?",
-          "standard": "Assess the prediction prospectively, against the historical knowledge, observations and reasonable inferences available at the time it was made. Consider ordinary forecasting, recurring events, known trends, baseline frequencies, opportunity and chance, including the number of possible opportunities over the stated time window. A broad expectation of population growth, accumulated knowledge or continuing discoveries could be formed from everyday and intergenerational experience in antiquity. Surviving ancient writings demonstrate such reasoning. A correct forecast of a familiar process may carry little or no distinctive evidential weight for supernatural foreknowledge.",
-          "qualification": "Mundane events are not excluded by definition: an unusually precise, risky prediction of an ordinary event may be informative. Growth is neither inevitable nor uniform; populations can contract and knowledge can be lost. Do not equate reasonable foreseeability of a general trend with advance knowledge of its modern scale, exact rate, mechanism or timing. Credit only details actually stated or independently justified by the original prediction, not modern additions. No arbitrary probability threshold or requirement of absolute impossibility is imposed.",
+          "standard": "Assess the prediction prospectively, against the historical knowledge, observations and reasonable inferences available at the time it was made. Consider ordinary forecasting, recurring events, known trends, baseline frequencies, opportunity and chance, including the number of possible opportunities over the stated time window. A broad expectation of population growth, accumulated knowledge or continuing discoveries could be formed from everyday and intergenerational experience in antiquity. Surviving ancient writings demonstrate such reasoning. A correct forecast of a familiar process may carry little or no distinctive evidential weight for supernatural foreknowledge. Comparable expectations from non-biblical thinkers and other religious traditions are valuable comparative evidence: if ordinary inquiry or observation can produce similar predictions, an exclusively biblical supernatural source has not been distinguished. Apply equivalent tests to claims attributed to other gods or revelation.",
+          "qualification": "Mundane events are not excluded by definition: an unusually precise, risky prediction of an ordinary event may be informative. Growth is neither inevitable nor uniform; populations can contract and knowledge can be lost. Do not equate reasonable foreseeability of a general trend with advance knowledge of its modern scale, exact rate, mechanism or timing. Credit only details actually stated or independently justified by the original prediction, not modern additions. No arbitrary probability threshold or requirement of absolute impossibility is imposed. Do not infer the metaphysical absence of divine influence from an author's beliefs, or assume borrowing merely from similarity. The evidential question is whether supernatural revelation is necessary to explain the claim and whether its proposed source is independently distinguishable.",
           "source_ids": [
             "gauch2022",
             "newman2003",
@@ -167,7 +172,8 @@
             "sep",
             "ancient_xenophanes",
             "ancient_aristotle",
-            "ancient_seneca"
+            "ancient_seneca",
+            "xenophanes_inquiry"
           ]
         },
         {
@@ -186,12 +192,14 @@
           "id": "E3",
           "title": "Robustness against hindsight and selection bias",
           "question": "Does the result survive consistent interpretation and a fair accounting of successes and failures?",
-          "standard": "Retain misses, partial matches, unresolved and untestable cases. Record alternative interpretations, the number of opportunities for a match, overlapping predictions and shared sources. Test plausible competing explanations, including post-event composition and retrospective fitting.",
+          "standard": "Retain misses, partial matches, unresolved and untestable cases. Record alternative interpretations, the number of opportunities for a match, overlapping predictions and shared sources. Test plausible competing explanations, including post-event composition and retrospective fitting. Do not count occurrence as confirmation and non-occurrence as confirmation through an untestable rescue explanation. Theological compatibility with an outcome is not independent evidence that the explanation is true.",
           "qualification": "A successful match may be genuine without supporting a larger collection. Do not multiply probabilities of dependent claims or invent numerical odds; quantify only with defensible data and assumptions. No automatic inference from unexplained to supernatural.",
           "source_ids": [
             "gauch2022",
             "newman2003",
-            "sep"
+            "sep",
+            "conditional_pratt",
+            "conditional_sep"
           ]
         }
       ]
@@ -236,7 +244,7 @@
     {
       "id": "conditional",
       "title": "Condition not established or not met",
-      "text": "A relevant condition is absent or uncertain. A conditional threat averted after repentance is not the threatened event’s fulfilment; record the actual condition and outcome."
+      "text": "The antecedent of a justified conditional prediction is absent or uncertain. Record which condition is involved and its evidence. If absent, the predicted consequent is not tested by this case; if uncertain, the test is indeterminate. Do not count either as successful prediction. A condition invented solely to explain failure is not established."
     }
   ],
   "rules": [
@@ -245,8 +253,16 @@
       "text": "The Bible, Quran, other religious traditions, modern prophets and secular forecasts are subject to equivalent evidential reasoning. Do not assume divine inspiration or naturalistic impossibility as a premise."
     },
     {
+      "title": "Use comparable predictions across traditions",
+      "text": "Ancient and modern thinkers outside the biblical tradition may reach comparable expectations through ordinary inquiry, or attribute them to different deities. Apply the same evidential standard to all; do not assume one source is supernatural and another mundane solely because of religious affiliation. Similarity does not by itself establish borrowing or disprove divine influence."
+    },
+    {
       "title": "Do not move the goalposts",
       "text": "Establish interpretation and material fulfilment criteria independently of the alleged match. If a revision is warranted, document the reason and preserve the original assessment."
+    },
+    {
+      "title": "Do not immunize predictions against failure",
+      "text": "A claim must exclude some possible outcome under identifiable conditions to be testable. Distinguish independently justified conditional warnings from post hoc rescue explanations. The survival of a threatened community does not establish that divine intervention prevented destruction; the same observation is compatible with an inaccurate forecast or ordinary prevention."
     },
     {
       "title": "Do not confuse feasibility with fulfilment",
@@ -284,11 +300,11 @@
     },
     {
       "id": "jeremiah",
-      "text": "Conditional announcements can change in response to conduct."
+      "text": "Jeremiah describes divine responsiveness to changed conduct. This provides a textual basis for some conditional announcements but does not independently establish that any particular averted event would otherwise have occurred, or justify treating every failed forecast as implicitly conditional."
     },
     {
       "id": "jonah",
-      "text": "The threatened destruction is averted; the conditions and narrative purpose matter."
+      "text": "Jonah announces Nineveh's overthrow in forty days without an explicit condition. The narrative reports repentance and says God did not bring the calamity. A failed announced outcome and a divinely averted outcome are observationally indistinguishable on non-occurrence alone. A conditional-warning interpretation can be textually justified, but is not a demonstrated predictive success."
     }
   ],
   "examples": [
@@ -431,6 +447,80 @@
       "url": "https://dcc.dickinson.edu/seneca-natural-questions/selection9-7-28-30",
       "role": "Ancient anticipation of discovery",
       "note": "First-century CE Roman discussion anticipating later generations' discoveries and improved knowledge of nature; later than Daniel, an independent example of ordinary ancient reasoning, not evidence of borrowing."
+    },
+    "xenophanes_inquiry": {
+      "title": "Stanford Encyclopedia of Philosophy — Xenophanes, epistemology and fragment B18",
+      "url": "https://plato.stanford.edu/entries/xenophanes/",
+      "role": "Ancient epistemology",
+      "note": "Treats B18 as advocating inquiry as a preferred means of gaining knowledge; the exact scope of Xenophanes' rejection of divine disclosure is debated."
+    },
+    "conditional_pratt": {
+      "title": "Richard L. Pratt Jr. — Historical Contingencies and Biblical Predictions",
+      "url": "https://reformedperspectives.org/newfiles/ric_pratt/TH.Pratt.Historical_Contingencies.html",
+      "role": "Christian theological interpretation",
+      "note": "Defends implicit conditionality of unqualified prophetic announcements and discusses Jonah and the tension with Deuteronomy 18:22. Included as a serious alternative reading, not independent evidence of divine intervention."
+    },
+    "conditional_hibbard": {
+      "title": "J. Todd Hibbard — True and False Prophecy: Jeremiah’s Revision of Deuteronomy (2011), JSOT 35(3), 339–358",
+      "url": "https://journals.sagepub.com/doi/10.1177/0309089211398647",
+      "role": "Biblical scholarship",
+      "note": "Examines the relationship between Deuteronomy's criterion of predictive accuracy and Jeremiah's treatment of true and false prophecy. Bibliographic record and abstract consulted."
+    },
+    "conditional_sep": {
+      "title": "Stanford Encyclopedia of Philosophy — Prophecy",
+      "url": "https://plato.stanford.edu/entries/prophecy/",
+      "role": "Philosophy of religion",
+      "note": "Discusses conditional prophecy and its relationship to divine foreknowledge; distinguishes issues of theological explanation from predictive testing."
     }
+  },
+  "conditional_case": {
+    "title": "Jonah: conditionality and falsifiability",
+    "intro": "The narrative says the announced destruction did not happen. The question is whether an independently justified conditional forecast was being made, and what the observed outcome can establish. Distinguish predictive accuracy, the practical success of a warning, and its theological interpretation.",
+    "columns": [
+      "Condition: no repentance before the deadline",
+      "Nineveh destroyed within forty days",
+      "Result for 'if no repentance, then destruction'"
+    ],
+    "rows": [
+      [
+        "Yes",
+        "Yes",
+        "Correspondence with the conditional forecast; divine causation still unestablished."
+      ],
+      [
+        "Yes",
+        "No",
+        "Contradicts the conditional forecast, if the condition and outcome are reliably established."
+      ],
+      [
+        "No (repentance occurred)",
+        "No",
+        "Antecedent absent: forecast not tested in this case; the threatened outcome did not occur."
+      ],
+      [
+        "No (repentance occurred)",
+        "Yes",
+        "Antecedent absent: one-way conditional not tested; would contradict an additional explicit promise of protection if such a promise were established."
+      ],
+      [
+        "Unknown",
+        "Either outcome",
+        "Insufficient evidence to assess the condition and its predictive significance."
+      ]
+    ],
+    "caption": "Illustrative logical test, not a reconstruction of verified ancient events. The conditional form is a proposed reading, not Jonah 3:4's explicit wording. A warning that specifies only the consequence of non-repentance does not automatically promise survival after repentance.",
+    "analysis": [
+      "Deuteronomy 18:22 offers non-occurrence as a criterion against claimed divine speech. Jeremiah 18:7–10 gives a theological account of conditional announcements, and Jonah 3:10 describes divine relenting. Pratt argues that unqualified threats can be implicitly conditional. These readings deserve consideration; they do not erase the difference between an announced outcome and its observed occurrence.",
+      "The claim that God would have destroyed Nineveh without repentance is counterfactual in the narrative: we observe only the reported history in which repentance occurs. A failed forecast, ordinary prevention, and divine intervention may all be compatible with the city's survival. Non-occurrence alone cannot discriminate among them. Independent evidence would be required to support the causal or supernatural explanation.",
+      "If destruction counts as a successful prophecy and survival also counts as success because God supposedly relented, no outcome of the destruction forecast counts against it. Such a framework may express a theological conviction, but cannot use the outcome as a discriminating empirical test. A genuinely conditional forecast remains testable where its antecedent and outcome can be established independently."
+    ],
+    "source_ids": [
+      "jonah",
+      "jeremiah",
+      "deut18",
+      "conditional_pratt",
+      "conditional_hibbard",
+      "conditional_sep"
+    ]
   }
 }
