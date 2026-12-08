@@ -8,7 +8,7 @@ When assessing a claim against the standard, add an optional `assessment.standar
 
 ```json
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "criteria": {
     "P1": {
       "status": "uncertain",
@@ -27,4 +27,6 @@ Current analyses were written before the standard; reassess them explicitly befo
 
 Clarifies E1's historical baseline: evaluate ordinary foreseeability at the time of the statement, distinguish familiar processes from their modern magnitude, and cite ancient examples where available. No criterion IDs changed. There were no existing formal criterion reviews to migrate. Earlier claim drafts remain drafts.
 
-The v1.1.0 update also clarifies P4, F2 and E3: a conditional forecast is testable when its antecedent is established; an unmet or unknown antecedent is not a successful forecast. Do not treat averted threats, successful warnings or unverified divine intervention as demonstrated fulfilment. The Jonah case and its logical outcome table are part of the public standard. Cross-tradition comparisons inform E1 without assuming the absence of divine influence.
+## Version 1.2.0
+
+This update clarifies P4, F2 and E3: a conditional forecast is testable when its antecedent is established; an unmet or unknown antecedent is not a successful forecast. Do not treat averted threats, successful warnings or unverified divine intervention as demonstrated fulfilment. The Jonah case and its logical outcome table are part of the public standard. Cross-tradition comparisons inform E1 without assuming the absence of divine influence.
