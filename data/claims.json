@@ -121,6 +121,77 @@
     "daniel_redating": {
       "title": "The Bible and Interpretation — Redating the Dead Sea Scrolls and the Book of Daniel",
       "url": "https://bibleinterp.arizona.edu/articles/redating-dead-sea-scrolls-and-book-daniel"
+    },
+    "broadcast_original": {
+      "title": "According to the Scriptures — Last Days Prophecies, expanded note for entry 3",
+      "url": "https://www.accordingtothescriptures.org/prophecy/lastdaysprophecies.html",
+      "role": "claimant",
+      "access_note": "Expanded note retrieved from indexed text on 2026-12-08; direct HTML access failed, so exact hyperlinks were not verified."
+    },
+    "broadcast_witnesses": {
+      "title": "According to the Scriptures — My Two Witnesses",
+      "url": "https://www.accordingtothescriptures.org/prophecy/twowitnesses.html",
+      "role": "supplementary_claimant",
+      "access_note": "Related article located independently on the original site, not verified as a direct link from entry 3."
+    },
+    "broadcast_babylon": {
+      "title": "According to the Scriptures — Who is the Woman of Revelation 17?",
+      "url": "https://www.accordingtothescriptures.org/prophecy/babylonliteral.html",
+      "role": "supplementary_claimant",
+      "access_note": "Related article located independently on the original site, not verified as a direct link from entry 3."
+    },
+    "broadcast_rev11": {
+      "title": "BibleGateway — Revelation 11 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Revelation+11&version=NRSVUE"
+    },
+    "broadcast_rev18": {
+      "title": "BibleGateway — Revelation 18 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Revelation+18&version=NRSVUE"
+    },
+    "broadcast_greek": {
+      "title": "Bible Hub — Revelation 11:9 Greek text and variants",
+      "url": "https://biblehub.com/text/revelation/11-9.htm"
+    },
+    "broadcast_greek18": {
+      "title": "OpenBible.info — Revelation 18 interlinear",
+      "url": "https://openbible.info/labs/asv-interlinear/Rev.18"
+    },
+    "broadcast_acts": {
+      "title": "BibleGateway — Acts 2:5–11, translation comparison",
+      "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A5-11&version=NRSVUE%3BNKJV%3BESV%3BKJV"
+    },
+    "broadcast_jfb": {
+      "title": "Jamieson, Fausset and Brown — Commentary on Revelation (1871), chapter 11",
+      "url": "https://www.ccel.org/ccel/j/jfb/jfb/JFB66.htm"
+    },
+    "broadcast_yale": {
+      "title": "Yale Bible Study — Fall of Babylon (Revelation 18–19)",
+      "url": "https://yalebiblestudy.org/courses/revelation/lessons/the-fall-of-babylon-study-guide/"
+    },
+    "broadcast_tabb": {
+      "title": "Brian J. Tabb — Revelation commentary",
+      "publisher": "The Gospel Coalition",
+      "url": "https://www.thegospelcoalition.org/commentary/revelation/"
+    },
+    "broadcast_ivp": {
+      "title": "IVP New Testament Commentary — The Three Laments over Babylon",
+      "url": "https://www.biblegateway.com/resources/commentaries/IVP-NT/Rev/Three-Laments-Babylon"
+    },
+    "broadcast_history": {
+      "title": "PBS FRONTLINE — Book of Revelation: approaches to interpretation",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/apocalypse/revelation/white.html"
+    },
+    "broadcast_itu": {
+      "title": "ITU — Facts and Figures 2026",
+      "url": "https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/"
+    },
+    "broadcast_ezekiel": {
+      "title": "BibleGateway — Ezekiel 27 and Revelation 18 (translation comparison)",
+      "url": "https://www.biblegateway.com/passage/?search=Ezekiel+27%2CRevelation+18%3A21-24&version=NIV%3BKJV"
+    },
+    "broadcast_timing": {
+      "title": "BibleGateway — Revelation 1–22 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Revelation+1-22&version=NRSVUE"
     }
   },
   "claims": [
@@ -336,7 +407,7 @@
       "source_group": "last_days",
       "source_number": 3,
       "title": "Worldwide viewing of events",
-      "source_claim_summary": null,
+      "source_claim_summary": "The table identifies television as a present-day sign, asserting that events can be viewed worldwide simultaneously. The expanded note argues that people of different nations seeing the dead two witnesses in Jerusalem and kings and maritime traders seeing Babylon burn from a distance require global visual communication; it explicitly proposes satellite television. The same author's supplementary articles discuss the witnesses' possible identities and argue for a future rebuilt literal Babylon in Iraq, rather than Rome. The poster extends the technological framing to the internet; satellite television is already present in the original note.",
       "poster_claim_summary": "Adds internet and satellites.",
       "scripture_as_cited": [
         {
@@ -348,16 +419,113 @@
           "url": "https://www.biblegateway.com/passage/?search=Revelation+18%3A9-11%2C+17-18&version=NRSVUE"
         }
       ],
-      "research_status": "not_reviewed",
+      "research_status": "draft",
       "assessment": {
-        "textual_support": "not_assessed",
-        "fulfilment": "not_assessed",
-        "evidential_value": "not_assessed",
-        "issues": []
+        "textual_support": "interpretive_extension",
+        "fulfilment": "not_demonstrated",
+        "evidential_value": "not_established",
+        "issues": [
+          "speculative_identification",
+          "retrospective_interpretation",
+          "unfulfilled",
+          "selective_correspondence",
+          "unestablished_eschatological_timing",
+          "conflation_of_feasibility_and_fulfilment",
+          "unsupported_necessity_claim",
+          "literary_context_omitted"
+        ]
       },
-      "analysis": null,
-      "related_claims": [],
-      "reviewed_on": null
+      "analysis": {
+        "biblical_context": [
+          {
+            "reference": "Revelation 1:1-11",
+            "url": "https://www.biblegateway.com/passage/?search=Revelation%201%3A1-11&version=NRSVUE"
+          },
+          {
+            "reference": "Revelation 10:11-11:14",
+            "url": "https://www.biblegateway.com/passage/?search=Revelation%2010%3A11-11%3A14&version=NRSVUE"
+          },
+          {
+            "reference": "Revelation 17:1-18",
+            "url": "https://www.biblegateway.com/passage/?search=Revelation%2017%3A1-18&version=NRSVUE"
+          },
+          {
+            "reference": "Revelation 18:1-24",
+            "url": "https://www.biblegateway.com/passage/?search=Revelation%2018%3A1-24&version=NRSVUE"
+          },
+          {
+            "reference": "Revelation 22:6-20",
+            "url": "https://www.biblegateway.com/passage/?search=Revelation%2022%3A6-20&version=NRSVUE"
+          },
+          {
+            "reference": "Acts 2:5-11",
+            "url": "https://www.biblegateway.com/passage/?search=Acts%202%3A5-11&version=NRSVUE"
+          },
+          {
+            "reference": "Ezekiel 26:15-18",
+            "url": "https://www.biblegateway.com/passage/?search=Ezekiel%2026%3A15-18&version=NRSVUE"
+          },
+          {
+            "reference": "Ezekiel 27:27-36",
+            "url": "https://www.biblegateway.com/passage/?search=Ezekiel%2027%3A27-36&version=NRSVUE"
+          },
+          {
+            "reference": "Zechariah 4:1-14",
+            "url": "https://www.biblegateway.com/passage/?search=Zechariah%204%3A1-14&version=NRSVUE"
+          },
+          {
+            "reference": "Ezekiel 37:1-14",
+            "url": "https://www.biblegateway.com/passage/?search=Ezekiel%2037%3A1-14&version=NRSVUE"
+          },
+          {
+            "reference": "Genesis 19:27-28",
+            "url": "https://www.biblegateway.com/passage/?search=Genesis%2019%3A27-28&version=NRSVUE"
+          }
+        ],
+        "text_summary": "Revelation 11 depicts two witnesses prophesying for 1,260 days, being killed by the beast, remaining unburied for three and a half days, returning to life and ascending. People from diverse groups view their bodies and refuse burial; the passage does not say where each observer lives or how they see. Revelation 18 depicts kings and sea traders lamenting Babylon's burning, with merchants mourning the loss of their market. They stand at a distance for fear of her torment. Neither passage explicitly describes a broadcast, transmission technology or simultaneous worldwide remote viewing.",
+        "literary_historical_context": "Revelation is an ancient apocalypse, prophecy and letter addressed to seven churches in Roman Asia (1:4, 11). The two witnesses draw on earlier prophetic imagery, including the olive trees and lampstands of Zechariah 4 and revival imagery of Ezekiel 37. The city in 11:8 is symbolically named Sodom and Egypt and associated with the crucifixion, supporting Jerusalem as a reading, while the witnesses' identity and symbolism remain disputed. The account of Pentecost in Acts 2:5–11 explicitly depicts an internationally diverse audience physically present in Jerusalem, including people from Mesopotamia, Egypt and Rome. This is a textual counterexample to the necessity of worldwide broadcasting, not evidence that the two-witness episode occurred. In Revelation 17–18 Babylon is commonly understood as Rome and its imperial economy; Revelation 17:9, 18 associates the woman with seven mountains and a city ruling kings. Other interpreters propose Jerusalem or a future literal Babylon. Revelation 18's laments closely echo Ezekiel 26–27's ancient prophecy against Tyre: kings and maritime traders lament, mariners stand on land, mourners put dust on their heads, and the great city's uniqueness is lamented. The literary template predates television by millennia. Revelation 1:1–3 and 22:6–10 frame the revelation as near or soon, creating a temporal burden for an exclusively modern technological reading.",
+        "original_language": "Revelation 11:9 reads βλέπουσιν ἐκ τῶν λαῶν καὶ φυλῶν καὶ γλωσσῶν καὶ ἐθνῶν (blepousin ek tōn laōn kai phylōn kai glōssōn kai ethnōn): observers from among peoples, tribes, languages and nations. The preposition ek marks origin or membership; it does not place the viewers in their home countries. The verb blepō means see/look, without specifying the medium. Some Greek textual traditions use a future form (blepsousin). Revelation 18:18 similarly describes seeing smoke (blepontes ton kapnon); the distance language in 18:10, 15, 17 provides no geographical range. No lexical element requires electronic transmission or simultaneity across continents.",
+        "interpretation": "The claimant infers that globally distributed viewers must see a live broadcast, but the passage does not say the witnesses are watched from separate countries. A multinational crowd could observe directly; the observers' refusal of burial is naturally compatible with physical presence or authority over the bodies. In the 1871 Jamieson-Fausset-Brown commentary, a pre-television interpretation already allowed observers from different nations occupying Jerusalem and Palestine. The three-and-a-half-day period is the duration of exposure, not a statement of simultaneous viewing. In Revelation 18, distance is explained by fear of the city's destruction, not by geographical separation across the world; smoke is visible at a distance without electronic media. The parallel with Ezekiel's Tyre lament supplies a more immediate ancient literary explanation. The original source's related Babylon article explicitly argues for a future literal Iraqi Babylon and acknowledges that the described sudden destruction has not happened. Its related witnesses article acknowledges uncertainty about the identity of the witnesses. The futurist framework is therefore an additional interpretive premise, not something established by the existence of broadcasts.",
+        "empirical_verification": "Worldwide television, satellite communication and internet livestreaming are established technologies. ITU Facts and Figures 2026 estimates 6.3 billion internet users (76% of humanity), with about two billion people still offline. Internet access does not measure access to all television or satellite services, and Revelation 11:9 does not require every person to watch; the figure contextualizes the technology rather than refuting the biblical passage. No independently verified occurrence of the specified two-witness sequence, resurrection and ascent, or the claimant's predicted sudden destruction of rebuilt Babylon with associated laments, is supplied. The original source explicitly places these events in a future tribulation. Their technological possibility is not evidence that the events happened.",
+        "logical_analysis": "The central claim is a necessity inference: the events could only be witnessed through worldwide visual communication. The text does not establish that premise; physical multinational gatherings, ordinary line-of-sight observation and ancient apocalyptic imagery are alternative explanations. Even if broadcasting later proves to be the means, compatibility after invention is weaker than an independently specified prediction of that technology. The source counts television's availability as a fulfilled sign while treating the passages' actual narrated events as future. This confuses an enabling condition with fulfilment and selectively extracts the act of seeing from the surrounding narrative. It would be circular to establish modern end-time chronology by assuming the futurist reading, then use that chronology to validate the reading. No independent date, technology, coverage threshold or falsification condition is stated. The linked future entries must be evaluated separately but should not be counted as independent evidence of the same alleged events.",
+        "counterargument": "A futurist may argue that worldwide rejoicing and exchanging gifts (11:10), the international language of 11:9, and the three-and-a-half-day window make global live media a particularly plausible means of witnessing events. Revelation's ancient language might describe a future technology without naming it. Such a scenario is possible; the text does not rule out broadcasting. But it neither requires a geographically dispersed audience nor specifies how images are transmitted, and its own supernatural narrative allows other possibilities. If the language is symbolic, it cannot straightforwardly be used as a technical prediction. The distinction between compatibility and necessity remains even if futurist chronology is granted. The full episode would still need independent confirmation before being credited as fulfilment.",
+        "conclusion": "Global visual communication is real, but neither cited passage explicitly predicts it or makes it a necessary condition. Ancient literary parallels and pre-television exegesis show viable alternatives. The original claimant's actual predicted events remain future within its own framework and are not independently demonstrated. The existence of television or internet livestreaming therefore does not establish prophetic fulfilment or supernatural foreknowledge.",
+        "source_ids": [
+          "broadcast_original",
+          "broadcast_witnesses",
+          "broadcast_babylon",
+          "future",
+          "broadcast_rev11",
+          "broadcast_rev18",
+          "broadcast_greek",
+          "broadcast_greek18",
+          "broadcast_acts",
+          "broadcast_jfb",
+          "broadcast_yale",
+          "broadcast_tabb",
+          "broadcast_ivp",
+          "broadcast_history",
+          "broadcast_itu",
+          "broadcast_ezekiel",
+          "broadcast_timing"
+        ],
+        "open_questions": [
+          "Direct access to original list HTML failed; verify exact Note/Link targets. The two same-site supplementary articles were independently located, not verified direct entry links.",
+          "Trace the earliest explicit television or remote-image interpretation before its invention, if any, using dated primary editions; the 1871 alternative does not establish that no earlier technological interpretation existed.",
+          "Examine the source's literal Babylon arguments in depth when auditing FT-024, FT-058 and FT-071; do not assume Rome or Babylon has already fulfilled the whole narrative.",
+          "Evaluate the full two-witness sequence when auditing FT-032, FT-043 and FT-044, including alternative symbolic and historical readings.",
+          "Specify in advance what evidence would establish the events, their means of viewing and the proposed end-time chronology."
+        ]
+      },
+      "related_claims": [
+        "FT-024",
+        "FT-032",
+        "FT-043",
+        "FT-044",
+        "FT-058",
+        "FT-071"
+      ],
+      "reviewed_on": "2026-12-08"
     },
     {
       "id": "LD-004",
@@ -1759,7 +1927,9 @@
         "issues": []
       },
       "analysis": null,
-      "related_claims": [],
+      "related_claims": [
+        "LD-003"
+      ],
       "reviewed_on": null
     },
     {
@@ -2023,7 +2193,9 @@
         "issues": []
       },
       "analysis": null,
-      "related_claims": [],
+      "related_claims": [
+        "LD-003"
+      ],
       "reviewed_on": null
     },
     {
@@ -2359,7 +2531,9 @@
         "issues": []
       },
       "analysis": null,
-      "related_claims": [],
+      "related_claims": [
+        "LD-003"
+      ],
       "reviewed_on": null
     },
     {
@@ -2383,7 +2557,9 @@
         "issues": []
       },
       "analysis": null,
-      "related_claims": [],
+      "related_claims": [
+        "LD-003"
+      ],
       "reviewed_on": null
     },
     {
@@ -2800,7 +2976,9 @@
         "issues": []
       },
       "analysis": null,
-      "related_claims": [],
+      "related_claims": [
+        "LD-003"
+      ],
       "reviewed_on": null
     },
     {
@@ -3190,7 +3368,9 @@
         "issues": []
       },
       "analysis": null,
-      "related_claims": [],
+      "related_claims": [
+        "LD-003"
+      ],
       "reviewed_on": null
     },
     {
