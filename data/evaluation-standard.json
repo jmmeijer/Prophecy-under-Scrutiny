@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "adopted",
   "title": "What counts as fulfilled prophecy?",
   "subtitle": "A public, evidence-based evaluation standard",
@@ -157,14 +157,17 @@
         {
           "id": "E1",
           "title": "Risk and distinctiveness",
-          "question": "Would the outcome be surprising without supernatural foreknowledge?",
-          "standard": "Consider ordinary forecasting, recurring events, known trends, baseline frequencies, opportunity and chance. A specific forecast can be correct yet have little evidential weight if its outcome is expected anyway.",
-          "qualification": "Mundane events are not excluded by definition: an unusually precise, risky prediction of an ordinary event may be informative. No arbitrary probability threshold or requirement of absolute impossibility is imposed.",
+          "question": "How surprising would the stated outcome be given ordinary knowledge and observations available when the prediction was made?",
+          "standard": "Assess the prediction prospectively, against the historical knowledge, observations and reasonable inferences available at the time it was made. Consider ordinary forecasting, recurring events, known trends, baseline frequencies, opportunity and chance, including the number of possible opportunities over the stated time window. A broad expectation of population growth, accumulated knowledge or continuing discoveries could be formed from everyday and intergenerational experience in antiquity. Surviving ancient writings demonstrate such reasoning. A correct forecast of a familiar process may carry little or no distinctive evidential weight for supernatural foreknowledge.",
+          "qualification": "Mundane events are not excluded by definition: an unusually precise, risky prediction of an ordinary event may be informative. Growth is neither inevitable nor uniform; populations can contract and knowledge can be lost. Do not equate reasonable foreseeability of a general trend with advance knowledge of its modern scale, exact rate, mechanism or timing. Credit only details actually stated or independently justified by the original prediction, not modern additions. No arbitrary probability threshold or requirement of absolute impossibility is imposed.",
           "source_ids": [
             "gauch2022",
             "newman2003",
             "lashua",
-            "sep"
+            "sep",
+            "ancient_xenophanes",
+            "ancient_aristotle",
+            "ancient_seneca"
           ]
         },
         {
@@ -290,6 +293,11 @@
   ],
   "examples": [
     {
+      "title": "Knowledge growth (LD-001)",
+      "claim_id": "LD-001",
+      "text": "Xenophanes B18 associates inquiry with better understanding over time, and Seneca anticipates discoveries by future generations. Ancient thinkers could formulate general expectations of cumulative knowledge without identifying modern technologies. Daniel 12:4 does not specify those technologies or a growth rate."
+    },
+    {
       "title": "Worldwide broadcasts (LD-003)",
       "claim_id": "LD-003",
       "text": "The existence of broadcast technology does not establish that the two witnesses were killed, viewed and raised. A multinational audience also need not be geographically dispersed."
@@ -297,7 +305,7 @@
     {
       "title": "Population growth (LD-004)",
       "claim_id": "LD-004",
-      "text": "A measured increase does not establish that the text predicted that increase. The Noah analogy must first be interpreted in its own context."
+      "text": "A measured increase does not establish that the text predicted that increase. The Noah analogy must first be interpreted in its own context. Aristotle's Politics II.6 already discusses population growth and constraints in the fourth century BCE. A general expectation of growth is distinct from a precise forecast of eight billion people by a particular date."
     },
     {
       "title": "Meteorite impact (FT-037)",
@@ -325,7 +333,7 @@
         "title": "Not applicable"
       }
     ],
-    "legacy": "The seven existing analyses are earlier research drafts. They have not yet been formally reassessed against this version. No missing criterion record is a negative verdict."
+    "legacy": "The seven existing analyses remain research drafts written before the formal standard. LD-001 and LD-004 now explicitly discuss ordinary historical foreseeability, but none has yet undergone a complete formal criterion review. No missing criterion record is a negative verdict."
   },
   "sources": {
     "cdamm": {
@@ -405,6 +413,24 @@
       "url": "https://www.biblegateway.com/passage/?search=Jonah%203%3A4-10&version=NRSVUE",
       "role": "Biblical text",
       "note": "The narrative describes a threatened destruction that is averted following repentance."
+    },
+    "ancient_xenophanes": {
+      "title": "Stanford Encyclopedia of Philosophy — Presocratic Philosophy, Xenophanes fragment B18",
+      "url": "https://plato.stanford.edu/archives/spr2017/entries/presocratics/",
+      "role": "Ancient philosophical testimony",
+      "note": "Discusses Xenophanes' statement that human inquiry can improve understanding over time (late sixth/early fifth century BCE). This is not a forecast of modern scientific acceleration."
+    },
+    "ancient_aristotle": {
+      "title": "Aristotle — Politics, Book II, chapter 6 (1265a–b), translated by Benjamin Jowett",
+      "url": "https://classics.mit.edu/Aristotle/politics.2.two.html",
+      "role": "Ancient demographic reasoning",
+      "note": "Fourth-century BCE discussion of regulating citizen numbers, births, child mortality and infertility. Demonstrates recognition of population growth and constraints; not a forecast of modern global totals."
+    },
+    "ancient_seneca": {
+      "title": "Dickinson College Commentaries — Seneca, Natural Questions VII.27–30, especially VII.30.5",
+      "url": "https://dcc.dickinson.edu/seneca-natural-questions/selection9-7-28-30",
+      "role": "Ancient anticipation of discovery",
+      "note": "First-century CE Roman discussion anticipating later generations' discoveries and improved knowledge of nature; later than Daniel, an independent example of ordinary ancient reasoning, not evidence of borrowing."
     }
   }
 }
