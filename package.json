@@ -3,15 +3,6 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "engines": {
-    "node": ">=24 <25"
-  },
-  "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
-    "validate": "node scripts/validate-data.mjs"
-  },
   "dependencies": {
     "astro": "^7.4.14",
     "@astrojs/vue": "^7.1.6",
