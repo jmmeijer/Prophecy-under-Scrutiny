@@ -4,7 +4,8 @@ type Claim = {id:string;title:string;source_group:string;research_status:string;
 const props = defineProps<{claims:Claim[];base:string}>();
 const query=ref('');
 const group=ref('all');
-const filtered=computed(()=>props.claims.filter(c=>(group.value==='all'||c.source_group===group.value)&&[c.id,c.title,...c.scripture_as_cited.map(s=>s.reference)].join(' ').toLowerCase().includes(query.value.trim().toLowerCase())));
+const status=ref('all');
+const filtered=computed(()=>props.claims.filter(c=>(group.value==='all'||c.source_group===group.value)&&(status.value==='all'||c.research_status===status.value)&&[c.id,c.title,...c.scripture_as_cited.map(s=>s.reference)].join(' ').toLowerCase().includes(query.value.trim().toLowerCase())));
 </script>
 <template>
   <div class="explorer">
@@ -15,6 +16,13 @@ const filtered=computed(()=>props.claims.filter(c=>(group.value==='all'||c.sourc
       <option value="all">All claims</option>
       <option value="last_days">Last days</option>
       <option value="future">Future prophecy</option>
+    </select>
+    <label for="claim-status">Research status</label>
+    <select id="claim-status" v-model="status">
+      <option value="all">All statuses</option>
+      <option value="not_reviewed">Awaiting review</option>
+      <option value="draft">Draft analysis</option>
+      <option value="reviewed">Reviewed</option>
     </select>
     <p aria-live="polite">{{ filtered.length }} of {{ claims.length }} entries</p>
     <ul class="claim-list">
