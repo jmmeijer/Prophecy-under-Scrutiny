@@ -1,5 +1,36 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { Content as Methodology } from '../../research/methodology.md';
+import standard from '../../data/evaluation-standard.json';
+import {sitePath} from '../lib/paths';
+const registry=standard.sources as Record<string,{title:string;url:string;role:string;note:string}>;
 ---
-<BaseLayout title="Methodology"><div class="methodology-page"><p class="eyebrow">Our research standards</p><article class="research-article prose"><Methodology /></article></div></BaseLayout>
+<BaseLayout title="Methodology — Evaluation standard" description="Public criteria for identifying predictions, verifying fulfilment and assessing supernatural foreknowledge.">
+  <header class="page-heading" id="evaluation-standard"><p class="eyebrow">Our research standards · Version {standard.version}</p><h1>{standard.title}</h1><p class="lead">{standard.subtitle}</p><p>{standard.scope}</p></header>
+  <nav class="section-nav" aria-label="Evaluation standard sections"><a href="#definitions">Definitions</a><a href="#criteria">Nine criteria</a><a href="#outcomes">Outcomes</a><a href="#biblical-basis">Biblical basis</a><a href="#fairness">Research rules</a><a href="#foundations">Sources</a><a href="#workflow">Workflow</a></nav>
+  <div class="detail-grid standard-layout">
+    <article class="research-article standard-article">
+      <section id="definitions"><h2>Definitions and scope</h2><p>{standard.principle}</p>
+        <dl class="standard-definitions">{standard.definitions.map(d=><div><dt>{d.term}</dt><dd>{d.definition}<p class="fineprint">{d.note}</p></dd></div>)}</dl>
+        <figure class="standard-figure" aria-labelledby="classification-title"><h3 id="classification-title">From prophecy to evidential weight</h3>
+          <div class="classification-root"><strong>Prophecy</strong><span>Purported divine or supernatural communication</span>
+            <div class="classification-branches"><div class="classification-other"><strong>Non-predictive prophecy</strong><span>Instruction, exhortation, criticism</span></div><div class="classification-predictive"><strong>Predictive prophecy</strong><span>A future outcome is anticipated</span><div class="classification-match"><strong>Demonstrated fulfilment</strong><span>The specified outcome occurred</span><div class="classification-weight"><strong>Potential evidence of foreknowledge</strong><span>Competing explanations assessed</span></div></div></div></div>
+          </div><figcaption>Conceptual classification; predictive success and divine origin are distinct. Not every prophecy is predictive.</figcaption>
+        </figure>
+      </section>
+      <section id="criteria"><h2>Nine evaluation criteria</h2><p>These are three separate questions, not a points system. A correct prediction can have little evidential weight, and an unfulfilled prediction need not be false.</p>
+        <div class="standard-flow" aria-label="Three assessment stages">{standard.stages.map(stage=><a href={'#'+stage.id}><span>{stage.number}</span><strong>{stage.title}</strong></a>)}</div>
+        {standard.stages.map(stage=><section class="standard-stage" id={stage.id}><p class="eyebrow">Stage {stage.number}</p><h3>{stage.title}</h3><p>{stage.summary}</p>
+          {stage.criteria.map(c=><div class="criterion" id={'criterion-'+c.id}><h4><span class="criterion-code">{c.id}</span> {c.title}</h4><p class="criterion-question">{c.question}</p><p>{c.standard}</p><p class="criterion-qualification"><strong>Qualification.</strong> {c.qualification}</p><p class="criterion-sources">Sources: {c.source_ids.map((id,i)=><>{i>0&&'; '}<a href={'#source-'+id}>{registry[id].title.split(' (')[0]}</a></>)}</p></div>)}
+        </section>)}
+      </section>
+      <section id="outcomes"><h2>How outcomes are classified</h2><p>Use the most precise description supported by the evidence. These categories guide future criterion reviews; the existing claim assessments retain their recorded labels until reassessed.</p><dl class="standard-definitions">{standard.outcomes.map(o=><div><dt>{o.title}</dt><dd>{o.text}</dd></div>)}</dl><p class="research-note">{standard.review.intro}</p><p class="fineprint">{standard.review.legacy}</p></section>
+      <section id="biblical-basis"><h2>Biblical considerations</h2><p>The biblical texts themselves treat predictive success, failure and conditions as important distinctions. We read them in context without assuming their divine authority.</p><dl class="standard-definitions">{standard.biblical.map(b=><div><dt><a href={registry[b.id].url}>{registry[b.id].title}</a></dt><dd>{b.text}</dd></div>)}</dl></section>
+      <section id="fairness"><h2>Rules of fair evaluation</h2>{standard.rules.map(r=><div class="standard-rule"><h3>{r.title}</h3><p>{r.text}</p></div>)}<h3>Examples from the research</h3>{standard.examples.map(e=><div class="standard-rule"><h4><a href={sitePath('claims/'+e.claim_id+'/')}>{e.title}</a></h4><p>{e.text}</p></div>)}</section>
+      <section id="foundations"><h2>Intellectual foundations</h2><p>{standard.attribution.intro}</p><h3>Paulogia's attributed checklist</h3><ol>{standard.attribution.checklist.map(item=><li>{item}</li>)}</ol><p class="research-note">{standard.attribution.note}</p><p>{standard.attribution.source_ids.map((id,i)=><>{i>0&&'; '}<a href={'#source-'+id}>{registry[id].role}</a></>)}</p>
+      <h3>Christian scholarly and apologetic criteria</h3><p>{standard.attribution.christian}</p><p>{standard.attribution.christian_source_ids.map((id,i)=><>{i>0&&'; '}<a href={'#source-'+id}>{registry[id].title.split(' (')[0]}</a></>)}</p><h3>References</h3><ol class="reference-list standard-references">{Object.entries(registry).map(([id,s])=><li id={'source-'+id}><a href={s.url}>{s.title}</a><span class="reference-role">{s.role}</span><p>{s.note}</p></li>)}</ol></section>
+      <section id="workflow" class="prose"><Methodology /></section>
+    </article>
+    <aside class="detail-sidebar" aria-label="Standard at a glance"><div class="summary-panel"><p class="eyebrow">Evaluation standard {standard.version}</p><h2>Three separate questions</h2><dl>{standard.stages.map(s=><div><dt>Stage {s.number}</dt><dd><a href={'#'+s.id}>{s.title}</a></dd></div>)}</dl><p class="fineprint">Same criteria. Any worldview. No combined score.</p><a href="#criteria">Read the nine criteria →</a></div><div class="summary-panel"><h2>Transparency</h2><p>Versioned, public and open to correction.</p><a href="https://github.com/jmmeijer/Prophecy-under-Scrutiny/blob/main/data/evaluation-standard.json">Canonical standard (JSON)</a></div></aside>
+  </div>
+</BaseLayout>

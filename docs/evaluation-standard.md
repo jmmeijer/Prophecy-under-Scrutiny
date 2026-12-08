@@ -1,0 +1,24 @@
+# Evaluation standard
+
+The public standard is stored in `data/evaluation-standard.json` and rendered at `/methodology/`. It defines predictive prophecy without presupposing divine origin, then separates textual support, fulfilment and evidential value. The nine stable criterion IDs are P1–P4, F1–F2 and E1–E3.
+
+## Criterion reviews
+
+When assessing a claim against the standard, add an optional `assessment.standard_review` object:
+
+```json
+{
+  "version": "1.0.0",
+  "criteria": {
+    "P1": {
+      "status": "uncertain",
+      "reason": "Explain the actual evidence and uncertainty.",
+      "source_ids": ["bible"]
+    }
+  }
+}
+```
+
+This is a structural example, not a completed review. Each source ID must be registered in the claim's analysis source list. Use satisfied, not_satisfied, uncertain or not_applicable. Drafts may have no review or partial reviews. A claim marked reviewed must have a reasoned result for every criterion. No arithmetic score or automatic conclusion follows from the count. The outcome categories in the standard are interpretive guidance; they do not silently relabel existing claims.
+
+Current analyses were written before the standard; reassess them explicitly before finalising. If the standard changes, increment its version, preserve previous versions through Git and plan a deliberate migration of criterion records. The validator currently requires the active version. A version change must not silently alter assessments. The existing claim inventory is not a representative sample of all biblical prophecies.

@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import AnalysisSection from '../../components/visualizations/AnalysisSection.astro';
 import { figuresFor } from '../../lib/visualizations';
 import data from '../../../data/claims.json';
+import standard from '../../../data/evaluation-standard.json';
 import { bibleGateway, sitePath } from '../../lib/paths';
 import { label, groupLabel } from '../../lib/presentation';
 export function getStaticPaths() {
@@ -11,6 +12,8 @@ export function getStaticPaths() {
 const {claim} = Astro.props;
 const source = data.sources[claim.source_group as 'last_days' | 'future'];
 const analysis = claim.analysis;
+const criterionReview = (claim.assessment as typeof claim.assessment & {standard_review?:{version:string;criteria:Record<string,{status:string;reason:string;source_ids:string[]}>}}).standard_review;
+const criteria=standard.stages.flatMap(stage=>stage.criteria);
 const figureRecord=figuresFor(claim.id);
 const registry = data.sources as Record<string, {title:string;url:string}>;
 const contextSections = [
@@ -41,8 +44,9 @@ const dimensions = [
         {contextSections.map(([name,key])=>analysis[key]&&<><h3>{name}</h3><AnalysisSection section={key} value={analysis[key]} record={figureRecord} sources={registry}/></>)}</section>
         <section id="counterarguments"><h2>Counterarguments</h2><AnalysisSection section="counterargument" value={analysis.counterargument} record={figureRecord} sources={registry}/></section>
       </>}
-      <section id="assessment"><h2>Evidence assessment</h2>
+      <section id="assessment"><h2>Evidence assessment</h2><p class="fineprint"><a href={sitePath('methodology/#criteria')}>Evaluation standard v{standard.version} — nine criteria</a>. {analysis&&!criterionReview?'Earlier draft; formal criterion review pending.':!analysis?'Research pending.':'See criterion review below.'}</p>
         <dl class="assessment-list">{dimensions.map(([name,value])=><div><dt>{name}</dt><dd>{label(value)}</dd></div>)}</dl>
+        {criterionReview && <details class="criterion-review"><summary>Criterion-by-criterion review · v{criterionReview.version}</summary><dl class="standard-definitions">{criteria.map(c=>{const r=criterionReview.criteria[c.id];return r&&<div><dt><a href={sitePath('methodology/#criterion-'+c.id)}>{c.id} · {c.title}</a></dt><dd><strong>{label(r.status)}</strong><p>{r.reason}</p>{r.source_ids.length>0&&<p class="fineprint">Sources: {r.source_ids.map((id,i)=><>{i>0&&'; '}<a href={registry[id].url}>{registry[id].title}</a></>)}</p>}</dd></div>})}</dl></details>}
         {claim.assessment.issues.length>0 && <><h3>Identified issues</h3><ul class="issue-list">{claim.assessment.issues.map(issue=><li>{label(issue)}</li>)}</ul></>}
         {analysis?.conclusion && <div class="conclusion"><h3>Conclusion</h3><AnalysisSection section="conclusion" value={analysis.conclusion} record={figureRecord} sources={registry}/></div>}
         {claim.research_status==='not_reviewed'&&<p class="research-note">Research is pending. No conclusion is implied by inclusion in the inventory.</p>}
@@ -53,7 +57,7 @@ const dimensions = [
       </>}
     </article>
     <aside class="detail-sidebar" aria-label="Claim summary">
-      <div class="summary-panel"><h2>At a glance</h2><dl><div><dt>Source</dt><dd>{groupLabel(claim.source_group)} #{claim.source_number}</dd></div><div><dt>Status</dt><dd>{label(claim.research_status)}</dd></div>{dimensions.map(([name,value])=><div><dt>{name}</dt><dd>{label(value)}</dd></div>)}</dl><p class="fineprint">These are separate dimensions, not a combined score.</p></div>
+      <div class="summary-panel"><h2>At a glance</h2><dl><div><dt>Source</dt><dd>{groupLabel(claim.source_group)} #{claim.source_number}</dd></div><div><dt>Status</dt><dd>{label(claim.research_status)}</dd></div>{dimensions.map(([name,value])=><div><dt>{name}</dt><dd>{label(value)}</dd></div>)}</dl><p class="fineprint">These are separate dimensions, not a combined score.</p><a href={sitePath('methodology/#evaluation-standard')}>How we evaluate prophecy →</a></div>
       {claim.related_claims.length>0 && <div class="summary-panel"><h2>Related claims</h2><ul class="related-list">{claim.related_claims.map(id=><li><a href={sitePath('claims/'+id+'/')}><span>{id}</span>{data.claims.find(c=>c.id===id)?.title}</a></li>)}</ul></div>}
     </aside>
   </div>

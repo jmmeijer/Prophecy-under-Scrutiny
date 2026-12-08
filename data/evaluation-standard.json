@@ -1,0 +1,410 @@
+{
+  "version": "1.0.0",
+  "status": "adopted",
+  "title": "What counts as fulfilled prophecy?",
+  "subtitle": "A public, evidence-based evaluation standard",
+  "principle": "Apply the same standard to every claim, regardless of the religion, the source, or whether the outcome supports or challenges a preferred conclusion.",
+  "scope": "This is a standard for evaluating claims of predictive accuracy and supernatural foreknowledge. It is not a definition of every legitimate religious use of prophecy, nor a test of the spiritual or literary value of scripture.",
+  "definitions": [
+    {
+      "term": "Prophecy",
+      "definition": "A communication presented as originating from or being inspired by a divine or supernatural source.",
+      "note": "A working religious-studies definition, not an assertion that the claimed source is real. Prophecy can be non-predictive."
+    },
+    {
+      "term": "Prediction",
+      "definition": "A statement anticipating an event, condition, or outcome that lies in the future when the statement is made.",
+      "note": "An ordinary forecast can be a prediction without being a prophecy."
+    },
+    {
+      "term": "Predictive prophecy",
+      "definition": "A prediction presented as divine or supernatural revelation.",
+      "note": "A purported prediction can be mistaken, conditional, vague or fabricated; precision is not required merely to classify a statement as predictive."
+    },
+    {
+      "term": "Fulfilled predictive prophecy",
+      "definition": "A predictive prophecy whose specified outcome has demonstrably occurred in accordance with its original meaning and applicable conditions.",
+      "note": "Successful correspondence must be distinguished from proof of the alleged source."
+    },
+    {
+      "term": "Evidence of supernatural foreknowledge",
+      "definition": "A successful prior prediction that favours a supernatural-foreknowledge explanation over relevant competing explanations to the extent supported by the evidence.",
+      "note": "Predictive success alone does not establish divine origin, a particular deity, or the reliability of an entire text."
+    }
+  ],
+  "attribution": {
+    "intro": "Our criteria are an explicit synthesis, not a quotation or an assertion of universal scholarly consensus. They draw on religious studies, Christian apologetics, the biblical texts themselves, and general evidential reasoning.",
+    "checklist": [
+      "Demonstrably made before the predicted event",
+      "Intended as a prediction",
+      "Not merely an ordinary or expected claim",
+      "A clear, independently verifiable outcome",
+      "Meaning sufficiently constrained to avoid retrospective reinterpretation",
+      "Not brought about through deliberate efforts to fulfil the prediction"
+    ],
+    "note": "This paraphrases six criteria attributed to Paulogia in secondary reproductions. His primary video listing was located, but the transcript and exact original wording could not be verified. Our standard therefore credits the attributed checklist without presenting it as a verified quotation.",
+    "source_ids": [
+      "paulogia",
+      "paulogia_secondary",
+      "paulogia_secondary2"
+    ],
+    "christian": "Newman, Bloom and Gauch (2003; 2022) propose four criteria for public prophecy evidence: clear prediction, documented outcome, correct chronology and evidential weight. Lashua (2022) similarly stresses prior prediction, specificity and avoiding deliberate fulfilment. The overlap shows that these concerns are not exclusive to sceptical criticism.",
+    "christian_source_ids": [
+      "newman2003",
+      "gauch2022",
+      "lashua"
+    ]
+  },
+  "stages": [
+    {
+      "id": "prediction",
+      "number": "01",
+      "title": "Is there a genuine prior prediction?",
+      "summary": "Establish the text, its intended meaning and the conditions against which it can be tested.",
+      "criteria": [
+        {
+          "id": "P1",
+          "title": "Predictive intent and context",
+          "question": "Does the text actually anticipate a future outcome?",
+          "standard": "Establish the passage’s genre, language, audience and historical setting. Distinguish an intended prediction from a past-tense account, command, wish, prayer, proverb, analogy, typology or later application.",
+          "qualification": "Symbolic language and conditional warnings can be predictive. A later theological application is not automatically a prior prediction; it must have independent textual support.",
+          "source_ids": [
+            "cdamm",
+            "gauch2022",
+            "sep"
+          ]
+        },
+        {
+          "id": "P2",
+          "title": "Demonstrable temporal priority",
+          "question": "Can the relevant wording be established before the outcome?",
+          "standard": "Use dated manuscripts, translations, quotations, textual history and other historical evidence. Compare plausible dates of composition or revision with the date of the alleged outcome, without assuming inspiration or impossibility of prediction.",
+          "qualification": "The surviving manuscript need not be the original. Its date establishes a latest possible date for that wording, not necessarily its composition date. Uncertain chronology warrants uncertainty; it does not automatically prove fabrication.",
+          "source_ids": [
+            "gauch2022",
+            "newman2003",
+            "lashua"
+          ]
+        },
+        {
+          "id": "P3",
+          "title": "Specificity and constrained meaning",
+          "question": "What exactly must happen, to whom, where and when, insofar as the text specifies?",
+          "standard": "State material conditions in advance of comparison: referent, outcome, scope, sequence, timing, quantities, and relevant conditions. Justify the interpretation from the text and independent contextual evidence rather than the desired match.",
+          "qualification": "Not every valid prediction needs a calendar date, named individual or single event. A bounded series or measurable trend can qualify. Ambiguity, broad time windows and multiple eligible outcomes reduce specificity. A dated pre-event interpretation is valuable but not invariably necessary.",
+          "source_ids": [
+            "gauch2022",
+            "newman2003",
+            "lashua",
+            "sep"
+          ]
+        },
+        {
+          "id": "P4",
+          "title": "Testability and failure conditions",
+          "question": "What observation would count against this interpretation?",
+          "standard": "Specify success, failure and uncertainty conditions without altering them to accommodate the outcome. Distinguish a definite forecast from an open-ended possibility. For conditional predictions establish the antecedent and what would follow if it obtains.",
+          "qualification": "Do not impose a deadline absent from the text; such a forecast may remain pending and weakly testable. Symbolic readings must have constrained meanings; double fulfilment and added conditions require independent textual justification.",
+          "source_ids": [
+            "gauch2022",
+            "sep",
+            "deut18",
+            "jeremiah",
+            "jonah"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fulfilment",
+      "number": "02",
+      "title": "Has the predicted outcome occurred?",
+      "summary": "Test the actual event against all material conditions using evidence that can be examined.",
+      "criteria": [
+        {
+          "id": "F1",
+          "title": "Actual, documented occurrence",
+          "question": "What reliable evidence shows the event happened?",
+          "standard": "Identify the event or measured condition and its date. Prefer independent records, archaeological evidence, reproducible observations or corroboration. Assess each witness for proximity, reliability, dependence and possible interest.",
+          "qualification": "A biblical record is not excluded simply because it is biblical; its historical claims are assessed by the same standards as any other source. A report written to echo the prediction has limited independent evidential value. The existence of a technology that could enable an event is not evidence that the event happened.",
+          "source_ids": [
+            "gauch2022",
+            "newman2003"
+          ]
+        },
+        {
+          "id": "F2",
+          "title": "Complete and accurate correspondence",
+          "question": "Does the observed outcome match the prediction as specified?",
+          "standard": "Compare every material component, including timing, referents, quantities, order, and any established conditions. Report matches, mismatches and unavailable evidence separately. A partial match is not complete fulfilment.",
+          "qualification": "Do not demand incidental details that the text does not predict. Figurative expressions are assessed according to justified literary meaning. A genuinely conditional threat that is averted is not automatically a failed unconditional forecast, but neither counts as the threatened event occurring.",
+          "source_ids": [
+            "gauch2022",
+            "newman2003",
+            "jeremiah",
+            "jonah",
+            "deut18"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "number": "03",
+      "title": "What does the success establish?",
+      "summary": "Compare alternative explanations without assuming either a supernatural or exclusively natural conclusion.",
+      "criteria": [
+        {
+          "id": "E1",
+          "title": "Risk and distinctiveness",
+          "question": "Would the outcome be surprising without supernatural foreknowledge?",
+          "standard": "Consider ordinary forecasting, recurring events, known trends, baseline frequencies, opportunity and chance. A specific forecast can be correct yet have little evidential weight if its outcome is expected anyway.",
+          "qualification": "Mundane events are not excluded by definition: an unusually precise, risky prediction of an ordinary event may be informative. No arbitrary probability threshold or requirement of absolute impossibility is imposed.",
+          "source_ids": [
+            "gauch2022",
+            "newman2003",
+            "lashua",
+            "sep"
+          ]
+        },
+        {
+          "id": "E2",
+          "title": "Causal independence and reporting independence",
+          "question": "Could knowledge of the prediction have helped produce or reshape the outcome or its report?",
+          "standard": "Investigate deliberate enactment, indirect causal influence, self-fulfilment, fabrication, literary dependence and theological shaping. Assess the independence of event and evidence separately.",
+          "qualification": "A deliberately fulfilled prediction may accurately correspond to an actual event, but that correspondence is weak evidence of foreknowledge when the prediction itself explains it. Do not equate possible influence with proven manipulation.",
+          "source_ids": [
+            "lashua",
+            "gauch2022",
+            "newman2003"
+          ]
+        },
+        {
+          "id": "E3",
+          "title": "Robustness against hindsight and selection bias",
+          "question": "Does the result survive consistent interpretation and a fair accounting of successes and failures?",
+          "standard": "Retain misses, partial matches, unresolved and untestable cases. Record alternative interpretations, the number of opportunities for a match, overlapping predictions and shared sources. Test plausible competing explanations, including post-event composition and retrospective fitting.",
+          "qualification": "A successful match may be genuine without supporting a larger collection. Do not multiply probabilities of dependent claims or invent numerical odds; quantify only with defensible data and assumptions. No automatic inference from unexplained to supernatural.",
+          "source_ids": [
+            "gauch2022",
+            "newman2003",
+            "sep"
+          ]
+        }
+      ]
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "fulfilled",
+      "title": "Demonstrated fulfilment",
+      "text": "A prior predictive statement and a reliably documented outcome satisfy its material conditions. This alone does not establish supernatural origin."
+    },
+    {
+      "id": "partial",
+      "title": "Partial correspondence",
+      "text": "Some material elements match but others remain missing, unresolved or contradicted. Not counted as full fulfilment."
+    },
+    {
+      "id": "contradicted",
+      "title": "Contradicted / failed",
+      "text": "Reliable evidence conflicts with a material condition, or a justified time window has elapsed and the expected outcome demonstrably did not occur. Explain uncertainty about absence of evidence."
+    },
+    {
+      "id": "pending",
+      "title": "Pending / not yet fulfilled",
+      "text": "A testable prediction concerns a future or still-open time window; no demonstrated fulfilment yet. Neither a success nor necessarily a failure."
+    },
+    {
+      "id": "not_demonstrated",
+      "title": "Fulfilment not demonstrated",
+      "text": "Evidence for the occurrence, correspondence or chronology is insufficient. Lack of demonstration is not proof of impossibility."
+    },
+    {
+      "id": "not_predictive",
+      "title": "Not an established prediction",
+      "text": "Predictive intent or the proposed interpretation is unsupported. A text may still have literary or theological significance."
+    },
+    {
+      "id": "untestable",
+      "title": "Insufficiently testable",
+      "text": "No sufficiently constrained success or failure conditions can be established. It cannot serve as a demonstrated predictive success."
+    },
+    {
+      "id": "conditional",
+      "title": "Condition not established or not met",
+      "text": "A relevant condition is absent or uncertain. A conditional threat averted after repentance is not the threatened event’s fulfilment; record the actual condition and outcome."
+    }
+  ],
+  "rules": [
+    {
+      "title": "Apply the same standard to every worldview",
+      "text": "The Bible, Quran, other religious traditions, modern prophets and secular forecasts are subject to equivalent evidential reasoning. Do not assume divine inspiration or naturalistic impossibility as a premise."
+    },
+    {
+      "title": "Do not move the goalposts",
+      "text": "Establish interpretation and material fulfilment criteria independently of the alleged match. If a revision is warranted, document the reason and preserve the original assessment."
+    },
+    {
+      "title": "Do not confuse feasibility with fulfilment",
+      "text": "An enabling condition, a technology or an event that might permit a future prophecy to occur is not the specified outcome."
+    },
+    {
+      "title": "Do not confuse compatibility with prediction",
+      "text": "An event fitting one possible reading does not show that the reading was intended or uniquely supported."
+    },
+    {
+      "title": "Keep the three dimensions separate",
+      "text": "Textual support, fulfilment and evidential value must be reported independently; research status is not a verdict. Do not reduce heterogeneous criteria to an arbitrary total score."
+    },
+    {
+      "title": "Use a fair denominator",
+      "text": "Keep the complete claim inventory visible, including failures and pending claims. The inventory is a supplied list, not a statistically representative sample of all biblical prophecy. Do not infer a Bible-wide success rate from it."
+    },
+    {
+      "title": "Allow positive findings and revisions",
+      "text": "A prediction may meet the standard and carry evidential weight. Record counterarguments, uncertainty and source limitations. Correct errors openly through the versioned repository."
+    }
+  ],
+  "biblical": [
+    {
+      "id": "deut18",
+      "text": "A prediction that fails is treated as evidence against the prophet’s claimed authority."
+    },
+    {
+      "id": "deut13",
+      "text": "A successful sign alone does not establish the speaker’s divine authority."
+    },
+    {
+      "id": "isaiah",
+      "text": "Predicting future events is presented as a challenge to rival divine claims."
+    },
+    {
+      "id": "jeremiah",
+      "text": "Conditional announcements can change in response to conduct."
+    },
+    {
+      "id": "jonah",
+      "text": "The threatened destruction is averted; the conditions and narrative purpose matter."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Worldwide broadcasts (LD-003)",
+      "claim_id": "LD-003",
+      "text": "The existence of broadcast technology does not establish that the two witnesses were killed, viewed and raised. A multinational audience also need not be geographically dispersed."
+    },
+    {
+      "title": "Population growth (LD-004)",
+      "claim_id": "LD-004",
+      "text": "A measured increase does not establish that the text predicted that increase. The Noah analogy must first be interpreted in its own context."
+    },
+    {
+      "title": "Meteorite impact (FT-037)",
+      "claim_id": "FT-037",
+      "text": "A future flyby or hypothetical impact is not an observed fulfilment. Separate the text’s actual conditions from modern astronomical identifications."
+    }
+  ],
+  "review": {
+    "intro": "Before an analysis is marked reviewed, record a criterion-by-criterion judgement with reasons and sources. A judgement may be satisfied, not satisfied, uncertain or not applicable; no arithmetic score is assigned.",
+    "statuses": [
+      {
+        "id": "satisfied",
+        "title": "Satisfied"
+      },
+      {
+        "id": "not_satisfied",
+        "title": "Not satisfied"
+      },
+      {
+        "id": "uncertain",
+        "title": "Uncertain"
+      },
+      {
+        "id": "not_applicable",
+        "title": "Not applicable"
+      }
+    ],
+    "legacy": "The seven existing analyses are earlier research drafts. They have not yet been formally reassessed against this version. No missing criterion record is a negative verdict."
+  },
+  "sources": {
+    "cdamm": {
+      "title": "CenSAMM, “Prophets and Prophecy,” Critical Dictionary of Apocalyptic and Millenarian Movements (2021)",
+      "url": "https://www.cdamm.org/articles/prophecy",
+      "role": "Religious-studies definition",
+      "note": "Distinguishes claims of inspired knowledge from narrower predictive activity; DOI 10.17863/CAM.121442."
+    },
+    "paulogia": {
+      "title": "Paulogia, “He Says Bible Prophecy Is So Precise, Only God Explains It!” (25 April 2025)",
+      "url": "https://www.youtube.com/watch?v=BHTD9HJB20Y",
+      "role": "Sceptical public discussion",
+      "note": "The video listing explicitly describes evaluating prophecy using criteria. Its transcript was not accessible during preparation; the exact checklist wording is not verified from the primary recording."
+    },
+    "paulogia_secondary": {
+      "title": "“Any prophecies fulfilled matching this criteria?” (May 2023)",
+      "url": "https://www.reddit.com/r/AskAChristian/comments/13jcid3",
+      "role": "Secondary attribution",
+      "note": "Reproduces six criteria attributed to Paulogia. Used only to identify the checklist, not as evidence of its validity or a verified verbatim primary quotation."
+    },
+    "paulogia_secondary2": {
+      "title": "“Do any prophecies in any of Hadiths satisfy Paulogia criteria…”",
+      "url": "https://islam.stackexchange.com/questions/89712/do-any-prophecies-in-any-of-hadiths-satisfy-paulogia-criteria-to-judge-its-truth",
+      "role": "Secondary attribution",
+      "note": "A separate reproduction of the same six criteria; its attribution is not independently authenticated."
+    },
+    "newman2003": {
+      "title": "Robert C. Newman, John A. Bloom and Hugh G. Gauch Jr., “Public Theology and Prophecy Data: Factual Evidence That Counts for the Biblical World View,” JETS 46/1 (2003), 79–110",
+      "url": "https://etsjets.org/wp-content/uploads/2010/06/files_JETS-PDFs_46_46-1_46-1-pp079-110_JETS.pdf",
+      "role": "Christian scholarly methodology",
+      "note": "Four admissibility criteria and four dataset-level considerations. We adopt methodological insights, not the paper’s particular historical or probabilistic conclusions."
+    },
+    "gauch2022": {
+      "title": "Hugh G. Gauch Jr., Robert C. Newman and John A. Bloom, “Prophecy Arguments in Apostolic and Contemporary Times,” JETS 65/1 (2022), 37–46, especially p. 40",
+      "url": "https://etsjets.org/wp-content/uploads/JETS_65.1_37-46_GauchJr_Newman_Bloom.pdf",
+      "role": "Christian scholarly methodology",
+      "note": "Requires clear predictions, documented outcomes, correct chronology and evidential weight; addresses independence and selection bias. We do not adopt unvalidated probability estimates or assume the authors’ conclusion."
+    },
+    "lashua": {
+      "title": "Robby Lashua, “Three Criteria for Using Prophecy in Apologetics,” Stand to Reason (28 July 2022)",
+      "url": "https://www.str.org/w/three-criteria-for-using-prophecy-in-apologetics",
+      "role": "Christian apologetics",
+      "note": "Emphasizes temporal priority, specificity and the exclusion of deliberate fulfilment as strong apologetic evidence."
+    },
+    "sep": {
+      "title": "Stanford Encyclopedia of Philosophy, “Prediction versus Accommodation” (substantively revised 2022)",
+      "url": "https://plato.stanford.edu/entries/prediction-accommodation/",
+      "role": "Philosophy of science",
+      "note": "Discusses predictive novelty, retrospective adjustment, severe testing and disagreements about the relative evidential merits of prediction and accommodation."
+    },
+    "deut18": {
+      "title": "Deuteronomy 18:20–22 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2018%3A20-22&version=NRSVUE",
+      "role": "Biblical text",
+      "note": "A failed prediction made in the Lord’s name is a reason to reject the purported divine utterance."
+    },
+    "deut13": {
+      "title": "Deuteronomy 13:1–5 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2013%3A1-5&version=NRSVUE",
+      "role": "Biblical text",
+      "note": "Even a successful sign does not establish that its source deserves religious allegiance."
+    },
+    "isaiah": {
+      "title": "Isaiah 41:21–24 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Isaiah%2041%3A21-24&version=NRSVUE",
+      "role": "Biblical text",
+      "note": "The ability to declare future events is invoked in a challenge to rival gods."
+    },
+    "jeremiah": {
+      "title": "Jeremiah 18:7–10 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Jeremiah%2018%3A7-10&version=NRSVUE",
+      "role": "Biblical text",
+      "note": "Announcements of judgment and benefit may be conditional on a nation’s response."
+    },
+    "jonah": {
+      "title": "Jonah 3:4–10 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Jonah%203%3A4-10&version=NRSVUE",
+      "role": "Biblical text",
+      "note": "The narrative describes a threatened destruction that is averted following repentance."
+    }
+  }
+}

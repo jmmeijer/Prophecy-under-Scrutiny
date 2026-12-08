@@ -34,3 +34,6 @@ console.log('Validated '+ids.size+' claim records.');
 
 const {validateFigures}=await import('./validate-visualizations.mjs');
 await validateFigures(data);
+
+const {validateStandard}=await import('./validate-standard.mjs');
+await validateStandard(data);
