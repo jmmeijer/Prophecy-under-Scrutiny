@@ -3,18 +3,20 @@
 An evidence-based investigation of biblical prophecy. This is the initial technical scaffold, not a finished research publication.
 
 ## Stack
-Astro (static output, built-in Vite), Vue 3, TypeScript, npm, plain CSS and GitHub Pages. Use Node.js 24 LTS.
+Astro (static output, built-in Vite), Vue 3, TypeScript, Deno 2, plain CSS and GitHub Pages. Deno is the development runtime and package manager; npm packages remain declared in package.json.
 
 ## Development
 ```sh
-npm install
-npm run dev
-npm run validate
-npm run build
-npm run preview
+deno install
+deno task dev
+deno task validate
+deno task build
+deno task preview
 ```
 
-Commit the generated package-lock.json after the first successful install; CI uses npm ci when a lockfile exists. No backend or API credentials are required.
+Install Deno 2.8.x (the version line used by CI). The committed deno.lock records resolved dependency versions. CI uses deno ci for reproducible installs; commit deliberate lockfile changes alongside dependency updates. Do not generate package-lock.json. No backend or API credentials are required.
+
+The validator is run with read permission limited to data/. Astro's npm-compatible CLI runs with broader permissions through deno task; the build is not fully sandboxed. Dependency lifecycle scripts are not blanket-enabled; investigate any package-specific requirements before granting them.
 
 ## Research
 The initial JSON contains three unreviewed smoke-test records. The existing 147-entry starter inventory and FT-037 draft have not yet been imported; replace data/claims.json with the reviewed import, preserving source IDs. The source list has 28 last-days entries and 119 future predictions. See research/methodology.md.
