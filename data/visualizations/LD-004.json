@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-004",
+  "figures": [
+    {
+      "id": "ld004-noah-analogy",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "What is the point of comparison?",
+      "caption": "Matthew 24:36–44 explicitly emphasizes unexpected judgment. Other narrative details cannot automatically be transferred into the analogy.",
+      "description": "Features of the Genesis flood narrative compared with the explicit explanation in Matthew.",
+      "source_ids": [
+        "population_genesis",
+        "population_matthew_text",
+        "population_luke"
+      ],
+      "columns": [
+        "Genesis 6–7",
+        "Matthew 24:36–44"
+      ],
+      "rows": [
+        [
+          "Population growth",
+          "Not mentioned"
+        ],
+        [
+          "Nephilim and sons of God",
+          "Not mentioned"
+        ],
+        [
+          "Corruption and violence",
+          "Not mentioned in this explanation"
+        ],
+        [
+          "Unexpected judgment",
+          "Explicit point of comparison: ordinary life, unawareness and sudden arrival"
+        ]
+      ]
+    },
+    {
+      "id": "ld004-population",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "World population milestones",
+      "caption": "Approximate historical milestones, not an annual time series; points are connected for readability.",
+      "description": "Population grew from approximately four billion in 1974 to eight billion in 2022 and 8.2 billion in 2024.",
+      "source_ids": [
+        "population_un8",
+        "population_un2024",
+        "population_census"
+      ],
+      "chart_type": "line",
+      "unit": "billion people",
+      "points": [
+        {
+          "label": "1974",
+          "x": 1974,
+          "value": 4,
+          "note": "Approximate four-billion milestone."
+        },
+        {
+          "label": "2022",
+          "x": 2022,
+          "value": 8,
+          "note": "UN estimated milestone, 15 November."
+        },
+        {
+          "label": "2024",
+          "x": 2024,
+          "value": 8.2,
+          "note": "UN WPP 2024 estimate."
+        }
+      ]
+    },
+    {
+      "id": "ld004-growth-rate",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Required growth versus observed growth",
+      "caption": "The twelve-year doubling claim would require approximately 5.95% annual compound growth, above the observed peak. The 2020 point is an upper bound, not an exact measurement.",
+      "description": "Three rates: 5.95 percent required, approximately 2.3 percent historical peak, and less than 1 percent in 2020.",
+      "source_ids": [
+        "population_original",
+        "population_owid"
+      ],
+      "chart_type": "bar",
+      "unit": "percent per year",
+      "points": [
+        {
+          "label": "12-year doubling",
+          "value": 5.95,
+          "note": "Calculated as (2^(1/12) − 1) × 100."
+        },
+        {
+          "label": "1963 peak",
+          "value": 2.3,
+          "note": "Approximate historical global peak."
+        },
+        {
+          "label": "2020 upper bound",
+          "value": 1,
+          "note": "Observed rate below 1%; bar shows the bound."
+        }
+      ]
+    },
+    {
+      "id": "ld004-invalid-analogy",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "An analogy is not identity",
+      "caption": "The selected demographic feature requires independent textual support; a background condition is also not sufficient evidence for the predicted event.",
+      "description": "Two statements about Genesis and Matthew do not entail a modern population explosion prediction.",
+      "source_ids": [
+        "population_genesis",
+        "population_matthew_text",
+        "population_luke"
+      ],
+      "nodes": [
+        {
+          "id": "gen",
+          "type": "premise",
+          "text": "Genesis describes people multiplying in Noah's days."
+        },
+        {
+          "id": "matt",
+          "type": "premise",
+          "text": "Matthew compares the coming to Noah's days."
+        },
+        {
+          "id": "inferred",
+          "type": "invalid_conclusion",
+          "text": "Jesus predicts a modern population explosion."
+        }
+      ],
+      "edges": [
+        {
+          "from": "gen",
+          "to": "inferred",
+          "type": "invalid"
+        },
+        {
+          "from": "matt",
+          "to": "inferred",
+          "type": "invalid"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+---
+import ArgumentDiagram from './ArgumentDiagram.vue';
+import type {ArgumentFigure} from '../../types/visualization';
+const {figure}=Astro.props as {figure:ArgumentFigure};
+const node=(id:string)=>figure.nodes.find(n=>n.id===id);
+const nodeLabels={premise:'Premise',assumption:'Assumption',conclusion:'Conclusion',invalid_conclusion:'Invalid conclusion',alternative:'Alternative'};
+const edgeLabels={supports:'Supports',assumes:'Assumes',invalid:'Does not follow',circular:'Presupposes'};
+---
+<div class="argument-stack">
+  <ArgumentDiagram client:visible figure={figure}/>
+  <div class="argument-static">
+    <div class="argument-nodes">{figure.nodes.map(n=><div class="argument-node" data-kind={n.type}><span>{nodeLabels[n.type]}</span><p>{n.text}</p></div>)}</div>
+    <ul class="argument-edges">{figure.edges.map(e=><li><strong>{e.label??edgeLabels[e.type]}:</strong> {node(e.from)?.text} → {node(e.to)?.text}</li>)}</ul>
+  </div>
+</div>
+<details class="figure-data"><summary>Read the argument in text</summary><ol>{figure.nodes.map(n=><li><strong>{nodeLabels[n.type]}:</strong> {n.text}</li>)}</ol><ul>{figure.edges.map(e=><li>{node(e.from)?.text} → {node(e.to)?.text} ({e.label??edgeLabels[e.type]})</li>)}</ul></details>

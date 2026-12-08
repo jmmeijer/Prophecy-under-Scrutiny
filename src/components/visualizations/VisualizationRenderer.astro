@@ -1,0 +1,22 @@
+---
+import type {Figure,SourceRegistry} from '../../types/visualization';
+import ChartPanel from './ChartPanel.astro';
+import ArgumentPanel from './ArgumentPanel.astro';
+import HistoricalTimeline from './HistoricalTimeline.astro';
+import TextComparison from './TextComparison.astro';
+import ConceptualDiagram from './ConceptualDiagram.astro';
+import EvidenceSummary from './EvidenceSummary.astro';
+import '../../styles/visualizations.css';
+const {figure,sources}=Astro.props as {figure:Figure;sources:SourceRegistry};
+---
+<figure class="research-figure" id={figure.id} aria-labelledby={figure.id+'-title'} aria-describedby={figure.id+'-description'} data-figure-type={figure.type}>
+  <h4 class="figure-title" id={figure.id+'-title'}>{figure.title}</h4>
+  <p class="sr-only" id={figure.id+'-description'}>{figure.description}</p>
+  {figure.type==='chart'&&<ChartPanel figure={figure}/>}
+  {figure.type==='argument'&&<ArgumentPanel figure={figure}/>}
+  {figure.type==='timeline'&&<HistoricalTimeline figure={figure}/>}
+  {figure.type==='comparison'&&<TextComparison figure={figure}/>}
+  {figure.type==='concept'&&<ConceptualDiagram figure={figure}/>}
+  {figure.type==='summary'&&<EvidenceSummary figure={figure}/>}
+  <figcaption>{figure.caption}<span class="figure-sources">Sources: {figure.source_ids.map((id,i)=><>{i>0&&'; '}<a href={sources[id].url}>{sources[id].title}</a></>)}</span></figcaption>
+</figure>

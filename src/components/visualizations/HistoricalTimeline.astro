@@ -1,0 +1,6 @@
+---
+import type {TimelineFigure} from '../../types/visualization';
+const {figure}=Astro.props as {figure:TimelineFigure};
+---
+<ol class="figure-timeline">{figure.events.map(e=><li><span class="timeline-date">{e.date}</span><p>{e.text}</p></li>)}</ol>
+<p class="figure-scale-note">Chronological sequence · spacing is not proportional to elapsed time.</p>

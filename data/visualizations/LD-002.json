@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-002",
+  "figures": [
+    {
+      "id": "ld002-ancient-reception",
+      "type": "timeline",
+      "section": "literary_historical_context",
+      "title": "Daniel's ancient circulation and reception",
+      "caption": "Ancient access to Daniel does not itself settle whether sealing means concealment, preservation or delayed understanding.",
+      "description": "A chronological sequence from the historical-critical dating of the final vision to ancient Jewish and Christian interpretations.",
+      "source_ids": [
+        "daniel_yale",
+        "daniel_qumran_manuscripts",
+        "daniel_qumran_florilegium",
+        "daniel_matthew",
+        "daniel_sealing"
+      ],
+      "events": [
+        {
+          "date": "167–164 BCE",
+          "text": "Maccabean crisis: historical-critical setting for Daniel 11–12."
+        },
+        {
+          "date": "Second–first century BCE",
+          "text": "Copies of Daniel circulate; Qumran preserves portions of the final vision."
+        },
+        {
+          "date": "Second Temple period",
+          "text": "4Q174 (Florilegium) draws on Daniel 12:10."
+        },
+        {
+          "date": "First century CE",
+          "text": "Matthew 24:15 calls on readers to understand Daniel; Revelation 22:10 connects not sealing with the nearness of the time."
+        }
+      ]
+    },
+    {
+      "id": "ld002-travel",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Movement is not a transport forecast",
+      "caption": "The movement verb can describe a search; no speed, means or distance is specified in Daniel.",
+      "description": "The biblical contexts of related movement language, contrasted with a modern transport interpretation.",
+      "source_ids": [
+        "daniel_hebrew",
+        "daniel_net",
+        "daniel_walvoord"
+      ],
+      "columns": [
+        "Passage",
+        "Context"
+      ],
+      "rows": [
+        [
+          "Daniel 12:4",
+          "Many go to and fro; the revelation is sealed"
+        ],
+        [
+          "Amos 8:12",
+          "Searching for God's word"
+        ],
+        [
+          "Jeremiah 5:1",
+          "Searching Jerusalem"
+        ],
+        [
+          "Zechariah 4:10",
+          "The Lord's eyes range across the earth"
+        ],
+        [
+          "Modern reading",
+          "Adds faster or more advanced transportation"
+        ]
+      ]
+    },
+    {
+      "id": "ld002-timing-circle",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "Circular timing argument",
+      "caption": "A proposed circular argument, not an assertion that every futurist uses it. Independent criteria for timing and understanding are needed.",
+      "description": "Two mutually dependent assertions about the end times and correct understanding of Daniel.",
+      "source_ids": [
+        "daniel_bg",
+        "daniel_sealing",
+        "daniel_preservation"
+      ],
+      "nodes": [
+        {
+          "id": "end",
+          "type": "assumption",
+          "text": "We are in the end times because Daniel is now understood."
+        },
+        {
+          "id": "understood",
+          "type": "assumption",
+          "text": "Daniel is now correctly understood because we are in the end times."
+        }
+      ],
+      "edges": [
+        {
+          "from": "end",
+          "to": "understood",
+          "type": "circular",
+          "label": "Presupposes"
+        },
+        {
+          "from": "understood",
+          "to": "end",
+          "type": "circular",
+          "label": "Presupposes"
+        }
+      ]
+    }
+  ]
+}

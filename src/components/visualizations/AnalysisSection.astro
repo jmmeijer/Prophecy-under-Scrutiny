@@ -1,0 +1,15 @@
+---
+import {splitParagraphs,sectionBlocks} from '../../lib/visualizations';
+import type {FigureFile,SectionKey,SourceRegistry} from '../../types/visualization';
+import VisualizationRenderer from './VisualizationRenderer.astro';
+const {section,value,record,sources}=Astro.props as {section:SectionKey;value:string;record?:FigureFile;sources:SourceRegistry};
+const paragraphs=splitParagraphs(value);
+const blocks=sectionBlocks(record,section,value);
+---
+{blocks.map(block=>{
+  if(block.type==='analysis_paragraph')return <p>{paragraphs[block.index]}</p>;
+  if(block.type==='paragraph')return <p>{block.text}</p>;
+  if(block.type==='heading')return <h4 class="analysis-subheading">{block.text}</h4>;
+  if(block.type==='quote')return <blockquote class="analysis-quote"><p>{block.text}</p><cite><a href={sources[block.source_id].url}>{sources[block.source_id].title}</a></cite></blockquote>;
+  if(block.type==='visualization'){const figure=record?.figures.find(f=>f.id===block.ref);return figure&&<VisualizationRenderer figure={figure} sources={sources}/>;}
+})}

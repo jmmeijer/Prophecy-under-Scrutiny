@@ -1,0 +1,5 @@
+---
+import type {SummaryFigure} from '../../types/visualization';
+const {figure}=Astro.props as {figure:SummaryFigure};
+---
+<dl class="figure-summary">{figure.items.map(item=><div data-status={item.status??'neutral'}><dt>{item.label}</dt><dd>{item.text}</dd></div>)}</dl>

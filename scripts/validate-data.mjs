@@ -31,3 +31,6 @@ for(const c of data.claims){
 }
 for(const c of data.claims) for(const id of c.related_claims??[]) assert.ok(ids.has(id),'Unknown related claim: '+id);
 console.log('Validated '+ids.size+' claim records.');
+
+const {validateFigures}=await import('./validate-visualizations.mjs');
+await validateFigures(data);

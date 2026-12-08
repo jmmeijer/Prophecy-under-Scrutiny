@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-003",
+  "figures": [
+    {
+      "id": "ld003-observers",
+      "type": "concept",
+      "section": "logical_analysis",
+      "title": "Nationality does not establish location",
+      "caption": "Both scenarios are compatible with multinational observers; the second does not logically follow from the text.",
+      "description": "A schematic comparison of people from different nations gathered at one event and people watching that event remotely.",
+      "source_ids": [
+        "broadcast_rev11",
+        "broadcast_greek",
+        "broadcast_acts",
+        "broadcast_jfb"
+      ],
+      "concept": "observer_distribution",
+      "panels": [
+        {
+          "title": "Multinational local audience",
+          "text": "People from different countries are physically present at the same event."
+        },
+        {
+          "title": "Geographically dispersed audience",
+          "text": "People in different countries watch remotely. This requires an additional premise."
+        }
+      ]
+    },
+    {
+      "id": "ld003-possibility",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "Possibility does not entail actuality",
+      "caption": "Even if broadcasting were necessary, the availability of the technology would not establish the occurrence of the events.",
+      "description": "Two premises are shown with invalid inference arrows to a conclusion of fulfilled prophecy.",
+      "source_ids": [
+        "broadcast_original",
+        "broadcast_rev11",
+        "broadcast_rev18"
+      ],
+      "nodes": [
+        {
+          "id": "p1",
+          "type": "premise",
+          "text": "People from different nations will witness the event."
+        },
+        {
+          "id": "p2",
+          "type": "premise",
+          "text": "Worldwide broadcasting is technically possible."
+        },
+        {
+          "id": "c",
+          "type": "invalid_conclusion",
+          "text": "The prophecy has been fulfilled."
+        }
+      ],
+      "edges": [
+        {
+          "from": "p1",
+          "to": "c",
+          "type": "invalid"
+        },
+        {
+          "from": "p2",
+          "to": "c",
+          "type": "invalid"
+        }
+      ]
+    },
+    {
+      "id": "ld003-tyre-parallels",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "Ancient literary parallels",
+      "caption": "Revelation 18 reuses the language and structure of Ezekiel's lament over Tyre, not a description of broadcast technology.",
+      "description": "Five parallels between Ezekiel 26–27 and Revelation 18.",
+      "source_ids": [
+        "broadcast_ezekiel",
+        "broadcast_yale",
+        "broadcast_ivp",
+        "broadcast_rev18"
+      ],
+      "columns": [
+        "Ezekiel 26–27",
+        "Revelation 18"
+      ],
+      "rows": [
+        [
+          "26:16 — rulers mourn",
+          "18:9–10 — kings mourn"
+        ],
+        [
+          "27:12–25 — trade inventory",
+          "18:12–13 — trade inventory"
+        ],
+        [
+          "27:29 — sailors stand on land",
+          "18:17 — sailors stand at a distance"
+        ],
+        [
+          "27:30 — dust on heads",
+          "18:19 — dust on heads"
+        ],
+        [
+          "27:32 — lament over Tyre",
+          "18:18 — lament over Babylon"
+        ]
+      ]
+    },
+    {
+      "id": "ld003-connectivity",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Global internet access, 2026",
+      "caption": "Approximate share of humanity using the internet. This describes connectivity, not a fulfilled prophecy or access to all television services.",
+      "description": "ITU estimates approximately 76 percent of people use the internet; the remaining approximately 24 percent do not.",
+      "source_ids": [
+        "broadcast_itu"
+      ],
+      "chart_type": "bar",
+      "unit": "percent",
+      "points": [
+        {
+          "label": "Internet users",
+          "value": 76,
+          "note": "Approximately 6.3 billion people."
+        },
+        {
+          "label": "Not using internet",
+          "value": 24,
+          "note": "Complement of rounded 76% estimate; approximately two billion."
+        }
+      ]
+    },
+    {
+      "id": "ld003-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "Capability, correspondence and fulfilment",
+      "caption": "A possible enabling condition is not evidence that the specified event occurred.",
+      "description": "Separate assessments of the technology, the textual connection and occurrence.",
+      "source_ids": [
+        "broadcast_original",
+        "broadcast_rev11",
+        "broadcast_rev18",
+        "broadcast_itu"
+      ],
+      "items": [
+        {
+          "label": "Technological capability",
+          "text": "Worldwide visual communication exists.",
+          "status": "observed"
+        },
+        {
+          "label": "Predictive correspondence",
+          "text": "The text does not specify or require a broadcast.",
+          "status": "uncertain"
+        },
+        {
+          "label": "Actual fulfilment",
+          "text": "The narrated events have not been independently demonstrated.",
+          "status": "not_demonstrated"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "logical_analysis": [
+      {
+        "type": "analysis_paragraph",
+        "index": 0
+      },
+      {
+        "type": "heading",
+        "text": "Multinational does not mean worldwide remote viewing"
+      },
+      {
+        "type": "analysis_paragraph",
+        "index": 1
+      },
+      {
+        "type": "visualization",
+        "ref": "ld003-observers"
+      },
+      {
+        "type": "heading",
+        "text": "Technical possibility is not fulfilment"
+      },
+      {
+        "type": "analysis_paragraph",
+        "index": 2
+      },
+      {
+        "type": "visualization",
+        "ref": "ld003-possibility"
+      }
+    ]
+  }
+}

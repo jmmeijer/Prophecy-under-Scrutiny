@@ -1,0 +1,25 @@
+---
+import StatisticalChart from './StatisticalChart.vue';
+import {init,chartOptions,chartHeight} from '../../lib/chart-options';
+import type {ChartFigure} from '../../types/visualization';
+const {figure}=Astro.props as {figure:ChartFigure};
+function render(dark:boolean){
+  const chart=init(null,undefined,{renderer:'svg',ssr:true,width:640,height:chartHeight(figure)});
+  try{chart.setOption(chartOptions(figure,dark,false));return chart.renderToSVGString();}
+  finally{chart.dispose();}
+}
+const light=render(false),dark=render(true);
+---
+<div class="chart-stack">
+  <div class="chart-static" role="img" aria-label={figure.description}>
+    <div class="chart-light" set:html={light}></div>
+    <div class="chart-dark" set:html={dark}></div>
+  </div>
+  <StatisticalChart client:visible figure={figure}/>
+</div>
+<details class="figure-data"><summary>View underlying data ({figure.unit})</summary>
+  <div class="figure-table-wrap" tabindex="0" role="region" aria-label={figure.title+' data'}>
+    <table><thead><tr><th scope="col">Observation</th><th scope="col">{figure.unit}</th><th scope="col">Notes</th></tr></thead>
+      <tbody>{figure.points.map(p=><tr><th scope="row">{p.label}</th><td class="numeric">{p.value}</td><td>{p.note??'—'}</td></tr>)}</tbody></table>
+  </div>
+</details>
