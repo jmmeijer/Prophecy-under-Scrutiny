@@ -192,6 +192,72 @@
     "broadcast_timing": {
       "title": "BibleGateway — Revelation 1–22 (NRSVUE)",
       "url": "https://www.biblegateway.com/passage/?search=Revelation+1-22&version=NRSVUE"
+    },
+    "population_original": {
+      "title": "According to the Scriptures — Last Days Prophecies, entry 4 (Population Explosion)",
+      "url": "https://www.accordingtothescriptures.org/prophecy/lastdaysprophecies.html",
+      "role": "claimant",
+      "access_note": "Table entry and indexed explanatory-note excerpt retrieved 2026-12-08. Direct HTML access failed; complete note and precise hyperlink destinations remain unverified."
+    },
+    "population_matthew": {
+      "title": "According to the Scriptures — Matthew 24",
+      "url": "https://www.accordingtothescriptures.org/prophecy/matthew24.html",
+      "role": "supplementary_claimant",
+      "access_note": "Related same-site article independently located, not verified as the direct Note/Link destination of entry 4."
+    },
+    "population_apostasy": {
+      "title": "According to the Scriptures — Why Apostasy?",
+      "url": "https://www.accordingtothescriptures.org/prophecy/whyapostasy.html",
+      "role": "supplementary_claimant",
+      "access_note": "Related same-site article independently located. Indexed text explicitly applies Matthew 24:38–39 to ignorance of God's word, rather than demography."
+    },
+    "population_genesis": {
+      "title": "BibleGateway — Genesis 6–9 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Genesis+6-9&version=NRSVUE"
+    },
+    "population_matthew_text": {
+      "title": "BibleGateway — Matthew 24:36–44 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Matthew+24%3A36-44&version=NRSVUE"
+    },
+    "population_luke": {
+      "title": "BibleGateway — Luke 17:26–37 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Luke+17%3A26-37&version=NRSVUE"
+    },
+    "population_hebrew": {
+      "title": "Knowing Jesus — Genesis 6:1 Hebrew interlinear",
+      "url": "https://www.knowing-jesus.com/interlinear/genesis/6/1"
+    },
+    "population_greek": {
+      "title": "Bible Hub — Matthew 24:37 Greek text analysis",
+      "url": "https://biblehub.com/text/matthew/24-37.htm"
+    },
+    "population_nabre": {
+      "title": "New American Bible Revised Edition — Matthew 24:37–44, explanatory note",
+      "url": "https://www.biblegateway.com/passage/?search=Matthew+24%3A37-44&version=NABRE"
+    },
+    "population_luther": {
+      "title": "Working Preacher (Luther Seminary) — Commentary on Matthew 24:36–44",
+      "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/first-sunday-of-advent/commentary-on-matthew-2436-44"
+    },
+    "population_un8": {
+      "title": "United Nations DESA — A World of 8 Billion (2022)",
+      "url": "https://desapublications.un.org/policy-briefs/un-desa-policy-brief-no-140-world-8-billion"
+    },
+    "population_un2024": {
+      "title": "United Nations — World Population Prospects 2024 release",
+      "url": "https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/"
+    },
+    "population_census": {
+      "title": "US Census Bureau — Global Population Estimates Vary but Trends Are Clear: Population Growth Is Slowing (2023)",
+      "url": "https://www.census.gov/library/stories/2023/11/world-population-estimated-eight-billion.html"
+    },
+    "population_owid": {
+      "title": "Our World in Data — How has world population growth changed over time?",
+      "url": "https://ourworldindata.org/population-growth-over-time"
+    },
+    "population_un_health": {
+      "title": "United Nations — As the world's population hits 8 billion people (2022)",
+      "url": "https://www.un.org/en/desa/world-population-hits-8-billion-people"
     }
   },
   "claims": [
@@ -535,7 +601,7 @@
       "source_group": "last_days",
       "source_number": 4,
       "title": "Population growth",
-      "source_claim_summary": null,
+      "source_claim_summary": "The original table labels the claim Population Explosion and links Matthew 24:37 with Genesis 6:1. The retrieved explanatory-note excerpt asserts that global population was doubling every twelve years, despite abortion, euthanasia and government population-control measures. The poster cites the modern population of eight billion. The exact publication or revision date of the original statistical claim and full note remain unverified.",
       "poster_claim_summary": "Cites a world population of eight billion.",
       "scripture_as_cited": [
         {
@@ -547,19 +613,92 @@
           "url": "https://www.biblegateway.com/passage/?search=Genesis+6%3A1&version=NRSVUE"
         }
       ],
-      "research_status": "not_reviewed",
+      "research_status": "draft",
       "assessment": {
-        "textual_support": "not_assessed",
-        "fulfilment": "not_assessed",
-        "evidential_value": "not_assessed",
-        "issues": []
+        "textual_support": "interpretive_extension",
+        "fulfilment": "not_demonstrated",
+        "evidential_value": "not_established",
+        "issues": [
+          "contextual_misinterpretation",
+          "selective_correspondence",
+          "non_distinctive_prediction",
+          "undefined_measurement",
+          "retrospective_interpretation",
+          "empirically_contradicted_subclaim",
+          "population_size_growth_rate_conflation",
+          "unwarranted_analogy_extension",
+          "unestablished_eschatological_timing",
+          "overlapping_claims"
+        ]
       },
-      "analysis": null,
+      "analysis": {
+        "biblical_context": [
+          {
+            "reference": "Genesis 1:26-28",
+            "url": "https://www.biblegateway.com/passage/?search=Genesis%201%3A26-28&version=NRSVUE"
+          },
+          {
+            "reference": "Genesis 5",
+            "url": "https://www.biblegateway.com/passage/?search=Genesis%205&version=NRSVUE"
+          },
+          {
+            "reference": "Genesis 6:1-13",
+            "url": "https://www.biblegateway.com/passage/?search=Genesis%206%3A1-13&version=NRSVUE"
+          },
+          {
+            "reference": "Genesis 9:1-7",
+            "url": "https://www.biblegateway.com/passage/?search=Genesis%209%3A1-7&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 24:1-44",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2024%3A1-44&version=NRSVUE"
+          },
+          {
+            "reference": "Luke 17:26-37",
+            "url": "https://www.biblegateway.com/passage/?search=Luke%2017%3A26-37&version=NRSVUE"
+          },
+          {
+            "reference": "Exodus 1:7-12",
+            "url": "https://www.biblegateway.com/passage/?search=Exodus%201%3A7-12&version=NRSVUE"
+          }
+        ],
+        "text_summary": "Genesis 6:1 describes humanity beginning to multiply and daughters being born; it supplies no population total, growth rate, or demographic acceleration. Matthew 24:37 compares the coming of the Son of Man to Noah's days. Verses 38–39 specify ordinary activities and the unexpected flood; verses 36, 42–44 stress the unknown timing and readiness. Neither cited passage explicitly predicts a modern population explosion or identifies eight billion as a threshold.",
+        "literary_historical_context": "Genesis 6:1 introduces the account of the sons of God and daughters of humans, followed by divine judgment on wickedness. The human multiplication motif also occurs as divine blessing and instruction in Genesis 1:28 and 9:1, 7, and as a historical development in Exodus 1:7–12. Within the flood narrative, Genesis 6:5, 11–13 identifies wickedness and violence as the reason for judgment, not numerical population size. Matthew 24 is the Olivet discourse, introduced by questions about the temple's destruction and the coming of the Son of Man. Matthew 24:36–44 moves from unknown timing to the Noah analogy and the unexpected arrival of a thief. Luke 17:26–30 supplies a parallel and additionally compares the days of Lot, when people bought, sold, planted and built before sudden destruction. The shared point is unexpected judgment amid ordinary activities, rather than demographics. The NABRE explanatory note and Luther Seminary commentary likewise emphasize unexpectedness and watchfulness. Matthew 24:34 also raises a disputed generational timeframe; futurist, preterist and mixed readings require separate evaluation. The analysis does not depend on resolving the historicity of Noah's flood or the date of Matthew.",
+        "original_language": "Genesis 6:1 uses הֵחֵל ... לָרֹב (heḥel ... larov), began to multiply or become numerous. The expression does not inherently designate an accelerated growth rate, exponential growth or an unusually large population. Matthew 24:37 uses ὥσπερ ... οὕτως (hōsper ... houtōs), just as ... so, introducing an analogy rather than asserting identity in every respect. The explanatory γάρ (gar, for) in verse 38 introduces the relevant circumstances; verse 39 completes the comparison. The grammar supplies no demographic variable. The Living Bible paraphrase of Genesis 6:1–2 uses 'population explosion'; that stronger English wording should not be mistaken for a measurable claim in the Hebrew.",
+        "interpretation": "The claimant selects a background feature from Genesis 6 and transfers it into Matthew's comparison, while Matthew itself explains the point of comparison differently. An analogy does not license importing every characteristic of its source narrative into its target. If it did, other distinctive narrative details, such as the sons of God taking human wives, the Nephilim or the stated 120 years in Genesis 6:2–4, would require a principled explanation for inclusion or exclusion; the argument does not automatically predict their recurrence either. Luke's parallel with Lot reinforces the narrower reading. The same apologetic website's independently located Why Apostasy? article itself uses Matthew 24:38–39 to emphasize unawareness and sudden destruction. That does not logically exclude additional themes, but demonstrates that the population reading requires separate textual justification. The broader Matthew 24 article is registered as supplementary; its exact relationship to the table link is not verified.",
+        "empirical_verification": "The United Nations estimates the global population reached eight billion on 15 November 2022 and 8.2 billion in 2024; the poster's broad factual claim is supported. Long-run growth is substantial, but population size, absolute annual additions and percentage growth are distinct quantities. Our World in Data (using UN WPP 2024) places the annual growth-rate peak at roughly 2.3% in 1963, below 1% by 2020. A constant twelve-year doubling interval would require approximately 5.95% annual compound growth (2^(1/12)-1), far above the measured modern global peak. The population grew from four billion around 1974 to eight billion in 2022, about 48 years rather than twelve; adding one billion is not doubling. The US Census Bureau independently confirms long-term slowing, notwithstanding differences in estimates. The UN 2024 medium projection peaks around 10.3 billion in the mid-2080s, not sixteen billion in 2034. This projection is conditional, not a future observation. The source's twelve-year doubling statement is contradicted by observed global growth rates, even though its exact publication date is unknown. Improved survival and the demographic transition provide ordinary explanations for growth and subsequent slowing. No independently verified population or growth rate for the narrative days of Noah is provided for comparison.",
+        "logical_analysis": "The central argument has two separate non sequiturs. First, Genesis describes population growth in the narrative, and Jesus compares his coming to Noah's days; it does not follow that he predicts every feature of that narrative, especially one omitted from his explicit explanation. This is an unwarranted extension of an analogy, not a deduction. Second, even if modern population growth were an additional feature intended by Matthew, the fact that population grows does not establish that the specified coming or judgment has occurred, or that it is imminent. A background condition is not sufficient evidence for the predicted event. The text provides no number, baseline, rate, deadline or independent criterion distinguishing the modern era from earlier periods of population expansion. A rising absolute population is not evidence that the relative growth rate is rising. The twelve-year doubling statement is independently testable and fails, but that is a failure of the apologetic empirical claim, not a refutation of an unstated biblical demographic number. Treating a generic increase as an end-time sign while defining the end times by the increase risks circular reasoning. LD-004, LD-005 and LD-006 reuse the same analogy; counting them as independent predictions would overstate evidential strength.",
+        "counterargument": "A defender may argue that the Noah comparison includes wider social conditions alongside unexpected judgment, and that unprecedented modern population totals make the comparison striking. An allusion can indeed carry associations beyond the explicitly stated point; Matthew's wording does not prohibit broader thematic readings. Nevertheless, the particular demographic feature and its proposed magnitude must be justified independently, especially since Genesis supplies no comparative growth rate and Matthew names no threshold. If the claim is merely that population increases before the end, it is compatible with many historical eras and does little to identify the present. If the claim is specifically rapid acceleration, observed rates have declined for decades. If the claim is an enabling condition or a sign rather than completed fulfilment, its connection to the timing of the coming remains to be demonstrated. Granting traditional authorship, a literal flood or a future return does not resolve these logical problems.",
+        "conclusion": "The modern population milestone is real, but the original source's twelve-year global doubling assertion is empirically contradicted. Genesis describes multiplication without specifying a population explosion, and Matthew explicitly compares the suddenness of the coming with the unexpected flood. Transferring an incidental demographic feature into that comparison and treating it as evidence of modern prophetic fulfilment is unjustified. The claimed sign is neither established as a specific prediction nor independently demonstrated as fulfilment.",
+        "source_ids": [
+          "population_original",
+          "population_matthew",
+          "population_apostasy",
+          "population_genesis",
+          "population_matthew_text",
+          "population_luke",
+          "population_hebrew",
+          "population_greek",
+          "population_nabre",
+          "population_luther",
+          "population_un8",
+          "population_un2024",
+          "population_census",
+          "population_owid",
+          "population_un_health"
+        ],
+        "open_questions": [
+          "Retrieve the original page directly or from a dated archive and verify the complete entry 4 note, publication date, original doubling-rate source and exact Note/Link destinations; only indexed excerpts were accessible.",
+          "Trace any proposed quantitative demographic interpretation that predates modern population growth and identify its original criteria.",
+          "Assess the disputed Matthew 24 generational timeframe in a separate shared analysis when reviewing the other Olivet discourse claims.",
+          "Evaluate LD-005 and LD-006 independently while preserving the shared Noah analogy and avoiding double counting."
+        ]
+      },
       "related_claims": [
         "LD-005",
         "LD-006"
       ],
-      "reviewed_on": null
+      "reviewed_on": "2026-12-08"
     },
     {
       "id": "LD-005",
