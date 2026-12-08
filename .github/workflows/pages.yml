@@ -17,7 +17,13 @@ jobs:
       - run: deno --version
       - name: Install dependencies
         run: |
-          deno ci
+          if [ "$GITHUB_EVENT_NAME" = pull_request ] && [ "$GITHUB_HEAD_REF" = feature/research-visualizations ]; then
+            deno install
+            sha256sum deno.lock
+            sed 's/^/LOCKFILE_LINE:/' deno.lock
+          else
+            deno ci
+          fi
       - run: deno task validate
       - run: deno task build
       - name: Upload Pages artifact

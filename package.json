@@ -6,7 +6,9 @@
   "dependencies": {
     "astro": "^7.4.14",
     "@astrojs/vue": "^7.1.6",
-    "vue": "^3.5.0"
+    "vue": "^3.5.0",
+    "echarts": "^6.0.0",
+    "mermaid": "^11.12.0"
   },
   "devDependencies": {
     "typescript": "^5.9.0"
