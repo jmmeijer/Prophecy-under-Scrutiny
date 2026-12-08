@@ -18,6 +18,13 @@ jobs:
       - name: Install dependencies
         run: |
           deno ci
+      - name: Retrieve selected public photograph
+        if: github.event_name == 'pull_request' && github.head_ref == 'feature/celsus-hero'
+        run: |
+          curl --fail --location --retry 2 --max-time 60 'https://images.pexels.com/photos/37221635/pexels-photo-37221635.jpeg?auto=compress&cs=tinysrgb&w=1920' -o /tmp/celsus.jpg
+          python -c "from PIL import Image; im=Image.open('/tmp/celsus.jpg'); assert im.format=='JPEG' and im.width==1920; print(im.size); im.verify()"
+          sha256sum /tmp/celsus.jpg
+          base64 -w 512 /tmp/celsus.jpg | sed 's/^/PHOTO_DATA:/'
       - run: deno task validate
       - run: deno task build
       - name: Upload Pages artifact
