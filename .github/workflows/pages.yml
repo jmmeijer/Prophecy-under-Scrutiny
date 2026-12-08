@@ -26,6 +26,7 @@ jobs:
           fi
       - run: deno task validate
       - run: deno task build
+      - run: deno task validate:build
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3

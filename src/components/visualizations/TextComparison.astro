@@ -1,0 +1,7 @@
+---
+import type {ComparisonFigure} from '../../types/visualization';
+const {figure}=Astro.props as {figure:ComparisonFigure};
+---
+<div class="figure-table-wrap" tabindex="0" role="region" aria-label={figure.title}>
+  <table><thead><tr>{figure.columns.map(c=><th scope="col">{c}</th>)}</tr></thead><tbody>{figure.rows.map(row=><tr>{row.map((cell,i)=>i===0?<th scope="row">{cell}</th>:<td>{cell}</td>)}</tr>)}</tbody></table>
+</div>

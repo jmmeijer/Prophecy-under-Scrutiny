@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-001",
+  "figures": [
+    {
+      "id": "ld001-translation",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "An ancient textual variation",
+      "caption": "The Hebrew knowledge reading must still be interpreted in context; neither reading specifies modern technology.",
+      "description": "Comparison of the Masoretic knowledge reading and NRSVUE's evil reading.",
+      "source_ids": [
+        "daniel_hebrew",
+        "daniel_bg",
+        "daniel_net"
+      ],
+      "columns": [
+        "Textual tradition / translation",
+        "What increases"
+      ],
+      "rows": [
+        [
+          "Masoretic Hebrew / NET",
+          "Knowledge"
+        ],
+        [
+          "NRSVUE, following the alternative Greek reading",
+          "Evil"
+        ],
+        [
+          "Modern technological interpretation",
+          "Adds scientific or technical growth; neither reading names it"
+        ]
+      ]
+    },
+    {
+      "id": "ld001-ancient-reception",
+      "type": "timeline",
+      "section": "literary_historical_context",
+      "title": "Daniel's ancient circulation and reception",
+      "caption": "Ancient access to Daniel does not itself settle whether sealing means concealment, preservation or delayed understanding.",
+      "description": "A chronological sequence from the historical-critical dating of the final vision to ancient Jewish and Christian interpretations.",
+      "source_ids": [
+        "daniel_yale",
+        "daniel_qumran_manuscripts",
+        "daniel_qumran_florilegium",
+        "daniel_matthew",
+        "daniel_sealing"
+      ],
+      "events": [
+        {
+          "date": "167–164 BCE",
+          "text": "Maccabean crisis: historical-critical setting for Daniel 11–12."
+        },
+        {
+          "date": "Second–first century BCE",
+          "text": "Copies of Daniel circulate; Qumran preserves portions of the final vision."
+        },
+        {
+          "date": "Second Temple period",
+          "text": "4Q174 (Florilegium) draws on Daniel 12:10."
+        },
+        {
+          "date": "First century CE",
+          "text": "Matthew 24:15 calls on readers to understand Daniel; Revelation 22:10 connects not sealing with the nearness of the time."
+        }
+      ]
+    },
+    {
+      "id": "ld001-doubling",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "What is actually being measured?",
+      "caption": "Publication doubling times are not equivalent to the undefined claim about all knowledge.",
+      "description": "The claimant's annual doubling assertion is compared with two differently defined publication measures.",
+      "source_ids": [
+        "daniel_original_notes",
+        "science_oecd",
+        "science_growth"
+      ],
+      "columns": [
+        "Claim or estimate",
+        "Doubling period",
+        "Measure"
+      ],
+      "rows": [
+        [
+          "Original apologetic claim",
+          "1 year",
+          "Undefined total knowledge"
+        ],
+        [
+          "OECD-cited estimates",
+          "9–15 years",
+          "Published papers"
+        ],
+        [
+          "Bornmann et al. (2021)",
+          "17.3 years",
+          "Long-run publication model"
+        ]
+      ]
+    },
+    {
+      "id": "ld001-timing-circle",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "Circular timing argument",
+      "caption": "A proposed circular argument, not an assertion that every futurist uses it. Independent criteria for timing and understanding are needed.",
+      "description": "Two mutually dependent assertions about the end times and correct understanding of Daniel.",
+      "source_ids": [
+        "daniel_bg",
+        "daniel_sealing",
+        "daniel_preservation"
+      ],
+      "nodes": [
+        {
+          "id": "end",
+          "type": "assumption",
+          "text": "We are in the end times because Daniel is now understood."
+        },
+        {
+          "id": "understood",
+          "type": "assumption",
+          "text": "Daniel is now correctly understood because we are in the end times."
+        }
+      ],
+      "edges": [
+        {
+          "from": "end",
+          "to": "understood",
+          "type": "circular",
+          "label": "Presupposes"
+        },
+        {
+          "from": "understood",
+          "to": "end",
+          "type": "circular",
+          "label": "Presupposes"
+        }
+      ]
+    }
+  ]
+}

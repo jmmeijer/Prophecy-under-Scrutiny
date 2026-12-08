@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "FT-037",
+  "figures": [
+    {
+      "id": "ft037-trumpets",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Two separate trumpet judgments",
+      "caption": "Revelation distinguishes the second trumpet from the third. The modern Apophis association is not a name or date supplied by either passage.",
+      "description": "Comparison of the burning mountain-like object and the star Wormwood.",
+      "source_ids": [
+        "bible",
+        "future",
+        "nasa_apophis"
+      ],
+      "columns": [
+        "Second trumpet — Revelation 8:8–9",
+        "Third trumpet — Revelation 8:10–11"
+      ],
+      "rows": [
+        [
+          "Mountain-like burning object",
+          "Star named Wormwood"
+        ],
+        [
+          "Thrown into the sea",
+          "Falls on rivers and springs"
+        ],
+        [
+          "Sea becomes blood; marine life and ships affected",
+          "Freshwater becomes bitter; people die"
+        ],
+        [
+          "No specified asteroid or date",
+          "No specified asteroid or date"
+        ]
+      ]
+    },
+    {
+      "id": "ft037-fulfilment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "Apophis and the evidence",
+      "caption": "An astronomical flyby is not the event described in Revelation. The association and the overall fulfilment claim are separate.",
+      "description": "The passage describes severe effects; NASA expects a safe Apophis flyby; no independent occurrence is demonstrated.",
+      "source_ids": [
+        "bible",
+        "future",
+        "nasa_apophis"
+      ],
+      "items": [
+        {
+          "label": "Textual identification",
+          "text": "Meteorite is a possible interpretation, not an explicit name.",
+          "status": "uncertain"
+        },
+        {
+          "label": "Apophis in 2029",
+          "text": "NASA expects a safe flyby, not an impact.",
+          "status": "observed"
+        },
+        {
+          "label": "Prophetic fulfilment",
+          "text": "No independently verified event meeting the conditions is supplied.",
+          "status": "not_demonstrated"
+        }
+      ]
+    }
+  ]
+}

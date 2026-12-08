@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import AnalysisSection from '../../components/visualizations/AnalysisSection.astro';
+import { figuresFor } from '../../lib/visualizations';
 import data from '../../../data/claims.json';
 import { bibleGateway, sitePath } from '../../lib/paths';
 import { label, groupLabel } from '../../lib/presentation';
@@ -9,6 +11,7 @@ export function getStaticPaths() {
 const {claim} = Astro.props;
 const source = data.sources[claim.source_group as 'last_days' | 'future'];
 const analysis = claim.analysis;
+const figureRecord=figuresFor(claim.id);
 const registry = data.sources as Record<string, {title:string;url:string}>;
 const contextSections = [
   ['Text summary','text_summary'],['Literary and historical context','literary_historical_context'],['Original language','original_language'],
@@ -35,13 +38,13 @@ const dimensions = [
       {analysis && <div class="scripture-panel context-panel"><p class="eyebrow">Read in wider context</p><ul>{analysis.biblical_context.map(s=><li><a href={bibleGateway(s.reference)}>{s.reference} <span aria-hidden="true">↗</span></a></li>)}</ul><p class="fineprint">Context references are distinct from the claimant’s citations.</p></div>}</section>
       {analysis && <>
         <section id="analysis"><h2>{claim.research_status==='draft'?'Draft research analysis':'Research analysis'}</h2><p class="research-note">{claim.research_status==='draft'?'Preliminary analysis; further research and review are pending.':'See the cited sources and limitations below.'}</p>
-        {contextSections.map(([name,key])=>analysis[key]&&<><h3>{name}</h3><p>{analysis[key]}</p></>)}</section>
-        <section id="counterarguments"><h2>Counterarguments</h2><p>{analysis.counterargument}</p></section>
+        {contextSections.map(([name,key])=>analysis[key]&&<><h3>{name}</h3><AnalysisSection section={key} value={analysis[key]} record={figureRecord} sources={registry}/></>)}</section>
+        <section id="counterarguments"><h2>Counterarguments</h2><AnalysisSection section="counterargument" value={analysis.counterargument} record={figureRecord} sources={registry}/></section>
       </>}
       <section id="assessment"><h2>Evidence assessment</h2>
         <dl class="assessment-list">{dimensions.map(([name,value])=><div><dt>{name}</dt><dd>{label(value)}</dd></div>)}</dl>
         {claim.assessment.issues.length>0 && <><h3>Identified issues</h3><ul class="issue-list">{claim.assessment.issues.map(issue=><li>{label(issue)}</li>)}</ul></>}
-        {analysis?.conclusion && <div class="conclusion"><h3>Conclusion</h3><p>{analysis.conclusion}</p></div>}
+        {analysis?.conclusion && <div class="conclusion"><h3>Conclusion</h3><AnalysisSection section="conclusion" value={analysis.conclusion} record={figureRecord} sources={registry}/></div>}
         {claim.research_status==='not_reviewed'&&<p class="research-note">Research is pending. No conclusion is implied by inclusion in the inventory.</p>}
       </section>
       {analysis && <>
