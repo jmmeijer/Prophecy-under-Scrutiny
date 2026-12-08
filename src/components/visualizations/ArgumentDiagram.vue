@@ -13,4 +13,4 @@ async function draw(){
 onMounted(()=>{media=matchMedia('(prefers-color-scheme: dark)');media.addEventListener('change',draw);observer=new MutationObserver(draw);observer.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});void draw();});
 onBeforeUnmount(()=>{revision++;observer?.disconnect();media?.removeEventListener('change',draw);});
 </script>
-<template><div v-if="ready" class="argument-live" data-ready="true" role="img" :aria-label="figure.description" v-html="svg"></div></template>
+<template><div class="argument-live" :data-ready="ready" :aria-hidden="!ready" role="img" :aria-label="figure.description" v-html="svg"></div></template>

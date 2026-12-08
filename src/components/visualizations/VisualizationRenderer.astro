@@ -9,8 +9,9 @@ import EvidenceSummary from './EvidenceSummary.astro';
 import '../../styles/visualizations.css';
 const {figure,sources}=Astro.props as {figure:Figure;sources:SourceRegistry};
 ---
-<figure class="research-figure" id={figure.id} aria-labelledby={figure.id+'-title'} data-figure-type={figure.type}>
+<figure class="research-figure" id={figure.id} aria-labelledby={figure.id+'-title'} aria-describedby={figure.id+'-description'} data-figure-type={figure.type}>
   <h4 class="figure-title" id={figure.id+'-title'}>{figure.title}</h4>
+  <p class="sr-only" id={figure.id+'-description'}>{figure.description}</p>
   {figure.type==='chart'&&<ChartPanel figure={figure}/>}
   {figure.type==='argument'&&<ArgumentPanel figure={figure}/>}
   {figure.type==='timeline'&&<HistoricalTimeline figure={figure}/>}

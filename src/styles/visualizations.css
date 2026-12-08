@@ -15,3 +15,6 @@
 .analysis-subheading{font:600 1.02rem/1.35 var(--sans);margin:1.2rem 0 .5rem}.analysis-quote{margin:1.1rem 0;padding:.6rem 1rem;border-left:3px solid var(--brass);background:var(--surface)}.analysis-quote cite{font-size:.8rem}
 @media(max-width:480px){.concept-panels{grid-template-columns:1fr}.research-figure th,.research-figure td{padding:.5rem .4rem}.research-figure table{font-size:.77rem}.chart-static svg{min-height:160px}.argument-live svg{min-width:240px}}
 @media print{.research-figure{break-inside:avoid;background:white;color:black}.chart-live,.argument-live{display:none!important}.chart-static,.argument-static,.chart-light{display:block!important}.chart-dark{display:none!important}}
+
+/* Always leave a visible island root for Astro's IntersectionObserver. */
+.argument-live[data-ready=false]{min-height:1px}
