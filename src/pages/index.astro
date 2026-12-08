@@ -6,6 +6,7 @@ import asset from '../../data/assets.json';
 import { sitePath } from '../lib/paths';
 import { label } from '../lib/presentation';
 import data from '../../data/claims.json';
+import standard from '../../data/evaluation-standard.json';
 const draftCount = data.claims.filter(c => c.research_status === 'draft').length;
 const unreviewedCount = data.claims.filter(c => c.research_status === 'not_reviewed').length;
 const reviewedCount = data.claims.filter(c => c.research_status === 'reviewed').length;
@@ -21,7 +22,7 @@ const groups=[{name:'Last-days claims',count:data.claims.filter(c=>c.source_grou
       <p class="eyebrow hero-kicker">An independent biblical prophecy evidence audit</p>
       <div class="hero-bracket"><h1>Biblical prophecy,<br />under scrutiny.</h1></div>
       <p class="hero-lead">What does the text predict, what has actually happened, and what does the evidence establish?</p>
-      <div class="actions"><a class="button button--primary" href={sitePath('claims/')}>Explore the claims <span aria-hidden="true">→</span></a><a class="button button--outline-light" href={sitePath('methodology/')}>Our methodology</a></div>
+      <div class="actions"><a class="button button--primary" href={sitePath('claims/')}>Explore the claims <span aria-hidden="true">→</span></a><a class="button button--outline-light" href={sitePath('methodology/#evaluation-standard')}>Evaluation standard</a></div>
     </div>
     <p class="hero-credit"><span>{asset.subject}, {asset.location}</span><span class="credit-separator" aria-hidden="true"> · </span><a href={asset.sourceUrl}>Photo: {asset.photographer} / {asset.provider}</a></p>
   </section>
@@ -30,6 +31,7 @@ const groups=[{name:'Last-days claims',count:data.claims.filter(c=>c.source_grou
     <div><span class="method-number">02 / CONTEXT</span><h2>Establish the history</h2><p>Examine language, genre, dating and the original audience.</p></div>
     <div><span class="method-number">03 / EVIDENCE</span><h2>Test the claim</h2><p>Verify fulfilment independently and consider alternative explanations.</p></div>
   </section>
+  <section class="home-section home-standard" aria-labelledby="home-standard-title"><div class="section-heading"><div><p class="eyebrow">Public evaluation standard · v{standard.version}</p><h2 id="home-standard-title">What counts as fulfilled prophecy?</h2></div><a href={sitePath('methodology/#evaluation-standard')}>Read our nine criteria →</a></div><p>We distinguish a genuine prior prediction, its demonstrated fulfilment and the evidential significance of that fulfilment. The same standard applies to every claim.</p><div class="standard-flow">{standard.stages.map(s=><a href={sitePath('methodology/#'+s.id)}><span>{s.number}</span><strong>{s.title}</strong></a>)}</div></section>
   <section class="home-section">
     <div class="section-heading"><div><p class="eyebrow">The inventory</p><h2>Explore the evidence</h2></div><a href={sitePath('claims/')}>All claims →</a></div>
     <div class="stats-grid" aria-label="Research progress">

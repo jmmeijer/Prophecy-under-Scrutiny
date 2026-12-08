@@ -29,7 +29,23 @@ try{
   for(const viewport of [{width:1280,height:800},{width:390,height:844}]){
     const context=await browser.newContext({viewport,colorScheme:'light'});
     const page=await context.newPage();page.on('pageerror',e=>errors.push(e.message));
+    await page.goto(base);
+    const standardLink=page.locator('.home-standard a[href*="methodology/#evaluation-standard"]');
+    assert.equal(await standardLink.count(),1,'Homepage evaluation standard link missing');
+    await standardLink.click();
+    await page.waitForURL('**/methodology/#evaluation-standard');
+    assert.equal(await page.locator('.criterion').count(),9,'Nine evaluation criteria must be visible');
+    await noOverflow(page);
+    await page.locator('a[href="#criteria"]').first().click();
+    await page.waitForURL('**/methodology/#criteria');
+    assert.ok(await page.locator('#criterion-P1').isVisible());
+    await page.locator('#theme-toggle').click();
+    assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+    await noOverflow(page);
+    await page.locator('#theme-toggle').click();
+    console.log('Verified evaluation standard navigation and layout at '+viewport.width+'px.');
     await page.goto(base+'claims/LD-003/');
+    assert.ok(await page.locator('#assessment a[href*="methodology/#criteria"]').isVisible(),'Claim assessment standard link missing');
     await ready(page,'ld003-connectivity','chart');
     await ready(page,'ld003-possibility','argument');
     await page.locator('#ld003-connectivity summary').click();assert.ok(await page.locator('#ld003-connectivity table').isVisible());

@@ -1,6 +1,6 @@
-# Research methodology
+## Operational research workflow
 
-The project evaluates whether biblical prophetic claims establish predictive accuracy or supernatural foreknowledge. Apply the same standards irrespective of outcome.
+The public evaluation standard is the canonical framework in `data/evaluation-standard.json`. This workflow describes how research is performed. Apply the same standards irrespective of outcome.
 
 1. Preserve the source claim, derivative claim and original references separately.
 2. Read the cited passage in context using NRSVUE links to BibleGateway; investigate original languages, genre, dating and audience where material.
@@ -10,5 +10,6 @@ The project evaluates whether biblical prophetic claims establish predictive acc
 6. Assess possible ordinary explanations, literary dependence, hindsight, self-fulfilment and overlapping predictions.
 7. Record counterarguments, uncertainty and sources. Do not count unfulfilled predictions as verified evidence, or infer the truth of an entire collection from a single match.
 8. Keep textual support, fulfilment and evidential value independent; unreviewed claims have no verdict.
+9. Before marking a claim reviewed, record the evaluation standard version and a reasoned result for every criterion in `assessment.standard_review`. Drafts can retain incomplete or absent criterion reviews; do not infer a verdict from absence. Record sources, uncertainty and non-applicability explicitly.
 
 Use short attributed quotations where necessary; do not republish substantial copyrighted translation text. Distinguish research status from outcome. Revise transparently using Git history.
