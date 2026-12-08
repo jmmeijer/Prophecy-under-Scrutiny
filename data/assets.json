@@ -1,0 +1,26 @@
+{
+  "id": "hero-ephesus",
+  "title": "Ancient Ruins of the Library of Celsus in Ephesus",
+  "subject": "Library of Celsus",
+  "location": "Ephesus, Türkiye",
+  "photographer": "Burak Hayıt",
+  "provider": "Pexels",
+  "photoId": "37221635",
+  "sourceUrl": "https://www.pexels.com/photo/ancient-ruins-of-the-library-of-celsus-in-ephesus-37221635/",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "originalDimensions": {
+    "width": 7577,
+    "height": 5051
+  },
+  "storedDimensions": {
+    "width": 1920,
+    "height": 1280
+  },
+  "sha256": "1270a33e19a016845b4e7b40623420c91c045874defc870a7cbbb78e25e47a7f",
+  "modifications": [
+    "Resized to 1920 pixels wide",
+    "Responsive resizing and encoding",
+    "Viewport-dependent display crop",
+    "Navy overlay for text contrast"
+  ]
+}

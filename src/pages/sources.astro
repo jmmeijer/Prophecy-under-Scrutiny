@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import data from '../../data/claims.json';
+import asset from '../../data/assets.json';
 ---
 <BaseLayout title="Sources">
   <header class="page-heading"><p class="eyebrow">Transparency</p><h1>Sources and references</h1><p class="lead">The original claim lists, scripture translation and registered research sources.</p></header>
@@ -11,5 +12,7 @@ import data from '../../data/claims.json';
     <h2>Scripture translation</h2><p>Our default translation is the New Revised Standard Version Updated Edition (NRSVUE). Passage links lead to <a href={data.sources.bible.url}>BibleGateway</a>. Cited passages and broader contextual references are kept separate.</p>
     <h2>Registered research sources</h2><ul class="reference-list">{Object.entries(data.sources).filter(([id])=>!['last_days','future','bible'].includes(id)).map(([id,s])=><li><a href={s.url}>{s.title}</a></li>)}</ul>
     <p>Source registration does not imply endorsement. Individual analyses describe the relevance and limitations of each source.</p>
+    <h2>Photography</h2>
+    <p><a href={asset.sourceUrl}>{asset.title}</a> — {asset.photographer}, {asset.provider}. Location: {asset.location}. Used under the <a href={asset.licenseUrl}>Pexels licence</a>. The image is resized and cropped for responsive display.</p>
   </article>
 </BaseLayout>
