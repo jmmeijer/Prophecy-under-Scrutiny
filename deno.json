@@ -1,0 +1,9 @@
+{
+  "nodeModulesDir": "manual",
+  "tasks": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "validate": "deno run --allow-read=data/ scripts/validate-data.mjs"
+  }
+}

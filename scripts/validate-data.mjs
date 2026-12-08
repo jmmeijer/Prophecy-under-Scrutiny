@@ -1,6 +1,5 @@
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
-const data=JSON.parse(readFileSync(new URL('../data/claims.json',import.meta.url),'utf8'));
+const data=JSON.parse(await Deno.readTextFile(new URL('../data/claims.json',import.meta.url)));
 assert.equal(data.translation,'NRSVUE');
 assert.ok(Array.isArray(data.claims)&&data.claims.length>0);
 const ids=new Set();

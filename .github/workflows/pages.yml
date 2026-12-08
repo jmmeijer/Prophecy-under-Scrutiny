@@ -11,14 +11,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: denoland/setup-deno@v2
         with:
-          node-version-file: .nvmrc
+          deno-version: v2.8.x
+      - run: deno --version
       - name: Install dependencies
         run: |
-          if [ -f package-lock.json ]; then npm ci; else npm install; fi
-      - run: npm run validate
-      - run: npm run build
+          if [ -f deno.lock ]; then deno ci; else deno install; fi
+      - run: deno task validate
+      - run: deno task build
+      - name: Save generated dependency lockfile
+        uses: actions/upload-artifact@v4
+        with:
+          name: deno-lock
+          path: deno.lock
+          if-no-files-found: error
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
