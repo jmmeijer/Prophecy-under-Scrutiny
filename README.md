@@ -14,7 +14,7 @@ deno task build
 deno task preview
 ```
 
-Install Deno 2.8.x (the version line used by CI). Commit the generated deno.lock after the first successful install. CI uses deno ci once the lockfile exists; until then the migration branch bootstraps it with deno install and uploads it as an artifact. Do not generate package-lock.json. No backend or API credentials are required.
+Install Deno 2.8.x (the version line used by CI). The committed deno.lock records resolved dependency versions. CI uses deno ci for reproducible installs; commit deliberate lockfile changes alongside dependency updates. Do not generate package-lock.json. No backend or API credentials are required.
 
 The validator is run with read permission limited to data/. Astro's npm-compatible CLI runs with broader permissions through deno task; the build is not fully sandboxed. Dependency lifecycle scripts are not blanket-enabled; investigate any package-specific requirements before granting them.
 

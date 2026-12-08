@@ -17,21 +17,9 @@ jobs:
       - run: deno --version
       - name: Install dependencies
         run: |
-          if [ -f deno.lock ]; then deno ci; else deno install; fi
+          deno ci
       - run: deno task validate
       - run: deno task build
-      - name: Export dependency lockfile for review
-        if: github.event_name == 'pull_request' && github.head_ref == 'feature/deno-runtime'
-        run: |
-          echo 'LOCKFILE_BEGIN'
-          sed 's/^/LOCKFILE_LINE:/' deno.lock
-          echo 'LOCKFILE_END'
-      - name: Save generated dependency lockfile
-        uses: actions/upload-artifact@v4
-        with:
-          name: deno-lock
-          path: deno.lock
-          if-no-files-found: error
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
