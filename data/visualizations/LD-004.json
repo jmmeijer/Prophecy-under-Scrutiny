@@ -144,6 +144,42 @@
           "type": "invalid"
         }
       ]
+    },
+    {
+      "id": "ld004-ordinary-foreseeability",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Population growth was already foreseeable",
+      "caption": "A familiar process is not the same as a precise forecast of its modern magnitude. Growth is possible and often observable, not inevitable.",
+      "description": "Contrasts ancient demographic reasoning, the cited biblical narrative and a hypothetical specific forecast.",
+      "source_ids": [
+        "ancient_aristotle",
+        "population_genesis",
+        "population_matthew_text",
+        "population_un8"
+      ],
+      "columns": [
+        "Statement",
+        "What it establishes"
+      ],
+      "rows": [
+        [
+          "Aristotle, Politics II.6 (4th century BCE)",
+          "Ancient reasoning about births, deaths and population constraints."
+        ],
+        [
+          "Genesis 6:1",
+          "Human multiplication is familiar in the narrative."
+        ],
+        [
+          "Matthew 24:37–39",
+          "The Noah analogy focuses on unexpected judgment."
+        ],
+        [
+          "Hypothetical forecast: eight billion people by November 2022",
+          "Would be much more specific if demonstrably made in advance; neither cited verse predicts it."
+        ]
+      ]
     }
   ]
 }

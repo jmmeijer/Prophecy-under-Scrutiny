@@ -139,6 +139,42 @@
           "label": "Presupposes"
         }
       ]
+    },
+    {
+      "id": "ld001-ordinary-foreseeability",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Ancient expectations versus modern specificity",
+      "caption": "Ancient writers could anticipate improvements in understanding. This is not a claim that Daniel borrowed from them or that knowledge always increases.",
+      "description": "Compares the general expectation of future discoveries in Xenophanes and Seneca with the absence of specified modern technologies in Daniel.",
+      "source_ids": [
+        "ancient_xenophanes",
+        "ancient_seneca",
+        "daniel_hebrew",
+        "daniel_bg"
+      ],
+      "columns": [
+        "Text",
+        "Expectation or observation",
+        "What is not specified"
+      ],
+      "rows": [
+        [
+          "Xenophanes B18 (6th–5th century BCE)",
+          "Inquiry can improve understanding over time.",
+          "A modern technological mechanism or rate."
+        ],
+        [
+          "Daniel 12:4 (Hebrew reading)",
+          "Knowledge increases; meaning disputed.",
+          "AI, scientific output, rate or modern date."
+        ],
+        [
+          "Seneca, Natural Questions VII.30.5 (1st century CE)",
+          "Future generations will make discoveries.",
+          "A modern technological mechanism or rate."
+        ]
+      ]
     }
   ]
 }
