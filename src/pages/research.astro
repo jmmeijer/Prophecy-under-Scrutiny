@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {sitePath} from '../lib/paths';
+import {label} from '../lib/presentation';
+import data from '../../data/claims.json';
+const analyses=data.claims.filter(c=>c.analysis);
+---
+<BaseLayout title="Research">
+  <header class="page-heading"><p class="eyebrow">From the research desk</p><h1>Research</h1><p class="lead">Detailed investigations, textual analysis, independent evidence and open questions.</p></header>
+  <p class="fineprint">Drafts are explicitly marked. The research remains open to correction and further evidence.</p>
+  <div class="group-grid">{analyses.map(c=><a class="editorial-card research-card" href={sitePath('claims/'+c.id+'/')}><span class="status-tag" data-status={c.research_status}>{label(c.research_status)}</span><p class="eyebrow">{c.id} · {c.scripture_as_cited[0]?.reference}</p><h2>{c.title}</h2><p>{c.analysis?.text_summary}</p><span class="read-more">Read analysis →</span></a>)}</div>
+  {analyses.length===0&&<p>No research analyses are available yet.</p>}
+</BaseLayout>

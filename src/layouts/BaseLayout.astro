@@ -1,26 +1,57 @@
 ---
 import { sitePath } from '../lib/paths';
+import Brand from '../components/Brand.astro';
 import '../styles/global.css';
-const { title, description = 'An evidence-based investigation of biblical prophecy.' } = Astro.props;
+const { title, description = 'An evidence-based investigation of biblical prophecy.', wide = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const nav = [{text:'Claims',path:'claims/'},{text:'Research',path:'research/'},{text:'Methodology',path:'methodology/'},{text:'Sources',path:'sources/'}];
+const active = (path:string) => Astro.url.pathname.startsWith(sitePath(path));
 ---
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0B1F33" />
   <title>{title} | Prophecy Under Scrutiny</title>
   <meta name="description" content={description} />
+  <link rel="icon" type="image/svg+xml" href={sitePath('favicon.svg')} />
   <link rel="canonical" href={canonical} />
   <meta property="og:title" content={title + ' | Prophecy Under Scrutiny'} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
+  <script is:inline>
+    try { const t = localStorage.getItem('pus-theme'); if(t==='light'||t==='dark') document.documentElement.dataset.theme=t; } catch {}
+  </script>
 </head>
 <body>
-  <header class="site-header"><a href={sitePath()}>Prophecy Under Scrutiny</a>
-    <nav aria-label="Main navigation"><a href={sitePath('claims/')}>Claims</a><a href={sitePath('methodology/')}>Methodology</a></nav>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <Brand />
+      <nav aria-label="Main navigation">
+        {nav.map(item=><a href={sitePath(item.path)} aria-current={active(item.path)?'page':undefined}>{item.text}</a>)}
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 15.2A8.6 8.6 0 0 1 8.8 4 8.7 8.7 0 1 0 20 15.2Z"/></svg>
+        <span class="sr-only">Switch colour theme</span>
+      </button>
+    </div>
   </header>
-  <main><slot /></main>
-  <footer>Research in progress · Scripture references: NRSVUE · <a href="https://github.com/jmmeijer/Prophecy-under-Scrutiny">Repository</a></footer>
+  <main id="main-content" class:list={['main',wide && 'main--wide']}><slot /></main>
+  <footer class="site-footer"><div class="footer-inner">
+    <div><Brand footer /><p>Text · Context · Evidence</p></div>
+    <div class="footer-links"><a href={sitePath('methodology/')}>Research methodology</a><a href={sitePath('sources/')}>Sources and translation</a><a href="https://github.com/jmmeijer/Prophecy-under-Scrutiny">GitHub repository</a></div>
+    <p class="footer-note">Independent research in progress. Scripture references use the NRSVUE via BibleGateway. No conclusion is implied by inclusion in the inventory.</p>
+  </div></footer>
+  <script>
+    const button=document.querySelector<HTMLButtonElement>('#theme-toggle');
+    const root=document.documentElement;
+    const media=matchMedia('(prefers-color-scheme: dark)');
+    const isDark=()=>root.dataset.theme==='dark'||(!root.dataset.theme&&media.matches);
+    const sync=()=>{const text=isDark()?'Switch to light theme':'Switch to dark theme';button?.setAttribute('aria-label',text);button?.setAttribute('title',text);button?.setAttribute('aria-pressed',String(isDark()));};
+    button?.addEventListener('click',()=>{root.dataset.theme=isDark()?'light':'dark';try{localStorage.setItem('pus-theme',root.dataset.theme);}catch{}sync();});
+    media.addEventListener('change',sync);sync();
+  </script>
 </body>
 </html>
