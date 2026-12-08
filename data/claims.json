@@ -24,6 +24,74 @@
       "title": "Apophis Facts",
       "publisher": "NASA",
       "url": "https://science.nasa.gov/solar-system/asteroids/apophis-facts/"
+    },
+    "daniel_original_notes": {
+      "title": "According to the Scriptures — Last Days Prophecies, explanatory notes for entries 1–2",
+      "url": "https://www.accordingtothescriptures.org/prophecy/lastdaysprophecies.html",
+      "role": "claimant",
+      "access_note": "Indexed text of both expanded notes retrieved on 2026-12-08; direct page access and individual Note/Link destinations could not be verified in this research session."
+    },
+    "daniel_bg": {
+      "title": "BibleGateway — Daniel 12 (NRSVUE), including textual footnotes",
+      "url": "https://www.biblegateway.com/passage/?search=Daniel+12&version=NRSVUE"
+    },
+    "daniel_hebrew": {
+      "title": "Sefaria — Daniel 12:4, Masoretic Hebrew text",
+      "url": "https://www.sefaria.org/Daniel.12.4?lang2=en&no_applink=1&with=all"
+    },
+    "daniel_net": {
+      "title": "NET Bible — Daniel 12:4, translation note on Amos 8:12",
+      "url": "https://www.biblegateway.com/passage/?search=Daniel+12%3A4&version=NET"
+    },
+    "daniel_yale": {
+      "title": "Yale Bible Study — A Vision of an Angel: Daniel 10–12",
+      "publisher": "Yale Divinity School",
+      "url": "https://yalebiblestudy.org/courses/the-books-of-samuel/lessons/daniel-10-12-study-guide/"
+    },
+    "daniel_walvoord": {
+      "title": "John F. Walvoord — The Time of the End (Daniel 12)",
+      "url": "https://bible.org/seriespage/chapter-12-time-end"
+    },
+    "daniel_morris": {
+      "title": "Henry Morris — The Sign of Science and Travel",
+      "publisher": "Institute for Creation Research",
+      "url": "https://www.icr.org/article/sign-of-science-and-travel/",
+      "role": "supplementary_apologetic",
+      "access_note": "Related apologetic article indexed on the claimant's website homepage; not verified as the destination of the specific table notes."
+    },
+    "daniel_bediako": {
+      "title": "Daniel K. Bediako and Samson Dakio Dawé — Knowledge Shall Increase: An Interpretation of Daniel 12:4 (2012)",
+      "url": "https://www.academia.edu/42639329/_KNOWLEDGE_SHALL_INCREASE_AN_INTERPRETATION_OF_DANIEL_12_4"
+    },
+    "daniel_webb": {
+      "title": "Knowledge Will Be Manifold: Daniel 12.4 and the Idea of Intellectual Progress in the Middle Ages",
+      "url": "https://www.journals.uchicago.edu/doi/10.1017/S0038713413004545"
+    },
+    "daniel_cambridge": {
+      "title": "Cambridge Bible for Schools and Colleges — Daniel 12:4",
+      "url": "https://www.bibliaplus.org/en/commentaries/254/cambridge-bible-for-schools-and-colleges/daniel/12/4"
+    },
+    "science_growth": {
+      "title": "Bornmann, Haunschild and Mutz (2021) — Growth rates of modern science",
+      "url": "https://doi.org/10.1057/s41599-021-00903-w"
+    },
+    "science_oecd": {
+      "title": "OECD — Quantifying the cognitive extent of science and how it has changed over time and across countries",
+      "url": "https://www.oecd.org/en/publications/artificial-intelligence-in-science_a8d820bd-en/full-report/quantifying-the-cognitive-extent-of-science-and-how-it-has-changed-over-time-and-across-countries_8ac5c8e4.html"
+    },
+    "travel_owid": {
+      "title": "Our World in Data — How quickly has global air travel recovered from the COVID-19 pandemic?",
+      "url": "https://ourworldindata.org/how-quickly-has-global-air-travel-recovered-from-the-covid-19-pandemic"
+    },
+    "travel_icao": {
+      "title": "International Civil Aviation Organization — Aviation Data and Analysis",
+      "url": "https://www.icao.int/sustainability/databases-and-studies"
+    },
+    "daniel_original_related": {
+      "title": "According to the Scriptures — Matthew 24 (related interpretation of Daniel 12:4)",
+      "url": "https://www.accordingtothescriptures.org/prophecy/matthew24.html",
+      "role": "supplementary_claimant",
+      "access_note": "Related same-site article independently located in search; not established as a direct Note/Link destination."
     }
   },
   "claims": [
@@ -32,7 +100,7 @@
       "source_group": "last_days",
       "source_number": 1,
       "title": "Knowledge growth",
-      "source_claim_summary": null,
+      "source_claim_summary": "The original table presents accelerating knowledge as a last-days sign. Its accompanying note asserts that knowledge doubled every 25 years by the end of WWII and every 12 months in the author's present, and credits the internet with faster exchange of ideas. The author ultimately favours knowledge of Scripture, connecting Daniel 12:9 to the completed New Testament canon and Revelation 22:10. The poster adds AI, AGI and ASI; these are not the original note's examples.",
       "poster_claim_summary": "Links knowledge growth to AI, AGI and ASI.",
       "scripture_as_cited": [
         {
@@ -40,25 +108,81 @@
           "url": "https://www.biblegateway.com/passage/?search=Daniel+12%3A4&version=NRSVUE"
         }
       ],
-      "research_status": "not_reviewed",
+      "research_status": "draft",
       "assessment": {
-        "textual_support": "not_assessed",
-        "fulfilment": "not_assessed",
-        "evidential_value": "not_assessed",
-        "issues": []
+        "textual_support": "interpretive_extension",
+        "fulfilment": "not_demonstrated",
+        "evidential_value": "not_established",
+        "issues": [
+          "textual_variant",
+          "contextual_misinterpretation",
+          "translation_dependency",
+          "undefined_measurement",
+          "retrospective_interpretation",
+          "non_distinctive_prediction",
+          "overlapping_claims"
+        ]
       },
-      "analysis": null,
+      "analysis": {
+        "biblical_context": [
+          {
+            "reference": "Daniel 11:21-45",
+            "url": "https://www.biblegateway.com/passage/?search=Daniel%2011%3A21-45&version=NRSVUE"
+          },
+          {
+            "reference": "Daniel 12:1-13",
+            "url": "https://www.biblegateway.com/passage/?search=Daniel%2012%3A1-13&version=NRSVUE"
+          },
+          {
+            "reference": "Amos 8:11-12",
+            "url": "https://www.biblegateway.com/passage/?search=Amos%208%3A11-12&version=NRSVUE"
+          },
+          {
+            "reference": "Revelation 22:10",
+            "url": "https://www.biblegateway.com/passage/?search=Revelation%2022%3A10&version=NRSVUE"
+          }
+        ],
+        "text_summary": "Daniel is instructed to seal the revelation until the time of the end. NRSVUE reads 'evil shall increase'; the Hebrew textual tradition reads knowledge instead, as its footnote acknowledges. Neither reading explicitly identifies scientific progress, computing, artificial intelligence or an exponential growth rate. Daniel 12:8–10 returns to the sealed revelation and the ability of the wise to understand it.",
+        "literary_historical_context": "Daniel 10–12 forms a single final revelation. Daniel 11:32–35 depicts people faithful to God and wise teachers imparting understanding during persecution; 12:1–3 anticipates distress, deliverance and resurrection; 12:5–10 concerns the timing and understanding of the revelation; 12:11–13 gives intervals associated with the removal of sacrifice. The historical-critical reading locates the vision in the crisis under Antiochus IV Epiphanes (167–164 BCE). Yale Bible Study identifies the historical sequence in Daniel 11 and the discrepancy between the predicted death of the king in 11:40–45 and Antiochus's actual death in the east in 164 BCE. On this reading the end refers to the anticipated resolution of that crisis, not a modern technological era. A traditional earlier date or futurist reading would not by itself establish the specific technological interpretation.",
+        "original_language": "The Masoretic text has וְתִרְבֶּה הַדָּעַת (vetirbeh hadda'at, and the knowledge will increase). The definite noun da'at can denote knowledge or understanding; it does not intrinsically designate technology. The Old Greek tradition underlies the alternative evil reading in NRSVUE. The translation issue should not be used to dismiss the Hebrew reading: even granting knowledge, the scope and rate remain unspecified. Bediako and Dawé (2012) defend knowledge of Daniel's prophecies rather than scientific knowledge; Walvoord likewise prefers understanding of the revelation in context.",
+        "interpretation": "The original author's preference for scriptural knowledge is more contextually grounded than the modern technology claim, but the passage does not itself identify the Christian canon or missionary expansion. Connecting Revelation's unsealed prophecy to Daniel is an intertextual theological proposal, not independent evidence that a specific modern event occurred. A broader intellectual-progress interpretation has historical precedent: scholarship on medieval readings and the Cambridge commentary's discussion of Francis Bacon show that it was not invented only after contemporary AI. However, such precedents do not supply a precise, independently fixed prediction of AI or exponential growth.",
+        "empirical_verification": "Scientific output has grown substantially, but publication counts, stored information, computational capacity and verified knowledge are different quantities. The original source provides no reproducible definition or dataset for its annual doubling claim. An OECD chapter cites published-paper doubling estimates of roughly 9–15 years; Bornmann, Haunschild and Mutz (2021) estimate a long-run publication growth rate of 4.10% and doubling time of 17.3 years under their unrestricted model. These estimates concern publications, not all human knowledge, and cannot directly falsify a differently defined quantity; they do not substantiate the source's sweeping 12-month claim. The poster's AI examples likewise supply no defined measure or independent confirmation of AGI or ASI. No objective measure of increased scriptural understanding is supplied.",
+        "logical_analysis": "A general increase in knowledge can match numerous historical developments. The passage supplies no starting date, measurable threshold, rate, subject area or means of increase, and the proposed end-time window is not independently established. The modern association is therefore underdetermined even where broad intellectual growth is real. Using the predicted end to identify the present and the present to establish the predicted end risks circular reasoning. LD-001 and LD-002 derive from one verse and cannot be treated as independent probabilistic evidence.",
+        "counterargument": "A defender may argue that the scale of modern science is unprecedented and that the Hebrew reading can encompass secular knowledge as well as understanding Scripture. Earlier broad interpretations, including Bacon's, give that possibility some historical precedent. Nevertheless, compatibility with a reading is weaker than an independently specified prediction, and a claim about prophetic understanding needs its own observable fulfilment criteria. The conclusion does not depend on preferring the Old Greek textual variant or accepting a late date for Daniel.",
+        "conclusion": "Substantial scientific progress is real, but Daniel 12:4 does not explicitly forecast its modern forms or rate. The source's annual knowledge-doubling claim remains unsubstantiated, the narrower scriptural interpretation is plausible but not independently verified as fulfilment, and the technological association does not establish supernatural foreknowledge.",
+        "source_ids": [
+          "daniel_original_notes",
+          "daniel_bg",
+          "daniel_hebrew",
+          "daniel_net",
+          "daniel_yale",
+          "daniel_walvoord",
+          "daniel_bediako",
+          "daniel_webb",
+          "daniel_cambridge",
+          "daniel_morris",
+          "daniel_original_related",
+          "science_growth",
+          "science_oecd"
+        ],
+        "open_questions": [
+          "Verify the exact Note/Link destinations on the original website; indexed expanded notes were available, but direct HTML access failed. The separately located same-site and Morris articles are supplementary, not confirmed link destinations.",
+          "Consult a critical edition of the Old Greek and Theodotion alongside the Masoretic text and modern textual-critical commentaries.",
+          "Trace the original source's 25-year and 12-month doubling estimates to their earliest identifiable statistical source.",
+          "Establish what the claimant would count as measurable scriptural understanding and what would falsify the interpretation."
+        ]
+      },
       "related_claims": [
         "LD-002"
       ],
-      "reviewed_on": null
+      "reviewed_on": "2026-12-08"
     },
     {
       "id": "LD-002",
       "source_group": "last_days",
       "source_number": 2,
       "title": "Growth in transportation",
-      "source_claim_summary": null,
+      "source_claim_summary": "The original table associates Daniel 12:4 with dramatic advances in transportation. Its explanatory note describes instantaneous worldwide communication, intercontinental travel within a day, modern vehicles, travel beneath the ocean and to the Moon, and possible travel to Mars. It additionally relates travel to Christian missionary activity and worldwide dissemination of the gospel. The poster emphasises the transition from horses to modern transportation.",
       "poster_claim_summary": "Contrasts historical horse travel with modern transportation.",
       "scripture_as_cited": [
         {
@@ -66,18 +190,77 @@
           "url": "https://www.biblegateway.com/passage/?search=Daniel+12%3A4&version=NRSVUE"
         }
       ],
-      "research_status": "not_reviewed",
+      "research_status": "draft",
       "assessment": {
-        "textual_support": "not_assessed",
-        "fulfilment": "not_assessed",
-        "evidential_value": "not_assessed",
-        "issues": []
+        "textual_support": "interpretive_extension",
+        "fulfilment": "not_demonstrated",
+        "evidential_value": "not_established",
+        "issues": [
+          "contextual_misinterpretation",
+          "retrospective_interpretation",
+          "undefined_measurement",
+          "non_distinctive_prediction",
+          "overlapping_claims"
+        ]
       },
-      "analysis": null,
+      "analysis": {
+        "biblical_context": [
+          {
+            "reference": "Daniel 11:32-35",
+            "url": "https://www.biblegateway.com/passage/?search=Daniel%2011%3A32-35&version=NRSVUE"
+          },
+          {
+            "reference": "Daniel 12:1-13",
+            "url": "https://www.biblegateway.com/passage/?search=Daniel%2012%3A1-13&version=NRSVUE"
+          },
+          {
+            "reference": "Amos 8:11-12",
+            "url": "https://www.biblegateway.com/passage/?search=Amos%208%3A11-12&version=NRSVUE"
+          },
+          {
+            "reference": "Jeremiah 5:1",
+            "url": "https://www.biblegateway.com/passage/?search=Jeremiah%205%3A1&version=NRSVUE"
+          },
+          {
+            "reference": "Zechariah 4:10",
+            "url": "https://www.biblegateway.com/passage/?search=Zechariah%204%3A10&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 28:18-20",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2028%3A18-20&version=NRSVUE"
+          }
+        ],
+        "text_summary": "Daniel 12:4 mentions many moving back and forth after an instruction to seal the revelation. It does not explicitly say that the number of journeys, travel distance, speed or transport technologies will increase compared with an earlier period. NRSVUE notes uncertainty in the Hebrew movement phrase.",
+        "literary_historical_context": "Daniel 10–12 forms a single final revelation. Daniel 11:32–35 depicts people faithful to God and wise teachers imparting understanding during persecution; 12:1–3 anticipates distress, deliverance and resurrection; 12:5–10 concerns the timing and understanding of the revelation; 12:11–13 gives intervals associated with the removal of sacrifice. The historical-critical reading locates the vision in the crisis under Antiochus IV Epiphanes (167–164 BCE). Yale Bible Study identifies the historical sequence in Daniel 11 and the discrepancy between the predicted death of the king in 11:40–45 and Antiochus's actual death in the east in 164 BCE. On this reading the end refers to the anticipated resolution of that crisis, not a modern technological era. A traditional earlier date or futurist reading would not by itself establish the specific technological interpretation.",
+        "original_language": "The Masoretic wording יְשֹׁטְטוּ רַבִּים (yeshotetu rabbim) denotes many going to and fro or ranging about. The same Hebrew root appears in Amos 8:12 in the context of seeking God's word; Jeremiah 5:1 describes searching Jerusalem, and Zechariah 4:10 describes the Lord's eyes ranging across the earth. The NET translation note suggests Amos 8:12 as a possible allusion. Physical travel is possible, but the lexical meaning does not require technological progress or increased speed. Walvoord considers modern travel plausible yet favours a search for understanding in context.",
+        "interpretation": "The claim converts a statement about many moving about into a comparative prediction of transportation speed and technology. These are not equivalent. The adjacent sealing and understanding motifs support the alternative possibility of searching for revelation or its meaning. The original author's missionary reading also imports a later Christian framework; Daniel does not identify the Great Commission or specify worldwide gospel dissemination as the purpose of this movement.",
+        "empirical_verification": "The expansion of modern aviation and transportation is well established. ICAO reports 4.67 billion scheduled airline passengers carried in 2024; this is a count of passenger journeys rather than unique travellers. Our World in Data's historical air traffic series shows long-run growth in passenger-kilometres and a major temporary decline during the pandemic. These facts support the broad modern phenomenon but do not validate the proposed textual link. The source's claim that most people a few generations ago stayed within 50 miles of their birthplace lacks an identified dataset in the retrieved note. No independently specified baseline, travel mode, distance, speed or geographical threshold is given for the prophecy.",
+        "logical_analysis": "Modern mobility is compatible with a broad reading of moving about, but so are migration, pilgrimage, commerce, searching for information and other recurring activities. A real increase in transport speed is not evidence that the author predicted that increase. The absence of a quantitative or chronological threshold makes the proposed fulfilment difficult to distinguish from ordinary historical developments. LD-001 and LD-002 depend on the same passage; counting both as independent predictions would overstate the evidence.",
+        "counterargument": "A defender can reasonably argue that modern mass aviation and unprecedented travel speeds make the phrase especially apt today. The Cambridge commentary documents an earlier interpretation by Francis Bacon linking geographical exploration with scientific discovery, so the broader interpretation has some pre-aviation precedent. The question remains whether Daniel itself uniquely predicts an increase in travel speed, frequency or capacity, rather than permitting that interpretation retrospectively. Even granting a literal movement reading and traditional authorship, those specific conditions remain unstated.",
+        "conclusion": "Modern transportation has developed dramatically, but the passage does not specify faster travel or transport technology. The original author's missionary interpretation and the poster's technological interpretation require additional assumptions. No independently defined fulfilment of the claimed prediction has been established.",
+        "source_ids": [
+          "daniel_original_notes",
+          "daniel_bg",
+          "daniel_hebrew",
+          "daniel_net",
+          "daniel_yale",
+          "daniel_walvoord",
+          "daniel_cambridge",
+          "daniel_morris",
+          "daniel_original_related",
+          "travel_icao",
+          "travel_owid"
+        ],
+        "open_questions": [
+          "Verify exact original Note/Link destinations and any additional linked supporting articles; current direct access failed, although indexed notes were retrieved.",
+          "Investigate historical travel-distance and mobility estimates before industrial transport, including the 50-mile assertion.",
+          "Check the full history of the travel interpretation and establish any proposed fulfilment criteria demonstrably predating the claimed events."
+        ]
+      },
       "related_claims": [
         "LD-001"
       ],
-      "reviewed_on": null
+      "reviewed_on": "2026-12-08"
     },
     {
       "id": "LD-003",
