@@ -1,0 +1,233 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-005",
+  "figures": [
+    {
+      "id": "ld005-condition-trend",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "A condition is not a trend",
+      "caption": "The cited texts supply no measured baseline or modern threshold.",
+      "description": "Contrasts the textual condition with the additional trend and timing assertions.",
+      "source_ids": [
+        "noah_genesis_net",
+        "population_matthew_text",
+        "population_luke"
+      ],
+      "columns": [
+        "Question",
+        "What is established by the cited text?",
+        "Additional claim requiring evidence"
+      ],
+      "rows": [
+        [
+          "Condition",
+          "Violence is portrayed as widespread in Noah's days.",
+          "Equivalent conditions in a specified modern population."
+        ],
+        [
+          "Trend",
+          "No measured rate or historical baseline.",
+          "A comparable increase over time."
+        ],
+        [
+          "Timing",
+          "Matthew emphasizes unexpected judgment.",
+          "That this trend uniquely identifies the end times."
+        ]
+      ]
+    },
+    {
+      "id": "ld005-homicide",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Global intentional homicide rate, 2015–2024",
+      "caption": "UN SDG Report 2026; two observed endpoints, not all forms of violence. The decline is approximately 13.6%.",
+      "description": "Global homicide fell from 5.9 to 5.1 victims per 100,000 inhabitants between 2015 and 2024.",
+      "source_ids": [
+        "violence_un2026"
+      ],
+      "chart_type": "bar",
+      "unit": "victims per 100,000 people",
+      "points": [
+        {
+          "label": "2015",
+          "value": 5.9,
+          "note": "Global intentional homicide rate."
+        },
+        {
+          "label": "2024",
+          "value": 5.1,
+          "note": "Global intentional homicide rate."
+        }
+      ]
+    },
+    {
+      "id": "ld005-interstate",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Interstate conflicts increased, 2023–2025",
+      "caption": "UCDP annual conflict counts; a separate metric from homicide or fatalities. Three years do not establish an all-history trend.",
+      "description": "Interstate conflict counts doubled from two to four to eight.",
+      "source_ids": [
+        "violence_ucdp2025"
+      ],
+      "chart_type": "bar",
+      "unit": "interstate conflicts",
+      "points": [
+        {
+          "label": "2023",
+          "value": 2
+        },
+        {
+          "label": "2024",
+          "value": 4,
+          "note": "Implied by UCDP's report of doubling for two consecutive years."
+        },
+        {
+          "label": "2025",
+          "value": 8,
+          "note": "Highest count since UCDP's 1946 start."
+        }
+      ]
+    },
+    {
+      "id": "ld005-measures",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Different measures, different directions",
+      "caption": "The trends are not contradictory: each measures a different population or category of violence.",
+      "description": "Compares homicide, state-based conflicts and non-state conflict fatalities without combining them into a single violence score.",
+      "source_ids": [
+        "violence_un2026",
+        "violence_ucdp2025",
+        "violence_historical_summary"
+      ],
+      "columns": [
+        "Measure",
+        "Observed direction",
+        "Scope"
+      ],
+      "rows": [
+        [
+          "Global intentional homicide rate",
+          "Decline, 2015–2024",
+          "Per 100,000 population"
+        ],
+        [
+          "Interstate conflict count",
+          "Increase, 2023–2025",
+          "UCDP defined conflicts"
+        ],
+        [
+          "State-based conflicts",
+          "Record 65 in 2025",
+          "Series begins in 1946"
+        ],
+        [
+          "Non-state conflict fatalities",
+          "Decline in 2025",
+          "Different conflict category"
+        ],
+        [
+          "Long-run Western European homicide",
+          "Substantial historical decline",
+          "Regional historical estimates"
+        ]
+      ]
+    },
+    {
+      "id": "ld005-inference",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "From existence to prophetic fulfilment",
+      "caption": "Neither the existence of violence nor selected examples establish a trend or its prophetic significance.",
+      "description": "The argument requires two additional premises: a demonstrated trend and a demonstrated connection to the prophecy.",
+      "source_ids": [
+        "noah_violence_original",
+        "noah_genesis_net",
+        "population_matthew_text",
+        "population_luke",
+        "violence_un2026",
+        "violence_ucdp2025"
+      ],
+      "nodes": [
+        {
+          "id": "condition",
+          "type": "premise",
+          "text": "Violence exists today."
+        },
+        {
+          "id": "trend",
+          "type": "assumption",
+          "text": "Violence is increasing by a defined, comparable measure."
+        },
+        {
+          "id": "sign",
+          "type": "assumption",
+          "text": "The biblical text predicts this particular modern trend as an end-time sign."
+        },
+        {
+          "id": "conclusion",
+          "type": "invalid_conclusion",
+          "text": "The prophecy is fulfilled."
+        }
+      ],
+      "edges": [
+        {
+          "from": "condition",
+          "to": "trend",
+          "type": "invalid",
+          "label": "Existence ≠ trend"
+        },
+        {
+          "from": "trend",
+          "to": "sign",
+          "type": "invalid",
+          "label": "Trend ≠ prophetic link"
+        },
+        {
+          "from": "sign",
+          "to": "conclusion",
+          "type": "assumes",
+          "label": "Still needs fulfilment criteria"
+        }
+      ]
+    },
+    {
+      "id": "ld005-reports",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Visibility versus incidence",
+      "caption": "Illustrative reasoning, not a claim that reporting necessarily increased by a particular amount.",
+      "description": "News reports are affected by detection and coverage as well as underlying violence.",
+      "source_ids": [
+        "noah_violence_original",
+        "violence_un2026",
+        "violence_ucdp_data"
+      ],
+      "columns": [
+        "Observation",
+        "What it can establish",
+        "What does not follow"
+      ],
+      "rows": [
+        [
+          "A reported violent event",
+          "An event occurred, if verified.",
+          "A global increase."
+        ],
+        [
+          "More reported events",
+          "More cases became known.",
+          "A higher underlying incidence without checking coverage."
+        ],
+        [
+          "Higher total count",
+          "Greater absolute burden.",
+          "Higher individual risk without a population denominator."
+        ]
+      ]
+    }
+  ]
+}
