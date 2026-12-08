@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { sitePath } from '../lib/paths';
+import data from '../../data/claims.json';
+---
+<BaseLayout title="Home">
+  <p class="eyebrow">Research project · Technical preview</p>
+  <h1>Prophecy Under Scrutiny</h1>
+  <p class="lead">What does the text predict, what has actually happened, and what does the evidence establish?</p>
+  <p>Our investigation distinguishes biblical text, interpretation, alleged fulfilment and independent verification. Conclusions follow evidence, not the other way around.</p>
+  <p>Planned initial scope: 147 entries. Currently loaded: {data.claims.length}. This is a technical scaffold, not a completed audit.</p>
+  <a class="action" href={sitePath('claims/')}>Explore the claim inventory</a>
+</BaseLayout>

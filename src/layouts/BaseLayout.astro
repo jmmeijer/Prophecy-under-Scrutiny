@@ -1,0 +1,26 @@
+---
+import { sitePath } from '../lib/paths';
+import '../styles/global.css';
+const { title, description = 'An evidence-based investigation of biblical prophecy.' } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title} | Prophecy Under Scrutiny</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta property="og:title" content={title + ' | Prophecy Under Scrutiny'} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+</head>
+<body>
+  <header class="site-header"><a href={sitePath()}>Prophecy Under Scrutiny</a>
+    <nav aria-label="Main navigation"><a href={sitePath('claims/')}>Claims</a><a href={sitePath('methodology/')}>Methodology</a></nav>
+  </header>
+  <main><slot /></main>
+  <footer>Research in progress · Scripture references: NRSVUE · <a href="https://github.com/jmmeijer/Prophecy-under-Scrutiny">Repository</a></footer>
+</body>
+</html>

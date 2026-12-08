@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ClaimExplorer from '../../components/ClaimExplorer.vue';
+import data from '../../../data/claims.json';
+import { sitePath } from '../../lib/paths';
+---
+<BaseLayout title="Claims">
+  <h1>Claim inventory</h1>
+  <p>{data.scope_note}</p>
+  <ClaimExplorer client:load claims={data.claims} base={sitePath()} />
+</BaseLayout>

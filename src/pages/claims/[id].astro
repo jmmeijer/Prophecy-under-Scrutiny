@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import data from '../../../data/claims.json';
+import { bibleGateway, sitePath } from '../../lib/paths';
+export function getStaticPaths() {
+  return data.claims.map(claim => ({params:{id:claim.id}, props:{claim}}));
+}
+const {claim} = Astro.props;
+const source = data.sources[claim.source_group as 'last_days' | 'future'];
+---
+<BaseLayout title={claim.title} description={claim.poster_claim_summary ?? claim.title}>
+  <a href={sitePath('claims/')}>All claims</a>
+  <p class="eyebrow">{claim.id} · {claim.research_status.replaceAll('_',' ')}</p>
+  <h1>{claim.title}</h1>
+  <h2>Claim under investigation</h2>
+  <p>{claim.poster_claim_summary ?? 'Not recorded yet.'}</p>
+  <h2>Original source</h2>
+  <p><a href={source.url}>{source.title}</a> — entry {claim.source_number}</p>
+  <h2>Scripture as cited</h2>
+  <ul>{claim.scripture_as_cited.map(s=><li><a href={bibleGateway(s.reference)}>{s.reference} (NRSVUE)</a></li>)}</ul>
+  <h2>Assessment</h2>
+  <dl>{Object.entries(claim.assessment).filter(([key])=>key!=='issues').map(([key,value])=><><dt>{key.replaceAll('_',' ')}</dt><dd>{String(value).replaceAll('_',' ')}</dd></>)}</dl>
+  <p>Research is pending. No conclusion is implied by inclusion in the inventory.</p>
+</BaseLayout>

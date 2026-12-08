@@ -1,0 +1,100 @@
+{
+  "schema_version": "0.1.0",
+  "title": "Prophecy Under Scrutiny",
+  "language": "en",
+  "translation": "NRSVUE",
+  "scope_note": "Three unreviewed scaffold records only. Full 147-claim inventory pending import.",
+  "sources": {
+    "last_days": {
+      "title": "Last Days Prophecies",
+      "url": "https://www.accordingtothescriptures.org/prophecy/lastdaysprophecies.html"
+    },
+    "future": {
+      "title": "Future Prophecy",
+      "url": "https://www.accordingtothescriptures.org/prophecy/futureprophecy.html"
+    },
+    "bible": {
+      "title": "BibleGateway",
+      "url": "https://www.biblegateway.com/",
+      "translation": "NRSVUE"
+    }
+  },
+  "claims": [
+    {
+      "id": "LD-001",
+      "source_group": "last_days",
+      "source_number": 1,
+      "title": "Knowledge growth",
+      "source_claim_summary": null,
+      "poster_claim_summary": "Links knowledge growth to AI, AGI and ASI.",
+      "scripture_as_cited": [
+        {
+          "reference": "Daniel 12:4",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%2012%3A4&version=NRSVUE"
+        }
+      ],
+      "research_status": "not_reviewed",
+      "assessment": {
+        "textual_support": "not_assessed",
+        "fulfilment": "not_assessed",
+        "evidential_value": "not_assessed",
+        "issues": []
+      },
+      "analysis": null,
+      "related_claims": [
+        "LD-002"
+      ],
+      "reviewed_on": null
+    },
+    {
+      "id": "LD-002",
+      "source_group": "last_days",
+      "source_number": 2,
+      "title": "Growth in transportation",
+      "source_claim_summary": null,
+      "poster_claim_summary": "Contrasts historical horse travel with modern transportation.",
+      "scripture_as_cited": [
+        {
+          "reference": "Daniel 12:4",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%2012%3A4&version=NRSVUE"
+        }
+      ],
+      "research_status": "not_reviewed",
+      "assessment": {
+        "textual_support": "not_assessed",
+        "fulfilment": "not_assessed",
+        "evidential_value": "not_assessed",
+        "issues": []
+      },
+      "analysis": null,
+      "related_claims": [
+        "LD-001"
+      ],
+      "reviewed_on": null
+    },
+    {
+      "id": "FT-037",
+      "source_group": "future",
+      "source_number": 37,
+      "title": "Alleged meteorite impact",
+      "source_claim_summary": null,
+      "poster_claim_summary": "Associates a proposed meteorite impact with Apophis or Wormwood.",
+      "scripture_as_cited": [
+        {
+          "reference": "Revelation 8:8-9",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation%208%3A8-9&version=NRSVUE"
+        }
+      ],
+      "research_status": "not_reviewed",
+      "assessment": {
+        "textual_support": "not_assessed",
+        "fulfilment": "not_assessed",
+        "evidential_value": "not_assessed",
+        "issues": []
+      },
+      "analysis": null,
+      "related_claims": [],
+      "reviewed_on": null
+    }
+  ]
+}

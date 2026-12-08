@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+:root { font-family: system-ui, sans-serif; line-height: 1.65; color-scheme: light dark; }
+body { margin: 0; background: Canvas; color: CanvasText; }
+a { color: LinkText; text-underline-offset: .2em; }
+.site-header, footer { padding: 1rem max(1.25rem, calc((100% - 68rem)/2)); border-block-end: 1px solid GrayText; }
+.site-header { display:flex; flex-wrap:wrap; gap:1rem 2rem; justify-content:space-between; }
+.site-header nav { display:flex; gap:1rem; }
+main { width:min(100% - 2.5rem, 68rem); margin: 3rem auto; min-height: 60vh; }
+h1 { font-size:clamp(2rem, 5vw, 3.5rem); line-height:1.15; }
+.lead { font-size:1.3rem; max-width: 46rem; }
+.eyebrow { font-size:.85rem; text-transform:uppercase; letter-spacing:.08em; }
+.action { display:inline-block; padding:.7rem 1rem; border:1px solid currentColor; border-radius:.4rem; }
+.explorer { max-width: 48rem; }
+.explorer label { display:block; font-weight:600; margin-top:1rem; }
+input,select { font:inherit; width:100%; padding:.55rem; }
+.claim-list { list-style:none; padding:0; }
+.claim-list li { padding:1rem 0; border-top:1px solid GrayText; }
+.claim-list p { margin:.3rem 0 0; font-size:.9rem; }
+dt { font-weight:600; text-transform:capitalize; }
+dd { margin:0 0 .7rem; }
+footer { border-block-start:1px solid GrayText; border-block-end:0; font-size:.85rem; }
