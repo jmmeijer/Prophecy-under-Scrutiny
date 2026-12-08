@@ -258,6 +258,70 @@
     "population_un_health": {
       "title": "United Nations — As the world's population hits 8 billion people (2022)",
       "url": "https://www.un.org/en/desa/world-population-hits-8-billion-people"
+    },
+    "noah_violence_original": {
+      "title": "According to the Scriptures — Last Days Prophecies, entries 5–6",
+      "url": "https://www.accordingtothescriptures.org/prophecy/lastdaysprophecies.html",
+      "role": "claimant",
+      "access_note": "Indexed original table and explanatory-note excerpts accessed 2026-12-09; direct HTML and exact Note/Link destinations unavailable."
+    },
+    "noah_2016_copy": {
+      "title": "Don's Devotions — Christ’s Return Prophecies Summary (25 November 2016)",
+      "url": "https://donsdevotions.com/2016/11/25/christs-return-prophecies-summary/",
+      "role": "secondary_reproduction",
+      "access_note": "Indexed table reproduces entries 5–6; direct HTML unavailable. Not an independent source of empirical evidence."
+    },
+    "noah_genesis_net": {
+      "title": "NET Bible / NRSVUE — Genesis 6, lexical notes",
+      "url": "https://www.biblegateway.com/passage/?search=Genesis+6&version=NET%3BNRSVUE"
+    },
+    "noah_violence_lexicon": {
+      "title": "Bible Hub — Hebrew lexicon, ḥāmās (Strong 2555)",
+      "url": "https://biblehub.com/hebrew/strongs_2555.htm"
+    },
+    "noah_corruption_lexicon": {
+      "title": "Bible Hub — Hebrew lexicon, šāḥat (Strong 7843)",
+      "url": "https://biblehub.com/hebrew/strongs_7843.htm"
+    },
+    "noah_wordplay": {
+      "title": "NET Bible — Genesis 6:11–13, corruption and destruction wordplay",
+      "url": "https://www.biblegateway.com/passage/?search=Genesis+6%3A11-14&version=NET"
+    },
+    "noah_matthew_full": {
+      "title": "BibleGateway — Matthew 24 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Matthew+24&version=NRSVUE"
+    },
+    "violence_un2026": {
+      "title": "United Nations — Sustainable Development Goals Report 2026, Goal 16",
+      "url": "https://unstats.un.org/sdgs/report/2026/Goal-16/"
+    },
+    "violence_ucdp2025": {
+      "title": "Uppsala University — UCDP: record number of conflicts between states (9 June 2026)",
+      "url": "https://www.uu.se/en/press/press-releases/2026/2026-06-09-ucdp-record-number-of-conflicts-between-states"
+    },
+    "violence_ucdp_data": {
+      "title": "Our World in Data / UCDP — Death rates in armed conflicts, 1989–2025",
+      "url": "https://ourworldindata.org/grapher/cumulative-death-rates-in-armed-conflicts"
+    },
+    "violence_historical": {
+      "title": "Our World in Data — Homicide rates over the long term, Eisner and WHO",
+      "url": "https://ourworldindata.org/grapher/homicide-rates-across-western-europe"
+    },
+    "violence_historical_summary": {
+      "title": "Our World in Data — Homicide rates have declined dramatically over the centuries (2024)",
+      "url": "https://ourworldindata.org/data-insights/homicide-rates-have-declined-dramatically-over-the-centuries"
+    },
+    "corruption_cpi2025": {
+      "title": "Transparency International — Corruption Perceptions Index 2025 (10 February 2026)",
+      "url": "https://www.transparency.org/en/cpi/2025"
+    },
+    "corruption_cpi_findings": {
+      "title": "Transparency International — CPI 2025 findings and insights",
+      "url": "https://www.transparency.org/en/news/cpi-2025-findings-insights-corruption"
+    },
+    "corruption_cpi_method": {
+      "title": "Transparency International — The ABCs of how CPI scores are calculated (2025)",
+      "url": "https://www.transparency.org/en/news/how-cpi-scores-are-calculated"
     }
   },
   "claims": [
@@ -705,7 +769,7 @@
       "source_group": "last_days",
       "source_number": 5,
       "title": "Increasing violence",
-      "source_claim_summary": null,
+      "source_claim_summary": "The table labels the claim Increase in violence and says violence increases as in Noah's days. An indexed explanatory-note excerpt associates growing population and moral decline with widespread crime, cruelty, corruption and violence, contrasting these with Christ's lack of violence. The poster points to contemporary wars and media reports of lawlessness. The full original note and its exact linked destinations are not verified; the 2016 reproduction confirms the table wording.",
       "poster_claim_summary": "Cites wars and lawlessness reported in media.",
       "scripture_as_cited": [
         {
@@ -717,26 +781,93 @@
           "url": "https://www.biblegateway.com/passage/?search=Genesis+6%3A11-13&version=NRSVUE"
         }
       ],
-      "research_status": "not_reviewed",
+      "research_status": "draft",
       "assessment": {
-        "textual_support": "not_assessed",
-        "fulfilment": "not_assessed",
-        "evidential_value": "not_assessed",
-        "issues": []
+        "textual_support": "interpretive_extension",
+        "fulfilment": "not_demonstrated",
+        "evidential_value": "not_established",
+        "issues": [
+          "unwarranted_analogy_extension",
+          "condition_trend_conflation",
+          "undefined_measurement",
+          "non_distinctive_prediction",
+          "retrospective_interpretation",
+          "selective_correspondence",
+          "unestablished_eschatological_timing",
+          "overlapping_claims",
+          "absolute_count_rate_conflation",
+          "media_visibility_incidence_conflation",
+          "metric_selection_bias"
+        ]
       },
-      "analysis": null,
+      "analysis": {
+        "biblical_context": [
+          {
+            "reference": "Genesis 4:1-24",
+            "url": "https://www.biblegateway.com/passage/?search=Genesis%204%3A1-24&version=NRSVUE"
+          },
+          {
+            "reference": "Genesis 6:5-13",
+            "url": "https://www.biblegateway.com/passage/?search=Genesis%206%3A5-13&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 24:3-14",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2024%3A3-14&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 24:34-44",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2024%3A34-44&version=NRSVUE"
+          },
+          {
+            "reference": "Luke 17:26-30",
+            "url": "https://www.biblegateway.com/passage/?search=Luke%2017%3A26-30&version=NRSVUE"
+          }
+        ],
+        "text_summary": "Genesis describes the earth as filled with violence and corrupt in God's sight. It does not say that the rate of violence increased relative to another period or supply a threshold. Matthew 24:37 introduces the analogy with Noah; verses 38–39 explain the unexpected arrival of judgment. Modern wars and crime are not explicitly predicted by that analogy.",
+        "literary_historical_context": "Genesis 6:5–13 portrays pervasive wrongdoing as the narrative's explanation for divine judgment, not a statistically measured increase over time. Matthew 24:36–44 expressly compares the coming with Noah's days in terms of ordinary activities, lack of awareness and sudden judgment. Luke 17:26–30 also uses Lot as an example of sudden judgment amid everyday life. The original claimant's related article Why Apostasy? itself emphasizes ignorance and unpreparedness when invoking Matthew 24:38–39. This does not exclude wider moral associations, but those require independent justification. Matthew 24:6–8 discusses wars and other events while saying the end is not yet; 24:12 separately speaks of increasing lawlessness in a context of persecution, betrayal, false prophets and declining love. That is a relevant counterargument, not the same prediction as the cited Noah analogy. The generational and temporal questions in Matthew 24:34–36 remain disputed. The analysis does not assume a particular resolution of the flood's historicity or the Olivet discourse's dating. Genesis 4 already describes murder and escalating vengeance, so violence is not confined to the generation of Noah. It is not necessary to deny moral decline in the larger literary narrative to recognize that Genesis 6 does not provide a measurable trend or a modern comparison.",
+        "original_language": "The Hebrew noun חָמָס (ḥāmās) encompasses violence, wrong and unjust treatment, not merely military conflict. NET notes other contexts including unjust treatment and injurious testimony as well as physical assault. Genesis 6:11 uses a form of מלא (to fill), describing the earth's condition. It does not employ an explicit comparative growth-rate expression. Matthew's comparison is an analogy; the adjacent verses explain the relevant resemblance. The modern term lawlessness can cover conduct not counted by homicide or conflict statistics.",
+        "interpretation": "The claimant combines a description of Noah's society with Jesus' analogy and adds a trend (increasing violence). These are separate interpretive moves. Even granting that general moral conditions are part of the analogy, a high level of violence is not logically identical to an increase in violence, and neither automatically indicates an imminent return. The claimant would need to specify which conduct counts, the geographic scope, unit, baseline, duration and threshold. Wars reported in the media are examples, not a representative global time series.",
+        "empirical_verification": "The United Nations SDG Report 2026 reports that global intentional homicide fell from 5.9 victims per 100,000 people in 2015 to 5.1 in 2024, a decrease of approximately 13.6%. This is a global rate, not a count of all violent acts. Long-run estimates compiled by Eisner and WHO indicate substantial reductions in homicide in Western Europe compared with medieval centuries, but those regional records cannot be extrapolated to all societies and contain historical measurement uncertainties.\n\nOther indicators move in the opposite direction. UCDP's June 2026 release reports 65 state-based conflicts in 2025, the highest annual count in its series beginning in 1946, and interstate conflicts increased from two in 2023 to four in 2024 and eight in 2025. UCDP also reports increasing organized-violence fatalities in 2025, while non-state conflict fatalities declined. The UN reports a decrease in documented conflict-related civilian deaths in 2025 after three years of increases, but their measure differs from UCDP's organized-violence totals and remains subject to reporting limitations. These observations show real recent deterioration in some measures, not a uniform historical trend. No comparable measured Noah-era baseline is available. The analysis does not claim the world is becoming less violent by every measure.",
+        "logical_analysis": "A narrative condition does not entail a temporal trend; a trend does not entail an eschatological sign. The number of news reports is a function of actual incidence, reporting coverage, detection, editorial selection and access to information. More reported cases can arise without an increase in the underlying rate. Likewise, a growing population can produce more absolute incidents even when individual risk declines. Absolute burden and population-normalized risk are both meaningful, but they answer different questions.\n\nSelecting only the indicators, years or regions showing deterioration risks cherry-picking. Choosing only improving homicide rates would make the opposite error. Violence is a broad construct with no unique global metric: homicide, nonfatal assault, armed conflict, domestic violence and coercion need separate definitions. The existence of war or crime does not demonstrate that a particular prediction has been fulfilled; ancient and modern societies have both experienced them. The Noah analogy also supports LD-004 and LD-006, so these are overlapping interpretations rather than three automatically independent predictions.",
+        "counterargument": "A defender may argue that Matthew 24:12 explicitly predicts increasing lawlessness, or that violence is the very reason for the flood and therefore a natural part of the Noah analogy. The record number of state-based conflicts in 2025 is genuine supporting evidence for a specifically defined recent increase in that metric. However, a measure of armed conflicts is not equivalent to all violence or biblical lawlessness; other indicators show decline. Neither the cited analogy nor the separate lawlessness verse establishes that this particular trend, in this particular era, is the intended sign. Any proposed supplementary prophecy must be assessed in its own context and timeframe.",
+        "conclusion": "Violence remains widespread and some organized-violence indicators have worsened, while other measures have improved. The cited passages do not specify a measurable increase in violence, a baseline or a modern timeframe. A selective interpretation of Noah's society combined with current news does not establish prophetic fulfilment or supernatural foreknowledge.",
+        "source_ids": [
+          "noah_violence_original",
+          "noah_2016_copy",
+          "population_apostasy",
+          "population_genesis",
+          "population_matthew_text",
+          "population_luke",
+          "population_nabre",
+          "population_luther",
+          "noah_genesis_net",
+          "noah_matthew_full",
+          "noah_violence_lexicon",
+          "violence_un2026",
+          "violence_ucdp2025",
+          "violence_ucdp_data",
+          "violence_historical",
+          "violence_historical_summary"
+        ],
+        "open_questions": [
+          "Retrieve full original explanatory note and verify specific Note/Link targets; direct access remains unavailable.",
+          "Define the claimant's metric of violence and proposed time window before evaluating further trends.",
+          "Compare longer global conflict, assault and victimization series with attention to changing definitions, coverage and uncertainty.",
+          "Evaluate Matthew 24:12 independently if introduced as an alternative claim."
+        ]
+      },
       "related_claims": [
         "LD-004",
         "LD-006"
       ],
-      "reviewed_on": null
+      "reviewed_on": "2026-12-09"
     },
     {
       "id": "LD-006",
       "source_group": "last_days",
       "source_number": 6,
       "title": "Increasing corruption",
-      "source_claim_summary": null,
+      "source_claim_summary": "The table labels the claim Increase in corruption and describes corruption as permeating every level of society, citing the same passages as LD-005. Indexed original text associates population growth and moral decline with widespread corruption and violence. The poster invokes Epstein, the World Economic Forum and the United Nations, but the inventory supplies no specific substantiated allegation or representative trend data about the latter two organizations. Exact full-note wording and linked targets remain unverified.",
       "poster_claim_summary": "Invokes Epstein, the WEF and the UN.",
       "scripture_as_cited": [
         {
@@ -748,19 +879,104 @@
           "url": "https://www.biblegateway.com/passage/?search=Genesis+6%3A11-13&version=NRSVUE"
         }
       ],
-      "research_status": "not_reviewed",
+      "research_status": "draft",
       "assessment": {
-        "textual_support": "not_assessed",
-        "fulfilment": "not_assessed",
-        "evidential_value": "not_assessed",
-        "issues": []
+        "textual_support": "interpretive_extension",
+        "fulfilment": "not_demonstrated",
+        "evidential_value": "not_established",
+        "issues": [
+          "unwarranted_analogy_extension",
+          "condition_trend_conflation",
+          "undefined_measurement",
+          "non_distinctive_prediction",
+          "retrospective_interpretation",
+          "selective_correspondence",
+          "unestablished_eschatological_timing",
+          "overlapping_claims",
+          "semantic_equivocation",
+          "anecdote_trend_conflation",
+          "perception_incidence_conflation",
+          "unsupported_generalization",
+          "metric_selection_bias"
+        ]
       },
-      "analysis": null,
+      "analysis": {
+        "biblical_context": [
+          {
+            "reference": "Genesis 4:1-24",
+            "url": "https://www.biblegateway.com/passage/?search=Genesis%204%3A1-24&version=NRSVUE"
+          },
+          {
+            "reference": "Genesis 6:5-13",
+            "url": "https://www.biblegateway.com/passage/?search=Genesis%206%3A5-13&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 24:3-14",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2024%3A3-14&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 24:34-44",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2024%3A34-44&version=NRSVUE"
+          },
+          {
+            "reference": "Luke 17:26-30",
+            "url": "https://www.biblegateway.com/passage/?search=Luke%2017%3A26-30&version=NRSVUE"
+          },
+          {
+            "reference": "Exodus 23:8",
+            "url": "https://www.biblegateway.com/passage/?search=Exodus%2023%3A8&version=NRSVUE"
+          },
+          {
+            "reference": "Deuteronomy 16:19",
+            "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2016%3A19&version=NRSVUE"
+          },
+          {
+            "reference": "Isaiah 1:21-23",
+            "url": "https://www.biblegateway.com/passage/?search=Isaiah%201%3A21-23&version=NRSVUE"
+          },
+          {
+            "reference": "Amos 5:11-12",
+            "url": "https://www.biblegateway.com/passage/?search=Amos%205%3A11-12&version=NRSVUE"
+          }
+        ],
+        "text_summary": "Genesis 6:11–13 describes pervasive moral corruption and violence in the flood narrative. Matthew 24:37 compares the coming with Noah's days, but its explicit explanation focuses on unpreparedness and sudden judgment. Neither passage states that measurable public-sector corruption will increase in the modern era.",
+        "literary_historical_context": "Genesis 6:5–13 portrays pervasive wrongdoing as the narrative's explanation for divine judgment, not a statistically measured increase over time. Matthew 24:36–44 expressly compares the coming with Noah's days in terms of ordinary activities, lack of awareness and sudden judgment. Luke 17:26–30 also uses Lot as an example of sudden judgment amid everyday life. The original claimant's related article Why Apostasy? itself emphasizes ignorance and unpreparedness when invoking Matthew 24:38–39. This does not exclude wider moral associations, but those require independent justification. Matthew 24:6–8 discusses wars and other events while saying the end is not yet; 24:12 separately speaks of increasing lawlessness in a context of persecution, betrayal, false prophets and declining love. That is a relevant counterargument, not the same prediction as the cited Noah analogy. The generational and temporal questions in Matthew 24:34–36 remain disputed. The analysis does not assume a particular resolution of the flood's historicity or the Olivet discourse's dating. Biblical texts also depict or prohibit practices associated with modern institutional corruption in other periods: Exodus 23:8 and Deuteronomy 16:19 prohibit bribes; Isaiah 1:23 condemns rulers pursuing bribes; Amos 5:12 condemns bribery and denial of justice. These texts establish that biblical writers recognized such practices long before modern institutions, not historical prevalence estimates.",
+        "original_language": "Genesis uses forms of the Hebrew root שָׁחַת (šāḥat), meaning to spoil, ruin, corrupt or destroy, here with moral and ethical force. NET notes a wordplay: the earth is corrupted and God announces its destruction using the same root. The root is not a technical term for bribery, abuse of public office or a modern governance indicator. Violence (ḥāmās) and moral corruption overlap in the narrative, weakening the assumption that LD-005 and LD-006 are statistically independent.",
+        "interpretation": "The claimant's modern use of corruption can refer to political bribery, financial misconduct, sexual exploitation, general moral wrongdoing or alleged institutional conspiracies. These are not interchangeable. The semantic bridge from Genesis's broad moral corruption to an empirically measurable governance variable must be justified rather than assumed. Even if the wider Noah analogy includes moral deterioration, Genesis gives no quantitative baseline or independently specified modern threshold. The original table's claim of corruption permeating every level is also stronger than evidence of some corruption in particular institutions.",
+        "empirical_verification": "Transparency International's CPI 2025, published February 2026, measures expert and business perceptions of public-sector corruption in 182 countries and territories, with higher scores indicating a cleaner perceived public sector. The reported global mean fell to 42/100, its lowest level in over a decade; 122 of 182 scored below 50. The report also identifies 31 countries with significant improvements since 2012. A genuine recent deterioration in the aggregate indicator is relevant evidence, not something to dismiss. The CPI measures perceptions rather than actual incidence, is comparable only from 2012 under its current method, and excludes private-sector corruption, money laundering and direct citizen experience, among other dimensions.\n\nThe UN SDG Report 2026 offers a complementary experience-based indicator: across 139 countries with recent data, approximately 17% of people who contacted a public official reported paying a bribe or being asked to pay one in the preceding year. The reported rates were 9% in high-income countries and 27% in low-income countries. These are cross-sectional comparisons using 2024 or latest available observations, not a global historical trend or evidence about all kinds of moral wrongdoing. Grand corruption involving elites is not captured by that survey measure. No comparable Noah-era corruption data exist.\n\nThe poster's reference to Epstein may point to a documented example of serious criminal wrongdoing, but a case alone cannot demonstrate rising prevalence. The mentions of the WEF and UN lack specified allegations and supporting evidence in the supplied inventory. No accusation of wrongdoing by either institution is endorsed merely because the poster names it. A systematic trend requires defined conduct, comparable observations and denominators rather than names of individuals or institutions.",
+        "logical_analysis": "The argument moves from broad biblical moral corruption to a modern, narrower institutional meaning, and then from particular examples to a generalized global trend. That semantic shift can constitute equivocation if the different meanings are treated as identical without justification. Documented misconduct demonstrates existence; an increase in discovered scandals does not necessarily establish a rise in underlying incidence. Detection, enforcement, disclosure and media attention change the number of cases known.\n\nA contemporary worsening CPI average can support a bounded claim about perceived public-sector corruption, but cannot establish increasing moral depravity throughout human history or corruption at every level of every society. Cross-sectional differences in bribery experience are not evidence of a temporal increase. A claim with no metric, threshold or timeframe risks becoming unfalsifiable: deterioration is treated as fulfilment while contrary observations can be dismissed. Even if a well-defined corruption measure increases, the connection to the timing of the Son of Man's coming remains unestablished. LD-004, LD-005 and LD-006 rely on one analogy, and their indicators may correlate; counting them as independent fulfilled predictions overstates the evidence.",
+        "counterargument": "A defender may reasonably maintain that Genesis's moral corruption includes modern institutional misconduct and that the CPI's recent decline supports concern about worsening corruption. The broad analogy may carry moral associations beyond the explicitly stated suddenness of judgment. Those possibilities do not specify which measure represents the prophecy, what magnitude of deterioration is required or why the modern period is uniquely identified. The CPI's limitations do not mean it is useless; they mean its results must be interpreted within scope. The existence and seriousness of documented abuse are not in dispute when independently verified, but a claim of prophetic fulfilment requires additional evidence.",
+        "conclusion": "Corruption is real and the recent CPI results warrant concern, but the evidence does not establish a uniquely modern, universal increase in the broad moral corruption described in Genesis. The biblical analogy does not explicitly predict a modern governance trend, and neither individual scandals nor institutional references establish one. Prophetic fulfilment and evidential value remain unestablished.",
+        "source_ids": [
+          "noah_violence_original",
+          "noah_2016_copy",
+          "population_apostasy",
+          "population_genesis",
+          "population_matthew_text",
+          "population_luke",
+          "population_nabre",
+          "population_luther",
+          "noah_genesis_net",
+          "noah_matthew_full",
+          "noah_corruption_lexicon",
+          "noah_wordplay",
+          "corruption_cpi2025",
+          "corruption_cpi_findings",
+          "corruption_cpi_method",
+          "violence_un2026"
+        ],
+        "open_questions": [
+          "Verify the full original note and exact linked articles; indexed excerpts do not establish all supporting arguments.",
+          "Ask for specific, independently verifiable allegations underlying the poster's institutional references before evaluating them.",
+          "Define corruption, the time period, denominator and comparable evidence; investigate separate bribery, governance and disclosure datasets.",
+          "Examine whether the claimant distinguishes broad moral judgments from measurable institutional corruption."
+        ]
+      },
       "related_claims": [
         "LD-004",
         "LD-005"
       ],
-      "reviewed_on": null
+      "reviewed_on": "2026-12-09"
     },
     {
       "id": "LD-007",

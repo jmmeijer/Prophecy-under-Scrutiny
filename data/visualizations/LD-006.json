@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-006",
+  "figures": [
+    {
+      "id": "ld006-condition-trend",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "A condition is not a trend",
+      "caption": "The cited texts supply no measured baseline or modern threshold.",
+      "description": "Contrasts the textual condition with the additional trend and timing assertions.",
+      "source_ids": [
+        "noah_genesis_net",
+        "population_matthew_text",
+        "population_luke"
+      ],
+      "columns": [
+        "Question",
+        "What is established by the cited text?",
+        "Additional claim requiring evidence"
+      ],
+      "rows": [
+        [
+          "Condition",
+          "Corruption is portrayed as widespread in Noah's days.",
+          "Equivalent conditions in a specified modern population."
+        ],
+        [
+          "Trend",
+          "No measured rate or historical baseline.",
+          "A comparable increase over time."
+        ],
+        [
+          "Timing",
+          "Matthew emphasizes unexpected judgment.",
+          "That this trend uniquely identifies the end times."
+        ]
+      ]
+    },
+    {
+      "id": "ld006-meaning",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Two meanings of corruption",
+      "caption": "A broad moral description cannot automatically be equated with a modern index.",
+      "description": "Compares the Hebrew narrative use and modern governance measures.",
+      "source_ids": [
+        "noah_genesis_net",
+        "noah_wordplay",
+        "corruption_cpi_method"
+      ],
+      "columns": [
+        "Genesis 6",
+        "Modern CPI"
+      ],
+      "rows": [
+        [
+          "Moral ruin and wrongdoing",
+          "Perceived public-sector corruption"
+        ],
+        [
+          "Root also used for destruction",
+          "Composite indicator of expert and business assessments"
+        ],
+        [
+          "No numerical scale",
+          "0–100; higher indicates cleaner perceived public sector"
+        ],
+        [
+          "No historical baseline",
+          "Comparable country scores from 2012"
+        ]
+      ]
+    },
+    {
+      "id": "ld006-cpi",
+      "type": "summary",
+      "section": "empirical_verification",
+      "title": "CPI 2025: genuine concerns, limited scope",
+      "caption": "CPI measures perceptions of public-sector corruption; it is not an all-history measure of moral conduct.",
+      "description": "Global average 42 out of 100, 122 of 182 jurisdictions below 50, and 31 countries significantly improved since 2012.",
+      "source_ids": [
+        "corruption_cpi2025",
+        "corruption_cpi_findings",
+        "corruption_cpi_method"
+      ],
+      "items": [
+        {
+          "label": "Global mean",
+          "text": "42/100 — lowest in over a decade.",
+          "status": "observed"
+        },
+        {
+          "label": "Below 50",
+          "text": "122 of 182 countries and territories.",
+          "status": "observed"
+        },
+        {
+          "label": "Significant improvement",
+          "text": "31 countries since 2012.",
+          "status": "observed"
+        },
+        {
+          "label": "Scope",
+          "text": "Perceived public-sector corruption, not every form of wrongdoing.",
+          "status": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "ld006-bribery",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Reported bribery experience by income group",
+      "caption": "UN SDG Report 2026, 2024 or latest available observations. Cross-sectional rates, not a trend; excludes grand corruption.",
+      "description": "Nine percent in high-income countries and 27 percent in low-income countries reported bribery experience when contacting an official.",
+      "source_ids": [
+        "violence_un2026"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of people contacting officials",
+      "points": [
+        {
+          "label": "High-income countries",
+          "value": 9
+        },
+        {
+          "label": "Low-income countries",
+          "value": 27
+        }
+      ]
+    },
+    {
+      "id": "ld006-inference",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "From existence to prophetic fulfilment",
+      "caption": "Neither the existence of corruption nor selected examples establish a trend or its prophetic significance.",
+      "description": "The argument requires two additional premises: a demonstrated trend and a demonstrated connection to the prophecy.",
+      "source_ids": [
+        "noah_violence_original",
+        "noah_genesis_net",
+        "population_matthew_text",
+        "population_luke",
+        "corruption_cpi_method"
+      ],
+      "nodes": [
+        {
+          "id": "condition",
+          "type": "premise",
+          "text": "Corruption exists today."
+        },
+        {
+          "id": "trend",
+          "type": "assumption",
+          "text": "Corruption is increasing by a defined, comparable measure."
+        },
+        {
+          "id": "sign",
+          "type": "assumption",
+          "text": "The biblical text predicts this particular modern trend as an end-time sign."
+        },
+        {
+          "id": "conclusion",
+          "type": "invalid_conclusion",
+          "text": "The prophecy is fulfilled."
+        }
+      ],
+      "edges": [
+        {
+          "from": "condition",
+          "to": "trend",
+          "type": "invalid",
+          "label": "Existence ≠ trend"
+        },
+        {
+          "from": "trend",
+          "to": "sign",
+          "type": "invalid",
+          "label": "Trend ≠ prophetic link"
+        },
+        {
+          "from": "sign",
+          "to": "conclusion",
+          "type": "assumes",
+          "label": "Still needs fulfilment criteria"
+        }
+      ]
+    },
+    {
+      "id": "ld006-evidence",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Scandal, detection and prevalence",
+      "caption": "A documented case can establish misconduct but cannot on its own establish a population trend.",
+      "description": "Distinguishes individual cases, recorded incidents, perceptions and comparable incidence.",
+      "source_ids": [
+        "corruption_cpi_method",
+        "violence_un2026",
+        "noah_violence_original"
+      ],
+      "columns": [
+        "Evidence",
+        "Supports",
+        "Does not by itself establish"
+      ],
+      "rows": [
+        [
+          "Verified individual case",
+          "Existence of specific wrongdoing.",
+          "Widespread or increasing corruption."
+        ],
+        [
+          "More exposed cases",
+          "More identified misconduct.",
+          "More underlying misconduct; detection can change."
+        ],
+        [
+          "Lower CPI score",
+          "Worsening perceived public-sector corruption within scope.",
+          "All moral corruption across history."
+        ],
+        [
+          "Repeated comparable experience surveys",
+          "Change in the measured experience.",
+          "Prophetic timing or fulfilment."
+        ]
+      ]
+    }
+  ]
+}
