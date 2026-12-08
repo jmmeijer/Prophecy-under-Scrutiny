@@ -19,7 +19,7 @@ Install Deno 2.8.x (the version line used by CI). The committed deno.lock record
 The validator is run with read permission limited to data/. Astro's npm-compatible CLI runs with broader permissions through deno task; the build is not fully sandboxed. Dependency lifecycle scripts are not blanket-enabled; investigate any package-specific requirements before granting them.
 
 ## Research
-The initial JSON contains three unreviewed smoke-test records. The existing 147-entry starter inventory and FT-037 draft have not yet been imported; replace data/claims.json with the reviewed import, preserving source IDs. The source list has 28 last-days entries and 119 future predictions. See research/methodology.md.
+The initial research inventory contains 147 entries: 28 last-days claims and 119 future predictions, preserving source IDs. One entry (FT-037) contains a draft analysis; the remaining entries are unreviewed. The inventory is paraphrased from the supplied list, and original source arguments still require individual verification. See research/methodology.md.
 
 Use NRSVUE links to BibleGateway; do not assume future events are fulfilled. Separate textual support, fulfilment and evidential significance. Do not copy extensive copyrighted translation text. BibleGateway API authentication and licensing remain to be verified; do not expose tokens in the browser.
 

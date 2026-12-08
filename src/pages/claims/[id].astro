@@ -7,18 +7,45 @@ export function getStaticPaths() {
 }
 const {claim} = Astro.props;
 const source = data.sources[claim.source_group as 'last_days' | 'future'];
+const analysis = claim.analysis;
+const registry = data.sources as Record<string, {title:string;url:string}>;
+const contextSections = [
+  ['Text summary','text_summary'],
+  ['Literary and historical context','literary_historical_context'],
+  ['Original language','original_language'],
+  ['Interpretation','interpretation'],
+  ['Empirical verification','empirical_verification'],
+  ['Logical assessment','logical_analysis'],
+  ['Counterargument','counterargument'],
+  ['Conclusion','conclusion']
+] as const;
 ---
-<BaseLayout title={claim.title} description={claim.poster_claim_summary ?? claim.title}>
+<BaseLayout title={claim.title} description={claim.title + ' — research status: ' + claim.research_status}>
   <a href={sitePath('claims/')}>All claims</a>
   <p class="eyebrow">{claim.id} · {claim.research_status.replaceAll('_',' ')}</p>
   <h1>{claim.title}</h1>
-  <h2>Claim under investigation</h2>
-  <p>{claim.poster_claim_summary ?? 'Not recorded yet.'}</p>
+  <p>Claim under investigation, not an assertion of fact.</p>
   <h2>Original source</h2>
   <p><a href={source.url}>{source.title}</a> — entry {claim.source_number}</p>
+  <p>{claim.source_claim_summary ?? 'Detailed source argument not yet reviewed.'}</p>
+  {claim.poster_claim_summary && <><h2>Poster’s additions or framing</h2><p>{claim.poster_claim_summary}</p></>}
   <h2>Scripture as cited</h2>
   <ul>{claim.scripture_as_cited.map(s=><li><a href={bibleGateway(s.reference)}>{s.reference} (NRSVUE)</a></li>)}</ul>
+  {'citation_note' in claim && claim.citation_note && <p>{claim.citation_note}</p>}
+  {analysis && <>
+    <h2>{claim.research_status === 'draft' ? 'Draft research analysis' : 'Research analysis'}</h2>
+    <p>{claim.research_status === 'draft' ? 'Preliminary analysis; further research and review are pending.' : 'See the cited sources and limitations below.'}</p>
+    <h3>Wider biblical context</h3>
+    <ul>{analysis.biblical_context.map(s=><li><a href={bibleGateway(s.reference)}>{s.reference} (NRSVUE)</a></li>)}</ul>
+    {contextSections.map(([label,key])=>analysis[key] && <><h3>{label}</h3><p>{analysis[key]}</p></>)}
+    <h3>Research sources</h3>
+    <ul>{analysis.source_ids.filter(id=>registry[id]).map(id=><li><a href={registry[id].url}>{registry[id].title}</a></li>)}</ul>
+    <h3>Open questions</h3>
+    <ul>{analysis.open_questions.map(q=><li>{q}</li>)}</ul>
+  </>}
   <h2>Assessment</h2>
   <dl>{Object.entries(claim.assessment).filter(([key])=>key!=='issues').map(([key,value])=><><dt>{key.replaceAll('_',' ')}</dt><dd>{String(value).replaceAll('_',' ')}</dd></>)}</dl>
-  <p>Research is pending. No conclusion is implied by inclusion in the inventory.</p>
+  {claim.assessment.issues.length>0 && <><h3>Identified issues</h3><ul>{claim.assessment.issues.map(issue=><li>{issue.replaceAll('_',' ')}</li>)}</ul></>}
+  {claim.research_status === 'not_reviewed' && <p>Research is pending. No conclusion is implied by inclusion in the inventory.</p>}
+  {claim.related_claims.length>0 && <><h2>Related claims</h2><ul>{claim.related_claims.map(id=><li><a href={sitePath('claims/'+id+'/')}>{id} — {data.claims.find(c=>c.id===id)?.title}</a></li>)}</ul></>}
 </BaseLayout>
