@@ -1,17 +1,41 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { sitePath } from '../lib/paths';
+import { label } from '../lib/presentation';
 import data from '../../data/claims.json';
 const draftCount = data.claims.filter(c => c.research_status === 'draft').length;
 const unreviewedCount = data.claims.filter(c => c.research_status === 'not_reviewed').length;
 const reviewedCount = data.claims.filter(c => c.research_status === 'reviewed').length;
+const featured = data.claims.filter(c=>c.analysis).slice(0,3);
+const groups=[{name:'Last-days claims',count:data.claims.filter(c=>c.source_group==='last_days').length,key:'last_days',description:'Claims about contemporary events and supposed signs of the end times.'},{name:'Future predictions',count:data.claims.filter(c=>c.source_group==='future').length,key:'future',description:'Predictions in a proposed eschatological timeline, assessed separately from evidence of fulfilment.'}];
 ---
-<BaseLayout title="Home">
-  <p class="eyebrow">Research project · Work in progress</p>
-  <h1>Prophecy Under Scrutiny</h1>
-  <p class="lead">What does the text predict, what has actually happened, and what does the evidence establish?</p>
-  <p>Our investigation distinguishes biblical text, interpretation, alleged fulfilment and independent verification. Conclusions follow evidence, not the other way around.</p>
-  <p>{data.claims.length} inventoried claims · {draftCount} draft analyses · {reviewedCount} reviewed · {unreviewedCount} awaiting review.</p>
-  <p>Inclusion in the inventory does not imply either fulfilment or failure.</p>
-  <a class="action" href={sitePath('claims/')}>Explore the claim inventory</a>
+<BaseLayout title="Home" wide>
+  <section class="hero">
+    <div class="hero-ornament" aria-hidden="true">
+      <svg viewBox="0 0 480 480" fill="none"><g stroke="#c6a462" stroke-width="1.2"><path d="M112 42H54V438h58M366 42h58v396h-58"/><path d="M103 106h268M103 140h223M103 174h250M103 208h185M103 242h268M103 276h209M103 310h250M103 344h177M103 378h239" opacity=".6"/><path d="M91 232h296v20H91z" fill="#c6a462" fill-opacity=".09"/><circle cx="367" cy="106" r="8"/><path d="M367 96V73h43M79 242H39v-56" opacity=".6"/></g><g stroke="#edf0ee" opacity=".2"><path d="M54 18v444M424 18v444M26 42h426M26 438h426"/><circle cx="240" cy="240" r="203"/><circle cx="240" cy="240" r="170"/></g></svg>
+    </div>
+    <div class="hero-inner">
+      <p class="eyebrow hero-kicker">An independent biblical prophecy evidence audit</p>
+      <div class="hero-bracket"><h1>Biblical prophecy,<br />under scrutiny.</h1></div>
+      <p class="hero-lead">What does the text predict, what has actually happened, and what does the evidence establish?</p>
+      <div class="actions"><a class="button button--primary" href={sitePath('claims/')}>Explore the claims <span aria-hidden="true">→</span></a><a class="button button--outline-light" href={sitePath('methodology/')}>Our methodology</a></div>
+    </div>
+  </section>
+  <section class="home-section method-strip" aria-label="Research principles">
+    <div><span class="method-number">01 / TEXT</span><h2>Read in context</h2><p>Distinguish what the passage says from what an interpreter proposes.</p></div>
+    <div><span class="method-number">02 / CONTEXT</span><h2>Establish the history</h2><p>Examine language, genre, dating and the original audience.</p></div>
+    <div><span class="method-number">03 / EVIDENCE</span><h2>Test the claim</h2><p>Verify fulfilment independently and consider alternative explanations.</p></div>
+  </section>
+  <section class="home-section">
+    <div class="section-heading"><div><p class="eyebrow">The inventory</p><h2>Explore the evidence</h2></div><a href={sitePath('claims/')}>All claims →</a></div>
+    <div class="stats-grid" aria-label="Research progress">
+      {[['Inventoried claims',data.claims.length],['Awaiting review',unreviewedCount],['Draft analyses',draftCount],['Reviewed',reviewedCount]].map(([name,value])=><div><strong>{value}</strong><span>{name}</span></div>)}
+    </div>
+    <div class="group-grid">{groups.map(g=><a class="editorial-card" href={sitePath('claims/?group='+g.key)}><span class="eyebrow">{g.count} entries</span><h3>{g.name} <span aria-hidden="true">→</span></h3><p>{g.description}</p></a>)}</div>
+    <p class="fineprint">The inventory is based on the supplied list. Inclusion does not imply either fulfilment or failure.</p>
+  </section>
+  {featured.length>0 && <section class="home-section">
+    <div class="section-heading"><div><p class="eyebrow">From the research desk</p><h2>Research in progress</h2></div><a href={sitePath('research/')}>Research index →</a></div>
+    <div class="group-grid">{featured.map(c=><a class="editorial-card research-card" href={sitePath('claims/'+c.id+'/')}><span class="status-tag" data-status={c.research_status}>{label(c.research_status)}</span><p class="eyebrow">{c.id} · {c.scripture_as_cited[0]?.reference}</p><h3>{c.title}</h3><p>{c.analysis?.text_summary}</p><span class="read-more">Read analysis →</span></a>)}</div>
+  </section>}
 </BaseLayout>

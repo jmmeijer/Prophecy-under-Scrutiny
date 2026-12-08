@@ -1,0 +1,12 @@
+---
+import { sitePath } from '../lib/paths';
+const { footer = false } = Astro.props;
+---
+<a class:list={['brand',footer && 'brand--footer']} href={sitePath()} aria-label="Prophecy Under Scrutiny home">
+  <svg class="brand-mark" viewBox="0 0 64 48" fill="none" aria-hidden="true">
+    <path d="M13 5H5v38h8M51 5h8v38h-8" stroke="currentColor" stroke-width="2.7"/>
+    <path d="M18 14h25M18 24h18M18 34h25" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M40 24h8" stroke="#B89A62" stroke-width="3"/><circle cx="48" cy="12" r="2" fill="#B89A62"/>
+  </svg>
+  <span>Prophecy <em>under</em> Scrutiny</span>
+</a>

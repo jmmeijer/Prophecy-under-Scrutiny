@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import data from '../../data/claims.json';
+---
+<BaseLayout title="Sources">
+  <header class="page-heading"><p class="eyebrow">Transparency</p><h1>Sources and references</h1><p class="lead">The original claim lists, scripture translation and registered research sources.</p></header>
+  <article class="research-article prose">
+    <h2>Original claim lists</h2>
+    <ul class="reference-list"><li><a href={data.sources.last_days.url}>{data.sources.last_days.title}</a></li><li><a href={data.sources.future.url}>{data.sources.future.title}</a></li></ul>
+    <p>{data.scope_note}</p>
+    <h2>Scripture translation</h2><p>Our default translation is the New Revised Standard Version Updated Edition (NRSVUE). Passage links lead to <a href={data.sources.bible.url}>BibleGateway</a>. Cited passages and broader contextual references are kept separate.</p>
+    <h2>Registered research sources</h2><ul class="reference-list">{Object.entries(data.sources).filter(([id])=>!['last_days','future','bible'].includes(id)).map(([id,s])=><li><a href={s.url}>{s.title}</a></li>)}</ul>
+    <p>Source registration does not imply endorsement. Individual analyses describe the relevance and limitations of each source.</p>
+  </article>
+</BaseLayout>
