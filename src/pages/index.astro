@@ -1,5 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { Picture } from 'astro:assets';
+import heroImage from '../assets/images/celsus-1920.jpg';
+import asset from '../../data/assets.json';
 import { sitePath } from '../lib/paths';
 import { label } from '../lib/presentation';
 import data from '../../data/claims.json';
@@ -11,8 +14,8 @@ const groups=[{name:'Last-days claims',count:data.claims.filter(c=>c.source_grou
 ---
 <BaseLayout title="Home" wide>
   <section class="hero">
-    <div class="hero-ornament" aria-hidden="true">
-      <svg viewBox="0 0 480 480" fill="none"><g stroke="#c6a462" stroke-width="1.2"><path d="M112 42H54V438h58M366 42h58v396h-58"/><path d="M103 106h268M103 140h223M103 174h250M103 208h185M103 242h268M103 276h209M103 310h250M103 344h177M103 378h239" opacity=".6"/><path d="M91 232h296v20H91z" fill="#c6a462" fill-opacity=".09"/><circle cx="367" cy="106" r="8"/><path d="M367 96V73h43M79 242H39v-56" opacity=".6"/></g><g stroke="#edf0ee" opacity=".2"><path d="M54 18v444M424 18v444M26 42h426M26 438h426"/><circle cx="240" cy="240" r="203"/><circle cx="240" cy="240" r="170"/></g></svg>
+    <div class="hero-photo" aria-hidden="true">
+      <Picture src={heroImage} formats={['avif','webp']} fallbackFormat="jpeg" widths={[480,768,1024,1440,1920]} sizes="100vw" alt="" loading="eager" fetchpriority="high" decoding="async" class="hero-image" />
     </div>
     <div class="hero-inner">
       <p class="eyebrow hero-kicker">An independent biblical prophecy evidence audit</p>
@@ -20,6 +23,7 @@ const groups=[{name:'Last-days claims',count:data.claims.filter(c=>c.source_grou
       <p class="hero-lead">What does the text predict, what has actually happened, and what does the evidence establish?</p>
       <div class="actions"><a class="button button--primary" href={sitePath('claims/')}>Explore the claims <span aria-hidden="true">→</span></a><a class="button button--outline-light" href={sitePath('methodology/')}>Our methodology</a></div>
     </div>
+    <p class="hero-credit"><span>{asset.subject}, {asset.location}</span><span class="credit-separator" aria-hidden="true"> · </span><a href={asset.sourceUrl}>Photo: {asset.photographer} / {asset.provider}</a></p>
   </section>
   <section class="home-section method-strip" aria-label="Research principles">
     <div><span class="method-number">01 / TEXT</span><h2>Read in context</h2><p>Distinguish what the passage says from what an interpreter proposes.</p></div>
