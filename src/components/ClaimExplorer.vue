@@ -2,22 +2,23 @@
 import { computed, onMounted, ref, watch } from 'vue';
 import { categories, issues, getIssue, categoryStyle } from '../lib/issues';
 import { groupLabel, label } from '../lib/presentation';
-type Claim={id:string;title:string;source_group:string;research_status:string;scripture_as_cited:{reference:string}[];issues:string[]};
+import manifest from '../../data/collections.json';
+type Claim={id:string;title:string;source_group:string;research_status:string;scripture_as_cited:{reference:string}[];fulfilment_scripture_as_cited:{reference:string}[];issues:string[]};
 const props=defineProps<{claims:Claim[];base:string}>();
 const query=ref(''),group=ref('all'),status=ref('all'),sort=ref('source'),category=ref('all'),issue=ref('all');
 const categoryOptions=Object.entries(categories);
 const issueOptions=computed(()=>Object.entries(issues).filter(([,i])=>category.value==='all'||i.category===category.value).sort(([,a],[,b])=>a.label.localeCompare(b.label)));
 watch(category,()=>{if(issue.value!=='all'&&category.value!=='all'&&getIssue(issue.value).category!==category.value)issue.value='all';});
 function claimCategories(c:Claim){return [...new Set(c.issues.map(id=>getIssue(id).category))];}
-const groups=computed(()=>[{key:'all',name:'All claims',count:props.claims.length},{key:'last_days',name:'Last days',count:props.claims.filter(c=>c.source_group==='last_days').length},{key:'future',name:'Future predictions',count:props.claims.filter(c=>c.source_group==='future').length}]);
+const groups=computed(()=>[{key:'all',name:'All claims',count:props.claims.length},...manifest.collections.map(g=>({key:g.key,name:g.short_name,count:props.claims.filter(c=>c.source_group===g.key).length}))]);
 const filtered=computed(()=>{
   const q=query.value.trim().toLowerCase();
-  const result=props.claims.filter(c=>(group.value==='all'||c.source_group===group.value)&&(status.value==='all'||c.research_status===status.value)&&(category.value==='all'||claimCategories(c).includes(category.value))&&(issue.value==='all'||c.issues.includes(issue.value))&&[c.id,c.title,...c.scripture_as_cited.map(s=>s.reference),...c.issues.map(id=>getIssue(id).label)].join(' ').toLowerCase().includes(q));
+  const result=props.claims.filter(c=>(group.value==='all'||c.source_group===group.value)&&(status.value==='all'||c.research_status===status.value)&&(category.value==='all'||claimCategories(c).includes(category.value))&&(issue.value==='all'||c.issues.includes(issue.value))&&[c.id,c.title,...c.scripture_as_cited.map(s=>s.reference),...c.fulfilment_scripture_as_cited.map(s=>s.reference),...c.issues.map(id=>getIssue(id).label)].join(' ').toLowerCase().includes(q));
   if(sort.value==='title') result.sort((a,b)=>a.title.localeCompare(b.title));
   if(sort.value==='status') {const order:Record<string,number>={reviewed:0,draft:1,not_reviewed:2};result.sort((a,b)=>(order[a.research_status]??3)-(order[b.research_status]??3));}
   return result;
 });
-onMounted(()=>{const params=new URLSearchParams(location.search),g=params.get('group'),cat=params.get('category'),i=params.get('issue');if(g==='last_days'||g==='future')group.value=g;if(cat&&Object.hasOwn(categories,cat))category.value=cat;if(i&&Object.hasOwn(issues,i)){issue.value=i;if(category.value!=='all'&&getIssue(i).category!==category.value)category.value=getIssue(i).category;}});
+onMounted(()=>{const params=new URLSearchParams(location.search),g=params.get('group'),cat=params.get('category'),i=params.get('issue');if(g&&manifest.collections.some(c=>c.key===g))group.value=g;if(cat&&Object.hasOwn(categories,cat))category.value=cat;if(i&&Object.hasOwn(issues,i)){issue.value=i;if(category.value!=='all'&&getIssue(i).category!==category.value)category.value=getIssue(i).category;}});
 function clear(){query.value='';group.value='all';status.value='all';sort.value='source';category.value='all';issue.value='all';}
 </script>
 <template>
@@ -49,7 +50,7 @@ function clear(){query.value='';group.value='all';status.value='all';sort.value=
           <tr v-for="claim in filtered" :key="claim.id">
             <td class="claim-id">{{ claim.id }}</td>
             <td class="claim-title"><a :href="base+'claims/'+claim.id+'/'">{{ claim.title }} <span aria-hidden="true" class="row-arrow">→</span></a><div v-if="claim.issues.length" class="claim-issue-indicators"><a v-for="id in claimCategories(claim)" :key="id" class="claim-category-icon" :style="categoryStyle(id)" :href="base+'claims/'+claim.id+'/#identified-issues'" :aria-label="categories[id].label+' — view identified issues'" :title="categories[id].label"><svg class="issue-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use :href="base+'assets/issue-icons.svg#'+categories[id].icon"/></svg></a><span class="claim-issue-count">{{ claim.issues.length }} issues</span></div></td>
-            <td class="claim-scripture">{{ claim.scripture_as_cited.map(s=>s.reference).join('; ') }}</td>
+            <td class="claim-scripture">{{ claim.scripture_as_cited.map(s=>s.reference).join('; ') }}<small v-if="claim.fulfilment_scripture_as_cited.length" class="fineprint" style="display:block;margin-top:.35rem">Claimed fulfilment: {{ claim.fulfilment_scripture_as_cited.map(s=>s.reference).join('; ') }}</small></td>
             <td class="claim-group">{{ groupLabel(claim.source_group) }}</td>
             <td class="claim-status"><span class="status-tag" :data-status="claim.research_status">{{ label(claim.research_status) }}</span></td>
           </tr>

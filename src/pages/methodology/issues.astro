@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import IssueIcon from '../../components/IssueIcon.astro';
 import { categories, issues, categoryStyle, issueCounts } from '../../lib/issues';
 import { sitePath } from '../../lib/paths';
-import data from '../../../data/claims.json';
+import data from '../../lib/claim-data';
 const counts=issueCounts(data.claims);
 const categoryEntries=Object.entries(categories);
 const entries=Object.entries(issues);

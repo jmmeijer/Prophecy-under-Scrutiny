@@ -4,7 +4,7 @@ import IssueList from '../../components/IssueList.astro';
 import IssueBadge from '../../components/IssueBadge.astro';
 import AnalysisSection from '../../components/visualizations/AnalysisSection.astro';
 import { figuresFor } from '../../lib/visualizations';
-import data from '../../../data/claims.json';
+import data from '../../lib/claim-data';
 import standard from '../../../data/evaluation-standard.json';
 import { bibleGateway, sitePath } from '../../lib/paths';
 import { label, groupLabel } from '../../lib/presentation';
@@ -12,7 +12,8 @@ export function getStaticPaths() {
   return data.claims.map(claim => ({params:{id:claim.id}, props:{claim}}));
 }
 const {claim} = Astro.props;
-const source = data.sources[claim.source_group as 'last_days' | 'future'];
+const collection = data.collections.find(g=>g.key===claim.source_group)!;
+const source = data.sources[collection.source_id];
 const analysis = claim.analysis;
 const criterionReview = (claim.assessment as typeof claim.assessment & {standard_review?:{version:string;criteria:Record<string,{status:string;reason:string;source_ids:string[]}>}}).standard_review;
 const criteria=standard.stages.flatMap(stage=>stage.criteria);
@@ -38,7 +39,8 @@ const dimensions = [
       <section id="overview"><h2>Overview</h2><h3>Original source</h3><p><a href={source.url}>{source.title}</a> — entry {claim.source_number}</p><p>{claim.source_claim_summary ?? 'Detailed source argument not yet reviewed.'}</p>
         {claim.poster_claim_summary && <><h3>Poster’s additions or framing</h3><p>{claim.poster_claim_summary}</p></>}
       </section>
-      <section id="scripture"><h2>Scripture</h2><div class="scripture-panel"><p class="eyebrow">Passages cited by the claimant</p><ul>{claim.scripture_as_cited.map(s=><li><a href={bibleGateway(s.reference)}>{s.reference} <span aria-hidden="true">↗</span></a></li>)}</ul><p class="fineprint">NRSVUE · BibleGateway</p></div>
+      <section id="scripture"><h2>Scripture</h2><div class="scripture-panel" data-scripture-role="prediction"><p class="eyebrow">{collection.requires_fulfilment_scripture ? "Passages presented as prophecy" : "Passages cited by the claimant"}</p><ul>{claim.scripture_as_cited.map(s=><li><a href={s.url}>{s.reference} <span aria-hidden="true">↗</span></a></li>)}</ul><p class="fineprint">NRSVUE · BibleGateway</p></div>
+      {claim.fulfilment_scripture_as_cited?.length && <div class="scripture-panel" data-scripture-role="claimed-fulfilment"><p class="eyebrow">Passages presented as fulfilment</p><ul>{claim.fulfilment_scripture_as_cited.map(s=><li><a href={s.url}>{s.reference} <span aria-hidden="true">↗</span></a></li>)}</ul><p class="fineprint">NRSVUE · BibleGateway. These are the claimant's proposed fulfilment references, not independently verified evidence.</p></div>}
       {'citation_note' in claim && claim.citation_note && <p class="research-note">{claim.citation_note}</p>}
       {analysis && <div class="scripture-panel context-panel"><p class="eyebrow">Read in wider context</p><ul>{analysis.biblical_context.map(s=><li><a href={bibleGateway(s.reference)}>{s.reference} <span aria-hidden="true">↗</span></a></li>)}</ul><p class="fineprint">Context references are distinct from the claimant’s citations.</p></div>}</section>
       {analysis && <>

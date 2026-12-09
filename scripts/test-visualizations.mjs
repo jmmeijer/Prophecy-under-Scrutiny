@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readClaims } from './read-claims.mjs';
 import { chromium } from 'playwright';
 const dist=new URL('../dist/',import.meta.url),prefix='/Prophecy-under-Scrutiny/';
 const mime={html:'text/html; charset=utf-8',js:'text/javascript; charset=utf-8',mjs:'text/javascript; charset=utf-8',css:'text/css; charset=utf-8',json:'application/json',svg:'image/svg+xml',avif:'image/avif',webp:'image/webp',jpg:'image/jpeg',jpeg:'image/jpeg',png:'image/png',woff2:'font/woff2'};
@@ -54,7 +55,7 @@ try{
     await page.waitForURL('**/claims/?issue=circular_reasoning');
     await page.waitForFunction(()=>document.querySelector('#claim-issue')?.value==='circular_reasoning');
     const registry=JSON.parse(await Deno.readTextFile(new URL('../data/methodological-issues.json',import.meta.url)));
-    const claims=JSON.parse(await Deno.readTextFile(new URL('../data/claims.json',import.meta.url))).claims;
+    const claims=(await readClaims()).claims;
     const expected=claims.filter(c=>c.assessment.issues.includes('circular_reasoning')).length;
     await page.waitForFunction(n=>document.querySelectorAll('.claim-table tbody tr').length===n,expected);
     assert.ok(expected>0);
@@ -64,6 +65,15 @@ try{
     await page.waitForFunction(n=>document.querySelectorAll('.claim-table tbody tr').length===n,categoryCount);
     await page.locator('.explorer-controls button.text-button').click();
     await page.waitForFunction(n=>document.querySelectorAll('.claim-table tbody tr').length===n,claims.length);
+    await noOverflow(page);
+    await page.goto(base+'claims/?group=messianic');
+    const messianicCount=claims.filter(c=>c.source_group==='messianic').length;
+    await page.waitForFunction(n=>document.querySelectorAll('.claim-table tbody tr').length===n,messianicCount);
+    await page.locator('#claim-search').fill('Galatians 4:4-5');
+    await page.waitForFunction(n=>[...document.querySelectorAll('.claim-table tbody tr')].some(r=>r.textContent.includes('MP-001'))&&document.querySelectorAll('.claim-table tbody tr').length<n,messianicCount);
+    await page.goto(base+'claims/MP-001/');
+    assert.ok(await page.locator('[data-scripture-role="prediction"]').getByText('Genesis 3:15').isVisible());
+    assert.ok(await page.locator('[data-scripture-role="claimed-fulfilment"]').getByText('Galatians 4:4-5').isVisible());
     await noOverflow(page);
     await page.goto(base+'claims/LD-018/');
     const issue=page.locator('details[data-issue="circular_reasoning"]');

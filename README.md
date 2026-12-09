@@ -19,7 +19,9 @@ Install Deno 2.8.x (the version line used by CI). The committed deno.lock record
 The validator is run with read permission limited to data/. Astro's npm-compatible CLI runs with broader permissions through deno task; the build is not fully sandboxed. Dependency lifecycle scripts are not blanket-enabled; investigate any package-specific requirements before granting them.
 
 ## Research
-The initial research inventory contains 147 entries: 28 last-days claims and 119 future predictions, preserving source IDs. One entry (FT-037) contains a draft analysis; the remaining entries are unreviewed. The inventory is paraphrased from the supplied list, and original source arguments still require individual verification. See research/methodology.md.
+The research inventory currently includes 503 records: 28 Last Days, 119 future predictions and 356 messianic claims. The original 147 records retain their research status and stable IDs. The new messianic claims are awaiting review. The inventory paraphrases the claimant's interpretations and separates prediction references from claimed fulfilment references. See research/methodology.md.
+
+Data is organized via `data/collections.json` (manifest), `data/claims/*.json` (one array per collection), and `data/sources.json` (shared source registry). The Astro build and Deno validators use a shared manifest assembler. Adding another collection requires a manifest entry, source record and a claim JSON file; if using TypeScript, extend the claim union only for new record shapes. Do not edit generated pages. See `docs/claim-collections.md`.
 
 Use NRSVUE links to BibleGateway; do not assume future events are fulfilled. Separate textual support, fulfilment and evidential significance. Do not copy extensive copyrighted translation text. BibleGateway API authentication and licensing remain to be verified; do not expose tokens in the browser.
 

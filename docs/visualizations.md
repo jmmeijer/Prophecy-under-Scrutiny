@@ -1,6 +1,6 @@
 # Research visualizations
 
-Canonical claims remain in data/claims.json. Each reviewed or draft claim may have a companion file in data/visualizations/CLAIM-ID.json. The file is validated against schemas/visualization.schema.json (JSON Schema 2020-12, Ajv) and cross-checked against the claim inventory and source registry. Existing analyses work without any companion file.
+Canonical claims are stored in collection files under data/claims/, registered in data/collections.json; source metadata is in data/sources.json. Each reviewed or draft claim may have a companion file in data/visualizations/CLAIM-ID.json. The file is validated against schemas/visualization.schema.json (JSON Schema 2020-12, Ajv) and cross-checked against the claim inventory and source registry. Existing analyses work without any companion file.
 
 ## Authoring
 - Every figure has a stable unique ID, title, caption, accessible description, section and registered sources from its claim.
