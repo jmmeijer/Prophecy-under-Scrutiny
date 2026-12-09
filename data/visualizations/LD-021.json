@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-021",
+  "figures": [
+    {
+      "id": "ld021-context",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "The argument in 2 Peter 3",
+      "caption": "The author's response addresses the apparent delay of the coming, not a named biological theory.",
+      "description": "Comparison of the evidence and relevant claim conditions.",
+      "source_ids": [
+        "final_peter",
+        "final_petergreek",
+        "cluster_petintro",
+        "cluster_jude"
+      ],
+      "columns": [
+        "Passage",
+        "Argument"
+      ],
+      "rows": [
+        [
+          "3:3–4",
+          "Scoffers question the promised coming"
+        ],
+        [
+          "3:5–7",
+          "Author invokes creation, flood and future judgment"
+        ],
+        [
+          "3:8–9",
+          "Author explains delay as divine patience"
+        ],
+        [
+          "3:10–13",
+          "Expected day of judgment and new creation"
+        ]
+      ]
+    },
+    {
+      "id": "ld021-science",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Uniform processes do not mean unchanging conditions",
+      "caption": "Modern geology includes catastrophes and biological evolution describes change. Independent scientific evidence is not invalidated by a theological classification.",
+      "description": "Comparison of the evidence and relevant claim conditions.",
+      "source_ids": [
+        "final_geology",
+        "final_age",
+        "final_smithsonian",
+        "final_genetics",
+        "final_original"
+      ],
+      "columns": [
+        "Source assertion",
+        "Evidence-based distinction"
+      ],
+      "rows": [
+        [
+          "Uniformitarianism denies catastrophes",
+          "USGS explicitly includes gradual and catastrophic processes"
+        ],
+        [
+          "Evolution relies entirely on fossils",
+          "Genetics and fossils provide independent evidence"
+        ],
+        [
+          "A recent global flood explains the fossil record",
+          "The claim must account for independent deep-time chronology and other geological evidence"
+        ],
+        [
+          "Acceptance of evolution means rejecting divine action",
+          "Religious acceptance of evolution is documented"
+        ]
+      ]
+    },
+    {
+      "id": "ld021-gallup",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Changes in US views of human origins",
+      "caption": "Gallup's historical question only. Selected endpoints; other or no responses account for the remainder. Do not combine with Pew's different survey wording.",
+      "description": "Comparison of the evidence and relevant claim conditions.",
+      "source_ids": [
+        "final_gallup_evolution",
+        "final_gallup_evolution_series"
+      ],
+      "columns": [
+        "View",
+        "1982",
+        "2024"
+      ],
+      "rows": [
+        [
+          "God-guided evolution",
+          "38%",
+          "34%"
+        ],
+        [
+          "Evolution without God's role",
+          "9%",
+          "24%"
+        ],
+        [
+          "Recent special creation",
+          "44%",
+          "37%"
+        ]
+      ]
+    },
+    {
+      "id": "ld021-pew",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "US views of human evolution (2023–24)",
+      "caption": "Pew Religious Landscape Study, published 2025. Percentages use different wording from Gallup; remaining respondents not shown. 61% of surveyed Christians accept God-guided or God-allowed evolution.",
+      "description": "Shows the observed estimates without inferring an unmeasured trend.",
+      "source_ids": [
+        "final_evolutionpoll"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of US adults",
+      "points": [
+        {
+          "label": "Guided / allowed by God",
+          "value": 47
+        },
+        {
+          "label": "No divine role",
+          "value": 33
+        },
+        {
+          "label": "Humans have not evolved",
+          "value": 17
+        }
+      ]
+    },
+    {
+      "id": "ld021-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "Skepticism about the coming is not evolutionary science",
+      "caption": "The text-to-science identification is not demonstrated, even though changing views are independently documented.",
+      "description": "Separates observed findings from the wider prophetic assessment.",
+      "source_ids": [
+        "final_peter",
+        "final_geology",
+        "final_smithsonian",
+        "final_evolutionpoll"
+      ],
+      "items": [
+        {
+          "label": "Ancient objection",
+          "text": "The promised coming is questioned in the text.",
+          "status": "observed"
+        },
+        {
+          "label": "Modern science and attitudes",
+          "text": "Evidence for evolution and religious as well as nonreligious acceptance are documented.",
+          "status": "observed"
+        },
+        {
+          "label": "Specific correspondence",
+          "text": "The passage does not predict modern evolutionary theory or its prevalence.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Overall assessment",
+          "text": "Fulfilment not demonstrated; supernatural evidential value not established.",
+          "status": "neutral"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-028",
+  "figures": [
+    {
+      "id": "ld028-context",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "Wage withholding was condemned before James",
+      "caption": "Earlier prohibitions establish literary antecedents, not a numerical estimate of ancient exploitation.",
+      "description": "Comparison of the evidence and relevant claim conditions.",
+      "source_ids": [
+        "final_wages_bible",
+        "final_james",
+        "final_james3greek",
+        "final_james4greek"
+      ],
+      "columns": [
+        "Passage",
+        "Concern"
+      ],
+      "rows": [
+        [
+          "Leviticus 19:13",
+          "Withholding wages and defrauding a neighbor"
+        ],
+        [
+          "Deuteronomy 24:14–15",
+          "Prompt payment of vulnerable laborers"
+        ],
+        [
+          "Jeremiah 22:13",
+          "Unpaid labor in building"
+        ],
+        [
+          "James 5:3–6",
+          "Already hoarded wealth, withheld wages and impending judgment"
+        ]
+      ]
+    },
+    {
+      "id": "ld028-forced-labour",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Estimated global forced labour",
+      "caption": "ILO, Walk Free and IOM estimates, 2016 and 2021. The 2.7 million increase is documented, but the comparison does not establish a continuous trend across all history.",
+      "description": "Shows the observed estimates without inferring an unmeasured trend.",
+      "source_ids": [
+        "final_ilo",
+        "final_ilo_counts"
+      ],
+      "chart_type": "bar",
+      "unit": "million people",
+      "points": [
+        {
+          "label": "2016",
+          "value": 24.9
+        },
+        {
+          "label": "2021",
+          "value": 27.6
+        }
+      ]
+    },
+    {
+      "id": "ld028-profits",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Estimated annual illegal profits from forced labour",
+      "caption": "ILO 2024 report: $236 billion, up $64 billion (37%) from the comparable earlier estimate. The earlier figure is calculated as $236bn minus $64bn; this is not all wage theft or all private wealth.",
+      "description": "Shows the observed estimates without inferring an unmeasured trend.",
+      "source_ids": [
+        "final_ilo",
+        "final_ilo_report"
+      ],
+      "chart_type": "bar",
+      "unit": "US$ billion per year",
+      "points": [
+        {
+          "label": "2014 comparison",
+          "value": 172
+        },
+        {
+          "label": "2024 report",
+          "value": 236
+        }
+      ]
+    },
+    {
+      "id": "ld028-claims",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Exploitation, compensation and distinct measures",
+      "caption": "The documented recovery does not erase the harm; it counters the original note's categorical claim that victims are never compensated.",
+      "description": "Comparison of the evidence and relevant claim conditions.",
+      "source_ids": [
+        "final_original",
+        "final_ilo",
+        "final_dol"
+      ],
+      "columns": [
+        "Claim or measure",
+        "Evidence",
+        "Limit"
+      ],
+      "rows": [
+        [
+          "Forced labour",
+          "27.6 million in 2021",
+          "Not a count of all wage violations"
+        ],
+        [
+          "Illegal profits",
+          "$236 billion annually in 2024 report",
+          "Not all wealth"
+        ],
+        [
+          "Wage recovery",
+          "Over $259 million recovered for nearly 177,000 US workers in FY2025",
+          "Enforcement outcome, not total prevalence"
+        ],
+        [
+          "Nobody is recompensed",
+          "Documented recovery provides a counterexample",
+          "Does not imply universal accountability"
+        ]
+      ]
+    },
+    {
+      "id": "ld028-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "Specific modern increases are documented",
+      "caption": "Real economic exploitation is credited independently of its eschatological interpretation.",
+      "description": "Separates observed findings from the wider prophetic assessment.",
+      "source_ids": [
+        "final_james",
+        "final_ilo",
+        "final_dol",
+        "final_original"
+      ],
+      "items": [
+        {
+          "label": "Observed exploitation",
+          "text": "Forced labour and unpaid wages are documented.",
+          "status": "observed"
+        },
+        {
+          "label": "Observed increase",
+          "text": "Specific ILO estimates increased over their comparison periods.",
+          "status": "observed"
+        },
+        {
+          "label": "Textual and temporal scope",
+          "text": "James condemns existing conduct; uniquely modern escalation and future judgment are not demonstrated.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Overall assessment",
+          "text": "Partial correspondence; supernatural evidential value not established.",
+          "status": "neutral"
+        }
+      ]
+    }
+  ]
+}

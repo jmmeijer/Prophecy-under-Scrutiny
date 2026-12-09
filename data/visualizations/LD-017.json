@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-017",
+  "figures": [
+    {
+      "id": "ld017-context",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "The immediate scope of the tribulation warning",
+      "caption": "A global reading is possible, but the explicit Judean setting matters. The conditional non-survival language does not specify technology.",
+      "description": "Comparison of the evidence and relevant claim conditions.",
+      "source_ids": [
+        "final_parallel",
+        "final_matthew",
+        "final_matt22greek"
+      ],
+      "columns": [
+        "Passage",
+        "Condition"
+      ],
+      "rows": [
+        [
+          "Matthew 24:15–20",
+          "Flight from Judea; concern about winter and sabbath"
+        ],
+        [
+          "Matthew 24:21–22",
+          "Severe distress; days shortened for the elect"
+        ],
+        [
+          "Mark 13:14–20",
+          "Parallel warning concerning Judea and distress"
+        ],
+        [
+          "Luke 21:20–24",
+          "Jerusalem surrounded and inhabitants threatened"
+        ]
+      ]
+    },
+    {
+      "id": "ld017-nuclear-history",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Estimated global nuclear weapon inventory: historical snapshots",
+      "caption": "Federation of American Scientists historical comparison. The reduction in inventory is real, but does not measure overall danger or probability of human extinction. Separate from SIPRI's 2026 estimate of 12,187.",
+      "description": "Shows the observed estimates without inferring an unmeasured trend.",
+      "source_ids": [
+        "final_fas",
+        "final_sipri",
+        "final_sipri_news"
+      ],
+      "chart_type": "bar",
+      "unit": "estimated nuclear warheads",
+      "points": [
+        {
+          "label": "1986 peak",
+          "value": 70300
+        },
+        {
+          "label": "Early 2026",
+          "value": 12321
+        }
+      ]
+    },
+    {
+      "id": "ld017-hazards",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Distinguish documented hazards from unsupported extrapolation",
+      "caption": "The poster's additional examples are not part of the original 2015 note. Serious risks deserve assessment on their own merits.",
+      "description": "Comparison of the evidence and relevant claim conditions.",
+      "source_ids": [
+        "final_sipri",
+        "final_who",
+        "final_apophis",
+        "final_fda",
+        "final_wmo"
+      ],
+      "columns": [
+        "Proposed hazard",
+        "Independent evidence",
+        "Limit"
+      ],
+      "rows": [
+        [
+          "Nuclear weapons",
+          "Real catastrophic destructive potential",
+          "Inventory is not extinction probability"
+        ],
+        [
+          "Apophis",
+          "NASA excludes impact for at least 100 years",
+          "Flyby does not equal collision"
+        ],
+        [
+          "COVID-19",
+          "WHO estimates 14.9 million excess deaths in 2020–21",
+          "Not extinction or a vaccine death count"
+        ],
+        [
+          "mRNA vaccines",
+          "FDA recognizes specific myocarditis/pericarditis risk",
+          "Not evidence of an extinction mechanism"
+        ],
+        [
+          "Weather modification",
+          "Limited local techniques",
+          "Not demonstrated control of major weather systems"
+        ]
+      ]
+    },
+    {
+      "id": "ld017-feasibility",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Four levels of evidence",
+      "caption": "A possible event is not a realized event. The text specifically includes shortening the period to ensure survival.",
+      "description": "Comparison of the evidence and relevant claim conditions.",
+      "source_ids": [
+        "final_original",
+        "final_matthew",
+        "final_nasa",
+        "final_sipri"
+      ],
+      "columns": [
+        "Level",
+        "Question"
+      ],
+      "rows": [
+        [
+          "Hazard",
+          "Is a harmful mechanism documented?"
+        ],
+        [
+          "Risk",
+          "What is the independently estimated probability and scope?"
+        ],
+        [
+          "Realized catastrophe",
+          "Has the event actually occurred?"
+        ],
+        [
+          "Prophetic correspondence",
+          "Does the event satisfy the specific distress, survival and timing conditions?"
+        ]
+      ]
+    },
+    {
+      "id": "ld017-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "Catastrophic potential is not fulfilled tribulation",
+      "caption": "This distinction does not minimize actual risks or rule out a future event.",
+      "description": "Separates observed findings from the wider prophetic assessment.",
+      "source_ids": [
+        "final_matthew",
+        "final_sipri",
+        "final_apophis",
+        "final_wmo"
+      ],
+      "items": [
+        {
+          "label": "Modern hazards",
+          "text": "Nuclear and other serious risks are real.",
+          "status": "observed"
+        },
+        {
+          "label": "Named asteroid",
+          "text": "Apophis impact excluded for at least a century.",
+          "status": "observed"
+        },
+        {
+          "label": "Actual predicted event",
+          "text": "No observed full tribulation and divine shortening established.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Overall assessment",
+          "text": "Fulfilment not demonstrated; supernatural evidential value not established.",
+          "status": "neutral"
+        }
+      ]
+    }
+  ]
+}
