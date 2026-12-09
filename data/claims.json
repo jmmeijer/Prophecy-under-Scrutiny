@@ -346,6 +346,149 @@
       "url": "https://plato.stanford.edu/entries/xenophanes/",
       "role": "Ancient epistemology",
       "access_note": "Treats B18 as advocating inquiry as a preferred means of gaining knowledge; the exact scope of Xenophanes' rejection of divine disclosure is debated."
+    },
+    "disasters_original": {
+      "title": "According to the Scriptures — Last Days Prophecies, entries 7–8",
+      "url": "https://www.accordingtothescriptures.org/prophecy/lastdaysprophecies.html",
+      "role": "claimant",
+      "access_note": "Indexed table and excerpts accessed 2026-12-09; direct HTML and exact Note/Link destinations unavailable. Entry 7 explicitly likens earthquakes to birth pangs; indexed explanatory text says these increase in frequency and intensity. Entry 8 lists famines and pestilences. Full entry 8 explanatory note could not be retrieved."
+    },
+    "disasters_matthew": {
+      "title": "According to the Scriptures — Matthew 24",
+      "url": "https://www.accordingtothescriptures.org/prophecy/matthew24.html",
+      "role": "supplementary_claimant",
+      "access_note": "Indexed article explains birth pains and anticipates unprecedented calamities during the opening of the seals. Independently located same-site article; not confirmed as the exact table link."
+    },
+    "disasters_copy": {
+      "title": "Don's Devotions — Christ’s Return Prophecies Summary (25 November 2016)",
+      "url": "https://donsdevotions.com/2016/11/25/christs-return-prophecies-summary/",
+      "role": "secondary_reproduction",
+      "access_note": "Indexed future table describes wars, famines, earthquakes and disease intensifying in the tribulation. Not independent empirical evidence."
+    },
+    "disasters_synoptic": {
+      "title": "BibleGateway — Matthew 24:4–8, Mark 13:5–8, Luke 21:8–11 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Matthew+24%3A4-8%2CMark+13%3A5-8%2CLuke+21%3A8-11&version=NRSVUE"
+    },
+    "disasters_net": {
+      "title": "NET Bible — Matthew 24:7, Mark 13:8, Luke 21:11 with textual notes",
+      "url": "https://www.biblegateway.com/passage/?search=Matt.24.7%2CMark.13.8%2CLuke.21.11&version=NET"
+    },
+    "disasters_greek": {
+      "title": "Bible Hub — Mark 13:8 Greek text and analysis",
+      "url": "https://biblehub.com/text/mark/13-8.htm"
+    },
+    "disasters_guzik": {
+      "title": "David Guzik — Enduring Word, Mark 13 commentary",
+      "url": "https://enduringword.com/bible-commentary/mark-13/",
+      "access_note": "Christian commentator notes that these calamities are not specific signs of the end while allowing a possible intensification implication in the birth-pain metaphor."
+    },
+    "disasters_ancient": {
+      "title": "Tacitus — Annals XII.43, translated by Church and Brodribb",
+      "url": "https://en.wikisource.org/wiki/The_Annals_%28Tacitus%29/Book_12",
+      "access_note": "Describes earthquakes and food shortages during Claudius's reign, as perceived ominous events; a historical example, not a statistically representative sample."
+    },
+    "quake_usgs_faq": {
+      "title": "US Geological Survey — Has naturally occurring earthquake activity been increasing?",
+      "url": "https://www.usgs.gov/faqs/why-are-we-having-so-many-or-so-few-earthquakes-has-naturally-occurring-earthquake-activity"
+    },
+    "quake_usgs_counts": {
+      "title": "US Geological Survey — Worldwide earthquake statistics, 1990–2021",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/lists-maps-and-statistics",
+      "access_note": "Annual magnitude-band counts transcribed from the published tables, not a live catalog query. The two tables cover 1990–1999 and 2000–2021. Catalog snapshots can differ slightly from other USGS summaries."
+    },
+    "quake_bgs": {
+      "title": "British Geological Survey — Is earthquake activity increasing? (April 2010)",
+      "url": "https://www.earthquakes.bgs.ac.uk/research/earthquakeActivity.html"
+    },
+    "quake_catalog": {
+      "title": "International Seismological Centre — ISC-GEM Global Instrumental Earthquake Catalogue",
+      "url": "https://www.isc.ac.uk/iscgem/"
+    },
+    "quake_completeness": {
+      "title": "A. J. Michael (2014) — How complete is the ISC-GEM Global Earthquake Catalog?",
+      "url": "https://pubs.usgs.gov/publication/70137462"
+    },
+    "quake_early": {
+      "title": "ISC-GEM global instrumental earthquake catalogue (1900–2009), I: Data collection from early instrumental seismological bulletins",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0031920114001484"
+    },
+    "quake_energy": {
+      "title": "USGS — Earthquake magnitude, energy release and shaking intensity",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity"
+    },
+    "quake_stark": {
+      "title": "Peter M. Shearer and Philip B. Stark (2012) — Global risk of big earthquakes has not recently increased, PNAS",
+      "url": "https://doi.org/10.1073/pnas.1118525109",
+      "access_note": "Study of data through 2011; not a current trend analysis through 2026."
+    },
+    "quake_induced": {
+      "title": "USGS — Induced earthquakes overview",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/science/induced-earthquakes-overview"
+    },
+    "famine_dewaal": {
+      "title": "Alex de Waal (2025) — Hunger in global war economies: understanding the decline and return of famines, Disasters 49(1), e12661, Table 2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11603759/",
+      "access_note": "Published online 15 October 2024; January 2025 issue. Table 2 reports annual averages for great famines (over 100,000 excess deaths), based on WPF 2024. The indexed full-text table was accessible; direct PMC retrieval encountered a verification page."
+    },
+    "famine_owid": {
+      "title": "Our World in Data — Famines (World Peace Foundation 2025 dataset)",
+      "url": "https://ourworldindata.org/famines"
+    },
+    "famine_owid_rate": {
+      "title": "Our World in Data — Death rate from famines by decade",
+      "url": "https://ourworldindata.org/grapher/death-rate-from-famines-by-decade"
+    },
+    "famine_ipc": {
+      "title": "Integrated Food Security Phase Classification — Famine facts",
+      "url": "https://www.ipcinfo.org/famine-facts/en/"
+    },
+    "famine_fews": {
+      "title": "FEWS NET — What is the IPC?",
+      "url": "https://fews.net/about/integrated-phase-classification"
+    },
+    "famine_grfc": {
+      "title": "European Commission — Global Report on Food Crises 2026",
+      "url": "https://knowledge-for-policy.ec.europa.eu/publication/global-report-food-crises-2026_en"
+    },
+    "famine_fao": {
+      "title": "FAO — Acute food insecurity and malnutrition remain alarmingly high (GRFC 2026)",
+      "url": "https://www.fao.org/newsroom/detail/acute-food-insecurity-and-malnutrition-remain-alarmingly-high-as-crises-deepen--un--eu-and-partners-warn-in-new-report/en"
+    },
+    "famine_midyear": {
+      "title": "European Commission — 2026 Global Report on Food Crises, mid-year update",
+      "url": "https://knowledge-for-policy.ec.europa.eu/publication/2026-global-report-food-crises-mid-year-update_en"
+    },
+    "famine_josephus": {
+      "title": "Josephus — Jewish Antiquities XX.2.5 (20.51), Whiston translation",
+      "url": "https://penelope.uchicago.edu/josephus/ant-20.html"
+    },
+    "famine_acts": {
+      "title": "BibleGateway — Acts 11:27–30 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Acts+11%3A27-30&version=NRSVUE"
+    },
+    "famine_seals": {
+      "title": "BibleGateway — Revelation 6 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Revelation+6&version=NRSVUE"
+    },
+    "famine_ezekiel": {
+      "title": "BibleGateway — Ezekiel 14:12–23 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Ezekiel+14%3A12-23&version=NRSVUE"
+    },
+    "disease_smallpox": {
+      "title": "WHO — History of smallpox vaccination",
+      "url": "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+    },
+    "disease_tb": {
+      "title": "WHO — Global tuberculosis report 2026, incidence",
+      "url": "https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-disease-burden/1-1-tb-incidence"
+    },
+    "disease_tb_report": {
+      "title": "WHO — Global tuberculosis report 2026",
+      "url": "https://www.who.int/publications/i/item/9789240126480"
+    },
+    "disease_covid": {
+      "title": "WHO — COVID-19 eliminated a decade of progress in global level of life expectancy (24 May 2024)",
+      "url": "https://www.who.int/news/item/24-05-2024-covid-19-eliminated-a-decade-of-progress-in-global-level-of-life-expectancy"
     }
   },
   "claims": [
@@ -1013,7 +1156,7 @@
       "source_group": "last_days",
       "source_number": 7,
       "title": "Increasing earthquake activity",
-      "source_claim_summary": null,
+      "source_claim_summary": "The source labels entry 7 Earthquakes increasing, cites Mark 13:8 and compares earthquakes with birth pangs. Its indexed note describes birth pains as becoming more frequent and intense. The same author's Matthew 24 article expects unprecedented calamities in the future tribulation. The complete original explanatory note and exact linked targets were not accessible.",
       "poster_claim_summary": null,
       "scripture_as_cited": [
         {
@@ -1021,23 +1164,200 @@
           "url": "https://www.biblegateway.com/passage/?search=Mark+13%3A8&version=NRSVUE"
         }
       ],
-      "research_status": "not_reviewed",
+      "research_status": "draft",
       "assessment": {
-        "textual_support": "not_assessed",
-        "fulfilment": "not_assessed",
-        "evidential_value": "not_assessed",
-        "issues": []
+        "textual_support": "interpretive_extension",
+        "fulfilment": "not_demonstrated",
+        "evidential_value": "not_established",
+        "issues": [
+          "unwarranted_analogy_extension",
+          "condition_trend_conflation",
+          "undefined_measurement",
+          "ordinary_foreseeability",
+          "non_distinctive_prediction",
+          "unestablished_eschatological_timing",
+          "overlapping_claims",
+          "detection_bias",
+          "catalogue_completeness",
+          "frequency_magnitude_conflation",
+          "media_visibility_incidence_conflation",
+          "metric_selection_bias",
+          "conflation_of_feasibility_and_fulfilment"
+        ],
+        "standard_review": {
+          "version": "1.2.0",
+          "criteria": {
+            "P1": {
+              "status": "uncertain",
+              "reason": "The passage predicts occurrence, but the proposed increase is an inference from birth pains, not an explicit geophysical forecast.",
+              "source_ids": [
+                "disasters_synoptic",
+                "disasters_greek",
+                "disasters_guzik"
+              ]
+            },
+            "P2": {
+              "status": "satisfied",
+              "reason": "The Gospel text predates the modern instrumental observations used for comparison; this does not authenticate the exact oral wording before first-century events.",
+              "source_ids": [
+                "disasters_synoptic",
+                "disasters_original",
+                "quake_usgs_counts"
+              ]
+            },
+            "P3": {
+              "status": "not_satisfied",
+              "reason": "No magnitude class, frequency threshold, location or specified modern interval is provided for the trend.",
+              "source_ids": [
+                "disasters_synoptic",
+                "disasters_greek"
+              ]
+            },
+            "P4": {
+              "status": "not_satisfied",
+              "reason": "An independently fixed baseline, measure and failure condition for the proposed increase are absent.",
+              "source_ids": [
+                "disasters_original",
+                "quake_usgs_counts"
+              ]
+            },
+            "F1": {
+              "status": "satisfied",
+              "reason": "Modern earthquake occurrence and instrument-based records are independently documented; this does not establish an increase.",
+              "source_ids": [
+                "quake_usgs_counts",
+                "quake_usgs_faq"
+              ]
+            },
+            "F2": {
+              "status": "not_satisfied",
+              "reason": "Comparable large-event counts do not establish a sustained increase; the undefined magnitude/intensity claim and timing remain unverified.",
+              "source_ids": [
+                "quake_usgs_counts",
+                "quake_bgs",
+                "quake_stark"
+              ]
+            },
+            "E1": {
+              "status": "not_satisfied",
+              "reason": "Earthquakes were familiar in antiquity and a general expectation of recurrence is low-risk.",
+              "source_ids": [
+                "disasters_ancient",
+                "disasters_synoptic"
+              ]
+            },
+            "E2": {
+              "status": "uncertain",
+              "reason": "Instrumental observations are independent of biblical reporting, but a specific fulfilled prediction has not been established for a causal-independence assessment.",
+              "source_ids": [
+                "quake_usgs_counts",
+                "quake_catalog"
+              ]
+            },
+            "E3": {
+              "status": "not_satisfied",
+              "reason": "Changing detection thresholds, clustering, metric selection and overlapping claims provide ordinary alternatives to the proposed evidence.",
+              "source_ids": [
+                "quake_usgs_faq",
+                "quake_completeness",
+                "quake_stark"
+              ]
+            }
+          }
+        }
       },
-      "analysis": null,
-      "related_claims": [],
-      "reviewed_on": null
+      "analysis": {
+        "biblical_context": [
+          {
+            "reference": "Mark 13:1-13",
+            "url": "https://www.biblegateway.com/passage/?search=Mark%2013%3A1-13&version=NRSVUE"
+          },
+          {
+            "reference": "Mark 13:28-37",
+            "url": "https://www.biblegateway.com/passage/?search=Mark%2013%3A28-37&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 24:1-14",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2024%3A1-14&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 24:32-44",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2024%3A32-44&version=NRSVUE"
+          },
+          {
+            "reference": "Luke 21:5-19",
+            "url": "https://www.biblegateway.com/passage/?search=Luke%2021%3A5-19&version=NRSVUE"
+          },
+          {
+            "reference": "Luke 21:29-36",
+            "url": "https://www.biblegateway.com/passage/?search=Luke%2021%3A29-36&version=NRSVUE"
+          },
+          {
+            "reference": "Isaiah 13:6-9",
+            "url": "https://www.biblegateway.com/passage/?search=Isaiah%2013%3A6-9&version=NRSVUE"
+          },
+          {
+            "reference": "Jeremiah 6:22-26",
+            "url": "https://www.biblegateway.com/passage/?search=Jeremiah%206%3A22-26&version=NRSVUE"
+          },
+          {
+            "reference": "Amos 1:1",
+            "url": "https://www.biblegateway.com/passage/?search=Amos%201%3A1&version=NRSVUE"
+          },
+          {
+            "reference": "1 Thessalonians 5:1-3",
+            "url": "https://www.biblegateway.com/passage/?search=1%20Thessalonians%205%3A1-3&version=NRSVUE"
+          }
+        ],
+        "text_summary": "Mark 13:8 predicts earthquakes in various places and famines; it does not explicitly state that earthquake frequency, magnitude, energy or damage increases. Luke 21:11 describes great earthquakes but does not state that magnitude increases over time. The birth-pain metaphor supplies the claimant's proposed comparative trend, not an explicit quantitative forecast.",
+        "literary_historical_context": "The Olivet discourse begins with the prediction of the temple's destruction (Mark 13:1–4; Matthew 24:1–3; Luke 21:5–7). The disciples ask when these things will happen. Mark 13:7 and Matthew 24:6 say that wars and rumours of wars do not mean the end has arrived; Luke 21:9 also distinguishes them from the immediate end. Mark 13:8 and Matthew 24:8 call the listed events the beginning of birth pains. Mark 13:30, Matthew 24:34 and Luke 21:32 include the disputed generational timeframe. The relation between the temple's destruction and future eschatological events requires separate contextual analysis, and no uniquely modern starting date is given here. These common calamities were familiar to ancient communities: Tacitus, Annals XII.43, describes earthquakes and food shortages during Claudius's reign. This does not establish a single worldwide sequence or the historicity of Jesus' exact words before the events; it demonstrates that such phenomena were familiar in antiquity. Amos 1:1 uses an earthquake as a chronological marker. Birth-pain imagery in Isaiah 13:6–9, Jeremiah 6:22–26 and 1 Thessalonians 5:3 conveys distress or sudden judgment; it need not transfer every physiological characteristic of labour contractions to every individual disaster. The apocalyptic genre requires careful interpretation rather than assuming a literal geophysical growth curve.",
+        "original_language": "Mark 13:8 has ἔσονται σεισμοὶ κατὰ τόπους (there will be earthquakes in various places) and ἀρχὴ ὠδίνων (beginning of birth pains) in the critical Greek text. The nouns and future existential verb express occurrence, not a comparative or escalating rate. The KJV includes 'troubles' reflecting a variant. Luke's adjective μεγάλοι (great) describes earthquakes but does not itself specify increasing magnitude.",
+        "interpretation": "The source's reading makes increasing frequency and intensity a measurable prediction. A Christian defence can point to the typical progression of labour, but the metaphor may instead mark the beginning of distress preceding a new age or judgment. Enduring Word's Mark commentary explicitly says the listed disasters are not specific signs of the end while allowing intensification as a possible implication. The source must justify why each feature of labour is mapped to earthquake frequency and energy, rather than to the sequence of events as a whole. A genuine increase, if established, still would not identify the eschatological timeframe without independent criteria.",
+        "empirical_verification": "The USGS explains that rising entries in its ComCat catalogue reflect improved instrumental detection, not a corresponding general increase in naturally occurring earthquakes. More seismometers, improved sensitivity, global station coverage, digitisation and data processing permit detection of remote and weak events that previously went unrecorded. The ISC-GEM early catalogue research estimates global completeness around Mw 5.6 from 1964, versus varying thresholds around 7.5–6.2 earlier. These are catalogue-specific estimates, not universal cutoffs. Large events are easier to compare across time, though even their catalogues have uncertainty.\n\nThe USGS published worldwide annual magnitude-band tables for 1990–2021. Summing M7–7.9 and M8+ yields mean annual counts of 15.3, 14.4, 15.8 for 1990–99, 2000–09 and 2010–19 respectively. The 2020–21 mean (14.0) represents only two years and is not a comparable decade. These observations fluctuate, without a consistent increase across the three complete decades; this is a descriptive check, not a formal trend test. The USGS FAQ gives a long-term expectation of approximately 16 M7+ events annually since about 1900. Its 2010 count differs slightly from the table; catalogue revisions and definitions matter. Shearer and Stark (2012) found no significant global increase in large-earthquake risk in data through 2011 after accounting for clustering. The British Geological Survey likewise distinguishes improved detection from physical activity. None of these sources establishes that every local seismic trend is flat. Human-induced earthquakes, for example, can increase locally, and aftershock clusters and short-period fluctuations occur naturally.\n\nMagnitude, energy, local shaking intensity and damage are distinct. One magnitude unit corresponds to roughly 32 times the energy release; a single large event can dominate an energy total. A count of M7+ events is not a test of average magnitude or total energy. Population exposure, building standards, preparedness and location affect damage. Better communications affect public awareness. A global increase in severity requires its own defined metric, comparable dataset and statistical analysis; no such evidence was supplied by the claimant.",
+        "logical_analysis": "A recorded count depends on actual incidence and detection probability. Increased detection alone can raise recorded counts with unchanged underlying seismicity. A news feed is additionally affected by reporting and public attention. Counting more catalogued events without accounting for the changing magnitude of completeness is a measurement artefact, not evidence of more physical events. Treating greater damage or more reports as increased earthquake energy commits a separate conflation.\n\nUnder E1, ancient observers knew that earthquakes occurred, sometimes disastrously. Forecasting additional earthquakes somewhere, without a date, location, magnitude or frequency threshold, is an ordinary expectation. Credit only genuinely specified details. Under P3/P4 the proposed increase is not constrained by a baseline, magnitude class, timescale or failure criterion. A long-run comparison tests one reasonable operationalisation, but cannot settle an undefined forecast that shifts its metric or time window after contrary evidence. The source's future tribulation scenario is not established by present-day events. LD-007, LD-008 and the related future entries share the same discourse and overlapping phenomena; they should not be counted as independent evidential successes.",
+        "counterargument": "A defender may argue the birth-pain metaphor predicts an acceleration shortly before the return, not a monotonic increase across all centuries, and may cite a particular recent cluster, induced seismicity or the increasing impact on human populations. Such phenomena can be real. But a short cluster, regional trend or vulnerability change is not a global natural seismicity trend, and the proposed start date, metric and comparison must be fixed independently. If the intensification is still future, it is pending rather than fulfilled. A forecast of a truly specific large earthquake in a specified place and time would be much more distinctive than occurrence in various places.",
+        "conclusion": "Earthquakes occur, and measuring them has improved dramatically. The original source adds increasing frequency and intensity to a broad biblical metaphor. Available comparable global M7+ counts and scientific assessments do not substantiate a sustained global increase in naturally occurring seismicity as claimed. The occurrence of earthquakes alone is unsurprising, and neither the proposed modern trend nor its eschatological significance is established.",
+        "source_ids": [
+          "disasters_original",
+          "disasters_matthew",
+          "disasters_copy",
+          "disasters_synoptic",
+          "disasters_net",
+          "disasters_greek",
+          "disasters_guzik",
+          "disasters_ancient",
+          "quake_usgs_faq",
+          "quake_usgs_counts",
+          "quake_bgs",
+          "quake_catalog",
+          "quake_completeness",
+          "quake_early",
+          "quake_energy",
+          "quake_stark",
+          "quake_induced"
+        ],
+        "open_questions": [
+          "Retrieve the full original note and exact linked targets; indexed excerpts confirm the birth-pain inference but not every supporting assertion.",
+          "If a precise trend is claimed, predefine magnitude threshold, completeness interval, region, natural versus induced events, aftershock treatment, frequency versus energy and statistical method; extend the comparison beyond 2021 using a versioned catalogue.",
+          "Assess the disputed generation and temple-destruction timeframe separately across the Olivet discourse claims.",
+          "Evaluate the future tribulation entries separately rather than crediting ordinary earthquakes as their fulfilment."
+        ]
+      },
+      "related_claims": [
+        "LD-008",
+        "FT-025",
+        "FT-026",
+        "FT-045",
+        "FT-070"
+      ],
+      "reviewed_on": "2026-12-09"
     },
     {
       "id": "LD-008",
       "source_group": "last_days",
       "source_number": 8,
       "title": "Famine and disease",
-      "source_claim_summary": null,
+      "source_claim_summary": "The original table labels entry 8 Famines and Pestilence and cites Matthew 24:7 and Revelation 6. The complete entry-specific note remains inaccessible. A separate same-author Matthew 24 article interprets birth pains and expects wars, famines, diseases and earthquakes to reach unprecedented levels during the opening of the first six seals; this is explicitly future within that author's scheme. Distinguish the verified occurrence claim from the stronger intensification inference, rather than attributing an unverified statistic to the note.",
       "poster_claim_summary": null,
       "scripture_as_cited": [
         {
@@ -1049,16 +1369,219 @@
           "url": "https://www.biblegateway.com/passage/?search=Revelation+6&version=NRSVUE"
         }
       ],
-      "research_status": "not_reviewed",
+      "research_status": "draft",
       "assessment": {
-        "textual_support": "not_assessed",
-        "fulfilment": "not_assessed",
-        "evidential_value": "not_assessed",
-        "issues": []
+        "textual_support": "interpretive_extension",
+        "fulfilment": "not_demonstrated",
+        "evidential_value": "not_established",
+        "issues": [
+          "unwarranted_analogy_extension",
+          "condition_trend_conflation",
+          "undefined_measurement",
+          "ordinary_foreseeability",
+          "non_distinctive_prediction",
+          "unestablished_eschatological_timing",
+          "overlapping_claims",
+          "textual_variant",
+          "metric_selection_bias",
+          "absolute_count_rate_conflation",
+          "selective_correspondence",
+          "unfulfilled_prediction",
+          "hunger_famine_conflation"
+        ],
+        "standard_review": {
+          "version": "1.2.0",
+          "criteria": {
+            "P1": {
+              "status": "uncertain",
+              "reason": "The texts predict famine and calamity, but the proposed modern increasing trend is not explicit; the seal narrative has distinct conditions.",
+              "source_ids": [
+                "disasters_synoptic",
+                "disasters_matthew",
+                "famine_seals"
+              ]
+            },
+            "P2": {
+              "status": "satisfied",
+              "reason": "The cited texts predate the modern historical datasets; priority relative to particular ancient events requires separate analysis.",
+              "source_ids": [
+                "disasters_synoptic",
+                "famine_seals",
+                "famine_dewaal"
+              ]
+            },
+            "P3": {
+              "status": "not_satisfied",
+              "reason": "The proposed modern famine/disease trend has no defined threshold or interval; the distinct conditions of the seal narrative cannot be omitted.",
+              "source_ids": [
+                "disasters_synoptic",
+                "famine_seals"
+              ]
+            },
+            "P4": {
+              "status": "not_satisfied",
+              "reason": "No independently constrained comparison window or failure condition is supplied for the present-day escalation claim.",
+              "source_ids": [
+                "disasters_original",
+                "disasters_matthew"
+              ]
+            },
+            "F1": {
+              "status": "satisfied",
+              "reason": "Modern famines and infectious diseases are documented, alongside progress and reversals. This is evidence of occurrence only.",
+              "source_ids": [
+                "famine_fao",
+                "disease_tb_report"
+              ]
+            },
+            "F2": {
+              "status": "not_satisfied",
+              "reason": "The long-run decline and recent reversal do not establish the proposed unprecedented escalation or the complete seal sequence.",
+              "source_ids": [
+                "famine_dewaal",
+                "famine_owid",
+                "famine_seals"
+              ]
+            },
+            "E1": {
+              "status": "not_satisfied",
+              "reason": "Famines and diseases were familiar ancient hazards; general recurrence is not a distinctive forecast.",
+              "source_ids": [
+                "famine_josephus",
+                "disasters_ancient",
+                "famine_ezekiel"
+              ]
+            },
+            "E2": {
+              "status": "uncertain",
+              "reason": "Modern food and disease evidence is independent of the biblical narrative; a specific complete fulfilment has not been established.",
+              "source_ids": [
+                "famine_grfc",
+                "disease_tb"
+              ]
+            },
+            "E3": {
+              "status": "not_satisfied",
+              "reason": "Flexible baselines, conflation of food insecurity with famine, and shared passages undermine an inference to fulfilment.",
+              "source_ids": [
+                "famine_dewaal",
+                "famine_ipc",
+                "disasters_matthew"
+              ]
+            }
+          }
+        }
       },
-      "analysis": null,
-      "related_claims": [],
-      "reviewed_on": null
+      "analysis": {
+        "biblical_context": [
+          {
+            "reference": "Mark 13:1-13",
+            "url": "https://www.biblegateway.com/passage/?search=Mark%2013%3A1-13&version=NRSVUE"
+          },
+          {
+            "reference": "Mark 13:28-37",
+            "url": "https://www.biblegateway.com/passage/?search=Mark%2013%3A28-37&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 24:1-14",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2024%3A1-14&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 24:32-44",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2024%3A32-44&version=NRSVUE"
+          },
+          {
+            "reference": "Luke 21:5-19",
+            "url": "https://www.biblegateway.com/passage/?search=Luke%2021%3A5-19&version=NRSVUE"
+          },
+          {
+            "reference": "Luke 21:29-36",
+            "url": "https://www.biblegateway.com/passage/?search=Luke%2021%3A29-36&version=NRSVUE"
+          },
+          {
+            "reference": "Isaiah 13:6-9",
+            "url": "https://www.biblegateway.com/passage/?search=Isaiah%2013%3A6-9&version=NRSVUE"
+          },
+          {
+            "reference": "Jeremiah 6:22-26",
+            "url": "https://www.biblegateway.com/passage/?search=Jeremiah%206%3A22-26&version=NRSVUE"
+          },
+          {
+            "reference": "Amos 1:1",
+            "url": "https://www.biblegateway.com/passage/?search=Amos%201%3A1&version=NRSVUE"
+          },
+          {
+            "reference": "1 Thessalonians 5:1-3",
+            "url": "https://www.biblegateway.com/passage/?search=1%20Thessalonians%205%3A1-3&version=NRSVUE"
+          },
+          {
+            "reference": "Revelation 6:1-17",
+            "url": "https://www.biblegateway.com/passage/?search=Revelation%206%3A1-17&version=NRSVUE"
+          },
+          {
+            "reference": "Ezekiel 14:12-23",
+            "url": "https://www.biblegateway.com/passage/?search=Ezekiel%2014%3A12-23&version=NRSVUE"
+          },
+          {
+            "reference": "Leviticus 26:18-26",
+            "url": "https://www.biblegateway.com/passage/?search=Leviticus%2026%3A18-26&version=NRSVUE"
+          },
+          {
+            "reference": "Genesis 41:25-36",
+            "url": "https://www.biblegateway.com/passage/?search=Genesis%2041%3A25-36&version=NRSVUE"
+          },
+          {
+            "reference": "Acts 11:27-30",
+            "url": "https://www.biblegateway.com/passage/?search=Acts%2011%3A27-30&version=NRSVUE"
+          }
+        ],
+        "text_summary": "Matthew 24:7 mentions famines and earthquakes; pestilences appear in some textual witnesses and translations but not the main NRSVUE text. Luke 21:11 explicitly includes plagues. Revelation 6:5–8 presents the third seal's expensive grain and the fourth seal's rider Death, with authority over a fourth of the earth to kill by sword, famine, pestilence and wild animals. Ordinary instances of food insecurity or disease do not establish that the seals or all their material conditions have occurred. None of the Synoptic passages explicitly states a quantified increase.",
+        "literary_historical_context": "The Olivet discourse begins with the prediction of the temple's destruction (Mark 13:1–4; Matthew 24:1–3; Luke 21:5–7). The disciples ask when these things will happen. Mark 13:7 and Matthew 24:6 say that wars and rumours of wars do not mean the end has arrived; Luke 21:9 also distinguishes them from the immediate end. Mark 13:8 and Matthew 24:8 call the listed events the beginning of birth pains. Mark 13:30, Matthew 24:34 and Luke 21:32 include the disputed generational timeframe. The relation between the temple's destruction and future eschatological events requires separate contextual analysis, and no uniquely modern starting date is given here. These common calamities were familiar to ancient communities: Tacitus, Annals XII.43, describes earthquakes and food shortages during Claudius's reign. This does not establish a single worldwide sequence or the historicity of Jesus' exact words before the events; it demonstrates that such phenomena were familiar in antiquity. Famines were well known in antiquity: Genesis 41 narrates a famine; Acts 11:27–30 describes famine relief in the reign of Claudius; Josephus, Antiquities XX.2.5, describes severe food scarcity in Jerusalem and Helena's relief efforts. Tacitus also records food shortages. The Josephus account supports the historical existence of regional famine, not every detail of Agabus's prediction or a modern end-time interpretation. Revelation 6:8 echoes the four judgments of Ezekiel 14:21 (sword, famine, wild beasts, pestilence). The imagery of judgment by famine and disease long predates modern conditions. Revelation's literary sequence and its near-term framing (1:1–3; 22:6–20) need separate consideration.",
+        "original_language": "Matthew 24:7 and Mark 13:8 use λιμοί (limoi, famines or hunger); Luke 21:11 also uses λοιμοί (loimoi, plagues). The NET textual note on Matthew 24:7 records manuscripts adding λοιμοί in different positions; the NRSVUE main text omits it. This is a textual issue, not a denial that pestilence is present elsewhere. The birth-pain language denotes the beginning of distress and does not specify statistical escalation. Revelation's fourth-seal phrase 'a fourth of the earth' describes the scope of the riders' authority; treating it as a precise assertion that one quarter of all people have already died requires further interpretation.",
+        "interpretation": "The source's entry 8 establishes an occurrence claim; the stronger claim of intensification is supported by its related Matthew 24 article and future list, not by an explicitly quantified statement in Matthew. The two must be tested separately. The KJV wording of Matthew includes pestilence, but Luke and Revelation independently support that theme. For Revelation 6 the claimant's own article puts the unprecedented events in the future tribulation and interprets the fourth seal as one quarter of the population perishing. Current famines, outbreaks or food inflation do not demonstrate that entire sequence. A figurative interpretation of the seals is possible, but must establish its own criteria rather than selectively literalising modern events.",
+        "empirical_verification": "Historical famine mortality has fallen substantially, but not monotonically. Alex de Waal's peer-reviewed Disasters paper (2025, Table 2, WPF 2024 dataset) reports average annual deaths in great famines (over 100,000 excess deaths per event) of approximately 1.421 million in 1870–1964, 355,100 in 1965–74, 228,300 in 1975–84, 131,500 in 1985–94, 87,000 in 1995–2004, 46,300 in 2005–14, and 137,411 in 2015–23. The first interval is long, the last nine years; these are annual averages rather than equal-period totals. They are published estimates, with substantial historical uncertainty and a threshold excluding smaller events. The recent rate is almost three times the 2005–14 low, yet roughly one-tenth of the 1870–1964 average. The paper also describes a decline in the number and lethality of famines until around 2015 and resurgence thereafter. OWID's updated WPF 2025 dataset independently presents the long-run fall in absolute and population-normalised large-famine mortality; it derives from the same foundation's evolving dataset, so the two are not independent replications. Famine frequency, severity, duration, deaths and deaths per capita must remain distinct. The long-term improvement is consistent with agricultural productivity, transport, trade, public health, famine relief and political and institutional change, not with a simple uninterrupted rise.\n\nAcute food insecurity remains severe. GRFC 2026 estimates about 266 million people in 47 crisis countries and territories experienced IPC/CH Phase 3 or worse (or equivalent) in 2025. The FAO summary reports IPC famine in parts of Gaza and Sudan in 2025. The 2026 mid-year update identifies famine risk in Somalia, South Sudan and Sudan. These are serious facts; they do not represent a universal rise across history. Acute food insecurity is not synonymous with famine. IPC area-level famine requires evidence of extreme food gaps in at least 20% of households, critical acute malnutrition and elevated mortality (standard thresholds include 30% child acute malnutrition by weight-for-height and two deaths per 10,000 people per day); classification has specific evidence protocols. Household Catastrophe and area Famine are distinct. Changing country coverage and assessment capacity also affect report totals.\n\nDisease likewise presents mixed trends. WHO declared smallpox eradicated in 1980. WHO's 2026 TB report estimates global incidence fell from 167 per 100,000 in 2010 to 129 in 2025, with uncertainty ranges, but 10.6 million new cases and 1.13 million deaths were still estimated in 2025. COVID-19 caused a major reversal in health progress; WHO estimates global life expectancy fell 1.8 years between 2019 and 2021. Life expectancy is an all-cause measure, not a direct infectious-disease incidence series. These examples show real progress and setbacks, not a single monotonic disease trajectory. More sensitive testing and surveillance can also increase recorded disease counts independently of true incidence.",
+        "logical_analysis": "An expectation that famines and epidemics will recur is an ordinary extrapolation available to ancient societies; no extraordinary foresight is required to anticipate familiar hazards without a deadline, location or threshold. An observed famine establishes occurrence, not increasing global frequency, and a higher number of people classified as food insecure is not a count of famine events or famine mortality. Population growth further complicates comparisons of totals and rates. A recent resurgence can support a defined recent worsening, but selecting a short baseline near a historical low while ignoring the longer decline would overstate the evidence. Selecting only the long-run decline and ignoring current famines would also be misleading.\n\nA prophecy that can be credited both when famine declines (the end is still future) and when famine increases (the end is near) needs independently established timing and failure conditions to be an evidential test. Present-day examples do not establish Revelation's sequence of seals, its specific scope or its proposed future chronology. The source's future scenario can remain pending without being counted as current fulfilment. The textual variant in Matthew is relevant to the specific passage but cannot settle the disease theme, which appears elsewhere. These claims overlap with LD-007 and the future seals and tribulation entries.",
+        "counterargument": "A defender may appeal to the recent increase in famine mortality and acute food insecurity, the COVID-19 pandemic or the birth-pain metaphor to argue that the trend has begun to reverse. Those are relevant observations under a defined recent time window. They cannot establish an unprecedented worldwide increase without consistent metrics and historical baselines. Alternatively the defender may say the severe events are still future; that is compatible with a futurist interpretation but does not establish present fulfilment. The general expectation that disasters recur is not refuted by declining mortality, nor does the decline itself disprove a future specific prediction.",
+        "conclusion": "Famines and epidemics are real and continue to cause severe suffering. The long-run evidence shows a substantial reduction in great-famine mortality and geographical spread, alongside a recent resurgence, and substantial progress against some diseases alongside new outbreaks. The stronger modern intensification claim is not established as a specific biblical prediction or a uniform observed trend. Neither ordinary recurrence nor recent crises demonstrate the future seal sequence or supernatural foreknowledge.",
+        "source_ids": [
+          "disasters_original",
+          "disasters_matthew",
+          "disasters_copy",
+          "disasters_synoptic",
+          "disasters_net",
+          "disasters_greek",
+          "disasters_guzik",
+          "disasters_ancient",
+          "famine_dewaal",
+          "famine_owid",
+          "famine_owid_rate",
+          "famine_ipc",
+          "famine_fews",
+          "famine_grfc",
+          "famine_fao",
+          "famine_midyear",
+          "famine_josephus",
+          "famine_acts",
+          "famine_seals",
+          "famine_ezekiel",
+          "disease_smallpox",
+          "disease_tb",
+          "disease_tb_report",
+          "disease_covid"
+        ],
+        "open_questions": [
+          "Retrieve entry 8's full original note and exact Note/Link targets. Its table and same-author supplementary article are indexed but do not establish all its detailed supporting claims.",
+          "Compare famine event frequency as distinct from mortality, using a consistently defined event catalogue and uncertainty bounds; do not generalize thresholded great-famine data to all IPC declarations.",
+          "If disease escalation is claimed, define the disease set, incidence or mortality, denominator and time window; examine harmonized historical datasets.",
+          "Assess the full Revelation seal sequence and the fourth-seal scope in FT-013 and FT-026, without counting present crises as independent fulfilment."
+        ]
+      },
+      "related_claims": [
+        "LD-007",
+        "FT-013",
+        "FT-026"
+      ],
+      "reviewed_on": "2026-12-09"
     },
     {
       "id": "LD-009",
@@ -1971,7 +2494,9 @@
         "issues": []
       },
       "analysis": null,
-      "related_claims": [],
+      "related_claims": [
+        "LD-008"
+      ],
       "reviewed_on": null
     },
     {
@@ -2377,7 +2902,9 @@
         "issues": []
       },
       "analysis": null,
-      "related_claims": [],
+      "related_claims": [
+        "LD-007"
+      ],
       "reviewed_on": null
     },
     {
@@ -2409,7 +2936,10 @@
         "issues": []
       },
       "analysis": null,
-      "related_claims": [],
+      "related_claims": [
+        "LD-007",
+        "LD-008"
+      ],
       "reviewed_on": null
     },
     {
@@ -2971,7 +3501,9 @@
         "issues": []
       },
       "analysis": null,
-      "related_claims": [],
+      "related_claims": [
+        "LD-007"
+      ],
       "reviewed_on": null
     },
     {
@@ -3732,7 +4264,9 @@
         "issues": []
       },
       "analysis": null,
-      "related_claims": [],
+      "related_claims": [
+        "LD-007"
+      ],
       "reviewed_on": null
     },
     {

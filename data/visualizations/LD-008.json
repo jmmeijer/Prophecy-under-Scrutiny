@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-008",
+  "figures": [
+    {
+      "id": "ld008-famine-history",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Average annual deaths in great famines, 1870–2023",
+      "caption": "De Waal (2025), Table 2, WPF 2024. Great famines exceed 100,000 excess deaths per event. Periods differ in length, so annual averages are used. Estimates are uncertain; recent resurgence is visible.",
+      "description": "Annual averages fall from roughly 1.42 million to 46,300 before rising to 137,411 in the last interval.",
+      "source_ids": [
+        "famine_dewaal"
+      ],
+      "chart_type": "bar",
+      "unit": "estimated deaths per year",
+      "points": [
+        {
+          "label": "1870–1964",
+          "value": 1420875,
+          "note": "Published annual average; great famines only."
+        },
+        {
+          "label": "1965–74",
+          "value": 355100,
+          "note": "Published annual average; great famines only."
+        },
+        {
+          "label": "1975–84",
+          "value": 228300,
+          "note": "Published annual average; great famines only."
+        },
+        {
+          "label": "1985–94",
+          "value": 131500,
+          "note": "Published annual average; great famines only."
+        },
+        {
+          "label": "1995–2004",
+          "value": 87000,
+          "note": "Published annual average; great famines only."
+        },
+        {
+          "label": "2005–14",
+          "value": 46300,
+          "note": "Published annual average; great famines only."
+        },
+        {
+          "label": "2015–23",
+          "value": 137411,
+          "note": "Published annual average; great famines only."
+        }
+      ]
+    },
+    {
+      "id": "ld008-measures",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "What exactly is being measured?",
+      "caption": "Food insecurity, famine classifications and historical mortality are related but not interchangeable.",
+      "description": "Distinguishes four types of famine evidence.",
+      "source_ids": [
+        "famine_ipc",
+        "famine_fews",
+        "famine_grfc",
+        "famine_dewaal"
+      ],
+      "columns": [
+        "Measure",
+        "Meaning",
+        "Limitation"
+      ],
+      "rows": [
+        [
+          "IPC Phase 3+",
+          "Acute food insecurity at Crisis level or worse",
+          "Not equivalent to area Famine"
+        ],
+        [
+          "IPC area Famine",
+          "Extreme food gaps, malnutrition and mortality meet thresholds",
+          "Specific classification and evidence requirements"
+        ],
+        [
+          "Great famine mortality",
+          "Estimated deaths in events exceeding a historical threshold",
+          "Excludes smaller events; uncertain estimates"
+        ],
+        [
+          "Famine deaths per capita",
+          "Mortality relative to population",
+          "Not a count of famine episodes"
+        ]
+      ]
+    },
+    {
+      "id": "ld008-reversal",
+      "type": "summary",
+      "section": "empirical_verification",
+      "title": "Long-term progress, recent deterioration",
+      "caption": "The low point and recent resurgence are both material to a fair trend analysis.",
+      "description": "Annual great-famine mortality is much lower than the historical average but has risen since 2005–14.",
+      "source_ids": [
+        "famine_dewaal",
+        "famine_owid",
+        "famine_fao"
+      ],
+      "items": [
+        {
+          "label": "1870–1964",
+          "text": "Approximately 1.42 million annual deaths in great famines.",
+          "status": "observed"
+        },
+        {
+          "label": "2005–14",
+          "text": "Approximately 46,300 annual deaths.",
+          "status": "observed"
+        },
+        {
+          "label": "2015–23",
+          "text": "Approximately 137,411 annual deaths — a substantial resurgence.",
+          "status": "observed"
+        },
+        {
+          "label": "2025",
+          "text": "Famine identified in parts of Gaza and Sudan; the crises remain serious.",
+          "status": "observed"
+        }
+      ]
+    },
+    {
+      "id": "ld008-tb",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Global tuberculosis incidence, 2010 and 2025",
+      "caption": "WHO Global TB Report 2026, modelled estimates. Two endpoints are not an annual time series; confidence/uncertainty ranges are provided in the source.",
+      "description": "Global estimated TB incidence declined from 167 to 129 per 100,000 population.",
+      "source_ids": [
+        "disease_tb"
+      ],
+      "chart_type": "bar",
+      "unit": "new TB cases per 100,000 people",
+      "points": [
+        {
+          "label": "2010",
+          "value": 167,
+          "note": "95% uncertainty interval 132–206."
+        },
+        {
+          "label": "2025",
+          "value": 129,
+          "note": "95% uncertainty interval 119–138."
+        }
+      ]
+    },
+    {
+      "id": "ld008-disease",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Disease progress and setbacks",
+      "caption": "Individual disease trends and all-cause health indicators should not be combined into an undefined disease score.",
+      "description": "Contrasts smallpox eradication, TB incidence decline and COVID-era reversal.",
+      "source_ids": [
+        "disease_smallpox",
+        "disease_tb",
+        "disease_tb_report",
+        "disease_covid"
+      ],
+      "columns": [
+        "Indicator",
+        "Evidence",
+        "Scope"
+      ],
+      "rows": [
+        [
+          "Smallpox",
+          "Global eradication declared in 1980",
+          "One infectious disease"
+        ],
+        [
+          "Tuberculosis",
+          "Incidence rate fell between 2010 and 2025; substantial burden remains",
+          "Disease-specific estimate"
+        ],
+        [
+          "COVID-19 pandemic",
+          "WHO reports 1.8-year life expectancy decline, 2019–21",
+          "All-cause health measure, not disease incidence"
+        ]
+      ]
+    },
+    {
+      "id": "ld008-seals",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Ordinary crises are not the complete seal narrative",
+      "caption": "The claimant's future scenario requires separate evaluation. Scope and sequence cannot be silently omitted.",
+      "description": "Contrasts present-day observations with the conditions in Revelation 6.",
+      "source_ids": [
+        "famine_seals",
+        "famine_ezekiel",
+        "disasters_matthew",
+        "famine_grfc"
+      ],
+      "columns": [
+        "Passage",
+        "Material details",
+        "What present events establish"
+      ],
+      "rows": [
+        [
+          "Third seal, Revelation 6:5–6",
+          "Black horse, scales, specified grain prices and oil/wine instruction",
+          "Food shortages or expensive food, not the complete scene"
+        ],
+        [
+          "Fourth seal, Revelation 6:7–8",
+          "Death and Hades, authority over a fourth of the earth; four means of killing",
+          "Existence of some calamities, not the entire seal sequence"
+        ]
+      ]
+    },
+    {
+      "id": "ld008-ordinary",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "Occurrence is not an increase or a fulfilment",
+      "caption": "A recent food crisis is real evidence of suffering, but additional premises are necessary to connect it to an end-time forecast.",
+      "description": "Shows the invalid inferences from documented crisis to worldwide historical increase and then prophetic fulfilment.",
+      "source_ids": [
+        "disasters_synoptic",
+        "famine_dewaal",
+        "famine_fao",
+        "disasters_matthew"
+      ],
+      "nodes": [
+        {
+          "id": "occur",
+          "type": "premise",
+          "text": "Famines and epidemics occur."
+        },
+        {
+          "id": "trend",
+          "type": "assumption",
+          "text": "Their frequency or severity increases by a specified global measure."
+        },
+        {
+          "id": "fulfil",
+          "type": "invalid_conclusion",
+          "text": "The modern end-time prophecy is fulfilled."
+        }
+      ],
+      "edges": [
+        {
+          "from": "occur",
+          "to": "trend",
+          "type": "invalid",
+          "label": "Occurrence ≠ trend"
+        },
+        {
+          "from": "trend",
+          "to": "fulfil",
+          "type": "invalid",
+          "label": "Requires independent textual and timing evidence"
+        }
+      ]
+    }
+  ]
+}

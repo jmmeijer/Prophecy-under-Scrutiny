@@ -1,0 +1,407 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-007",
+  "figures": [
+    {
+      "id": "ld007-wording",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Occurrence versus escalation",
+      "caption": "The birth-pain reading is possible but not an explicit statistical prediction.",
+      "description": "Textual statements compared with added modern trend claims.",
+      "source_ids": [
+        "disasters_synoptic",
+        "disasters_greek",
+        "disasters_original",
+        "disasters_guzik"
+      ],
+      "columns": [
+        "Text",
+        "Claim added by interpretation"
+      ],
+      "rows": [
+        [
+          "Earthquakes in various places",
+          "Increasing worldwide annual count"
+        ],
+        [
+          "Great earthquakes (Luke)",
+          "Increasing magnitude or total energy"
+        ],
+        [
+          "Beginning of birth pains",
+          "Increasing frequency and intensity of each listed phenomenon"
+        ]
+      ]
+    },
+    {
+      "id": "ld007-detection",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "More detected earthquakes do not entail more earthquakes",
+      "caption": "A rise in recorded events can be explained by changing instrumentation alone.",
+      "description": "Improved detection affects catalogue counts; inferring physical increase without correction is invalid.",
+      "source_ids": [
+        "quake_usgs_faq",
+        "quake_bgs",
+        "quake_early"
+      ],
+      "nodes": [
+        {
+          "id": "actual",
+          "type": "premise",
+          "text": "Actual earthquake activity"
+        },
+        {
+          "id": "detection",
+          "type": "premise",
+          "text": "More sensitive and extensive seismic monitoring"
+        },
+        {
+          "id": "recorded",
+          "type": "conclusion",
+          "text": "More recorded earthquakes"
+        },
+        {
+          "id": "trend",
+          "type": "invalid_conclusion",
+          "text": "Actual global earthquake activity must be increasing"
+        }
+      ],
+      "edges": [
+        {
+          "from": "actual",
+          "to": "recorded",
+          "type": "supports",
+          "label": "Events available to detect"
+        },
+        {
+          "from": "detection",
+          "to": "recorded",
+          "type": "supports",
+          "label": "Higher detection probability"
+        },
+        {
+          "from": "recorded",
+          "to": "trend",
+          "type": "invalid",
+          "label": "Detection not controlled"
+        }
+      ]
+    },
+    {
+      "id": "ld007-completeness",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Why historical counts are not directly comparable",
+      "caption": "ISC-GEM completeness estimates are approximate and catalogue-specific, not a universal detection boundary.",
+      "description": "Compares early and later instrumental catalogue completeness and the selection of large events.",
+      "source_ids": [
+        "quake_early",
+        "quake_completeness",
+        "quake_catalog"
+      ],
+      "columns": [
+        "Period",
+        "Approximate global completeness",
+        "Implication"
+      ],
+      "rows": [
+        [
+          "Early instrumental era",
+          "Mw 7.5–6.2, varying over time",
+          "Many smaller events missing"
+        ],
+        [
+          "From 1964 in the cited study",
+          "Mw 5.6",
+          "Improved completeness"
+        ],
+        [
+          "Ancient and pre-instrumental records",
+          "No uniform global magnitude threshold",
+          "Cannot compare raw counts with modern records"
+        ]
+      ]
+    },
+    {
+      "id": "ld007-annual",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Global earthquakes of magnitude 7 or greater, 1990–2021",
+      "caption": "USGS published annual tables, sum of M7–7.9 and M8+. Counts fluctuate; this descriptive plot does not test all possible trend measures. The source table ends in 2021.",
+      "description": "Annual counts of large earthquakes from 1990 to 2021.",
+      "source_ids": [
+        "quake_usgs_counts"
+      ],
+      "chart_type": "line",
+      "unit": "M7+ earthquakes per year",
+      "points": [
+        {
+          "label": "1990",
+          "x": 1990,
+          "value": 18,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "1991",
+          "x": 1991,
+          "value": 16,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "1992",
+          "x": 1992,
+          "value": 13,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "1993",
+          "x": 1993,
+          "value": 12,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "1994",
+          "x": 1994,
+          "value": 13,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "1995",
+          "x": 1995,
+          "value": 20,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "1996",
+          "x": 1996,
+          "value": 15,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "1997",
+          "x": 1997,
+          "value": 16,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "1998",
+          "x": 1998,
+          "value": 12,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "1999",
+          "x": 1999,
+          "value": 18,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2000",
+          "x": 2000,
+          "value": 15,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2001",
+          "x": 2001,
+          "value": 16,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2002",
+          "x": 2002,
+          "value": 13,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2003",
+          "x": 2003,
+          "value": 15,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2004",
+          "x": 2004,
+          "value": 16,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2005",
+          "x": 2005,
+          "value": 11,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2006",
+          "x": 2006,
+          "value": 11,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2007",
+          "x": 2007,
+          "value": 18,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2008",
+          "x": 2008,
+          "value": 12,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2009",
+          "x": 2009,
+          "value": 17,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2010",
+          "x": 2010,
+          "value": 24,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2011",
+          "x": 2011,
+          "value": 20,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2012",
+          "x": 2012,
+          "value": 14,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2013",
+          "x": 2013,
+          "value": 19,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2014",
+          "x": 2014,
+          "value": 12,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2015",
+          "x": 2015,
+          "value": 19,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2016",
+          "x": 2016,
+          "value": 16,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2017",
+          "x": 2017,
+          "value": 7,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2018",
+          "x": 2018,
+          "value": 17,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2019",
+          "x": 2019,
+          "value": 10,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2020",
+          "x": 2020,
+          "value": 9,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        },
+        {
+          "label": "2021",
+          "x": 2021,
+          "value": 19,
+          "note": "Sum of USGS M7–7.9 and M8+ bands."
+        }
+      ]
+    },
+    {
+      "id": "ld007-decades",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Mean annual M7+ earthquakes by complete decade",
+      "caption": "Computed from the USGS annual tables. The incomplete 2020–21 interval is excluded; these are descriptive averages, not a significance test.",
+      "description": "Mean counts in the three complete decades 1990–99, 2000–09 and 2010–19.",
+      "source_ids": [
+        "quake_usgs_counts"
+      ],
+      "chart_type": "bar",
+      "unit": "earthquakes per year",
+      "points": [
+        {
+          "label": "1990–99",
+          "value": 15.3
+        },
+        {
+          "label": "2000–09",
+          "value": 14.4
+        },
+        {
+          "label": "2010–19",
+          "value": 15.8
+        }
+      ]
+    },
+    {
+      "id": "ld007-metrics",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Frequency, magnitude, intensity and damage",
+      "caption": "One magnitude unit corresponds to about 32 times the energy release. The measures answer different questions.",
+      "description": "Separates seismic event frequency, energy, local shaking, damage and recorded counts.",
+      "source_ids": [
+        "quake_energy",
+        "quake_bgs",
+        "quake_usgs_faq"
+      ],
+      "columns": [
+        "Measure",
+        "What it means",
+        "What affects it"
+      ],
+      "rows": [
+        [
+          "Frequency",
+          "Events per time interval",
+          "Magnitude threshold, region, clustering"
+        ],
+        [
+          "Magnitude / energy",
+          "Size and energy of a source event",
+          "Fault rupture; magnitude is logarithmic"
+        ],
+        [
+          "Intensity",
+          "Shaking experienced at a particular place",
+          "Distance, depth, ground conditions"
+        ],
+        [
+          "Damage",
+          "Consequences for people and infrastructure",
+          "Exposure, construction, preparedness"
+        ],
+        [
+          "Recorded count",
+          "Events detected and catalogued",
+          "Instrumentation and completeness"
+        ]
+      ]
+    }
+  ]
+}
