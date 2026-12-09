@@ -28,6 +28,11 @@ for(const c of data.claims){
     for(const k of ['textual_support','fulfilment','evidential_value']) assert.equal(c.assessment[k],'not_assessed');
   }
   if(c.analysis){
+    if(c.analysis.key_findings!==undefined){
+      const findings=c.analysis.key_findings;
+      assert.ok(Array.isArray(findings)&&findings.length>=1&&findings.length<=3,'Expected one to three key findings: '+c.id);
+      assert.ok(findings.every(f=>typeof f==='string'&&f.trim().length>0),'Invalid key finding: '+c.id);
+    }
     assert.ok(Array.isArray(c.analysis.source_ids));
     for(const id of c.analysis.source_ids) assert.ok(data.sources[id],'Unknown source: '+id);
   }

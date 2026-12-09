@@ -13,3 +13,7 @@ The original Last Days and future records have been split without semantic chang
 ## Add a collection
 
 Add a JSON array under data/claims/, register the source in data/sources.json, and append a manifest entry with a unique key, ID prefix, path and expected count. Use the existing record shape; if a genuinely new shape is needed, extend the TypeScript claim union. Run the usual validation, build and browser tests. All groups appear automatically in navigation and filtering.
+
+## Claim-page summaries
+
+Optional `analysis.key_findings` contains one to three concise, editorially written findings, reflecting the existing analysis and its qualifications. No migration is required. The claim page shows these above the three assessment dimensions; without them it shows the existing research conclusion once, explicitly labeled as the full conclusion rather than a curated summary. Unassessed claims show research pending, never a generated verdict. When key findings exist, the full conclusion remains in the detailed methodological review. Wider context links belong in the desktop supporting-reference sidebar and follow the research article on smaller screens. Keep the claimant’s prediction and fulfilment citations separate in the main article.

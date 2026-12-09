@@ -72,6 +72,12 @@ try{
     await page.locator('#claim-search').fill('Galatians 4:4-5');
     await page.waitForFunction(n=>[...document.querySelectorAll('.claim-table tbody tr')].some(r=>r.textContent.includes('MP-001'))&&document.querySelectorAll('.claim-table tbody tr').length<n,messianicCount);
     await page.goto(base+'claims/MP-001/');
+    assert.ok(await page.locator('#key-findings').isVisible());
+    assert.ok(await page.locator('#assessment').isVisible());
+    const layout=await page.evaluate(()=>{const article=document.querySelector('.research-article').getBoundingClientRect();const context=document.querySelector('#context-references').getBoundingClientRect();return {articleRight:article.right,articleBottom:article.bottom,contextLeft:context.left,contextTop:context.top};});
+    if(viewport.width>850)assert.ok(layout.contextLeft>=layout.articleRight,'Context references must be beside the article on desktop');
+    else assert.ok(layout.contextTop>=layout.articleBottom-1,'Context references must follow the article on mobile');
+    await noOverflow(page);
     assert.ok(await page.locator('[data-scripture-role="prediction"]').getByText('Genesis 3:15').isVisible());
     assert.ok(await page.locator('[data-scripture-role="claimed-fulfilment"]').getByText('Galatians 4:4-5').isVisible());
     await noOverflow(page);
