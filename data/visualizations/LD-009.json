@@ -236,6 +236,120 @@
           "label": "Requires independent context and timing"
         }
       ]
+    },
+    {
+      "id": "ld009-nt-celibacy",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "Marriage and celibacy within the New Testament",
+      "caption": "Voluntary celibacy, pastoral preference and a categorical prohibition are not equivalent. Galatians 5:12 is polemic against circumcision advocates, not a general celibacy instruction.",
+      "description": "Comparison of Jesus' eunuch saying, Paul's recommendations, and 1 Timothy's warning against forbidding marriage.",
+      "source_ids": [
+        "celibacy_matthew",
+        "celibacy_net",
+        "celibacy_paul",
+        "celibacy_galatians",
+        "ascetic_timothy"
+      ],
+      "columns": [
+        "Passage",
+        "Position",
+        "Scope"
+      ],
+      "rows": [
+        [
+          "Matthew 19:10–12",
+          "Eunuchs for the kingdom; commonly read as voluntary celibacy",
+          "Those able to accept it"
+        ],
+        [
+          "1 Corinthians 7:7–9",
+          "Prefers remaining unmarried, permits marriage",
+          "Depends on individual gifts and self-control"
+        ],
+        [
+          "1 Corinthians 7:25–40",
+          "Prefers singleness amid distress and short remaining time",
+          "Pastoral advice, not a universal prohibition"
+        ],
+        [
+          "Galatians 5:12",
+          "Polemical wish of castration for agitators",
+          "Specific circumcision controversy"
+        ],
+        [
+          "1 Timothy 4:1–3",
+          "Condemns forbidding marriage in a religious teaching",
+          "Some departing from the faith"
+        ]
+      ]
+    },
+    {
+      "id": "ld009-celibacy-causation",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "The same behaviour can have different religious meanings",
+      "caption": "A lower marriage rate cannot by itself distinguish voluntary devotion, personal choice and coercive religious rules. No assertion that these three causes contribute equally.",
+      "description": "Three different reasons for remaining unmarried can produce the same observed behaviour, so the inference to apostasy is not established.",
+      "source_ids": [
+        "celibacy_matthew",
+        "celibacy_paul",
+        "ascetic_timothy",
+        "marriage_eurostat"
+      ],
+      "nodes": [
+        {
+          "id": "devotion",
+          "type": "alternative",
+          "text": "Voluntary celibacy for religious devotion"
+        },
+        {
+          "id": "choice",
+          "type": "alternative",
+          "text": "Personal preference or circumstances"
+        },
+        {
+          "id": "rule",
+          "type": "alternative",
+          "text": "A rule forbidding marriage"
+        },
+        {
+          "id": "behaviour",
+          "type": "conclusion",
+          "text": "Some people remain unmarried"
+        },
+        {
+          "id": "apostasy",
+          "type": "invalid_conclusion",
+          "text": "End-times apostasy is established"
+        }
+      ],
+      "edges": [
+        {
+          "from": "devotion",
+          "to": "behaviour",
+          "type": "supports",
+          "label": "Possible cause"
+        },
+        {
+          "from": "choice",
+          "to": "behaviour",
+          "type": "supports",
+          "label": "Possible cause"
+        },
+        {
+          "from": "rule",
+          "to": "behaviour",
+          "type": "supports",
+          "label": "Possible cause"
+        },
+        {
+          "from": "behaviour",
+          "to": "apostasy",
+          "type": "invalid",
+          "label": "Cause and timing not established"
+        }
+      ]
     }
   ]
 }

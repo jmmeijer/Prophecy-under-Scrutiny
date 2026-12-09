@@ -648,6 +648,41 @@
       "title": "OECD–FAO Agricultural Outlook 2026–2035 — Meat",
       "url": "https://www.oecd.org/en/publications/oecd-fao-agricultural-outlook-2026-2035_47874669-en/full-report/meat_149b4ca3.html",
       "access_note": "Projections are conditional forecasts, not observed future outcomes; units differ from FAO food balance supply."
+    },
+    "celibacy_matthew": {
+      "title": "USCCB — Matthew 19:10–12 and commentary",
+      "url": "https://bible.usccb.org/bible/matthew/19",
+      "access_note": "Interprets the third category of eunuchs as voluntary celibacy for the kingdom; distinguishes those who receive this vocation from a universal requirement."
+    },
+    "celibacy_net": {
+      "title": "NET Bible — Matthew 19:10–12, translation notes",
+      "url": "https://classic.net.bible.org/passage.php?passage=mat+19%3A10-12",
+      "access_note": "Notes the physical meaning of eunuch imagery and favours figurative voluntary celibacy for the third category."
+    },
+    "celibacy_paul": {
+      "title": "USCCB — 1 Corinthians 7 and commentary",
+      "url": "https://bible.usccb.org/bible/1corinthians/7",
+      "access_note": "Distinguishes marriage and celibacy as gifts and situates Paul's preference within his eschatological and pastoral reasoning."
+    },
+    "celibacy_galatians": {
+      "title": "NET Bible — Galatians 5:12 and translation notes",
+      "url": "https://classic.net.bible.org/verse.php?book=Gal&chapter=5&tab=commentaries&theme=false&verse=12",
+      "access_note": "Paul's rhetorical wish that circumcision advocates castrate themselves, not a general prescription for believers or a celibacy requirement."
+    },
+    "celibacy_eusebius": {
+      "title": "Eusebius — Ecclesiastical History VI.8",
+      "url": "https://www.newadvent.org/fathers/250106.htm",
+      "access_note": "Fourth-century report that Origen took Matthew 19:12 literally. A later account, not independently established biography."
+    },
+    "celibacy_reception": {
+      "title": "‘One Stroak of His Razour’: Tales of Self-Gelding in Early Modern England, Social History of Medicine 33(2), 377–398",
+      "url": "https://doi.org/10.1093/shm/hky100",
+      "access_note": "Historical discussion of the reception of Matthew 19:12 and Eusebius's account of Origen; not independent confirmation that the reported act occurred."
+    },
+    "celibacy_nicaea": {
+      "title": "The Canons of the First Ecumenical Council of Nicaea in the Manuscript IOM, RAS Syr. 34",
+      "url": "https://journals.eco-vector.com/2410-0145/article/view/25778",
+      "access_note": "Discusses canon 1 (325 CE), traditionally understood as excluding voluntary self-castration from eligibility for clerical office; distinguishes involuntary or medical cases."
     }
   },
   "claims": [
@@ -1791,7 +1826,9 @@
           "etymological_fallacy",
           "marriage_rate_prohibition_conflation",
           "subjective_moral_standard",
-          "selective_correspondence"
+          "selective_correspondence",
+          "internal_counterexample",
+          "advice_prohibition_conflation"
         ],
         "standard_review": {
           "version": "1.2.0",
@@ -1840,20 +1877,25 @@
             },
             "F2": {
               "status": "not_satisfied",
-              "reason": "A decline in voluntary marriage is not a prohibition. The added divorce interpretation lacks lexical support.",
+              "reason": "A decline in voluntary marriage is not a prohibition. The added divorce interpretation lacks lexical support. The New Testament itself endorses voluntary celibacy in Matthew 19 and 1 Corinthians 7; a lower marriage rate cannot distinguish this practice from the religious prohibition in 1 Timothy.",
               "source_ids": [
                 "ascetic_greek",
                 "marriage_ekgamizo",
-                "marriage_eurostat"
+                "marriage_eurostat",
+                "celibacy_matthew",
+                "celibacy_paul"
               ]
             },
             "E1": {
               "status": "not_satisfied",
-              "reason": "Ascetic practices and marriage debates were familiar in antiquity; no distinctive modern detail is supplied.",
+              "reason": "Ascetic practices and marriage debates were familiar in antiquity; no distinctive modern detail is supplied. Paul already encourages non-marriage in an eschatological context; the underlying debates are attested within early Christianity itself.",
               "source_ids": [
                 "ascetic_essenes",
                 "ascetic_corinthians",
-                "ascetic_irenaeus"
+                "ascetic_irenaeus",
+                "celibacy_paul",
+                "celibacy_matthew",
+                "celibacy_eusebius"
               ]
             },
             "E2": {
@@ -1867,11 +1909,13 @@
             },
             "E3": {
               "status": "not_satisfied",
-              "reason": "Semantic substitution, etymological inference, flexible moral criteria and historical analogues undermine the claimed modern fulfilment.",
+              "reason": "Semantic substitution, etymological inference, flexible moral criteria and historical analogues undermine the claimed modern fulfilment. The claimant's broad treatment of non-marriage as a negative sign fails to distinguish behaviour encouraged by Jesus and Paul from a mandatory ban.",
               "source_ids": [
                 "ascetic_original",
                 "marriage_ekgamizo",
-                "ascetic_irenaeus"
+                "ascetic_irenaeus",
+                "celibacy_paul",
+                "celibacy_matthew"
               ]
             }
           }
@@ -1934,15 +1978,31 @@
           {
             "reference": "Deuteronomy 24:1-4",
             "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2024%3A1-4&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 19:10-12",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2019%3A10-12&version=NRSVUE"
+          },
+          {
+            "reference": "1 Corinthians 7:7-9",
+            "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A7-9&version=NRSVUE"
+          },
+          {
+            "reference": "1 Corinthians 7:25-40",
+            "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A25-40&version=NRSVUE"
+          },
+          {
+            "reference": "Galatians 5:6-12",
+            "url": "https://www.biblegateway.com/passage/?search=Galatians%205%3A6-12&version=NRSVUE"
           }
         ],
         "text_summary": "1 Timothy 4:1–3 describes some people departing from the faith, associated with deceptive religious teachings that include forbidding marriage and food abstinence. The cited text does not forecast a decline in registered marriages, divorce, cohabitation or changes to marriage eligibility. The NRSVUE renders the dietary clause as abstaining from certain foods; the NET supplies the sense of requiring abstinence. These qualifications belong to a religious controversy.",
-        "literary_historical_context": "1 Timothy is a pastoral letter concerned with church leadership and competing teachings. In 1:3–7 Timothy is instructed to address teachers already causing problems; 4:6–7 tells him to put the warning before believers and reject myths. In 5:14–15 the writer encourages younger widows to marry and says some have already turned aside. The letter's traditional Pauline date is in the 60s CE, while many scholars date the Pastorals after Paul's lifetime, potentially to the early second century. The USCCB introduction acknowledges both options. Either dating places the passage in an ancient Christian controversy, not a defined modern demographic window. The future formulation does not require the targeted conduct to be entirely novel or the later time to be two millennia away. Hebrews 1:2 and 1 John 2:18 also use eschatological language of their own era, though they are separate writings.\n\nAround 180 CE Irenaeus (Against Heresies I.28.1) describes Encratites as opposing marriage and says some abstained from animal foods. His wording echoes 1 Timothy's creation argument, so this is evidence of early reception and a reported closely matching religious controversy, not fully independent authentication of his opponents' beliefs or supernatural origins. Josephus describes an Essene group that avoided marriage and a separate order that married (Jewish War II.120, 160). Voluntary celibacy and mandatory prohibitions must not be conflated. The longstanding interpretation of 1 Timothy concerns religious asceticism; even the Seventh-day Adventist Biblical Research Institute situates it in this setting. A recent New Testament Studies paper by Hägerland (2026) proposes an alternative syntax in which food abstinence is the focal future warning, while marriage prohibition characterises the opposing teachers. The proposal is not consensus, but reinforces the need for careful interpretation rather than extracting two modern trends.",
+        "literary_historical_context": "1 Timothy is a pastoral letter concerned with church leadership and competing teachings. In 1:3–7 Timothy is instructed to address teachers already causing problems; 4:6–7 tells him to put the warning before believers and reject myths. In 5:14–15 the writer encourages younger widows to marry and says some have already turned aside. The letter's traditional Pauline date is in the 60s CE, while many scholars date the Pastorals after Paul's lifetime, potentially to the early second century. The USCCB introduction acknowledges both options. Either dating places the passage in an ancient Christian controversy, not a defined modern demographic window. The future formulation does not require the targeted conduct to be entirely novel or the later time to be two millennia away. Hebrews 1:2 and 1 John 2:18 also use eschatological language of their own era, though they are separate writings.\n\nAround 180 CE Irenaeus (Against Heresies I.28.1) describes Encratites as opposing marriage and says some abstained from animal foods. His wording echoes 1 Timothy's creation argument, so this is evidence of early reception and a reported closely matching religious controversy, not fully independent authentication of his opponents' beliefs or supernatural origins. Josephus describes an Essene group that avoided marriage and a separate order that married (Jewish War II.120, 160). Voluntary celibacy and mandatory prohibitions must not be conflated. The longstanding interpretation of 1 Timothy concerns religious asceticism; even the Seventh-day Adventist Biblical Research Institute situates it in this setting. A recent New Testament Studies paper by Hägerland (2026) proposes an alternative syntax in which food abstinence is the focal future warning, while marriage prohibition characterises the opposing teachers. The proposal is not consensus, but reinforces the need for careful interpretation rather than extracting two modern trends.\n\nInternal New Testament evidence for religious celibacy: in Matthew 19:10–12, after the disciples suggest that it might be preferable not to marry, Jesus distinguishes eunuchs from birth, those made eunuchs by others, and those who made themselves eunuchs for the kingdom of heaven. The third category is commonly read figuratively as voluntary celibacy (USCCB and NET notes); the imagery also permitted literal readings. Eusebius, Ecclesiastical History VI.8, reports that the young Origen took the saying literally. The historicity of that report is disputed; it demonstrates ancient reception of the passage rather than establishing that Jesus commanded physical castration. Canon 1 of Nicaea (325 CE) is traditionally read as restricting clerical eligibility after voluntary self-castration, distinguishing it from involuntary or medical cases. These sources show that the interpretation and regulation of radical asceticism were matters of early Christian concern.\n\nPaul's undisputed letter 1 Corinthians 7:7–9 recommends remaining unmarried where possible, while permitting marriage. Verses 25–28 distinguish personal judgement from a command and invoke the impending or present distress; verses 29–31 say that the time is short and the present form of the world is passing away. Verses 32–35 contrast the unmarried person's devotion to the Lord with the married person's divided concerns. Verses 36–38 allow marriage without sin while preferring the alternative in the situation discussed (the precise relationship of the parties is debated); verse 40 prefers continued widowhood. The language is not a categorical marriage prohibition. Nevertheless, religiously motivated non-marriage and eschatological encouragement of celibacy are already present within the New Testament itself. Galatians 5:12 expresses a polemical wish that circumcision agitators go further and castrate themselves. That is a rhetorical attack in a specific dispute, not a general command to Christians to undergo castration or remain celibate.",
         "original_language": "The phrase κωλυόντων γαμεῖν (kōlyontōn gamein) means preventing or forbidding marriage. It does not denote declining marriage rates or a voluntary preference for singleness. Verse 1 has ἐν ὑστέροις καιροῖς (en hysterois kairois, in later times) and τινες (tines, some); neither specifies a modern date or a majority. The claimant's extra argument from Matthew 24:38 makes the etymological fallacy of inferring divorce from the prefix ek in ekgamizō. Critical Greek texts read gamizontes (giving in marriage); the Textus Receptus has ekgamizontes. Both verbs concern marrying someone off or giving in marriage, not dissolving a marriage. Matthew 22:30 uses the related language for marriage in the resurrection discussion; 1 Corinthians 7:38 uses gamizō. Matthew 19:3 uses apolyō in the context of divorce. Lexical meaning depends on usage, not isolated morphemes.",
         "interpretation": "A fall in marriage incidence can occur while marriage remains permitted. Conversely, a group can impose celibacy while the wider society's marriage rate increases. These are logically independent propositions. Legal recognition of additional marriages expands eligibility for those couples and is not, as such, a ban on marriage; the author's moral objection to the recognised unions is a separate theological judgement, not a measurable fulfilment criterion in 1 Timothy. Divorce is a dissolution of an existing marriage, not necessarily a prohibition on entering one. Matthew 24:38–39 uses marriage and giving in marriage as ordinary activities before sudden judgment, not as a description of divorce. This is the same contextual issue identified in LD-004–006. The ancient Encratite report and modern restrictions on particular religious roles are closer textual analogues than lower civil marriage rates, but the passage does not identify a unique contemporary fulfilment.",
         "empirical_verification": "Eurostat's March 2026 release reports that the EU crude marriage rate declined from 8.0 marriages per 1,000 inhabitants in 1964 to 3.9 in 2024, approximately 51%. Selected intermediate rates were 6.4 in 1989, 5.2 in 2000, 5.0 in 2007, 4.5 in 2018, 4.3 in 2019 and 3.2 in pandemic-affected 2020. A crude rate measures events per total population, not the share ever marrying or the number of people legally barred from marrying. It is affected by population age structure, timing of marriage, remarriage, legal alternatives and social preferences. The OECD reports a broad decline across member countries compared with 1990, with substantial variation. These are regional and mostly high-income-country datasets, not global estimates. Eurostat's crude divorce rate rose from 0.8 in 1964 to a peak of 2.1 in 2006, then fell to 1.6 in 2024. Legalisation of divorce also affects observed rates. A falling or rising divorce rate is neither proof of moral decay nor a count of marriage prohibitions.\n\nThere are independently documented real religious restrictions. Roman Catholic canon 1087 states that those in sacred orders cannot validly attempt marriage; canon 277 imposes celibacy and continence obligations, subject to the distinctions and exceptions of church law. This is a restriction on a specific religious status, not a prohibition of marriage for Catholics in general. Married permanent deacons and permitted married clergy complicate any blanket formulation. The existence of such restrictions is a closer behavioural correspondence to 1 Timothy than declining civil marriage, but identifying the church with the passage's false teachers is a contested theological interpretation. The ancient reports establish that related ascetic controversies were known well before the modern era.",
-        "logical_analysis": "A lower observed marriage rate does not entail marriage is forbidden. A moral judgement about a marriage's validity does not establish a prediction about population behaviour. Extending an analogy about ordinary activities to a divorce forecast and deriving divorce from the prefix ek add meanings unsupported by lexical usage. If the author's broad definition of attack includes fewer marriages, more marriages of a disapproved kind, and dissolution of marriages, very different trends can all be presented as signs. Independent success and failure conditions are required.\n\nE1 asks whether this expectation was distinguishable from ordinary reasoning at the time. Religious disagreements over marriage and celibacy were familiar in antiquity, including debates reflected in 1 Corinthians 7. A warning that some believers would adopt prohibitions has low specificity absent names, dates or scale, especially when church controversies were already present. The Irenaeus report is more relevant to the passage's subject than modern statistics but may be shaped by knowledge of the text; correspondence is not independent proof of revelation. LD-009, LD-016 and LD-023 derive from the same warning and should not be counted as three independent predictions.",
-        "counterargument": "A defender could argue that modern pressure against traditional marriage indirectly discourages marriage, or that religious restrictions on marriage satisfy the literal wording. The latter is a more plausible textual correspondence, but scope, historical novelty and timing remain unresolved. The passage need not predict a universal legal ban: some teachers imposing a rule is enough under a conventional reading. It would be unfair to demand a worldwide prohibition. However, the original claim specifically concerns a modern decline and adds a divorce reading; neither follows from the narrower warning. In 1 Corinthians 7 Paul prefers singleness in certain circumstances but allows marriage; that illustrates the difference between advice and prohibition, not proof Paul contradicted 1 Timothy. The authorship and relationship of the letters are disputed.",
+        "logical_analysis": "A lower observed marriage rate does not entail marriage is forbidden. A moral judgement about a marriage's validity does not establish a prediction about population behaviour. Extending an analogy about ordinary activities to a divorce forecast and deriving divorce from the prefix ek add meanings unsupported by lexical usage. If the author's broad definition of attack includes fewer marriages, more marriages of a disapproved kind, and dissolution of marriages, very different trends can all be presented as signs. Independent success and failure conditions are required.\n\nE1 asks whether this expectation was distinguishable from ordinary reasoning at the time. Religious disagreements over marriage and celibacy were familiar in antiquity, including debates reflected in 1 Corinthians 7. A warning that some believers would adopt prohibitions has low specificity absent names, dates or scale, especially when church controversies were already present. The Irenaeus report is more relevant to the passage's subject than modern statistics but may be shaped by knowledge of the text; correspondence is not independent proof of revelation. LD-009, LD-016 and LD-023 derive from the same warning and should not be counted as three independent predictions.\n\nThe original claimant's broad association of declining marriage with departure from the faith fails an internal consistency test. Under that broad interpretation, a person following Jesus' kingdom-oriented celibacy teaching or Paul's preference for remaining unmarried contributes to the very non-marriage behaviour treated as evidence of apostasy. Paul even grounds his preference in the shortness of the remaining time. Thus the same outcome can arise from religious devotion as well as from secular choice or religious prohibition. This does not establish a formal contradiction between Jesus, Paul and 1 Timothy: advice, permission, and mandatory rules differ. Rather, it exposes the claimant's conflation and supplies a credible ordinary historical antecedent for ascetic disputes. A restrictive reading of 1 Timothy may distinguish optional celibacy from a prohibition of marriage, but then declining marriage rates are not sufficient evidence for that reading.",
+        "counterargument": "A defender could argue that modern pressure against traditional marriage indirectly discourages marriage, or that religious restrictions on marriage satisfy the literal wording. The latter is a more plausible textual correspondence, but scope, historical novelty and timing remain unresolved. The passage need not predict a universal legal ban: some teachers imposing a rule is enough under a conventional reading. It would be unfair to demand a worldwide prohibition. However, the original claim specifically concerns a modern decline and adds a divorce reading; neither follows from the narrower warning. In 1 Corinthians 7 Paul prefers singleness in certain circumstances but allows marriage; that illustrates the difference between advice and prohibition, not proof Paul contradicted 1 Timothy. The authorship and relationship of the letters are disputed. Jesus' saying about eunuchs is commonly understood metaphorically, and Paul explicitly permits marriage and states that his advice is not intended as a restraint (1 Corinthians 7:35). These are reasonable distinctions from 1 Timothy's condemnation of forbidding marriage. They also undermine the broader apologetic attempt to classify voluntary non-marriage or reduced marriage rates as fulfilment. Galatians 5:12 should not be misrepresented as a general endorsement of castration. The historical account of Origen is disputed and is used only to illustrate reception.",
         "conclusion": "Declining marriage rates are documented in the EU and many OECD countries, but the cited passage concerns religious prohibitions, not a demographic trend. The divorce interpretation of Matthew 24:38 is lexically unsupported. Ancient ascetic controversies and later religious rules supply closer analogues but undermine the claim of a uniquely modern sign. Predictive fulfilment and distinctive supernatural evidential value for the modern claim remain unestablished.",
         "source_ids": [
           "ascetic_original",
@@ -1966,7 +2026,14 @@
           "marriage_eurostat",
           "marriage_oecd",
           "population_matthew_text",
-          "population_luke"
+          "population_luke",
+          "celibacy_matthew",
+          "celibacy_net",
+          "celibacy_paul",
+          "celibacy_galatians",
+          "celibacy_eusebius",
+          "celibacy_reception",
+          "celibacy_nicaea"
         ],
         "open_questions": [
           "Verify the exact original HTML Note/Link destinations; indexed expanded notes were available.",
