@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-012",
+  "figures": [
+    {
+      "id": "ld012-citation",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "Three passages, three distinct statements",
+      "caption": "The erroneous citation is preserved. The source's expanded note supplies Matthew; Isaiah is relevant to the poster's additional moral-inversion claim.",
+      "description": "Comparison of the evidence and relevant claim conditions.",
+      "source_ids": [
+        "final_original",
+        "final_john20",
+        "final_matthew",
+        "final_isaiah5"
+      ],
+      "columns": [
+        "Passage",
+        "Content",
+        "Relevance"
+      ],
+      "rows": [
+        [
+          "John 20:28",
+          "Thomas confesses Jesus as Lord and God",
+          "Incorrect original table citation"
+        ],
+        [
+          "Matthew 24:10–12",
+          "Betrayal, hatred and loss of love associated with lawlessness",
+          "Intended predictive passage"
+        ],
+        [
+          "Isaiah 5:20",
+          "Woe against those reversing good and evil",
+          "Historical moral indictment, not the same forecast"
+        ]
+      ]
+    },
+    {
+      "id": "ld012-measures",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "What would count as declining love?",
+      "caption": "Different indicators may change in different directions. A measure of religious devotion is not automatically a measure of interpersonal kindness.",
+      "description": "Comparison of the evidence and relevant claim conditions.",
+      "source_ids": [
+        "final_matthew",
+        "final_original",
+        "final_moral"
+      ],
+      "columns": [
+        "Construct",
+        "Possible evidence",
+        "Limitation"
+      ],
+      "rows": [
+        [
+          "Christian devotion",
+          "Belief and practice surveys",
+          "Not a direct measure of kindness"
+        ],
+        [
+          "Hatred",
+          "Recorded hate crimes and attitude surveys",
+          "Reporting and definitions differ"
+        ],
+        [
+          "Moral evaluation",
+          "Explicit and justified ethical standard",
+          "Disagreement does not determine truth"
+        ],
+        [
+          "Love growing cold because of wrongdoing",
+          "Longitudinal measures and causal evidence",
+          "Not established by isolated examples"
+        ]
+      ]
+    },
+    {
+      "id": "ld012-hate",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "US recorded hate crime incidents",
+      "caption": "US DOJ/FBI published totals; the 2025 count decreased. These are reported incidents, not a population-wide measure of hatred or love. FBI trend estimates use comparable agency reporting months.",
+      "description": "Shows the observed estimates without inferring an unmeasured trend.",
+      "source_ids": [
+        "final_hate",
+        "final_fbi"
+      ],
+      "chart_type": "bar",
+      "unit": "recorded incidents",
+      "points": [
+        {
+          "label": "2024",
+          "value": 11679
+        },
+        {
+          "label": "2025",
+          "value": 10881
+        }
+      ]
+    },
+    {
+      "id": "ld012-perception",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Perceived moral decline versus observed change",
+      "caption": "The Nature study investigates recurring perceptions of decline; it does not demonstrate that every moral indicator improves.",
+      "description": "Comparison of the evidence and relevant claim conditions.",
+      "source_ids": [
+        "final_moral",
+        "final_hate",
+        "geo_adl25",
+        "geo_cst25"
+      ],
+      "columns": [
+        "Observation",
+        "What can be inferred"
+      ],
+      "rows": [
+        [
+          "People report that morality has declined",
+          "A perception is documented"
+        ],
+        [
+          "Contemporaneous surveys do not support the same general perception",
+          "A broad decline should not be assumed"
+        ],
+        [
+          "Specific hate-crime counts change",
+          "Local recorded changes, not global moral decline"
+        ],
+        [
+          "Causal link to diminishing love",
+          "Requires separate evidence"
+        ]
+      ]
+    },
+    {
+      "id": "ld012-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "Credit the warning, test the trend",
+      "caption": "The intended prediction is genuine. The complete modern causal and temporal interpretation remains unestablished.",
+      "description": "Separates observed findings from the wider prophetic assessment.",
+      "source_ids": [
+        "final_matthew",
+        "final_original",
+        "final_moral",
+        "final_hate"
+      ],
+      "items": [
+        {
+          "label": "Textual prediction",
+          "text": "Matthew 24:12 predicts loss of love associated with lawlessness.",
+          "status": "observed"
+        },
+        {
+          "label": "Observable analogue",
+          "text": "Hatred and hostility are documented.",
+          "status": "observed"
+        },
+        {
+          "label": "Complete modern fulfilment",
+          "text": "No comparable global measurement of the stated relationship.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Overall assessment",
+          "text": "Partial correspondence; supernatural evidential value not established.",
+          "status": "neutral"
+        }
+      ]
+    }
+  ]
+}
