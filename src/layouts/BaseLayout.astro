@@ -2,6 +2,7 @@
 import { sitePath } from '../lib/paths';
 import Brand from '../components/Brand.astro';
 import '../styles/global.css';
+import '../styles/issues.css';
 const { title, description = 'An evidence-based investigation of biblical prophecy.', wide = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const nav = [{text:'Claims',path:'claims/'},{text:'Research',path:'research/'},{text:'Methodology',path:'methodology/'},{text:'Sources',path:'sources/'}];
@@ -41,7 +42,7 @@ const active = (path:string) => Astro.url.pathname.startsWith(sitePath(path));
   <main id="main-content" class:list={['main',wide && 'main--wide']}><slot /></main>
   <footer class="site-footer"><div class="footer-inner">
     <div><Brand footer /><p>Text · Context · Evidence</p></div>
-    <div class="footer-links"><a href={sitePath('methodology/')}>Research methodology</a><a href={sitePath('sources/')}>Sources and translation</a><a href="https://github.com/jmmeijer/Prophecy-under-Scrutiny">GitHub repository</a></div>
+    <div class="footer-links"><a href={sitePath('methodology/')}>Research methodology</a><a href={sitePath('methodology/issues/')}>Fallacies &amp; methodology</a><a href={sitePath('sources/')}>Sources and translation</a><a href="https://github.com/jmmeijer/Prophecy-under-Scrutiny">GitHub repository</a></div>
     <p class="footer-note">Independent research in progress. Scripture references use the NRSVUE via BibleGateway. No conclusion is implied by inclusion in the inventory.</p>
   </div></footer>
   <script>
