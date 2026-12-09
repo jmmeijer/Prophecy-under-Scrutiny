@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-016",
+  "figures": [
+    {
+      "id": "ld016-ancient-context",
+      "type": "timeline",
+      "section": "literary_historical_context",
+      "title": "Ancient ascetic controversies",
+      "caption": "Dates are approximate and the reports have different evidential status. The dates do not settle authorship or establish direct borrowing.",
+      "description": "Early Christian marriage and dietary debates preceded modern demographic movements.",
+      "source_ids": [
+        "ascetic_corinthians",
+        "ascetic_romans",
+        "ascetic_essenes",
+        "ascetic_usccb",
+        "ascetic_irenaeus"
+      ],
+      "events": [
+        {
+          "date": "50s CE",
+          "text": "1 Corinthians 7 debates marriage and celibacy; Romans 14 addresses dietary scruples."
+        },
+        {
+          "date": "60s CE or later",
+          "text": "Traditional date of 1 Timothy; alternative dates extend into the early second century."
+        },
+        {
+          "date": "c. 75–79 CE",
+          "text": "Josephus describes Essene marriage practices, including a celibate and a marrying group."
+        },
+        {
+          "date": "c. 180 CE",
+          "text": "Irenaeus reports Encratite opposition to marriage and avoidance of animal foods by some."
+        }
+      ]
+    },
+    {
+      "id": "ld016-food-word",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Foods are not necessarily meat",
+      "caption": "The KJV's historical usage of meats is broader than its usual modern meaning.",
+      "description": "Separates the Greek term for food from modern dietary categories.",
+      "source_ids": [
+        "ascetic_greek",
+        "ascetic_net",
+        "ascetic_timothy",
+        "diet_vegan_society"
+      ],
+      "columns": [
+        "Term",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "βρῶμα (brōma)",
+          "Food, things eaten"
+        ],
+        [
+          "KJV meats",
+          "Archaic usage: foods"
+        ],
+        [
+          "Vegetarianism",
+          "Diet generally excluding animal flesh"
+        ],
+        [
+          "Veganism",
+          "Broader avoidance of animal products and exploitation"
+        ]
+      ]
+    },
+    {
+      "id": "ld016-choices",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Abstaining, advocating and forbidding",
+      "caption": "A resemblance in behaviour is not enough to establish the passage's religious circumstances.",
+      "description": "Compares personal dietary choices and rules of differing scope.",
+      "source_ids": [
+        "ascetic_timothy",
+        "ascetic_romans",
+        "diet_canon",
+        "diet_vegan_society"
+      ],
+      "columns": [
+        "Practice",
+        "What it establishes"
+      ],
+      "rows": [
+        [
+          "Voluntary vegetarianism",
+          "A personal dietary choice."
+        ],
+        [
+          "Promoting a plant-based diet",
+          "A recommendation, not necessarily a binding rule."
+        ],
+        [
+          "Religious fasting on particular days",
+          "A bounded dietary obligation."
+        ],
+        [
+          "Mandatory religious rejection of particular foods",
+          "Closer to the conventional textual reading, if context and timing match."
+        ]
+      ]
+    },
+    {
+      "id": "ld016-vegetarian-us",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "US adults identifying as vegetarian, 2018 and 2023",
+      "caption": "Gallup self-identification; sampling uncertainty applies. These two observations do not establish a global trend.",
+      "description": "Reported vegetarian identity was 5 percent in 2018 and 4 percent in 2023.",
+      "source_ids": [
+        "diet_gallup"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of US adults",
+      "points": [
+        {
+          "label": "2018",
+          "value": 5
+        },
+        {
+          "label": "2023",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "ld016-vegan-us",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "US adults identifying as vegan, 2018 and 2023",
+      "caption": "Gallup self-identification, not actual dietary intake. Small percentages and sample error limit inference.",
+      "description": "Reported vegan identity was 3 percent in 2018 and 1 percent in 2023.",
+      "source_ids": [
+        "diet_gallup"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of US adults",
+      "points": [
+        {
+          "label": "2018",
+          "value": 3
+        },
+        {
+          "label": "2023",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "ld016-india",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "India: dietary identity and restrictions",
+      "caption": "Pew 2021 report. Categories overlap and are not additive. This is cross-sectional evidence, not a trend.",
+      "description": "39 percent report vegetarian identity, while 81 percent report at least some meat restrictions.",
+      "source_ids": [
+        "diet_pew"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of Indian adults",
+      "points": [
+        {
+          "label": "Vegetarian identity",
+          "value": 39
+        },
+        {
+          "label": "Any meat restrictions",
+          "value": 81,
+          "note": "Includes vegetarian adults; not an additional 81%."
+        }
+      ]
+    },
+    {
+      "id": "ld016-measurement",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Dietary prevalence is not meat supply",
+      "caption": "The indicators can move in different directions simultaneously; a global average is not a count of people abstaining.",
+      "description": "Distinguishes dietary identity, consumption, advocacy and mandatory abstinence.",
+      "source_ids": [
+        "diet_gallup",
+        "diet_pew",
+        "diet_meat_supply",
+        "diet_outlook",
+        "diet_canon"
+      ],
+      "columns": [
+        "Measure",
+        "Question answered"
+      ],
+      "rows": [
+        [
+          "Self-reported vegan identity",
+          "What share identify with the diet?"
+        ],
+        [
+          "Meat supply per capita",
+          "How much meat is available on average?"
+        ],
+        [
+          "Projection of consumption",
+          "What is expected under model assumptions?"
+        ],
+        [
+          "Religious dietary rule",
+          "Who is required to abstain, when and from what?"
+        ]
+      ]
+    },
+    {
+      "id": "ld016-inference",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "Veganism is not automatically fulfilled prophecy",
+      "caption": "The argument requires independent evidence for the religious context, claimed trend and timing.",
+      "description": "Voluntary dietary choice cannot establish a mandatory religious prescription or eschatological fulfilment.",
+      "source_ids": [
+        "ascetic_original",
+        "ascetic_timothy",
+        "diet_vegan_society",
+        "ascetic_romans"
+      ],
+      "nodes": [
+        {
+          "id": "diet",
+          "type": "premise",
+          "text": "Some people adopt plant-based diets."
+        },
+        {
+          "id": "rule",
+          "type": "assumption",
+          "text": "They follow religious teachings requiring abstinence from food."
+        },
+        {
+          "id": "end",
+          "type": "invalid_conclusion",
+          "text": "A uniquely modern end-times prophecy is fulfilled."
+        }
+      ],
+      "edges": [
+        {
+          "from": "diet",
+          "to": "rule",
+          "type": "invalid",
+          "label": "Choice ≠ religious requirement"
+        },
+        {
+          "from": "rule",
+          "to": "end",
+          "type": "invalid",
+          "label": "Requires independent timing"
+        }
+      ]
+    }
+  ]
+}
