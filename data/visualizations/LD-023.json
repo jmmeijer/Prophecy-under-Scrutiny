@@ -73,6 +73,83 @@
       ]
     },
     {
+      "id": "ld023-confessional-judgments",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Doctrinal departure depends on the standard used",
+      "caption": "Calvin directly interprets 1 Timothy 4; Trent and Wesley exemplify doctrinal condemnation but are not cited as direct interpretations of that verse. No judgment is attributed to all adherents.",
+      "description": "Historical examples and an illustrative transition show that affiliation and theological judgments are different constructs.",
+      "source_ids": [
+        "apostasy_calvin",
+        "apostasy_trent",
+        "apostasy_wesley",
+        "apostasy_usccb"
+      ],
+      "columns": [
+        "Case",
+        "Theological judgment",
+        "Demographic implication"
+      ],
+      "rows": [
+        [
+          "Calvin, 1 Timothy 4 commentary (1556)",
+          "Catholic celibacy and dietary restrictions interpreted as predicted corruption",
+          "Both traditions count as Christian"
+        ],
+        [
+          "Council of Trent, Canon IX (1547)",
+          "Condemns a specified formulation of justification by faith alone",
+          "Doctrinal conflict within Christianity"
+        ],
+        [
+          "Wesley, Free Grace (18th century)",
+          "Condemns a predestinarian doctrine as blasphemous",
+          "Doctrinal conflict within Protestant Christianity"
+        ],
+        [
+          "Illustrative Catholic → Protestant transition",
+          "May be judged departure, correction or neither depending on the standard",
+          "No change in aggregate Christian affiliation"
+        ]
+      ]
+    },
+    {
+      "id": "ld023-long-history",
+      "type": "timeline",
+      "section": "empirical_verification",
+      "title": "Christianity's long-term expansion and recent changes",
+      "caption": "Selected historical milestones, not a continuous population series. The 1910 estimate comes from the 2011 study; the 2020 estimate uses the revised 2025 methodology. Future projections are shown separately.",
+      "description": "Christianity grew from a small movement to the largest religious group, even as regional and individual departures occurred.",
+      "source_ids": [
+        "apostasy_world_history",
+        "apostasy_cambridge_history",
+        "apostasy_pew_1910",
+        "apostasy_pew_global"
+      ],
+      "events": [
+        {
+          "date": "First–early second century CE",
+          "text": "A small Christian movement expands; 1 Timothy is composed (date disputed)."
+        },
+        {
+          "date": "Fourth century CE",
+          "text": "Christianity gains imperial support and institutional influence in the Roman world."
+        },
+        {
+          "date": "Early modern to nineteenth century",
+          "text": "Missions, migration, political power and colonial expansion extend Christianity's geographic reach."
+        },
+        {
+          "date": "1910 (historical estimate)",
+          "text": "About 600 million Christians, approximately 35% of humanity."
+        },
+        {
+          "date": "2020 (revised estimate)",
+          "text": "About 2.3 billion Christians (28.8% of humanity); the largest global religious group."
+        }
+      ]
+    },
+    {
       "id": "ld023-global-share",
       "type": "chart",
       "section": "empirical_verification",
@@ -308,17 +385,90 @@
       ]
     },
     {
+      "id": "ld023-projected-growth",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Historical observations versus conditional demographic projections",
+      "caption": "Pew's November 2026 model assumes recent demographic patterns persist. The 2035 and 2070 rows are not observed events. A loss of rank is not a loss of absolute population.",
+      "description": "Separates observed global growth from a possible future change in religious ranking.",
+      "source_ids": [
+        "apostasy_pew_global",
+        "apostasy_pew_future",
+        "apostasy_pew_future_data"
+      ],
+      "columns": [
+        "Measure",
+        "Observation or projection"
+      ],
+      "rows": [
+        [
+          "2020 Christian population (estimate)",
+          "About 2.3 billion; largest religious group"
+        ],
+        [
+          "2035 (projection)",
+          "Muslims overtake Christians globally"
+        ],
+        [
+          "2070 Christian population (projection)",
+          "About 3 billion, an increase of roughly 687 million from 2020"
+        ],
+        [
+          "2070 Christian share (projection)",
+          "29.1%; broadly stable relative to 2020"
+        ]
+      ]
+    },
+    {
+      "id": "ld023-construct-validity",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "What can religious data actually establish?",
+      "caption": "Distinguishes independently observable behaviour from theological and causal judgments. Unverified does not mean disproved.",
+      "description": "Affiliation, doctrinal change, orthodoxy and supernatural causation are different constructs.",
+      "source_ids": [
+        "apostasy_pew_method",
+        "apostasy_pew_switch",
+        "apostasy_usccb",
+        "apostasy_calvin"
+      ],
+      "columns": [
+        "Phenomenon",
+        "Evidence needed"
+      ],
+      "rows": [
+        [
+          "Leaving Christianity",
+          "Comparable affiliation or self-report data"
+        ],
+        [
+          "Switching denominations or changing doctrine",
+          "Denomination-specific data or measured beliefs"
+        ],
+        [
+          "Departure from true Christian teaching",
+          "A justified, pre-specified doctrinal standard and evidence of change"
+        ],
+        [
+          "Adopting doctrines inspired by demons",
+          "Independent evidence of supernatural causation; not supplied by affiliation statistics"
+        ]
+      ]
+    },
+    {
       "id": "ld023-inference",
       "type": "argument",
       "section": "logical_analysis",
       "title": "Departure does not identify the cause or the era",
-      "caption": "Occurrence of departures is established; supernatural causation and unique eschatological timing require independent evidence.",
+      "caption": "Departures are established; a confessional standard, independent causal evidence and distinctive timing are additional requirements.",
       "description": "The broad observation does not establish the additional causal or timing premises.",
       "source_ids": [
         "apostasy_pew_switch",
         "apostasy_pliny",
         "apostasy_usccb",
-        "population_apostasy"
+        "population_apostasy",
+        "apostasy_calvin",
+        "apostasy_pew_1910"
       ],
       "nodes": [
         {
@@ -380,7 +530,10 @@
         "apostasy_greek",
         "apostasy_pliny",
         "apostasy_pew_switch",
-        "apostasy_pew_composition"
+        "apostasy_pew_composition",
+        "apostasy_calvin",
+        "apostasy_pew_1910",
+        "apostasy_pew_future"
       ],
       "items": [
         {
@@ -395,7 +548,7 @@
         },
         {
           "label": "Full modern claim",
-          "text": "Partial correspondence; distinctive timing and attributed supernatural causation remain unestablished.",
+          "text": "Partial correspondence; denomination-independent doctrinal classification, supernatural causation and distinctive timing are not established.",
           "status": "not_demonstrated"
         },
         {
@@ -405,5 +558,133 @@
         }
       ]
     }
-  ]
+  ],
+  "sections": {
+    "interpretation": [
+      {
+        "type": "analysis_paragraph",
+        "index": 0
+      },
+      {
+        "type": "heading",
+        "text": "Denominational definitions of apostasy"
+      },
+      {
+        "type": "analysis_paragraph",
+        "index": 1
+      },
+      {
+        "type": "analysis_paragraph",
+        "index": 2
+      },
+      {
+        "type": "visualization",
+        "ref": "ld023-confessional-judgments"
+      }
+    ],
+    "empirical_verification": [
+      {
+        "type": "heading",
+        "text": "Long-term demographic context"
+      },
+      {
+        "type": "analysis_paragraph",
+        "index": 0
+      },
+      {
+        "type": "visualization",
+        "ref": "ld023-long-history"
+      },
+      {
+        "type": "heading",
+        "text": "Contemporary observations"
+      },
+      {
+        "type": "analysis_paragraph",
+        "index": 1
+      },
+      {
+        "type": "visualization",
+        "ref": "ld023-global-share"
+      },
+      {
+        "type": "visualization",
+        "ref": "ld023-regions"
+      },
+      {
+        "type": "visualization",
+        "ref": "ld023-us"
+      },
+      {
+        "type": "analysis_paragraph",
+        "index": 2
+      },
+      {
+        "type": "visualization",
+        "ref": "ld023-global-affiliation"
+      },
+      {
+        "type": "analysis_paragraph",
+        "index": 3
+      },
+      {
+        "type": "visualization",
+        "ref": "ld023-switching"
+      },
+      {
+        "type": "heading",
+        "text": "Reported reasons and future projections"
+      },
+      {
+        "type": "analysis_paragraph",
+        "index": 4
+      },
+      {
+        "type": "visualization",
+        "ref": "ld023-reasons"
+      },
+      {
+        "type": "visualization",
+        "ref": "ld023-projected-growth"
+      }
+    ],
+    "logical_analysis": [
+      {
+        "type": "analysis_paragraph",
+        "index": 0
+      },
+      {
+        "type": "analysis_paragraph",
+        "index": 1
+      },
+      {
+        "type": "analysis_paragraph",
+        "index": 2
+      },
+      {
+        "type": "heading",
+        "text": "Temporal selection bias"
+      },
+      {
+        "type": "analysis_paragraph",
+        "index": 3
+      },
+      {
+        "type": "heading",
+        "text": "Construct validity and supernatural attribution"
+      },
+      {
+        "type": "analysis_paragraph",
+        "index": 4
+      },
+      {
+        "type": "visualization",
+        "ref": "ld023-construct-validity"
+      },
+      {
+        "type": "visualization",
+        "ref": "ld023-inference"
+      }
+    ]
+  }
 }
