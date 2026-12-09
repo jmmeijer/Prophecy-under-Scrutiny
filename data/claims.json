@@ -1003,6 +1003,50 @@
       "title": "Critical Dictionary of Apocalyptic and Millenarian Movements — Dajjal",
       "url": "https://www.cdamm.org/articles/dajjal",
       "access_note": "Islamic expectation of a deceptive rival messiah; later tradition, not independent evidence for a pre-Christian parallel or borrowing."
+    },
+    "messiah_zechariah": {
+      "title": "USCCB — Zechariah 9, text and notes",
+      "url": "https://bible.usccb.org/bible/zechariah/9"
+    },
+    "messiah_entry_matthew": {
+      "title": "USCCB — Matthew 21, text and notes",
+      "url": "https://bible.usccb.org/bible/matthew/21",
+      "access_note": "Notes identify the composite citation of Isaiah 62:11 and Zechariah 9:9."
+    },
+    "messiah_entry_mark": {
+      "title": "USCCB — Mark 11, text and notes",
+      "url": "https://bible.usccb.org/bible/mark/11",
+      "access_note": "Mark presents Jesus taking the initiative in preparing his entry; Matthew explicitly links the entry with Zechariah."
+    },
+    "messiah_luke_swords": {
+      "title": "USCCB — Luke 22, text and notes",
+      "url": "https://bible.usccb.org/bible/luke/22",
+      "access_note": "Verses 36–38 connect the instructions to Isaiah 53:12. The meaning of the sword instructions is disputed; not proof that Jesus orchestrated his arrest or intended violence."
+    },
+    "messiah_john_thirst": {
+      "title": "USCCB — John 19, text and notes",
+      "url": "https://bible.usccb.org/bible/john/19",
+      "access_note": "Verse 28 explicitly links scriptural fulfilment to the narrative; the note acknowledges uncertainty about the exact referent."
+    },
+    "messiah_john_thirst_net": {
+      "title": "NET Bible — John 19:28, translation notes",
+      "url": "https://classic.net.bible.org/passage.php?mode=print&passage=Joh+19%3A28%2C36",
+      "access_note": "Identifies Psalm 69:21 as the probable scriptural referent."
+    },
+    "messiah_grant": {
+      "title": "Robert M. Grant — A Historical Introduction to the New Testament, The Problem of the Life of Jesus",
+      "url": "https://www.religion-online.org/book-chapter/chapter-19-the-problem-of-the-life-of-jesus/",
+      "access_note": "Discusses both Christian reflection shaping the entry account and the historical possibility that Jesus intended to enact Zechariah."
+    },
+    "messiah_entry_bible_gateway": {
+      "title": "Encyclopedia of the Bible — Triumphal Entry",
+      "url": "https://classic.biblegateway.com/resources/encyclopedia-of-the-bible/Triumphal-Entry",
+      "access_note": "Christian reference work recognises deliberate presentation of royal claims."
+    },
+    "messiah_luke_nazareth": {
+      "title": "USCCB — Luke 4, text and notes",
+      "url": "https://bible.usccb.org/bible/luke/4",
+      "access_note": "Verses 16–21 portray Jesus reading Isaiah and applying the scripture to his own ministry."
     }
   },
   "claims": [
@@ -2586,7 +2630,9 @@
           "circular_reasoning",
           "overlapping_claims",
           "denominational_relativity",
-          "potential_self_fulfilment"
+          "potential_self_fulfilment",
+          "special_pleading",
+          "literary_shaping_of_fulfilment"
         ],
         "standard_review": {
           "version": "1.2.0",
@@ -2648,11 +2694,14 @@
             },
             "E1": {
               "status": "not_satisfied",
-              "reason": "Messianic expectations and rival religious leadership existed in the ancient setting; biblical expectations may themselves shape later claimants.",
+              "reason": "Messianic expectations and rival religious leadership existed in the ancient setting; biblical expectations may themselves shape later claimants. Scripturally informed intentional enactment is also a plausible mechanism for Jesus' reported fulfilment of earlier texts.",
               "source_ids": [
                 "messiah_jewish",
                 "messiah_mark",
-                "messiah_koresh"
+                "messiah_koresh",
+                "messiah_grant",
+                "messiah_entry_mark",
+                "messiah_entry_bible_gateway"
               ]
             },
             "E2": {
@@ -2666,12 +2715,16 @@
             },
             "E3": {
               "status": "not_satisfied",
-              "reason": "The argument risks category conflation, retrospective selection, increased visibility mistaken for prevalence, overlapping predictions and assuming Christian orthodoxy to determine deception.",
+              "reason": "The argument risks category conflation, retrospective selection, increased visibility mistaken for prevalence, overlapping predictions and assuming Christian orthodoxy to determine deception. Symmetric criteria must consider intentional fulfilment and literary shaping for Jesus as well as later messianic claimants; exemption based on assumed messiahship is circular.",
               "source_ids": [
                 "messiah_sign",
                 "messiah_acim",
                 "messiah_original",
-                "messiah_mark"
+                "messiah_mark",
+                "messiah_grant",
+                "messiah_entry_matthew",
+                "messiah_john_thirst",
+                "messiah_luke_swords"
               ]
             }
           }
@@ -2726,6 +2779,42 @@
           {
             "reference": "Matthew 7:15-23",
             "url": "https://www.biblegateway.com/passage/?search=Matthew%207%3A15-23&version=NRSVUE"
+          },
+          {
+            "reference": "Zechariah 9:9-10",
+            "url": "https://www.biblegateway.com/passage/?search=Zechariah%209%3A9-10&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 21:1-11",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2021%3A1-11&version=NRSVUE"
+          },
+          {
+            "reference": "Mark 11:1-11",
+            "url": "https://www.biblegateway.com/passage/?search=Mark%2011%3A1-11&version=NRSVUE"
+          },
+          {
+            "reference": "Isaiah 53:12",
+            "url": "https://www.biblegateway.com/passage/?search=Isaiah%2053%3A12&version=NRSVUE"
+          },
+          {
+            "reference": "Luke 22:35-38",
+            "url": "https://www.biblegateway.com/passage/?search=Luke%2022%3A35-38&version=NRSVUE"
+          },
+          {
+            "reference": "Psalm 69:21",
+            "url": "https://www.biblegateway.com/passage/?search=Psalm%2069%3A21&version=NRSVUE"
+          },
+          {
+            "reference": "John 19:28-30",
+            "url": "https://www.biblegateway.com/passage/?search=John%2019%3A28-30&version=NRSVUE"
+          },
+          {
+            "reference": "Isaiah 61:1-2",
+            "url": "https://www.biblegateway.com/passage/?search=Isaiah%2061%3A1-2&version=NRSVUE"
+          },
+          {
+            "reference": "Luke 4:16-21",
+            "url": "https://www.biblegateway.com/passage/?search=Luke%204%3A16-21&version=NRSVUE"
           }
         ],
         "text_summary": "Matthew 24:5 explicitly anticipates numerous individuals coming in Jesus' name, claiming messiahship, and misleading many. This is a genuine prediction, not merely a description retrofitted into a future tense. However, the statement does not specify increasing incidence, a minimum count, a comparison period, a geographical distribution, New Age spirituality, or a date. The wider discourse distinguishes false messiahs and false prophets (24:23–24); verses 6–8 warn that troubles do not yet constitute the end. Multiple modern self-designations as Christ are documented. That observable correspondence deserves credit without automatically identifying present times as the predicted era.",
@@ -2733,9 +2822,9 @@
         "original_language": "The Greek reads πολλοὶ γὰρ ἐλεύσονται ἐπὶ τῷ ὀνόματί μου λέγοντες, ἐγώ εἰμι ὁ χριστός, καὶ πολλοὺς πλανήσουσιν. The definite article in ὁ χριστός identifies the Christ or Messiah, not merely a person who has received anointing. The adjective πολλοί describes many individuals, with no numerical threshold; the verb πλανάω describes leading astray or misleading, without establishing deliberate fraud in every case. The title χριστός corresponds to the Hebrew notion of an anointed one, but an etymological gloss does not exhaust its contextual meaning. Matthew 24:23–24 explicitly distinguishes rival messiahs and prophets. Mark 13:6 and Luke 21:8 use the shorter I am formulation; Matthew makes the title explicit. Ordinary Christian believers are themselves described as anointed in 2 Corinthians 1:21 and 1 John 2:20,27; this is not equivalent to claiming to be the Messiah.",
         "interpretation": "The source's New Age example requires a semantic step: it moves from individual rival claims to messiahship to teachings that Christ may represent an identity, state of consciousness or quality shared by many people. A Course in Miracles offers a concrete primary-text example: its workbook describes Christ as the spiritual Self shared by people. This supports the existence of the kind of teaching the source mentions, but does not show that each adherent claims to be the unique Messiah. The historical literature on Alice Bailey also situates New Age spirituality in earlier Theosophical developments rather than a phenomenon appearing suddenly in one modern year. It is not a count of persons who claim to be Jesus or his messianic replacement.\n\nDistinguish at least four categories: an individual claiming to be Jesus returned or reincarnated; an individual claiming a distinct messianic role in Christian eschatology; a Jewish messianic claimant not acting in Jesus' name; and a teacher describing a universal Christ identity or anointing. A fifth category is a prophet or privileged scriptural interpreter who does not claim messiahship, as scholarship on Shincheonji illustrates. These categories may overlap in particular movements but must not be conflated. The label false also presupposes a theological judgment; documented self-identification or followers' conviction is empirically different from determining the truth of a supernatural claim. Particular failed, testable predictions can be evaluated independently without presuming the truth of an entire competing religion.",
         "empirical_verification": "Several modern examples are well documented. A contemporary Los Angeles Times report in August 1990 records Sun Myung Moon's public claim to be the Messiah. Sarah Harvey's study of the Branch Davidians documents David Koresh's claim to be the Christ for the Last Days and the Lamb of Revelation, and followers' acceptance of his special role. Importantly, Koresh did not claim to be a reincarnation of Jesus. National Geographic's July 2017 reporting documents Brazilian INRI Cristo's claim to be Jesus reborn, dating his reported awakening to 1979, and a resident community of twelve disciples at the time of reporting. These are clear examples of modern messianic self-designation; they are stronger evidence for the observable part of the prediction than a general reference to New Age ideas. They are not measurements of current membership, a comprehensive global count, or independent proof that the followers were spiritually deceived.\n\nThe ancient and early modern examples show a long history of messianic expectation and claimants. However, surviving documentation is unequal across eras and regions; ancient polemical descriptions do not establish all the exact claims their subjects made. Modern media, literacy, communications and population size affect discoverability and the number of people exposed to movements. No comparable historical global dataset defining a claimant, a follower, deception and a denominator was identified in the sources reviewed here. Thus multiple modern examples are documented, but no unique modern concentration or accelerating trend has been demonstrated. A timeline is appropriate; a numerical trend graph made from selected examples would be misleading. A Course in Miracles demonstrates a shared-Christ teaching, not how many people profess exclusive messiahship or when such teachings peaked.",
-        "logical_analysis": "A forecast of rival religious leaders emerging within a movement that already has messianic expectations is not inherently improbable. Early Jewish history shows familiar models of divine deliverance and contested authority; Mark 13 can be read in light of rival claims familiar to its audience. Later religious leaders may explicitly draw on the very scriptures and expectations under examination, as Koresh's interpretation of Revelation illustrates. This is a plausible ordinary mechanism of culturally mediated correspondence, not evidence that any individual deliberately acted to fulfil Matthew's warning. The existence of the prediction may shape the religious environment in which subsequent claims arise.\n\nThere is a construct validity problem if being anointed, teaching a shared Christ identity, receiving revelation, claiming royal messiahship, claiming to be Jesus and deceiving followers are counted interchangeably. There is also potential circularity if rival claimants are classified as false solely because Christianity's central claims are assumed true, and that classification is then used as evidence for those same claims. Historical research can document what people say and how others respond; independent evidence for falsehood or deception must be specified. Sincerity is not proof of truth and a false belief need not involve intentional fraud.\n\nTemporal selection bias arises if only recent examples are counted while previous centuries are ignored. Conversely, ancient analogues should not be misclassified as exact Christian claimants to artificially inflate earlier counts. Many is not the same as more than before. To claim an increase, define cases consistently, establish comparable observation periods, adjust for population and source coverage, and predefine what would count against the claim. The text itself supplies no such quantitative trend. The same individual or movement may feature in LD-024, LD-025 and LD-026; overlapping claims should not be tallied as independent confirmations. Other religions also anticipate deceptive eschatological rivals, for example the Islamic Dajjal tradition, although its later date means it is not evidence that this particular idea predates Matthew.",
-        "counterargument": "A defender can correctly argue that Matthew does not require an increasing rate: it predicts many claimants, so repeated documented examples genuinely support the behavioural component even if similar phenomena existed earlier. A defender might also read Christ in a broad sense or regard teachings about a shared Christ as undermining the uniqueness of Jesus. Such interpretations can be discussed fairly, but require a separate argument that these teachings amount to the claim actually described in Matthew 24:5. A future concentrated fulfilment is possible under some eschatological readings; it cannot yet be scored as observed. If a claimant makes a specific demonstrably failed prediction, that could support a narrower assessment of misleading teaching. The current case evidence does not establish a common quantitative threshold of many misled, a precise date or supernatural foreknowledge.",
-        "conclusion": "The warning about multiple messianic claimants is explicit. Modern self-designations as Christ or Messiah and the existence of followers are independently documented, so this observable correspondence is credited, not disputed. The original source's broader New Age interpretation has a real doctrinal analogue but is not semantically identical to exclusive messiahship. Ancient and early modern comparators demonstrate the longstanding cultural setting; an increase in claimants or a uniquely modern eschatological interval has not been established. The full claim of misleading messianic rivals as a distinctive present-day sign therefore receives partial correspondence. The narrower occurrence claim is supported, while extraordinary predictive significance is not established.",
+        "logical_analysis": "A forecast of rival religious leaders emerging within a movement that already has messianic expectations is not inherently improbable. Early Jewish history shows familiar models of divine deliverance and contested authority; Mark 13 can be read in light of rival claims familiar to its audience. Later religious leaders may explicitly draw on the very scriptures and expectations under examination, as Koresh's interpretation of Revelation illustrates. This is a plausible ordinary mechanism of culturally mediated correspondence, not evidence that any individual deliberately acted to fulfil Matthew's warning. The existence of the prediction may shape the religious environment in which subsequent claims arise.\n\nThere is a construct validity problem if being anointed, teaching a shared Christ identity, receiving revelation, claiming royal messiahship, claiming to be Jesus and deceiving followers are counted interchangeably. There is also potential circularity if rival claimants are classified as false solely because Christianity's central claims are assumed true, and that classification is then used as evidence for those same claims. Historical research can document what people say and how others respond; independent evidence for falsehood or deception must be specified. Sincerity is not proof of truth and a false belief need not involve intentional fraud.\n\nTemporal selection bias arises if only recent examples are counted while previous centuries are ignored. Conversely, ancient analogues should not be misclassified as exact Christian claimants to artificially inflate earlier counts. Many is not the same as more than before. To claim an increase, define cases consistently, establish comparable observation periods, adjust for population and source coverage, and predefine what would count against the claim. The text itself supplies no such quantitative trend. The same individual or movement may feature in LD-024, LD-025 and LD-026; overlapping claims should not be tallied as independent confirmations. Other religions also anticipate deceptive eschatological rivals, for example the Islamic Dajjal tradition, although its later date means it is not evidence that this particular idea predates Matthew.\n\nSymmetric treatment of Jesus and later messianic claimants: the ordinary mechanism of intentional scriptural enactment must also be considered for Jesus himself. Luke 4:16–21 portrays Jesus reading Isaiah and applying the passage to his own ministry. Mark 11:1–11 and Matthew 21:1–11 portray him instructing disciples to obtain a riding animal before entering Jerusalem; Matthew explicitly connects this with Zechariah 9:9 and Isaiah 62:11. Riding into Jerusalem in this way was an action within a person's ordinary control. Robert M. Grant considers both deliberate enactment by Jesus and the possibility that Christian reflection shaped the account. The Christian Encyclopedia of the Bible also recognises the deliberate presentation of royal claims. Luke 22:36–38 connects Jesus' instructions about swords with Isaiah 53:12; the intended meaning of the instructions is disputed, and the passage does not establish that Jesus arranged his own arrest. John 19:28–30 explicitly associates the expression of thirst with scriptural fulfilment, probably Psalm 69:21, although the exact referent is debated. These examples show that the Gospels themselves present scripturally conscious action, not that every narrated event or motive can be independently established.\n\nTwo ordinary mechanisms must be distinguished: a historical actor familiar with an earlier text may sincerely or strategically model conduct on it; later narrators or communities familiar with the same text may select, interpret or shape the account around it. Both mechanisms may operate together. Matthew's explicit composite quotation and its distinctive depiction of two animals, compared with Mark's colt, illustrate literary adaptation as a possibility separate from the historical event. Deliberate enactment is not equivalent to dishonesty, nor does the availability of these mechanisms prove that Jesus was not the Messiah. It weakens the independence of a claimed correspondence as evidence of supernatural foreknowledge unless the ordinary mechanisms can be independently excluded or shown insufficient. Actions outside the claimant's control require separate case-by-case evaluation. Applying this possibility to later messianic figures while ruling it out for Jesus merely because his messianic identity is assumed true would be special pleading. This is a methodological comparison, not a claim that Jesus fulfilled his own warning in Matthew 24:5 or that he belongs to its category of false messiahs.",
+        "counterargument": "A defender can correctly argue that Matthew does not require an increasing rate: it predicts many claimants, so repeated documented examples genuinely support the behavioural component even if similar phenomena existed earlier. A defender might also read Christ in a broad sense or regard teachings about a shared Christ as undermining the uniqueness of Jesus. Such interpretations can be discussed fairly, but require a separate argument that these teachings amount to the claim actually described in Matthew 24:5. A future concentrated fulfilment is possible under some eschatological readings; it cannot yet be scored as observed. If a claimant makes a specific demonstrably failed prediction, that could support a narrower assessment of misleading teaching. The current case evidence does not establish a common quantitative threshold of many misled, a precise date or supernatural foreknowledge.\n\nA Christian defender may accept that Jesus deliberately enacted earlier scriptures as part of a genuine divine mission, rather than as an attempt to impersonate the Messiah. Intentional enactment is compatible with that interpretation; it neither proves nor refutes his identity on its own. The evidential question is whether the specific correspondence distinguishes that explanation from sincere human scriptural imitation or narrative shaping. A consistent standard cannot grant greater evidential weight solely on the basis of the claimant's identity when that identity is what the fulfilment argument seeks to establish.",
+        "conclusion": "The warning about multiple messianic claimants is explicit. Modern self-designations as Christ or Messiah and the existence of followers are independently documented, so this observable correspondence is credited, not disputed. The original source's broader New Age interpretation has a real doctrinal analogue but is not semantically identical to exclusive messiahship. Ancient and early modern comparators demonstrate the longstanding cultural setting; an increase in claimants or a uniquely modern eschatological interval has not been established. The full claim of misleading messianic rivals as a distinctive present-day sign therefore receives partial correspondence. The narrower occurrence claim is supported, while extraordinary predictive significance is not established. The same standard applies to Jesus' reported fulfilment of earlier messianic scriptures: intentional enactment and literary shaping are ordinary alternative mechanisms, independent of any judgment about sincerity or theological identity.",
         "source_ids": [
           "messiah_original",
           "messiah_matthew",
@@ -2754,13 +2843,23 @@
           "messiah_acim",
           "messiah_bailey",
           "messiah_shincheonji",
-          "messiah_dajjal"
+          "messiah_dajjal",
+          "messiah_zechariah",
+          "messiah_entry_matthew",
+          "messiah_entry_mark",
+          "messiah_luke_swords",
+          "messiah_john_thirst",
+          "messiah_john_thirst_net",
+          "messiah_grant",
+          "messiah_entry_bible_gateway",
+          "messiah_luke_nazareth"
         ],
         "open_questions": [
           "Establish exact counts and definitions only if a comparable longitudinal dataset can be located; no trend is inferred from this illustrative sample.",
           "If evaluating the original New Age reading, specify which teachings and adherents meet the contextual meaning of the Messiah, rather than counting all uses of Christ or anointing.",
           "Investigate whether particular claimant assertions are independently testable and false; distinguish mistaken conviction, intentional deception and religious disagreement.",
-          "Separate first-century, future and combined eschatological readings, and avoid treating the narrative setting as independent proof of the saying's date."
+          "Separate first-century, future and combined eschatological readings, and avoid treating the narrative setting as independent proof of the saying's date.",
+          "For Jesus and subsequent messianic figures alike, distinguish actions within the claimant's control from events outside it, and independently assess historical enactment, narrative shaping and evidential independence."
         ]
       },
       "related_claims": [
