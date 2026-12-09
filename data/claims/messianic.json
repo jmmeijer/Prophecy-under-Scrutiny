@@ -2953,7 +2953,7 @@
     "source_group": "messianic",
     "source_number": 17,
     "title": "Timing of the Messiah's arrival",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Timing of the Messiah's arrival.",
+    "source_claim_summary": "The source claims Genesis 49:10 predicts the time of Jesus' arrival, citing Luke 2:1–7 and Galatians 4:4. Its linked note argues Judah retained its sceptre from David until after Jesus, identifying the destruction of the Temple and alleged loss of tribal genealogical records in 70 CE as the endpoint.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -2971,23 +2971,175 @@
         "url": "https://www.biblegateway.com/passage/?search=Galatians+4%3A4&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "semantic_equivocation",
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "undefined_measurement"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The blessing is future-oriented and ancient messianic reception supports anticipation of a ruler, but the specific deadline based on loss of records is not stated or independently established.",
+            "source_ids": [
+              "judah_gen",
+              "judah_qumran",
+              "judah_note"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis is pre-Christian, independently of the precise date of the patriarchal speech. 4Q252's discussion provides additional evidence of ancient royal-messianic reception; its manuscript is commonly dated palaeographically to the latter first century BCE, although a broader date range is also published. This does not date the claimant's specific 70 CE, sent-one or Christian readings before Jesus.",
+            "source_ids": [
+              "judah_gen",
+              "mp_jacob_lxx",
+              "judah_qumran",
+              "judah_qumran_date"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No year or duration is stated; the criterion of the sceptre departing is materially different on the royal, administrative and genealogical readings.",
+            "source_ids": [
+              "judah_verse",
+              "judah_net",
+              "judah_note"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The claimant does not establish a stable criterion for departure before comparing historical events. A royal reading is testable but the proposed genealogical replacement lacks independent justification and a defined loss threshold.",
+            "source_ids": [
+              "judah_note",
+              "judah_met",
+              "judah_roman"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Jesus' first-century life is historically plausible, but exact birth chronology is disputed; Luke's census is associated with 6 CE, whereas Matthew and Luke 1 situate relevant events under Herod. The alleged complete loss of genealogical records is not established by the cited texts.",
+            "source_ids": [
+              "judah_luke",
+              "judah_census",
+              "judah_note"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "A birth before 70 CE is compatible with the claimant's proposed endpoint, but continuous Davidic authority had ceased centuries earlier and Luke and Paul do not establish that the specific royal condition was met.",
+            "source_ids": [
+              "judah_met",
+              "judah_roman",
+              "judah_gal"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A broad birth-before-70 deadline does not distinguish Jesus from other earlier figures, and the original wording does not set that deadline.",
+            "source_ids": [
+              "judah_note",
+              "judah_qumran"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "No direct dependence of Luke 2 or Galatians 4:4 on Genesis 49:10 is established. The later timing claim relies on interpretation rather than independently verified correspondence; the underlying political chronology has independent historical support.",
+            "source_ids": [
+              "judah_luke",
+              "judah_gal",
+              "judah_roman"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Alternative readings of the oracle and selection of different historical transitions account for the apparent fit; the 70 CE archive interpretation is introduced by the claimant.",
+            "source_ids": [
+              "judah_net",
+              "judah_chazan",
+              "judah_note"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 49",
+          "url": "https://search.biblegateway.com/passage/?search=Genesis+49&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 49:10",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A10&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 2:1-7",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A1-7&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 4:4-7",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+4%3A4-7&version=NRSVUE"
+        },
+        {
+          "reference": "2 Kings 25",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+25&version=NRSVUE%3BNET"
+        }
+      ],
+      "text_summary": "The royal blessing anticipates Judah's leadership and the peoples' obedience. The claimant's timing argument adds a specific end point of 70 CE to the text's disputed 'until' clause. Luke's account of Jesus' birth and Paul's theological statement about the fullness of time are cited as fulfilment.",
+      "literary_historical_context": "Genesis 49 is Jacob's poetic deathbed discourse on the futures of his sons and the tribes they represent. Judah's blessing in verses 8–12 includes supremacy over his brothers, enemies, lion imagery, ruling insignia, peoples' obedience and agricultural abundance. Verse 28 explicitly frames these as tribal blessings. The poem's literary presentation as Jacob's speech does not independently date its composition to the patriarchal era; royal and tribal politics are natural historical contexts. Later Jewish reception is important: 4Q252 V interprets the oracle as a covenant of kingship associated with David and a coming righteous Messiah. The manuscript is commonly dated to the latter first century BCE, but palaeographic dates are approximate and the cited online comparison gives a broader range. Its wording qualifies the royal expectation by reference to when Israel exercises dominion, not by an independently specified 70 CE deadline. The messianic reading therefore has strong evidence of pre-Christian Jewish roots; it is not merely an invention of Christian authors, although the original poem's intended referent remains debated.",
+      "original_language": "The Hebrew shevet (staff, sceptre, also tribe in other contexts) and meḥoqeq (ruler's staff/lawgiver) are parallel expressions of authority. The disputed consonants šylh (traditionally Shiloh) have multiple plausible readings: a place name, a personal designation, tribute coming to Judah or a rightful ruler. NRSVUE prints the tribute reading and lists three alternatives; NET favors the rightful-ruler rendering. The text does not explicitly mention the Temple, genealogical archives, an absolute date or Jesus. A temporal 'until' construction does not by itself specify that authority must disappear immediately at the endpoint.",
+      "interpretation": "The note acknowledges leadership before David belonged to other tribes, and begins its proposed continuity at David. It then identifies departure of the sceptre with the loss of genealogical records in the Second Temple's destruction. The royal imagery does not independently license this semantic substitution. Historical losses of kingship and sovereignty occurred long before 70 CE. A pre-Christian Davidic expectation is real evidence of reception, but not a prediction of the precise proposed deadline. Another interpretation discussed in Chazan's study identifies the endpoint with David's accession; the tribute reading does not even require an incoming named individual.",
+      "empirical_verification": "Distinguish at least three historical criteria: continuous Judahite/Davidic kingship, local Jewish political or judicial authority, and preservation of tribal genealogies. The monarchy ended with the Babylonian conquest in 587/586 BCE (2 Kings 25; archaeological/historical discussion at the Met). The later Hasmonean high-priestly dynasty and the Idumaean-origin Herod were not demonstrably Davidic rulers. Rome intervened in 63 BCE; Herod ruled 37–4 BCE as a client king; direct Roman administration began in part of his realm in 6 CE, with a temporary restoration of client kingship under Agrippa I in 41–44 CE. The Temple was destroyed in 70 CE. These are different political transitions; none becomes the intended temporal marker simply because it fits the preferred birth or ministry chronology. Luke 2:2 associates the registration with Quirinius; USCCB notes the chronological tension between Herod's death in 4 BCE and the census usually dated to 6 CE. The exact date of Jesus' birth is not needed to show that 70 CE came after his life, but that broad chronology is not evidence that the earlier oracle specified 70 CE. Galatians 4:4 states a theological interpretation of divine timing, not an independently dated forecast.",
+      "logical_analysis": "The decisive inference equates loss of royal authority with loss of tribal documentation. That substitution is not independently justified by the oracle. If authority instead means continuous monarchy or a Davidic throne, historical discontinuities predate Jesus. If local religious administration is sufficient, specify why it counts as Judahite rule and why its end is 70 CE rather than other dates. Do not select the meaning of the sceptre and the endpoint from the desired outcome. MP-017–021 draw five separate claim records from one royal oracle. Preserve the source numbering and assess the different asserted outcomes, but do not count these as five independent predictions. The timing and loss-of-identity claims in particular share the same proposed 70 CE endpoint; descent claims also overlap with MP-005–007, MP-011, MP-013–014 and MP-016, and later Davidic claims MP-051 and MP-056. A previously attested expectation is meaningful but the same genealogy and royal tradition cannot be multiplied as independent evidence.",
+      "counterargument": "A defender may argue the sceptre means Judah's covenantal entitlement or continuing leadership rather than uninterrupted sovereignty, or interpret 4Q252's qualification as preserving a future Davidic expectation during foreign rule. This is a credible ancient religious reading, and a pre-Christian expectation deserves weight. But entitlement is not equivalent to actual governance, and neither interpretation establishes the proposed loss-of-records deadline. A birth before 70 CE is a broad fit, not distinctive evidence without independent constraints.",
+      "conclusion": "The royal oracle has genuine predictive potential and ancient messianic reception, but the claimant's specific timing condition is neither textually fixed nor independently demonstrated. The historical royal chronology challenges the continuous-sceptre reading.",
+      "source_ids": [
+        "messianic",
+        "judah_gen",
+        "judah_verse",
+        "judah_note",
+        "judah_net",
+        "judah_qumran",
+        "judah_qumran_date",
+        "judah_chazan",
+        "mp_jacob_lxx",
+        "judah_luke",
+        "judah_gal",
+        "judah_census",
+        "judah_met",
+        "judah_hasmon",
+        "judah_roman",
+        "judah_kings",
+        "judah_diaspora"
+      ],
+      "open_questions": [
+        "If an independently attested pre-Christian interpretation defines the sceptre as genealogical archives and gives a destruction-based endpoint, examine its date and scope."
+      ]
+    },
+    "related_claims": [
+      "MP-018",
+      "MP-019",
+      "MP-020",
+      "MP-021",
+      "MP-041"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-018",
     "source_group": "messianic",
     "source_number": 18,
     "title": "Descent from Judah",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Descent from Judah.",
+    "source_claim_summary": "The source treats Genesis 49:10 as predicting the Messiah's descent from Judah, citing Luke 3:33. The shared note presents Judah as the continuation of the Abrahamic covenant line. Pre-Christian Jewish royal-messianic interpretation makes this a stronger lineage claim than simple retrospective patriarchal associations.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -3001,23 +3153,173 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A33&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The text predicts Judah's royal prominence and provides independent ancient evidence of a Davidic messianic reading in 4Q252. This supports a prospective lineage expectation without assuming Jesus is the referent.",
+            "source_ids": [
+              "judah_gen",
+              "judah_qumran",
+              "judah_qumran_date"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis is pre-Christian, independently of the precise date of the patriarchal speech. 4Q252's discussion provides additional evidence of ancient royal-messianic reception; its manuscript is commonly dated palaeographically to the latter first century BCE, although a broader date range is also published. This does not date the claimant's specific 70 CE, sent-one or Christian readings before Jesus.",
+            "source_ids": [
+              "judah_gen",
+              "mp_jacob_lxx",
+              "judah_qumran",
+              "judah_qumran_date"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "Under the independently attested Davidic-messianic reading, descent from Judah is a bounded lineage requirement. It is not a uniquely identifying description and does not specify Jesus.",
+            "source_ids": [
+              "judah_qumran",
+              "judah_verse"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "Given the royal-messianic interpretation, a demonstrably non-Judahite claimant would not meet this lineage condition; reliable genealogical evidence could test it. This is separate from verifying overall messianic status.",
+            "source_ids": [
+              "judah_qumran",
+              "mp_shem_luke"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Luke and Matthew attribute Judahite descent through Joseph but the lineage is not independently verified; genealogical divergence and virgin-conception claims complicate biological verification.",
+            "source_ids": [
+              "mp_shem_luke",
+              "mp_shem_matt",
+              "mp_luke_birth"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Both genealogies match the lineage condition at the level of their reported ancestry. Actual descent and satisfaction of the wider royal expectation are not established.",
+            "source_ids": [
+              "mp_shem_luke",
+              "mp_shem_matt",
+              "judah_gen"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Judahite descent is a broad group characteristic; even a genuine match alone carries limited distinctive weight.",
+            "source_ids": [
+              "judah_gen",
+              "judah_qumran"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Direct dependence on Genesis 49:10 is not demonstrated in Luke 3:33. Patriarchal names are inherited scriptural material and no independent verification of the full genealogy is available.",
+            "source_ids": [
+              "mp_shem_luke",
+              "judah_gen"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Ancient royal ideology, a shared lineage tradition and selection among Judahite candidates provide ordinary explanations. Independent evidence for a specifically Jesus-identifying outcome is lacking.",
+            "source_ids": [
+              "judah_qumran",
+              "judah_chazan",
+              "mp_shem_luke"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 49",
+          "url": "https://search.biblegateway.com/passage/?search=Genesis+49&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 49:10",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A10&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3:23-38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%203%3A23-38&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:1-17",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A1-17&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:26-38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201%3A26-38&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:18-25",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A18-25&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The blessing identifies Judah as the tribe associated with future rule. 4Q252 develops a Davidic messianic interpretation. Luke 3:33 includes Judah among the ancestors attributed to Jesus.",
+      "literary_historical_context": "Genesis 49 is Jacob's poetic deathbed discourse on the futures of his sons and the tribes they represent. Judah's blessing in verses 8–12 includes supremacy over his brothers, enemies, lion imagery, ruling insignia, peoples' obedience and agricultural abundance. Verse 28 explicitly frames these as tribal blessings. The poem's literary presentation as Jacob's speech does not independently date its composition to the patriarchal era; royal and tribal politics are natural historical contexts. Later Jewish reception is important: 4Q252 V interprets the oracle as a covenant of kingship associated with David and a coming righteous Messiah. The manuscript is commonly dated to the latter first century BCE, but palaeographic dates are approximate and the cited online comparison gives a broader range. Its wording qualifies the royal expectation by reference to when Israel exercises dominion, not by an independently specified 70 CE deadline. The messianic reading therefore has strong evidence of pre-Christian Jewish roots; it is not merely an invention of Christian authors, although the original poem's intended referent remains debated.",
+      "original_language": "The Hebrew shevet (staff, sceptre, also tribe in other contexts) and meḥoqeq (ruler's staff/lawgiver) are parallel expressions of authority. The disputed consonants šylh (traditionally Shiloh) have multiple plausible readings: a place name, a personal designation, tribute coming to Judah or a rightful ruler. NRSVUE prints the tribute reading and lists three alternatives; NET favors the rightful-ruler rendering. The text does not explicitly mention the Temple, genealogical archives, an absolute date or Jesus. A temporal 'until' construction does not by itself specify that authority must disappear immediately at the endpoint.",
+      "interpretation": "Unlike the previous claims concerning Shem, Isaac and Jacob, the text directly concerns royal authority associated with Judah, and the Qumran reception supplies independent ancient evidence of an expected Davidic Messiah. It is reasonable to grant the Judah lineage requirement predictive support within this interpretive tradition. This does not require the original poet to have intended Jesus or even a distant eschatological ruler. Descent, kingship and the obedience of peoples are distinct conditions; ancestry alone does not establish that the wider royal oracle has been fulfilled.",
+      "empirical_verification": "Luke and Matthew both place Judah in the lineage attributed to Jesus through Joseph. The genealogies diverge after David and identify different fathers for Joseph; the virgin-conception tradition complicates any biological inference through Joseph. Legal descent, maternal ancestry and levirate marriage are possible harmonisations, not established by independent records. The disagreement does not disprove descent through Judah, but the patriarchal chain is not independently verified. See MP-005 and MP-016 for the shared problem. Both traditions agree on Judah, so the claimed lineage has textual attestation; the independent verification required for historical descent remains absent.",
+      "logical_analysis": "Credit a genuine prospective lineage requirement rather than rejecting it solely because it does not name Jesus. However, the condition is shared by many people and must be combined with independently specified other requirements if it is to identify a unique claimant. The same genealogical chain is used repeatedly and is not independent evidence for each ancestor. MP-017–021 draw five separate claim records from one royal oracle. Preserve the source numbering and assess the different asserted outcomes, but do not count these as five independent predictions. The timing and loss-of-identity claims in particular share the same proposed 70 CE endpoint; descent claims also overlap with MP-005–007, MP-011, MP-013–014 and MP-016, and later Davidic claims MP-051 and MP-056. A previously attested expectation is meaningful but the same genealogy and royal tradition cannot be multiplied as independent evidence.",
+      "counterargument": "A Christian can legitimately point to 4Q252 and the shared Judah/David tradition in both Gospel genealogies as evidence that the reading is not solely post-event. A legal genealogy may be relevant if the royal entitlement concerns dynastic membership rather than biology. These are meaningful arguments; the precise lineage and royal entitlement still require evidence and the wider oracle must not be reduced to the one element that matches.",
+      "conclusion": "An independently attested ancient royal-messianic reading supports a real lineage expectation concerning Judah. The alleged historical fulfilment in Jesus is not independently established, and the lineage condition alone has limited distinctiveness.",
+      "source_ids": [
+        "messianic",
+        "judah_gen",
+        "judah_verse",
+        "judah_note",
+        "judah_net",
+        "judah_qumran",
+        "judah_qumran_date",
+        "judah_chazan",
+        "mp_jacob_lxx",
+        "mp_shem_luke",
+        "mp_shem_matt",
+        "mp_luke_birth",
+        "mp_matt_birth"
+      ],
+      "open_questions": [
+        "Assess whether particular Davidic descent or legal succession can be independently established; distinguish those conditions from mere tribal membership."
+      ]
+    },
+    "related_claims": [
+      "MP-005",
+      "MP-011",
+      "MP-016",
+      "MP-017",
+      "MP-019",
+      "MP-020",
+      "MP-021",
+      "MP-051",
+      "MP-056"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-019",
     "source_group": "messianic",
     "source_number": 19,
     "title": "Shiloh interpreted as the one commissioned by God",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Shiloh interpreted as the one commissioned by God.",
+    "source_claim_summary": "The source calls the Messiah Shiloh or the one sent, citing Genesis 49:10 and John 17:3. The note uses the traditional Shiloh reading but does not independently establish that this Hebrew expression means one sent.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -3031,23 +3333,154 @@
         "url": "https://www.biblegateway.com/passage/?search=John+17%3A3&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "etymological_fallacy",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The royal oracle can anticipate a ruler, but the particular title or name 'one sent' depends on a disputed interpretation.",
+            "source_ids": [
+              "judah_verse",
+              "judah_net",
+              "judah_ellicott"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis is pre-Christian, independently of the precise date of the patriarchal speech. 4Q252's discussion provides additional evidence of ancient royal-messianic reception; its manuscript is commonly dated palaeographically to the latter first century BCE, although a broader date range is also published. This does not date the claimant's specific 70 CE, sent-one or Christian readings before Jesus.",
+            "source_ids": [
+              "judah_gen",
+              "mp_jacob_lxx",
+              "judah_qumran",
+              "judah_qumran_date"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The disputed Hebrew expression has materially different interpretations; the claimed name or commissioning role is not independently fixed.",
+            "source_ids": [
+              "judah_verse",
+              "judah_net"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A name could be independently tested, but the source alternates between a name and a general theological description without distinguishing them as conditions.",
+            "source_ids": [
+              "judah_note",
+              "judah_john17"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "John 17:3 reports Jesus referring to his divine mission; it does not independently verify divine commissioning or document a personal name Shiloh.",
+            "source_ids": [
+              "judah_john17"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The cited Greek text names Jesus Christ and describes him as sent, not Shiloh. The correspondence depends on the selected rendering of the older Hebrew.",
+            "source_ids": [
+              "judah_john17",
+              "judah_verse"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Being described as sent by God is a broad religious role, not an independently distinctive name identifying Jesus.",
+            "source_ids": [
+              "judah_john17",
+              "judah_net"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "No direct quotation or clear allusion to Genesis 49:10 occurs in John 17:3. The claimant's translation-based association is retrospective; the textual dependence of this particular Johannine wording is unestablished.",
+            "source_ids": [
+              "judah_john17",
+              "judah_verse"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Translation variation, ancient royal interpretations and later Christian theological terminology explain the association without needing a predictive name.",
+            "source_ids": [
+              "judah_ellicott",
+              "judah_net",
+              "judah_qumran"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 49",
+          "url": "https://search.biblegateway.com/passage/?search=Genesis+49&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 49:10",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A10&version=NRSVUE"
+        },
+        {
+          "reference": "John 17:3",
+          "url": "https://www.biblegateway.com/passage/?search=john+17.3&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Genesis has the contested term traditionally rendered Shiloh. John 17:3 refers to knowing God and Jesus Christ whom God has sent; it neither uses the word Shiloh nor identifies it as a title.",
+      "literary_historical_context": "Genesis 49 is Jacob's poetic deathbed discourse on the futures of his sons and the tribes they represent. Judah's blessing in verses 8–12 includes supremacy over his brothers, enemies, lion imagery, ruling insignia, peoples' obedience and agricultural abundance. Verse 28 explicitly frames these as tribal blessings. The poem's literary presentation as Jacob's speech does not independently date its composition to the patriarchal era; royal and tribal politics are natural historical contexts. Later Jewish reception is important: 4Q252 V interprets the oracle as a covenant of kingship associated with David and a coming righteous Messiah. The manuscript is commonly dated to the latter first century BCE, but palaeographic dates are approximate and the cited online comparison gives a broader range. Its wording qualifies the royal expectation by reference to when Israel exercises dominion, not by an independently specified 70 CE deadline. The messianic reading therefore has strong evidence of pre-Christian Jewish roots; it is not merely an invention of Christian authors, although the original poem's intended referent remains debated.",
+      "original_language": "The Hebrew shevet (staff, sceptre, also tribe in other contexts) and meḥoqeq (ruler's staff/lawgiver) are parallel expressions of authority. The disputed consonants šylh (traditionally Shiloh) have multiple plausible readings: a place name, a personal designation, tribute coming to Judah or a rightful ruler. NRSVUE prints the tribute reading and lists three alternatives; NET favors the rightful-ruler rendering. The text does not explicitly mention the Temple, genealogical archives, an absolute date or Jesus. A temporal 'until' construction does not by itself specify that authority must disappear immediately at the endpoint.",
+      "interpretation": "A Christian title interpretation is possible but not grammatically necessary. The traditional rendering one who will be sent has historical precedent in Jerome's Latin Vulgate, as Ellicott notes. That is a translation and interpretive tradition rather than proof of a Hebrew etymology or a pre-Christian prediction of the title. The Hebrew root š-l-ḥ means send, but resemblance to the disputed š-y-l-h consonants does not establish identity. The more common alternatives in the NRSVUE and NET notes do not express sending. Even a translation meaning 'one sent' would not identify a unique person or predict the particular words in John.",
+      "empirical_verification": "John 17:3 supplies a reported theological self-description. It establishes how Jesus is represented in the Gospel, not independent evidence of a supernatural sending. It does not report that Jesus bore the name Shiloh. A name claim and a commissioning claim are different and should not be treated as interchangeable.",
+      "logical_analysis": "The match depends on selecting a specific rendering of an uncertain Hebrew expression and then equating a later generic description with a name. This is a translation-dependent association rather than independent verification. Direct literary reuse in the cited verse is not demonstrated. MP-017–021 draw five separate claim records from one royal oracle. Preserve the source numbering and assess the different asserted outcomes, but do not count these as five independent predictions. The timing and loss-of-identity claims in particular share the same proposed 70 CE endpoint; descent claims also overlap with MP-005–007, MP-011, MP-013–014 and MP-016, and later Davidic claims MP-051 and MP-056. A previously attested expectation is meaningful but the same genealogy and royal tradition cannot be multiplied as independent evidence.",
+      "counterargument": "The Vulgate's rendering and the ancient messianic reception show that a person-oriented reading has historical precedent. Christian interpreters may take Shiloh as a symbolic title rather than a personal name. Even so, the alternatives remain live, and a generic divine commission does not establish a distinctive prediction or independent supernatural outcome.",
+      "conclusion": "The source's identification of Shiloh with the one sent is a disputed interpretive rendering, not a clear predictive title independently verified in Jesus.",
+      "source_ids": [
+        "messianic",
+        "judah_gen",
+        "judah_verse",
+        "judah_note",
+        "judah_net",
+        "judah_qumran",
+        "judah_qumran_date",
+        "judah_chazan",
+        "mp_jacob_lxx",
+        "judah_john17",
+        "judah_ellicott"
+      ],
+      "open_questions": [
+        "If the claimant proposes an early attestation of the sent-one reading, date and evaluate it separately from the Vulgate."
+      ]
+    },
+    "related_claims": [
+      "MP-017",
+      "MP-018",
+      "MP-020",
+      "MP-021",
+      "MP-044"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-020",
     "source_group": "messianic",
     "source_number": 20,
     "title": "Messiah arrives before Judah loses its identity",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Messiah arrives before Judah loses its identity.",
+    "source_claim_summary": "The source claims that Messiah must come before Judah loses its identity, citing John 11:47–52. Its Genesis 49:10 note locates the loss of the sceptre in the destruction of the Temple and alleged destruction of all tribal genealogical records in 70 CE.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -3061,23 +3494,165 @@
         "url": "https://www.biblegateway.com/passage/?search=John+11%3A47-52&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "semantic_equivocation",
+        "undefined_measurement",
+        "unsupported_necessity_claim",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The oracle concerns royal authority; loss of tribal identity or documentation is not independently stated as a predicted event.",
+            "source_ids": [
+              "judah_verse",
+              "judah_note"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis is pre-Christian, independently of the precise date of the patriarchal speech. 4Q252's discussion provides additional evidence of ancient royal-messianic reception; its manuscript is commonly dated palaeographically to the latter first century BCE, although a broader date range is also published. This does not date the claimant's specific 70 CE, sent-one or Christian readings before Jesus.",
+            "source_ids": [
+              "judah_gen",
+              "mp_jacob_lxx",
+              "judah_qumran",
+              "judah_qumran_date"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Identity, political sovereignty, genealogical proof and Temple records are different constructs. The text supplies no criteria for identity loss or a year.",
+            "source_ids": [
+              "judah_note",
+              "judah_verse"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The source supplies no observable threshold establishing when an entire tribe loses identity or why loss of records equals loss of the sceptre.",
+            "source_ids": [
+              "judah_note",
+              "judah_diaspora"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Temple destruction in 70 CE is historical, but the cited Gospel scene precedes it and does not verify destruction of all genealogies or loss of Judah's identity.",
+            "source_ids": [
+              "judah_john11",
+              "judah_diaspora",
+              "judah_oxford"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Jesus' life predates 70 CE, but the feared Roman intervention in John 11 is not a report of loss of tribal identity. The original authority condition and the proposed historical proxy do not correspond without added assumptions.",
+            "source_ids": [
+              "judah_john11",
+              "judah_verse",
+              "judah_roman"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Being born before 70 CE is non-distinctive, and the specific endpoint is not derived independently from the verse.",
+            "source_ids": [
+              "judah_note",
+              "judah_roman"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The Gospel describes fear of Roman intervention and a later theological interpretation of Caiaphas's words. Direct dependence on Genesis 49:10 is not demonstrated; independent evidence exists for Temple destruction, not for the alleged prophetic meaning.",
+            "source_ids": [
+              "judah_john11",
+              "judah_diaspora"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The claim selects one of several political turning points and changes a royal metaphor to a genealogical criterion. The ongoing Jewish diaspora and community life undermine an undifferentiated claim of identity loss.",
+            "source_ids": [
+              "judah_note",
+              "judah_roman",
+              "judah_diaspora",
+              "judah_oxford"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 49",
+          "url": "https://search.biblegateway.com/passage/?search=Genesis+49&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 49:10",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A10&version=NRSVUE"
+        },
+        {
+          "reference": "John 11:47-53",
+          "url": "https://www.biblegateway.com/passage/?search=John+11%3A47-53&version=NRSVUE"
+        },
+        {
+          "reference": "2 Kings 25",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+25&version=NRSVUE%3BNET"
+        }
+      ],
+      "text_summary": "The claimant reads Judah's sceptre as preservation of its tribal identity and claims it departed when Temple genealogical records were lost in 70 CE. John 11:47–52 recounts a council's fear that Rome will destroy their place and nation, and the evangelist's theological interpretation of Caiaphas's statement.",
+      "literary_historical_context": "Genesis 49 is Jacob's poetic deathbed discourse on the futures of his sons and the tribes they represent. Judah's blessing in verses 8–12 includes supremacy over his brothers, enemies, lion imagery, ruling insignia, peoples' obedience and agricultural abundance. Verse 28 explicitly frames these as tribal blessings. The poem's literary presentation as Jacob's speech does not independently date its composition to the patriarchal era; royal and tribal politics are natural historical contexts. Later Jewish reception is important: 4Q252 V interprets the oracle as a covenant of kingship associated with David and a coming righteous Messiah. The manuscript is commonly dated to the latter first century BCE, but palaeographic dates are approximate and the cited online comparison gives a broader range. Its wording qualifies the royal expectation by reference to when Israel exercises dominion, not by an independently specified 70 CE deadline. The messianic reading therefore has strong evidence of pre-Christian Jewish roots; it is not merely an invention of Christian authors, although the original poem's intended referent remains debated.",
+      "original_language": "The Hebrew shevet (staff, sceptre, also tribe in other contexts) and meḥoqeq (ruler's staff/lawgiver) are parallel expressions of authority. The disputed consonants šylh (traditionally Shiloh) have multiple plausible readings: a place name, a personal designation, tribute coming to Judah or a rightful ruler. NRSVUE prints the tribute reading and lists three alternatives; NET favors the rightful-ruler rendering. The text does not explicitly mention the Temple, genealogical archives, an absolute date or Jesus. A temporal 'until' construction does not by itself specify that authority must disappear immediately at the endpoint.",
+      "interpretation": "John depicts a fear of Roman intervention, not an already accomplished loss of tribal identity. The author's further claim that Jesus would gather dispersed children of God concerns his death's theological significance. Genesis does not mention archives, a temple, or a mechanism by which membership becomes unprovable. Loss of documents, biological descent, remembered tribal affiliation, Jewish communal identity and political rule cannot be equated without evidence.",
+      "empirical_verification": "Distinguish at least three historical criteria: continuous Judahite/Davidic kingship, local Jewish political or judicial authority, and preservation of tribal genealogies. The monarchy ended with the Babylonian conquest in 587/586 BCE (2 Kings 25; archaeological/historical discussion at the Met). The later Hasmonean high-priestly dynasty and the Idumaean-origin Herod were not demonstrably Davidic rulers. Rome intervened in 63 BCE; Herod ruled 37–4 BCE as a client king; direct Roman administration began in part of his realm in 6 CE, with a temporary restoration of client kingship under Agrippa I in 41–44 CE. The Temple was destroyed in 70 CE. These are different political transitions; none becomes the intended temporal marker simply because it fits the preferred birth or ministry chronology. The Jewish diaspora existed long before 70 CE and Jewish communities continued both in the region and elsewhere after the destruction. The Temple's destruction is well established; the additional assertion that all records relevant to Judahite ancestry were destroyed is not verified by these sources. Continued Jewish identity is not proof of any particular person's ancient tribal descent, and inability to verify descent does not prove biological lineage or tribal identity ceased.",
+      "logical_analysis": "The source moves from a political metaphor to an archival threshold and from that threshold to disappearance of identity. Each bridge requires independent justification. A historically documented disaster does not validate all additional claims about it. MP-017 and MP-020 are effectively two formulations of the same asserted deadline; they are not independent predictive successes. MP-017–021 draw five separate claim records from one royal oracle. Preserve the source numbering and assess the different asserted outcomes, but do not count these as five independent predictions. The timing and loss-of-identity claims in particular share the same proposed 70 CE endpoint; descent claims also overlap with MP-005–007, MP-011, MP-013–014 and MP-016, and later Davidic claims MP-051 and MP-056. A previously attested expectation is meaningful but the same genealogy and royal tradition cannot be multiplied as independent evidence.",
+      "counterargument": "A defender may define identity narrowly as public proof of Judahite royal lineage from official records, rather than the disappearance of Jews or their ancestry. This would avoid conflating the claim with Jewish communal survival, but the narrower criterion must be justified from Genesis and the alleged comprehensive loss of records independently documented. John 11 does not supply that evidence.",
+      "conclusion": "The historically real destruction of the Temple does not establish the claimant's proposed cessation of Judahite identity or royal authority in 70 CE. The alleged specific timing and fulfilment remain unestablished.",
+      "source_ids": [
+        "messianic",
+        "judah_gen",
+        "judah_verse",
+        "judah_note",
+        "judah_net",
+        "judah_qumran",
+        "judah_qumran_date",
+        "judah_chazan",
+        "mp_jacob_lxx",
+        "judah_john11",
+        "judah_diaspora",
+        "judah_oxford",
+        "judah_met",
+        "judah_hasmon",
+        "judah_roman",
+        "judah_kings"
+      ],
+      "open_questions": [
+        "Locate independent historical evidence on the extent, custody and survival of ancient Jewish genealogical records if a precise archival claim is proposed."
+      ]
+    },
+    "related_claims": [
+      "MP-017",
+      "MP-018",
+      "MP-019",
+      "MP-021"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-021",
     "source_group": "messianic",
     "source_number": 21,
     "title": "Peoples become obedient to the Messiah",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Peoples become obedient to the Messiah.",
+    "source_claim_summary": "The source treats the obedience of peoples in Genesis 49:10 as a messianic prediction fulfilled by John 10:16, where Jesus speaks of gathering other sheep into one flock. The cited verse is future-directed and does not independently demonstrate the predicted obedience.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -3091,16 +3666,150 @@
         "url": "https://www.biblegateway.com/passage/?search=John+10%3A16&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "undefined_measurement",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle genuinely anticipates peoples' obedience to Judah or its ruler, with ancient evidence of a messianic interpretation. The identity of the ruler and nature of the obedience remain separate issues.",
+            "source_ids": [
+              "judah_gen",
+              "judah_qumran"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis is pre-Christian, independently of the precise date of the patriarchal speech. 4Q252's discussion provides additional evidence of ancient royal-messianic reception; its manuscript is commonly dated palaeographically to the latter first century BCE, although a broader date range is also published. This does not date the claimant's specific 70 CE, sent-one or Christian readings before Jesus.",
+            "source_ids": [
+              "judah_gen",
+              "mp_jacob_lxx",
+              "judah_qumran",
+              "judah_qumran_date"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Royal obedience is a recognizable outcome in context, but the peoples, geographic scope, time and equivalence to voluntary spiritual adherence are not independently fixed.",
+            "source_ids": [
+              "judah_verse",
+              "judah_net",
+              "judah_john10"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Political subjection or tribute could be historically tested if its scope were specified; an open-ended spiritual flock claim has no independently fixed completion threshold.",
+            "source_ids": [
+              "judah_verse",
+              "judah_john10"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "John 10:16 promises future gathering and hearing; it does not report completed obedience. Historical Christian expansion does not by itself demonstrate supernatural or universal royal rule.",
+            "source_ids": [
+              "judah_john10"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Some religious adherence is compatible with a spiritual interpretation, but the citation does not demonstrate the collective royal obedience described in Genesis. Genesis does not explicitly require every individual or all nations, so a universal conversion test is not imposed.",
+            "source_ids": [
+              "judah_gen",
+              "judah_john10"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Obedience of peoples could be a meaningful royal prediction under a constrained historical reading, but religious following is a less distinctive match and the scope remains unspecified.",
+            "source_ids": [
+              "judah_gen",
+              "judah_net"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John's shepherd imagery has other biblical backgrounds and the cited saying does not explicitly quote Genesis 49:10; direct dependency on that verse is unestablished. Later missionary expansion could be influenced by theological expectations.",
+            "source_ids": [
+              "judah_john10",
+              "judah_gen"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Ordinary royal aspiration, later spiritual reinterpretation and ordinary religious diffusion account for the association without establishing predictive foreknowledge.",
+            "source_ids": [
+              "judah_gen",
+              "judah_qumran",
+              "judah_john10"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 49",
+          "url": "https://search.biblegateway.com/passage/?search=Genesis+49&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 49:10",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A10&version=NRSVUE"
+        },
+        {
+          "reference": "John 10:1-17",
+          "url": "https://www.biblegateway.com/passage/?search=John+10%3A1-17&version=NRSVUE"
+        },
+        {
+          "reference": "John 11:47-53",
+          "url": "https://www.biblegateway.com/passage/?search=John+11%3A47-53&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Genesis anticipates peoples' obedience to Judah or its ruler as part of a royal blessing. John 10:16 portrays Jesus as a shepherd who will bring other sheep so that there will be one flock under one shepherd.",
+      "literary_historical_context": "Genesis 49 is Jacob's poetic deathbed discourse on the futures of his sons and the tribes they represent. Judah's blessing in verses 8–12 includes supremacy over his brothers, enemies, lion imagery, ruling insignia, peoples' obedience and agricultural abundance. Verse 28 explicitly frames these as tribal blessings. The poem's literary presentation as Jacob's speech does not independently date its composition to the patriarchal era; royal and tribal politics are natural historical contexts. Later Jewish reception is important: 4Q252 V interprets the oracle as a covenant of kingship associated with David and a coming righteous Messiah. The manuscript is commonly dated to the latter first century BCE, but palaeographic dates are approximate and the cited online comparison gives a broader range. Its wording qualifies the royal expectation by reference to when Israel exercises dominion, not by an independently specified 70 CE deadline. The messianic reading therefore has strong evidence of pre-Christian Jewish roots; it is not merely an invention of Christian authors, although the original poem's intended referent remains debated.",
+      "original_language": "The Hebrew shevet (staff, sceptre, also tribe in other contexts) and meḥoqeq (ruler's staff/lawgiver) are parallel expressions of authority. The disputed consonants šylh (traditionally Shiloh) have multiple plausible readings: a place name, a personal designation, tribute coming to Judah or a rightful ruler. NRSVUE prints the tribute reading and lists three alternatives; NET favors the rightful-ruler rendering. The text does not explicitly mention the Temple, genealogical archives, an absolute date or Jesus. A temporal 'until' construction does not by itself specify that authority must disappear immediately at the endpoint.",
+      "interpretation": "The original context concerns royal power and tribute, rather than explicitly describing a religious institution or an invitation to faith. Ancient messianic reading deserves credit; the claim is not simply a narrative typology. A Christian canonical reading can understand obedience spiritually and the flock as including Gentiles, but this depends on an independently justified change in the nature of the outcome. The verse does not explicitly say all peoples or every person, so avoid expanding its quantifier. John itself anticipates gathering rather than demonstrating a completed outcome.",
+      "empirical_verification": "The growth of Christianity and its adherents is an observable historical phenomenon, separate from a divine act of gathering or obedience of peoples in the royal sense. The claimant provides no independent evidence that the specified royal outcome occurred in Jesus' lifetime or thereafter. No current demographic assertion is required; any measurable historical claim must specify which peoples, period and form of obedience are required. If a Christian proposes a still-future reign, classify that outcome as pending rather than established.",
+      "logical_analysis": "An independently attested expectation has more predictive relevance than the narrative typologies reviewed earlier. However, a later future-oriented statement is not evidence of its realization. Political obedience, voluntary faith, institutional unity and eschatological rule are different possible conditions, not interchangeable proofs. Direct literary dependence between John 10:16 and Genesis 49:10 is not established. MP-017–021 draw five separate claim records from one royal oracle. Preserve the source numbering and assess the different asserted outcomes, but do not count these as five independent predictions. The timing and loss-of-identity claims in particular share the same proposed 70 CE endpoint; descent claims also overlap with MP-005–007, MP-011, MP-013–014 and MP-016, and later Davidic claims MP-051 and MP-056. A previously attested expectation is meaningful but the same genealogy and royal tradition cannot be multiplied as independent evidence.",
+      "counterargument": "A Christian reading may take Jesus as the Davidic shepherd who gathers Jews and Gentiles, and interpret royal obedience as discipleship rather than coercive rule. Such a reading can be theologically coherent and the existence of followers can be granted. It must still establish that the older text warrants that particular sense, what completion would mean, and whether the outcome has occurred. It need not require every person to convert, because the verse does not explicitly impose that quantifier.",
+      "conclusion": "Genesis contains a genuine royal expectation of obedience, but John 10:16 is itself future-directed and does not establish independent fulfilment. The proposed spiritual application has not been demonstrated as a constrained predictive match.",
+      "source_ids": [
+        "messianic",
+        "judah_gen",
+        "judah_verse",
+        "judah_note",
+        "judah_net",
+        "judah_qumran",
+        "judah_qumran_date",
+        "judah_chazan",
+        "mp_jacob_lxx",
+        "judah_john10",
+        "judah_john11"
+      ],
+      "open_questions": [
+        "If the claimant proposes observable religious or political obedience, specify its scope, mechanism, evidence and completion conditions before assessing fulfilment."
+      ]
+    },
+    "related_claims": [
+      "MP-017",
+      "MP-018",
+      "MP-019",
+      "MP-020",
+      "MP-092"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-022",
