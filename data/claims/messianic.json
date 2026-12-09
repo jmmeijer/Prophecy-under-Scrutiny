@@ -1042,7 +1042,7 @@
     "source_group": "messianic",
     "source_number": 6,
     "title": "Abraham's descendant brings blessing to every nation",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Abraham's descendant brings blessing to every nation.",
+    "source_claim_summary": "The source claims that Abraham's offspring will bless all nations, citing Genesis 12:3 and identifying Galatians 3:8 and Acts 3:25–26 as fulfilment. Genesis 12:3 itself addresses Abraham, not an individual descendant; later covenant passages extend the blessing to his offspring.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -1060,16 +1060,177 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+3%3A25%2C+26&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "A genuine future-oriented blessing is present, but a specific messianic individual and justification through faith in Christ are not predicted independently by the cited text.",
+            "source_ids": [
+              "mp_ab_gen12",
+              "mp_ab_gen22",
+              "mp_ab_gal"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis and its pre-Christian Greek translation predate the first-century claimed fulfilment; the specific Christian interpretation is attested later.",
+            "source_ids": [
+              "mp_day",
+              "mp_ab_lxx"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Universal scope is stated, but the nature and measure of blessing, timing and individual messianic agent are not specified. Genesis 12:3 addresses Abraham himself.",
+            "source_ids": [
+              "mp_ab_gen12",
+              "mp_ab_net12"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A testable reading would require a definition of blessing, the relevant peoples and a completion condition. Spiritual justification, potential availability and actual universal benefit are different outcomes; the claimant supplies no criterion distinguishing them.",
+            "source_ids": [
+              "mp_ab_gen12",
+              "mp_ab_gal",
+              "mp_ab_acts"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Paul and Acts attest Christian interpretations and missionary theology. Neither establishes independently that all peoples received the alleged blessing or that God justified them through Christ.",
+            "source_ids": [
+              "mp_ab_gal",
+              "mp_ab_acts"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Even granting spiritual benefits to believers, a subset of recipients or universal availability does not establish actual universal receipt; nor does it establish Jesus as the specified agent in Genesis. The reflexive blessing-formula reading is a different proposed outcome.",
+            "source_ids": [
+              "mp_ab_gen12",
+              "mp_ab_net12",
+              "mp_ab_gal"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The universal language is broad; no uniquely identifying outcome or individual is fixed. Multiple traditions could invoke Abraham as an example of blessing, and the text does not distinguish them by a messianic requirement.",
+            "source_ids": [
+              "mp_ab_gen12",
+              "mp_ab_gen48",
+              "mp_ab_net12"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Galatians and Acts explicitly reuse the Abrahamic promise, interpreting its application within Christian theology. They are not independent corroboration of its supernatural realization; scriptural motivation of missionary activity is also possible.",
+            "source_ids": [
+              "mp_ab_gal",
+              "mp_ab_acts",
+              "mp_ab_paul"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Collective covenant continuity, exemplary blessing formulas, retrospective theological interpretation and diffusion of a missionary religion account for the claimed correspondence without requiring predictive foreknowledge.",
+            "source_ids": [
+              "mp_ab_gen18",
+              "mp_ab_gen22",
+              "mp_ab_net12",
+              "mp_ab_paul"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 12:1-9",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2012%3A1-9&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 18:17-19",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2018%3A17-19&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 22:15-18",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2022%3A15-18&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 26:1-5",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2026%3A1-5&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 28:10-15",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2028%3A10-15&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 48",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2048&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 3",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians%203&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 3",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%203&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Genesis 12:1–9 records God's promises to Abram of nationhood, greatness, blessing and land for his offspring. Verse 3 addresses Abram himself and promises blessing involving all the families of the earth. Later covenant reiterations extend the blessing to his descendants. Galatians 3:8 interprets it as Gentile justification by faith; Acts 3:25–26 applies the covenant promise to Jesus' mission and turning its Israelite audience away from wrongdoing.",
+      "literary_historical_context": "Genesis 12 follows the primeval narratives and introduces the patriarchal story. The promises concern a people, land, reputation and divine blessing. Genesis 18:18–19 connects the promise of universal blessing with nationhood and Abraham instructing his household in righteousness and justice. Genesis 22:15–18 renews the promise following Abraham's obedience and describes his offspring as innumerable and victorious over enemies. Genesis 26:1–5 repeats the promise to Isaac in the context of land, numerous descendants and Abraham's obedience; Genesis 28:10–15 reiterates it to Jacob alongside territorial expansion and numerous offspring. These contextual connections support a collective covenant reading without excluding later religious applications. The narrative's placement in the patriarchal period does not independently establish a historical utterance at that time; the relevant textual priority is its existence before Christianity.",
+      "original_language": "The Hebrew of Genesis 12:3 uses a second-person singular expression referring to Abram (bekha, in/by you), not the noun zeraʿ (offspring). The verb barakh appears in the Niphal (wenivreku), whose force is debated: passive or medio-passive reception of blessing versus reflexive/reciprocal use of Abraham's name in blessing formulas. NRSVUE prints the passive rendering and provides a reflexive alternative in a footnote. NET favors the exemplary-name reading, citing the Hitpael in Genesis 22:18 and 26:4; a scholarly study of the stems favors medio-passive force for the Niphal, so the reflexive interpretation should not be presented as settled. Genesis 48:20 provides a conceptual example of blessing by invoking named exemplars. The Septuagint's Greek form eneulogēthēsontai is traditionally read as passive but a published HTR study argues for middle/speech-action force. Paul uses the same verb and changes the wording to Gentiles/nations, while Acts quotes the promise with descendants. The collective noun zeraʿ, where present in the later passages, can refer to an individual or collective; Genesis 22:17 and 26:4 explicitly describe many descendants. Neither grammatical reading independently establishes Jesus as the agent.",
+      "interpretation": "The source's paraphrase introduces offspring into Genesis 12:3, although other covenant passages do supply that concept. The natural primary readings concern Abraham as the recipient, mediator or exemplar of blessing and his descendants as a collective. In Galatians 3:6–14, Paul combines Abraham's faith with the blessing promise to argue for Gentile justification by faith and reception of the Spirit through Christ rather than works of the law. Verse 16 identifies the offspring with Christ, but verse 29 applies offspring collectively to those belonging to Christ. The singular-offspring argument is examined separately in MP-007. Acts 3:25–26 explicitly cites the covenant using descendants and applies the blessing to repentance, initially addressing Israelites. These are coherent Christian theological applications but do not by themselves establish that Genesis predicted the specific mechanism of Christ's death, resurrection and justification by faith. The source lists no expanded note for entry 6.",
+      "empirical_verification": "The existence and historical expansion of Christianity, including Gentile participation, are distinguishable from the claimed supernatural benefits of justification, salvation or receipt of the Spirit. The cited passages provide evidence of Christian belief and proclamation, not independently measurable universal benefit. Under a literal universal-receipt reading, evidence of some recipients does not demonstrate all peoples received the specified benefit. A Christian may instead interpret the promise as availability to every people rather than salvation of every individual; that is a different criterion and cannot be assumed to have been independently specified by Genesis. Nor does the presence of non-Christians itself refute availability. A future complete fulfilment cannot count as already demonstrated. Under the exemplary blessing-formula reading, the outcome would need its own historical evidence and definition of scope; the claimant does not supply these. No contemporary global religious demographic claims are required for these distinctions.",
+      "logical_analysis": "A broad forward-looking promise is not equivalent to a specific prediction about Jesus. The claim relies on an extra identification of Abraham's offspring with one person, then an extra identification of blessing with Christian spiritual benefits. Using Galatians and Acts as proof of the event while relying on those same texts to specify the prediction risks retrospective fitting and begging the question. Both explicitly quote or adapt the older promise, establishing literary reuse rather than independent confirmation of the proposed supernatural fulfilment. The spread of a religion that interprets the promise as a mandate or warrant for Gentile inclusion can also be influenced by that interpretation, so even observed expansion would not independently establish foreknowledge. The universal wording should not be dismissed as meaningless, but it does not specify whether every individual, every people, representative members, or universal availability is required. These distinctions must be settled before judging fulfilment. The related entries MP-013, MP-014 and MP-016 draw on the recurrent patriarchal promise, while MP-007 addresses the related land/offspring promise. Preserve source numbering and assess the distinct claims, but do not count repeated formulations or shared Christian evidence as independent fulfilled predictions unless distinct requirements and outcomes are demonstrated.",
+      "counterargument": "A strong Christian canonical reading understands the Genesis promises as progressively specifying the covenant line through Isaac and Jacob, sees Jesus as the representative descendant of Israel, and reads Gentile inclusion as the intended culmination of the universal blessing. Paul's explicit interpretation and the passive reading of Genesis 12:3 provide real textual support for this theological association. One need not assume Paul ignored the collective meaning of offspring: his use in Galatians 3:29 may express a representative individual in whom a collective participates. The universal promise need not mean every person becomes a Christian; it may mean that blessing is accessible across ethnic boundaries or that representatives of all nations participate. These are serious interpretive possibilities, but they do not supply a prior independently fixed messianic identification or independently verified spiritual outcome. Even if Christianity's international expansion is granted, ordinary religious transmission and the program of Gentile inclusion are alternatives to predictive foreknowledge. The passive reading does not specify Jesus, and the alternative reflexive reading must not be excluded simply because Paul is read as favoring a different sense.",
+      "conclusion": "Genesis 12:3 contains a genuine forward-looking promise of universal blessing through Abraham, elaborated in later covenant passages concerning his descendants. Neither the passive nor reflexive interpretation independently identifies Jesus or defines the blessing as Christian justification. Galatians and Acts attest a retrospective Christian application rather than independently establishing the alleged outcome. The specific messianic prediction, its fulfilment and its evidential value are not demonstrated; this does not disprove the covenant promise or Christian theology.",
+      "source_ids": [
+        "messianic",
+        "mp_ab_gen12",
+        "mp_ab_gen18",
+        "mp_ab_gen22",
+        "mp_ab_gen26",
+        "mp_ab_gen28",
+        "mp_ab_gen48",
+        "mp_ab_gal",
+        "mp_ab_acts",
+        "mp_ab_net12",
+        "mp_ab_net22",
+        "mp_ab_grammar",
+        "mp_ab_lxx",
+        "mp_ab_paul",
+        "mp_day"
+      ],
+      "open_questions": [
+        "Assess Paul's singular-offspring argument and the land promise separately in MP-007.",
+        "Compare repeated Abrahamic blessing and lineage promises in MP-013, MP-014 and MP-016; determine whether they describe distinct predictive units or shared covenant requirements.",
+        "If a claimant proposes a measurable universal-blessing outcome, define the population, benefit, time window and independent evidence before testing it."
+      ]
+    },
+    "related_claims": [
+      "MP-007",
+      "MP-013",
+      "MP-014",
+      "MP-016"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-007",
