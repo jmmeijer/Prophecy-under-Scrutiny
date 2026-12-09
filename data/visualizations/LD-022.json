@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-022",
+  "figures": [
+    {
+      "id": "ld022-scope",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Persecution for Jesus' name versus antisemitism",
+      "caption": "Jewish disciples may experience both forms of persecution, but the stated reason for hatred and the target group must not be changed without justification.",
+      "description": "Compares the cited passage with the modern claim.",
+      "source_ids": [
+        "geo_mark",
+        "geo_mark_notes",
+        "geo_original"
+      ],
+      "columns": [
+        "Mark 13",
+        "Modern claim"
+      ],
+      "rows": [
+        [
+          "Disciples bearing witness to Jesus (9–13)",
+          "Jewish people as a whole"
+        ],
+        [
+          "Hatred because of Jesus' name (13)",
+          "Hostility toward Jews as Jews"
+        ],
+        [
+          "Flight from Judea (14)",
+          "An increasing worldwide incident rate"
+        ],
+        [
+          "No numerical threshold",
+          "Escalating modern antisemitism"
+        ]
+      ]
+    },
+    {
+      "id": "ld022-history",
+      "type": "timeline",
+      "section": "literary_historical_context",
+      "title": "Antisemitism and changing religious responses",
+      "caption": "Selected historical developments, not a numerical trend or equivalence between forms of persecution.",
+      "description": "Places modern reports in a longer historical context.",
+      "source_ids": [
+        "geo_ushmm",
+        "geo_ushmm_history",
+        "geo_nostra"
+      ],
+      "events": [
+        {
+          "date": "Ancient and early Christian periods",
+          "text": "Anti-Jewish prejudice and religious hostility develop."
+        },
+        {
+          "date": "Medieval and early modern periods",
+          "text": "Discrimination, persecution and exclusion recur."
+        },
+        {
+          "date": "19th century",
+          "text": "Racial and nationalist antisemitism expands."
+        },
+        {
+          "date": "1933–1945",
+          "text": "Nazi persecution culminates in the Holocaust."
+        },
+        {
+          "date": "1965",
+          "text": "Nostra aetate rejects collective Jewish guilt for Jesus' death and decries antisemitism."
+        }
+      ]
+    },
+    {
+      "id": "ld022-us",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Recorded antisemitic incidents in the United States",
+      "caption": "ADL annual audit; 2025 remained above pre-2023 levels despite a 33% decline from 2024. Physical assaults increased. The count is not a survey of prejudice or a direct measure of severity.",
+      "description": "Shows the recent change in recorded US incidents.",
+      "source_ids": [
+        "geo_adl24",
+        "geo_adl25"
+      ],
+      "chart_type": "bar",
+      "unit": "recorded incidents",
+      "points": [
+        {
+          "label": "2024",
+          "value": 9354
+        },
+        {
+          "label": "2025",
+          "value": 6274
+        }
+      ]
+    },
+    {
+      "id": "ld022-uk",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Recorded antisemitic incidents in the United Kingdom",
+      "caption": "CST 2025 report, revised annual counts. Reporting arrangements, definitions and willingness to report affect observations. Do not combine with the US audit as a single global series.",
+      "description": "Shows elevated UK incidents after October 2023 and a non-monotonic trend.",
+      "source_ids": [
+        "geo_cst25",
+        "geo_cst_parliament"
+      ],
+      "chart_type": "bar",
+      "unit": "recorded incidents",
+      "points": [
+        {
+          "label": "2021",
+          "value": 2261
+        },
+        {
+          "label": "2022",
+          "value": 1662
+        },
+        {
+          "label": "2023",
+          "value": 4298
+        },
+        {
+          "label": "2024",
+          "value": 3556
+        },
+        {
+          "label": "2025",
+          "value": 3700
+        }
+      ]
+    },
+    {
+      "id": "ld022-categories",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Different phenomena require different evidence",
+      "caption": "Political criticism is not inherently antisemitic; targeting Jews with collective blame or anti-Jewish stereotypes can be antisemitic. Real harm must not be minimized.",
+      "description": "Separates empirical evidence from target substitution and causal assumptions.",
+      "source_ids": [
+        "geo_mark",
+        "geo_jda",
+        "geo_adl25",
+        "geo_cst25"
+      ],
+      "columns": [
+        "Question",
+        "What is required"
+      ],
+      "rows": [
+        [
+          "Did antisemitism occur?",
+          "Documented anti-Jewish incidents or appropriate surveys"
+        ],
+        [
+          "Is it increasing?",
+          "Comparable definitions, periods, coverage and incident types"
+        ],
+        [
+          "Does Mark 13 predict this?",
+          "Justification for changing the stated reason and target of persecution"
+        ],
+        [
+          "Is a supernatural cause established?",
+          "Independent evidence for the asserted causal explanation"
+        ]
+      ]
+    },
+    {
+      "id": "ld022-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "A real problem is not automatically a fulfilled prediction",
+      "caption": "Credit the documented harm and elevated incidents without conflating them with persecution for Jesus' name.",
+      "description": "Summarizes the empirical and textual assessments.",
+      "source_ids": [
+        "geo_mark",
+        "geo_original",
+        "geo_adl25",
+        "geo_cst25"
+      ],
+      "items": [
+        {
+          "label": "Antisemitism",
+          "text": "Longstanding and serious; recent reported levels are elevated.",
+          "status": "observed"
+        },
+        {
+          "label": "Trend",
+          "text": "US incidents fell in 2025 while UK incidents rose; a continuous worldwide rise is not demonstrated.",
+          "status": "observed"
+        },
+        {
+          "label": "Textual match",
+          "text": "Mark 13:13 states a different reason for persecution; the proposed interpretation is not demonstrated.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Overall assessment",
+          "text": "Fulfilment not demonstrated; supernatural evidential value not established.",
+          "status": "neutral"
+        }
+      ]
+    }
+  ]
+}
