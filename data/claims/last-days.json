@@ -28,7 +28,92 @@
         "unestablished_eschatological_timing",
         "ambiguous_sealing_criterion",
         "ordinary_foreseeability"
-      ]
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "Daniel anticipates an end-time development, but the textual variant and context of understanding the sealed vision leave the claimed scientific-growth reading uncertain.",
+            "source_ids": [
+              "daniel_bg",
+              "daniel_hebrew",
+              "daniel_bediako",
+              "daniel_yale"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Ancient transmission and reception establish temporal priority over modern scientific growth; they do not establish traditional authorship or a modern unsealing.",
+            "source_ids": [
+              "daniel_qumran_manuscripts",
+              "daniel_qumran_florilegium",
+              "daniel_yale"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Neither reading specifies a scientific field, rate, threshold or independently dated modern interval.",
+            "source_ids": [
+              "daniel_bg",
+              "daniel_hebrew",
+              "daniel_original_notes"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No independently fixed definition of knowledge, growth metric or test for final unsealing is provided. The claimant's annual doubling subclaim is measurable only once knowledge is defined.",
+            "source_ids": [
+              "daniel_original_notes",
+              "science_growth",
+              "daniel_preservation"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Modern scientific publication growth is documented, although publication counts are not a measure of all knowledge or prophetic understanding.",
+            "source_ids": [
+              "science_growth",
+              "science_oecd"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The evidence does not establish annual doubling, the claimed subject of the increase or final unsealing; ancient interpretation predates the modern period.",
+            "source_ids": [
+              "science_growth",
+              "science_oecd",
+              "daniel_qumran_florilegium"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "General accumulation of knowledge was foreseeable through ordinary inquiry; Xenophanes and later Seneca illustrate the distinction from a precise modern forecast.",
+            "source_ids": [
+              "ancient_xenophanes",
+              "ancient_seneca",
+              "xenophanes_inquiry"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Independent publication data exist, but no specific fulfilled prediction is established for assessing causal independence; historical interpretation can shape reports of fulfilment.",
+            "source_ids": [
+              "science_growth",
+              "daniel_cambridge"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Multiple textual readings, flexible metrics, retrospective technological identification and overlap with LD-002 prevent a robust inference.",
+            "source_ids": [
+              "daniel_hebrew",
+              "daniel_cambridge",
+              "science_oecd"
+            ]
+          }
+        }
+      }
     },
     "analysis": {
       "biblical_context": [
@@ -130,7 +215,91 @@
         "overlapping_claims",
         "unestablished_eschatological_timing",
         "ambiguous_sealing_criterion"
-      ]
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "Daniel's movement language permits several interpretations; the context of the sealed revelation does not explicitly forecast transport growth.",
+            "source_ids": [
+              "daniel_bg",
+              "daniel_hebrew",
+              "daniel_yale",
+              "daniel_walvoord"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Ancient manuscripts and reception predate modern aviation and its measured growth, independently of disputed authorship.",
+            "source_ids": [
+              "daniel_qumran_manuscripts",
+              "daniel_qumran_florilegium",
+              "travel_icao"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The text specifies no travel mode, speed, frequency, geographic threshold or independently dated modern interval.",
+            "source_ids": [
+              "daniel_bg",
+              "daniel_original_notes"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The claimant supplies no fixed transport metric, baseline or conditions for identifying final unsealing or failure.",
+            "source_ids": [
+              "daniel_original_notes",
+              "daniel_preservation",
+              "travel_owid"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Modern aviation and long-run passenger travel growth are independently documented, with temporary reversals.",
+            "source_ids": [
+              "travel_icao",
+              "travel_owid"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The documented growth does not establish the proposed textual meaning or end-time timing; the historical mobility assertion lacks a dataset.",
+            "source_ids": [
+              "travel_icao",
+              "travel_owid",
+              "daniel_original_notes"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Movement, travel and geographical exploration were familiar; unprecedented modern speed would be more distinctive if actually specified.",
+            "source_ids": [
+              "daniel_cambridge",
+              "daniel_bg",
+              "travel_owid"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Transport statistics are independent observations, but no specific fulfilled prediction is established for testing causal or reporting independence.",
+            "source_ids": [
+              "travel_icao",
+              "travel_owid"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Alternative readings and pre-aviation interpretations exist; retrospective selection and dependence on the same verse as LD-001 limit the inference.",
+            "source_ids": [
+              "daniel_cambridge",
+              "daniel_walvoord",
+              "daniel_bg"
+            ]
+          }
+        }
+      }
     },
     "analysis": {
       "biblical_context": [
@@ -246,7 +415,96 @@
         "group_membership_geography_conflation",
         "quantifier_expansion",
         "possibility_actuality_conflation"
-      ]
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "Revelation anticipates events witnessed by people, but electronic broadcasting is an inferred means rather than a stated prediction.",
+            "source_ids": [
+              "broadcast_rev11",
+              "broadcast_rev18",
+              "broadcast_greek",
+              "broadcast_greek18"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The ancient text and pre-broadcast interpretations precede modern electronic communications; this does not establish the chronology of the predicted episodes.",
+            "source_ids": [
+              "broadcast_jfb",
+              "broadcast_history",
+              "broadcast_yale"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The proposed broadcast medium and geographic distribution of viewers are not specified by the text; the episodes have other explicit narrative conditions.",
+            "source_ids": [
+              "broadcast_rev11",
+              "broadcast_rev18",
+              "broadcast_greek"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Although the narrative episodes could be compared with observations, the proposed technological sign lacks a fixed independent timing or coverage threshold.",
+            "source_ids": [
+              "broadcast_original",
+              "broadcast_timing",
+              "broadcast_itu"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Broadcasting is real, but the claimant places the two-witness episode and destruction of Babylon in the future; their occurrence has not been independently documented.",
+            "source_ids": [
+              "broadcast_witnesses",
+              "broadcast_babylon",
+              "broadcast_itu"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Availability of broadcasting is not occurrence of the episodes, and multinational spectators need not be geographically dispersed.",
+            "source_ids": [
+              "broadcast_rev11",
+              "broadcast_rev18",
+              "broadcast_acts",
+              "broadcast_itu"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Remote electronic communication would be distinctive if specified; international observers and ordinary observation are not uniquely technological predictions.",
+            "source_ids": [
+              "broadcast_acts",
+              "broadcast_jfb",
+              "broadcast_greek"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Communications statistics are independently collected, but the alleged fulfilled episodes are not established, so causal and reporting independence cannot be confirmed.",
+            "source_ids": [
+              "broadcast_itu",
+              "broadcast_witnesses",
+              "broadcast_babylon"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Retrospective selection of the act of seeing, omission of the remaining events and viable alternative readings undermine the inference.",
+            "source_ids": [
+              "broadcast_rev11",
+              "broadcast_rev18",
+              "broadcast_jfb",
+              "broadcast_original"
+            ]
+          }
+        }
+      }
     },
     "analysis": {
       "biblical_context": [
@@ -376,7 +634,90 @@
         "unestablished_eschatological_timing",
         "overlapping_claims",
         "ordinary_foreseeability"
-      ]
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Genesis describes human multiplication and Matthew explicitly compares unexpected judgment; an intended modern demographic trend is not independently established.",
+            "source_ids": [
+              "population_genesis",
+              "population_matthew_text",
+              "population_luke"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Ancient biblical texts and historical interpretation precede the modern population observations, without requiring a particular date for the flood narrative.",
+            "source_ids": [
+              "population_genesis",
+              "population_luther",
+              "population_un2024"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Neither cited passage specifies a modern population size, growth rate, baseline or date.",
+            "source_ids": [
+              "population_genesis",
+              "population_matthew_text"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No biblical threshold or failure condition is fixed. The separate twelve-year doubling assertion is testable but is an added empirical claim.",
+            "source_ids": [
+              "population_original",
+              "population_owid",
+              "population_un2024"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Substantial modern population growth and the eight-billion milestone are documented; these do not establish the proposed acceleration.",
+            "source_ids": [
+              "population_un8",
+              "population_un2024",
+              "population_census"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Observed growth does not establish the Noah analogy's proposed demographic meaning or the alleged twelve-year doubling; growth rates have slowed.",
+            "source_ids": [
+              "population_owid",
+              "population_un2024",
+              "population_matthew_text"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "General population growth is ordinarily foreseeable; Aristotle discussed demographic consequences centuries before Matthew, without predicting modern totals.",
+            "source_ids": [
+              "ancient_aristotle",
+              "population_genesis"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Demographic data are independently collected, but no specific fulfilled prophetic claim is established for causal-independence testing.",
+            "source_ids": [
+              "population_un2024",
+              "population_census"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Selective extension of the Noah analogy, conflation of population size and rate, and overlap with LD-005 and LD-006 weaken the inference.",
+            "source_ids": [
+              "population_matthew_text",
+              "population_owid",
+              "population_genesis"
+            ]
+          }
+        }
+      }
     },
     "analysis": {
       "biblical_context": [
@@ -484,7 +825,91 @@
         "absolute_count_rate_conflation",
         "media_visibility_incidence_conflation",
         "metric_selection_bias"
-      ]
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The cited Noah narrative describes a condition; Matthew's analogy emphasizes sudden judgment rather than a measurable modern increase in violence.",
+            "source_ids": [
+              "population_genesis",
+              "noah_matthew_full",
+              "noah_genesis_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The cited texts predate modern homicide and conflict datasets; this does not establish the historicity of the flood narrative.",
+            "source_ids": [
+              "population_genesis",
+              "population_nabre",
+              "violence_ucdp_data"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No violence measure, rate, baseline, geographic scope or modern interval is specified.",
+            "source_ids": [
+              "noah_violence_original",
+              "noah_matthew_full",
+              "noah_violence_lexicon"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Without pre-specified measures and thresholds, deterioration in one indicator can be selected despite improvement in another.",
+            "source_ids": [
+              "noah_violence_original",
+              "violence_un2026",
+              "violence_ucdp_data"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Violence and increases in some recent conflict indicators are documented, while global homicide rates have declined.",
+            "source_ids": [
+              "violence_un2026",
+              "violence_ucdp2025"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Mixed trends and absent comparable Noah-era data do not establish the claimed broad increase or its eschatological timing.",
+            "source_ids": [
+              "violence_un2026",
+              "violence_ucdp2025",
+              "violence_historical"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Violence and conflict recur in ancient and modern societies; no unusually precise modern change is stated.",
+            "source_ids": [
+              "population_genesis",
+              "noah_matthew_full",
+              "violence_historical"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Modern statistical sources are independent of the biblical account, but the purported specific fulfilled prediction is unestablished.",
+            "source_ids": [
+              "violence_un2026",
+              "violence_ucdp_data"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Metric and time-window selection, changing reporting and overlap with the other Noah analogy claims undermine robustness.",
+            "source_ids": [
+              "violence_un2026",
+              "violence_ucdp_data",
+              "population_matthew_text"
+            ]
+          }
+        }
+      }
     },
     "analysis": {
       "biblical_context": [
@@ -588,7 +1013,92 @@
         "perception_incidence_conflation",
         "unsupported_generalization",
         "metric_selection_bias"
-      ]
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Genesis describes moral corruption; Matthew explains the analogy by sudden judgment, not a measurable modern governance trend.",
+            "source_ids": [
+              "population_genesis",
+              "noah_matthew_full",
+              "noah_corruption_lexicon"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The ancient texts and historical interpretations predate contemporary corruption measurement.",
+            "source_ids": [
+              "population_nabre",
+              "population_luther",
+              "corruption_cpi_method"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The broad moral language does not identify public-sector corruption, a metric, threshold, location or modern interval.",
+            "source_ids": [
+              "noah_corruption_lexicon",
+              "noah_violence_original",
+              "noah_matthew_full"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The claim lacks a fixed definition and baseline; isolated scandals or changing perceptions cannot independently test its universal scope.",
+            "source_ids": [
+              "noah_violence_original",
+              "corruption_cpi_method",
+              "violence_un2026"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Corruption is documented, and recent CPI results establish deterioration in the measured perception indicator, not universal moral decline.",
+            "source_ids": [
+              "corruption_cpi2025",
+              "corruption_cpi_findings",
+              "violence_un2026"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Perceived public-sector corruption and cross-sectional bribery data do not establish a uniquely modern universal increase or the biblical analogy's proposed scope.",
+            "source_ids": [
+              "corruption_cpi_method",
+              "corruption_cpi_findings",
+              "violence_un2026"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Moral wrongdoing and unjust conduct are recurring concerns in the ancient texts; the claim lacks a distinctive modern outcome.",
+            "source_ids": [
+              "population_genesis",
+              "noah_genesis_net",
+              "noah_matthew_full"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "CPI and bribery observations are independently collected but do not establish a specifically fulfilled prediction for causal-independence testing.",
+            "source_ids": [
+              "corruption_cpi_method",
+              "violence_un2026"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Semantic shifts, anecdote-to-trend inference, metric selection and the shared Noah analogy prevent robust confirmation.",
+            "source_ids": [
+              "noah_corruption_lexicon",
+              "corruption_cpi_method",
+              "population_matthew_text"
+            ]
+          }
+        }
+      }
     },
     "analysis": {
       "biblical_context": [

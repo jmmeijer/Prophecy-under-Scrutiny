@@ -21,7 +21,7 @@ When assessing a claim against the standard, add an optional `assessment.standar
 
 This is a structural example, not a completed review. Each source ID must be registered in the claim's analysis source list. Use satisfied, not_satisfied, uncertain or not_applicable. Drafts may have no review or partial reviews. A claim marked reviewed must have a reasoned result for every criterion. No arithmetic score or automatic conclusion follows from the count. The outcome categories in the standard are interpretive guidance; they do not silently relabel existing claims.
 
-Current analyses were written before the standard; reassess them explicitly before finalising. If the standard changes, increment its version, preserve previous versions through Git and plan a deliberate migration of criterion records. The validator currently requires the active version. A version change must not silently alter assessments. The existing claim inventory is not a representative sample of all biblical prophecies.
+Earlier analyses may predate the standard; reassess them explicitly before finalising. Complete criterion records can still be drafts and must not be confused with independent review. If the standard changes, increment its version, preserve previous versions through Git and plan a deliberate migration of criterion records. The validator currently requires the active version. A version change must not silently alter assessments. The existing claim inventory is not a representative sample of all biblical prophecies.
 
 ## Version 1.1.0
 
