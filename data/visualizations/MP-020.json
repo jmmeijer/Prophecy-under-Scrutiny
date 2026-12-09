@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-020",
+  "figures": [
+    {
+      "id": "mp020-judah-sceptre-timeline",
+      "type": "timeline",
+      "section": "empirical_verification",
+      "title": "Judah's sceptre: political history and the proposed 70 CE deadline",
+      "caption": "The end of a dynasty, the loss of political sovereignty, the destruction of archives and loss of tribal identity are different claims. The historical destruction of the Temple does not establish that Judah's identity disappeared in 70 CE.",
+      "description": "Chronological timeline from the Davidic monarchy to the destruction of the Second Temple. It distinguishes documented changes of rule from the claimant's unverified genealogical interpretation of the endpoint.",
+      "source_ids": [
+        "judah_note",
+        "judah_met",
+        "judah_kings",
+        "judah_hasmon",
+        "judah_roman",
+        "judah_diaspora",
+        "judah_oxford"
+      ],
+      "events": [
+        {
+          "date": "Before 587/586 BCE",
+          "text": "The Davidic dynasty rules the Kingdom of Judah. The claimant begins the proposed continuity of Judah's sceptre with David.",
+          "source_ids": [
+            "judah_note",
+            "judah_met"
+          ]
+        },
+        {
+          "date": "587/586 BCE",
+          "text": "Babylon captures Jerusalem; Zedekiah's reign ends. The Davidic monarchy ceases, centuries before Jesus.",
+          "source_ids": [
+            "judah_met",
+            "judah_kings"
+          ]
+        },
+        {
+          "date": "Second century BCE",
+          "text": "The Hasmonean priestly dynasty restores a period of Jewish political independence, not demonstrably Davidic kingship.",
+          "source_ids": [
+            "judah_hasmon"
+          ]
+        },
+        {
+          "date": "63 BCE",
+          "text": "Roman intervention ends independent Hasmonean rule and establishes Roman dominance.",
+          "source_ids": [
+            "judah_hasmon",
+            "judah_roman"
+          ]
+        },
+        {
+          "date": "37–4 BCE",
+          "text": "Herod the Great, of Idumaean origin, rules as a Roman client king rather than a demonstrably Davidic ruler.",
+          "source_ids": [
+            "judah_hasmon",
+            "judah_roman"
+          ]
+        },
+        {
+          "date": "6 CE",
+          "text": "Archelaus is removed; Judea comes under direct Roman administration. This is another possible marker of loss of political authority, distinct from Temple destruction.",
+          "source_ids": [
+            "judah_roman"
+          ]
+        },
+        {
+          "date": "41–44 CE",
+          "text": "Agrippa I rules Judea as a Roman client king, temporarily restoring local kingship under Roman supremacy.",
+          "source_ids": [
+            "judah_roman"
+          ]
+        },
+        {
+          "date": "70 CE",
+          "text": "Rome destroys the Jerusalem Temple. The claimant treats this as the end of Judah's sceptre through alleged loss of genealogical records. The destruction is historical; total loss of those records and its equivalence to loss of authority are not established. Jewish communities and identity continue after 70 CE; that is distinct from proving any individual's ancient tribal descent.",
+          "source_ids": [
+            "judah_note",
+            "judah_diaspora",
+            "judah_oxford"
+          ]
+        }
+      ]
+    }
+  ]
+}
