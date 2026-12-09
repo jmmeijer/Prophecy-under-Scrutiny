@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import IssueIcon from '../../components/IssueIcon.astro';
+import { categories, issues, categoryStyle, issueCounts } from '../../lib/issues';
+import { sitePath } from '../../lib/paths';
+import data from '../../../data/claims.json';
+const counts=issueCounts(data.claims);
+const categoryEntries=Object.entries(categories);
+const entries=Object.entries(issues);
+---
+<BaseLayout title="Fallacies & methodology" description="A glossary of reasoning problems and methodological limitations used in the prophecy research.">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={sitePath()}>Home</a><span aria-hidden="true">/</span><a href={sitePath('methodology/')}>Methodology</a><span aria-hidden="true">/</span><span aria-current="page">Issues glossary</span></nav>
+  <header class="page-heading"><p class="eyebrow">Research reference</p><h1>Fallacies &amp; methodology</h1><p class="lead">Explore {entries.length} issue definitions across {categoryEntries.length} categories, and find the prophecy claims where each is identified.</p></header>
+  <p class="research-note">Not every methodological issue is a formal logical fallacy. Some are evidential limitations or open interpretive questions. Counts represent tagged claims, not independent observations, severity or a combined score.</p>
+  <div class="glossary-search"><label for="issue-search">Search issue names and definitions</label><input id="issue-search" type="search" placeholder="e.g. circular reasoning, timing, measurement" /><p id="issue-results" class="fineprint" aria-live="polite"></p></div>
+  <nav class="issue-category-nav" aria-label="Issue categories">
+    {categoryEntries.map(([id,c])=><a href={'#category-'+id} style={categoryStyle(id)}><IssueIcon icon={c.icon}/><span>{c.label}</span><small>{entries.filter(([,i])=>i.category===id).length}</small></a>)}
+  </nav>
+  {categoryEntries.map(([id,c])=><section class="glossary-category" id={'category-'+id} style={categoryStyle(id)} data-issue-category={id}>
+    <h2 class="issue-category-heading"><IssueIcon icon={c.icon}/><span>{c.label}</span></h2>
+    <p>{c.description}</p>
+    <div class="glossary-grid">{entries.filter(([,i])=>i.category===id).sort(([,a],[,b])=>a.label.localeCompare(b.label)).map(([key,issue])=>{
+      const related=data.claims.filter(claim=>claim.assessment.issues.includes(key));
+      return <article class="glossary-entry" id={'issue-'+key} data-glossary-issue={key} data-search={(issue.label+' '+key.replaceAll('_',' ')+' '+issue.description+' '+c.label).toLowerCase()}>
+        <h3><IssueIcon icon={issue.icon}/><span>{issue.label}</span></h3><p>{issue.description}</p>
+        <a class="glossary-count" href={sitePath('claims/?issue='+encodeURIComponent(key))}>{counts[key]??0} tagged {counts[key]===1?'claim':'claims'} →</a>
+        {related.length>0&&<details><summary>View claim links</summary><ul>{related.map(claim=><li><a href={sitePath('claims/'+claim.id+'/#assessment')}>{claim.id} · {claim.title}</a></li>)}</ul></details>}
+      </article>;
+    })}</div>
+  </section>)}
+  <p class="fineprint">Icons: <a href="https://lucide.dev/">Lucide</a> v0.456.0. <a href={sitePath('assets/issue-icons.LICENSE.txt')}>License and attribution</a>.</p>
+</BaseLayout>
+<script>
+  const field=document.querySelector<HTMLInputElement>('#issue-search');
+  const results=document.querySelector('#issue-results');
+  const entries=[...document.querySelectorAll<HTMLElement>('[data-glossary-issue]')];
+  const sections=[...document.querySelectorAll<HTMLElement>('[data-issue-category]')];
+  function filter(){
+    const q=field?.value.trim().toLowerCase()??'';
+    const words=q.split(/\s+/).filter(Boolean);
+    let shown=0;
+    for(const entry of entries){entry.hidden=!words.every(word=>(entry.dataset.search??'').includes(word));if(!entry.hidden)shown++;}
+    for(const section of sections)section.hidden=!section.querySelector('[data-glossary-issue]:not([hidden])');
+    if(results)results.textContent=shown+' of '+entries.length+' issues';
+  }
+  field?.addEventListener('input',filter);
+  window.addEventListener('hashchange',()=>{if(field){field.value='';filter();}document.getElementById(location.hash.slice(1))?.scrollIntoView();});
+  filter();
+</script>
