@@ -208,17 +208,63 @@
       ]
     },
     {
+      "id": "ld011-intentional-enactment",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Apply the same fulfilment standard to Jesus and later claimants",
+      "caption": "Gospel narratives portray scripture-conscious action. This is not independent proof of historicity, fraud, or theological falsity. Literary shaping is a separate possibility.",
+      "description": "Examples of earlier texts and reported actions that may be intentionally enacted or narratively shaped.",
+      "source_ids": [
+        "messiah_zechariah",
+        "messiah_entry_matthew",
+        "messiah_entry_mark",
+        "messiah_luke_swords",
+        "messiah_john_thirst",
+        "messiah_john_thirst_net",
+        "messiah_grant",
+        "messiah_luke_nazareth"
+      ],
+      "columns": [
+        "Earlier scripture",
+        "Gospel narrative",
+        "Evidential distinction"
+      ],
+      "rows": [
+        [
+          "Isaiah 61:1–2 (with Isaiah 58:6)",
+          "Luke 4:16–21: Jesus applies the reading to himself",
+          "Explicit self-application, not proof of messianic identity"
+        ],
+        [
+          "Zechariah 9:9",
+          "Mark 11:1–11; Matthew 21:1–11: Jesus arranges a mount",
+          "Ordinarily controllable symbolic action; literary shaping also possible"
+        ],
+        [
+          "Isaiah 53:12",
+          "Luke 22:36–38: sword instructions and fulfilment language",
+          "Scriptural awareness; disputed meaning, not proof of an arranged arrest"
+        ],
+        [
+          "Psalm 69:21 (probable referent)",
+          "John 19:28–30: expression of thirst linked to fulfilment",
+          "Narrated fulfilment, not independently established motive"
+        ]
+      ]
+    },
+    {
       "id": "ld011-inference",
       "type": "argument",
       "section": "logical_analysis",
       "title": "From documented claim to supernatural prediction",
-      "caption": "The observable premise is supported. Additional theological and temporal premises require independent evidence.",
+      "caption": "Observable claimants are documented; additional theological and temporal premises require evidence. Intentional enactment and literary shaping must be evaluated consistently for Jesus and later claimants.",
       "description": "Illustrates the limits of an inference from rival messianic claims.",
       "source_ids": [
         "messiah_matthew",
         "messiah_inri",
         "messiah_koresh",
-        "messiah_mark"
+        "messiah_mark",
+        "messiah_grant"
       ],
       "nodes": [
         {
