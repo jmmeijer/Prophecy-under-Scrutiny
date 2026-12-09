@@ -13,3 +13,7 @@ The public evaluation standard is the canonical framework in `data/evaluation-st
 9. Before marking a claim reviewed, record the evaluation standard version and a reasoned result for every criterion in `assessment.standard_review`. Drafts can retain incomplete or absent criterion reviews; do not infer a verdict from absence. Record sources, uncertainty and non-applicability explicitly.
 
 Use short attributed quotations where necessary; do not republish substantial copyrighted translation text. Distinguish research status from outcome. Revise transparently using Git history.
+
+## Methodological issue registry
+
+Issue tags are maintained in `data/methodological-issues.json`. Register new tags with an accurate definition, category and existing SVG icon before using them in claim records. Category colors indicate issue families, not severity, and issue counts do not represent a combined evidence score. Lucide SVG symbols are vendored at the pinned version documented in `public/assets/issue-icons.LICENSE.txt`. Run `deno task validate` to check registration, icons and palette contrast.

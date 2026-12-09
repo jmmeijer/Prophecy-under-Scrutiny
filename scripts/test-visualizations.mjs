@@ -44,6 +44,45 @@ try{
     await noOverflow(page);
     await page.locator('#theme-toggle').click();
     console.log('Verified evaluation standard navigation and layout at '+viewport.width+'px.');
+    await page.goto(base+'methodology/issues/');
+    assert.ok(await page.locator('#issue-circular_reasoning').isVisible(),'Glossary issue missing');
+    assert.equal(await page.locator('.issue-category-nav a').count(),8);
+    await page.locator('#issue-search').fill('circular reasoning');
+    await page.waitForFunction(()=>document.querySelectorAll('[data-glossary-issue]:not([hidden])').length>=1&&document.querySelectorAll('[data-glossary-issue]:not([hidden])').length<document.querySelectorAll('[data-glossary-issue]').length);
+    assert.ok(await page.locator('#issue-circular_reasoning').isVisible());
+    await page.locator('#issue-circular_reasoning .glossary-count').click();
+    await page.waitForURL('**/claims/?issue=circular_reasoning');
+    await page.waitForFunction(()=>document.querySelector('#claim-issue')?.value==='circular_reasoning');
+    const registry=JSON.parse(await Deno.readTextFile(new URL('../data/methodological-issues.json',import.meta.url)));
+    const claims=JSON.parse(await Deno.readTextFile(new URL('../data/claims.json',import.meta.url))).claims;
+    const expected=claims.filter(c=>c.assessment.issues.includes('circular_reasoning')).length;
+    await page.waitForFunction(n=>document.querySelectorAll('.claim-table tbody tr').length===n,expected);
+    assert.ok(expected>0);
+    await page.locator('#claim-issue-category').selectOption('measurement');
+    await page.waitForFunction(()=>document.querySelector('#claim-issue')?.value==='all');
+    const categoryCount=claims.filter(c=>c.assessment.issues.some(id=>registry.issues[id].category==='measurement')).length;
+    await page.waitForFunction(n=>document.querySelectorAll('.claim-table tbody tr').length===n,categoryCount);
+    await page.locator('.explorer-controls button.text-button').click();
+    await page.waitForFunction(n=>document.querySelectorAll('.claim-table tbody tr').length===n,claims.length);
+    await noOverflow(page);
+    await page.goto(base+'claims/LD-018/');
+    const issue=page.locator('details[data-issue="circular_reasoning"]');
+    await issue.locator('summary').click();
+    assert.ok(await issue.locator('.issue-detail-body').isVisible());
+    const icon=issue.locator('svg use');
+    assert.ok((await icon.getAttribute('href')).endsWith('#refresh-cw'));
+    assert.ok(await issue.locator('.issue-icon').evaluate(el=>{const b=el.getBBox();return b.width>0&&b.height>0;}),'Icon did not render');
+    const light=await issue.locator('summary .issue-icon').evaluate(el=>getComputedStyle(el).color);
+    await page.locator('#theme-toggle').click();
+    const dark=await issue.locator('summary .issue-icon').evaluate(el=>getComputedStyle(el).color);
+    assert.notEqual(light,dark,'Issue color should adapt to dark mode');
+    await noOverflow(page);
+    await page.locator('#theme-toggle').click();
+    await issue.locator('.issue-detail-body a').click();
+    await page.waitForURL('**/methodology/issues/#issue-circular_reasoning');
+    assert.ok(await page.locator('#issue-circular_reasoning').isVisible());
+    await noOverflow(page);
+    console.log('Verified issue filters, glossary, icon rendering and theme colors at '+viewport.width+'px.');
     await page.goto(base+'claims/LD-003/');
     assert.ok(await page.locator('#assessment a[href*="methodology/#criteria"]').isVisible(),'Claim assessment standard link missing');
     await ready(page,'ld003-connectivity','chart');
@@ -62,11 +101,38 @@ try{
     console.log('Verified interactive figures at '+viewport.width+'px in light and dark themes.');
   }
   assert.deepEqual(errors,[],'Browser page errors');
-  const nojs=await browser.newContext({viewport:{width:390,height:844},javaScriptEnabled:false,colorScheme:'dark'});
+  const nojs=await browser.newContext({viewport:{width:390,height:844},javaScriptEnabled:false,colorScheme:'dark',reducedMotion:'reduce'});
   const staticPage=await nojs.newPage();await staticPage.goto(base+'claims/LD-003/');
   assert.ok(await staticPage.locator('#ld003-connectivity .chart-dark svg').isVisible(),'Static dark chart unavailable');
   assert.ok(await staticPage.locator('#ld003-possibility .argument-static').isVisible(),'Static argument unavailable');
   await staticPage.locator('#ld003-connectivity summary').click();assert.ok(await staticPage.locator('#ld003-connectivity table').isVisible());
-  await noOverflow(staticPage);await nojs.close();
+  await noOverflow(staticPage);
   console.log('Verified static chart, argument and data table without JavaScript.');
+  // The normal-motion desktop/mobile tests above exercise real pointer clicks.
+  // This no-script test also checks the native keyboard interaction without
+  // depending on pointer stability during long-page fragment scrolling.
+  await staticPage.goto(base+'claims/LD-018/#identified-issues');
+  assert.equal(await staticPage.locator('html').evaluate(el=>getComputedStyle(el).scrollBehavior),'auto','Reduced-motion scrolling must be immediate');
+  const staticIssue=staticPage.locator('details[data-issue="circular_reasoning"]');
+  const staticSummary=staticIssue.locator('summary');
+  const staticBody=staticIssue.locator('.issue-detail-body');
+  await staticSummary.waitFor({state:'visible'});
+  assert.equal(await staticIssue.getAttribute('open'),null,'Issue starts expanded unexpectedly');
+  assert.equal(await staticBody.isVisible(),false,'Collapsed definition is visible');
+  await staticSummary.press('Enter');
+  await staticBody.waitFor({state:'visible'});
+  assert.notEqual(await staticIssue.getAttribute('open'),null,'Native summary did not open without JavaScript');
+  await staticSummary.press('Enter');
+  await staticBody.waitFor({state:'hidden'});
+  assert.equal(await staticIssue.getAttribute('open'),null,'Native summary did not close without JavaScript');
+  await staticSummary.press('Enter');
+  await staticBody.waitFor({state:'visible'});
+  const staticLink=staticBody.locator('a');
+  await Promise.all([
+    staticPage.waitForURL('**/methodology/issues/#issue-circular_reasoning'),
+    staticLink.press('Enter')
+  ]);
+  assert.ok(await staticPage.locator('#issue-circular_reasoning').isVisible(),'Static glossary unavailable');
+  await noOverflow(staticPage);await nojs.close();
+  console.log('Verified native keyboard expansion, collapse and glossary navigation without JavaScript.');
 }finally{await browser?.close();await server.shutdown();}

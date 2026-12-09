@@ -4,7 +4,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "validate": "deno run --allow-read=data/,schemas/ scripts/validate-data.mjs",
+    "validate": "deno run --allow-read=data/,schemas/,public/assets/issue-icons.svg scripts/validate-data.mjs",
     "validate:build": "deno run --allow-read=data/,dist/ scripts/validate-build.mjs",
     "test:browser": "deno run -A scripts/test-visualizations.mjs"
   }
