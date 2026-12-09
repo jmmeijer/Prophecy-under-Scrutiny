@@ -489,6 +489,37 @@
     "disease_covid": {
       "title": "WHO — COVID-19 eliminated a decade of progress in global level of life expectancy (24 May 2024)",
       "url": "https://www.who.int/news/item/24-05-2024-covid-19-eliminated-a-decade-of-progress-in-global-level-of-life-expectancy"
+    },
+    "covid_mobility": {
+      "title": "Uncovering two phases of early intercontinental COVID-19 transmission dynamics (2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33094347/",
+      "access_note": "Studies early intercontinental transmission and the relevance of travel, testing, sequencing and contact tracing."
+    },
+    "covid_npi": {
+      "title": "Royal Society (2023) — COVID-19: examining the effectiveness of non-pharmaceutical interventions, executive summary",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10446904/",
+      "access_note": "Evidence synthesis on measures to reduce transmission; effectiveness varies by timing, implementation and combination. Does not imply that every policy was equally effective or without social costs."
+    },
+    "covid_timeline": {
+      "title": "WHO — Archived COVID-19 timeline (27 April 2020)",
+      "url": "https://www.who.int/news-room/detail/27-04-2020-who-timeline---covid-19"
+    },
+    "covid_nih": {
+      "title": "NIH Intramural Research Program — Rapid development of safe and effective COVID-19 vaccines",
+      "url": "https://irp.nih.gov/accomplishments/rapid-development-of-safe-and-effective-covid-19-vaccines"
+    },
+    "covid_trials": {
+      "title": "Learning from the past: development of safe and effective COVID-19 vaccines (2020), Nature Reviews Microbiology",
+      "url": "https://www.nature.com/articles/s41579-020-00462-y"
+    },
+    "covid_who_eul": {
+      "title": "WHO — First emergency use validation for a COVID-19 vaccine (31 December 2020)",
+      "url": "https://www.who.int/news/item/31-12-2020-who-issues-its-first-emergency-use-validation-for-a-covid-19-vaccine-and-emphasizes-need-for-equitable-global-access"
+    },
+    "covid_watson": {
+      "title": "Watson et al. (2022) — Global impact of the first year of COVID-19 vaccination: a mathematical modelling study, Lancet Infectious Diseases",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35753318/",
+      "access_note": "Model-based counterfactual estimates over 8 December 2020–8 December 2021, covering 185 countries and territories. Official death and excess-death calibration yield different estimates; not observed counts of deaths prevented."
     }
   },
   "claims": [
@@ -592,7 +623,8 @@
         ]
       },
       "related_claims": [
-        "LD-002"
+        "LD-002",
+        "LD-008"
       ],
       "reviewed_on": "2026-12-08"
     },
@@ -699,7 +731,8 @@
         ]
       },
       "related_claims": [
-        "LD-001"
+        "LD-001",
+        "LD-008"
       ],
       "reviewed_on": "2026-12-08"
     },
@@ -1428,10 +1461,12 @@
             },
             "F1": {
               "status": "satisfied",
-              "reason": "Modern famines and infectious diseases are documented, alongside progress and reversals. This is evidence of occurrence only.",
+              "reason": "Modern famines and infectious diseases are documented, alongside progress and reversals. This is evidence of occurrence only. COVID-19 and its response are documented; vaccination-impact estimates are explicitly modelled counterfactuals.",
               "source_ids": [
                 "famine_fao",
-                "disease_tb_report"
+                "disease_tb_report",
+                "covid_timeline",
+                "covid_watson"
               ]
             },
             "F2": {
@@ -1462,11 +1497,14 @@
             },
             "E3": {
               "status": "not_satisfied",
-              "reason": "Flexible baselines, conflation of food insecurity with famine, and shared passages undermine an inference to fulfilment.",
+              "reason": "Flexible baselines, conflation of food insecurity with famine, and shared passages undermine an inference to fulfilment. COVID-19 illustrates competing effects of mobility and medical resilience; selecting spread while ignoring mitigation does not establish a uniform trend.",
               "source_ids": [
                 "famine_dewaal",
                 "famine_ipc",
-                "disasters_matthew"
+                "disasters_matthew",
+                "covid_mobility",
+                "covid_npi",
+                "covid_watson"
               ]
             }
           }
@@ -1539,9 +1577,9 @@
         "literary_historical_context": "The Olivet discourse begins with the prediction of the temple's destruction (Mark 13:1–4; Matthew 24:1–3; Luke 21:5–7). The disciples ask when these things will happen. Mark 13:7 and Matthew 24:6 say that wars and rumours of wars do not mean the end has arrived; Luke 21:9 also distinguishes them from the immediate end. Mark 13:8 and Matthew 24:8 call the listed events the beginning of birth pains. Mark 13:30, Matthew 24:34 and Luke 21:32 include the disputed generational timeframe. The relation between the temple's destruction and future eschatological events requires separate contextual analysis, and no uniquely modern starting date is given here. These common calamities were familiar to ancient communities: Tacitus, Annals XII.43, describes earthquakes and food shortages during Claudius's reign. This does not establish a single worldwide sequence or the historicity of Jesus' exact words before the events; it demonstrates that such phenomena were familiar in antiquity. Famines were well known in antiquity: Genesis 41 narrates a famine; Acts 11:27–30 describes famine relief in the reign of Claudius; Josephus, Antiquities XX.2.5, describes severe food scarcity in Jerusalem and Helena's relief efforts. Tacitus also records food shortages. The Josephus account supports the historical existence of regional famine, not every detail of Agabus's prediction or a modern end-time interpretation. Revelation 6:8 echoes the four judgments of Ezekiel 14:21 (sword, famine, wild beasts, pestilence). The imagery of judgment by famine and disease long predates modern conditions. Revelation's literary sequence and its near-term framing (1:1–3; 22:6–20) need separate consideration.",
         "original_language": "Matthew 24:7 and Mark 13:8 use λιμοί (limoi, famines or hunger); Luke 21:11 also uses λοιμοί (loimoi, plagues). The NET textual note on Matthew 24:7 records manuscripts adding λοιμοί in different positions; the NRSVUE main text omits it. This is a textual issue, not a denial that pestilence is present elsewhere. The birth-pain language denotes the beginning of distress and does not specify statistical escalation. Revelation's fourth-seal phrase 'a fourth of the earth' describes the scope of the riders' authority; treating it as a precise assertion that one quarter of all people have already died requires further interpretation.",
         "interpretation": "The source's entry 8 establishes an occurrence claim; the stronger claim of intensification is supported by its related Matthew 24 article and future list, not by an explicitly quantified statement in Matthew. The two must be tested separately. The KJV wording of Matthew includes pestilence, but Luke and Revelation independently support that theme. For Revelation 6 the claimant's own article puts the unprecedented events in the future tribulation and interprets the fourth seal as one quarter of the population perishing. Current famines, outbreaks or food inflation do not demonstrate that entire sequence. A figurative interpretation of the seals is possible, but must establish its own criteria rather than selectively literalising modern events.",
-        "empirical_verification": "Historical famine mortality has fallen substantially, but not monotonically. Alex de Waal's peer-reviewed Disasters paper (2025, Table 2, WPF 2024 dataset) reports average annual deaths in great famines (over 100,000 excess deaths per event) of approximately 1.421 million in 1870–1964, 355,100 in 1965–74, 228,300 in 1975–84, 131,500 in 1985–94, 87,000 in 1995–2004, 46,300 in 2005–14, and 137,411 in 2015–23. The first interval is long, the last nine years; these are annual averages rather than equal-period totals. They are published estimates, with substantial historical uncertainty and a threshold excluding smaller events. The recent rate is almost three times the 2005–14 low, yet roughly one-tenth of the 1870–1964 average. The paper also describes a decline in the number and lethality of famines until around 2015 and resurgence thereafter. OWID's updated WPF 2025 dataset independently presents the long-run fall in absolute and population-normalised large-famine mortality; it derives from the same foundation's evolving dataset, so the two are not independent replications. Famine frequency, severity, duration, deaths and deaths per capita must remain distinct. The long-term improvement is consistent with agricultural productivity, transport, trade, public health, famine relief and political and institutional change, not with a simple uninterrupted rise.\n\nAcute food insecurity remains severe. GRFC 2026 estimates about 266 million people in 47 crisis countries and territories experienced IPC/CH Phase 3 or worse (or equivalent) in 2025. The FAO summary reports IPC famine in parts of Gaza and Sudan in 2025. The 2026 mid-year update identifies famine risk in Somalia, South Sudan and Sudan. These are serious facts; they do not represent a universal rise across history. Acute food insecurity is not synonymous with famine. IPC area-level famine requires evidence of extreme food gaps in at least 20% of households, critical acute malnutrition and elevated mortality (standard thresholds include 30% child acute malnutrition by weight-for-height and two deaths per 10,000 people per day); classification has specific evidence protocols. Household Catastrophe and area Famine are distinct. Changing country coverage and assessment capacity also affect report totals.\n\nDisease likewise presents mixed trends. WHO declared smallpox eradicated in 1980. WHO's 2026 TB report estimates global incidence fell from 167 per 100,000 in 2010 to 129 in 2025, with uncertainty ranges, but 10.6 million new cases and 1.13 million deaths were still estimated in 2025. COVID-19 caused a major reversal in health progress; WHO estimates global life expectancy fell 1.8 years between 2019 and 2021. Life expectancy is an all-cause measure, not a direct infectious-disease incidence series. These examples show real progress and setbacks, not a single monotonic disease trajectory. More sensitive testing and surveillance can also increase recorded disease counts independently of true incidence.",
-        "logical_analysis": "An expectation that famines and epidemics will recur is an ordinary extrapolation available to ancient societies; no extraordinary foresight is required to anticipate familiar hazards without a deadline, location or threshold. An observed famine establishes occurrence, not increasing global frequency, and a higher number of people classified as food insecure is not a count of famine events or famine mortality. Population growth further complicates comparisons of totals and rates. A recent resurgence can support a defined recent worsening, but selecting a short baseline near a historical low while ignoring the longer decline would overstate the evidence. Selecting only the long-run decline and ignoring current famines would also be misleading.\n\nA prophecy that can be credited both when famine declines (the end is still future) and when famine increases (the end is near) needs independently established timing and failure conditions to be an evidential test. Present-day examples do not establish Revelation's sequence of seals, its specific scope or its proposed future chronology. The source's future scenario can remain pending without being counted as current fulfilment. The textual variant in Matthew is relevant to the specific passage but cannot settle the disease theme, which appears elsewhere. These claims overlap with LD-007 and the future seals and tribulation entries.",
-        "counterargument": "A defender may appeal to the recent increase in famine mortality and acute food insecurity, the COVID-19 pandemic or the birth-pain metaphor to argue that the trend has begun to reverse. Those are relevant observations under a defined recent time window. They cannot establish an unprecedented worldwide increase without consistent metrics and historical baselines. Alternatively the defender may say the severe events are still future; that is compatible with a futurist interpretation but does not establish present fulfilment. The general expectation that disasters recur is not refuted by declining mortality, nor does the decline itself disprove a future specific prediction.",
+        "empirical_verification": "Historical famine mortality has fallen substantially, but not monotonically. Alex de Waal's peer-reviewed Disasters paper (2025, Table 2, WPF 2024 dataset) reports average annual deaths in great famines (over 100,000 excess deaths per event) of approximately 1.421 million in 1870–1964, 355,100 in 1965–74, 228,300 in 1975–84, 131,500 in 1985–94, 87,000 in 1995–2004, 46,300 in 2005–14, and 137,411 in 2015–23. The first interval is long, the last nine years; these are annual averages rather than equal-period totals. They are published estimates, with substantial historical uncertainty and a threshold excluding smaller events. The recent rate is almost three times the 2005–14 low, yet roughly one-tenth of the 1870–1964 average. The paper also describes a decline in the number and lethality of famines until around 2015 and resurgence thereafter. OWID's updated WPF 2025 dataset independently presents the long-run fall in absolute and population-normalised large-famine mortality; it derives from the same foundation's evolving dataset, so the two are not independent replications. Famine frequency, severity, duration, deaths and deaths per capita must remain distinct. The long-term improvement is consistent with agricultural productivity, transport, trade, public health, famine relief and political and institutional change, not with a simple uninterrupted rise.\n\nAcute food insecurity remains severe. GRFC 2026 estimates about 266 million people in 47 crisis countries and territories experienced IPC/CH Phase 3 or worse (or equivalent) in 2025. The FAO summary reports IPC famine in parts of Gaza and Sudan in 2025. The 2026 mid-year update identifies famine risk in Somalia, South Sudan and Sudan. These are serious facts; they do not represent a universal rise across history. Acute food insecurity is not synonymous with famine. IPC area-level famine requires evidence of extreme food gaps in at least 20% of households, critical acute malnutrition and elevated mortality (standard thresholds include 30% child acute malnutrition by weight-for-height and two deaths per 10,000 people per day); classification has specific evidence protocols. Household Catastrophe and area Famine are distinct. Changing country coverage and assessment capacity also affect report totals.\n\nDisease likewise presents mixed trends. WHO declared smallpox eradicated in 1980. WHO's 2026 TB report estimates global incidence fell from 167 per 100,000 in 2010 to 129 in 2025, with uncertainty ranges, but 10.6 million new cases and 1.13 million deaths were still estimated in 2025. COVID-19 caused a major reversal in health progress; WHO estimates global life expectancy fell 1.8 years between 2019 and 2021. Life expectancy is an all-cause measure, not a direct infectious-disease incidence series. These examples show real progress and setbacks, not a single monotonic disease trajectory. More sensitive testing and surveillance can also increase recorded disease counts independently of true incidence.\n\nCOVID-19 case study — transmission versus resilience: modern international mobility facilitated rapid geographical spread of SARS-CoV-2. At the same time, sequencing, diagnostic tests, epidemiological surveillance, contact tracing, isolation and other non-pharmaceutical measures enabled responses unavailable in the same form to ancient societies. A 2023 Royal Society evidence review found that combinations of interventions reduced transmission; effectiveness varied with timing and implementation, and this does not establish that every measure was equally effective or without costs. The outbreak was reported in December 2019, the viral genome shared in January 2020, early vaccine trials began in March 2020, and vaccination programmes were underway in December 2020. WHO issued its first emergency-use validation on 31 December 2020. This speed depended on accumulated scientific knowledge, including prior coronavirus and vaccine-platform research, linking the case to LD-001. Watson et al. (2022) estimated that vaccination prevented 14.4 million deaths (95% credible interval 13.7–15.9 million) using official reported COVID-19 mortality, or 19.8 million (19.1–20.4 million) using excess-mortality estimates, across 185 countries and territories in the first vaccination year (8 December 2020–8 December 2021). The latter model estimates 31.4 million deaths without vaccination, compared with approximately 11.6 million in the vaccination scenario, a 63% reduction. These are model-based estimates under different assumptions, not direct observations of an unvaccinated world, nor estimates of ancient pandemic mortality. Access to vaccines was uneven and the pandemic still caused enormous suffering.",
+        "logical_analysis": "An expectation that famines and epidemics will recur is an ordinary extrapolation available to ancient societies; no extraordinary foresight is required to anticipate familiar hazards without a deadline, location or threshold. An observed famine establishes occurrence, not increasing global frequency, and a higher number of people classified as food insecure is not a count of famine events or famine mortality. Population growth further complicates comparisons of totals and rates. A recent resurgence can support a defined recent worsening, but selecting a short baseline near a historical low while ignoring the longer decline would overstate the evidence. Selecting only the long-run decline and ignoring current famines would also be misleading.\n\nA prophecy that can be credited both when famine declines (the end is still future) and when famine increases (the end is near) needs independently established timing and failure conditions to be an evidential test. Present-day examples do not establish Revelation's sequence of seals, its specific scope or its proposed future chronology. The source's future scenario can remain pending without being counted as current fulfilment. The textual variant in Matthew is relevant to the specific passage but cannot settle the disease theme, which appears elsewhere. These claims overlap with LD-007 and the future seals and tribulation entries.\n\nCOVID-19 also demonstrates why transmission speed, incidence, case fatality and population mortality must be distinguished. Modern travel can accelerate spread while modern medicine can reduce deaths and severe illness. The same developments invoked as signs of the end (increased transportation and knowledge in LD-001 and LD-002) also supply ordinary mechanisms for reducing the consequences of disease. All else equal, the absence of modern vaccines and supportive care would likely worsen outcomes among infected people. But an ancient-world counterfactual cannot be quantified from modern vaccine models: different population sizes, ages, settlement patterns, mobility and baseline health would change exposure and mortality. We cannot assert that absolute deaths or even population-wide mortality would necessarily have been higher in antiquity. The documented modern benefit is a stronger evidential claim than an unknowable historical total. This does not refute a prediction that epidemics will occur; it undermines using occurrence or rapid spread alone to demonstrate an unprecedented increase in disease burden.",
+        "counterargument": "A defender may appeal to the recent increase in famine mortality and acute food insecurity, the COVID-19 pandemic or the birth-pain metaphor to argue that the trend has begun to reverse. Those are relevant observations under a defined recent time window. They cannot establish an unprecedented worldwide increase without consistent metrics and historical baselines. Alternatively the defender may say the severe events are still future; that is compatible with a futurist interpretation but does not establish present fulfilment. The general expectation that disasters recur is not refuted by declining mortality, nor does the decline itself disprove a future specific prediction. COVID-19's rapid global spread and mortality are genuine evidence of a severe pandemic, not negated by successful mitigation. A claimant could define severity in terms of transmission rather than deaths, but would need to specify and consistently apply that metric, including historical ascertainment limitations.",
         "conclusion": "Famines and epidemics are real and continue to cause severe suffering. The long-run evidence shows a substantial reduction in great-famine mortality and geographical spread, alongside a recent resurgence, and substantial progress against some diseases alongside new outbreaks. The stronger modern intensification claim is not established as a specific biblical prediction or a uniform observed trend. Neither ordinary recurrence nor recent crises demonstrate the future seal sequence or supernatural foreknowledge.",
         "source_ids": [
           "disasters_original",
@@ -1567,7 +1605,14 @@
           "disease_smallpox",
           "disease_tb",
           "disease_tb_report",
-          "disease_covid"
+          "disease_covid",
+          "covid_mobility",
+          "covid_npi",
+          "covid_timeline",
+          "covid_nih",
+          "covid_trials",
+          "covid_who_eul",
+          "covid_watson"
         ],
         "open_questions": [
           "Retrieve entry 8's full original note and exact Note/Link targets. Its table and same-author supplementary article are indexed but do not establish all its detailed supporting claims.",
@@ -1579,7 +1624,9 @@
       "related_claims": [
         "LD-007",
         "FT-013",
-        "FT-026"
+        "FT-026",
+        "LD-001",
+        "LD-002"
       ],
       "reviewed_on": "2026-12-09"
     },
