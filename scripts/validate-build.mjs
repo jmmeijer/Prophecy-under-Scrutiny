@@ -28,3 +28,21 @@ console.log('Verified public evaluation standard and prominent links.');
 
 assert.ok(methodology.includes('id="conditional-prophecy"'),'Missing conditional prophecy discussion');
 assert.ok(methodology.includes('standard-conditional-table'),'Missing conditional outcome table');
+
+const issueRegistry=JSON.parse(await Deno.readTextFile(new URL('../data/methodological-issues.json',import.meta.url)));
+const claims=JSON.parse(await Deno.readTextFile(new URL('../data/claims.json',import.meta.url))).claims;
+const glossary=await Deno.readTextFile(new URL('../dist/methodology/issues/index.html',import.meta.url));
+const explorer=await Deno.readTextFile(new URL('../dist/claims/index.html',import.meta.url));
+const builtSprite=await Deno.readTextFile(new URL('../dist/assets/issue-icons.svg',import.meta.url));
+for(const [id,i] of Object.entries(issueRegistry.issues)){
+  assert.ok(glossary.includes('id="issue-'+id+'"'),'Missing glossary entry: '+id);
+  assert.ok(builtSprite.includes('id="'+i.icon+'"'),'Missing built icon: '+i.icon);
+}
+for(const c of claims.filter(c=>c.assessment.issues.length)){
+  const html=await Deno.readTextFile(new URL('../dist/claims/'+c.id+'/index.html',import.meta.url));
+  for(const id of c.assessment.issues)assert.ok(html.includes('data-issue="'+id+'"'),'Missing static issue '+id+' in '+c.id);
+  assert.ok(html.includes('id="identified-issues"'));
+}
+assert.ok(explorer.includes('id="claim-issue-category"')&&explorer.includes('id="claim-issue"'),'Missing issue filters');
+assert.ok(methodology.includes('methodology/issues/'),'Missing glossary navigation');
+console.log('Verified static issue glossary, filters and all tagged claim pages.');
