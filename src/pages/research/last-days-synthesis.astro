@@ -1,0 +1,60 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import data from '../../lib/claim-data';
+import {sitePath} from '../../lib/paths';
+import {label} from '../../lib/presentation';
+import report from '../../../data/research/last-days-synthesis.json';
+import standard from '../../../data/evaluation-standard.json';
+import registry from '../../../data/methodological-issues.json';
+const claims=data.claims.filter(c=>c.source_group===report.collection);
+const counts=(values:string[])=>Object.entries(values.reduce((a:Record<string,number>,v)=>{a[v]=(a[v]??0)+1;return a;},{}));
+const dimensions=[['Textual support','textual_support'],['Fulfilment','fulfilment'],['Evidential value','evidential_value']] as const;
+const statuses=standard.review.statuses.map(s=>s.id);
+const criteria=standard.stages.flatMap(s=>s.criteria);
+const reviews=claims.map(c=>c.assessment as typeof c.assessment & {standard_review?:{version:string;criteria:Record<string,{status:string}>}});
+const issueCounts=counts(claims.flatMap(c=>[...new Set(c.assessment.issues)])).sort((a,b)=>b[1]-a[1]);
+const issues=registry.issues as Record<string,{label:string}>;
+const allComplete=reviews.filter(a=>a.standard_review?.version===report.evaluation_version&&criteria.every(k=>a.standard_review?.criteria[k.id])).length;
+const claimLink=(id:string)=>sitePath('claims/'+id+'/');
+const partial=claims.filter(c=>c.assessment.fulfilment==='partial').length;
+const complete=reviews.filter(a=>a.standard_review?.criteria.F2?.status==='satisfied').length;
+const occurrence=reviews.filter(a=>a.standard_review?.criteria.F1?.status==='satisfied').length;
+---
+<BaseLayout title={report.title}>
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={sitePath('research/')}>Research</a><span aria-hidden="true">/</span><span aria-current="page">Last Days synthesis</span></nav>
+  <header class="page-heading"><p class="eyebrow">Collection report · Draft · {report.date}</p><h1>{report.title}</h1><p class="lead">What the existing investigations establish, what remains unresolved, and why counting claims is not the same as counting independent fulfilled predictions.</p></header>
+  <p class="research-note">This is a synthesis of existing research drafts, not an independent replication or a verdict on all biblical prophecy. The numerical tables are computed from the current collection records; the discussion and examples reflect the recorded report date. <a href={'https://github.com/jmmeijer/Prophecy-under-Scrutiny/commit/'+report.basis_commit}>Research snapshot</a>.</p>
+  <div class="stats-grid"><div><strong>{claims.length}</strong><span>List entries</span></div><div><strong>{occurrence}</strong><span>Documented occurrence (F1)</span></div><div><strong>{partial}</strong><span>Partial correspondence</span></div><div><strong>{complete}</strong><span>Complete correspondence (F2)</span></div></div>
+  <article class="research-article">
+    <section id="counting"><h2>1. Define what is being counted</h2>
+    <p>A list entry is a claimant's assertion, not necessarily a distinct biblical prediction. A prediction can contain several required components: an event, participants, timing, location, sequence or other conditions. Preserve the original list entries for traceability, but identify the predictive unit independently of the claimant's numbering.</p>
+    <p>For a genuinely conjunctive prediction requiring A and B, both must be established for complete fulfilment. A verified A receives component-level credit; if B is pending or unknown, complete fulfilment remains unestablished. If B is contradicted under the specified conditions, the conjunction fails. Do not treat every unstated or incidental detail as a required component, impose an absent deadline, or convert an alternative or conditional prediction into a conjunction.</p>
+    <p>Multiple independent predictions can occur in one verse, and one prediction can span multiple verses. Shared wording alone does not prove dependence; identify the relationship from context and examine causal and reporting independence. A verified component is not automatically a separate fulfilled prophecy. The same event, text or evidence may support several entries without providing independent corroboration for each.</p>
+    <p>Retain separate component outcomes: documented match, documented mismatch, not yet occurred, insufficient evidence, or not applicable under justified conditions. A partial match is not full fulfilment, and lack of evidence is not automatically falsification. See <a href={sitePath('methodology/#criterion-F2')}>criterion F2</a> and <a href={sitePath('methodology/#criterion-E3')}>criterion E3</a>.</p>
+    </section>
+    <section id="outcomes"><h2>2. Recorded assessment outcomes</h2>
+      {dimensions.map(([name,key])=><div class="synthesis-dimension"><h3>{name}</h3>{counts(claims.map(c=>c.assessment[key])).map(([status,n])=><div class="synthesis-bar-row"><span>{label(status)}</span><div class="synthesis-track" aria-hidden="true"><div style={'width:'+(n/claims.length*100)+'%'}></div></div><strong>{n} / {claims.length}</strong></div>)}</div>)}
+      <p>Some real-world observations match a narrower element of the proposed interpretation. This is positive evidence for that observation, not necessarily for the complete prediction, a distinctive modern timeframe or supernatural origin. The three assessment dimensions must not be collapsed into a binary verdict or combined numerical score.</p>
+    </section>
+    <section id="components"><h2>3. Component-level credit</h2><p>These examples unpack the existing partial-correspondence verdicts. They are summaries of the underlying claim drafts, not new historical investigations or a complete atomic component inventory.</p>
+      <div class="figure-table-wrap" tabindex="0" role="region" aria-label="Partial correspondence evidence"><table class="synthesis-table"><thead><tr><th scope="col">Claim</th><th scope="col">Supported observation</th><th scope="col">Outstanding or mismatched requirements</th></tr></thead><tbody>{report.partial_cases.map(r=><tr><th scope="row">{r.ids.map(id=><a href={claimLink(id)}>{id} · {claims.find(c=>c.id===id)?.title}</a>)}</th><td>{r.supported}</td><td>{r.missing}</td></tr>)}</tbody></table></div>
+      <h3>Enabling conditions are not fulfilled events</h3><p><a href={claimLink('LD-003')}>LD-003</a> documents the existence of global communications. The two-witness and Babylon episodes invoked by the claimant are not thereby demonstrated. Even if broadcasting were a required means, its availability would not establish the actual event.</p>
+      <h3>Contradiction differs from non-demonstration</h3><p><a href={claimLink('LD-004')}>LD-004</a> documents substantial population growth but finds the claimant's twelve-year global doubling assertion contradicted by demographic observations. That is a mismatch in an added empirical claim, not the failure of a numerical forecast stated in Genesis or Matthew. The proposed eschatological correspondence remains unestablished.</p>
+    </section>
+    <section id="criteria"><h2>4. Nine-criterion review</h2><p>{allComplete} of {claims.length} drafts have a complete assessment under standard v{report.evaluation_version}. A complete criterion record does not mean a final independent review. F1 can credit a documented observation while F2 remains unsatisfied for the full claim. P2 establishes priority over the proposed modern observations, not the authenticity of all traditional authorship or dating claims.</p>
+      <div class="figure-table-wrap" tabindex="0" role="region" aria-label="Criterion outcomes"><table class="synthesis-table"><thead><tr><th scope="col">Criterion</th>{statuses.map(s=><th scope="col">{label(s)}</th>)}<th scope="col">Missing</th></tr></thead><tbody>{criteria.map(k=><tr><th scope="row"><a href={sitePath('methodology/#criterion-'+k.id)}>{k.id} · {k.title}</a></th>{statuses.map(s=><td>{reviews.filter(a=>a.standard_review?.criteria[k.id]?.status===s).length}</td>)}<td>{reviews.filter(a=>!a.standard_review?.criteria[k.id]).length}</td></tr>)}</tbody></table></div>
+      <p>E2 uncertainty is not proof of manipulation or dependence; it reflects the limits of the available event and reporting independence assessment. No probability of divine origin is calculated from these outcomes.</p>
+    </section>
+    <section id="overlap"><h2>5. Overlap and list inflation</h2><p>{issueCounts.find(([id])=>id==='overlapping_claims')?.[1]??0} entries are tagged for overlapping claims. The tag marks a methodological concern, not a count of duplicates. A definitive number of distinct predictive units requires an explicit, context-sensitive mapping of all entries and their required components.</p>
+      {report.overlap_examples.map(r=><div><h3>{r.passage}</h3><p>{r.ids.map((id,i)=><>{i>0?' · ':''}<a href={claimLink(id)}>{id}</a></>)}</p><p>{r.note}</p></div>)}
+      <p>Preserve list numbering while introducing a separate predictive-unit ID and component IDs in a future data-model refinement. Group only where the textual relationship warrants it; do not assume statistical independence merely because two entries differ. Do not multiply probabilities without a defensible independence model.</p>
+    </section>
+    <section id="issues"><h2>6. Recurring methodological issues</h2><p>Counts are the number of entries carrying each tag. Several tags can apply to one entry, and different reviewers may classify issues differently. They measure neither independent errors nor severity.</p>
+      {issueCounts.slice(0,10).map(([id,n])=><div class="synthesis-bar-row"><a href={sitePath('claims/?group=last_days&issue='+encodeURIComponent(id))}>{issues[id]?.label??id}</a><div class="synthesis-track" aria-hidden="true"><div style={'width:'+(n/claims.length*100)+'%'}></div></div><strong>{n} / {claims.length}</strong></div>)}
+    </section>
+    <section id="conclusion"><h2>7. Preliminary conclusion and next steps</h2><p>The recorded drafts establish no complete fulfilment of the assessed modern claims and no established supernatural foreknowledge. They do credit genuine observations and limited correspondences. The finding does not establish that every biblical prediction is false, that future events cannot occur, or that a supernatural explanation is impossible.</p><p>Next, map predictive units and material components before making any deduplicated numerical claim; use independent, pre-specified success and failure conditions where feasible; resolve open source and historical-context questions; and subject the drafts to review. Apply the same criteria to the future and messianic collections, including claims with apparently favourable evidence.</p></section>
+  </article>
+</BaseLayout>
+<style>
+.synthesis-dimension{margin:1rem 0 2rem}.synthesis-bar-row{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(3rem,1fr) auto;align-items:center;gap:.65rem;margin:.55rem 0;font-family:var(--sans);font-size:.85rem}.synthesis-track{height:.7rem;background:var(--soft);border:1px solid var(--line);overflow:hidden}.synthesis-track>div{height:100%;background:var(--link)}.synthesis-bar-row strong{font-variant-numeric:tabular-nums;white-space:nowrap}.synthesis-table{border-collapse:collapse;width:100%;font: .85rem/1.55 var(--sans);background:var(--surface)}.synthesis-table th,.synthesis-table td{padding:.7rem;border:1px solid var(--line);vertical-align:top;text-align:left}.synthesis-table thead th{background:var(--soft)}.figure-table-wrap{max-width:100%;overflow-x:auto}.synthesis-table th[scope=row]{min-width:9rem}@media(max-width:640px){.synthesis-bar-row{grid-template-columns:minmax(0,1.4fr) minmax(2rem,1fr) auto;gap:.35rem;font-size:.76rem}}
+</style>
