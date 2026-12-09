@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import {sitePath} from '../lib/paths';
 import {label} from '../lib/presentation';
-import data from '../../data/claims.json';
+import data from '../lib/claim-data';
 const analyses=data.claims.filter(c=>c.analysis);
 ---
 <BaseLayout title="Research">

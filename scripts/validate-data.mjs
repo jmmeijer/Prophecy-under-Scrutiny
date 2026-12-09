@@ -1,21 +1,24 @@
 import assert from 'node:assert/strict';
-const data=JSON.parse(await Deno.readTextFile(new URL('../data/claims.json',import.meta.url)));
+import { readClaims } from './read-claims.mjs';
+const data=await readClaims();
 assert.equal(data.translation,'NRSVUE');
 assert.ok(Array.isArray(data.claims));
-assert.equal(data.claims.filter(c=>c.source_group==='last_days').length,28);
-assert.equal(data.claims.filter(c=>c.source_group==='future').length,119);
-assert.equal(data.claims.length,147);
+assert.equal(data.claims.length,data.collections.reduce((sum,c)=>sum+c.expected_count,0));
+const groups=new Map(data.collections.map(c=>[c.key,c]));
 const ids=new Set();
 for(const c of data.claims){
-  assert.ok(['last_days','future'].includes(c.source_group));
-  assert.ok(Number.isInteger(c.source_number)&&c.source_number>=1&&c.source_number<=(c.source_group==='last_days'?28:119));
-  assert.equal(c.id,(c.source_group==='last_days'?'LD':'FT')+'-'+String(c.source_number).padStart(3,'0'));
+  const group=groups.get(c.source_group);
+  assert.ok(group,'Unknown group: '+c.source_group);
+  assert.ok(Number.isInteger(c.source_number)&&c.source_number>=1&&c.source_number<=group.expected_count);
+  assert.equal(c.id,group.id_prefix+'-'+String(c.source_number).padStart(3,'0'));
   assert.ok(!ids.has(c.id),'Duplicate ID: '+c.id); ids.add(c.id);
   assert.ok(c.title&&Array.isArray(c.scripture_as_cited)&&c.scripture_as_cited.length>0);
-  assert.ok(data.sources[c.source_group]);
+  assert.ok(data.sources[group.source_id]);
+  if(group.requires_fulfilment_scripture) assert.ok(Array.isArray(c.fulfilment_scripture_as_cited)&&c.fulfilment_scripture_as_cited.length>0,'Missing claimed fulfilment passages: '+c.id);
+  if(c.fulfilment_scripture_as_cited!==undefined) assert.ok(Array.isArray(c.fulfilment_scripture_as_cited));
   assert.ok(Array.isArray(c.related_claims));
   assert.ok(['not_reviewed','draft','reviewed'].includes(c.research_status));
-  for(const s of c.scripture_as_cited){
+  for(const s of [...c.scripture_as_cited,...(c.fulfilment_scripture_as_cited??[])]){
     assert.ok(s.reference); const url=new URL(s.url);
     assert.equal(url.origin,'https://www.biblegateway.com');
     assert.equal(url.searchParams.get('version'),'NRSVUE');

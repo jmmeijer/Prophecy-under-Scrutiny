@@ -5,13 +5,13 @@ import heroImage from '../assets/images/celsus-1920.jpg';
 import asset from '../../data/assets.json';
 import { sitePath } from '../lib/paths';
 import { label } from '../lib/presentation';
-import data from '../../data/claims.json';
+import data from '../lib/claim-data';
 import standard from '../../data/evaluation-standard.json';
 const draftCount = data.claims.filter(c => c.research_status === 'draft').length;
 const unreviewedCount = data.claims.filter(c => c.research_status === 'not_reviewed').length;
 const reviewedCount = data.claims.filter(c => c.research_status === 'reviewed').length;
 const featured = data.claims.filter(c=>c.analysis).slice(0,3);
-const groups=[{name:'Last-days claims',count:data.claims.filter(c=>c.source_group==='last_days').length,key:'last_days',description:'Claims about contemporary events and supposed signs of the end times.'},{name:'Future predictions',count:data.claims.filter(c=>c.source_group==='future').length,key:'future',description:'Predictions in a proposed eschatological timeline, assessed separately from evidence of fulfilment.'}];
+const groups=data.collections.map(g=>({...g,count:data.claims.filter(c=>c.source_group===g.key).length}));
 ---
 <BaseLayout title="Home" wide>
   <section class="hero">
@@ -38,7 +38,7 @@ const groups=[{name:'Last-days claims',count:data.claims.filter(c=>c.source_grou
       {[['Inventoried claims',data.claims.length],['Awaiting review',unreviewedCount],['Draft analyses',draftCount],['Reviewed',reviewedCount]].map(([name,value])=><div><strong>{value}</strong><span>{name}</span></div>)}
     </div>
     <div class="group-grid">{groups.map(g=><a class="editorial-card" href={sitePath('claims/?group='+g.key)}><span class="eyebrow">{g.count} entries</span><h3>{g.name} <span aria-hidden="true">→</span></h3><p>{g.description}</p></a>)}</div>
-    <p class="fineprint">The inventory is based on the supplied list. Inclusion does not imply either fulfilment or failure.</p>
+    <p class="fineprint">The inventory combines three claim collections. Inclusion does not imply either fulfilment or failure.</p>
   </section>
   {featured.length>0 && <section class="home-section">
     <div class="section-heading"><div><p class="eyebrow">From the research desk</p><h2>Research in progress</h2></div><a href={sitePath('research/')}>Research index →</a></div>

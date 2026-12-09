@@ -1,0 +1,11 @@
+import manifest from '../../data/collections.json';
+import sources from '../../data/sources.json';
+import { assembleClaims } from '../../data/assemble-claims.mjs';
+import type LastDays from '../../data/claims/last-days.json';
+import type Future from '../../data/claims/future.json';
+import type Messianic from '../../data/claims/messianic.json';
+type Scripture = {reference:string;url:string};
+export type Claim = ((typeof LastDays)[number] | (typeof Future)[number] | (typeof Messianic)[number]) & {fulfilment_scripture_as_cited?: Scripture[]};
+const modules = import.meta.glob<Claim[]>('/data/claims/*.json', {eager:true, import:'default'});
+const data = assembleClaims(manifest, sources, (path:string) => modules['/data/'+path]) as Omit<typeof manifest,'collections'> & {collections:typeof manifest.collections; sources:typeof sources & Record<string,{title:string;url:string}>; claims:Claim[]};
+export default data;

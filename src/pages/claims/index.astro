@@ -1,9 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ClaimExplorer from '../../components/ClaimExplorer.vue';
-import data from '../../../data/claims.json';
+import data from '../../lib/claim-data';
 import { sitePath } from '../../lib/paths';
-const summaries=data.claims.map(({id,title,source_group,research_status,scripture_as_cited,assessment})=>({id,title,source_group,research_status,issues:assessment.issues,scripture_as_cited:scripture_as_cited.map(({reference})=>({reference}))}));
+const summaries=data.claims.map(({id,title,source_group,research_status,scripture_as_cited,fulfilment_scripture_as_cited,assessment})=>({id,title,source_group,research_status,issues:assessment.issues,scripture_as_cited:scripture_as_cited.map(({reference})=>({reference})),fulfilment_scripture_as_cited:(fulfilment_scripture_as_cited??[]).map(({reference})=>({reference}))}));
 ---
 <BaseLayout title="Claim Explorer">
   <header class="page-heading"><p class="eyebrow">Research inventory</p><h1>Claim Explorer</h1><p class="lead">Browse prophetic claims, their cited passages and the current state of our investigation.</p></header>

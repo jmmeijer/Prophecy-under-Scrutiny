@@ -1,0 +1,47 @@
+{
+  "schema_version": "0.2.0",
+  "title": "Prophecy Under Scrutiny",
+  "subtitle": "A Biblical Prophecy Evidence Audit",
+  "language": "en",
+  "translation": "NRSVUE",
+  "created_on": "2026-12-08",
+  "scope_note": "Inventory paraphrased from the user-supplied list, retaining its numbering and cited references. The duplicate first 20 future entries are not separate records. This is not a complete transcription or verified assessment of the original pages. Null means not researched or not recorded. The messianic collection paraphrases the 356 numbered entries of the original webpage; citations are normalized for navigation and anomalies are noted. The claimed fulfilment references are not independent evidence; all newly imported records await research.",
+  "collections": [
+    {
+      "key": "last_days",
+      "name": "Last-days claims",
+      "short_name": "Last days",
+      "claim_label": "Last-days claim",
+      "id_prefix": "LD",
+      "expected_count": 28,
+      "path": "claims/last-days.json",
+      "source_id": "last_days",
+      "description": "Claims about contemporary events and supposed signs of the end times.",
+      "requires_fulfilment_scripture": false
+    },
+    {
+      "key": "future",
+      "name": "Future predictions",
+      "short_name": "Future predictions",
+      "claim_label": "Future prediction",
+      "id_prefix": "FT",
+      "expected_count": 119,
+      "path": "claims/future.json",
+      "source_id": "future",
+      "description": "Predictions in a proposed eschatological timeline, assessed separately from evidence of fulfilment.",
+      "requires_fulfilment_scripture": false
+    },
+    {
+      "key": "messianic",
+      "name": "Messianic prophecy claims",
+      "short_name": "Messianic",
+      "claim_label": "Messianic claim",
+      "id_prefix": "MP",
+      "expected_count": 356,
+      "path": "claims/messianic.json",
+      "source_id": "messianic",
+      "description": "Old Testament passages interpreted as predictions or types of Jesus, with New Testament passages cited as alleged fulfilment.",
+      "requires_fulfilment_scripture": true
+    }
+  ]
+}

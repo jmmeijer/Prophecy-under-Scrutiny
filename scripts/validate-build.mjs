@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readClaims } from './read-claims.mjs';
 const dir=new URL('../data/visualizations/',import.meta.url);
 let count=0;
 for await(const entry of Deno.readDir(dir)){
@@ -30,7 +31,7 @@ assert.ok(methodology.includes('id="conditional-prophecy"'),'Missing conditional
 assert.ok(methodology.includes('standard-conditional-table'),'Missing conditional outcome table');
 
 const issueRegistry=JSON.parse(await Deno.readTextFile(new URL('../data/methodological-issues.json',import.meta.url)));
-const claims=JSON.parse(await Deno.readTextFile(new URL('../data/claims.json',import.meta.url))).claims;
+const claims=(await readClaims()).claims;
 const glossary=await Deno.readTextFile(new URL('../dist/methodology/issues/index.html',import.meta.url));
 const explorer=await Deno.readTextFile(new URL('../dist/claims/index.html',import.meta.url));
 const builtSprite=await Deno.readTextFile(new URL('../dist/assets/issue-icons.svg',import.meta.url));
@@ -46,3 +47,9 @@ for(const c of claims.filter(c=>c.assessment.issues.length)){
 assert.ok(explorer.includes('id="claim-issue-category"')&&explorer.includes('id="claim-issue"'),'Missing issue filters');
 assert.ok(methodology.includes('methodology/issues/'),'Missing glossary navigation');
 console.log('Verified static issue glossary, filters and all tagged claim pages.');
+
+for(const c of claims.filter(c=>c.fulfilment_scripture_as_cited?.length)){
+  const html=await Deno.readTextFile(new URL('../dist/claims/'+c.id+'/index.html',import.meta.url));
+  assert.ok(html.includes('data-scripture-role="prediction"')&&html.includes('data-scripture-role="claimed-fulfilment"'),'Missing separate scripture roles: '+c.id);
+}
+console.log('Verified separate prediction and claimed fulfilment panels.');
