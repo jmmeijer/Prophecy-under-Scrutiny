@@ -1,0 +1,22 @@
+---
+import IssueIcon from './IssueIcon.astro';
+import { categories, getIssue, categoryStyle } from '../lib/issues';
+import { sitePath } from '../lib/paths';
+const {ids}=Astro.props as {ids:string[]};
+---
+<div class="issue-list-panel">
+  <p class="fineprint">These tags identify specific reasoning problems or research limitations, not a combined verdict. Select an issue for its definition.</p>
+  <ul class="issue-list issue-list--expanded">
+    {Object.entries(categories).map(([category,info])=>{
+      const group=ids.filter(id=>getIssue(id).category===category);
+      return group.length>0&&<li class="issue-category-group" style={categoryStyle(category)}>
+        <h4 class="issue-category-heading"><IssueIcon icon={info.icon}/><span>{info.label}</span></h4>
+        <ul>{group.map(id=>{const issue=getIssue(id);return <li><details class="issue-detail" data-issue={id}>
+          <summary><IssueIcon icon={issue.icon}/><span>{issue.label}</span></summary>
+          <div class="issue-detail-body"><p>{issue.description}</p><a href={sitePath('methodology/issues/#issue-'+id)}>Definition and related claims →</a></div>
+        </details></li>})}</ul>
+      </li>;
+    })}
+  </ul>
+  <a class="issue-glossary-link" href={sitePath('methodology/issues/')}>Browse all methodological issues →</a>
+</div>
