@@ -59,3 +59,16 @@ for(const section of ['counting','outcomes','components','criteria','overlap','i
 const researchIndex=await Deno.readTextFile(new URL('../dist/research/index.html',import.meta.url));
 assert.ok(researchIndex.includes('research/last-days-synthesis/'),'Missing synthesis navigation');
 console.log('Verified collection synthesis and research index link.');
+
+for(const c of claims){
+  const html=await Deno.readTextFile(new URL('../dist/claims/'+c.id+'/index.html',import.meta.url));
+  const pos=id=>html.indexOf('id="'+id+'"');
+  assert.ok(pos('overview')>=0&&pos('overview')<pos('scripture')&&pos('scripture')<pos('key-findings')&&pos('key-findings')<pos('assessment'),'Invalid top-level reading order: '+c.id);
+  const mode=c.analysis?.key_findings?.length?'curated':c.analysis?.conclusion?'conclusion':'pending';
+  assert.ok(html.includes('data-summary-mode="'+mode+'"'),'Incorrect summary fallback: '+c.id);
+  if(c.analysis){
+    assert.ok(pos('assessment')<pos('analysis')&&pos('analysis')<pos('counterarguments'),'Assessment must precede detailed research: '+c.id);
+    if(c.analysis.biblical_context.length)assert.ok(pos('context-references')>pos('questions'),'Context must follow main article in DOM: '+c.id);
+  }else assert.equal(pos('analysis'),-1,'Unassessed claim unexpectedly has analysis: '+c.id);
+}
+console.log('Verified reading order, summary fallback and contextual reference placement for all '+claims.length+' claims.');

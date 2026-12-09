@@ -15,6 +15,8 @@ const {claim} = Astro.props;
 const collection = data.collections.find(g=>g.key===claim.source_group)!;
 const source = data.sources[collection.source_id];
 const analysis = claim.analysis;
+const keyFindings = analysis?.key_findings ?? [];
+const hasKeyFindings = keyFindings.length > 0;
 const criterionReview = (claim.assessment as typeof claim.assessment & {standard_review?:{version:string;criteria:Record<string,{status:string;reason:string;source_ids:string[]}>}}).standard_review;
 const criteria=standard.stages.flatMap(stage=>stage.criteria);
 const figureRecord=figuresFor(claim.id);
@@ -33,7 +35,7 @@ const dimensions = [
     <div class="claim-meta"><span class="status-tag" data-status={claim.research_status}>{label(claim.research_status)}</span><span>{claim.scripture_as_cited[0]?.reference}</span>{claim.reviewed_on && <span>Research recorded {claim.reviewed_on}</span>}</div>
     <p class="fineprint">Claim under investigation, not an assertion of fact.</p>
   </header>
-  <nav class="section-nav" aria-label="Claim sections"><a href="#overview">Overview</a><a href="#scripture">Scripture</a>{analysis&&<a href="#analysis">Analysis</a>}{analysis&&<a href="#counterarguments">Counterarguments</a>}<a href="#assessment">Assessment</a>{claim.assessment.issues.length>0&&<a href="#identified-issues">Issues</a>}{analysis&&<a href="#sources">Sources</a>}{analysis&&<a href="#questions">Open questions</a>}</nav>
+  <nav class="section-nav" aria-label="Claim sections"><a href="#overview">Overview</a><a href="#scripture">Scripture</a><a href="#key-findings">Key findings</a><a href="#assessment">Assessment</a>{analysis&&<a href="#analysis">Analysis</a>}{analysis&&<a href="#counterarguments">Counterarguments</a>}{criterionReview&&<a href="#criterion-review">Criteria</a>}{claim.assessment.issues.length>0&&<a href="#identified-issues">Issues</a>}{analysis&&<a href="#sources">Sources</a>}{analysis&&<a href="#questions">Open questions</a>}{(analysis?.biblical_context.length ?? 0)>0&&<a href="#context-references">Context references</a>}</nav>
   <div class="detail-grid">
     <article class="research-article">
       <section id="overview"><h2>Overview</h2><h3>Original source</h3><p><a href={source.url}>{source.title}</a> — entry {claim.source_number}</p><p>{claim.source_claim_summary ?? 'Detailed source argument not yet reviewed.'}</p>
@@ -42,28 +44,51 @@ const dimensions = [
       <section id="scripture"><h2>Scripture</h2><div class="scripture-panel" data-scripture-role="prediction"><p class="eyebrow">{collection.requires_fulfilment_scripture ? "Passages presented as prophecy" : "Passages cited by the claimant"}</p><ul>{claim.scripture_as_cited.map(s=><li><a href={s.url}>{s.reference} <span aria-hidden="true">↗</span></a></li>)}</ul><p class="fineprint">NRSVUE · BibleGateway</p></div>
       {claim.fulfilment_scripture_as_cited?.length && <div class="scripture-panel" data-scripture-role="claimed-fulfilment"><p class="eyebrow">Passages presented as fulfilment</p><ul>{claim.fulfilment_scripture_as_cited.map(s=><li><a href={s.url}>{s.reference} <span aria-hidden="true">↗</span></a></li>)}</ul><p class="fineprint">NRSVUE · BibleGateway. These are the claimant's proposed fulfilment references, not independently verified evidence.</p></div>}
       {'citation_note' in claim && claim.citation_note && <p class="research-note">{claim.citation_note}</p>}
-      {analysis && <div class="scripture-panel context-panel"><p class="eyebrow">Read in wider context</p><ul>{analysis.biblical_context.map(s=><li><a href={bibleGateway(s.reference)}>{s.reference} <span aria-hidden="true">↗</span></a></li>)}</ul><p class="fineprint">Context references are distinct from the claimant’s citations.</p></div>}</section>
+      </section>
+      <section id="key-findings" class="claim-key-findings" data-summary-mode={hasKeyFindings?'curated':analysis?.conclusion?'conclusion':'pending'} aria-labelledby="key-findings-heading">
+        <h2 id="key-findings-heading">Key findings</h2>
+        {claim.research_status==='draft' && <p class="fineprint">Preliminary findings · research draft</p>}
+        {hasKeyFindings ? <ul class="key-findings-list">{keyFindings.map(finding=><li>{finding}</li>)}</ul> : analysis?.conclusion ? <><p class="fineprint">Research conclusion · concise summary not yet available</p><AnalysisSection section="conclusion" value={analysis.conclusion} record={figureRecord} sources={registry}/></> : <p class="research-note">Research is pending. No conclusion is implied by inclusion in the inventory.</p>}
+      </section>
+      <section id="assessment"><h2>Evidence assessment</h2><p class="fineprint"><a href={sitePath('methodology/#criteria')}>Evaluation standard v{standard.version} — nine criteria</a>. {analysis&&!criterionReview?'Earlier draft; formal criterion review pending.':!analysis?'Research pending.':'See the criterion review after the detailed analysis.'}</p>
+        <dl class="assessment-list">{dimensions.map(([name,value])=><div><dt>{name}</dt><dd>{label(value)}</dd></div>)}</dl>
+        <p class="fineprint">These are separate dimensions, not a combined score. <a href={sitePath('methodology/#evaluation-standard')}>How we evaluate prophecy →</a></p>
+      </section>
       {analysis && <>
         <section id="analysis"><h2>{claim.research_status==='draft'?'Draft research analysis':'Research analysis'}</h2><p class="research-note">{claim.research_status==='draft'?'Preliminary analysis; further research and review are pending.':'See the cited sources and limitations below.'}</p>
         {contextSections.map(([name,key])=>analysis[key]&&<><h3>{name}</h3><AnalysisSection section={key} value={analysis[key]} record={figureRecord} sources={registry}/></>)}</section>
         <section id="counterarguments"><h2>Counterarguments</h2><AnalysisSection section="counterargument" value={analysis.counterargument} record={figureRecord} sources={registry}/></section>
       </>}
-      <section id="assessment"><h2>Evidence assessment</h2><p class="fineprint"><a href={sitePath('methodology/#criteria')}>Evaluation standard v{standard.version} — nine criteria</a>. {analysis&&!criterionReview?'Earlier draft; formal criterion review pending.':!analysis?'Research pending.':'See criterion review below.'}</p>
-        <dl class="assessment-list">{dimensions.map(([name,value])=><div><dt>{name}</dt><dd>{label(value)}</dd></div>)}</dl>
-        {criterionReview && <details class="criterion-review"><summary>Criterion-by-criterion review · v{criterionReview.version}</summary><dl class="standard-definitions">{criteria.map(c=>{const r=criterionReview.criteria[c.id];return r&&<div><dt><a href={sitePath('methodology/#criterion-'+c.id)}>{c.id} · {c.title}</a></dt><dd><strong>{label(r.status)}</strong><p>{r.reason}</p>{r.source_ids.length>0&&<p class="fineprint">Sources: {r.source_ids.map((id,i)=><>{i>0&&'; '}<a href={registry[id].url}>{registry[id].title}</a></>)}</p>}</dd></div>})}</dl></details>}
+      {(criterionReview || claim.assessment.issues.length>0 || (hasKeyFindings && analysis?.conclusion)) && <section id="methodological-review"><h2>Methodological review</h2>
+        {criterionReview && <details id="criterion-review" class="criterion-review"><summary>Criterion-by-criterion review · v{criterionReview.version}</summary><dl class="standard-definitions">{criteria.map(c=>{const r=criterionReview.criteria[c.id];return r&&<div><dt><a href={sitePath('methodology/#criterion-'+c.id)}>{c.id} · {c.title}</a></dt><dd><strong>{label(r.status)}</strong><p>{r.reason}</p>{r.source_ids.length>0&&<p class="fineprint">Sources: {r.source_ids.map((id,i)=><>{i>0&&'; '}<a href={registry[id].url}>{registry[id].title}</a></>)}</p>}</dd></div>})}</dl></details>}
         {claim.assessment.issues.length>0 && <><h3 id="identified-issues">Identified issues</h3><IssueList ids={claim.assessment.issues}/></>}
-        {analysis?.conclusion && <div class="conclusion"><h3>Conclusion</h3><AnalysisSection section="conclusion" value={analysis.conclusion} record={figureRecord} sources={registry}/></div>}
-        {claim.research_status==='not_reviewed'&&<p class="research-note">Research is pending. No conclusion is implied by inclusion in the inventory.</p>}
-      </section>
+        {hasKeyFindings && analysis?.conclusion && <div class="conclusion"><h3>Conclusion</h3><AnalysisSection section="conclusion" value={analysis.conclusion} record={figureRecord} sources={registry}/></div>}
+      </section>}
+
       {analysis && <>
         <section id="sources"><h2>Research sources</h2><ol class="reference-list">{analysis.source_ids.filter(id=>registry[id]).map(id=><li><a href={registry[id].url}>{registry[id].title}</a></li>)}</ol></section>
         <section id="questions"><h2>Open research questions</h2><ul>{analysis.open_questions.map(q=><li>{q}</li>)}</ul></section>
       </>}
     </article>
-    <aside class="detail-sidebar" aria-label="Claim summary">
-      <div class="summary-panel"><h2>At a glance</h2><dl><div><dt>Source</dt><dd>{groupLabel(claim.source_group)} #{claim.source_number}</dd></div><div><dt>Status</dt><dd>{label(claim.research_status)}</dd></div>{dimensions.map(([name,value])=><div><dt>{name}</dt><dd>{label(value)}</dd></div>)}</dl><p class="fineprint">These are separate dimensions, not a combined score.</p><a href={sitePath('methodology/#evaluation-standard')}>How we evaluate prophecy →</a></div>
+    <aside class="detail-sidebar" aria-label="Supporting references and related claims">
+      {(analysis?.biblical_context.length ?? 0)>0 && <section id="context-references" class="summary-panel context-reference-panel"><h2>Read in wider context</h2><ul class="related-list">{analysis.biblical_context.map(s=><li><a href={bibleGateway(s.reference)}>{s.reference} <span class="context-link-arrow" aria-hidden="true">↗</span></a></li>)}</ul><p class="fineprint">NRSVUE · BibleGateway. Context references are distinct from the claimant’s citations.</p></section>}
       {claim.assessment.issues.length>0&&<div class="summary-panel"><h2>Identified issues</h2><div class="issue-badge-list">{claim.assessment.issues.slice(0,4).map(id=><IssueBadge id={id}/>)}</div><p class="fineprint"><a href="#identified-issues">See all {claim.assessment.issues.length} identified issues →</a></p></div>}
       {claim.related_claims.length>0 && <div class="summary-panel"><h2>Related claims</h2><ul class="related-list">{claim.related_claims.map(id=><li><a href={sitePath('claims/'+id+'/')}><span>{id}</span>{data.claims.find(c=>c.id===id)?.title}</a></li>)}</ul></div>}
     </aside>
   </div>
 </BaseLayout>
+<style>
+  .research-article .claim-key-findings {
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--brass);
+    padding: 1.2rem 1.35rem;
+    background: var(--surface);
+    border-radius: 3px;
+  }
+  .claim-key-findings :global(p:last-child), .claim-key-findings ul { margin-bottom: 0; }
+  .key-findings-list { margin-top: .7rem; }
+  .context-reference-panel .context-link-arrow { display: inline; }
+  @media (max-width: 640px) {
+    .research-article .claim-key-findings { padding: 1rem; }
+  }
+</style>
