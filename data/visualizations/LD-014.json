@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-014",
+  "figures": [
+    {
+      "id": "ld014-ancient",
+      "type": "timeline",
+      "section": "literary_historical_context",
+      "title": "Ancient expectations of moral decline",
+      "caption": "Approximate composition dates; not proof of borrowing or divine origin. Hesiod and 2 Timothy come from distinct religious frameworks.",
+      "description": "Ancient Greek moral decline prediction and New Testament vice lists precede modern observations.",
+      "source_ids": [
+        "moral_hesiod",
+        "moral_romans",
+        "moral_intro",
+        "ascetic_usccb"
+      ],
+      "events": [
+        {
+          "date": "c. 700 BCE",
+          "text": "Hesiod anticipates worsening social conduct and disrespect for parents, with Zeus destroying the Iron Age race."
+        },
+        {
+          "date": "c. 50s CE",
+          "text": "Romans 1 lists vices including disobedience to parents as familiar wrongdoing."
+        },
+        {
+          "date": "60s CE or later",
+          "text": "2 Timothy warns of difficult last days; authorship and date are debated."
+        }
+      ]
+    },
+    {
+      "id": "ld014-self-love",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "Self-love has more than one meaning",
+      "caption": "Aristotle and biblical neighbour-love comparisons do not endorse a particular modern therapy. They illustrate the need to distinguish selfishness and self-regard.",
+      "description": "Contrasts ancient and modern meanings of self-love.",
+      "source_ids": [
+        "moral_aristotle",
+        "moral_bible_self",
+        "moral_selfesteem",
+        "moral_timothy"
+      ],
+      "columns": [
+        "Source or construct",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "2 Timothy 3:2",
+          "Negative self-centred conduct in a vice list"
+        ],
+        [
+          "Aristotle, Ethics IX.8",
+          "Distinguishes selfish and virtuous self-love"
+        ],
+        [
+          "Mark 12:31",
+          "Self-love as a comparison for loving one's neighbour"
+        ],
+        [
+          "Modern self-esteem",
+          "Self-worth, distinguishable from superiority and entitlement"
+        ]
+      ]
+    },
+    {
+      "id": "ld014-npi",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Narcissism research does not show a simple uniform rise",
+      "caption": "Different samples, methods and periods; results cannot be combined into a single historical series.",
+      "description": "Three published analyses reach different results for different periods.",
+      "source_ids": [
+        "moral_npi_early",
+        "moral_npi_recession",
+        "moral_npi_later"
+      ],
+      "columns": [
+        "Study and period",
+        "Finding",
+        "Scope"
+      ],
+      "rows": [
+        [
+          "Twenge et al. (2008), 1982–2006",
+          "Increase of 0.33 standard deviations",
+          "85 US college samples"
+        ],
+        [
+          "Analysis through 2016",
+          "Increase to about 2008, then decline",
+          "Cross-temporal and campus analyses"
+        ],
+        [
+          "1982–2023 meta-analysis",
+          "Declining aggregate NPI scores; mixed subscales",
+          "1,105 studies; 546,225 participants"
+        ]
+      ]
+    },
+    {
+      "id": "ld014-inference",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "Healthy self-worth is not selfishness",
+      "caption": "Each inference needs independently established premises. The existence of a phenomenon does not establish a modern prophetic trend.",
+      "description": "The observation is expanded into a trend and then into an end-time conclusion.",
+      "source_ids": [
+        "moral_original",
+        "moral_selfesteem",
+        "moral_timothy"
+      ],
+      "nodes": [
+        {
+          "id": "obs",
+          "type": "premise",
+          "text": "Self-esteem is encouraged in some modern settings."
+        },
+        {
+          "id": "trend",
+          "type": "assumption",
+          "text": "Selfish or exploitative conduct is increasing as described."
+        },
+        {
+          "id": "end",
+          "type": "invalid_conclusion",
+          "text": "The modern end-time prophecy is fulfilled."
+        }
+      ],
+      "edges": [
+        {
+          "from": "obs",
+          "to": "trend",
+          "type": "invalid",
+          "label": "Additional evidence needed"
+        },
+        {
+          "from": "trend",
+          "to": "end",
+          "type": "invalid",
+          "label": "Text and timing not established"
+        }
+      ]
+    }
+  ]
+}

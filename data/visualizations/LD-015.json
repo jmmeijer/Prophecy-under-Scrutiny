@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-015",
+  "figures": [
+    {
+      "id": "ld015-ancient",
+      "type": "timeline",
+      "section": "literary_historical_context",
+      "title": "Ancient expectations of moral decline",
+      "caption": "Approximate composition dates; not proof of borrowing or divine origin. Hesiod and 2 Timothy come from distinct religious frameworks.",
+      "description": "Ancient Greek moral decline prediction and New Testament vice lists precede modern observations.",
+      "source_ids": [
+        "moral_hesiod",
+        "moral_romans",
+        "moral_intro",
+        "ascetic_usccb"
+      ],
+      "events": [
+        {
+          "date": "c. 700 BCE",
+          "text": "Hesiod anticipates worsening social conduct and disrespect for parents, with Zeus destroying the Iron Age race."
+        },
+        {
+          "date": "c. 50s CE",
+          "text": "Romans 1 lists vices including disobedience to parents as familiar wrongdoing."
+        },
+        {
+          "date": "60s CE or later",
+          "text": "2 Timothy warns of difficult last days; authorship and date are debated."
+        }
+      ]
+    },
+    {
+      "id": "ld015-family-bible",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Family conflict is not always condemned in the same way",
+      "caption": "The discipleship sayings are not a general command to neglect or disobey parents. The nature and context of the conflict matter.",
+      "description": "Compares biblical discussions of parental respect and competing religious obligations.",
+      "source_ids": [
+        "moral_bible_family",
+        "moral_bible_jesus",
+        "moral_bible_obedience",
+        "moral_timothy"
+      ],
+      "columns": [
+        "Passage",
+        "Context"
+      ],
+      "rows": [
+        [
+          "Deuteronomy 21:18–21",
+          "Ancient legal category of persistent rebellion"
+        ],
+        [
+          "Isaiah 3:1–15",
+          "Judgment against Jerusalem and Judah"
+        ],
+        [
+          "Mark 13:9–13",
+          "Persecution and betrayal of followers"
+        ],
+        [
+          "Matthew 10:34–39 / Luke 14:26",
+          "Priority of discipleship over family ties"
+        ],
+        [
+          "Ephesians 6:1–4",
+          "Duties of children and parents"
+        ]
+      ]
+    },
+    {
+      "id": "ld015-family-support",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Adolescents reporting high family support",
+      "caption": "WHO/Europe HBSC, 2018 and 2022. Family support is not child obedience; these two observations do not establish a long historical trend.",
+      "description": "High family support decreased from 73 to 67 percent.",
+      "source_ids": [
+        "moral_hbsc"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of respondents",
+      "points": [
+        {
+          "label": "2018",
+          "value": 73
+        },
+        {
+          "label": "2022",
+          "value": 67
+        }
+      ]
+    },
+    {
+      "id": "ld015-measures",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Perceived respect, family support and actual conduct",
+      "caption": "Different indicators cannot be treated as interchangeable.",
+      "description": "Three studies address different aspects of family and generational relationships.",
+      "source_ids": [
+        "moral_youth",
+        "moral_parenting",
+        "moral_hbsc"
+      ],
+      "columns": [
+        "Evidence",
+        "What it establishes",
+        "What it does not establish"
+      ],
+      "rows": [
+        [
+          "Kids-these-days experiments",
+          "Bias can affect perceptions of youth",
+          "A worldwide obedience trend"
+        ],
+        [
+          "English parent-adolescent samples, 1986/2006",
+          "Little evidence of general parenting-quality decline",
+          "All children became more obedient"
+        ],
+        [
+          "HBSC 2018/2022",
+          "Reported family support declined",
+          "Children caused the decline or secularisation caused it"
+        ]
+      ]
+    },
+    {
+      "id": "ld015-inference",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "Generational complaints are not a trend",
+      "caption": "Each inference needs independently established premises. The existence of a phenomenon does not establish a modern prophetic trend.",
+      "description": "The observation is expanded into a trend and then into an end-time conclusion.",
+      "source_ids": [
+        "moral_youth",
+        "moral_hbsc",
+        "moral_timothy",
+        "moral_original"
+      ],
+      "nodes": [
+        {
+          "id": "obs",
+          "type": "premise",
+          "text": "Adults report less respect from younger people."
+        },
+        {
+          "id": "trend",
+          "type": "assumption",
+          "text": "Harmful disobedience is increasing globally."
+        },
+        {
+          "id": "end",
+          "type": "invalid_conclusion",
+          "text": "The modern end-time prophecy is fulfilled."
+        }
+      ],
+      "edges": [
+        {
+          "from": "obs",
+          "to": "trend",
+          "type": "invalid",
+          "label": "Additional evidence needed"
+        },
+        {
+          "from": "trend",
+          "to": "end",
+          "type": "invalid",
+          "label": "Text and timing not established"
+        }
+      ]
+    }
+  ]
+}
