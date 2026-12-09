@@ -257,6 +257,178 @@
           "status": "neutral"
         }
       ]
+    },
+    {
+      "id": "ld018-authority-texts",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Competing biblical attributions of political authority",
+      "caption": "These texts may refer to different levels or periods of authority; the source must justify its synthesis rather than assume Satan's claim establishes exclusive sovereignty.",
+      "description": "Compares the source's proof texts with passages attributing political or universal authority to God and Christ.",
+      "source_ids": [
+        "beast_authority_dan2",
+        "beast_authority_dan4",
+        "beast_authority_luke4",
+        "beast_authority_matt28",
+        "beast_authority_john19",
+        "beast_authority_rom13",
+        "beast_authority_eph1",
+        "beast_authority_1john5",
+        "beast_rev13",
+        "beast_authority_rev17"
+      ],
+      "columns": [
+        "Passage",
+        "Authority described"
+      ],
+      "rows": [
+        [
+          "Daniel 2:21; 4:17",
+          "God appoints rulers and grants earthly kingdoms"
+        ],
+        [
+          "Luke 4:5–7",
+          "Satan claims authority over kingdoms and discretion to grant it"
+        ],
+        [
+          "Matthew 28:18",
+          "Resurrected Jesus has all authority in heaven and on earth"
+        ],
+        [
+          "John 19:11",
+          "Pilate's authority granted from above"
+        ],
+        [
+          "Romans 13:1–4",
+          "Existing governing authorities instituted by God"
+        ],
+        [
+          "Ephesians 1:20–22",
+          "Christ above every authority in this age and the next"
+        ],
+        [
+          "1 John 5:19",
+          "World under the evil one's power"
+        ],
+        [
+          "Revelation 13:2–7",
+          "Dragon grants power to the beast"
+        ],
+        [
+          "Revelation 17:12–17",
+          "Kings yield authority to the beast; God directs their decision"
+        ]
+      ]
+    },
+    {
+      "id": "ld018-question-begging",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "When a supposed precursor begs the question",
+      "caption": "The loop arises if the assumed truth of the prophecy is the reason for identifying present institutions as precursors. Independent leading indicators could in principle support a forecast, but the central event remains unobserved.",
+      "description": "Shows how a future prediction can be assumed to interpret an existing phenomenon and then used to validate itself.",
+      "source_ids": [
+        "beast_original",
+        "beast_rev13",
+        "beast_uncharter",
+        "beast_authority_heb10"
+      ],
+      "nodes": [
+        {
+          "id": "truth",
+          "type": "assumption",
+          "text": "Assume the prophecy is true."
+        },
+        {
+          "id": "future",
+          "type": "assumption",
+          "text": "The predicted global regime will emerge soon."
+        },
+        {
+          "id": "observed",
+          "type": "premise",
+          "text": "International cooperation exists; the source concedes world government is not achieved."
+        },
+        {
+          "id": "precursor",
+          "type": "assumption",
+          "text": "Existing institutions must be precursors of that regime."
+        },
+        {
+          "id": "result",
+          "type": "invalid_conclusion",
+          "text": "The supposed precursor proves the prophecy true."
+        }
+      ],
+      "edges": [
+        {
+          "from": "truth",
+          "to": "future",
+          "type": "assumes"
+        },
+        {
+          "from": "future",
+          "to": "precursor",
+          "type": "assumes"
+        },
+        {
+          "from": "observed",
+          "to": "precursor",
+          "type": "invalid",
+          "label": "Connection not established"
+        },
+        {
+          "from": "precursor",
+          "to": "result",
+          "type": "invalid",
+          "label": "Future occurrence assumed"
+        },
+        {
+          "from": "result",
+          "to": "truth",
+          "type": "circular"
+        }
+      ]
+    },
+    {
+      "id": "ld018-agency",
+      "type": "comparison",
+      "section": "counterargument",
+      "title": "Different meanings of authority and possible reconciliation",
+      "caption": "A coherent distinction between ultimate sovereignty and subordinate agency is possible. It does not establish the supernatural origin of present political institutions.",
+      "description": "Tests stronger and weaker readings of Satanic political authority.",
+      "source_ids": [
+        "beast_authority_luke4",
+        "beast_authority_matt28",
+        "beast_authority_rom13",
+        "beast_authority_1cor15",
+        "beast_authority_heb2",
+        "beast_authority_rev17",
+        "beast_rev13",
+        "beast_authority_rev11"
+      ],
+      "columns": [
+        "Proposed meaning",
+        "Implication"
+      ],
+      "rows": [
+        [
+          "Satan has exclusive ultimate political authority",
+          "In tension with divine sovereignty and Christ's comprehensive authority"
+        ],
+        [
+          "Satan exercises subordinate influence",
+          "May coexist with divine sovereignty; does not identify a modern political regime"
+        ],
+        [
+          "Christ's authority is already granted but not yet fully manifested",
+          "Possible harmonization of Matthew 28, 1 Corinthians 15 and Revelation 11"
+        ],
+        [
+          "God directs the kings while the dragon grants the beast authority",
+          "Revelation 17 and 13 may describe different levels of agency"
+        ]
+      ]
     }
   ]
 }
