@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-010",
+  "figures": [
+    {
+      "id": "ld010-ancient",
+      "type": "timeline",
+      "section": "literary_historical_context",
+      "title": "Ancient expectations of moral decline",
+      "caption": "Approximate composition dates; not proof of borrowing or divine origin. Hesiod and 2 Timothy come from distinct religious frameworks.",
+      "description": "Ancient Greek moral decline prediction and New Testament vice lists precede modern observations.",
+      "source_ids": [
+        "moral_hesiod",
+        "moral_romans",
+        "moral_intro",
+        "ascetic_usccb"
+      ],
+      "events": [
+        {
+          "date": "c. 700 BCE",
+          "text": "Hesiod anticipates worsening social conduct and disrespect for parents, with Zeus destroying the Iron Age race."
+        },
+        {
+          "date": "c. 50s CE",
+          "text": "Romans 1 lists vices including disobedience to parents as familiar wrongdoing."
+        },
+        {
+          "date": "60s CE or later",
+          "text": "2 Timothy warns of difficult last days; authorship and date are debated."
+        }
+      ]
+    },
+    {
+      "id": "ld010-scope",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Worsening conduct versus population-wide decline",
+      "caption": "2 Timothy 3:13 contains a genuine comparative, but its subjects are specified.",
+      "description": "Distinguishes the text's subject and added global claims.",
+      "source_ids": [
+        "moral_timothy",
+        "moral_greek13",
+        "moral_original"
+      ],
+      "columns": [
+        "Textual statement",
+        "Additional proposition"
+      ],
+      "rows": [
+        [
+          "Evildoers and impostors worsen",
+          "The proportion of evildoers increases"
+        ],
+        [
+          "Deceiving and being deceived",
+          "Every type of deception becomes more prevalent"
+        ],
+        [
+          "Difficult times in the last days",
+          "A specific modern generation is uniquely immoral"
+        ]
+      ]
+    },
+    {
+      "id": "ld010-moral-decline",
+      "type": "summary",
+      "section": "empirical_verification",
+      "title": "The persistent perception of moral decline",
+      "caption": "Mastroianni and Gilbert (2023); surveys measure perceptions and reports, not a complete objective morality index.",
+      "description": "Summary of the scale and findings of the moral decline studies.",
+      "source_ids": [
+        "moral_decline"
+      ],
+      "items": [
+        {
+          "label": "At least 60 nations",
+          "text": "People report perceived moral decline.",
+          "status": "observed"
+        },
+        {
+          "label": "At least 70 years",
+          "text": "Such perceptions persist across historical survey records.",
+          "status": "observed"
+        },
+        {
+          "label": "107 repeated questions",
+          "text": "Contemporaneous morality reports did not exhibit the expected decline.",
+          "status": "observed"
+        },
+        {
+          "label": "Limitation",
+          "text": "Does not establish that every moral behaviour is stable.",
+          "status": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "ld010-inference",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "Perceived deterioration is not demonstrated deterioration",
+      "caption": "Each inference needs independently established premises. The existence of a phenomenon does not establish a modern prophetic trend.",
+      "description": "The observation is expanded into a trend and then into an end-time conclusion.",
+      "source_ids": [
+        "moral_decline",
+        "moral_timothy",
+        "moral_original"
+      ],
+      "nodes": [
+        {
+          "id": "obs",
+          "type": "premise",
+          "text": "People report that morality is worsening."
+        },
+        {
+          "id": "trend",
+          "type": "assumption",
+          "text": "Actual wrongdoing or deception is increasing globally."
+        },
+        {
+          "id": "end",
+          "type": "invalid_conclusion",
+          "text": "The modern end-time prophecy is fulfilled."
+        }
+      ],
+      "edges": [
+        {
+          "from": "obs",
+          "to": "trend",
+          "type": "invalid",
+          "label": "Additional evidence needed"
+        },
+        {
+          "from": "trend",
+          "to": "end",
+          "type": "invalid",
+          "label": "Text and timing not established"
+        }
+      ]
+    }
+  ]
+}
