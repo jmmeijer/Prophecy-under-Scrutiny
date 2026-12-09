@@ -1237,7 +1237,7 @@
     "source_group": "messianic",
     "source_number": 7,
     "title": "Abraham's promised offspring identified with Christ",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Abraham's promised offspring identified with Christ.",
+    "source_claim_summary": "The source presents the promise to Abraham's seed in Genesis 12:7 as fulfilled by Paul's identification of the singular offspring with Christ in Galatians 3:16. The original promise concerns the gift of land to Abram's descendants. The claimant provides no expanded note for this entry.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -1251,16 +1251,175 @@
         "url": "https://www.biblegateway.com/passage/?search=Galatians+3%3A16&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "unsupported_necessity_claim",
+        "internal_counterexample",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Genesis makes a genuine forward-looking land promise, but does not independently predict an individual Messiah. The surrounding covenant language explicitly supports collective descendants.",
+            "source_ids": [
+              "mp_seed_gen12",
+              "mp_seed_gen13",
+              "mp_seed_gen17"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis and its pre-Christian Greek translation predate the first-century claimed fulfilment. This establishes priority of the text, not priority of Paul's particular Christological interpretation or the historical date of Abram's reported encounter.",
+            "source_ids": [
+              "mp_day",
+              "mp_seed_plain"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The original land and recipient group are comparatively concrete, but the claim that a particular individual is the recipient lacks independent identifying details; grammatical singularity does not supply them.",
+            "source_ids": [
+              "mp_seed_gen12",
+              "mp_seed_hebrew12",
+              "mp_seed_hebrew13"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Territorial inheritance by descendants could be assessed under specified historical criteria. The claimed Christological inheritance has no independent success and failure conditions in the cited Genesis verse; changing territorial inheritance to spiritual inheritance alters the outcome to be tested.",
+            "source_ids": [
+              "mp_seed_gen17",
+              "mp_seed_gal",
+              "mp_seed_rom"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Paul states a theological identification rather than reporting independently verified receipt of the specified land by Jesus. Joshua reports collective settlement as the realization of the ancestral promises, but is not independent historical corroboration of that settlement or the divine promise.",
+            "source_ids": [
+              "mp_seed_gal",
+              "mp_seed_josh"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Galatians 3:16 identifies the recipient in Christian theology but does not demonstrate that Jesus received the land specified by Genesis 12:7. Even granting Abrahamic descent, neither exclusive messianic reference nor completion of the territorial promise follows.",
+            "source_ids": [
+              "mp_seed_gen12",
+              "mp_seed_gen17",
+              "mp_seed_gal"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Collective descent from Abraham is not a distinctive messianic identifier, and the singular noun does not narrow the eligible recipients to Jesus.",
+            "source_ids": [
+              "mp_seed_gen13",
+              "mp_seed_hebrew13",
+              "mp_seed_greek29"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Paul explicitly interprets earlier scriptural promises. His identification is evidence of reception and literary reuse, not an independent observation of predictive fulfilment.",
+            "source_ids": [
+              "mp_seed_gal",
+              "mp_seed_plain"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The immediate collective covenant context, the biblical account of Israel's settlement, and retrospective representative or Christological interpretation explain the relationship without requiring divine predictive intent.",
+            "source_ids": [
+              "mp_seed_gen13",
+              "mp_seed_gen17",
+              "mp_seed_josh",
+              "mp_seed_cheek"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 12:7",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2012%3A7&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 13:14-17",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2013%3A14-17&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 17:7-8",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2017%3A7-8&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 22:15-18",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2022%3A15-18&version=NRSVUE"
+        },
+        {
+          "reference": "Joshua 21:43-45",
+          "url": "https://www.biblegateway.com/passage/?search=Joshua%2021%3A43-45&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 3:15-29",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians%203%3A15-29&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 4:13-18",
+          "url": "https://www.biblegateway.com/passage/?search=Romans%204%3A13-18&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Genesis 12:7 promises the land to Abram's offspring. The parallel promises in Genesis 13:14–17 and 17:7–8 describe numerous descendants over generations and identify the land of Canaan as their inheritance. Galatians 3:16 contrasts singular and plural forms of offspring and identifies the singular recipient as Christ. In 3:29 Paul also calls multiple believers Abraham's offspring and heirs. Neither the cited verse nor Paul's identification independently establishes Jesus receiving the specified land.",
+      "literary_historical_context": "Genesis 12 locates the promise within Abram's journey into Canaan and the larger promises of nationhood, blessing and land. The immediately subsequent reiteration in Genesis 13:15–16 explicitly describes the offspring as innumerable like the dust of the earth. Genesis 17:7–8 applies the covenant to succeeding generations, calls Canaan a perpetual holding and describes God as their God. Genesis 22:17 likewise compares the descendants with stars and sand; MP-013 examines the disputed individual-versus-collective reading of 22:18 separately. Joshua 21:43–45 represents the later Israelite settlement as the realization of ancestral land promises within the biblical narrative. That is textual evidence of an alternative understanding of the promise, not independent archaeological verification or a resolution of every biblical land-promise tension. Galatians 3 addresses the relationship between faith, law, covenant and Gentile inclusion. Paul interprets inheritance through Christ, not as a report that Jesus acquired Canaan. Romans 4:13–18 broadens the territorial language to inheritance of the world and applies the promise to many descendants who share Abraham's faith.",
+      "original_language": "Genesis 12:7 uses לְזַרְעֲךָ (le-zar'akha, to your offspring), a singular masculine noun with a second-person masculine singular possessive suffix. Genesis 13:16 twice uses זַרְעֲךָ (zar'akha, your offspring) in the same grammatical singular with the same possessive suffix while describing an innumerable multitude. The Hebrew noun zeraʿ can denote seed or progeny, either an individual or a collective depending on context. Greek sperma is likewise capable of collective reference. Galatians 3:16 contrasts σπέρματι (spermati, dative singular) with σπέρμασιν (spermasin, dative plural). The observation about form is correct, but grammatical singular does not entail one individual; plural seeds can distinguish different lines or kinds rather than members of one collective. Galatians 3:29 uses σπέρμα (sperma, nominative singular) alongside the explicitly plural pronoun hymeis, plural verb este and plural noun klēronomoi (heirs). Paul's own usage thus demonstrates the collective sense. This does not imply the word can never denote a single person. It means singular morphology alone is insufficient to identify that person or to exclude collective reference.",
+      "interpretation": "The source links Genesis 12:7 to Galatians 3:16 without an explanatory note. Paul's exact scriptural source is disputed: the wording and to your offspring matches the Greek land-promise formulations in Genesis 13:15 and 17:8 more closely than Genesis 12:7, and other proposals include Genesis 24:7. Collins instead argues for Genesis 22:18 and an individual reference there. Paul speaks of promises in the plural, so broader engagement with Abrahamic traditions is plausible. This uncertainty should not be resolved by assuming Paul quotes Genesis 12:7 verbatim. Under the claimant's specific Genesis 12:7 attribution, the collective meaning of the parallel land promises is strongly supported by context. If Christ represents a collective covenant family, the interpretation can coherently connect 3:16 and 3:29, but it is a theological reading rather than an independently fixed single-person prediction. If Genesis 22:18 is the intended source, that is a distinct exegetical question considered under MP-013, not a demonstration that Genesis 12:7 predicts Jesus.",
+      "empirical_verification": "The alleged fulfilment verse is a statement of interpretation, not a report of an independently observable event matching the land promise. No evidence is provided that Jesus acquired the specified territory. A Christian may propose that he inherits the earth through his exaltation, that the inheritance is spiritual and shared by believers, or that its territorial realization remains future. Each requires distinct evidence and a defined completion condition; a future outcome cannot be credited as already established. The assessment does not deny the possibility of ordinary genealogical descent from Abraham, does not purport to settle the historicity of Abram or the conquest narrative, and does not resolve modern territorial claims. Joshua's representation of collective fulfilment is relevant to scriptural interpretation, not independent historical proof. The actual historical land promise would require a separate historical assessment, including dating and territorial scope.",
+      "logical_analysis": "A singular grammatical form is compatible with collective semantic reference. The proposed inference from the absence of the plural to a unique individual is therefore invalid if treated as a general linguistic rule. Genesis 13:16 and Galatians 3:29 furnish explicit counterexamples in the relevant languages. It is not necessary to accuse Paul of ignorance: his collective use suggests that a deliberate representative or covenantal interpretation is a serious possibility. The claim still fails to establish an independently identifiable prediction. Moreover, the source extracts the recipient term but does not demonstrate correspondence with the promised object: land. Identifying a recipient in a later theological text is not the same as verifying the promised transfer. Assuming the authority or divine inspiration of Paul to establish that Genesis secretly predicted Christ, then counting Paul's identification as evidence of inspiration, risks begging the question. Literary reuse is explicit; the exact Genesis source is debated, but the later interpretation is not independent evidence of supernatural foreknowledge. The related Abrahamic promises MP-006, MP-011, MP-013, MP-014 and MP-016 must be evaluated according to their own content while accounting for shared covenant material and overlapping alleged fulfilments. In particular MP-007 and MP-013 both cite Galatians 3:16 and cannot automatically be counted as independent evidential successes.",
+      "counterargument": "A strong Christian interpretation distinguishes one covenant line from several competing lines or sees Christ as the representative descendant in whom a collective people participate. This makes Paul's individual identification in Galatians 3:16 compatible with his collective use in 3:29 and with the multiple descendants in Romans 4. Some Christian scholars argue that the patriarchal narrative progressively focuses expectation on an individual descendant; Collins specifically argues that Genesis 22:18 has an individual referent and is the source of Paul's argument. Cheek favors a representative individual within a broader collective canonical pattern. These are serious alternatives to treating Paul as making a simple grammatical mistake. Even granting such a reading, it does not establish that the specific land promise in Genesis 12:7 independently designates Jesus, nor that its original territorial content has been realized in him. A broader spiritual or eschatological inheritance can be internally coherent within Christian theology, but the claimant must independently justify the altered referent and outcome before counting it as predictive evidence.",
+      "conclusion": "Genesis 12:7 contains a genuine forward-looking promise of land to Abram's offspring. The immediate covenant parallels clearly support collective reference, and Paul himself uses the grammatically singular Greek noun collectively. His identification of Christ is a possible theological reinterpretation, not a necessary consequence of the grammar. The cited fulfilment does not establish the specified land transfer or independent predictive correspondence. The specific messianic prediction, fulfilment and evidential value remain unestablished; this does not disprove Christianity or deny that an individual sense is possible in other contexts.",
+      "source_ids": [
+        "messianic",
+        "mp_seed_gen12",
+        "mp_seed_gen13",
+        "mp_seed_gen17",
+        "mp_seed_gal",
+        "mp_seed_rom",
+        "mp_seed_josh",
+        "mp_seed_hebrew12",
+        "mp_seed_hebrew13",
+        "mp_seed_greek16",
+        "mp_seed_greek29",
+        "mp_seed_collins",
+        "mp_seed_plain",
+        "mp_seed_cheek",
+        "mp_ab_gen22",
+        "mp_day"
+      ],
+      "open_questions": [
+        "Assess the proposed individual reading of Genesis 22:18 and its relevance to Galatians 3:16 separately in MP-013, including the surrounding multiplicity of descendants.",
+        "Compare the repeated land and lineage promises as shared covenant units without treating every occurrence as independent predictive evidence.",
+        "If a claimant proposes a future territorial or spiritual inheritance, establish what observable evidence and completion conditions would count for or against that interpretation."
+      ]
+    },
+    "related_claims": [
+      "MP-006",
+      "MP-011",
+      "MP-013",
+      "MP-014",
+      "MP-016"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-008",
