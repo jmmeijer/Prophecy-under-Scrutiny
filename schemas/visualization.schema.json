@@ -10,7 +10,7 @@
     },
     "claim_id": {
       "type": "string",
-      "pattern": "^(LD|FT)-[0-9]{3}$"
+      "pattern": "^(LD|FT|MP)-[0-9]{3}$"
     },
     "figures": {
       "type": "array",
