@@ -1208,7 +1208,7 @@
     "beast_original": {
       "title": "According to the Scriptures — Last Days Prophecies, entries 18–19 and notes",
       "url": "https://www.accordingtothescriptures.org/prophecy/lastdaysprophecies.html",
-      "access_note": "Original HTML retrieved 2026-12-09, table entries 18–19 and explanatory notes around lines 118–130. The author acknowledges that a global government has not been achieved and describes the mark system as future."
+      "access_note": "Original HTML and expanded notes directly retrieved 2026-12-09; lines 118–130. Entry 18 explicitly admits the UN has not achieved the proposed role, argues that Jesus' lack of an explicit denial validates Satan's claim in Luke 4, and anticipates a future transfer of authority to the Antichrist. Entry 19 also places the specific mark system in the future."
     },
     "beast_rev13": {
       "title": "USCCB — Revelation 13, text and notes",
@@ -1365,6 +1365,71 @@
       "title": "US Treasury OFAC — Consolidated frequently asked questions",
       "url": "https://ofac.treasury.gov/faqs/all-faqs",
       "access_note": "Documents actual targeted financial and trade restrictions, with scope depending on legal authority and sanctions programme."
+    },
+    "beast_authority_luke4": {
+      "title": "BibleGateway — Luke 4:5-8 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Luke%204%3A5-8&version=NRSVUE"
+    },
+    "beast_authority_matt4": {
+      "title": "BibleGateway — Matthew 4:8-10 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Matthew%204%3A8-10&version=NRSVUE"
+    },
+    "beast_authority_matt28": {
+      "title": "BibleGateway — Matthew 28:18-20 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Matthew%2028%3A18-20&version=NRSVUE"
+    },
+    "beast_authority_rom13": {
+      "title": "BibleGateway — Romans 13:1-7 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Romans%2013%3A1-7&version=NRSVUE"
+    },
+    "beast_authority_john19": {
+      "title": "BibleGateway — John 19:10-11 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=John%2019%3A10-11&version=NRSVUE"
+    },
+    "beast_authority_dan2": {
+      "title": "BibleGateway — Daniel 2:20-21 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Daniel%202%3A20-21&version=NRSVUE"
+    },
+    "beast_authority_dan4": {
+      "title": "BibleGateway — Daniel 4:17 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Daniel%204%3A17&version=NRSVUE"
+    },
+    "beast_authority_1john5": {
+      "title": "BibleGateway — 1 John 5:19 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=1%20John%205%3A19&version=NRSVUE"
+    },
+    "beast_authority_john12": {
+      "title": "BibleGateway — John 12:31-33 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=John%2012%3A31-33&version=NRSVUE"
+    },
+    "beast_authority_eph1": {
+      "title": "BibleGateway — Ephesians 1:20-22 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Ephesians%201%3A20-22&version=NRSVUE"
+    },
+    "beast_authority_1cor15": {
+      "title": "BibleGateway — 1 Corinthians 15:24-28 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A24-28&version=NRSVUE"
+    },
+    "beast_authority_heb2": {
+      "title": "BibleGateway — Hebrews 2:5-9 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Hebrews%202%3A5-9&version=NRSVUE"
+    },
+    "beast_authority_rev11": {
+      "title": "BibleGateway — Revelation 11:15 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Revelation%2011%3A15&version=NRSVUE"
+    },
+    "beast_authority_rev17": {
+      "title": "BibleGateway — Revelation 17:12-17 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Revelation+17&version=NRSVUE",
+      "access_note": "Direct verse-range retrieval failed; the full NRSVUE chapter was verified, including verses 12–17."
+    },
+    "beast_authority_john8": {
+      "title": "BibleGateway — John 8:44 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=John%208%3A44&version=NRSVUE"
+    },
+    "beast_authority_heb10": {
+      "title": "BibleGateway — Hebrews 10:37 (NRSVUE)",
+      "url": "https://www.biblegateway.com/passage/?search=Hebrews%2010%3A37&version=NRSVUE"
     }
   },
   "claims": [
@@ -3923,7 +3988,7 @@
       "source_group": "last_days",
       "source_number": 18,
       "title": "Emerging world government",
-      "source_claim_summary": "Entry 18 claims a world government is emerging; its note says the UN has tried without success and expects a future Antichrist to receive worldwide authority for three and a half years. The derivative list separately invokes Agenda 2030, data centres and universal basic income.",
+      "source_claim_summary": "Entry 18 claims a world government is emerging; its note says the UN has tried without success and expects a future Antichrist to receive worldwide authority for three and a half years. The derivative list separately invokes Agenda 2030, data centres and universal basic income. The expanded note explicitly argues that Satan currently has authority over earthly kingdoms because Jesus did not rebuke his claim in Luke 4:5–7. It then asserts that a future Antichrist will accept Satan's offer and that Christ will subsequently reign, invoking 1 John 5:19 and Revelation 11:15.",
       "poster_claim_summary": "Invokes Agenda 2030, data centres and universal basic income.",
       "scripture_as_cited": [
         {
@@ -3948,18 +4013,26 @@
           "undefined_measurement",
           "ordinary_foreseeability",
           "construct_validity",
-          "causal_attribution_not_established"
+          "causal_attribution_not_established",
+          "circular_reasoning",
+          "begging_the_question",
+          "argument_from_silence",
+          "selective_scripture_use",
+          "equivocation_on_authority",
+          "unresolved_theological_tension"
         ],
         "standard_review": {
           "version": "1.2.0",
           "criteria": {
             "P1": {
               "status": "uncertain",
-              "reason": "The vision explicitly describes comprehensive rule; an emerging modern global institution is an added interpretation.",
+              "reason": "The vision explicitly describes comprehensive rule; an emerging modern global institution is an added interpretation. The source's synthesis of the temptation narrative, the beast and Daniel's seventieth week must be distinguished from explicit textual statements.",
               "source_ids": [
                 "beast_rev13",
                 "beast_original",
-                "beast_greek7"
+                "beast_greek7",
+                "beast_authority_luke4",
+                "beast_authority_rev17"
               ]
             },
             "P2": {
@@ -3981,19 +4054,21 @@
             },
             "P4": {
               "status": "not_satisfied",
-              "reason": "Any cooperation can be labelled a precursor without a predefined failure condition.",
+              "reason": "Any cooperation can be labelled a precursor without a predefined failure condition. The source asserts imminence while conceding the outcome has not occurred, without defining a deadline or testable precursor threshold.",
               "source_ids": [
                 "beast_unleague",
-                "beast_original"
+                "beast_original",
+                "beast_authority_heb10"
               ]
             },
             "F1": {
               "status": "not_satisfied",
-              "reason": "International cooperation and delegated powers are real, but the specified global regime has not been independently observed.",
+              "reason": "International cooperation and delegated powers are real, but the specified global regime has not been independently observed. The original note acknowledges that its proposed UN role has not been achieved.",
               "source_ids": [
                 "beast_uncharter",
                 "beast_chapter7",
-                "beast_agenda"
+                "beast_agenda",
+                "beast_original"
               ]
             },
             "F2": {
@@ -4025,12 +4100,18 @@
             },
             "E3": {
               "status": "not_satisfied",
-              "reason": "Feasibility is conflated with fulfilment; related claims and flexible precursor identifications risk selection bias.",
+              "reason": "Feasibility is conflated with fulfilment; related claims and flexible precursor identifications risk selection bias. The inference is vulnerable to question-begging precursor identification, argument from silence and equivocation over political authority. Revelation 17:17 attributes the kings' decision to divine purpose; a harmonization of competing authority passages is not evidence of present fulfilment.",
               "source_ids": [
                 "beast_original",
                 "beast_ubi",
                 "beast_unleague",
-                "beast_rev13"
+                "beast_rev13",
+                "beast_authority_luke4",
+                "beast_authority_matt28",
+                "beast_authority_rom13",
+                "beast_authority_dan4",
+                "beast_authority_rev17",
+                "beast_authority_1cor15"
               ]
             }
           }
@@ -4081,16 +4162,76 @@
           {
             "reference": "2 Thessalonians 2:1-12",
             "url": "https://www.biblegateway.com/passage/?search=2%20Thessalonians%202%3A1-12&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 4:8-10",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%204%3A8-10&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 28:18-20",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2028%3A18-20&version=NRSVUE"
+          },
+          {
+            "reference": "Romans 13:1-7",
+            "url": "https://www.biblegateway.com/passage/?search=Romans%2013%3A1-7&version=NRSVUE"
+          },
+          {
+            "reference": "John 19:10-11",
+            "url": "https://www.biblegateway.com/passage/?search=John%2019%3A10-11&version=NRSVUE"
+          },
+          {
+            "reference": "Daniel 2:20-21",
+            "url": "https://www.biblegateway.com/passage/?search=Daniel%202%3A20-21&version=NRSVUE"
+          },
+          {
+            "reference": "Daniel 4:17",
+            "url": "https://www.biblegateway.com/passage/?search=Daniel%204%3A17&version=NRSVUE"
+          },
+          {
+            "reference": "1 John 5:19",
+            "url": "https://www.biblegateway.com/passage/?search=1%20John%205%3A19&version=NRSVUE"
+          },
+          {
+            "reference": "John 12:31-33",
+            "url": "https://www.biblegateway.com/passage/?search=John%2012%3A31-33&version=NRSVUE"
+          },
+          {
+            "reference": "Ephesians 1:20-22",
+            "url": "https://www.biblegateway.com/passage/?search=Ephesians%201%3A20-22&version=NRSVUE"
+          },
+          {
+            "reference": "1 Corinthians 15:24-28",
+            "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A24-28&version=NRSVUE"
+          },
+          {
+            "reference": "Hebrews 2:5-9",
+            "url": "https://www.biblegateway.com/passage/?search=Hebrews%202%3A5-9&version=NRSVUE"
+          },
+          {
+            "reference": "Revelation 11:15",
+            "url": "https://www.biblegateway.com/passage/?search=Revelation%2011%3A15&version=NRSVUE"
+          },
+          {
+            "reference": "Revelation 17:12-17",
+            "url": "https://www.biblegateway.com/passage/?search=Revelation%2017%3A12-17&version=NRSVUE"
+          },
+          {
+            "reference": "John 8:44",
+            "url": "https://www.biblegateway.com/passage/?search=John%208%3A44&version=NRSVUE"
+          },
+          {
+            "reference": "Hebrews 10:37",
+            "url": "https://www.biblegateway.com/passage/?search=Hebrews%2010%3A37&version=NRSVUE"
           }
         ],
         "text_summary": "Revelation 13:7 explicitly portrays a beast permitted to overcome the saints and exercise authority over every tribe, people, language and nation. The broader scene describes a composite beast receiving authority from the dragon, blasphemy, a forty-two-month period of authority, worship, and a second beast enforcing allegiance (13:1–18). The text does not explicitly describe a rising number of international organisations, the United Nations, Agenda 2030, data centres, or a basic-income programme. The original source itself places the beast's actual universal rule in the future. Distinguish the explicit vision of comprehensive authority from the proposed precursor and its evidential value.",
         "literary_historical_context": "Revelation is an apocalypse addressed to seven communities in the Roman province of Asia, commonly dated to the late first century CE, although dating and historical reconstruction remain debated. It opens and closes with language of imminence (1:1–3; 22:6–10). Its imagery draws heavily on earlier Jewish scriptures. Revelation 13 combines features of the four beasts in Daniel 7; Daniel 7:17,23 identifies beasts with kings or kingdoms, and 7:21,25 describes persecution of the holy ones and a limited period of oppression. The author is reworking familiar imagery of imperial rule and resistance, not writing in the terminology of modern political institutions.\n\nRevelation 17 associates the beast's seven heads with mountains and kings and the woman with a ruling city. The USCCB notes identify the Roman Empire and Rome as major historical referents. The commonly proposed interpretation of 666 as Nero Caesar is consistent with that setting but is not uncontested; a recent scholarly article offers a Claudian alternative. A Roman-context reading does not require the empire to have literally governed the entire planet. Conversely, Roman influence does not establish literal universal fulfilment. The Oxford chapter on Roman rule in Asia Minor disputes reconstructions of compulsory empire-wide cult observance and emphasises the author's resistance to participation in Roman culture and economy. The imperial context is strong; a precise historical enforcement scenario is less certain.\n\nAncient descriptions of universal political rule must be read with attention to the author's horizon and genre. Luke 2:1 describes an Augustan registration using worldwide language; the USCCB notes distinguish Roman-world rhetoric from literal global coverage and note the lack of independent attestation of the universal census described there. The ancient analogy matters because the apologetic source itself invokes Augustus in its neighbouring mark argument. Revelation's universal language may be rhetorical, idealised or genuinely cosmic; a future literal reading is possible within some eschatological systems but not uniquely dictated by the wording.",
         "original_language": "Revelation 13:7 uses exousia (authority) and the expansive expression every tribe, people, language and nation. It depicts the grant and exercise of authority rather than a gradual trend of international cooperation. The phrase does not identify a constitution, political institution, currency or technological implementation. The word Antichrist does not occur in Revelation: 1 John 2:18,22 uses it in connection with opponents and says that many antichrists have already appeared. Combining the beast with the lawless one in 2 Thessalonians and Daniel's seventy weeks is a theological synthesis, not an explicit identification in Revelation 13:7.",
-        "interpretation": "The source's note states that the UN has attempted but not achieved world government and anticipates a future ruler receiving Satanic power for three and a half years. That acknowledges non-fulfilment of the core event. The derivative list separately invokes Agenda 2030, data centres and universal basic income; preserve that distinction rather than attributing these modern examples to the original note. Such phenomena can be evaluated independently but the cited verse does not predict them. The notion of an emerging one-world government is a proposed preparatory stage, not a separately specified biblical event with a measurable threshold.\n\nThe 2030 Agenda is an intergovernmental framework of sustainable-development goals adopted in 2015. It affirms sovereignty and describes country-led, voluntary review in paragraph 74. That does not mean every international agreement lacks binding obligations: the UN Charter is a treaty and provides Chapter VII enforcement powers, including economic measures. The existence of significant international legal authority should be credited without equating its defined scope with a single sovereign ruling every person. Universal basic income, as defined in the World Bank guide, is a policy model for unconditional transfers, with implementation and feasibility questions varying across jurisdictions. Data centres provide infrastructure for numerous public and private services. Neither the existence of computing capacity nor proposals for cash transfers establishes a single worldwide authority, compulsory religious allegiance, or the rule described in Revelation.",
+        "interpretation": "The source's note states that the UN has attempted but not achieved world government and anticipates a future ruler receiving Satanic power for three and a half years. That acknowledges non-fulfilment of the core event. The derivative list separately invokes Agenda 2030, data centres and universal basic income; preserve that distinction rather than attributing these modern examples to the original note. Such phenomena can be evaluated independently but the cited verse does not predict them. The notion of an emerging one-world government is a proposed preparatory stage, not a separately specified biblical event with a measurable threshold.\n\nThe 2030 Agenda is an intergovernmental framework of sustainable-development goals adopted in 2015. It affirms sovereignty and describes country-led, voluntary review in paragraph 74. That does not mean every international agreement lacks binding obligations: the UN Charter is a treaty and provides Chapter VII enforcement powers, including economic measures. The existence of significant international legal authority should be credited without equating its defined scope with a single sovereign ruling every person. Universal basic income, as defined in the World Bank guide, is a policy model for unconditional transfers, with implementation and feasibility questions varying across jurisdictions. Data centres provide infrastructure for numerous public and private services. Neither the existence of computing capacity nor proposals for cash transfers establishes a single worldwide authority, compulsory religious allegiance, or the rule described in Revelation.\n\nThe expanded note's argument about Satan's political authority must be evaluated directly, not merely inferred from the table. The author invokes Luke 4:5–7, where the devil claims that authority over earthly kingdoms has been delivered to him and that he can distribute it, and reasons that Jesus did not explicitly reject that claim. The author also cites 1 John 5:19 as support for the devil's present power and Revelation 11:15 for the eventual reign of Christ. The claim that Jesus' refusal to worship Satan validates the factual content of Satan's offer is an argument from silence: the statement is attributed to the devil, not explicitly endorsed by Jesus or the narrator. Matthew 4:8–10 contains the parallel offer but omits Luke's explicit assertion that the authority had been delivered to Satan; Jesus dismisses Satan and directs worship to God. Neither account explicitly settles the nature, extent or ultimate source of Satan's political authority. John 8:44's characterization of the devil as a liar further illustrates why a claim attributed to Satan should not automatically be treated as reliable, although it does not prove that every statement by him is false.\n\nThe source's reading encounters substantial intertextual tension. Daniel 2:21 attributes the appointment and removal of kings to God; Daniel 4:17 attributes sovereignty over mortal kingdoms and the power to grant them to whomever he wishes to the Most High. This closely parallels the prerogative Satan claims in Luke 4:6. Romans 13:1–4 explicitly attributes existing governing authorities to God and calls the ruler God's agent; it is not framed as a prediction that God will only regain political authority at the end of history. John 19:11 attributes Pilate's power to a grant from above, even though Pilate participates in Jesus' condemnation. Matthew 28:18 places all authority in heaven and on earth in the hands of the resurrected Jesus. Ephesians 1:20–22 places Christ above all rule and authority in the present age as well as the age to come. John 12:31 anticipates the expulsion of the ruler of this world in connection with Jesus' death. These are relevant countertexts to any interpretation that Satan alone possesses or freely disposes of earthly political authority until a future return of Christ.\n\nRevelation itself provides the strongest internal qualification: 13:2–4 attributes the beast's authority to the dragon, while 17:12–13 describes ten kings yielding authority to the beast. Revelation 17:17 explicitly attributes their decision to God's intervention in their hearts in order to carry out his purpose. These accounts can describe distinct levels of agency, but do not support treating Satan as an independent ultimate source of political power without qualification. The distinction between authority held, authority exercised, delegated power, moral influence and divine sovereignty is therefore essential. If God grants, permits or directs the authority in question, an additional argument is required to establish why modern political coordination specifically indicates Satanic agency rather than ordinary human politics or, within the author's own theological framework, divine permission or providence.",
         "empirical_verification": "The League of Nations was established after World War I; the United Nations was founded in 1945 by 51 members and currently has 193 member states. This is genuine growth in international institutional participation, not evidence that national governments have been abolished. The UN Charter explicitly recognises member-state sovereign equality and limits intervention in domestic jurisdiction, subject to Chapter VII. The Security Council can impose binding measures in specified circumstances; this is real delegated collective authority, distinct from unlimited universal sovereignty. The 2030 Agenda's review framework is voluntary and country-led. No evidence in these documents demonstrates that the UN is the beast, that a single ruler controls all countries, or that its members have surrendered sovereignty in the sense required by the source's modern claim.\n\nMonetary integration is real as well: the euro was launched in 1999 and Bulgaria joined the euro area on 1 January 2026, making 21 EU member states users of the common currency. It is an example of regional integration, not worldwide political unification. Shared institutions can coexist with distinct states, governments, policies and other currencies. The existence of a policy model such as basic income or of large data centres may make certain administrative arrangements technically feasible; it supplies no observed implementation of a single global government. No independently specified evidence connects these examples to the beast's forty-two months, war against the saints, worship or dragon-derived authority.",
-        "logical_analysis": "A claim of current fulfilment must distinguish (1) international cooperation, (2) legally delegated transnational authority, (3) actual worldwide political sovereignty, and (4) the specific religious and eschatological rule in Revelation. Evidence of one does not automatically establish another. The first two are real and should not be denied; the third and fourth are not demonstrated by the examples cited. Even if a future global government were technologically or politically possible, the possibility is not evidence that it exists or will take the particular form predicted.\n\nThere is a risk of an indefinitely movable precursor: any new treaty, institution, welfare proposal or technology can be called another step towards an unspecified end without defining what would count as a contrary development. Cooperation can expand, contract or change form. The League of Nations' replacement shows that international institutional history is not simply a single inevitable progression. A rigorous modern precursor claim needs pre-specified measures of centralisation, loss of sovereign discretion, time window and independent evidence of the alleged connection. Revelation's composition and imperial imagery also supply ordinary explanations for why an ancient author might envision a dominant oppressive ruler. LD-019 and FT-011, FT-022, FT-049, FT-051 concern related components of the same alleged regime and must not be counted as independent confirmations.",
-        "counterargument": "A defender may argue that the prophecy predicts a future global regime and that present integration merely prepares its infrastructure. That is a coherent conditional reading, and real developments in political and monetary coordination are relevant to feasibility. However, the source cannot count preparations as completed fulfilment when its central event is still future. A defender may also argue that modern worldwide authority would be unprecedented in its geographical reach. If such a regime arises, assess the independently documented event, its scope, duration and other textual criteria. The historical Rome interpretation need not exhaust all theological readings, but future application should not be assumed as evidence of its own truth.",
-        "conclusion": "The text describes expansive beastly rule, while the modern claim of an emerging world government is an interpretive extension. International cooperation, delegated authority and regional integration are documented; a single global regime matching the passage is not. The original source itself anticipates the core event in the future. Fulfilment is not demonstrated and no supernatural evidential value is established. This finding does not deny the real powers or possible risks of international institutions; it distinguishes those observations from the particular prophetic identification.",
+        "logical_analysis": "A claim of current fulfilment must distinguish (1) international cooperation, (2) legally delegated transnational authority, (3) actual worldwide political sovereignty, and (4) the specific religious and eschatological rule in Revelation. Evidence of one does not automatically establish another. The first two are real and should not be denied; the third and fourth are not demonstrated by the examples cited. Even if a future global government were technologically or politically possible, the possibility is not evidence that it exists or will take the particular form predicted.\n\nThere is a risk of an indefinitely movable precursor: any new treaty, institution, welfare proposal or technology can be called another step towards an unspecified end without defining what would count as a contrary development. Cooperation can expand, contract or change form. The League of Nations' replacement shows that international institutional history is not simply a single inevitable progression. A rigorous modern precursor claim needs pre-specified measures of centralisation, loss of sovereign discretion, time window and independent evidence of the alleged connection. Revelation's composition and imperial imagery also supply ordinary explanations for why an ancient author might envision a dominant oppressive ruler. LD-019 and FT-011, FT-022, FT-049, FT-051 concern related components of the same alleged regime and must not be counted as independent confirmations.\n\nQuestion-begging precursor inference: the original note expressly concedes that the United Nations has not successfully assumed the proposed worldwide role, yet asserts that the Antichrist will receive such authority very soon. The assertion of a future outcome is not evidence that the outcome has occurred. The existence of international cooperation is independent evidence of cooperation, but not independent evidence that its eventual destination is the regime described in Revelation. If the future transition is assumed because Revelation is presumed true, then present cooperation is labelled fulfilment on the basis of that assumed transition and offered as evidence that Revelation is true, the argument begs the question. This conditional reconstruction identifies the circular inference, not an assertion that every possible precursor argument is circular. Independently testable leading indicators and a specified timeframe could support an ordinary forecast; the source supplies no sufficient criteria of that kind. The note's claim of imminence and its invocation of Hebrews 10:37 do not provide a measurable deadline.\n\nA second inference problem concerns authority. The source moves from a reported claim by Satan and Jesus' silence about its accuracy to a conclusion about Satan's present control of earthly governments. This argument from silence is invalid as a demonstration; non-denial is not necessarily assent. The word authority (exousia) occurs in Luke 4:6, Matthew 28:18, Romans 13:1 and Revelation 13:2,7; its shared vocabulary makes comparison relevant but does not establish an identical referent, degree of control or level of sovereignty. If the source means exclusive, ultimate authority over earthly kingdoms, its assertion is in tension with Daniel 4, Romans 13 and Matthew 28. If it means subordinate influence or delegated authority, the statements may coexist, but the weaker meaning does not by itself establish the specific predicted political regime or a Satanic explanation of modern institutions. A change from ultimate to delegated authority to evade the countertexts while retaining the stronger conclusion risks equivocation. Revelation 17:17 also makes divine orchestration part of the beast narrative itself. No textual harmonization independently demonstrates which supernatural agent, if any, causes contemporary international developments.",
+        "counterargument": "A defender may argue that the prophecy predicts a future global regime and that present integration merely prepares its infrastructure. That is a coherent conditional reading, and real developments in political and monetary coordination are relevant to feasibility. However, the source cannot count preparations as completed fulfilment when its central event is still future. A defender may also argue that modern worldwide authority would be unprecedented in its geographical reach. If such a regime arises, assess the independently documented event, its scope, duration and other textual criteria. The historical Rome interpretation need not exhaust all theological readings, but future application should not be assumed as evidence of its own truth.\n\nA Christian defender has a plausible already/not-yet reconciliation: the temptation precedes Jesus' resurrection, and Matthew 28:18 follows it; Christ's ultimate authority need not entail immediate practical submission of every ruler. First Corinthians 15:24–28 portrays Christ reigning until his enemies are subdued, and Hebrews 2:5–9 distinguishes comprehensive subjection in scriptural language from what is presently observed. Revelation 11:15 may be read as final manifestation of a kingship already granted. Satan could therefore exercise limited influence or delegated power while God remains the ultimate source of authority. First John 5:19 is meaningful evidence that at least one New Testament writer attributes substantial present influence to the evil one. Revelation 13 and 17 can likewise be reconciled by distinguishing immediate and ultimate agency. These are substantive harmonizing interpretations, so the passages do not establish an unavoidable formal contradiction unless the asserted authorities are exclusive, simultaneous and identical in scope. Nevertheless, they qualify the source's simplistic inference from Jesus' silence and require distinctions that the note does not defend. Even if the harmonization is granted, it does not establish that the UN will acquire universal sovereignty, that modern institutional developments have Satanic origins or that the predicted event has occurred.",
+        "conclusion": "The text describes expansive beastly rule, while the modern claim of an emerging world government is an interpretive extension. International cooperation, delegated authority and regional integration are documented; a single global regime matching the passage is not. The original source itself anticipates the core event in the future. Fulfilment is not demonstrated and no supernatural evidential value is established. This finding does not deny the real powers or possible risks of international institutions; it distinguishes those observations from the particular prophetic identification. The expanded source's assertion of an imminent but unobserved transfer of power cannot serve as evidence of its occurrence; assuming the prophecy's truth to identify its precursors and then using those precursors to establish its truth is circular. The source's argument from Jesus' silence and its selective treatment of divine and Satanic authority also require qualification in light of Daniel, Romans, Matthew and Revelation 17. These theological tensions do not require declaring every possible harmonization contradictory, and resolving them would not establish empirical fulfilment.",
         "source_ids": [
           "beast_original",
           "beast_rev13",
@@ -4112,13 +4253,31 @@
           "beast_ubi",
           "beast_chapter7",
           "beast_euro",
-          "beast_eurohistory"
+          "beast_eurohistory",
+          "beast_authority_luke4",
+          "beast_authority_matt4",
+          "beast_authority_matt28",
+          "beast_authority_rom13",
+          "beast_authority_john19",
+          "beast_authority_dan2",
+          "beast_authority_dan4",
+          "beast_authority_1john5",
+          "beast_authority_john12",
+          "beast_authority_eph1",
+          "beast_authority_1cor15",
+          "beast_authority_heb2",
+          "beast_authority_rev11",
+          "beast_authority_rev17",
+          "beast_authority_john8",
+          "beast_authority_heb10"
         ],
         "open_questions": [
           "Define an independently testable precursor threshold before evaluating further institutional changes.",
           "Assess the future government claims separately when actual observations are available; avoid counting overlapping aspects twice.",
           "Compare alternative interpretations of Revelation's imperial imagery in more full-text scholarship; the Oxford chapter was accessed as an abstract.",
-          "If specific data-centre or UBI programmes are alleged, identify their jurisdiction, powers, ownership and demonstrated relationship to a global ruler."
+          "If specific data-centre or UBI programmes are alleged, identify their jurisdiction, powers, ownership and demonstrated relationship to a global ruler.",
+          "Specify whether Satanic authority means ultimate sovereignty, delegated political power or moral influence, and defend the distinction using the full relevant biblical context.",
+          "Identify independently testable evidence for the asserted future transition, including a deadline or precursor criteria, rather than assuming it on the basis of Revelation."
         ]
       },
       "related_claims": [
