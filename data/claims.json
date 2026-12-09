@@ -916,6 +916,93 @@
       "title": "John Wesley — Free Grace, sermon 128 (eighteenth century)",
       "url": "https://corpus.historyofmethodism.com/jw/sermons/110",
       "access_note": "Primary sermon against a particular predestinarian doctrine. Editions differ on sermon dating; the polemic is not an explicit interpretation of 1 Timothy 4 and does not establish that all Calvinists or Arminians condemn one another."
+    },
+    "messiah_original": {
+      "title": "According to the Scriptures — Last Days Prophecies, entry 11 and explanatory note",
+      "url": "https://www.accordingtothescriptures.org/prophecy/lastdaysprophecies.html",
+      "access_note": "Table and inline explanatory note retrieved 2026-12-09; table identifies anointed ones, note appeals to New Age teachings without naming movements or supplying comparative statistics. Page indicates last update 11/1/2015."
+    },
+    "messiah_matthew": {
+      "title": "Vatican — Matthew 24 (New American Bible), text and notes",
+      "url": "https://www.vatican.va/archive/ENG0839/_PVX.HTM"
+    },
+    "messiah_intro": {
+      "title": "USCCB — Introduction to Matthew",
+      "url": "https://bible.usccb.org/bible/matthew/0",
+      "access_note": "Discusses Markan priority and composition after 70 CE, probably at least a decade later."
+    },
+    "messiah_greek": {
+      "title": "Bible Hub — Matthew 24:5 Greek text analysis",
+      "url": "https://biblehub.com/text/matthew/24-5.htm"
+    },
+    "messiah_net": {
+      "title": "NET Bible — Matthew 24:4–5 and translation note",
+      "url": "https://classic.net.bible.org/passage.php?passage=mat+24%3A4%2C5"
+    },
+    "messiah_mark": {
+      "title": "Critical Dictionary of Apocalyptic and Millenarian Movements — Mark 13 / Little Apocalypse",
+      "url": "https://www.cdamm.org/articles/little-apocalypse",
+      "access_note": "Historical context and the possibility that the warning addresses rival claims familiar to Mark's audience."
+    },
+    "messiah_jewish": {
+      "title": "Critical Dictionary of Apocalyptic and Millenarian Movements — Early Jewish Messiahs",
+      "url": "https://www.cdamm.org/articles/early-jewish-messiahs",
+      "access_note": "Distinguishes royal and messianic pretensions from explicit titles; discusses pre-Christian and first-century figures."
+    },
+    "messiah_sign": {
+      "title": "Critical Dictionary of Apocalyptic and Millenarian Movements — Early Jewish Sign Prophets",
+      "url": "https://www.cdamm.org/articles/early-jewish-sign-prophets",
+      "access_note": "Distinguishes prophetic leaders from royal claimants; warns against equating the categories."
+    },
+    "messiah_josephus": {
+      "title": "Josephus — Antiquities of the Jews, Book XX, 97–98 and 169–172",
+      "url": "https://penelope.uchicago.edu/josephus/ant-20.html",
+      "access_note": "Late first-century account of Theudas and the Egyptian, not evidence that they explicitly claimed to be Jesus or spoke in his name."
+    },
+    "messiah_title": {
+      "title": "Critical Dictionary of Apocalyptic and Millenarian Movements — Messiah",
+      "url": "https://www.cdamm.org/articles/messiah",
+      "access_note": "Explains historical meanings of the title; discusses Bar Kokhba's later rabbinic designation and other traditions."
+    },
+    "messiah_sabbatai": {
+      "title": "YIVO Encyclopedia of Jews in Eastern Europe — Sabbatianism",
+      "url": "https://encyclopedia.yivo.org/article.aspx/sabbatianism",
+      "access_note": "Documents the seventeenth-century Jewish messianic movement and surviving evidence of enthusiasm in 1665–1666."
+    },
+    "messiah_moon": {
+      "title": "Los Angeles Times (1990) — Moon Proclaims Himself 'Messiah'",
+      "url": "https://www.latimes.com/archives/la-xpm-1990-08-18-ca-680-story.html",
+      "access_note": "Contemporary press report of self-designation, not proof of supernatural authority or intent to deceive."
+    },
+    "messiah_koresh": {
+      "title": "Sarah Harvey (2021) — David Koresh and the Branch Davidians, CDAMM",
+      "url": "https://www.cdamm.org/articles/koresh-davidians",
+      "access_note": "Documents the distinct claim to be the Christ for the Last Days, not a reincarnation of Jesus, and followers' acceptance."
+    },
+    "messiah_inri": {
+      "title": "National Geographic (2017) — This Man Claims He Is Jesus Christ Reincarnated",
+      "url": "https://www.nationalgeographic.com/photography/article/jesus-messiah-faith-social-media",
+      "access_note": "Reports INRI Cristo's self-identification since 1979 and a resident community of twelve disciples in 2017; not a current census."
+    },
+    "messiah_acim": {
+      "title": "A Course in Miracles — Workbook, What Is the Christ?",
+      "url": "https://lesson-stage.acim.org/en/chapters/what-is-6",
+      "access_note": "Primary teaching describes Christ as a shared spiritual Self; does not show exclusive personal messiahship."
+    },
+    "messiah_bailey": {
+      "title": "Religions (2025) — Medical Men in the New Age: Alice Bailey's Impact on Contemporary Energy Healing",
+      "url": "https://www.mdpi.com/2077-1444/16/5/643",
+      "access_note": "Historical context for modern New Age spirituality and its Theosophical antecedents; not a census of messianic claimants."
+    },
+    "messiah_shincheonji": {
+      "title": "Critical Dictionary of Apocalyptic and Millenarian Movements — Shincheonji Church of Jesus",
+      "url": "https://www.cdamm.org/articles/shincheonji-church-of-jesus",
+      "access_note": "Example of a leader claiming privileged interpretation rather than an automatic claim to be Jesus or the Messiah."
+    },
+    "messiah_dajjal": {
+      "title": "Critical Dictionary of Apocalyptic and Millenarian Movements — Dajjal",
+      "url": "https://www.cdamm.org/articles/dajjal",
+      "access_note": "Islamic expectation of a deceptive rival messiah; later tradition, not independent evidence for a pre-Christian parallel or borrowing."
     }
   },
   "claims": [
@@ -2472,7 +2559,7 @@
       "source_group": "last_days",
       "source_number": 11,
       "title": "Messianic claimants",
-      "source_claim_summary": null,
+      "source_claim_summary": "Entry 11 predicts multiple people claiming to be Christ or anointed ones, citing Matthew 24:5. Its inline note appeals specifically to modern New Age groups teaching that their adherents can also be Christ, deriving Christ from anointed one. The note names no specific movement or quantitative evidence. This reading must be evaluated separately from literal rival messiahship.",
       "poster_claim_summary": null,
       "scripture_as_cited": [
         {
@@ -2480,16 +2567,210 @@
           "url": "https://www.biblegateway.com/passage/?search=Matthew+24%3A5&version=NRSVUE"
         }
       ],
-      "research_status": "not_reviewed",
+      "research_status": "draft",
       "assessment": {
-        "textual_support": "not_assessed",
-        "fulfilment": "not_assessed",
-        "evidential_value": "not_assessed",
-        "issues": []
+        "textual_support": "explicitly_supported",
+        "fulfilment": "partial",
+        "evidential_value": "not_established",
+        "issues": [
+          "scope_expansion",
+          "semantic_equivocation",
+          "undefined_measurement",
+          "ordinary_foreseeability",
+          "non_distinctive_prediction",
+          "unestablished_eschatological_timing",
+          "retrospective_interpretation",
+          "temporal_selection_bias",
+          "media_visibility_incidence_conflation",
+          "construct_validity",
+          "circular_reasoning",
+          "overlapping_claims",
+          "denominational_relativity",
+          "potential_self_fulfilment"
+        ],
+        "standard_review": {
+          "version": "1.2.0",
+          "criteria": {
+            "P1": {
+              "status": "satisfied",
+              "reason": "Matthew explicitly predicts multiple claimants to messiahship in Jesus' name and their success in misleading people. The modern New Age interpretation and an increasing frequency are additional claims.",
+              "source_ids": [
+                "messiah_greek",
+                "messiah_matthew",
+                "messiah_original"
+              ]
+            },
+            "P2": {
+              "status": "satisfied",
+              "reason": "The written Gospel predates the modern examples; priority over first-century rival movements and the historical origin of the saying are not established simply by its narrative setting.",
+              "source_ids": [
+                "messiah_intro",
+                "messiah_mark",
+                "messiah_inri"
+              ]
+            },
+            "P3": {
+              "status": "not_satisfied",
+              "reason": "Many supplies no numerical threshold, rate, geography or independently dated modern interval; the source expands messiahship into shared spiritual anointing.",
+              "source_ids": [
+                "messiah_greek",
+                "messiah_original",
+                "messiah_acim"
+              ]
+            },
+            "P4": {
+              "status": "not_satisfied",
+              "reason": "No pre-specified modern failure condition or denomination-independent criterion of false messiahship is supplied.",
+              "source_ids": [
+                "messiah_matthew",
+                "messiah_title",
+                "messiah_original"
+              ]
+            },
+            "F1": {
+              "status": "satisfied",
+              "reason": "Multiple documented individuals made claims to messianic or Christ status, some with followers. This supports the observable component, without settling the theological truth of the claims.",
+              "source_ids": [
+                "messiah_moon",
+                "messiah_koresh",
+                "messiah_inri"
+              ]
+            },
+            "F2": {
+              "status": "not_satisfied",
+              "reason": "The cases are genuine broad correspondence but the number misled, theological falsity, specific New Age correspondence and uniquely modern timing are not established.",
+              "source_ids": [
+                "messiah_matthew",
+                "messiah_acim",
+                "messiah_inri",
+                "messiah_koresh"
+              ]
+            },
+            "E1": {
+              "status": "not_satisfied",
+              "reason": "Messianic expectations and rival religious leadership existed in the ancient setting; biblical expectations may themselves shape later claimants.",
+              "source_ids": [
+                "messiah_jewish",
+                "messiah_mark",
+                "messiah_koresh"
+              ]
+            },
+            "E2": {
+              "status": "uncertain",
+              "reason": "Independent reporting and historical scholarship verify claimants and followers, not the full prophetic and eschatological interpretation.",
+              "source_ids": [
+                "messiah_moon",
+                "messiah_inri",
+                "messiah_koresh"
+              ]
+            },
+            "E3": {
+              "status": "not_satisfied",
+              "reason": "The argument risks category conflation, retrospective selection, increased visibility mistaken for prevalence, overlapping predictions and assuming Christian orthodoxy to determine deception.",
+              "source_ids": [
+                "messiah_sign",
+                "messiah_acim",
+                "messiah_original",
+                "messiah_mark"
+              ]
+            }
+          }
+        }
       },
-      "analysis": null,
-      "related_claims": [],
-      "reviewed_on": null
+      "analysis": {
+        "biblical_context": [
+          {
+            "reference": "Matthew 24:1-14",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2024%3A1-14&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 24:23-36",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2024%3A23-36&version=NRSVUE"
+          },
+          {
+            "reference": "Mark 13:1-13",
+            "url": "https://www.biblegateway.com/passage/?search=Mark%2013%3A1-13&version=NRSVUE"
+          },
+          {
+            "reference": "Mark 13:21-32",
+            "url": "https://www.biblegateway.com/passage/?search=Mark%2013%3A21-32&version=NRSVUE"
+          },
+          {
+            "reference": "Luke 21:5-9",
+            "url": "https://www.biblegateway.com/passage/?search=Luke%2021%3A5-9&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 16:13-20",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2016%3A13-20&version=NRSVUE"
+          },
+          {
+            "reference": "John 4:25-26",
+            "url": "https://www.biblegateway.com/passage/?search=John%204%3A25-26&version=NRSVUE"
+          },
+          {
+            "reference": "Isaiah 45:1",
+            "url": "https://www.biblegateway.com/passage/?search=Isaiah%2045%3A1&version=NRSVUE"
+          },
+          {
+            "reference": "1 John 2:18-23",
+            "url": "https://www.biblegateway.com/passage/?search=1%20John%202%3A18-23&version=NRSVUE"
+          },
+          {
+            "reference": "2 Corinthians 1:21-22",
+            "url": "https://www.biblegateway.com/passage/?search=2%20Corinthians%201%3A21-22&version=NRSVUE"
+          },
+          {
+            "reference": "1 John 2:20-27",
+            "url": "https://www.biblegateway.com/passage/?search=1%20John%202%3A20-27&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 7:15-23",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%207%3A15-23&version=NRSVUE"
+          }
+        ],
+        "text_summary": "Matthew 24:5 explicitly anticipates numerous individuals coming in Jesus' name, claiming messiahship, and misleading many. This is a genuine prediction, not merely a description retrofitted into a future tense. However, the statement does not specify increasing incidence, a minimum count, a comparison period, a geographical distribution, New Age spirituality, or a date. The wider discourse distinguishes false messiahs and false prophets (24:23–24); verses 6–8 warn that troubles do not yet constitute the end. Multiple modern self-designations as Christ are documented. That observable correspondence deserves credit without automatically identifying present times as the predicted era.",
+        "literary_historical_context": "The Olivet discourse begins with the temple buildings and their predicted destruction (Matthew 24:1–2). The disciples ask about the timing, Jesus' coming and the end of the age (24:3). The warning about rival messiahs precedes wars and other troubles; verse 34 relates the discourse to this generation, while verse 36 denies knowledge of the precise day and hour. Mark 13:5–6 and Luke 21:8 contain parallel warnings; Luke explicitly cautions against following those announcing imminent timing. Interpretations differ about the relation of Jerusalem's destruction, the first-century audience and a future return. Treating every parallel as an independent forecast ignores literary dependence: Markan priority is widely accepted, and the USCCB introduction dates Matthew after 70 CE, probably at least a decade later. The narrative attributes the saying to Jesus around 30 CE; that attribution alone does not establish its wording before the rival movements of the following decades. A historical Jesus may have issued such a warning, but this is a distinct question from the dating of the written text.\n\nMessianic ideas and contested royal authority were familiar in Second Temple Judaism. Biblical usage includes anointed kings and Cyrus in Isaiah 45:1; some later Jewish texts anticipate a Davidic deliverer. Josephus describes figures such as Athronges (4 BCE), who assumed royal authority, Theudas (mid-40s CE), who presented himself as a prophet, and the Egyptian (50s CE), associated with a promised sign and political deliverance. These cases are historical context, not all explicit Messiah claimants. Josephus generally does not record their self-identification using that title, much less claims in Jesus' name. Modern scholarship distinguishes royal aspirants and sign prophets; some roles overlap. Their existence demonstrates that rival religious authority and hopes of deliverance were already culturally intelligible, not that every ancient example fulfils Matthew 24:5.\n\nThe later designation of Bar Kokhba as messiah, attributed to Rabbi Aqiba in rabbinic tradition, illustrates a second-century Jewish movement (132–135/136 CE), but the surviving literary designation is not an unambiguous contemporary self-claim and the movement was not Christian. Sabbatai Zevi's seventeenth-century Jewish messianic movement attracted widespread enthusiasm, particularly in 1665–1666. These are historical comparators: they show that messianic claims are not confined to recent decades, but do not necessarily meet the requirement of coming in Jesus' name.",
+        "original_language": "The Greek reads πολλοὶ γὰρ ἐλεύσονται ἐπὶ τῷ ὀνόματί μου λέγοντες, ἐγώ εἰμι ὁ χριστός, καὶ πολλοὺς πλανήσουσιν. The definite article in ὁ χριστός identifies the Christ or Messiah, not merely a person who has received anointing. The adjective πολλοί describes many individuals, with no numerical threshold; the verb πλανάω describes leading astray or misleading, without establishing deliberate fraud in every case. The title χριστός corresponds to the Hebrew notion of an anointed one, but an etymological gloss does not exhaust its contextual meaning. Matthew 24:23–24 explicitly distinguishes rival messiahs and prophets. Mark 13:6 and Luke 21:8 use the shorter I am formulation; Matthew makes the title explicit. Ordinary Christian believers are themselves described as anointed in 2 Corinthians 1:21 and 1 John 2:20,27; this is not equivalent to claiming to be the Messiah.",
+        "interpretation": "The source's New Age example requires a semantic step: it moves from individual rival claims to messiahship to teachings that Christ may represent an identity, state of consciousness or quality shared by many people. A Course in Miracles offers a concrete primary-text example: its workbook describes Christ as the spiritual Self shared by people. This supports the existence of the kind of teaching the source mentions, but does not show that each adherent claims to be the unique Messiah. The historical literature on Alice Bailey also situates New Age spirituality in earlier Theosophical developments rather than a phenomenon appearing suddenly in one modern year. It is not a count of persons who claim to be Jesus or his messianic replacement.\n\nDistinguish at least four categories: an individual claiming to be Jesus returned or reincarnated; an individual claiming a distinct messianic role in Christian eschatology; a Jewish messianic claimant not acting in Jesus' name; and a teacher describing a universal Christ identity or anointing. A fifth category is a prophet or privileged scriptural interpreter who does not claim messiahship, as scholarship on Shincheonji illustrates. These categories may overlap in particular movements but must not be conflated. The label false also presupposes a theological judgment; documented self-identification or followers' conviction is empirically different from determining the truth of a supernatural claim. Particular failed, testable predictions can be evaluated independently without presuming the truth of an entire competing religion.",
+        "empirical_verification": "Several modern examples are well documented. A contemporary Los Angeles Times report in August 1990 records Sun Myung Moon's public claim to be the Messiah. Sarah Harvey's study of the Branch Davidians documents David Koresh's claim to be the Christ for the Last Days and the Lamb of Revelation, and followers' acceptance of his special role. Importantly, Koresh did not claim to be a reincarnation of Jesus. National Geographic's July 2017 reporting documents Brazilian INRI Cristo's claim to be Jesus reborn, dating his reported awakening to 1979, and a resident community of twelve disciples at the time of reporting. These are clear examples of modern messianic self-designation; they are stronger evidence for the observable part of the prediction than a general reference to New Age ideas. They are not measurements of current membership, a comprehensive global count, or independent proof that the followers were spiritually deceived.\n\nThe ancient and early modern examples show a long history of messianic expectation and claimants. However, surviving documentation is unequal across eras and regions; ancient polemical descriptions do not establish all the exact claims their subjects made. Modern media, literacy, communications and population size affect discoverability and the number of people exposed to movements. No comparable historical global dataset defining a claimant, a follower, deception and a denominator was identified in the sources reviewed here. Thus multiple modern examples are documented, but no unique modern concentration or accelerating trend has been demonstrated. A timeline is appropriate; a numerical trend graph made from selected examples would be misleading. A Course in Miracles demonstrates a shared-Christ teaching, not how many people profess exclusive messiahship or when such teachings peaked.",
+        "logical_analysis": "A forecast of rival religious leaders emerging within a movement that already has messianic expectations is not inherently improbable. Early Jewish history shows familiar models of divine deliverance and contested authority; Mark 13 can be read in light of rival claims familiar to its audience. Later religious leaders may explicitly draw on the very scriptures and expectations under examination, as Koresh's interpretation of Revelation illustrates. This is a plausible ordinary mechanism of culturally mediated correspondence, not evidence that any individual deliberately acted to fulfil Matthew's warning. The existence of the prediction may shape the religious environment in which subsequent claims arise.\n\nThere is a construct validity problem if being anointed, teaching a shared Christ identity, receiving revelation, claiming royal messiahship, claiming to be Jesus and deceiving followers are counted interchangeably. There is also potential circularity if rival claimants are classified as false solely because Christianity's central claims are assumed true, and that classification is then used as evidence for those same claims. Historical research can document what people say and how others respond; independent evidence for falsehood or deception must be specified. Sincerity is not proof of truth and a false belief need not involve intentional fraud.\n\nTemporal selection bias arises if only recent examples are counted while previous centuries are ignored. Conversely, ancient analogues should not be misclassified as exact Christian claimants to artificially inflate earlier counts. Many is not the same as more than before. To claim an increase, define cases consistently, establish comparable observation periods, adjust for population and source coverage, and predefine what would count against the claim. The text itself supplies no such quantitative trend. The same individual or movement may feature in LD-024, LD-025 and LD-026; overlapping claims should not be tallied as independent confirmations. Other religions also anticipate deceptive eschatological rivals, for example the Islamic Dajjal tradition, although its later date means it is not evidence that this particular idea predates Matthew.",
+        "counterargument": "A defender can correctly argue that Matthew does not require an increasing rate: it predicts many claimants, so repeated documented examples genuinely support the behavioural component even if similar phenomena existed earlier. A defender might also read Christ in a broad sense or regard teachings about a shared Christ as undermining the uniqueness of Jesus. Such interpretations can be discussed fairly, but require a separate argument that these teachings amount to the claim actually described in Matthew 24:5. A future concentrated fulfilment is possible under some eschatological readings; it cannot yet be scored as observed. If a claimant makes a specific demonstrably failed prediction, that could support a narrower assessment of misleading teaching. The current case evidence does not establish a common quantitative threshold of many misled, a precise date or supernatural foreknowledge.",
+        "conclusion": "The warning about multiple messianic claimants is explicit. Modern self-designations as Christ or Messiah and the existence of followers are independently documented, so this observable correspondence is credited, not disputed. The original source's broader New Age interpretation has a real doctrinal analogue but is not semantically identical to exclusive messiahship. Ancient and early modern comparators demonstrate the longstanding cultural setting; an increase in claimants or a uniquely modern eschatological interval has not been established. The full claim of misleading messianic rivals as a distinctive present-day sign therefore receives partial correspondence. The narrower occurrence claim is supported, while extraordinary predictive significance is not established.",
+        "source_ids": [
+          "messiah_original",
+          "messiah_matthew",
+          "messiah_intro",
+          "messiah_greek",
+          "messiah_net",
+          "messiah_mark",
+          "messiah_jewish",
+          "messiah_sign",
+          "messiah_josephus",
+          "messiah_title",
+          "messiah_sabbatai",
+          "messiah_moon",
+          "messiah_koresh",
+          "messiah_inri",
+          "messiah_acim",
+          "messiah_bailey",
+          "messiah_shincheonji",
+          "messiah_dajjal"
+        ],
+        "open_questions": [
+          "Establish exact counts and definitions only if a comparable longitudinal dataset can be located; no trend is inferred from this illustrative sample.",
+          "If evaluating the original New Age reading, specify which teachings and adherents meet the contextual meaning of the Messiah, rather than counting all uses of Christ or anointing.",
+          "Investigate whether particular claimant assertions are independently testable and false; distinguish mistaken conviction, intentional deception and religious disagreement.",
+          "Separate first-century, future and combined eschatological readings, and avoid treating the narrative setting as independent proof of the saying's date."
+        ]
+      },
+      "related_claims": [
+        "LD-010",
+        "LD-023",
+        "LD-024",
+        "LD-025",
+        "LD-026"
+      ],
+      "reviewed_on": "2026-12-09"
     },
     {
       "id": "LD-012",
