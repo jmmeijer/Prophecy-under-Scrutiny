@@ -1994,5 +1994,61 @@
     "title": "USCCB — Mark 16, textual note on the longer ending",
     "url": "https://bible.usccb.org/bible/mark/16",
     "access_note": "Discusses the longer ending as non-Markan and attested by the second century; distinguishes canonical reception from authorship."
+  },
+  "mp_shem_gen": {
+    "title": "Genesis 9:18-29 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis%209%3A18-29&version=NRSVUE",
+    "access_note": "Passage retrieved 2026-12-09."
+  },
+  "mp_shem_table": {
+    "title": "Genesis 10:21-32 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis%2010%3A21-32&version=NRSVUE",
+    "access_note": "Passage retrieved 2026-12-09."
+  },
+  "mp_shem_line": {
+    "title": "Genesis 11:10-26 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A10-26&version=NRSVUE",
+    "access_note": "Passage retrieved 2026-12-09."
+  },
+  "mp_shem_luke": {
+    "title": "Luke 3:23-38 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Luke%203%3A23-38&version=NRSVUE",
+    "access_note": "Passage retrieved 2026-12-09."
+  },
+  "mp_shem_matt": {
+    "title": "Matthew 1:1-17 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A1-17&version=NRSVUE",
+    "access_note": "Passage retrieved 2026-12-09."
+  },
+  "mp_shem_ex": {
+    "title": "Exodus 25:8-9 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Exodus%2025%3A8-9&version=NRSVUE",
+    "access_note": "Passage retrieved 2026-12-09."
+  },
+  "mp_shem_john": {
+    "title": "John 1:1-18 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John%201%3A1-18&version=NRSVUE",
+    "access_note": "Passage retrieved 2026-12-09."
+  },
+  "mp_shem_note": {
+    "title": "According to the Scriptures — entry 5 and explanatory note",
+    "url": "https://www.accordingtothescriptures.org/prophecy/353prophecies.html",
+    "role": "claimant",
+    "access_note": "Retrieved 2026-12-09. Note expressly asks whether the claim is foretold; entertains Japheth and God as subjects of the dwelling clause."
+  },
+  "mp_shem_net": {
+    "title": "NET Bible — Genesis 9, translation notes 59–64",
+    "url": "https://www.biblegateway.com/passage/?search=Gen+9+&version=NET",
+    "access_note": "Discusses Hebrew wordplay, jussive forms, ambiguity of subject and possible divine-presence realizations, including the tabernacle."
+  },
+  "mp_shem_usccb": {
+    "title": "USCCB — Genesis 9, text and notes",
+    "url": "https://bible.usccb.org/bible/genesis/9",
+    "access_note": "Notes family and territorial context of the oracle and wordplay on Japheth."
+  },
+  "mp_shem_ivp": {
+    "title": "IVP New Testament Commentary — The Genealogy of Jesus (3:23–38)",
+    "url": "https://classic.biblegateway.com/resources/ivp-nt/Genealogy-Jesus",
+    "access_note": "Christian commentary discussing literary purpose, competing genealogies and uncertain harmonisations."
   }
 }

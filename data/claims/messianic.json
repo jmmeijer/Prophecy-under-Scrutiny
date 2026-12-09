@@ -846,7 +846,7 @@
     "source_group": "messianic",
     "source_number": 5,
     "title": "Shem's God as his descendant",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Shem's God as his descendant.",
+    "source_claim_summary": "The source claims that Shem's God would become his descendant, citing Luke 3:23–36. Its note explicitly questions whether this is foretold and offers two readings: Japheth participates in Shem's spiritual blessings through Christ, or God dwells among Shem's descendants culminating in Christ's incarnation.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -860,16 +860,182 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A23-36&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "unsupported_necessity_claim",
+        "internal_counterexample",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Noah's blessing is forward-looking, but neither possible subject of the dwelling clause entails God becoming a human descendant of Shem.",
+            "source_ids": [
+              "mp_shem_gen",
+              "mp_shem_net",
+              "mp_shem_note"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis and its pre-Christian Greek translation predate the first-century alleged outcome. This establishes priority of the underlying text, not priority of the specific incarnation reading.",
+            "source_ids": [
+              "mp_day",
+              "mp_shem_gen"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The passage supplies neither an incarnation nor a specified Messiah, date, place of birth or distinctive individual. Even the subject of the dwelling clause is ambiguous.",
+            "source_ids": [
+              "mp_shem_gen",
+              "mp_shem_net"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The claimant accepts two different readings and does not specify what would falsify the incarnation interpretation independently of later Christian theology.",
+            "source_ids": [
+              "mp_shem_note",
+              "mp_shem_ex"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Luke supplies a genealogy and John a theological incarnation claim, not independent evidence of Shem's historical existence, Jesus' descent from him or Jesus' deity. The ancestry through Joseph also requires reconciliation with the virgin-birth claim and Matthew's different genealogy.",
+            "source_ids": [
+              "mp_shem_luke",
+              "mp_shem_matt",
+              "mp_shem_john",
+              "mp_luke_birth",
+              "mp_shem_ivp"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Even granting the genealogy and incarnation, the text does not independently require that God become Shem's descendant. The alternative Japheth reading concerns a different proposed outcome.",
+            "source_ids": [
+              "mp_shem_gen",
+              "mp_shem_note",
+              "mp_shem_ex"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Shem's descent covers many peoples and individuals in Genesis; membership in that broad lineage is not distinctive. An extraordinary incarnation claim is not an explicit condition in the earlier text.",
+            "source_ids": [
+              "mp_shem_table",
+              "mp_shem_line",
+              "mp_shem_gen"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Luke's primeval genealogy incorporates earlier scriptural names and the incarnation interpretation depends on later Christian theology. This is not independent genealogical corroboration. Direct dependence on the specific oracle is not established.",
+            "source_ids": [
+              "mp_shem_line",
+              "mp_shem_luke",
+              "mp_shem_john"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The ordinary territorial reading, divine-presence traditions without incarnation and retrospective Christian interpretation account for the wording and later associations without predictive foreknowledge.",
+            "source_ids": [
+              "mp_shem_gen",
+              "mp_shem_net",
+              "mp_shem_ex",
+              "mp_shem_note"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 9:18-29",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%209%3A18-29&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 10:21-32",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2010%3A21-32&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 11:10-26",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A10-26&version=NRSVUE"
+        },
+        {
+          "reference": "Exodus 25:8-9",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus%2025%3A8-9&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3:23-38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%203%3A23-38&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:26-38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201%3A26-38&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:1-17",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A1-17&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:18-25",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A18-25&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:1-18",
+          "url": "https://www.biblegateway.com/passage/?search=John%201%3A1-18&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Noah curses Canaan and pronounces blessings concerning Shem and Japheth. Genesis 9:27 expresses a wish for Japheth's enlargement and dwelling in Shem's tents; the grammatical subject of the latter clause is disputed. Neither reading explicitly describes divine birth or descent. Luke 3:23–38 lists Shem among the ancestors attributed to Jesus through Joseph. The source's claim requires both historical ancestry and divine identity, neither established by the genealogy alone.",
+      "literary_historical_context": "Genesis 9:18–29 recounts Noah's drunkenness, Ham seeing his nakedness, and Shem and Japheth covering him. Noah's response concerns the brothers and their descendants, with Canaan repeatedly assigned a subordinate status. Genesis 10 then presents the distribution of peoples and territories through Noah's family; Genesis 11 traces a line from Shem to Abram. This provides a natural literary setting for the blessings and territorial or relational language. The oracle can be read as an origin story explaining relations among peoples known to the author; a forward-looking narrative form does not establish that it was written before all the relations it describes. No assumption of the historical reality of Noah, his flood or his family is needed for the textual analysis. Luke places the genealogy between Jesus' baptism and temptation and extends the line to Adam and God, fitting its wider literary emphasis on sonship and humanity.",
+      "original_language": "Genesis 9:26 is rendered in the NRSVUE as a blessing on Shem by Noah's God; the Masoretic wording is conventionally rendered as a blessing of YHWH, the God of Shem (as in the KJV used by the source). Neither translation states a genealogical relationship between God and Shem. In verse 27 the verb yaft (may he enlarge) plays on the name Yephet (Japheth); the dwelling clause uses a third-person masculine singular form of shakhan (to dwell), with no newly explicit subject. The NET notes identify both God and Japheth as possible subjects and read the form as jussive in context. The traditional reading with Japheth coheres with the blessing of the two brothers, while retention of God as grammatical subject and scriptural language about divine presence support the other reading. The Hebrew neither uses a term for divine incarnation nor says that the one dwelling is born to Shem's descendants. Ambiguity of the subject does not make all subsequent interpretations equally well supported.",
+      "interpretation": "The source's expanded note recognizes both readings. On the Japheth reading it infers Gentile participation in spiritual blessings mediated through Jesus; however, neither Gentiles as a religious category nor Jesus is named in the oracle, and Genesis does not equate every non-Israelite with Japheth (other peoples descend from Shem and Ham). On the God reading the author sees a progression toward the Word becoming flesh and dwelling among humanity (John 1:14). But dwelling among descendants is not the same as becoming their descendant. Exodus 25:8–9 expressly depicts God dwelling among Israel by means of a sanctuary, offering a realization of divine presence without incarnation; the NET notes acknowledge this alternative. Granting the preferred divine-subject reading does not establish the narrower incarnation claim. The text is genuinely forward-looking as a blessing; the objection is to its alleged specific predictive content, not the existence of any future-oriented language.",
+      "empirical_verification": "Luke 3:23–38 identifies Joseph, Heli, Nathan, David, Abraham, Shem and Noah in the line attributed to Jesus. The genealogy reuses scriptural ancestral material, including the Shem-to-Abraham line found in Genesis 11, and is not an independent record of the existence or biological descent of the primeval patriarchs. Luke includes Cainan between Arphaxad and Shelah, absent from the Hebrew-based NRSVUE text of Genesis 11:12; textual traditions differ, so this alone is not proof of fabricated ancestry. The cited genealogy names Joseph, whereas Luke 1:26–38 and Matthew 1:18–25 present conception without Joseph's biological paternity. Matthew 1 traces the royal line through Solomon rather than Nathan and names Jacob rather than Heli as Joseph's father. Legal descent, adoption, levirate marriage and a maternal genealogy are proposed reconciliations, not independently documented resolutions. The genealogies do not disprove Shem descent, but they do not establish it as verified biological fact. Even independently confirmed descent would establish only ancestry, not divine incarnation. John 1 supplies theological claims about the Word, not independent verification of deity.",
+      "logical_analysis": "The central inference is invalid: dwelling among a family or its descendants does not entail becoming a member by birth. Even on the God-as-subject reading, Exodus 25:8 supplies a direct scriptural counterexample. The original source asks whether the proposed outcome is foretold and treats both readings as agreeing with Christianity, but consistency with a later belief is not equivalent to uniquely predicting that belief. A later interpreter who already accepts the incarnation can retrospectively connect it to divine dwelling; a genealogy incorporating Genesis can then be offered as confirmation. This risks begging the question when Jesus' deity is assumed in the interpretation and the resulting interpretation is used to establish divine inspiration or deity. The texts are not independent confirmations of the proposed supernatural outcome. Luke's dependence on earlier scriptural genealogical material is evident at the level of shared names and sequence, but direct dependence on Genesis 9:26–27 is not established. The broad Shem lineage is also non-distinctive: within Genesis many peoples descend from Shem, not just Jesus or Israel. No unique messianic selection criterion is provided. If the two alternative readings concern different outcomes (Gentile participation and incarnation), they cannot be credited interchangeably as fulfilment of the same specifically worded claim.",
+      "counterargument": "A Christian canonical reading can reasonably favour God as the subject of the dwelling clause, invoke the wider biblical theme of God dwelling with Israel, and see John 1:14 as its culmination. The NET notes explicitly consider both the tabernacle and Jesus' presence as realizations of the divine-presence reading. The source also interprets the Japheth reading as Gentile inclusion in Israel's spiritual inheritance. Those readings can have theological coherence, but neither provides the independently constrained prediction that Shem's God will become his biological descendant. A defender may understand Luke's genealogy as legal rather than biological, or as Mary's ancestry represented through Joseph; these are possible reconciliations, not explicit statements in Luke or independently established genealogical records. A legal genealogy could establish lineage within a particular social or theological framework if verified but would not itself establish biological ancestry or deity. Even granting all Christian theological premises and the claimed ancestry for argument's sake, the alleged prediction remains absent from the text.",
+      "conclusion": "Genesis 9:26–27 contains a blessing concerning Shem, Japheth and their descendants, not an established prediction of God becoming Shem's descendant. The source acknowledges two competing readings; neither requires incarnation, and the divine-presence reading has an alternative realization in the tabernacle tradition. Luke's genealogy is not independently verified and cannot establish deity. The claimed predictive fulfilment and evidential value are not demonstrated; this does not establish that Jesus' alleged ancestry or incarnation is false.",
+      "source_ids": [
+        "messianic",
+        "mp_shem_note",
+        "mp_shem_gen",
+        "mp_shem_table",
+        "mp_shem_line",
+        "mp_shem_net",
+        "mp_shem_usccb",
+        "mp_shem_ex",
+        "mp_shem_luke",
+        "mp_shem_matt",
+        "mp_shem_john",
+        "mp_shem_ivp",
+        "mp_luke_birth",
+        "mp_matt_birth",
+        "mp_day"
+      ],
+      "open_questions": [
+        "Assess the specific ancestral claims involving Abraham, Isaac, Jacob, Judah and David separately, distinguishing explicit lineage predictions from retrospective identifications and accounting for shared genealogical evidence.",
+        "Consider the textual history of the primeval genealogies and the divergent Gospel genealogies in a dedicated cross-claim analysis."
+      ]
+    },
+    "related_claims": [
+      "MP-001",
+      "MP-006",
+      "MP-007"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-006",
