@@ -639,7 +639,7 @@
     "source_group": "messianic",
     "source_number": 4,
     "title": "Enoch as a type of Jesus' ascension",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Enoch as a type of Jesus' ascension.",
+    "source_claim_summary": "The source presents Enoch's disappearance as an illustration of Christ's bodily ascension (Mark 16:19; Revelation 12:5), but its explanatory note concedes that Enoch may better illustrate the pre-tribulation rapture, then connects that reading to Christ through salvation theology and appeals to 1 Corinthians 10:11.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -657,16 +657,189 @@
         "url": "https://www.biblegateway.com/passage/?search=Revelation+12%3A5&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "internal_counterexample",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Genesis narrates a past disappearance, not a future messianic ascension; the claimant explicitly admits a competing typological reading.",
+            "source_ids": [
+              "mp_enoch_gen",
+              "mp_enoch_note"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis predates the first-century alleged outcome, as does its pre-Christian Greek translation. Textual priority does not establish that the specific interpretation predates the outcome.",
+            "source_ids": [
+              "mp_day",
+              "mp_enoch_gen"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No Messiah, future event, heavenly destination, bodily mechanism, timing or unique identifying detail is stated.",
+            "source_ids": [
+              "mp_enoch_gen",
+              "mp_enoch_heb"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The source can shift the purported referent from Jesus to the church without violating any explicit condition in Genesis. No independently specified success or failure condition is given.",
+            "source_ids": [
+              "mp_enoch_note",
+              "mp_enoch_gen"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Mark's secondary longer ending and Acts report ascension; Revelation presents a symbolic vision. These are evidence of Christian claims, not independently verified bodily transport to heaven.",
+            "source_ids": [
+              "mp_enoch_mark",
+              "mp_enoch_mark_tc",
+              "mp_enoch_acts",
+              "mp_enoch_rev"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Even granting the ascension, Enoch's disappearance without death and Jesus' departure after death and resurrection do not establish fulfilment of an independently identifiable prediction.",
+            "source_ids": [
+              "mp_enoch_gen",
+              "mp_enoch_heb",
+              "mp_enoch_rom",
+              "mp_enoch_mark"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A divine removal motif is shared by other narratives, including Elijah. The generic resemblance does not distinguish Jesus, and the miraculous character of the later claim cannot supply missing predictive specificity.",
+            "source_ids": [
+              "mp_enoch_gen",
+              "mp_enoch_elijah",
+              "mp_enoch_note"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The later Christian writers had access to Jewish scriptures and traditions; retrospective literary or theological reuse is a plausible alternative. Direct dependence on Genesis 5:24 in these particular fulfilment texts is not established, nor is independent verification of the alleged event.",
+            "source_ids": [
+              "mp_enoch_cor",
+              "mp_enoch_mark",
+              "mp_enoch_rev",
+              "mp_enoch_acts"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The argument presupposes divine typological intent, allows competing retrospective identifications, and selectively overlooks the tension with John 3:13. No discriminator between supernatural foreknowledge and ordinary literary reuse or interpretation is supplied.",
+            "source_ids": [
+              "mp_enoch_note",
+              "mp_enoch_cor",
+              "mp_enoch_john",
+              "mp_enoch_elijah"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 5",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%205&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 11:5",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%2011%3A5&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 10:1-11",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2010%3A1-11&version=NRSVUE"
+        },
+        {
+          "reference": "John 3",
+          "url": "https://www.biblegateway.com/passage/?search=John%203&version=NRSVUE"
+        },
+        {
+          "reference": "2 Kings 2:11",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Kings%202%3A11&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 16:9-20",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2016%3A9-20&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 12:1-6",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation%2012%3A1-6&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 6:9",
+          "url": "https://www.biblegateway.com/passage/?search=Romans%206%3A9&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 1:18",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation%201%3A18&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1:6-11",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%201%3A6-11&version=NRSVUE"
+        },
+        {
+          "reference": "Ephesians 4:8-10",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians%204%3A8-10&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Genesis 5:24 recounts God taking Enoch without specifying a destination. Hebrews 11:5 interprets this as avoidance of death. Mark 16:19 reports Jesus' departure into heaven after resurrection, while Revelation 12:5 depicts a child taken to God and his throne within a vision. Neither of the cited fulfilment passages explicitly identifies Enoch as a precursor.",
+      "literary_historical_context": "Genesis 5 is a genealogy from Adam to Noah. Its repeated death formula is interrupted in Enoch's entry, where God takes him instead. The narrative describes what happened to Enoch rather than announcing a future event. Compare Genesis 5:29, which actually contains a forward-looking statement about Noah. Hebrews 11:5 draws a lesson about Enoch's faith and avoidance of death. Mark 16:19 is part of the longer ending (16:9–20), generally regarded as secondary to Mark; its early reception and canonical status in many churches do not establish original authorship or eyewitness testimony. Revelation 12:1–6 is apocalyptic imagery, not a straightforward historical report. Acts 1:6–11 supplies an additional ascension narrative but does not identify Enoch as its prediction.",
+      "original_language": "The claimant appeals to Greek typos (τύπος; plural typoi in 1 Corinthians 10:6 and the adverb typikōs in 10:11 in the critical Greek text), a pattern or example. The underlying idea of example does not by itself entail a prediction. Genesis 5:24 uses the ordinary Hebrew verb for taking (laqach); the clause identifies God as agent but specifies neither heaven nor a mode of transport. The Greek terminology of the later passages cannot retroactively add those details to Genesis.",
+      "interpretation": "The source's own note concedes that Enoch may more appropriately illustrate the church's pre-tribulation rapture. It invokes 1 Corinthians 10:11 and then argues that believers can be raptured because Christ died, rose and ascended, citing Hebrews 11:5, Romans 6:9, Revelation 1:18, Acts 1:11 and Ephesians 4:10. This indirect soteriological connection is not a prediction in Genesis. In 1 Corinthians 10:1–11, Paul recounts the Exodus and wilderness events; verses 6–11 explicitly make them moral warnings against repeating Israel's conduct. Verse 4 also identifies the spiritual rock with Christ, demonstrating Christological rereading. Neither point licenses treating every earlier narrative as a prediction or establishes that Enoch specifically foretells Jesus' ascension. The proposed future rapture is itself not independently demonstrated and cannot be counted as fulfilled evidence.",
+      "empirical_verification": "The sources attest that early Christians proclaimed Jesus' ascension and exaltation. Acts narrates a witnessed departure, but the narrative is not independent confirmation that Jesus reached a supernatural destination. The longer ending of Mark is secondary, and Revelation's visionary symbolism does not independently verify physical transport. No independent evidence establishing the alleged supernatural event is presented. Even if the event were granted, the predictive-intent problem would remain.",
+      "logical_analysis": "Typology and predictive prophecy are different categories. The claim begs the question when divine inspiration is assumed in order to identify a past event as an intentionally designed type, and that identification is then offered as evidence of divine inspiration. A later author can use earlier scripture as a literary or theological model; retrospective association by a later interpreter also explains the resemblance without supernatural foreknowledge. Given the absence of an independently constrained prediction, these ordinary mechanisms are more parsimonious than assuming a divinely orchestrated prediction. Direct literary dependence of Mark 16:19 or Revelation 12:5 on Genesis 5:24 is not demonstrated and is not required for the objection. The typological interpretation is evidentially indistinguishable from these alternatives on the evidence presented. The source's competing rapture interpretation illustrates the lack of falsifiability. The comparison is selective: Enoch avoids death, whereas Jesus is said to die and subsequently rise. Moreover, John 3:13 states that no one has ascended into heaven except the Son of Man who descended from heaven. If Enoch is asserted to have bodily ascended to that same heaven before Jesus, this contradicts the plain universal statement in John. Genesis itself does not explicitly name heaven; denying Enoch went there would avoid that specific contradiction but weaken the claimed parallel. The tension is even clearer for Elijah, whose ascent into heaven is explicitly described in 2 Kings 2:11 (MP-055). Both source entries point to the same alleged outcome and cannot be treated as independent predictive successes merely because two retrospective parallels are offered.",
+      "counterargument": "A Christian reader may understand the whole canon as divinely ordered patterns, regard Jesus as the ultimate fulfilment of earlier motifs, and see Enoch's exemption from death as analogous to Jesus' post-resurrection immortality. The source itself makes this argument via Romans 6:9, Revelation 1:18 and Ephesians 4:10. It may also argue that John 3:13 concerns unique access to heavenly knowledge (see 3:11–12), distinguishes Jesus' heavenly origin from others being taken by God, or distinguishes heavenly destinations. Those readings deserve consideration, but the text does not explicitly make an exception for Enoch or Elijah. The agency distinction alone is insufficient because Mark and Acts also portray Jesus as being taken up, and 2 Kings explicitly describes Elijah ascending. John’s immediate context does support a focus on Jesus' authority to reveal heavenly things; this is a possible harmonisation, not an independently established resolution of the literal wording. Even if a harmonisation succeeds, none of these theological explanations converts the retrospective analogy into a specific advance prediction.",
+      "conclusion": "Genesis 5:24 is not an established messianic prediction. The source acknowledges interpretive ambiguity and appeals to a Pauline precedent for typology, not a textually constrained forecast. Retrospective interpretation and ordinary literary or theological reuse are adequate alternatives, and the claimed ascension creates an internal tension with John 3:13. Neither the predictive claim nor its fulfilment is demonstrated; this does not establish that the alleged event did not occur. No independent evidential value for divine inspiration is established.",
+      "source_ids": [
+        "messianic",
+        "mp_enoch_note",
+        "mp_enoch_gen",
+        "mp_enoch_heb",
+        "mp_enoch_cor",
+        "mp_enoch_john",
+        "mp_enoch_elijah",
+        "mp_enoch_mark",
+        "mp_enoch_rev",
+        "mp_enoch_rom",
+        "mp_enoch_rev1",
+        "mp_enoch_acts",
+        "mp_enoch_eph",
+        "mp_enoch_mark_tc",
+        "mp_day"
+      ],
+      "open_questions": [
+        "Assess Elijah's explicit ascent separately in MP-055 and compare the possible harmonisations of John 3:13.",
+        "Investigate pre-Christian Enoch traditions and the reception history of Genesis 5:24 if a more detailed typology study is undertaken."
+      ]
+    },
+    "related_claims": [
+      "MP-055"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-005",
