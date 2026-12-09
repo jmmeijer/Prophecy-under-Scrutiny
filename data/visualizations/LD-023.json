@@ -96,6 +96,91 @@
       ]
     },
     {
+      "id": "ld023-global-affiliation",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Global religious affiliation, 2010 and 2020",
+      "caption": "Pew Research Center (2025), printed p. 9. Revised comparable estimates for 2010 and 2020; rounding applies. Unaffiliated is not synonymous with atheist. The figures describe identification, not conviction, religious switching alone, or supernatural causation.",
+      "description": "Paired bars by affiliation and year. Christian share fell from 30.6 to 28.8 percent; Muslim share rose from 23.9 to 25.6 percent and the unaffiliated share rose from 23.3 to 24.2 percent. Buddhist share fell, while other categories changed little.",
+      "source_ids": [
+        "apostasy_pew_composition"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of world population",
+      "points": [
+        {
+          "label": "Christian — 2010",
+          "value": 30.6,
+          "note": "Revised 2010 estimate."
+        },
+        {
+          "label": "Christian — 2020",
+          "value": 28.8,
+          "note": "Comparable 2020 estimate."
+        },
+        {
+          "label": "Muslim — 2010",
+          "value": 23.9,
+          "note": "Revised 2010 estimate."
+        },
+        {
+          "label": "Muslim — 2020",
+          "value": 25.6,
+          "note": "Comparable 2020 estimate."
+        },
+        {
+          "label": "Unaffiliated — 2010",
+          "value": 23.3,
+          "note": "Revised 2010 estimate."
+        },
+        {
+          "label": "Unaffiliated — 2020",
+          "value": 24.2,
+          "note": "Comparable 2020 estimate."
+        },
+        {
+          "label": "Hindu — 2010",
+          "value": 15,
+          "note": "Revised 2010 estimate."
+        },
+        {
+          "label": "Hindu — 2020",
+          "value": 14.9,
+          "note": "Comparable 2020 estimate."
+        },
+        {
+          "label": "Buddhist — 2010",
+          "value": 4.9,
+          "note": "Revised 2010 estimate."
+        },
+        {
+          "label": "Buddhist — 2020",
+          "value": 4.1,
+          "note": "Comparable 2020 estimate."
+        },
+        {
+          "label": "Other religions — 2010",
+          "value": 2.2,
+          "note": "Revised 2010 estimate."
+        },
+        {
+          "label": "Other religions — 2020",
+          "value": 2.2,
+          "note": "Comparable 2020 estimate."
+        },
+        {
+          "label": "Jewish — 2010",
+          "value": 0.2,
+          "note": "Revised 2010 estimate."
+        },
+        {
+          "label": "Jewish — 2020",
+          "value": 0.2,
+          "note": "Comparable 2020 estimate."
+        }
+      ]
+    },
+    {
       "id": "ld023-regions",
       "type": "comparison",
       "section": "empirical_verification",
@@ -281,6 +366,42 @@
           "to": "result",
           "type": "assumes",
           "label": "Requires independent timing"
+        }
+      ]
+    },
+    {
+      "id": "ld023-evidence-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "Credit the observed correspondence",
+      "caption": "A positive finding for a broad prediction does not establish a supernatural explanation. The full modern claim is classified as partial correspondence.",
+      "description": "The prediction of some departures is explicit, actual departures are documented, the full causal and temporal interpretation remains unestablished, and distinctive evidential weight is low.",
+      "source_ids": [
+        "apostasy_greek",
+        "apostasy_pliny",
+        "apostasy_pew_switch",
+        "apostasy_pew_composition"
+      ],
+      "items": [
+        {
+          "label": "Textual support",
+          "text": "Explicit prediction that some will depart from the faith.",
+          "status": "observed"
+        },
+        {
+          "label": "Behavioural correspondence",
+          "text": "Ancient and contemporary departures are documented. The narrow occurrence prediction is satisfied.",
+          "status": "observed"
+        },
+        {
+          "label": "Full modern claim",
+          "text": "Partial correspondence; distinctive timing and attributed supernatural causation remain unestablished.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Evidential significance",
+          "text": "Ordinary religious switching provides a credible alternative explanation.",
+          "status": "neutral"
         }
       ]
     }
