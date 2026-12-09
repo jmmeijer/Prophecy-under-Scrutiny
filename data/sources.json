@@ -2050,5 +2050,70 @@
     "title": "IVP New Testament Commentary — The Genealogy of Jesus (3:23–38)",
     "url": "https://classic.biblegateway.com/resources/ivp-nt/Genealogy-Jesus",
     "access_note": "Christian commentary discussing literary purpose, competing genealogies and uncertain harmonisations."
+  },
+  "mp_ab_gen12": {
+    "title": "Genesis 12:1-9 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis%2012%3A1-9&version=NRSVUE",
+    "access_note": "Passage retrieved 2026-12-09."
+  },
+  "mp_ab_gen18": {
+    "title": "Genesis 18:17-19 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis%2018%3A17-19&version=NRSVUE",
+    "access_note": "Passage retrieved 2026-12-09."
+  },
+  "mp_ab_gen22": {
+    "title": "Genesis 22:15-18 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis%2022%3A15-18&version=NRSVUE",
+    "access_note": "Passage retrieved 2026-12-09."
+  },
+  "mp_ab_gen26": {
+    "title": "Genesis 26:1-5 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis%2026%3A1-5&version=NRSVUE",
+    "access_note": "Passage retrieved 2026-12-09."
+  },
+  "mp_ab_gen28": {
+    "title": "Genesis 28:10-15 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis%2028%3A10-15&version=NRSVUE",
+    "access_note": "Passage retrieved 2026-12-09."
+  },
+  "mp_ab_gen48": {
+    "title": "Genesis 48 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis%2048&version=NRSVUE",
+    "access_note": "Passage retrieved 2026-12-09."
+  },
+  "mp_ab_gal": {
+    "title": "Galatians 3 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians%203&version=NRSVUE",
+    "access_note": "Passage retrieved 2026-12-09."
+  },
+  "mp_ab_acts": {
+    "title": "Acts 3 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Acts%203&version=NRSVUE",
+    "access_note": "Passage retrieved 2026-12-09."
+  },
+  "mp_ab_net12": {
+    "title": "NET Bible — Genesis 12:3, translation notes",
+    "url": "https://classic.net.bible.org/verse.php?book=Gen&chapter=12&tab=commentaries&verse=3",
+    "access_note": "Discusses passive and reflexive/reciprocal senses; prefers blessing formulas invoking Abraham."
+  },
+  "mp_ab_net22": {
+    "title": "NET Bible — Genesis 22:18, translation notes",
+    "url": "https://classic.net.bible.org/verse.php?book=Gen&chapter=22&tab=commentaries&verse=18",
+    "access_note": "Discusses Hitpael and comparison with earlier Niphal forms."
+  },
+  "mp_ab_grammar": {
+    "title": "Abraham, Blessing, and the Nations: A Reexamination of the Niphal and Hitpael of ברך in the Patriarchal Narratives",
+    "url": "https://muse.jhu.edu/pub/137/article/400578",
+    "access_note": "Abstract/excerpt retrieved; argues for medio-passive reading of Niphal. Provides counterweight to NET's preference."
+  },
+  "mp_ab_lxx": {
+    "title": "Harvard Theological Review — Ἐνευλογηθήσονται as a Speech Action Middle in Genesis 12:3b LXX",
+    "url": "https://www.cambridge.org/core/journals/harvard-theological-review/article/as-a-speech-action-middle-in-genesis-123b-lxx/6E62CAE1606A202C7F48AC79B728CBC4",
+    "access_note": "Discusses Greek blessing formula and Paul's use; challenges assumption that Greek morphology necessarily implies passive sense."
+  },
+  "mp_ab_paul": {
+    "title": "Abraham in Galatians and in Genesis",
+    "url": "https://www.scielo.org.za/scielo.php?pid=S1015-87582013000200010&script=sci_arttext",
+    "access_note": "Discusses Paul's selection and reinterpretation of Abrahamic promises in Galatian controversy."
   }
 }
