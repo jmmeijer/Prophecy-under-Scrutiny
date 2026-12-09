@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-011",
+  "figures": [
+    {
+      "id": "ld011-scope",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Messiah is not simply anointed",
+      "caption": "The original language and context distinguish a messianic role from general anointing.",
+      "description": "Distinguishes the text from broader uses of religious titles.",
+      "source_ids": [
+        "messiah_greek",
+        "messiah_net",
+        "messiah_matthew",
+        "messiah_title"
+      ],
+      "columns": [
+        "Textual element",
+        "What it does not establish"
+      ],
+      "rows": [
+        [
+          "The Christ (ho christos)",
+          "Everyone described as anointed"
+        ],
+        [
+          "Many claimants",
+          "A rising rate or numerical threshold"
+        ],
+        [
+          "Misleading many",
+          "Deliberate fraud in every case"
+        ],
+        [
+          "In Jesus' name",
+          "All rival religious leaders in every tradition"
+        ]
+      ]
+    },
+    {
+      "id": "ld011-context",
+      "type": "timeline",
+      "section": "literary_historical_context",
+      "title": "Ancient messianic and prophetic movements",
+      "caption": "Dates are approximate. Royal or prophetic claims are not necessarily explicit Christian messiah claims. Gospel composition date is debated.",
+      "description": "Places the narrative setting, historical movements and textual composition in context.",
+      "source_ids": [
+        "messiah_jewish",
+        "messiah_sign",
+        "messiah_josephus",
+        "messiah_intro",
+        "messiah_title"
+      ],
+      "events": [
+        {
+          "date": "4 BCE",
+          "text": "Athronges assumes royal authority; explicit messianic self-designation is not recorded."
+        },
+        {
+          "date": "c. 30 CE",
+          "text": "Narrative setting of Jesus' warning in Matthew 24."
+        },
+        {
+          "date": "Mid-40s CE",
+          "text": "Theudas presents himself as a prophet."
+        },
+        {
+          "date": "50s CE",
+          "text": "The Egyptian attracts followers through a promised sign."
+        },
+        {
+          "date": "c. 70 CE",
+          "text": "Jerusalem's temple is destroyed; Mark is commonly dated near this period."
+        },
+        {
+          "date": "c. 80 CE or later",
+          "text": "Matthew's likely composition under the chronology in the USCCB introduction."
+        },
+        {
+          "date": "132–135/136 CE",
+          "text": "Bar Kokhba leads a Jewish revolt; later rabbinic tradition attributes messianic recognition to Rabbi Aqiba."
+        }
+      ]
+    },
+    {
+      "id": "ld011-categories",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Different meanings of messianic claims",
+      "caption": "The examples represent distinct categories; the last two are not automatically direct matches to Matthew 24:5.",
+      "description": "Compares claims and their relevance to the specific wording.",
+      "source_ids": [
+        "messiah_koresh",
+        "messiah_inri",
+        "messiah_sabbatai",
+        "messiah_acim",
+        "messiah_shincheonji"
+      ],
+      "columns": [
+        "Category",
+        "Example",
+        "Relation to text"
+      ],
+      "rows": [
+        [
+          "Jesus returned or reborn",
+          "INRI Cristo",
+          "Close observable correspondence"
+        ],
+        [
+          "Distinct Christian end-time Messiah",
+          "David Koresh",
+          "Close, not a reincarnation claim"
+        ],
+        [
+          "Jewish Messiah",
+          "Sabbatai Zevi",
+          "Historical comparator; not in Jesus' name"
+        ],
+        [
+          "Shared Christ identity",
+          "A Course in Miracles",
+          "Different from exclusive messiahship"
+        ],
+        [
+          "Privileged interpreter",
+          "Shincheonji",
+          "Not automatically messiahship"
+        ]
+      ]
+    },
+    {
+      "id": "ld011-examples",
+      "type": "timeline",
+      "section": "empirical_verification",
+      "title": "Selected historical and modern examples",
+      "caption": "Illustrative cases, not an exhaustive sample or a frequency series. Dates denote reported claims or documented movements, not a common measurement interval.",
+      "description": "Shows both older messianic movements and independently documented modern claims.",
+      "source_ids": [
+        "messiah_sabbatai",
+        "messiah_moon",
+        "messiah_koresh",
+        "messiah_inri"
+      ],
+      "events": [
+        {
+          "date": "1665–1666",
+          "text": "Sabbatai Zevi's Jewish messianic movement gains widespread support."
+        },
+        {
+          "date": "1979 (reported)",
+          "text": "INRI Cristo traces his belief that he is Jesus reborn to this year."
+        },
+        {
+          "date": "1980s–1993",
+          "text": "David Koresh claims the role of Christ for the Last Days."
+        },
+        {
+          "date": "August 1990",
+          "text": "Contemporary press reports Sun Myung Moon publicly claiming to be the Messiah."
+        },
+        {
+          "date": "2017",
+          "text": "National Geographic documents INRI Cristo and a resident community of twelve disciples."
+        }
+      ]
+    },
+    {
+      "id": "ld011-evidence",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Documented claims versus evidence of fulfilment",
+      "caption": "Follower numbers and the truth or falsity of supernatural claims are separate questions. No representative longitudinal series was located.",
+      "description": "Separates independently documented statements from unsupported inferences.",
+      "source_ids": [
+        "messiah_moon",
+        "messiah_koresh",
+        "messiah_inri",
+        "messiah_acim"
+      ],
+      "columns": [
+        "Example",
+        "Documented",
+        "Not established by the source"
+      ],
+      "rows": [
+        [
+          "Sun Myung Moon",
+          "Public Messiah claim",
+          "A uniquely modern prophetic interval"
+        ],
+        [
+          "David Koresh",
+          "End-time Christ claim and followers' acceptance",
+          "That he claimed reincarnation as Jesus"
+        ],
+        [
+          "INRI Cristo",
+          "Jesus-reborn claim and twelve resident disciples in 2017",
+          "Total global followers or an increasing rate"
+        ],
+        [
+          "A Course in Miracles",
+          "Teaching of a shared Christ Self",
+          "That all adherents claim unique messiahship"
+        ]
+      ]
+    },
+    {
+      "id": "ld011-inference",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "From documented claim to supernatural prediction",
+      "caption": "The observable premise is supported. Additional theological and temporal premises require independent evidence.",
+      "description": "Illustrates the limits of an inference from rival messianic claims.",
+      "source_ids": [
+        "messiah_matthew",
+        "messiah_inri",
+        "messiah_koresh",
+        "messiah_mark"
+      ],
+      "nodes": [
+        {
+          "id": "claimants",
+          "type": "premise",
+          "text": "Multiple messianic claimants and followers are documented."
+        },
+        {
+          "id": "falsity",
+          "type": "assumption",
+          "text": "These cases meet the full meaning of misleading many in Jesus' name."
+        },
+        {
+          "id": "timing",
+          "type": "assumption",
+          "text": "The cases uniquely identify the present as the end times."
+        },
+        {
+          "id": "result",
+          "type": "invalid_conclusion",
+          "text": "The observed cases establish supernatural foreknowledge."
+        }
+      ],
+      "edges": [
+        {
+          "from": "claimants",
+          "to": "falsity",
+          "type": "assumes",
+          "label": "Requires independent criteria"
+        },
+        {
+          "from": "claimants",
+          "to": "timing",
+          "type": "invalid",
+          "label": "Not established by occurrence"
+        },
+        {
+          "from": "falsity",
+          "to": "result",
+          "type": "assumes"
+        },
+        {
+          "from": "timing",
+          "to": "result",
+          "type": "assumes"
+        }
+      ]
+    },
+    {
+      "id": "ld011-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "Credit the observable prediction",
+      "caption": "Partial correspondence does not mean denying the documented claims; evidential weight is separate.",
+      "description": "Summarizes the assessment.",
+      "source_ids": [
+        "messiah_matthew",
+        "messiah_koresh",
+        "messiah_inri",
+        "messiah_acim",
+        "messiah_jewish"
+      ],
+      "items": [
+        {
+          "label": "Textual prediction",
+          "text": "Explicit warning about many rival messianic claimants.",
+          "status": "observed"
+        },
+        {
+          "label": "Observable correspondence",
+          "text": "Multiple modern claimants and followers are documented.",
+          "status": "observed"
+        },
+        {
+          "label": "New Age interpretation",
+          "text": "Shared Christ teaching exists but is not identical to exclusive Messiah claims.",
+          "status": "neutral"
+        },
+        {
+          "label": "Complete modern fulfilment",
+          "text": "Distinctive timing, full criteria of deception and any increasing trend remain unestablished.",
+          "status": "not_demonstrated"
+        }
+      ]
+    }
+  ]
+}
