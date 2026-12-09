@@ -1,0 +1,350 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-019",
+  "figures": [
+    {
+      "id": "ld019-allegiance",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "Competing signs of allegiance in the biblical texts",
+      "caption": "Symbolic and concrete expressions of allegiance need not be mutually exclusive; a technology-specific interpretation requires justification.",
+      "description": "Shows the literary parallels within Revelation and earlier scripture.",
+      "source_ids": [
+        "beast_deut6",
+        "beast_rev7",
+        "beast_rev13",
+        "beast_rev14",
+        "beast_rev22"
+      ],
+      "columns": [
+        "Passage",
+        "Sign or mark"
+      ],
+      "rows": [
+        [
+          "Deuteronomy 6:8",
+          "God's commands associated with hand and forehead"
+        ],
+        [
+          "Revelation 7:3",
+          "God's servants sealed on their foreheads"
+        ],
+        [
+          "Revelation 13:16–18",
+          "Beast's mark, name or number on hand or forehead"
+        ],
+        [
+          "Revelation 14:1",
+          "Lamb's and Father's names on foreheads"
+        ],
+        [
+          "Revelation 22:4",
+          "God's name on the foreheads of his servants"
+        ]
+      ]
+    },
+    {
+      "id": "ld019-text",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "What the text actually specifies",
+      "caption": "Charagma denotes a mark or impression, not a computer-chip specification. The 666 identification remains debated.",
+      "description": "Compares explicit criteria with modern additions.",
+      "source_ids": [
+        "beast_rev13",
+        "beast_rev14",
+        "beast_greek16",
+        "beast_charagma",
+        "beast_original"
+      ],
+      "columns": [
+        "Explicit criteria",
+        "Not specified"
+      ],
+      "rows": [
+        [
+          "Mark on right hand or forehead",
+          "RFID, smartphone or biometric protocol"
+        ],
+        [
+          "Name or number of beast",
+          "Central bank digital currency"
+        ],
+        [
+          "Commerce denied without mark",
+          "A single currency or elimination of cash"
+        ],
+        [
+          "Worship of image and coercion",
+          "Ordinary payment credentials"
+        ]
+      ]
+    },
+    {
+      "id": "ld019-payment-logic",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Cashlessness is neither necessary nor sufficient",
+      "caption": "An economic ban could be enforced through law or social pressure even in a cash economy. Digital transactions alone do not establish allegiance.",
+      "description": "Illustrates distinct mechanisms and fulfilment conditions.",
+      "source_ids": [
+        "beast_rev13",
+        "beast_original",
+        "beast_emv",
+        "beast_correspondent",
+        "beast_ofac"
+      ],
+      "columns": [
+        "Scenario",
+        "Commerce restriction?",
+        "Specific fulfilment? "
+      ],
+      "rows": [
+        [
+          "Cash and barter with targeted legal bans",
+          "Possible or observed in defined settings",
+          "Not established without the mark and allegiance"
+        ],
+        [
+          "Fully digital payment system with ordinary access",
+          "Not necessarily",
+          "No"
+        ],
+        [
+          "Ordinary debit card",
+          "Authentication, not universal exclusion",
+          "No"
+        ],
+        [
+          "Comprehensive exclusion tied to the beast's mark",
+          "Would match central textual conditions",
+          "Requires independent evidence"
+        ]
+      ]
+    },
+    {
+      "id": "ld019-findex",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Global adult account ownership",
+      "caption": "World Bank Global Findex. Accounts include bank and mobile-money accounts; not a measure of cashlessness or compulsory digital access.",
+      "description": "The proportion of adults with an account has increased.",
+      "source_ids": [
+        "beast_findex",
+        "beast_findex_trend"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of adults worldwide",
+      "points": [
+        {
+          "label": "2011",
+          "value": 51
+        },
+        {
+          "label": "2021",
+          "value": 74
+        },
+        {
+          "label": "2024",
+          "value": 79
+        }
+      ]
+    },
+    {
+      "id": "ld019-merchant",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Digital merchant payments in low- and middle-income economies",
+      "caption": "Share of adults making digital merchant payments in-store or online; not the share of all transactions or worldwide population.",
+      "description": "World Bank Findex shows rising digital merchant payment adoption.",
+      "source_ids": [
+        "beast_findex_pay"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of adults",
+      "points": [
+        {
+          "label": "2021",
+          "value": 35
+        },
+        {
+          "label": "2024",
+          "value": 42
+        }
+      ]
+    },
+    {
+      "id": "ld019-cash",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Cash share of euro-area point-of-sale payments",
+      "caption": "ECB SPACE survey aggregates by number of transactions. Euro-area membership and survey details can vary between waves; no extrapolated disappearance date is implied.",
+      "description": "Cash use fell but remained substantial in 2026.",
+      "source_ids": [
+        "beast_space24",
+        "beast_space26"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of point-of-sale payments",
+      "points": [
+        {
+          "label": "2022",
+          "value": 59
+        },
+        {
+          "label": "2024",
+          "value": 52
+        },
+        {
+          "label": "2026",
+          "value": 44
+        }
+      ]
+    },
+    {
+      "id": "ld019-policy",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Digital currency exploration and actual financial restrictions",
+      "caption": "The digital euro is a proposal, and its stated design is not a guarantee of every future payment system. Existing sanctions are real but have defined legal scope.",
+      "description": "Separates research, policy design and actual enforcement.",
+      "source_ids": [
+        "beast_bis",
+        "beast_digital_euro",
+        "beast_euro",
+        "beast_ofac",
+        "beast_chapter7"
+      ],
+      "columns": [
+        "Development",
+        "Evidence",
+        "Limit"
+      ],
+      "rows": [
+        [
+          "CBDC exploration",
+          "85 of 93 central banks surveyed in 2024",
+          "Exploration is not issuance or universal adoption"
+        ],
+        [
+          "Digital euro",
+          "Proposed complement to cash; not programmable money",
+          "Proposed design, not an observed global regime"
+        ],
+        [
+          "Regional currency integration",
+          "21 EU states use euro in 2026",
+          "Not one world currency"
+        ],
+        [
+          "Financial sanctions",
+          "Actual asset freezes and transaction prohibitions",
+          "Not universal exclusion based on the beast's mark"
+        ]
+      ]
+    },
+    {
+      "id": "ld019-evidence",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "Four different levels of evidence",
+      "caption": "The first three levels are observable in particular settings. They do not establish the fourth without additional evidence.",
+      "description": "Shows why technological adoption and targeted restrictions cannot establish the complete prophecy.",
+      "source_ids": [
+        "beast_findex_pay",
+        "beast_space26",
+        "beast_ofac",
+        "beast_rev13",
+        "beast_rev14"
+      ],
+      "nodes": [
+        {
+          "id": "adoption",
+          "type": "premise",
+          "text": "Digital payment adoption increases."
+        },
+        {
+          "id": "capability",
+          "type": "premise",
+          "text": "Authorities can impose economic restrictions."
+        },
+        {
+          "id": "enforcement",
+          "type": "premise",
+          "text": "Targeted financial restrictions are actually enforced."
+        },
+        {
+          "id": "specific",
+          "type": "assumption",
+          "text": "Comprehensive restrictions require the beast's mark and allegiance."
+        },
+        {
+          "id": "result",
+          "type": "invalid_conclusion",
+          "text": "Existing financial technology fulfils Revelation 13."
+        }
+      ],
+      "edges": [
+        {
+          "from": "adoption",
+          "to": "specific",
+          "type": "invalid",
+          "label": "Technology does not establish allegiance"
+        },
+        {
+          "from": "capability",
+          "to": "specific",
+          "type": "invalid"
+        },
+        {
+          "from": "enforcement",
+          "to": "specific",
+          "type": "invalid",
+          "label": "Different scope and criterion"
+        },
+        {
+          "from": "specific",
+          "to": "result",
+          "type": "assumes"
+        }
+      ]
+    },
+    {
+      "id": "ld019-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "Real digitisation does not establish the beast's mark",
+      "caption": "Observed developments are credited without presuming a hidden eschatological cause.",
+      "description": "Summary of the assessment.",
+      "source_ids": [
+        "beast_rev13",
+        "beast_original",
+        "beast_space26",
+        "beast_findex_trend",
+        "beast_ofac"
+      ],
+      "items": [
+        {
+          "label": "Digital adoption",
+          "text": "Increased digital payment use is documented.",
+          "status": "observed"
+        },
+        {
+          "label": "Economic exclusion",
+          "text": "Targeted restrictions and account freezes exist.",
+          "status": "observed"
+        },
+        {
+          "label": "Specific predicted system",
+          "text": "Universal mark-based commerce exclusion and coerced worship are not demonstrated.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Evidential significance",
+          "text": "Feasibility and analogy are not completed fulfilment.",
+          "status": "neutral"
+        }
+      ]
+    }
+  ]
+}
