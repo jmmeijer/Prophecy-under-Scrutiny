@@ -1945,7 +1945,7 @@
     "source_group": "messianic",
     "source_number": 11,
     "title": "Descent through Isaac",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Descent through Isaac.",
+    "source_claim_summary": "The source presents Jesus' descent through Isaac as a fulfilment of Genesis 17:19, with Genesis 21:12 cited in the claim column, and Romans 9:7 as the alleged fulfilment. The Genesis passages concern Isaac's birth and covenant succession; Romans quotes Genesis 21:12 while discussing the children of promise.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -1959,16 +1959,166 @@
         "url": "https://www.biblegateway.com/passage/?search=Romans+9%3A7&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Genesis explicitly promises Isaac's birth and a continuing covenant but does not independently predict a future Messiah descended from him.",
+            "source_ids": [
+              "mp_isaac_gen17",
+              "mp_isaac_gen21"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis and its pre-Christian translation predate the claimed first-century outcome. Priority of the text is established, not of the specifically Christian reading or the historical date of the patriarchal speech.",
+            "source_ids": [
+              "mp_isaac_gen17",
+              "mp_day"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Isaac's covenant line is identifiable within the narrative, but no particular future descendant, messianic role or date is specified.",
+            "source_ids": [
+              "mp_isaac_gen17",
+              "mp_isaac_gen21"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Isaac descent is testable in principle given reliable ancestry records; the passage does not specify a future Messiah whose descent would test a messianic prediction.",
+            "source_ids": [
+              "mp_isaac_gen17",
+              "mp_shem_matt",
+              "mp_shem_luke"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Romans 9:7 quotes the earlier covenant statement and does not document Jesus' ancestry; the Gospel genealogies are not independently verified.",
+            "source_ids": [
+              "mp_isaac_rom",
+              "mp_shem_matt",
+              "mp_shem_luke"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Even granting descent, Genesis does not specify Jesus as the individual recipient, and Romans' argument concerns covenant membership rather than a genealogical fulfilment.",
+            "source_ids": [
+              "mp_isaac_rom",
+              "mp_isaac_gen21"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Within the narrative, Isaac's descendants include the Israelite people and Esau's line, so the lineage is not a unique identifier.",
+            "source_ids": [
+              "mp_isaac_rom",
+              "mp_isaac_gen17"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Romans directly quotes Genesis 21:12, rather than independently attesting Jesus' lineage.",
+            "source_ids": [
+              "mp_isaac_rom",
+              "mp_isaac_gen21"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Covenant succession and subsequent theological rereading explain the association without foreknowledge of Jesus.",
+            "source_ids": [
+              "mp_isaac_gen17",
+              "mp_isaac_rom"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null,
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 17",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2017&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 21:1-21",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2021%3A1-21&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 9:6-13",
+          "url": "https://www.biblegateway.com/passage/?search=Romans%209%3A6-13&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 11:17-19",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%2011%3A17-19&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:1-17",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A1-17&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3:23-38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%203%3A23-38&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:18-25",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A18-25&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:26-38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201%3A26-38&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Genesis 17:19 predicts Sarah's son Isaac and specifies an enduring covenant with his offspring. Genesis 21:12 designates Isaac as the line through which Abraham's descendants will be named. Romans 9:7 quotes the latter passage in an argument distinguishing children of the flesh from children of the promise.",
+      "literary_historical_context": "Genesis 17:15–22 contrasts Sarah's promised child with the already existing Ishmael. God also promises to bless Ishmael, while designating Isaac as the covenant successor. Genesis 21:1–21 narrates Isaac's birth and the expulsion of Hagar and Ishmael; God promises a nation through Ishmael as well. The statements therefore address the narrative's immediate family and covenant succession. The narrative presents Isaac's birth as realization of the birth prediction; this is not independent historical verification. Romans 9:6–13 discusses divine election, moving from Abraham and Isaac to Jacob and Esau.",
+      "original_language": "The Hebrew zeraʿ is grammatically singular but can designate collective progeny. Genesis 17 repeatedly refers to descendants across generations. Romans 9:7 uses sperma and quotes the Greek covenant statement; verse 8 explicitly interprets the term in relation to children of promise. Neither grammatical number nor the identification of Isaac as covenant successor names a unique messianic descendant.",
+      "interpretation": "The source's messianic claim adds a requirement absent from Genesis: a future Messiah must be descended from Isaac. Romans 9:7–8 is not a biographical or genealogical statement about Jesus; Paul is distinguishing biological lineage from covenant membership. The Genesis passages genuinely distinguish Isaac's covenant line from Ishmael's, but that is not the same as predicting Jesus' birth.",
+      "empirical_verification": "Matthew 1 and Luke 3 both place Isaac in the genealogy attributed to Jesus through Joseph. The post-David lines and the identification of Joseph's father differ; the virgin-conception narratives also complicate biological descent through Joseph. Legal descent, maternal ancestry and levirate marriage have been proposed as harmonisations but are not independently established by the texts. See MP-005 for fuller analysis. Shared scriptural patriarchal names are not independent historical corroboration of that ancestry. Even granting Isaac descent, the condition is shared by many people and does not establish a unique messianic identity.",
+      "logical_analysis": "Romans 9:7 and Hebrews 11:18 (MP-014) quote the same Genesis 21:12 statement and cannot be counted as independent confirmation of a messianic lineage. The alleged fulfilment is literary reuse; the claim also relies on already identifying Jesus as Messiah to select him from the broad ancestral group. The Abrahamic covenant repeatedly promises nationhood, land, numerous descendants and blessing, and the narrative traces its continuation through Isaac and Jacob. MP-006, MP-007, MP-011, MP-013, MP-014 and MP-016 select aspects of these connected promises. Preserve their source numbering and distinct claims, but do not count repeated formulations or shared later evidence as independent fulfilled predictions. A genuine forward-looking covenant statement is not necessarily a specific prediction about Jesus.",
+      "counterargument": "A Christian canonical reading can reasonably understand the covenant line as progressively narrowing through Isaac, Jacob, Judah and David, eventually culminating in Jesus. This gives a framework for the theological association, but Genesis 17 and 21 do not independently specify a future Messiah. A lineage criterion need not uniquely identify a person on its own if part of an independently specified composite prediction; however, that composite must be established before counting its parts, and the genealogy remains unverified.",
+      "conclusion": "Genesis predicts Isaac's birth and establishes covenant succession, not an independently identifiable messianic lineage prediction. Romans 9:7 quotes Genesis but does not establish Jesus' ancestry. The specific messianic claim, fulfilment and evidential value remain unestablished; this does not disprove his alleged descent.",
+      "source_ids": [
+        "messianic",
+        "mp_day",
+        "mp_isaac_gen17",
+        "mp_isaac_gen21",
+        "mp_isaac_rom",
+        "mp_isaac_heb",
+        "mp_shem_matt",
+        "mp_shem_luke",
+        "mp_matt_birth",
+        "mp_luke_birth"
+      ],
+      "open_questions": [
+        "Assess the remaining lineage claims as a potentially shared composite requirement rather than counting a common genealogical report repeatedly."
+      ]
+    },
+    "related_claims": [
+      "MP-005",
+      "MP-006",
+      "MP-007",
+      "MP-013",
+      "MP-014",
+      "MP-016"
+    ],
+    "reviewed_on": "2026-12-09",
     "citation_note": "The interpretation column also refers to Genesis 21:12."
   },
   {
@@ -1976,7 +2126,7 @@
     "source_group": "messianic",
     "source_number": 12,
     "title": "Jesus as God's sacrificial lamb",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus as God's sacrificial lamb.",
+    "source_claim_summary": "The source identifies Abraham's assurance that God will provide a sacrificial animal in Genesis 22:8 as a prediction of Jesus as the Lamb of God (John 1:29). Genesis 22:13 supplies the substitute animal within the narrative.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -1990,23 +2140,150 @@
         "url": "https://www.biblegateway.com/passage/?search=John+1%3A29&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "internal_counterexample",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Abraham's statement anticipates provision in the immediate sacrifice narrative; verse 13 resolves it. No future Messiah or atoning death is specified.",
+            "source_ids": [
+              "mp_isaac_gen22"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis and its pre-Christian translation predate the claimed first-century outcome. Priority of the text is established, not of the specifically Christian reading or the historical date of the patriarchal speech.",
+            "source_ids": [
+              "mp_isaac_gen22",
+              "mp_day"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The immediate sacrificial animal is specified by context, but no first-century person, date, method of execution or world-wide sin removal is identified.",
+            "source_ids": [
+              "mp_isaac_gen22",
+              "mp_isaac_john"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The narrative has a recognizable immediate resolution; the alleged additional messianic fulfilment has no independently fixed criteria in Genesis.",
+            "source_ids": [
+              "mp_isaac_gen22"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "John attests the title Lamb of God, not independent verification of supernatural removal of sin.",
+            "source_ids": [
+              "mp_isaac_john",
+              "mp_isaac_sacrifice"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Jesus is metaphorically called a lamb; the animal provided in Genesis is a ram substituted for Isaac. The later title does not establish a second predicted outcome.",
+            "source_ids": [
+              "mp_isaac_gen22",
+              "mp_isaac_john",
+              "mp_isaac_hebrew"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Sacrificial animal imagery has multiple scriptural backgrounds; the claim selects a shared motif, not a distinctive specified future event.",
+            "source_ids": [
+              "mp_isaac_aqedah",
+              "mp_isaac_sacrifice"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The claimant's retrospective association is clear, but John does not explicitly cite Genesis 22 and its precise literary background is debated.",
+            "source_ids": [
+              "mp_isaac_john",
+              "mp_isaac_aqedah",
+              "mp_isaac_sacrifice"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Immediate narrative resolution and later use of Jewish sacrificial or servant imagery explain the resemblance without predictive foreknowledge.",
+            "source_ids": [
+              "mp_isaac_gen22",
+              "mp_isaac_aqedah"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 22:1-19",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2022%3A1-19&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:29-36",
+          "url": "https://www.biblegateway.com/passage/?search=John%201%3A29-36&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 11:17-19",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%2011%3A17-19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaac asks where the sacrificial animal is, and Abraham replies that God will provide it. God stops Abraham from killing Isaac, and Abraham offers a ram in his son's place. John 1:29 attributes to John the Baptist the description of Jesus as God's lamb removing the world's sin.",
+      "literary_historical_context": "Genesis 22:1–19 frames the encounter as a test of Abraham. The dialogue in verses 7–8 concerns the animal for the sacrifice at hand, and verses 11–14 resolve that tension. The story concludes by reiterating covenant promises because Abraham obeyed. Hebrews 11:17–19 interprets Isaac's rescue figuratively in relation to resurrection; this is an explicit later typological use, distinct from John's lamb title. The narrative does not identify a future human sacrifice or state that the animal atones for the world's sins.",
+      "original_language": "Genesis 22:8 uses śeh, a member of a sheep or goat flock; it does not exclusively designate a young lamb. Verse 13 uses ʾayil, ram. Thus the difference in English wording does not imply the original expectation remains unfulfilled. The Hebrew phrase provides/sees for himself makes God the provider/beneficiary of the offering, not the sacrificial animal himself. John 1:29 uses amnos, lamb, metaphorically of Jesus. It does not explicitly quote the Genesis statement.",
+      "interpretation": "The immediate narrative expectation is satisfied when Abraham sacrifices the ram instead of Isaac. A Christian may see Isaac carrying wood, the beloved son, substitution and divine provision as patterns of the crucifixion. The roles do not map uniformly: Isaac is spared and the animal dies in his place; Jesus is depicted as the son who dies and as the sacrificial victim. Genesis does not assign the ram a universal sin-removing function. Johannine lamb imagery has several proposed backgrounds, including the Aqedah, Passover, Isaiah's suffering servant and other sacrificial imagery; the particular allusion remains disputed.",
+      "empirical_verification": "The title in John is a reported theological declaration. The historical execution of Jesus is distinct from the claim that his death removed the world's sin. Even granting the execution and all the reported words, independent verification of the supernatural effect and a prior prediction in Genesis are missing. The Genesis narrative's resolution is a textual observation, not an independent claim that Abraham's encounter historically occurred.",
+      "logical_analysis": "Reading a statement about immediate provision as an unfulfilled prediction ignores the explicit narrative resolution. The ram satisfies the broader Hebrew term for a flock animal. Shared sacrificial imagery can arise through ordinary literary and theological reuse, but direct dependence of John 1:29 on this specific passage is not established. Assuming that God designed the narrative as a type of Jesus and counting that type as proof of inspiration begs the question. A possible further spiritual significance does not establish an additional independent predictive event.",
+      "counterargument": "A Christian canonical interpretation can affirm that the immediate ram was real within the story while seeing divine provision and substitution as a fuller pattern culminating in Jesus. Hebrews 11 explicitly applies the episode figuratively, and scholars have proposed an Aqedah background to John 1:29. These arguments support the possibility of typology without demonstrating an independently specified messianic prediction. The objection does not require ruling out an allusion, denying the crucifixion or treating the English lamb/ram distinction as decisive.",
+      "conclusion": "Genesis 22:8 anticipates a sacrificial animal supplied in verse 13. John supplies a later theological identification, not evidence that the earlier statement predicted Jesus. The specific messianic prediction and its fulfilment are not demonstrated.",
+      "source_ids": [
+        "messianic",
+        "mp_day",
+        "mp_isaac_gen22",
+        "mp_isaac_john",
+        "mp_isaac_heb",
+        "mp_isaac_hebrew",
+        "mp_isaac_aqedah",
+        "mp_isaac_sacrifice"
+      ],
+      "open_questions": [
+        "Assess the Passover lamb claims individually and distinguish explicit New Testament allusions from later typological comparisons."
+      ]
+    },
+    "related_claims": [
+      "MP-013",
+      "MP-023",
+      "MP-024",
+      "MP-025",
+      "MP-026",
+      "MP-027"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-013",
     "source_group": "messianic",
     "source_number": 13,
     "title": "Universal blessing through Isaac's offspring",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Universal blessing through Isaac's offspring.",
+    "source_claim_summary": "The source claims that Isaac's offspring will bless all nations (Genesis 22:18), citing Galatians 3:16. Genesis addresses Abraham after the binding of Isaac; the prior clause describes innumerable offspring and victory over enemies. Collins argues for a particular descendant in verses 17b–18; that reading is considered but does not independently identify Jesus.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -2020,23 +2297,159 @@
         "url": "https://www.biblegateway.com/passage/?search=Galatians+3%3A16&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "There is explicit forward-looking blessing through offspring; collective reference is contextually supported, while a defended individual royal-descendant reading is possible. Specific identification as Jesus remains unestablished.",
+            "source_ids": [
+              "mp_isaac_gen22",
+              "mp_isaac_collins_full",
+              "mp_isaac_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis and its pre-Christian translation predate the claimed first-century outcome. Priority of the text is established, not of the specifically Christian reading or the historical date of the patriarchal speech.",
+            "source_ids": [
+              "mp_isaac_gen22",
+              "mp_day"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Universal scope is explicit, but the nature of blessing, timing and identifying details of any particular descendant are not fixed.",
+            "source_ids": [
+              "mp_isaac_gen22",
+              "mp_isaac_gal"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Universal spiritual benefit, availability, blessing formulas and actual universal receipt are distinct outcomes; no fixed test is given for the specific messianic claim.",
+            "source_ids": [
+              "mp_isaac_gen22",
+              "mp_isaac_gal"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Galatians 3:16 identifies the offspring as Christ but does not independently demonstrate universal blessing or supernatural justification.",
+            "source_ids": [
+              "mp_isaac_gal"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Even granting Jesus as a possible individual referent, the cited fulfilment does not establish receipt of the universal blessing or account for the enemy-gate clause used to identify that individual.",
+            "source_ids": [
+              "mp_isaac_gen22",
+              "mp_isaac_gal",
+              "mp_isaac_collins_full"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An individual royal descendant would narrow the interpretation, but the text does not distinguish Jesus from other potential descendants or define the promised benefit.",
+            "source_ids": [
+              "mp_isaac_collins_full",
+              "mp_isaac_gen22"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Paul explicitly interprets earlier Abrahamic promises; Galatians 3:16 is also cited in MP-007 and is not independent evidence of the claimed outcome.",
+            "source_ids": [
+              "mp_isaac_gal",
+              "mp_isaac_collins_full"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Collective covenant continuity and a representative or royal-descendant reading followed by retrospective Christian application remain plausible alternatives to supernatural foreknowledge.",
+            "source_ids": [
+              "mp_isaac_net",
+              "mp_isaac_collins_full",
+              "mp_isaac_gal"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 22:1-19",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2022%3A1-19&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 3:6-29",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians%203%3A6-29&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 26:1-5",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2026%3A1-5&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 24:60",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2024%3A60&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Genesis 22:17–18 promises Abraham numerous offspring, possession of enemies' gates and blessing for all nations through his offspring. Galatians 3:16 identifies the promised offspring as Christ. Genesis 22:18 itself addresses Abraham; its association with Isaac is supported by the narrative context and subsequent renewal of the covenant to Isaac.",
+      "literary_historical_context": "The blessing follows Abraham's obedience in the binding of Isaac. Its wording reiterates the prior promise to Abraham and is substantially repeated to Isaac in Genesis 26:3–5. Genesis 24:60 contains a close parallel in the blessing of Rebekah, juxtaposing a multitude of descendants and possession of enemies' gates. This is relevant evidence for a conventional lineage and military blessing, though the singular-versus-collective reading of the latter clause is likewise debated.",
+      "original_language": "Genesis 22:17–18 uses zeraʿ three times. The first is unquestionably collective because it refers to a multitude comparable to stars and sand. Collins, following T. D. Alexander, argues that the second and third instances refer to a particular descendant: he points to the clause boundary, the singular possessive suffix in ʾoyevav (his enemies) and the related royal blessing in Psalm 72:17. The NRSVUE and NET instead render the enemy clause collectively. Singular agreement can accompany a grammatically singular collective; the morphology is evidence to weigh, not by itself a unique identification. The parallel Rebekah blessing in Genesis 24:60 likewise connects a multitude and the gate formula, although Collins and Alexander also propose an individual reading there. Genesis 22:18 uses the Hitpael of barakh; NRSVUE renders it as nations gaining blessing for themselves. Paul uses the Greek sperma in an individual sense in Galatians 3:16 and a collective sense in 3:29. See MP-006–007 for the blessing and singular-noun issues.",
+      "interpretation": "Collins's argument is stronger than merely asserting that a singular noun must denote an individual. He identifies Genesis 22:18 as a plausible source for Paul's wording and proposes a contextual shift to a specific royal descendant, partly by comparison with Psalm 72. This is a genuine exegetical possibility. However, the clause boundary does not require a change of referent, and the immediately preceding plurality plus the repeated covenant formula support a collective reading. The association with Psalm 72 can contribute to a canonical royal reading without establishing that the original verse names Jesus. Even accepting Collins's interpretation, a future descendant who mediates blessing is not yet a prediction of Jesus' incarnation, crucifixion or justification through faith. If the individual reading rests on linking 17b to 18, the promised possession of enemy gates also needs to be considered; redefining the military image spiritually requires independent justification. The claimant cites only the universal blessing, so this is a contextual requirement of that proposed combined reading, not an extra prediction imposed on every interpretation.",
+      "empirical_verification": "Galatians attests Paul's interpretation rather than an independently verified universal benefit. The historical spread of Christianity and Gentile participation are distinguishable from spiritual justification and actual universal receipt. Availability to all peoples is not the same as receipt by all peoples; neither requires every person to convert unless that interpretation is independently specified. A future complete outcome cannot be credited as already established. The ancestral claim itself also shares the genealogical limitations addressed in MP-005 and MP-011.",
+      "logical_analysis": "The original passage is genuinely predictive in form, and the individual-reference debate should not be decided by the singular noun alone. But even a correct individual reading would not establish Jesus as its referent or the claimed outcome as fulfilled. Paul's explicit interpretation and the claimant's reliance upon it to specify and validate the same prediction create a risk of circularity. A possible royal reading is not identical to a uniquely Christian prediction. The Abrahamic covenant repeatedly promises nationhood, land, numerous descendants and blessing, and the narrative traces its continuation through Isaac and Jacob. MP-006, MP-007, MP-011, MP-013, MP-014 and MP-016 select aspects of these connected promises. Preserve their source numbering and distinct claims, but do not count repeated formulations or shared later evidence as independent fulfilled predictions. A genuine forward-looking covenant statement is not necessarily a specific prediction about Jesus.",
+      "counterargument": "Collins's 2003 article, consulted through a full-text HTML transcription, proposes a contextual and grammatical individual reading of Genesis 22:17b–18 rather than relying merely on noun morphology. Christian canonical readings may further understand Jesus as the representative of the covenant community and enemy conquest as spiritual victory. These possibilities should receive credit as coherent theological interpretations; the first criterion is uncertain rather than simply denying individual predictive intent. They do not establish independently fixed messianic identification, completion of the blessing, or the absence of alternative explanations.",
+      "conclusion": "Genesis 22:18 genuinely anticipates blessing through Abraham's offspring. Collective reference is strongly supported by covenant context, while an individual royal-descendant reading is defended in scholarship. Neither establishes Jesus as the unique recipient or the actual universal blessing as fulfilled. The specific messianic prediction and its evidential value remain unestablished.",
+      "source_ids": [
+        "messianic",
+        "mp_day",
+        "mp_isaac_gen22",
+        "mp_isaac_gal",
+        "mp_ab_gen26",
+        "mp_rebekah",
+        "mp_isaac_net",
+        "mp_isaac_collins_full",
+        "mp_isaac_collins_pub",
+        "mp_seed_cheek"
+      ],
+      "open_questions": [
+        "Assess Psalm 72:17 separately under MP-133 and distinguish royal literary context from later messianic interpretation.",
+        "If a claimant argues for a concrete military or spiritual victory and universal blessing, require defined success conditions for both."
+      ]
+    },
+    "related_claims": [
+      "MP-006",
+      "MP-007",
+      "MP-011",
+      "MP-012",
+      "MP-014",
+      "MP-016",
+      "MP-133"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-014",
     "source_group": "messianic",
     "source_number": 14,
     "title": "Redeemer from Isaac's lineage",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Redeemer from Isaac's lineage.",
+    "source_claim_summary": "The source reads Genesis 26:2–5 as predicting a Redeemer from Isaac's offspring and cites Hebrews 11:18. Genesis promises land, many descendants and international blessing; Hebrews quotes Genesis 21:12 in its account of Abraham's faith.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -2050,16 +2463,166 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+11%3A18&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Genesis 26 renews a genuine covenant promise to Isaac but does not predict a future redeemer or identify Jesus.",
+            "source_ids": [
+              "mp_ab_gen26"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis and its pre-Christian translation predate the claimed first-century outcome. Priority of the text is established, not of the specifically Christian reading or the historical date of the patriarchal speech.",
+            "source_ids": [
+              "mp_ab_gen26",
+              "mp_day"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The land and collective offspring are specified, but no redeemer, redemptive act, date or distinctive descendant is identified.",
+            "source_ids": [
+              "mp_ab_gen26"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Land and lineage can in principle be assessed historically; the alleged redemptive outcome is not defined by the cited passage.",
+            "source_ids": [
+              "mp_ab_gen26",
+              "mp_isaac_heb"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Hebrews 11:18 repeats the Isaac covenant statement, not a report of Jesus' ancestry or redemption.",
+            "source_ids": [
+              "mp_isaac_heb",
+              "mp_isaac_gen21"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The cited fulfilment is a quotation of Genesis 21:12 and does not demonstrate a redeemer satisfying the promises in Genesis 26.",
+            "source_ids": [
+              "mp_ab_gen26",
+              "mp_isaac_heb"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Isaac's innumerable offspring form a broad group, and the promise is not a distinctive description of one redeemer.",
+            "source_ids": [
+              "mp_ab_gen26"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Hebrews quotes the same Genesis passage quoted in Romans 9:7 (MP-011); these are literary attestations of the covenant tradition, not independent fulfilment reports.",
+            "source_ids": [
+              "mp_isaac_heb",
+              "mp_isaac_rom",
+              "mp_isaac_gen21"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The repeated covenant promise and Hebrews' interpretation of Abraham's faith account for the correspondence without messianic predictive foreknowledge.",
+            "source_ids": [
+              "mp_ab_gen26",
+              "mp_isaac_heb"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 26:1-5",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2026%3A1-5&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 22:1-19",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2022%3A1-19&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 21:1-21",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2021%3A1-21&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 11:17-19",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%2011%3A17-19&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 9:6-13",
+          "url": "https://www.biblegateway.com/passage/?search=Romans%209%3A6-13&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:1-17",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A1-17&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3:23-38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%203%3A23-38&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:18-25",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A18-25&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:26-38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201%3A26-38&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Genesis 26:2–5 renews to Isaac God's oath to Abraham: land, numerous offspring and blessing for all nations through his offspring. Hebrews 11:18 quotes Genesis 21:12 as part of the account of Abraham's willingness to sacrifice Isaac. It neither names Jesus as Isaac's descendant nor describes a redemptive event.",
+      "literary_historical_context": "Genesis 26 opens with famine and Isaac's move to Gerar. God instructs him to remain in the land rather than go to Egypt, promising presence, land and descendants. Verse 5 grounds the promise in Abraham's obedience. The passage repeats the covenant formula of Genesis 22:17–18 and concerns Isaac's immediate circumstances and future progeny. Hebrews 11:17–19 describes Abraham's faith in God's promise despite the command to sacrifice Isaac and interprets Isaac's return figuratively in relation to resurrection.",
+      "original_language": "The same singular collective zeraʿ appears repeatedly in Genesis 26:3–4, explicitly in connection with numerous descendants. The blessing verb is in the Hitpael, as in Genesis 22:18. There is no word for a redeemer (such as goʾel) in the cited passage, nor a stated act of redemption. Hebrews 11:18 quotes the covenant lineage statement from Genesis 21:12 in Greek, not Genesis 26:2–5.",
+      "interpretation": "The claimant introduces the title Redeemer into a promise of land, descendants and blessing. That identification depends on subsequent Christian theology. Hebrews' context does offer a resurrection-related figurative interpretation of Isaac's rescue, but this is not a report of Jesus being born in Isaac's line or redeeming humanity. The cited verse repeats the older statement that creates the tension in the sacrifice story: the covenant must continue through Isaac.",
+      "empirical_verification": "Matthew 1 and Luke 3 both place Isaac in the genealogy attributed to Jesus through Joseph. The post-David lines and the identification of Joseph's father differ; the virgin-conception narratives also complicate biological descent through Joseph. Legal descent, maternal ancestry and levirate marriage have been proposed as harmonisations but are not independently established by the texts. See MP-005 for fuller analysis. Shared scriptural patriarchal names are not independent historical corroboration of that ancestry. Even granting Isaac descent, the condition is shared by many people and does not establish a unique messianic identity. The cited fulfilment verse provides no independent evidence of a redemptive event or its supernatural effect.",
+      "logical_analysis": "The claim duplicates part of MP-011 and MP-013: the covenant line and the international blessing. Hebrews 11:18 and Romans 9:7 directly quote the same earlier text; their repetition is not independent corroboration of Jesus' ancestry or redemption. The source also substitutes the concept of a redeemer for the text's actual covenant promises without establishing the semantic bridge independently. The Abrahamic covenant repeatedly promises nationhood, land, numerous descendants and blessing, and the narrative traces its continuation through Isaac and Jacob. MP-006, MP-007, MP-011, MP-013, MP-014 and MP-016 select aspects of these connected promises. Preserve their source numbering and distinct claims, but do not count repeated formulations or shared later evidence as independent fulfilled predictions. A genuine forward-looking covenant statement is not necessarily a specific prediction about Jesus.",
+      "counterargument": "A Christian canonical reading can understand redemption through Jesus as the culmination of the blessing promised to Isaac's line. Hebrews' figurative resurrection language may support a broader typological connection to Christ. These interpretations can be coherent, but the immediate passage supplies no distinct redeemer prediction, and Hebrews 11:18 does not demonstrate fulfilment. A claim of eventual spiritual or territorial realization would need its own criteria and evidence.",
+      "conclusion": "Genesis 26 reiterates the Abrahamic covenant, not an independently specified redeemer prediction. Hebrews 11:18 quotes the Isaac lineage statement in a narrative about Abraham's faith. The messianic claim, alleged fulfilment and independent evidential value remain unestablished.",
+      "source_ids": [
+        "messianic",
+        "mp_day",
+        "mp_ab_gen26",
+        "mp_isaac_gen22",
+        "mp_isaac_gen21",
+        "mp_isaac_heb",
+        "mp_isaac_rom",
+        "mp_shem_matt",
+        "mp_shem_luke",
+        "mp_matt_birth",
+        "mp_luke_birth"
+      ],
+      "open_questions": [
+        "Evaluate remaining covenant-line claims in relation to the same shared genealogy and blessing requirements."
+      ]
+    },
+    "related_claims": [
+      "MP-006",
+      "MP-007",
+      "MP-011",
+      "MP-013",
+      "MP-016"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-015",
