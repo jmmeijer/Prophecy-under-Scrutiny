@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-026",
+  "figures": [
+    {
+      "id": "ld026-scope",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Three passages do not make the same prediction",
+      "caption": "The lawless one in 2 Thessalonians has a specific narrative context. Jannes and Jambres are a comparison about resistance.",
+      "description": "Distinguishes signs from a proposed modern movement.",
+      "source_ids": [
+        "cluster_matt",
+        "cluster_tim",
+        "cluster_thess",
+        "cluster_original"
+      ],
+      "columns": [
+        "Passage",
+        "What is stated",
+        "What is added"
+      ],
+      "rows": [
+        [
+          "Matthew 24:24",
+          "False messiahs and prophets show impressive signs",
+          "A quantified modern signs movement"
+        ],
+        [
+          "2 Timothy 3:8",
+          "Opponents resist truth like Jannes and Jambres",
+          "They will themselves perform miracles"
+        ],
+        [
+          "2 Thessalonians 2:9",
+          "The lawless one's coming involves deceptive signs",
+          "Any modern faith healer fulfils the entire sequence"
+        ]
+      ]
+    },
+    {
+      "id": "ld026-symmetry",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Signs do not uniquely identify their source",
+      "caption": "These are textual claims, not independent verification of supernatural events.",
+      "description": "The Bible itself differentiates signs and spiritual allegiance.",
+      "source_ids": [
+        "cluster_deut13",
+        "cluster_matt12",
+        "cluster_matt",
+        "cluster_acts2",
+        "cluster_acts8"
+      ],
+      "columns": [
+        "Passage",
+        "Narrative attribution or warning",
+        "Evidential implication"
+      ],
+      "rows": [
+        [
+          "Deuteronomy 13",
+          "A sign may occur despite the prophet advocating other gods",
+          "Sign occurrence is not sufficient"
+        ],
+        [
+          "Matthew 12:22–30",
+          "Jesus' opponents attribute an exorcism to Beelzebul; Jesus rejects this",
+          "Competing attribution is not independently resolved by the event"
+        ],
+        [
+          "Acts 2:22",
+          "Jesus' signs presented as divine accreditation",
+          "Independent cause attribution requires evidence"
+        ],
+        [
+          "Matthew 24:24",
+          "Rival claimants can perform signs",
+          "Apply the same standard to all claims"
+        ]
+      ]
+    },
+    {
+      "id": "ld026-cases",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Reports of wonders and documented deception",
+      "caption": "Tacitus and the Gospels report ancient healings; the Popoff case supplies evidence for a specific ordinary mechanism.",
+      "description": "Separates reported miracles from investigative evidence.",
+      "source_ids": [
+        "cluster_popoff",
+        "cluster_tacitus",
+        "cluster_matt12",
+        "cluster_acts2"
+      ],
+      "columns": [
+        "Case",
+        "Evidence available",
+        "Limitation"
+      ],
+      "rows": [
+        [
+          "Vespasian (ancient Rome)",
+          "Tacitus reports healings associated with Serapis",
+          "Not independent clinical verification"
+        ],
+        [
+          "Jesus (Gospel narratives)",
+          "Reports of healings and competing spiritual attributions",
+          "Literary testimony does not alone identify supernatural cause"
+        ],
+        [
+          "Peter Popoff (1986)",
+          "Investigators documented radio-fed information and fictitious ailments",
+          "Specific deception, not proof every healing claim was fabricated or Satanic"
+        ]
+      ]
+    },
+    {
+      "id": "ld026-evidence",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "Five separate evidential steps",
+      "caption": "Each step requires additional evidence. An exposed trick can establish an ordinary mechanism without establishing supernatural causation.",
+      "description": "A report alone is insufficient to identify a specific supernatural agent.",
+      "source_ids": [
+        "cluster_popoff",
+        "cluster_deut13",
+        "cluster_acts2",
+        "cluster_thess"
+      ],
+      "nodes": [
+        {
+          "id": "report",
+          "type": "premise",
+          "text": "A sign is reported."
+        },
+        {
+          "id": "event",
+          "type": "assumption",
+          "text": "The event is independently observed."
+        },
+        {
+          "id": "ordinary",
+          "type": "assumption",
+          "text": "Ordinary explanations are assessed."
+        },
+        {
+          "id": "supernatural",
+          "type": "assumption",
+          "text": "Supernatural causation is independently established."
+        },
+        {
+          "id": "agent",
+          "type": "conclusion",
+          "text": "A particular agent and prophetic identity are established."
+        },
+        {
+          "id": "trick",
+          "type": "alternative",
+          "text": "Evidence identifies an ordinary deceptive mechanism."
+        }
+      ],
+      "edges": [
+        {
+          "from": "report",
+          "to": "event",
+          "type": "assumes"
+        },
+        {
+          "from": "event",
+          "to": "ordinary",
+          "type": "assumes"
+        },
+        {
+          "from": "ordinary",
+          "to": "supernatural",
+          "type": "assumes",
+          "label": "Unexplained is not sufficient"
+        },
+        {
+          "from": "supernatural",
+          "to": "agent",
+          "type": "assumes"
+        },
+        {
+          "from": "ordinary",
+          "to": "trick",
+          "type": "supports",
+          "label": "If positive evidence exists"
+        }
+      ]
+    },
+    {
+      "id": "ld026-overlap",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "One phenomenon may appear in several claims",
+      "caption": "These are possible overlapping classifications, not separate verified fulfilments. Matthew 24:24 explicitly connects messiahs, prophets and signs.",
+      "description": "Shows why correlated claims must not be counted independently.",
+      "source_ids": [
+        "cluster_matt",
+        "cluster_original"
+      ],
+      "columns": [
+        "Claim",
+        "Potential shared evidence"
+      ],
+      "rows": [
+        [
+          "LD-011 — Messianic claimants",
+          "A person claims a messianic role"
+        ],
+        [
+          "LD-024 — False prophets",
+          "The same person issues an erroneous religious forecast"
+        ],
+        [
+          "LD-025 — False teachers",
+          "The same person teaches a disputed or demonstrably false assertion"
+        ],
+        [
+          "LD-026 — Deceptive miracles",
+          "The same person presents a deceptive sign"
+        ],
+        [
+          "LD-023 — Apostasy",
+          "Followers leave or adopt competing doctrines"
+        ]
+      ]
+    },
+    {
+      "id": "ld026-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "Deceptive performances are not proof of Satanic agency",
+      "caption": "The observable phenomenon is credited while the specific supernatural attribution remains unverified.",
+      "description": "Summary of LD-026.",
+      "source_ids": [
+        "cluster_matt",
+        "cluster_thess",
+        "cluster_tim",
+        "cluster_popoff"
+      ],
+      "items": [
+        {
+          "label": "Explicit warning",
+          "text": "Matthew and 2 Thessalonians predict deceptive signs; 2 Timothy supplies an analogy.",
+          "status": "observed"
+        },
+        {
+          "label": "Observable correspondence",
+          "text": "An ordinary deceptive mechanism in a healing setting is documented.",
+          "status": "observed"
+        },
+        {
+          "label": "Specific causal claim",
+          "text": "Satanic agency and the lawless one's sequence are not established.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Overall assessment",
+          "text": "Partial correspondence; supernatural evidential value not established.",
+          "status": "neutral"
+        }
+      ]
+    }
+  ]
+}
