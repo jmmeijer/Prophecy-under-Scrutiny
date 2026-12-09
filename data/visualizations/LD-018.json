@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-018",
+  "figures": [
+    {
+      "id": "ld018-scope",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Comprehensive authority is not a prediction of institutional integration",
+      "caption": "The passage describes authority granted to the beast, not a rising number of international organisations.",
+      "description": "Distinguishes the text from suggested precursors.",
+      "source_ids": [
+        "beast_rev13",
+        "beast_greek7",
+        "beast_original"
+      ],
+      "columns": [
+        "Textual element",
+        "Additional modern interpretation"
+      ],
+      "rows": [
+        [
+          "Authority over every people and nation",
+          "Increasing international cooperation"
+        ],
+        [
+          "War against the saints",
+          "A specific modern institution is the beast"
+        ],
+        [
+          "Forty-two months of authority (13:5)",
+          "An indefinite preparatory period"
+        ],
+        [
+          "Authority from the dragon",
+          "A particular administrative or digital system"
+        ]
+      ]
+    },
+    {
+      "id": "ld018-imperial-context",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "Ancient imperial imagery and Revelation",
+      "caption": "The Roman interpretation is historically grounded; neither a literal worldwide Roman regime nor a uniform compulsory cult policy is established.",
+      "description": "Compares earlier motifs and Revelation's political imagery.",
+      "source_ids": [
+        "beast_daniel7",
+        "beast_rev13",
+        "beast_rev17",
+        "beast_666",
+        "beast_roman",
+        "beast_luke2"
+      ],
+      "columns": [
+        "Text or historical context",
+        "Relevance"
+      ],
+      "rows": [
+        [
+          "Daniel 7",
+          "Beasts represent rulers or kingdoms; oppression of the holy ones"
+        ],
+        [
+          "Revelation 13",
+          "Composite beast and temporary oppressive authority"
+        ],
+        [
+          "Revelation 17",
+          "Seven mountains, kings and ruling city; Roman context"
+        ],
+        [
+          "666",
+          "Nero is a common identification; alternatives remain debated"
+        ],
+        [
+          "Luke 2:1",
+          "Universal language can reflect an imperial rather than planetary horizon"
+        ]
+      ]
+    },
+    {
+      "id": "ld018-un-history",
+      "type": "timeline",
+      "section": "empirical_verification",
+      "title": "International cooperation has a history",
+      "caption": "Membership measures participation, not the extent of sovereignty surrendered.",
+      "description": "Selected institutional developments.",
+      "source_ids": [
+        "beast_unleague",
+        "beast_unmembers",
+        "beast_agenda",
+        "beast_eurohistory",
+        "beast_euro"
+      ],
+      "events": [
+        {
+          "date": "1919",
+          "text": "League of Nations established under the Treaty of Versailles."
+        },
+        {
+          "date": "1945",
+          "text": "United Nations founded with 51 member states."
+        },
+        {
+          "date": "1999",
+          "text": "Euro launched as a regional common currency."
+        },
+        {
+          "date": "2015",
+          "text": "Agenda 2030 adopted."
+        },
+        {
+          "date": "2026",
+          "text": "UN has 193 members; Bulgaria becomes the 21st EU state using the euro."
+        }
+      ]
+    },
+    {
+      "id": "ld018-institutions",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Actual institutional powers and their limits",
+      "caption": "The UN has real treaty-based powers, including Chapter VII enforcement. Neither voluntary review nor binding delegated powers amount by themselves to universal sovereignty.",
+      "description": "Separates governance structures from the alleged regime.",
+      "source_ids": [
+        "beast_uncharter",
+        "beast_chapter7",
+        "beast_agenda",
+        "beast_euro",
+        "beast_ubi"
+      ],
+      "columns": [
+        "Development",
+        "What is established",
+        "What is not established"
+      ],
+      "rows": [
+        [
+          "UN Charter",
+          "Sovereign equality and defined collective powers",
+          "One sovereign ruler over all nations"
+        ],
+        [
+          "Security Council",
+          "Enforcement measures including economic restrictions",
+          "Unlimited worldwide domestic jurisdiction"
+        ],
+        [
+          "Agenda 2030",
+          "Shared goals and voluntary national review",
+          "A transfer of all sovereignty"
+        ],
+        [
+          "Euro",
+          "Regional common currency in 21 EU states",
+          "One global currency or government"
+        ],
+        [
+          "Universal basic income",
+          "A policy concept with context-specific feasibility",
+          "Compulsory allegiance to the beast"
+        ]
+      ]
+    },
+    {
+      "id": "ld018-inference",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "From cooperation to the alleged worldwide regime",
+      "caption": "International coordination and delegated authority are real. The inference to universal sovereignty and the beast requires additional evidence.",
+      "description": "Distinguishes institutional participation from actual fulfilment.",
+      "source_ids": [
+        "beast_uncharter",
+        "beast_chapter7",
+        "beast_agenda",
+        "beast_rev13"
+      ],
+      "nodes": [
+        {
+          "id": "cooperation",
+          "type": "premise",
+          "text": "International cooperation is documented."
+        },
+        {
+          "id": "delegated",
+          "type": "premise",
+          "text": "Some treaty-based powers are delegated."
+        },
+        {
+          "id": "sovereign",
+          "type": "assumption",
+          "text": "One ruler exercises universal political sovereignty."
+        },
+        {
+          "id": "beast",
+          "type": "assumption",
+          "text": "That ruler meets the additional criteria of Revelation 13."
+        },
+        {
+          "id": "result",
+          "type": "invalid_conclusion",
+          "text": "Existing cooperation demonstrates fulfilment."
+        }
+      ],
+      "edges": [
+        {
+          "from": "cooperation",
+          "to": "sovereign",
+          "type": "invalid",
+          "label": "Does not establish universal rule"
+        },
+        {
+          "from": "delegated",
+          "to": "sovereign",
+          "type": "invalid"
+        },
+        {
+          "from": "sovereign",
+          "to": "beast",
+          "type": "assumes"
+        },
+        {
+          "from": "beast",
+          "to": "result",
+          "type": "assumes"
+        }
+      ]
+    },
+    {
+      "id": "ld018-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "Observed integration, unobserved regime",
+      "caption": "The original source itself places the central event in the future.",
+      "description": "Summary of the assessment.",
+      "source_ids": [
+        "beast_original",
+        "beast_rev13",
+        "beast_uncharter",
+        "beast_agenda"
+      ],
+      "items": [
+        {
+          "label": "Observed developments",
+          "text": "International cooperation and delegated powers are documented.",
+          "status": "observed"
+        },
+        {
+          "label": "Specific predicted regime",
+          "text": "A universal ruler matching the beast's characteristics is not established.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Evidential significance",
+          "text": "Possible preparations are not completed fulfilment.",
+          "status": "neutral"
+        }
+      ]
+    }
+  ]
+}
