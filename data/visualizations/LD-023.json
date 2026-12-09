@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-023",
+  "figures": [
+    {
+      "id": "ld023-scope",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "What is actually predicted?",
+      "caption": "The verse explicitly anticipates some departures, not a specified modern demographic decline.",
+      "description": "Distinguishes explicit wording and additional claims.",
+      "source_ids": [
+        "apostasy_greek",
+        "apostasy_usccb",
+        "apostasy_original"
+      ],
+      "columns": [
+        "Textual element",
+        "What is not established"
+      ],
+      "rows": [
+        [
+          "Some will depart",
+          "A majority or increasing rate of departure"
+        ],
+        [
+          "In later times",
+          "A particular modern date or generation"
+        ],
+        [
+          "Deceptive spirits and teachings",
+          "That secularisation statistics measure these causes"
+        ]
+      ]
+    },
+    {
+      "id": "ld023-ancient",
+      "type": "timeline",
+      "section": "literary_historical_context",
+      "title": "Religious departure is not uniquely modern",
+      "caption": "The New Testament provides internal testimony; Pliny is an independent Roman source, but interrogation under coercion limits inference about personal beliefs. Cyprian describes a different context of pressured compliance.",
+      "description": "Examples of early disputes and recorded departures from the first through third centuries.",
+      "source_ids": [
+        "apostasy_galatians",
+        "apostasy_tim5",
+        "ascetic_usccb",
+        "apostasy_1john",
+        "apostasy_pliny",
+        "ascetic_irenaeus",
+        "apostasy_cyprian"
+      ],
+      "events": [
+        {
+          "date": "First century CE",
+          "text": "Galatians addresses converts turning to a different gospel."
+        },
+        {
+          "date": "First–early second century CE",
+          "text": "1 Timothy addresses existing doctrinal departures; 1 John identifies departures with its own last hour."
+        },
+        {
+          "date": "c. 112 CE",
+          "text": "Pliny records people claiming to have left Christianity years earlier, some up to 25 years previously."
+        },
+        {
+          "date": "c. 180 CE",
+          "text": "Irenaeus reports ascetic teachings rejected by his tradition."
+        },
+        {
+          "date": "251 CE",
+          "text": "Cyprian writes about Christians who lapsed under pressure."
+        }
+      ]
+    },
+    {
+      "id": "ld023-global-share",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Global Christian population share",
+      "caption": "Pew's 2025 revised comparable estimates. A declining share is not necessarily a decline in absolute numbers.",
+      "description": "Christianity's share declined from 30.6% to 28.8% between 2010 and 2020.",
+      "source_ids": [
+        "apostasy_pew_global"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of world population",
+      "points": [
+        {
+          "label": "2010",
+          "value": 30.6
+        },
+        {
+          "label": "2020",
+          "value": 28.8
+        }
+      ]
+    },
+    {
+      "id": "ld023-regions",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Regional variation in Christian population",
+      "caption": "Changes are in absolute numbers, not percentage points. Global total increased by about 122 million to 2.3 billion.",
+      "description": "Regional growth and decline coexist.",
+      "source_ids": [
+        "apostasy_pew_regions",
+        "apostasy_pew_global"
+      ],
+      "columns": [
+        "Region",
+        "Change in number, 2010–2020"
+      ],
+      "rows": [
+        [
+          "Sub-Saharan Africa",
+          "+31%"
+        ],
+        [
+          "Europe",
+          "−9%"
+        ],
+        [
+          "North America",
+          "−11%"
+        ],
+        [
+          "World",
+          "+122 million (absolute increase)"
+        ]
+      ]
+    },
+    {
+      "id": "ld023-switching",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Religious switching is not exclusive to Christianity",
+      "caption": "Pew's childhood-to-adult identity estimates for ages 18–54. Per 100 raised in each religion; entries use that same denominator. Not an annual rate.",
+      "description": "Christianity and Buddhism both experience departures and entries.",
+      "source_ids": [
+        "apostasy_pew_switch"
+      ],
+      "columns": [
+        "Religion",
+        "Departures",
+        "Entrants",
+        "Net change"
+      ],
+      "rows": [
+        [
+          "Christianity",
+          "17.1",
+          "5.5",
+          "−11.6"
+        ],
+        [
+          "Buddhism",
+          "22.1",
+          "12.3",
+          "−9.8"
+        ]
+      ]
+    },
+    {
+      "id": "ld023-us",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "US adults identifying as Christian",
+      "caption": "Pew Religious Landscape Studies. Selected observations, not a continuous annual series. Separate surveys show relative stability since 2019.",
+      "description": "Christian identification was 78% in 2007, 71% in 2014 and 62% in 2023–24.",
+      "source_ids": [
+        "apostasy_pew_us"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of US adults",
+      "points": [
+        {
+          "label": "2007",
+          "value": 78
+        },
+        {
+          "label": "2014",
+          "value": 71
+        },
+        {
+          "label": "2023–24",
+          "value": 62
+        }
+      ]
+    },
+    {
+      "id": "ld023-reasons",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Reasons US adults give for leaving their childhood religion",
+      "caption": "Pew May 2025 survey, released December 2025. Respondents could endorse multiple reasons; categories are not additive. Includes all surveyed religious backgrounds, not only Christianity.",
+      "description": "The survey reports ordinary reasons for changing affiliation, including loss of belief and gradual drift.",
+      "source_ids": [
+        "apostasy_pew_reasons"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of leavers",
+      "points": [
+        {
+          "label": "Stopped believing",
+          "value": 46
+        },
+        {
+          "label": "Not important in life",
+          "value": 38
+        },
+        {
+          "label": "Gradually drifted away",
+          "value": 38
+        },
+        {
+          "label": "Social or political teachings",
+          "value": 34
+        },
+        {
+          "label": "Leadership scandals",
+          "value": 32
+        }
+      ]
+    },
+    {
+      "id": "ld023-inference",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "Departure does not identify the cause or the era",
+      "caption": "Occurrence of departures is established; supernatural causation and unique eschatological timing require independent evidence.",
+      "description": "The broad observation does not establish the additional causal or timing premises.",
+      "source_ids": [
+        "apostasy_pew_switch",
+        "apostasy_pliny",
+        "apostasy_usccb",
+        "population_apostasy"
+      ],
+      "nodes": [
+        {
+          "id": "leave",
+          "type": "premise",
+          "text": "Some people leave Christianity."
+        },
+        {
+          "id": "cause",
+          "type": "assumption",
+          "text": "Deceptive supernatural agents caused these departures."
+        },
+        {
+          "id": "time",
+          "type": "assumption",
+          "text": "These departures uniquely identify the present as the end times."
+        },
+        {
+          "id": "result",
+          "type": "invalid_conclusion",
+          "text": "The modern prophecy proves divine foreknowledge."
+        }
+      ],
+      "edges": [
+        {
+          "from": "leave",
+          "to": "cause",
+          "type": "invalid",
+          "label": "Cause not established"
+        },
+        {
+          "from": "leave",
+          "to": "time",
+          "type": "invalid",
+          "label": "Ancient departures also documented"
+        },
+        {
+          "from": "cause",
+          "to": "result",
+          "type": "assumes",
+          "label": "Requires independent evidence"
+        },
+        {
+          "from": "time",
+          "to": "result",
+          "type": "assumes",
+          "label": "Requires independent timing"
+        }
+      ]
+    }
+  ]
+}

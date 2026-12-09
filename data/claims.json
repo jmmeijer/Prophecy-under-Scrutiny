@@ -795,6 +795,88 @@
     "moral_bible_obedience": {
       "title": "BibleGateway — Ephesians 6:1–4; Colossians 3:20–21 (NRSVUE)",
       "url": "https://www.biblegateway.com/passage/?search=Ephesians+6%3A1-4%2CColossians+3%3A20-21&version=NRSVUE"
+    },
+    "apostasy_original": {
+      "title": "According to the Scriptures — Last Days Prophecies, entry 23",
+      "url": "https://www.accordingtothescriptures.org/prophecy/lastdaysprophecies.html",
+      "access_note": "Indexed table confirms Christian Apostasy and some falling away from THE faith. Direct HTML and exact linked targets were unavailable on 2026-12-09."
+    },
+    "apostasy_usccb": {
+      "title": "USCCB — 1 Timothy 4, text and commentary",
+      "url": "https://bible.usccb.org/bible/1timothy/4"
+    },
+    "apostasy_greek": {
+      "title": "Bible Hub — 1 Timothy 4:1 Greek lexicon",
+      "url": "https://biblehub.com/lexicon/1_timothy/4-1.htm"
+    },
+    "apostasy_galatians": {
+      "title": "USCCB — Galatians 1",
+      "url": "https://bible.usccb.org/bible/galatians/1"
+    },
+    "apostasy_john": {
+      "title": "USCCB — John 6",
+      "url": "https://bible.usccb.org/bible/john/6"
+    },
+    "apostasy_1john": {
+      "title": "USCCB — 1 John 2",
+      "url": "https://bible.usccb.org/bible/1john/2"
+    },
+    "apostasy_hebrews": {
+      "title": "USCCB — Hebrews 6",
+      "url": "https://bible.usccb.org/bible/hebrews/6"
+    },
+    "apostasy_tim5": {
+      "title": "USCCB — 1 Timothy 5",
+      "url": "https://bible.usccb.org/bible/1timothy/5"
+    },
+    "apostasy_tim6": {
+      "title": "USCCB — 1 Timothy 6",
+      "url": "https://bible.usccb.org/bible/1timothy/6"
+    },
+    "apostasy_pliny": {
+      "title": "Pliny the Younger — Letters X.96–97, York University",
+      "url": "https://www.yorku.ca/pswarney/Texts/pliny-10-96-97.htm",
+      "access_note": "Roman governor's correspondence with Trajan, c.112 CE. Accused persons reported earlier departure from Christianity; interrogation under threat of punishment limits inferences about private convictions."
+    },
+    "apostasy_cyprian": {
+      "title": "Cyprian — On the Lapsed (251 CE), Christian Classics Ethereal Library",
+      "url": "https://ccel.org/ccel/cyprian/treatises/anf05.iv.v.iii.html",
+      "access_note": "Christian testimony to recantation or compliance under the Decian sacrifice edict; not a modern measure of private disbelief."
+    },
+    "apostasy_decius": {
+      "title": "Judaism and Rome — The eagerness of lapsed Christians to sacrifice under the Decian edict",
+      "url": "https://heurist.huma-num.fr/judaism_and_rome/tpl/public-record/1234"
+    },
+    "apostasy_pew_global": {
+      "title": "Pew Research Center (2025) — How the Global Religious Landscape Changed From 2010 to 2020",
+      "url": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
+    },
+    "apostasy_pew_regions": {
+      "title": "Pew Research Center (2025) — Christian population change, 2010–2020",
+      "url": "https://www.pewresearch.org/2025/06/09/christian-population-change/"
+    },
+    "apostasy_pew_switch": {
+      "title": "Pew Research Center (2025) — Factors driving religious change, 2010–2020",
+      "url": "https://www.pewresearch.org/2025/06/09/factors-driving-religious-change-2010-2020/",
+      "access_note": "Rates use childhood versus current religious identity among adults aged 18–54, not annual departures. Estimates for entrants and leavers use the same denominator of people raised in the relevant religion."
+    },
+    "apostasy_pew_method": {
+      "title": "Pew Research Center (2025) — Global religious change methodology",
+      "url": "https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/"
+    },
+    "apostasy_pew_us": {
+      "title": "Pew Research Center (2025) — Religious identity in the United States",
+      "url": "https://www.pewresearch.org/religion/2025/02/26/religious-landscape-study-religious-identity/"
+    },
+    "apostasy_pew_reasons": {
+      "title": "Pew Research Center (2025) — Why Do Some Americans Leave Their Religion While Others Stay?",
+      "url": "https://www.pewresearch.org/religion/2025/12/15/why-do-some-americans-leave-their-religion-while-others-stay/",
+      "access_note": "May 2025 survey, published December 15, 2025. Reasons are self-reported, nonexclusive; leavers include people switching to another religion, not only former Christians."
+    },
+    "apostasy_pew_future": {
+      "title": "Pew Research Center (2026) — The Future of the Global Christian Population, 2020–2070",
+      "url": "https://www.pewresearch.org/religion/2026/11/18/the-future-of-the-global-christian-population/",
+      "access_note": "Published November 18, 2026; conditional demographic projections, not observed future outcomes."
     }
   },
   "claims": [
@@ -2341,7 +2423,8 @@
         "LD-015",
         "LD-005",
         "LD-006",
-        "LD-025"
+        "LD-025",
+        "LD-023"
       ],
       "reviewed_on": "2026-12-09"
     },
@@ -3231,7 +3314,7 @@
       "source_group": "last_days",
       "source_number": 23,
       "title": "Departure from Christianity",
-      "source_claim_summary": null,
+      "source_claim_summary": "The original table labels entry 23 Christian Apostasy and says some will fall away from THE faith, citing 1 Timothy 4:1. The separately located same-author article Why Apostasy? attributes departure to demonic influence and false doctrine. The exact original hyperlink destination is not confirmed. Distinguish the explicitly stated broad departure claim from an inference that contemporary secularisation uniquely marks the end times.",
       "poster_claim_summary": null,
       "scripture_as_cited": [
         {
@@ -3239,19 +3322,200 @@
           "url": "https://www.biblegateway.com/passage/?search=1+Timothy+4%3A1&version=NRSVUE"
         }
       ],
-      "research_status": "not_reviewed",
+      "research_status": "draft",
       "assessment": {
-        "textual_support": "not_assessed",
-        "fulfilment": "not_assessed",
-        "evidential_value": "not_assessed",
-        "issues": []
+        "textual_support": "explicitly_supported",
+        "fulfilment": "not_demonstrated",
+        "evidential_value": "not_established",
+        "issues": [
+          "ordinary_foreseeability",
+          "non_distinctive_prediction",
+          "unestablished_eschatological_timing",
+          "scope_expansion",
+          "undefined_measurement",
+          "overlapping_claims",
+          "circular_reasoning",
+          "selection_bias",
+          "causal_attribution_not_established",
+          "affiliation_belief_conflation",
+          "absolute_count_rate_conflation"
+        ],
+        "standard_review": {
+          "version": "1.2.0",
+          "criteria": {
+            "P1": {
+              "status": "satisfied",
+              "reason": "The verse genuinely predicts that some will depart from the faith; the modern quantitative trend and timing are additional interpretations.",
+              "source_ids": [
+                "apostasy_greek",
+                "apostasy_usccb"
+              ]
+            },
+            "P2": {
+              "status": "satisfied",
+              "reason": "The ancient text predates the modern demographic observations. Its authorship and priority relative to particular ancient departures remain disputed.",
+              "source_ids": [
+                "ascetic_usccb",
+                "apostasy_pew_global"
+              ]
+            },
+            "P3": {
+              "status": "not_satisfied",
+              "reason": "No departure rate, defined geographical scope, threshold or uniquely modern date is given.",
+              "source_ids": [
+                "apostasy_greek",
+                "apostasy_original"
+              ]
+            },
+            "P4": {
+              "status": "not_satisfied",
+              "reason": "The indefinite later times and some wording supply no fixed modern failure condition; demonic causation has no independent operational criterion.",
+              "source_ids": [
+                "apostasy_usccb",
+                "population_apostasy"
+              ]
+            },
+            "F1": {
+              "status": "satisfied",
+              "reason": "Ancient and contemporary departures are documented. This establishes occurrence of the broad behavioural phenomenon, not its attributed supernatural cause.",
+              "source_ids": [
+                "apostasy_pliny",
+                "apostasy_pew_switch"
+              ]
+            },
+            "F2": {
+              "status": "not_satisfied",
+              "reason": "The behavioural component corresponds, but the complete religious circumstances, causal attribution and distinctive modern timeframe are not established.",
+              "source_ids": [
+                "apostasy_usccb",
+                "apostasy_pew_switch",
+                "apostasy_pew_reasons"
+              ]
+            },
+            "E1": {
+              "status": "not_satisfied",
+              "reason": "Departure and doctrinal controversy were familiar in antiquity and occur in other traditions. A general expectation of some departures is low-risk.",
+              "source_ids": [
+                "apostasy_galatians",
+                "apostasy_tim5",
+                "apostasy_pliny",
+                "apostasy_pew_switch"
+              ]
+            },
+            "E2": {
+              "status": "uncertain",
+              "reason": "Roman and modern demographic evidence is independent of the biblical text, but a specific full fulfilment including doctrinal and causal context is not established.",
+              "source_ids": [
+                "apostasy_pliny",
+                "apostasy_pew_method",
+                "ascetic_irenaeus"
+              ]
+            },
+            "E3": {
+              "status": "not_satisfied",
+              "reason": "The interpretation risks circular causation, shifting definitions of faith, selective regional comparisons and counting overlapping components as independent predictions.",
+              "source_ids": [
+                "apostasy_1john",
+                "apostasy_hebrews",
+                "apostasy_pew_regions",
+                "population_apostasy"
+              ]
+            }
+          }
+        }
       },
-      "analysis": null,
+      "analysis": {
+        "biblical_context": [
+          {
+            "reference": "1 Timothy 1:3-7",
+            "url": "https://www.biblegateway.com/passage/?search=1%20Timothy%201%3A3-7&version=NRSVUE"
+          },
+          {
+            "reference": "1 Timothy 1:18-20",
+            "url": "https://www.biblegateway.com/passage/?search=1%20Timothy%201%3A18-20&version=NRSVUE"
+          },
+          {
+            "reference": "1 Timothy 4:1-16",
+            "url": "https://www.biblegateway.com/passage/?search=1%20Timothy%204%3A1-16&version=NRSVUE"
+          },
+          {
+            "reference": "1 Timothy 5:14-15",
+            "url": "https://www.biblegateway.com/passage/?search=1%20Timothy%205%3A14-15&version=NRSVUE"
+          },
+          {
+            "reference": "1 Timothy 6:20-21",
+            "url": "https://www.biblegateway.com/passage/?search=1%20Timothy%206%3A20-21&version=NRSVUE"
+          },
+          {
+            "reference": "Galatians 1:6-9",
+            "url": "https://www.biblegateway.com/passage/?search=Galatians%201%3A6-9&version=NRSVUE"
+          },
+          {
+            "reference": "John 6:60-71",
+            "url": "https://www.biblegateway.com/passage/?search=John%206%3A60-71&version=NRSVUE"
+          },
+          {
+            "reference": "Hebrews 6:4-8",
+            "url": "https://www.biblegateway.com/passage/?search=Hebrews%206%3A4-8&version=NRSVUE"
+          },
+          {
+            "reference": "1 John 2:18-23",
+            "url": "https://www.biblegateway.com/passage/?search=1%20John%202%3A18-23&version=NRSVUE"
+          },
+          {
+            "reference": "2 Timothy 2:16-18",
+            "url": "https://www.biblegateway.com/passage/?search=2%20Timothy%202%3A16-18&version=NRSVUE"
+          }
+        ],
+        "text_summary": "1 Timothy 4:1 genuinely predicts that some will depart from the faith in later times, attributing the development to deceptive spirits and demonic teachings. Verses 2–5 associate the warning with hypocritical teaching and restrictions on marriage and foods. The broad prediction of departure is explicitly supported, unlike several earlier claims that introduce an unstated trend. The text does not specify a worldwide numerical decline, accelerating deconversion, secularisation, a majority, or a date. Documented departures correspond to the broad behavioural component, but do not by themselves establish the full religious and eschatological claim.",
+        "literary_historical_context": "The letter addresses competing teachings within the Christian community (1:3–7) and names Hymenaeus and Alexander in 1:19–20. In 5:15 it says some have already turned aside; 6:20–21 describes people who have deviated from the faith by professing rival knowledge. Traditional Pauline authorship places it in the 60s CE, while many scholars date the Pastorals later, potentially in the early second century. The same warning is pertinent to the letter's own setting. Galatians 1:6–9, generally dated to the first century, expresses concern that converts were already turning to a different gospel. John 6:66 depicts disciples ceasing to follow Jesus; Hebrews 6:4–6 discusses falling away after participation in the community's spiritual experiences; 1 John 2:18–19 explicitly relates a departure from the community to its own last hour. These passages reflect differing theological accounts of membership and apostasy, not a population survey. Irenaeus' c.180 CE report of Encratite marriage and food restrictions provides a closer ancient analogue to the full 1 Timothy warning, although his polemic may be shaped by the passage itself.\n\nIndependent Roman evidence is particularly valuable: around 112 CE Pliny the Younger, governor of Bithynia-Pontus, reported to Trajan that some accused persons claimed to have left Christianity years earlier, in some cases twenty-five years before. He describes their public acts of renunciation. The threat of punishment means their statements cannot establish their private beliefs or precise dates with certainty. Nevertheless, the correspondence shows that former Christian affiliation and recantation were recognised phenomena early in the religion's history. Cyprian's On the Lapsed (251 CE) addresses Christians who complied with the Decian sacrifice edict, including those who sought certificates. Such cases are not identical to voluntary modern secular deconversion, but are documented ancient examples of departure or public repudiation. No assumption of continuous ancient decline is needed.",
+        "original_language": "The expression ἀποστήσονταί τινες τῆς πίστεως (apostēsontai tines tēs pisteōs) means some will depart from the faith. The future verb from ἀφίστημι denotes departure or withdrawal; τινες is an indefinite pronoun meaning some. The phrase ἐν ὑστέροις καιροῖς (in later times) does not identify a modern century or duration. The participial clause refers to attention to deceptive spirits and demonic teachings; the context concerns departure from accepted teaching, not simply census affiliation. Whether the individuals leave Christian identity altogether or adopt teachings regarded as erroneous while identifying as Christians is not specified in modern demographic terms.",
+        "interpretation": "The source's narrower emphasis on doctrinal apostasy is more textually grounded than equating the verse with all religious disaffiliation. Some people leaving a religion and some people adopting contested doctrines are different empirical categories. A secular former Christian may reject all supernatural claims; a Christian denomination may be accused of error while remaining within census Christianity. Neither label establishes demonic causation. The same passage links marriage and food restrictions to the religious warning (LD-009 and LD-016). Treating these as three independent modern predictions omits their shared context and evidential dependence. The interpretation that a particular recent departure rate signals Christ's imminent return requires an independently established timeframe, not simply the observation that departures occur.",
+        "empirical_verification": "Pew's revised comparable global estimates published in June 2025 show that between 2010 and 2020 the number of Christians increased by about 122 million to 2.3 billion, while their global population share declined from 30.6% to 28.8%. Regional absolute numbers fell in Europe (9%) and North America (11%) and rose in sub-Saharan Africa (31%). Africa's Christian population also increased slightly as a share of its regional population. Population size, share, fertility, mortality, migration and switching are distinct; a shrinking share need not imply a shrinking absolute number. The US Religious Landscape Study reports 78% Christian identification in 2007, 71% in 2014 and 62% in 2023–24, while Pew's recent survey series shows relative stability around 60–64% since 2019. These genuine observations support a long-term US decline, not an uninterrupted universal trajectory.\n\nPew's global switching estimates for adults aged 18–54 indicate that for every 100 people raised Christian, 17.1 have left Christianity and 5.5 have joined it from another childhood affiliation, a net loss of 11.6. These are retrospective identity comparisons, not annual conversion rates or direct measures of prior sincere conviction. The same analysis estimates 22.1 departures and 12.3 entrants per 100 people raised Buddhist, a net loss of 9.8. Thus religious departure is not exclusive to Christianity. Rates vary by religious tradition and region. Data limitations and estimates are documented in Pew's methodology.\n\nPew's May 2025 survey of US adults, published December 2025, reports that among those who left their childhood religion, 46% cite loss of belief in teachings as a very or extremely important reason, 38% cite low personal importance, 38% gradual drift, 34% social or political teachings, and 32% clergy or leader scandals. Reasons overlap and are self-reported; this group includes non-Christian backgrounds and switches between religions. These are ordinary reported reasons, not independent evidence of supernatural agency or proof of its metaphysical absence. The November 2026 Pew projections model continuing demographic change and a possible Muslim population overtaking the Christian population by 2035, if recent patterns persist. These are forecasts rather than accomplished events and must not be counted as fulfilment today.",
+        "logical_analysis": "A broad existential forecast that some adherents of a religion will depart at an unspecified later time has a low evidential threshold. One or more verified departures can match the broad wording; no extraordinary foresight is thereby established. Changes of conviction, affiliation, identity and doctrinal commitments are familiar features of religious communities. The author of 1 Timothy already addresses such changes. Ancient reports, especially Pliny's independent testimony, make it impossible to use the mere existence of contemporary departures to uniquely distinguish the modern period from early Christianity.\n\nThere is a risk of circularity if any departure is defined as evidence of demonic deception solely because the religion is presumed true, then this alleged deception is used to establish the religion's truth through fulfilment. Surveys record affiliation and reported reasons, not whether spirits caused a change. The No True Scotsman concern is separate: 1 John 2:19 understands a particular community's secession as showing that those departing did not truly belong. Some theological traditions similarly distinguish outward membership from saving faith, whereas Hebrews 6:4–6 describes substantial spiritual participation before falling away. The theological question is disputed and not resolved here. But if genuine faith is defined retrospectively as faith that never ends, a departure can never count against a perseverance claim, and the same person cannot be counted as a genuine apostate for this prophecy without clarification. Define the relevant sense of faith before using departures as evidence. This does not deny that people can sincerely change convictions.\n\nIncreased departures in specific societies are real but do not demonstrate the full causal and temporal interpretation. To evaluate an escalation claim, specify a denominator, baseline, population and timeframe, and distinguish net switching from births, deaths and migration. A prediction that some will leave is not a prediction that a growing fraction will leave. If every generation's departures identify it as the last days, independent timing criteria are absent. The broader wording has observable correspondence but limited distinctiveness; full fulfilment of the claimed modern end-time sign is not demonstrated.",
+        "counterargument": "A defender may argue that only some departures are required, so global Christian growth cannot disprove the broad prediction. This is correct: actual departures provide behavioural correspondence even while the population grows. A defender may also argue that the text concerns doctrinal apostasy rather than atheism, and that particular religious movements adopting ascetic restrictions fit its context. That is a more specific interpretation and should be investigated on its own merits, including ancient cases. Yet such a reading is not established by modern census data, and it does not demonstrate a uniquely modern occurrence. Divine causation cannot be inferred merely from sincere religious disagreement. The broad prediction can be accurate without possessing distinctive supernatural evidential weight.",
+        "conclusion": "The basic prediction that some people will depart from the faith is explicit and has documented behavioural correspondence, both ancient and modern. Modern net disaffiliation is real in many regions, but the original text supplies no rate, demographic threshold or independently dated modern interval. Religious switching is also familiar in other traditions. The full doctrinal, causal and end-time interpretation has not been demonstrated, and the broad expectation does not require extraordinary foresight. Distinguish limited correspondence from demonstrated fulfilment of the entire modern claim.",
+        "source_ids": [
+          "apostasy_original",
+          "population_apostasy",
+          "ascetic_timothy",
+          "ascetic_usccb",
+          "ascetic_irenaeus",
+          "ascetic_hagerland",
+          "apostasy_usccb",
+          "apostasy_greek",
+          "apostasy_galatians",
+          "apostasy_john",
+          "apostasy_1john",
+          "apostasy_hebrews",
+          "apostasy_tim5",
+          "apostasy_tim6",
+          "apostasy_pliny",
+          "apostasy_cyprian",
+          "apostasy_decius",
+          "apostasy_pew_global",
+          "apostasy_pew_regions",
+          "apostasy_pew_switch",
+          "apostasy_pew_method",
+          "apostasy_pew_us",
+          "apostasy_pew_reasons",
+          "apostasy_pew_future"
+        ],
+        "open_questions": [
+          "Retrieve the original entry's complete HTML and exact linked destinations; the table and independently located related article were indexed.",
+          "If doctrinal departure rather than disaffiliation is claimed, define the relevant teachings and independent criteria for identifying them.",
+          "Evaluate historical cases with attention to coercion, self-report, institutional affiliation and genuine belief; do not infer private convictions from legal records alone.",
+          "If a quantitative acceleration is claimed, specify the population, period, denominator and comparable longitudinal data before testing it.",
+          "The 2026–2070 projections are conditional and should not be treated as observed outcomes."
+        ]
+      },
       "related_claims": [
         "LD-009",
-        "LD-016"
+        "LD-016",
+        "LD-010",
+        "LD-025"
       ],
-      "reviewed_on": null
+      "reviewed_on": "2026-12-09"
     },
     {
       "id": "LD-024",
@@ -3303,7 +3567,8 @@
       },
       "analysis": null,
       "related_claims": [
-        "LD-010"
+        "LD-010",
+        "LD-023"
       ],
       "reviewed_on": null
     },
