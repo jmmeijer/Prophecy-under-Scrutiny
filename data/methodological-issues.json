@@ -1,0 +1,441 @@
+{
+  "schema_version": "1.0.0",
+  "categories": {
+    "logical_fallacy": {
+      "label": "Logical fallacies",
+      "icon": "brain",
+      "light": "#6941a5",
+      "dark": "#c4a5fa",
+      "description": "Flaws in an inference or argument."
+    },
+    "selection_bias": {
+      "label": "Selection and cognitive biases",
+      "icon": "filter",
+      "light": "#8a5412",
+      "dark": "#f2bb63",
+      "description": "Selective attention, sampling or interpretation."
+    },
+    "textual_interpretation": {
+      "label": "Textual and hermeneutical issues",
+      "icon": "book-open",
+      "light": "#245e9b",
+      "dark": "#94c8fb",
+      "description": "Language, context and interpretation of texts."
+    },
+    "measurement": {
+      "label": "Statistical and measurement issues",
+      "icon": "chart-no-axes-combined",
+      "light": "#08746d",
+      "dark": "#74dfcc",
+      "description": "Definitions, denominators, metrics and comparisons."
+    },
+    "evidence": {
+      "label": "Evidential issues",
+      "icon": "scan-search",
+      "light": "#5056a1",
+      "dark": "#b5baff",
+      "description": "Limits on the strength or attribution of evidence."
+    },
+    "fulfilment": {
+      "label": "Fulfilment and timing issues",
+      "icon": "hourglass",
+      "light": "#485c70",
+      "dark": "#b9cada",
+      "description": "Whether an event occurred and when it is expected."
+    },
+    "theology": {
+      "label": "Theological issues",
+      "icon": "git-branch",
+      "light": "#9d3e74",
+      "dark": "#f4a8d0",
+      "description": "Competing theological assumptions or unresolved tensions."
+    },
+    "independence": {
+      "label": "Evidence independence",
+      "icon": "layers",
+      "light": "#505862",
+      "dark": "#c4cbd2",
+      "description": "Dependence, overlap and mechanisms of reported fulfilment."
+    }
+  },
+  "issues": {
+    "absolute_count_rate_conflation": {
+      "label": "Absolute count vs. rate",
+      "category": "measurement",
+      "icon": "chart-no-axes-combined",
+      "description": "Confuses an absolute number with a rate or proportion."
+    },
+    "advice_prohibition_conflation": {
+      "label": "Advice prohibition conflation",
+      "category": "textual_interpretation",
+      "icon": "book-open",
+      "description": "Treats advice or preference as a binding prohibition."
+    },
+    "advocacy_mandate_conflation": {
+      "label": "Advocacy mandate conflation",
+      "category": "textual_interpretation",
+      "icon": "book-open",
+      "description": "Treats advocacy of a practice as a requirement to follow it."
+    },
+    "affiliation_belief_conflation": {
+      "label": "Affiliation belief conflation",
+      "category": "measurement",
+      "icon": "users",
+      "description": "Treats religious affiliation as equivalent to particular beliefs."
+    },
+    "ambiguous_sealing_criterion": {
+      "label": "Ambiguous sealing criterion",
+      "category": "fulfilment",
+      "icon": "scan-search",
+      "description": "Does not clearly define what counts as the predicted sealing."
+    },
+    "anecdote_trend_conflation": {
+      "label": "Anecdote trend conflation",
+      "category": "measurement",
+      "icon": "chart-no-axes-combined",
+      "description": "Uses selected individual cases to infer a population trend without comparable data."
+    },
+    "argument_from_silence": {
+      "label": "Argument from silence",
+      "category": "logical_fallacy",
+      "icon": "message-square-off",
+      "description": "Treats absence of a statement or denial as proof of a conclusion without adequate justification."
+    },
+    "begging_the_question": {
+      "label": "Begging the question",
+      "category": "logical_fallacy",
+      "icon": "repeat",
+      "description": "Assumes the disputed conclusion in a premise needed to establish it."
+    },
+    "catalogue_completeness": {
+      "label": "Catalogue completeness",
+      "category": "measurement",
+      "icon": "list-checks",
+      "description": "Changes in the completeness of records can distort comparisons across time or populations."
+    },
+    "causal_attribution_not_established": {
+      "label": "Unestablished causal attribution",
+      "category": "evidence",
+      "icon": "link-2-off",
+      "description": "The evidence does not establish that the proposed cause produced the observed event."
+    },
+    "circular_reasoning": {
+      "label": "Circular reasoning",
+      "category": "logical_fallacy",
+      "icon": "refresh-cw",
+      "description": "Uses the conclusion, directly or indirectly, to support itself."
+    },
+    "condition_trend_conflation": {
+      "label": "Condition trend conflation",
+      "category": "measurement",
+      "icon": "chart-no-axes-combined",
+      "description": "Treats the presence of a condition as evidence that its incidence is increasing."
+    },
+    "conflation_of_feasibility_and_fulfilment": {
+      "label": "Feasibility vs. fulfilment",
+      "category": "fulfilment",
+      "icon": "hourglass",
+      "description": "Treats the ability to bring about an event as evidence that the event has occurred."
+    },
+    "conflation_of_passages": {
+      "label": "Conflation of passages",
+      "category": "textual_interpretation",
+      "icon": "book-copy",
+      "description": "Combines separate passages as though they necessarily describe the same event or claim."
+    },
+    "construct_validity": {
+      "label": "Construct validity",
+      "category": "measurement",
+      "icon": "ruler",
+      "description": "The chosen measure does not adequately capture the concept being tested."
+    },
+    "contextual_misinterpretation": {
+      "label": "Contextual misinterpretation",
+      "category": "textual_interpretation",
+      "icon": "book-open",
+      "description": "Interprets a passage in a way that neglects its relevant literary or historical context."
+    },
+    "denominational_relativity": {
+      "label": "Denominational relativity",
+      "category": "theology",
+      "icon": "git-branch",
+      "description": "The classification depends on a particular denomination's disputed theological standard."
+    },
+    "detection_bias": {
+      "label": "Detection bias",
+      "category": "selection_bias",
+      "icon": "scan-search",
+      "description": "Differences in detection or reporting alter the apparent frequency of events."
+    },
+    "empirically_contradicted_association": {
+      "label": "Empirically contradicted association",
+      "category": "evidence",
+      "icon": "file-warning",
+      "description": "Available empirical evidence conflicts with the proposed association."
+    },
+    "empirically_contradicted_subclaim": {
+      "label": "Empirically contradicted subclaim",
+      "category": "evidence",
+      "icon": "file-warning",
+      "description": "Available evidence contradicts a specific component of the larger claim."
+    },
+    "equivocation_on_authority": {
+      "label": "Equivocation on authority",
+      "category": "logical_fallacy",
+      "icon": "shuffle",
+      "description": "Switches between meanings of authority, such as influence, delegated power and ultimate sovereignty."
+    },
+    "etymological_fallacy": {
+      "label": "Etymological fallacy",
+      "category": "logical_fallacy",
+      "icon": "languages",
+      "description": "Infers a word's contextual meaning solely from its origin or historical components."
+    },
+    "frequency_magnitude_conflation": {
+      "label": "Frequency magnitude conflation",
+      "category": "measurement",
+      "icon": "chart-no-axes-combined",
+      "description": "Confuses how often events occur with how large or severe they are."
+    },
+    "group_membership_geography_conflation": {
+      "label": "Group membership geography conflation",
+      "category": "measurement",
+      "icon": "users",
+      "description": "Equates the geographical distribution of people with the membership of a particular group."
+    },
+    "hunger_famine_conflation": {
+      "label": "Hunger famine conflation",
+      "category": "measurement",
+      "icon": "ruler",
+      "description": "Treats general food insecurity or hunger as equivalent to famine under defined criteria."
+    },
+    "internal_counterexample": {
+      "label": "Internal counterexample",
+      "category": "evidence",
+      "icon": "file-warning",
+      "description": "A counterexample within the relevant text or argument challenges the proposed generalization."
+    },
+    "literary_context_omitted": {
+      "label": "Literary context omitted",
+      "category": "textual_interpretation",
+      "icon": "book-open",
+      "description": "Leaves out surrounding text or literary structure relevant to interpretation."
+    },
+    "literary_shaping_of_fulfilment": {
+      "label": "Literary shaping of fulfilment",
+      "category": "independence",
+      "icon": "book-copy",
+      "description": "A later narrative may be shaped by an earlier prediction, reducing the independence of their correspondence."
+    },
+    "marriage_rate_prohibition_conflation": {
+      "label": "Marriage rate prohibition conflation",
+      "category": "measurement",
+      "icon": "chart-no-axes-combined",
+      "description": "Treats a declining marriage rate as evidence that marriage is prohibited."
+    },
+    "media_visibility_incidence_conflation": {
+      "label": "Media visibility incidence conflation",
+      "category": "measurement",
+      "icon": "eye",
+      "description": "Treats increased media coverage or visibility as evidence of increased incidence."
+    },
+    "metric_selection_bias": {
+      "label": "Metric selection bias",
+      "category": "selection_bias",
+      "icon": "filter",
+      "description": "Selects a metric because it favors an interpretation while neglecting other relevant measures."
+    },
+    "non_distinctive_prediction": {
+      "label": "Non distinctive prediction",
+      "category": "evidence",
+      "icon": "scan-search",
+      "description": "A prediction fits common or multiple outcomes and does not strongly distinguish competing explanations."
+    },
+    "ordinary_foreseeability": {
+      "label": "Ordinary foreseeability",
+      "category": "evidence",
+      "icon": "lightbulb",
+      "description": "The predicted development could plausibly be anticipated using ordinary knowledge or experience."
+    },
+    "overlapping_claims": {
+      "label": "Overlapping claims",
+      "category": "independence",
+      "icon": "layers",
+      "description": "Multiple claims share events, textual material or evidence and should not be counted as independent confirmations."
+    },
+    "perception_incidence_conflation": {
+      "label": "Perception incidence conflation",
+      "category": "measurement",
+      "icon": "eye",
+      "description": "Treats perceived prevalence as equivalent to measured incidence."
+    },
+    "population_size_growth_rate_conflation": {
+      "label": "Population size growth rate conflation",
+      "category": "measurement",
+      "icon": "chart-no-axes-combined",
+      "description": "Confuses the size of a population with its rate of growth."
+    },
+    "possibility_actuality_conflation": {
+      "label": "Possibility actuality conflation",
+      "category": "fulfilment",
+      "icon": "hourglass",
+      "description": "Treats a possible event as an event that actually happened."
+    },
+    "potential_self_fulfilment": {
+      "label": "Potential self fulfilment",
+      "category": "independence",
+      "icon": "refresh-cw",
+      "description": "Knowledge of a prediction may influence conduct that brings about the predicted outcome."
+    },
+    "prevalence_consumption_conflation": {
+      "label": "Prevalence consumption conflation",
+      "category": "measurement",
+      "icon": "chart-no-axes-combined",
+      "description": "Confuses how many people engage in a behavior with how much they consume."
+    },
+    "quantifier_expansion": {
+      "label": "Quantifier expansion",
+      "category": "logical_fallacy",
+      "icon": "expand",
+      "description": "Expands a statement about some, many or a particular group into a broader claim without justification."
+    },
+    "retrospective_interpretation": {
+      "label": "Retrospective interpretation",
+      "category": "selection_bias",
+      "icon": "history",
+      "description": "Fits an interpretation to events after they occurred rather than specifying the match in advance."
+    },
+    "scope_expansion": {
+      "label": "Scope expansion",
+      "category": "textual_interpretation",
+      "icon": "expand",
+      "description": "Extends a passage or claim beyond its stated scope without sufficient justification."
+    },
+    "selection_bias": {
+      "label": "Selection bias",
+      "category": "selection_bias",
+      "icon": "filter",
+      "description": "Uses a nonrepresentative selection of observations to draw a broader conclusion."
+    },
+    "selective_correspondence": {
+      "label": "Selective correspondence (cherry-picking)",
+      "category": "selection_bias",
+      "icon": "cherry",
+      "description": "Highlights matching details while disregarding relevant nonmatching details."
+    },
+    "selective_scripture_use": {
+      "label": "Selective scripture use",
+      "category": "textual_interpretation",
+      "icon": "book-open",
+      "description": "Selects supporting passages while leaving relevant qualifying or conflicting passages unaddressed."
+    },
+    "semantic_equivocation": {
+      "label": "Semantic equivocation",
+      "category": "logical_fallacy",
+      "icon": "shuffle",
+      "description": "Switches between different meanings of a word or expression within an argument."
+    },
+    "source_factual_errors": {
+      "label": "Factual errors in source",
+      "category": "evidence",
+      "icon": "file-warning",
+      "description": "The source contains factual errors relevant to the assessment."
+    },
+    "special_pleading": {
+      "label": "Special pleading",
+      "category": "logical_fallacy",
+      "icon": "scale",
+      "description": "Applies an exception or different evidential standard without adequate justification."
+    },
+    "speculative_identification": {
+      "label": "Speculative identification",
+      "category": "evidence",
+      "icon": "scan-search",
+      "description": "Identifies a predicted entity or event with a modern counterpart without sufficient independent evidence."
+    },
+    "subjective_moral_standard": {
+      "label": "Subjective moral standard",
+      "category": "theology",
+      "icon": "scale",
+      "description": "Relies on a disputed moral or theological standard without establishing its applicability."
+    },
+    "temporal_selection_bias": {
+      "label": "Temporal selection bias",
+      "category": "selection_bias",
+      "icon": "calendar-clock",
+      "description": "Selects a favorable time period while neglecting the wider historical record."
+    },
+    "textual_variant": {
+      "label": "Textual variant",
+      "category": "textual_interpretation",
+      "icon": "file-diff",
+      "description": "Differences among textual witnesses may affect the wording or interpretation under consideration."
+    },
+    "translation_dependency": {
+      "label": "Translation dependency",
+      "category": "textual_interpretation",
+      "icon": "languages",
+      "description": "The argument depends on a particular translation choice that needs justification."
+    },
+    "undefined_measurement": {
+      "label": "Undefined measurement",
+      "category": "measurement",
+      "icon": "ruler",
+      "description": "Does not specify an adequate metric, threshold, denominator or measurement method."
+    },
+    "unestablished_eschatological_timing": {
+      "label": "Unestablished eschatological timing",
+      "category": "fulfilment",
+      "icon": "calendar-clock",
+      "description": "The evidence does not establish that the observed event belongs to the predicted end-time period."
+    },
+    "unfulfilled": {
+      "label": "Unfulfilled event",
+      "category": "fulfilment",
+      "icon": "hourglass",
+      "description": "The specified event has not been demonstrated to have occurred."
+    },
+    "unfulfilled_prediction": {
+      "label": "Unfulfilled prediction",
+      "category": "fulfilment",
+      "icon": "hourglass",
+      "description": "The prediction remains unfulfilled or its fulfilment is not demonstrated."
+    },
+    "unresolved_theological_tension": {
+      "label": "Unresolved theological tension",
+      "category": "theology",
+      "icon": "arrow-left-right",
+      "description": "Relevant theological statements remain in tension without an adequately defended reconciliation."
+    },
+    "unsupported_generalization": {
+      "label": "Unsupported generalization",
+      "category": "logical_fallacy",
+      "icon": "expand",
+      "description": "Draws a broad conclusion from evidence insufficient to support its scope."
+    },
+    "unsupported_necessity_claim": {
+      "label": "Unsupported necessity claim",
+      "category": "logical_fallacy",
+      "icon": "link-2-off",
+      "description": "Claims that a condition is necessary without showing that alternatives are excluded."
+    },
+    "unverifiable_supernatural_causation": {
+      "label": "Unverifiable supernatural causation",
+      "category": "evidence",
+      "icon": "link-2-off",
+      "description": "The proposed supernatural cause lacks independent verification."
+    },
+    "unwarranted_analogy_extension": {
+      "label": "Unwarranted analogy extension",
+      "category": "logical_fallacy",
+      "icon": "arrow-left-right",
+      "description": "Extends a similarity between cases beyond the features that justify the analogy."
+    },
+    "voluntary_choice_prohibition_conflation": {
+      "label": "Voluntary choice prohibition conflation",
+      "category": "textual_interpretation",
+      "icon": "book-open",
+      "description": "Treats voluntary abstention or personal choice as evidence of a prohibition."
+    }
+  }
+}
