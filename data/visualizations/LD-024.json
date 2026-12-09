@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-024",
+  "figures": [
+    {
+      "id": "ld024-scope",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "What Matthew actually predicts",
+      "caption": "The statement predicts many false prophets, not a rising rate over time.",
+      "description": "Distinguishes explicit text from the additional modern trend.",
+      "source_ids": [
+        "cluster_matt",
+        "cluster_original",
+        "cluster_deut18"
+      ],
+      "columns": [
+        "Textual claim",
+        "Additional inference"
+      ],
+      "rows": [
+        [
+          "Many false prophets will arise",
+          "More prophets than in previous periods"
+        ],
+        [
+          "Many will be misled",
+          "A quantified global deception rate"
+        ],
+        [
+          "Future warning",
+          "A uniquely modern end-time sign"
+        ]
+      ]
+    },
+    {
+      "id": "ld024-history",
+      "type": "timeline",
+      "section": "literary_historical_context",
+      "title": "Contested prophets long predate the modern era",
+      "caption": "Ancient biblical accounts describe disputes; they do not supply a historical census or independent verification of every event.",
+      "description": "Shows the longstanding concern about prophetic claims.",
+      "source_ids": [
+        "cluster_jer",
+        "cluster_deut18",
+        "cluster_cor",
+        "cluster_john",
+        "cluster_didache"
+      ],
+      "events": [
+        {
+          "date": "Sixth century BCE (narrative setting)",
+          "text": "Jeremiah 28 portrays a dispute with Hananiah about a two-year forecast."
+        },
+        {
+          "date": "Mid-first century CE",
+          "text": "Paul urges communities to weigh prophetic speech."
+        },
+        {
+          "date": "Late first or early second century CE",
+          "text": "1 John speaks of false prophets as already present."
+        },
+        {
+          "date": "Late first or early second century CE (approx.)",
+          "text": "The Didache provides rules for evaluating itinerant prophets."
+        }
+      ]
+    },
+    {
+      "id": "ld024-source-corrections",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Check the original source's examples",
+      "caption": "Accurate identification precedes evaluation. The correction of a factual error does not decide the truth of a religion.",
+      "description": "The original note misdates Muhammad and misidentifies Ellen White.",
+      "source_ids": [
+        "cluster_original",
+        "cluster_muhammad",
+        "cluster_white",
+        "cluster_hubbard",
+        "cluster_sda",
+        "cluster_lds",
+        "cluster_jw"
+      ],
+      "columns": [
+        "Example",
+        "Documented fact",
+        "Evidential limit"
+      ],
+      "rows": [
+        [
+          "Muhammad",
+          "c. 570–632 CE, not sixth century BCE",
+          "Theological status is not settled by chronology"
+        ],
+        [
+          "Ellen Gould White",
+          "Co-founder of Seventh-day Adventism, not Scientology",
+          "Adventists affirm a prophetic gift"
+        ],
+        [
+          "L. Ron Hubbard",
+          "Founder of Scientology",
+          "Corrects attribution; not a verdict about supernatural claims"
+        ],
+        [
+          "Joseph Smith",
+          "Recognised as a prophet by Latter-day Saints",
+          "Recognition is not proof of truth or falsity"
+        ],
+        [
+          "Charles Taze Russell",
+          "Bible Student movement associated with later Jehovah's Witnesses",
+          "Leadership alone does not establish false prophecy"
+        ]
+      ]
+    },
+    {
+      "id": "ld024-camping",
+      "type": "timeline",
+      "section": "empirical_verification",
+      "title": "A falsifiable modern religious forecast",
+      "caption": "Contemporary reports document the failed dates, reinterpretation and eventual acknowledgment. These are not measurements of the number of false prophets worldwide.",
+      "description": "Camping's forecast can be evaluated independently of doctrinal allegiance.",
+      "source_ids": [
+        "cluster_camping",
+        "cluster_camping2",
+        "cluster_camping3",
+        "cluster_camping_follow"
+      ],
+      "events": [
+        {
+          "date": "21 May 2011",
+          "text": "The predicted observable rapture does not occur."
+        },
+        {
+          "date": "23 May 2011",
+          "text": "Camping revises his interpretation but retains the October date."
+        },
+        {
+          "date": "21 October 2011",
+          "text": "The revised end-of-world prediction fails."
+        },
+        {
+          "date": "March 2012",
+          "text": "Camping acknowledges the predictions were mistaken and religiously wrong."
+        }
+      ]
+    },
+    {
+      "id": "ld024-test",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Apply the same prophetic test to every claimant",
+      "caption": "A failed specific forecast can be assessed without deciding whether the speaker is a genuine prophet or deliberately dishonest.",
+      "description": "Distinguishes publicly testable evidence from theological attribution.",
+      "source_ids": [
+        "cluster_deut18",
+        "cluster_deut13",
+        "cluster_camping2",
+        "cluster_john",
+        "messiah_grant"
+      ],
+      "columns": [
+        "Question",
+        "Evidence needed"
+      ],
+      "rows": [
+        [
+          "What was predicted?",
+          "Original statement, date, scope and conditions"
+        ],
+        [
+          "Did it occur?",
+          "Independent observations using the original criteria"
+        ],
+        [
+          "Did followers rely on it?",
+          "Documented reliance, not presumed belief"
+        ],
+        [
+          "Was the speaker dishonest?",
+          "Independent evidence of intent"
+        ],
+        [
+          "Was a spirit responsible?",
+          "Independent evidence of supernatural agency"
+        ]
+      ]
+    },
+    {
+      "id": "ld024-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "Observable correspondence and its limits",
+      "caption": "The narrow prediction is credited; the increase and unique timing are unestablished.",
+      "description": "Summary of the individual assessment.",
+      "source_ids": [
+        "cluster_matt",
+        "cluster_original",
+        "cluster_camping2",
+        "cluster_camping_follow"
+      ],
+      "items": [
+        {
+          "label": "Explicit warning",
+          "text": "Many false prophets and people misled are predicted.",
+          "status": "observed"
+        },
+        {
+          "label": "Observable case",
+          "text": "Specific failed religious predictions and followers are documented.",
+          "status": "observed"
+        },
+        {
+          "label": "Modern rise",
+          "text": "No comparable longitudinal series establishes an increase.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Overall assessment",
+          "text": "Partial correspondence; supernatural evidential value not established.",
+          "status": "neutral"
+        }
+      ]
+    }
+  ]
+}
