@@ -2265,5 +2265,70 @@
     "title": "Encyclopedia of the Bible — Melchizedek",
     "url": "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Melchizedek",
     "access_note": "Christian reference discussing historical-critical options and Christian typology."
+  },
+  "mp_isaac_gen17": {
+    "title": "Genesis 17 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis%2017&version=NRSVUE",
+    "access_note": "Passage located and consulted 2026-12-09."
+  },
+  "mp_isaac_gen21": {
+    "title": "Genesis 21:1-21 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis%2021%3A1-21&version=NRSVUE",
+    "access_note": "Passage located and consulted 2026-12-09."
+  },
+  "mp_isaac_gen22": {
+    "title": "Genesis 22:1-19 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis%2022%3A1-19&version=NRSVUE",
+    "access_note": "Passage located and consulted 2026-12-09."
+  },
+  "mp_isaac_rom": {
+    "title": "Romans 9:6-13 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Romans%209%3A6-13&version=NRSVUE",
+    "access_note": "Passage located and consulted 2026-12-09."
+  },
+  "mp_isaac_heb": {
+    "title": "Hebrews 11:17-19 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Hebrews%2011%3A17-19&version=NRSVUE",
+    "access_note": "Passage located and consulted 2026-12-09."
+  },
+  "mp_isaac_john": {
+    "title": "John 1:29-36 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John%201%3A29-36&version=NRSVUE",
+    "access_note": "Passage located and consulted 2026-12-09."
+  },
+  "mp_isaac_gal": {
+    "title": "Galatians 3:6-29 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians%203%3A6-29&version=NRSVUE",
+    "access_note": "Passage located and consulted 2026-12-09."
+  },
+  "mp_isaac_collins_full": {
+    "title": "C. John Collins (2003) — Galatians 3:16: What Kind of Exegete Was Paul? Tyndale Bulletin 54(1), 75–86",
+    "url": "https://www.academia.edu/5312741/_Galatians_3_16_What_kind_of_exegete_was_Paul_",
+    "access_note": "Full-text HTML transcription consulted, particularly pp. 84–86. DOI 10.53751/001c.30224. Argues for individual offspring in Genesis 22:17b–18 by singular possessive reference, clause boundary and Psalm 72:17."
+  },
+  "mp_isaac_collins_pub": {
+    "title": "Tyndale Bulletin — Collins (2003), publisher record",
+    "url": "https://www.tyndalebulletin.org/article/30224-galatians-3-16-what-kind-of-exegete-was-paul",
+    "access_note": "Publisher bibliographic record located; full-text HTML consulted via mp_isaac_collins_full."
+  },
+  "mp_isaac_net": {
+    "title": "NET Bible — Genesis 16:10; 22:17; 24:60, notes",
+    "url": "https://classic.net.bible.org/passage.php?passage=Gen+16%3A10%3B22%3A17%3B24%3A60",
+    "access_note": "Notes semantic range of zeraʿ and gate/stronghold as military image; renders descendants collectively."
+  },
+  "mp_isaac_hebrew": {
+    "title": "Bible Hub — Genesis 22 interlinear",
+    "url": "https://biblehub.com/interlinear/genesis/22.htm",
+    "access_note": "Hebrew forms for flock animal in v. 8 and ram in v. 13, and offspring in vv. 17–18."
+  },
+  "mp_isaac_aqedah": {
+    "title": "Canonical understanding of the sacrifice of Isaac: The influence of the Jewish tradition (2016), HTS Theological Studies",
+    "url": "https://scielo.org.za/scielo.php?pid=S0259-94222016000300014&script=sci_arttext",
+    "access_note": "Search excerpt consulted; discusses proposed links between Aqedah, Passover, suffering servant and Johannine lamb imagery."
+  },
+  "mp_isaac_sacrifice": {
+    "title": "St Andrews Encyclopaedia of Theology — Sacrifice and the New Testament",
+    "url": "https://www.saet.ac.uk/Christianity/SacrificeandtheNewTestament",
+    "access_note": "Search excerpt consulted; discusses several backgrounds of lamb imagery and cautions about sacrificial readings."
   }
 }
