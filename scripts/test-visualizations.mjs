@@ -101,18 +101,38 @@ try{
     console.log('Verified interactive figures at '+viewport.width+'px in light and dark themes.');
   }
   assert.deepEqual(errors,[],'Browser page errors');
-  const nojs=await browser.newContext({viewport:{width:390,height:844},javaScriptEnabled:false,colorScheme:'dark'});
+  const nojs=await browser.newContext({viewport:{width:390,height:844},javaScriptEnabled:false,colorScheme:'dark',reducedMotion:'reduce'});
   const staticPage=await nojs.newPage();await staticPage.goto(base+'claims/LD-003/');
   assert.ok(await staticPage.locator('#ld003-connectivity .chart-dark svg').isVisible(),'Static dark chart unavailable');
   assert.ok(await staticPage.locator('#ld003-possibility .argument-static').isVisible(),'Static argument unavailable');
   await staticPage.locator('#ld003-connectivity summary').click();assert.ok(await staticPage.locator('#ld003-connectivity table').isVisible());
   await noOverflow(staticPage);
+  console.log('Verified static chart, argument and data table without JavaScript.');
+  // The normal-motion desktop/mobile tests above exercise real pointer clicks.
+  // This no-script test also checks the native keyboard interaction without
+  // depending on pointer stability during long-page fragment scrolling.
   await staticPage.goto(base+'claims/LD-018/#identified-issues');
+  assert.equal(await staticPage.locator('html').evaluate(el=>getComputedStyle(el).scrollBehavior),'auto','Reduced-motion scrolling must be immediate');
   const staticIssue=staticPage.locator('details[data-issue="circular_reasoning"]');
-  await staticIssue.locator('summary').click();
-  assert.ok(await staticIssue.locator('.issue-detail-body').isVisible(),'Issue definition unavailable without JavaScript');
-  await staticIssue.locator('.issue-detail-body a').click();
+  const staticSummary=staticIssue.locator('summary');
+  const staticBody=staticIssue.locator('.issue-detail-body');
+  await staticSummary.waitFor({state:'visible'});
+  assert.equal(await staticIssue.getAttribute('open'),null,'Issue starts expanded unexpectedly');
+  assert.equal(await staticBody.isVisible(),false,'Collapsed definition is visible');
+  await staticSummary.press('Enter');
+  await staticBody.waitFor({state:'visible'});
+  assert.notEqual(await staticIssue.getAttribute('open'),null,'Native summary did not open without JavaScript');
+  await staticSummary.press('Enter');
+  await staticBody.waitFor({state:'hidden'});
+  assert.equal(await staticIssue.getAttribute('open'),null,'Native summary did not close without JavaScript');
+  await staticSummary.press('Enter');
+  await staticBody.waitFor({state:'visible'});
+  const staticLink=staticBody.locator('a');
+  await Promise.all([
+    staticPage.waitForURL('**/methodology/issues/#issue-circular_reasoning'),
+    staticLink.press('Enter')
+  ]);
   assert.ok(await staticPage.locator('#issue-circular_reasoning').isVisible(),'Static glossary unavailable');
   await noOverflow(staticPage);await nojs.close();
-  console.log('Verified static chart, argument and data table without JavaScript.');
+  console.log('Verified native keyboard expansion, collapse and glossary navigation without JavaScript.');
 }finally{await browser?.close();await server.shutdown();}
