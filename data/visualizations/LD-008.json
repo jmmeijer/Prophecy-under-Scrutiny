@@ -264,6 +264,95 @@
           "label": "Requires independent textual and timing evidence"
         }
       ]
+    },
+    {
+      "id": "ld008-covid-response",
+      "type": "timeline",
+      "section": "empirical_verification",
+      "title": "COVID-19: rapid scientific response",
+      "caption": "WHO, NIH and published vaccine research. The rapid response built on decades of earlier work; this is a timeline of selected milestones, not a claim that every country responded equally.",
+      "description": "From reporting an outbreak in December 2019 to WHO's first emergency-use vaccine validation in December 2020.",
+      "source_ids": [
+        "covid_timeline",
+        "covid_nih",
+        "covid_trials",
+        "covid_who_eul"
+      ],
+      "events": [
+        {
+          "date": "December 2019",
+          "text": "Outbreak of unidentified pneumonia reported."
+        },
+        {
+          "date": "January 2020",
+          "text": "Viral genome shared internationally; diagnostic and vaccine research begins."
+        },
+        {
+          "date": "March 2020",
+          "text": "Early human vaccine trials begin."
+        },
+        {
+          "date": "December 2020",
+          "text": "Vaccination programmes begin; WHO first emergency-use validation on 31 December."
+        }
+      ]
+    },
+    {
+      "id": "ld008-covid-vaccination",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Modelled global mortality with and without COVID-19 vaccination",
+      "caption": "Watson et al. (2022), excess-mortality-calibrated model, 8 Dec 2020–8 Dec 2021. Difference: 19.8 million deaths averted (95% credible interval 19.1–20.4 million), approximately 63%. These are counterfactual model estimates, not ancient-world mortality estimates.",
+      "description": "The model estimates 31.4 million deaths without vaccination and approximately 11.6 million with vaccination.",
+      "source_ids": [
+        "covid_watson"
+      ],
+      "chart_type": "bar",
+      "unit": "estimated deaths (millions)",
+      "points": [
+        {
+          "label": "Without vaccination",
+          "value": 31.4,
+          "note": "Modelled counterfactual."
+        },
+        {
+          "label": "With vaccination",
+          "value": 11.6,
+          "note": "Approximate modelled remainder, derived from 31.4 minus 19.8."
+        }
+      ]
+    },
+    {
+      "id": "ld008-covid-resilience",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Technology can increase exposure while reducing harm",
+      "caption": "The net effect depends on population structure, pathogen, exposure, interventions and the chosen outcome metric. Ancient pandemic mortality cannot be inferred directly from the modern vaccine model.",
+      "description": "Contrasts transmission risks from modern mobility and the resilience provided by modern science and public health.",
+      "source_ids": [
+        "covid_mobility",
+        "covid_npi",
+        "covid_nih",
+        "covid_watson"
+      ],
+      "columns": [
+        "Increased transmission opportunities",
+        "Improved capacity to mitigate harm"
+      ],
+      "rows": [
+        [
+          "International mobility enables rapid geographical spread.",
+          "Surveillance, sequencing and diagnostics identify outbreaks."
+        ],
+        [
+          "Interconnected populations create more transmission opportunities.",
+          "Targeted public-health measures reduce transmission."
+        ],
+        [
+          "Rapid spread can overwhelm health systems.",
+          "Vaccines and modern clinical care reduce severe outcomes."
+        ]
+      ]
     }
   ]
 }

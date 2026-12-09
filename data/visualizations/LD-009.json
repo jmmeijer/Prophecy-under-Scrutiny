@@ -1,0 +1,355 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-009",
+  "figures": [
+    {
+      "id": "ld009-ancient-context",
+      "type": "timeline",
+      "section": "literary_historical_context",
+      "title": "Ancient ascetic controversies",
+      "caption": "Dates are approximate and the reports have different evidential status. The dates do not settle authorship or establish direct borrowing.",
+      "description": "Early Christian marriage and dietary debates preceded modern demographic movements.",
+      "source_ids": [
+        "ascetic_corinthians",
+        "ascetic_romans",
+        "ascetic_essenes",
+        "ascetic_usccb",
+        "ascetic_irenaeus"
+      ],
+      "events": [
+        {
+          "date": "50s CE",
+          "text": "1 Corinthians 7 debates marriage and celibacy; Romans 14 addresses dietary scruples."
+        },
+        {
+          "date": "60s CE or later",
+          "text": "Traditional date of 1 Timothy; alternative dates extend into the early second century."
+        },
+        {
+          "date": "c. 75–79 CE",
+          "text": "Josephus describes Essene marriage practices, including a celibate and a marrying group."
+        },
+        {
+          "date": "c. 180 CE",
+          "text": "Irenaeus reports Encratite opposition to marriage and avoidance of animal foods by some."
+        }
+      ]
+    },
+    {
+      "id": "ld009-lexicon",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Giving in marriage does not mean divorce",
+      "caption": "Lexical usage, not an isolated prefix, determines meaning. Critical texts and the Textus Receptus use related marriage verbs.",
+      "description": "Greek expressions in 1 Timothy and Matthew compared with divorce terminology.",
+      "source_ids": [
+        "ascetic_greek",
+        "marriage_greek",
+        "marriage_ekgamizo",
+        "ascetic_corinthians"
+      ],
+      "columns": [
+        "Expression",
+        "Meaning",
+        "What it does not establish"
+      ],
+      "rows": [
+        [
+          "κωλυόντων γαμεῖν",
+          "Forbidding marriage",
+          "Decline in voluntary marriages"
+        ],
+        [
+          "γαμίζω / ἐκγαμίζω",
+          "Give in marriage, marry off",
+          "Divorce or getting out of marriage"
+        ],
+        [
+          "ἀπολύω (in Matthew 19)",
+          "Release or dismiss, in context divorce",
+          "Meaning of the marriage verbs in Matthew 24"
+        ]
+      ]
+    },
+    {
+      "id": "ld009-marriage-rate",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "EU crude marriage rate, selected years",
+      "caption": "Eurostat March 2026 release. Selected points are not a complete annual series; EU rates do not measure marriage bans.",
+      "description": "A long-run decline from 8.0 to 3.9 per 1,000, with a pandemic dip.",
+      "source_ids": [
+        "marriage_eurostat"
+      ],
+      "chart_type": "line",
+      "unit": "marriages per 1,000 people",
+      "points": [
+        {
+          "label": "1964",
+          "x": 1964,
+          "value": 8
+        },
+        {
+          "label": "1989",
+          "x": 1989,
+          "value": 6.4
+        },
+        {
+          "label": "2000",
+          "x": 2000,
+          "value": 5.2
+        },
+        {
+          "label": "2007",
+          "x": 2007,
+          "value": 5
+        },
+        {
+          "label": "2018",
+          "x": 2018,
+          "value": 4.5
+        },
+        {
+          "label": "2019",
+          "x": 2019,
+          "value": 4.3
+        },
+        {
+          "label": "2020",
+          "x": 2020,
+          "value": 3.2
+        },
+        {
+          "label": "2024",
+          "x": 2024,
+          "value": 3.9
+        }
+      ]
+    },
+    {
+      "id": "ld009-divorce-rate",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "EU crude divorce rate, selected years",
+      "caption": "Eurostat; selected endpoints and peak, not a complete annual series. Legal changes also influence observed divorce rates.",
+      "description": "The rate rises from 0.8 in 1964 to 2.1 in 2006, then declines to 1.6 in 2024.",
+      "source_ids": [
+        "marriage_eurostat"
+      ],
+      "chart_type": "line",
+      "unit": "divorces per 1,000 people",
+      "points": [
+        {
+          "label": "1964",
+          "x": 1964,
+          "value": 0.8
+        },
+        {
+          "label": "2006",
+          "x": 2006,
+          "value": 2.1,
+          "note": "Peak reported by Eurostat."
+        },
+        {
+          "label": "2024",
+          "x": 2024,
+          "value": 1.6
+        }
+      ]
+    },
+    {
+      "id": "ld009-distinction",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Marriage choice, prohibition and eligibility",
+      "caption": "The passage's religious context must be established separately from any behavioural resemblance.",
+      "description": "Distinguishes marriage-rate decline from religious bans and expanded civil eligibility.",
+      "source_ids": [
+        "ascetic_timothy",
+        "marriage_eurostat",
+        "marriage_canon",
+        "ascetic_corinthians"
+      ],
+      "columns": [
+        "Observation",
+        "Does it establish a prohibition?"
+      ],
+      "rows": [
+        [
+          "Fewer registered marriages",
+          "No; it measures incidence."
+        ],
+        [
+          "A person chooses celibacy",
+          "No; advice or choice is not compulsion."
+        ],
+        [
+          "Religious rule bars marriage for a particular role",
+          "Yes, within its defined scope; not necessarily a universal ban."
+        ],
+        [
+          "Civil eligibility expands to additional couples",
+          "No; expansion is not prohibition."
+        ]
+      ]
+    },
+    {
+      "id": "ld009-inference",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "Declining marriage is not forbidding marriage",
+      "caption": "The missing premises concern religious prohibition and eschatological timing.",
+      "description": "A demographic observation cannot establish an unobserved religious rule.",
+      "source_ids": [
+        "ascetic_timothy",
+        "marriage_eurostat",
+        "ascetic_original"
+      ],
+      "nodes": [
+        {
+          "id": "rate",
+          "type": "premise",
+          "text": "Marriage rates have declined in some societies."
+        },
+        {
+          "id": "ban",
+          "type": "assumption",
+          "text": "Religious teachers are prohibiting marriage."
+        },
+        {
+          "id": "fulfilled",
+          "type": "invalid_conclusion",
+          "text": "A uniquely modern end-times prophecy is fulfilled."
+        }
+      ],
+      "edges": [
+        {
+          "from": "rate",
+          "to": "ban",
+          "type": "invalid",
+          "label": "Frequency ≠ prohibition"
+        },
+        {
+          "from": "ban",
+          "to": "fulfilled",
+          "type": "invalid",
+          "label": "Requires independent context and timing"
+        }
+      ]
+    },
+    {
+      "id": "ld009-nt-celibacy",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "Marriage and celibacy within the New Testament",
+      "caption": "Voluntary celibacy, pastoral preference and a categorical prohibition are not equivalent. Galatians 5:12 is polemic against circumcision advocates, not a general celibacy instruction.",
+      "description": "Comparison of Jesus' eunuch saying, Paul's recommendations, and 1 Timothy's warning against forbidding marriage.",
+      "source_ids": [
+        "celibacy_matthew",
+        "celibacy_net",
+        "celibacy_paul",
+        "celibacy_galatians",
+        "ascetic_timothy"
+      ],
+      "columns": [
+        "Passage",
+        "Position",
+        "Scope"
+      ],
+      "rows": [
+        [
+          "Matthew 19:10–12",
+          "Eunuchs for the kingdom; commonly read as voluntary celibacy",
+          "Those able to accept it"
+        ],
+        [
+          "1 Corinthians 7:7–9",
+          "Prefers remaining unmarried, permits marriage",
+          "Depends on individual gifts and self-control"
+        ],
+        [
+          "1 Corinthians 7:25–40",
+          "Prefers singleness amid distress and short remaining time",
+          "Pastoral advice, not a universal prohibition"
+        ],
+        [
+          "Galatians 5:12",
+          "Polemical wish of castration for agitators",
+          "Specific circumcision controversy"
+        ],
+        [
+          "1 Timothy 4:1–3",
+          "Condemns forbidding marriage in a religious teaching",
+          "Some departing from the faith"
+        ]
+      ]
+    },
+    {
+      "id": "ld009-celibacy-causation",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "The same behaviour can have different religious meanings",
+      "caption": "A lower marriage rate cannot by itself distinguish voluntary devotion, personal choice and coercive religious rules. No assertion that these three causes contribute equally.",
+      "description": "Three different reasons for remaining unmarried can produce the same observed behaviour, so the inference to apostasy is not established.",
+      "source_ids": [
+        "celibacy_matthew",
+        "celibacy_paul",
+        "ascetic_timothy",
+        "marriage_eurostat"
+      ],
+      "nodes": [
+        {
+          "id": "devotion",
+          "type": "alternative",
+          "text": "Voluntary celibacy for religious devotion"
+        },
+        {
+          "id": "choice",
+          "type": "alternative",
+          "text": "Personal preference or circumstances"
+        },
+        {
+          "id": "rule",
+          "type": "alternative",
+          "text": "A rule forbidding marriage"
+        },
+        {
+          "id": "behaviour",
+          "type": "conclusion",
+          "text": "Some people remain unmarried"
+        },
+        {
+          "id": "apostasy",
+          "type": "invalid_conclusion",
+          "text": "End-times apostasy is established"
+        }
+      ],
+      "edges": [
+        {
+          "from": "devotion",
+          "to": "behaviour",
+          "type": "supports",
+          "label": "Possible cause"
+        },
+        {
+          "from": "choice",
+          "to": "behaviour",
+          "type": "supports",
+          "label": "Possible cause"
+        },
+        {
+          "from": "rule",
+          "to": "behaviour",
+          "type": "supports",
+          "label": "Possible cause"
+        },
+        {
+          "from": "behaviour",
+          "to": "apostasy",
+          "type": "invalid",
+          "label": "Cause and timing not established"
+        }
+      ]
+    }
+  ]
+}
