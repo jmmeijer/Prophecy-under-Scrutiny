@@ -2629,7 +2629,7 @@
     "source_group": "messianic",
     "source_number": 15,
     "title": "Jesus as the connection between earth and heaven",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus as the connection between earth and heaven.",
+    "source_claim_summary": "The source presents Jacob's stairway dream (Genesis 28:12) as a prediction of Jesus as the bridge to heaven (John 1:51). No separate explanatory note is linked to this entry.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -2643,23 +2643,140 @@
         "url": "https://www.biblegateway.com/passage/?search=John+1%3A51&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "speculative_identification",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Verse 12 describes a dream Jacob experiences, not a future mediator. The following speech contains promises about Jacob and his descendants, not an identification of the stairway as a Messiah.",
+            "source_ids": [
+              "mp_jacob_gen"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Pentateuch's Greek translation dates to the third century BCE; the Genesis narrative predates the claimed first-century outcome. This does not establish a pre-Christian specifically messianic interpretation.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "mp_jacob_gen"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future individual, event, or condition identifying Jesus as the stairway or mediator is given.",
+            "source_ids": [
+              "mp_jacob_gen",
+              "mp_jacob_kirk"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The claimant does not establish observable success or failure conditions for the theological bridge metaphor independently of the later text.",
+            "source_ids": [
+              "mp_jacob_gen",
+              "mp_jacob_john"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "John 1:51 reports a future-oriented promise of a vision, not a report of its occurrence; the alleged supernatural mediation is not independently documented.",
+            "source_ids": [
+              "mp_jacob_john"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The ascending and descending angels correspond at the level of imagery, but John does not mention a stairway and no prior messianic outcome is specified.",
+            "source_ids": [
+              "mp_jacob_gen",
+              "mp_jacob_john",
+              "mp_jacob_kirk"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The shared angel imagery is distinctive as an allusion, not as an independently specified risky forecast.",
+            "source_ids": [
+              "mp_jacob_allusion"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The unusual sequence of ascending and descending angels strongly supports deliberate literary allusion. The later saying is not independent evidence of the dream predicting it; whether the historical speaker or evangelist shaped the wording cannot be determined here.",
+            "source_ids": [
+              "mp_jacob_kirk",
+              "mp_jacob_allusion"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Recontextualization of Jacob's dream and theological interpretation explain the association without predictive foreknowledge; scholars disagree about the precise symbolic correspondence.",
+            "source_ids": [
+              "mp_jacob_kirk",
+              "mp_jacob_vdw",
+              "mp_jacob_allusion"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 28:10-22",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+28%3A10-22&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:43-51",
+          "url": "https://www.biblegateway.com/passage/?search=John+1%3A43-51&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Jacob dreams of a stairway connecting earth and heaven with divine messengers ascending and descending. God promises land, offspring, blessing and protection; Jacob names the place Bethel. John 1:51 applies the angel imagery to the Son of Man in a future-oriented saying.",
+      "literary_historical_context": "Genesis 28:10–22 describes Jacob travelling to Haran, his nocturnal encounter and his recognition of the site as God's house and heaven's gate. The dream establishes the sacred significance of Bethel in the narrative. The future promises are articulated separately in verses 13–15. John 1:43–51 follows the calling of Philip and Nathanael, who identifies Jesus as Son of God and King of Israel; the promise of greater things culminates in the allusion.",
+      "original_language": "Hebrew sullam occurs only here in the Hebrew Bible; NET notes a possible Akkadian cognate meaning stairway or ramp. NRSVUE gives ramp as an alternative. The Greek imagery of angels ascending and descending echoes the Greek Genesis narrative, but John replaces the reference to the stairway with a reference to the Son of Man. The Greek second-person plural in John 1:51 (opsesthe, you will see) addresses more than Nathanael and is future tense. The metaphor of a bridge is the claimant's paraphrase, not the noun used in John.",
+      "interpretation": "The strong literary allusion is not in dispute here. A Christian reading may see Jesus as the new locus of access to God, replacing Bethel or its stairway; Kirk argues instead that the primary correspondence is Jesus with Jacob, and van der Watt warns against over-interpreting what an allusion imports. The alternative interpretations show that identifying the stairway specifically with Jesus is not required by the wording. The dream is narrated as a past experience, whereas the covenant speech is explicitly future-facing; those categories must be separated.",
+      "empirical_verification": "John 1:51 is a promise of what the audience will see, not testimony that they saw this precise vision. A theological reading may understand the greater things as Jesus' ministry, signs or glorification rather than a literal angelic spectacle. Such a reading requires independently constrained criteria before claiming fulfilment. The cited verse alone neither verifies a subsequent vision nor establishes supernatural mediation. This does not show that the ministry or the saying did not occur.",
+      "logical_analysis": "A recognizable allusion is evidence of reception of the earlier text. It is not evidence that the earlier narrative was intentionally designed to predict the later event. Assuming divine typological intent to classify a resemblance as a prophecy and then using the resemblance to prove inspiration risks circularity. The exact historical source of the Johannine wording is not independently established; literary shaping is not equivalent to demonstrated fabrication. MP-004 raises related concerns about heavenly typology, but the events and texts differ.",
+      "counterargument": "A strong Christian canonical reading understands the dream as a divinely intended pattern fulfilled in Christ, the place of encounter between God and humanity. The clear angel imagery and the surrounding Johannine claims of revelation support the coherence of this reading. Kirk's representative Jacob interpretation offers another theological model. Neither reading independently establishes a predictive intention in Genesis, and the future-directed promise in John remains distinct from an independently verified outcome.",
+      "conclusion": "Genesis 28:12 describes Jacob's dream; John 1:51 deliberately reuses its imagery. The theological association is well supported as an allusion but not as predictive prophecy or demonstrated fulfilment.",
+      "open_questions": [
+        "Assess any proposed specific later event satisfying John 1:51 separately, using a justified literal or figurative fulfilment criterion."
+      ],
+      "source_ids": [
+        "messianic",
+        "mp_jacob_gen",
+        "mp_jacob_john",
+        "mp_jacob_net",
+        "mp_jacob_kirk",
+        "mp_jacob_vdw",
+        "mp_jacob_allusion",
+        "mp_jacob_lxx"
+      ]
+    },
+    "related_claims": [
+      "MP-004",
+      "MP-016"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-016",
     "source_group": "messianic",
     "source_number": 16,
     "title": "Descent through Jacob",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Descent through Jacob.",
+    "source_claim_summary": "The source identifies descent through Jacob as a messianic prediction in Genesis 28:14 fulfilled by Luke 3:34. The Genesis verse promises Jacob numerous descendants, expansion and blessing. No separate explanatory note is linked.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -2673,16 +2790,163 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A34&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "retrospective_interpretation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "There is genuine future-oriented covenant language, but it does not independently state that a future Messiah must be descended from Jacob.",
+            "source_ids": [
+              "mp_jacob_gen"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Pentateuch's Greek translation dates to the third century BCE; the Genesis narrative predates the claimed first-century outcome. This does not establish a pre-Christian specifically messianic interpretation.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "mp_jacob_gen"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Jacob's descendants are specified collectively; no particular messianic descendant or role is identified.",
+            "source_ids": [
+              "mp_jacob_gen"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Descent could in principle be tested with reliable records, but the supposed messianic condition is not independently specified in Genesis.",
+            "source_ids": [
+              "mp_jacob_gen",
+              "mp_shem_luke"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Luke lists Jacob in the genealogy attributed to Jesus, but does not independently establish the full biological lineage; Matthew's divergent genealogy and the virgin-conception tradition complicate the evidence.",
+            "source_ids": [
+              "mp_shem_luke",
+              "mp_shem_matt",
+              "mp_luke_birth"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Even granting descent, this does not verify the collective expansion and blessing promised in Genesis, nor an independently specified messianic requirement.",
+            "source_ids": [
+              "mp_jacob_gen",
+              "mp_shem_luke"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Descent through Jacob encompasses the Israelite population within the narrative and is not distinctive on its own.",
+            "source_ids": [
+              "mp_jacob_gen",
+              "mp_isaac_gen17"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Luke's use of the scriptural patriarchal genealogy does not constitute independent verification of the full ancestral chain. Direct dependence on this specific verse is not established.",
+            "source_ids": [
+              "mp_shem_luke",
+              "mp_jacob_gen"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Ordinary covenant succession, collective lineage and later messianic application explain the association; related claims share the same genealogy and promises.",
+            "source_ids": [
+              "mp_jacob_gen",
+              "mp_ab_gen26",
+              "mp_shem_matt",
+              "mp_shem_luke"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 28:10-22",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+28%3A10-22&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3:23-38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%203%3A23-38&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:1-17",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A1-17&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:26-38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201%3A26-38&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:18-25",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A18-25&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 17",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2017&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 26:1-5",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2026%3A1-5&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Genesis 28:13–15 promises Jacob land, descendants as numerous as dust, geographical expansion, blessing and safe return. Luke 3:34 lists Jacob, Isaac and Abraham among Jesus' attributed ancestors.",
+      "literary_historical_context": "The speech at Bethel reiterates promises previously made to Abraham and Isaac. The four geographical directions and the dust comparison describe a collective expanding people. Jacob recognizes the location as sacred and makes a vow. The story is not a standalone messianic oracle.",
+      "original_language": "Hebrew zeraʿ is grammatically singular but contextually collective: the dust comparison and expansion make plurality explicit. The NRSVUE alternative footnote permits a reflexive blessing formula rather than passive universal receipt; NET notes the possibility of Jacob as an exemplar in blessing formulas. Neither interpretation identifies a single Messiah. Luke's genealogy supplies a chain of names rather than quoting the covenant promise.",
+      "interpretation": "The original promise is genuinely predictive within the narrative, but the claimant narrows it from collective progeny to a specific messianic individual. Canonical Christian readings may understand Jesus as Israel's representative or the culmination of a progressively narrowing lineage; this is a later identification rather than an independently specified requirement here.",
+      "empirical_verification": "Luke 3:23–38 and Matthew 1 both list Jacob in Jesus' attributed line through Joseph, but diverge after David and identify different fathers of Joseph. The virgin-conception traditions complicate biological descent through him. Legal and maternal genealogies are proposed reconciliations, not independently established historical records. See MP-005 and MP-011. The claim does not disprove the possibility of ordinary descent from Jacob, and the evidence need not be dismissed simply because it occurs in a biblical text.",
+      "logical_analysis": "The repeated Abrahamic covenant links MP-006, MP-007, MP-011, MP-013, MP-014 and MP-016. The same ancestral chain cannot be treated as multiple independent evidential successes. A composite lineage prediction can have more specificity than a single ancestor if its conditions are independently established in advance, but the alleged messianic reading and genealogy still require justification. Direct dependence of Luke on Genesis 28:14 is not demonstrated, though scriptural patriarchal names recur in the genealogy.",
+      "counterargument": "A Christian canonical reading may see the covenant narrowing through Isaac, Jacob, Judah and David and may accept Jesus as the representative descendant who brings blessing. Both Gospel genealogies agree on Jacob despite their later differences. This supports a coherent theological lineage tradition, but does not independently establish the historical descent or that Genesis 28:14 predicts a messianic individual. The expansion and blessing promises must not be silently replaced by the narrower ancestry claim.",
+      "conclusion": "Genesis 28:14 is a collective covenant promise. Luke 3:34 attributes Jacobic ancestry to Jesus but does not independently establish the claimed specific prediction or its fulfilment.",
+      "open_questions": [
+        "Evaluate the Judah and David lineage claims as potentially overlapping requirements, distinguishing independent predictive content from reuse of a shared genealogy."
+      ],
+      "source_ids": [
+        "messianic",
+        "mp_jacob_gen",
+        "mp_jacob_net",
+        "mp_jacob_lxx",
+        "mp_shem_luke",
+        "mp_shem_matt",
+        "mp_luke_birth",
+        "mp_matt_birth",
+        "mp_isaac_gen17",
+        "mp_ab_gen26"
+      ]
+    },
+    "related_claims": [
+      "MP-005",
+      "MP-006",
+      "MP-007",
+      "MP-011",
+      "MP-013",
+      "MP-014",
+      "MP-015",
+      "MP-018"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-017",
