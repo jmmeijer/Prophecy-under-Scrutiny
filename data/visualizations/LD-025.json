@@ -1,0 +1,215 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-025",
+  "figures": [
+    {
+      "id": "ld025-scope",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Two warnings, two immediate settings",
+      "caption": "Neither text supplies a quantitative modern trend.",
+      "description": "Separates the textual scope of each warning.",
+      "source_ids": [
+        "cluster_pet",
+        "cluster_acts",
+        "cluster_original"
+      ],
+      "columns": [
+        "Passage",
+        "Explicit scope",
+        "Additional modern claim"
+      ],
+      "rows": [
+        [
+          "2 Peter 2:1–2",
+          "False teachers among the recipients; destructive teachings and followers",
+          "Worldwide rise of false teachers"
+        ],
+        [
+          "Acts 20:29–30",
+          "Threats to the flock after Paul's departure, including insiders",
+          "A specifically twenty-first-century phenomenon"
+        ]
+      ]
+    },
+    {
+      "id": "ld025-context",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "Existing disputes and future warnings",
+      "caption": "The literary relation to Jude is widely recognised. Neither literary context nor theological disagreement alone establishes falsehood.",
+      "description": "Documents early doctrinal conflict and later interpretive disputes.",
+      "source_ids": [
+        "cluster_petintro",
+        "cluster_jude",
+        "cluster_acts",
+        "apostasy_galatians",
+        "apostasy_calvin",
+        "apostasy_trent",
+        "apostasy_wesley"
+      ],
+      "columns": [
+        "Text or historical case",
+        "Relevance"
+      ],
+      "rows": [
+        [
+          "Galatians 1–2",
+          "Rival gospel and conflict between leaders already present"
+        ],
+        [
+          "Jude 4 and 2 Peter 2",
+          "Literary dependence and existing controversies"
+        ],
+        [
+          "Acts 20",
+          "Local pastoral warning following Paul's departure"
+        ],
+        [
+          "Trent, Calvin, Wesley",
+          "Later disputes over doctrines and authority"
+        ]
+      ]
+    },
+    {
+      "id": "ld025-assumptions",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "The original source's confessional assumptions",
+      "caption": "A denomination's self-description establishes its position, not whether that position is true.",
+      "description": "Distinguishes confessional claims from empirical observations.",
+      "source_ids": [
+        "cluster_original",
+        "cluster_cor",
+        "cluster_sda",
+        "cluster_lds",
+        "cluster_evolution",
+        "cluster_nas"
+      ],
+      "columns": [
+        "Source's assumption",
+        "Independent question"
+      ],
+      "rows": [
+        [
+          "Prophecy ceased with the apostles",
+          "What evidence establishes the cessation date rather than continuation?"
+        ],
+        [
+          "Rival Christian traditions are false",
+          "Which doctrinal standard is justified independently?"
+        ],
+        [
+          "Evolution denies divine creation",
+          "Does accepting evolution logically entail rejecting all divine activity?"
+        ],
+        [
+          "Modern liberal churches constitute fulfilment",
+          "What comparable measurement establishes an increase in false teachers?"
+        ]
+      ]
+    },
+    {
+      "id": "ld025-beliefs",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "US Christian views on human evolution",
+      "caption": "Pew Research Center, 2019 report; estimates depend on question format. These are views among respondents, not counts of false teachers or a historical trend.",
+      "description": "Shows that acceptance of evolution occurs within Christian traditions.",
+      "source_ids": [
+        "cluster_evolution"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of respondents",
+      "points": [
+        {
+          "label": "Catholics",
+          "value": 66
+        },
+        {
+          "label": "Mainline Protestants",
+          "value": 65
+        }
+      ]
+    },
+    {
+      "id": "ld025-categories",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Disagreement is not the same as demonstrable falsehood",
+      "caption": "All traditions, including the source author and biblical writers, are subject to the same distinctions.",
+      "description": "Separates different types of teaching claims.",
+      "source_ids": [
+        "cluster_camping2",
+        "cluster_white",
+        "cluster_hubbard",
+        "apostasy_calvin",
+        "apostasy_trent",
+        "cluster_nas"
+      ],
+      "columns": [
+        "Type of claim",
+        "Appropriate test"
+      ],
+      "rows": [
+        [
+          "Factual assertion",
+          "Independent historical or scientific evidence"
+        ],
+        [
+          "Specific forecast",
+          "Compare original conditions with observed results"
+        ],
+        [
+          "Incompatible doctrines",
+          "Identify inconsistency and assess each premise independently"
+        ],
+        [
+          "Intentional deception",
+          "Evidence of knowledge and intent"
+        ],
+        [
+          "Supernatural inspiration",
+          "Independent evidence of the asserted cause"
+        ]
+      ]
+    },
+    {
+      "id": "ld025-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "What has been established?",
+      "caption": "Documented disagreement is not independent proof of a confessional standard.",
+      "description": "Summary of LD-025.",
+      "source_ids": [
+        "cluster_pet",
+        "cluster_acts",
+        "cluster_camping2",
+        "cluster_original",
+        "cluster_evolution"
+      ],
+      "items": [
+        {
+          "label": "Textual warning",
+          "text": "False teachers are explicitly anticipated.",
+          "status": "observed"
+        },
+        {
+          "label": "Observable phenomenon",
+          "text": "Erroneous religious teaching and longstanding disagreement are documented.",
+          "status": "observed"
+        },
+        {
+          "label": "Modern prevalence",
+          "text": "A global increase or distinctive period is not established.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Overall assessment",
+          "text": "Partial correspondence; supernatural evidential value not established.",
+          "status": "neutral"
+        }
+      ]
+    }
+  ]
+}

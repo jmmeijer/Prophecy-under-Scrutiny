@@ -1047,6 +1047,163 @@
       "title": "USCCB — Luke 4, text and notes",
       "url": "https://bible.usccb.org/bible/luke/4",
       "access_note": "Verses 16–21 portray Jesus reading Isaiah and applying the scripture to his own ministry."
+    },
+    "cluster_original": {
+      "title": "According to the Scriptures — Last Days Prophecies, entries 24–26 and notes",
+      "url": "https://www.accordingtothescriptures.org/prophecy/lastdaysprophecies.html",
+      "access_note": "Original table and explanatory notes directly retrieved 2026-12-09; lines 37–39, 153–166. Contains factual errors about Muhammad and Ellen White; no quantitative trend data."
+    },
+    "cluster_matt": {
+      "title": "USCCB — Matthew 24",
+      "url": "https://bible.usccb.org/bible/matthew/24"
+    },
+    "cluster_mark": {
+      "title": "USCCB — Mark 13",
+      "url": "https://bible.usccb.org/bible/mark/13"
+    },
+    "cluster_pet": {
+      "title": "USCCB — 2 Peter 2",
+      "url": "https://bible.usccb.org/bible/2peter/2"
+    },
+    "cluster_petintro": {
+      "title": "USCCB — Introduction to 2 Peter",
+      "url": "https://bible.usccb.org/bible/2peter/0",
+      "access_note": "Discusses disputed authorship and literary dependence on Jude."
+    },
+    "cluster_acts": {
+      "title": "USCCB — Acts 20",
+      "url": "https://bible.usccb.org/bible/acts/20"
+    },
+    "cluster_tim": {
+      "title": "USCCB — 2 Timothy 3",
+      "url": "https://bible.usccb.org/bible/2timothy/3"
+    },
+    "cluster_thess": {
+      "title": "USCCB — 2 Thessalonians 2",
+      "url": "https://bible.usccb.org/bible/2thessalonians/2"
+    },
+    "cluster_deut13": {
+      "title": "USCCB — Deuteronomy 13",
+      "url": "https://bible.usccb.org/bible/deuteronomy/13",
+      "access_note": "Versification differs between translations; compare NRSVUE 13:1–5."
+    },
+    "cluster_deut18": {
+      "title": "USCCB — Deuteronomy 18",
+      "url": "https://bible.usccb.org/bible/deuteronomy/18"
+    },
+    "cluster_jer": {
+      "title": "USCCB — Jeremiah 28",
+      "url": "https://bible.usccb.org/bible/jeremiah/28"
+    },
+    "cluster_john": {
+      "title": "USCCB — 1 John 4",
+      "url": "https://bible.usccb.org/bible/1john/4"
+    },
+    "cluster_didache": {
+      "title": "Didache, chapters 11–13 — New Advent translation",
+      "url": "https://www.newadvent.org/fathers/0714.htm",
+      "access_note": "Early Christian church manual; composition often placed in late first or early second century, with uncertainty."
+    },
+    "cluster_camping": {
+      "title": "ABC News, 23 May 2011 — Camping revises failed rapture prediction",
+      "url": "https://abcnews.com/Entertainment/harold-camping-doomsday-preacher-explains-failed-rapture-prediction/story?id=13669592"
+    },
+    "cluster_camping2": {
+      "title": "ABC News, 21 October 2011 — revised Camping prediction fails",
+      "url": "https://abcnews.com/blogs/business/2011/10/harold-camping-doomsday-prophet-wrong-again"
+    },
+    "cluster_camping3": {
+      "title": "NPR / Utah Public Radio, 9 March 2012 — Camping apologizes",
+      "url": "https://www.upr.org/2012-03-09/doomsday-prophet-camping-says-predictions-were-incorrect-and-sinful"
+    },
+    "cluster_camping_follow": {
+      "title": "WBUR / NPR, 24 May 2011 — Following Harold Camping, Facing A Failed Prediction",
+      "url": "https://www.wbur.org/npr/136587343/following-harold-camping-facing-a-failed-prediction?ps=cprs",
+      "access_note": "Reports followers' experiences; no total count of people deceived."
+    },
+    "cluster_muhammad": {
+      "title": "Encyclopaedia Britannica — Muhammad",
+      "url": "https://www.britannica.com/biography/Muhammad",
+      "access_note": "Conventional chronology c. 570–632 CE; source site's sixth century BCE claim is erroneous."
+    },
+    "cluster_white": {
+      "title": "Boston University — Ellen Gould White (1827–1915)",
+      "url": "https://www.bu.edu/missiology/missionary-biography/w-x-y-z/white-ellen-gould-harmon-1827-1915/"
+    },
+    "cluster_hubbard": {
+      "title": "Encyclopaedia Britannica — L. Ron Hubbard",
+      "url": "https://www.britannica.com/biography/L-Ron-Hubbard",
+      "access_note": "Founder of Scientology, not Ellen White."
+    },
+    "cluster_sda": {
+      "title": "Seventh-day Adventist Church — Gift of prophecy",
+      "url": "https://adventist.org/en/beliefs/official/gift-of-prophecy",
+      "access_note": "Primary denominational statement; documents belief, not independent confirmation of prophecy."
+    },
+    "cluster_lds": {
+      "title": "Church of Jesus Christ of Latter-day Saints — Restoration of the Gospel",
+      "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/restoration-of-the-church-study-guide?lang=eng",
+      "access_note": "Primary statement of the tradition's claim that Joseph Smith was a prophet."
+    },
+    "cluster_jw": {
+      "title": "Jehovah's Witnesses — Who Was the Founder?",
+      "url": "https://www.jw.org/en/jehovahs-witnesses/faq/founder/"
+    },
+    "cluster_evolution": {
+      "title": "Pew Research Center (2019) — Exploring Different Ways of Asking About Evolution",
+      "url": "https://www.pewresearch.org/religion/2019/02/06/the-evolution-of-pew-research-centers-survey-questions-about-the-origins-and-development-of-life-on-earth/",
+      "access_note": "Survey responses depend on question wording; cross-sectional US data, not a series of false teachers."
+    },
+    "cluster_popoff": {
+      "title": "Los Angeles Times (11 May 1986) — Investigators report secret electronic messages to faith healer",
+      "url": "https://www.latimes.com/archives/la-xpm-1986-05-11-me-5518-story.html",
+      "access_note": "Contemporary reporting of Randi investigation, including tests using fictitious names and ailments; not a medical audit of all healing claims."
+    },
+    "cluster_tacitus": {
+      "title": "Tacitus, Histories 4.81 — Vespasian healing accounts",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Histories/4D%2A.html",
+      "access_note": "Ancient report of purported healings in Alexandria and attribution to Serapis; not independent medical verification of a miracle."
+    },
+    "cluster_matt12": {
+      "title": "USCCB — Matthew 12",
+      "url": "https://bible.usccb.org/bible/matthew/12"
+    },
+    "cluster_acts2": {
+      "title": "USCCB — Acts 2",
+      "url": "https://bible.usccb.org/bible/acts/2"
+    },
+    "cluster_acts8": {
+      "title": "USCCB — Acts 8",
+      "url": "https://bible.usccb.org/bible/acts/8"
+    },
+    "cluster_rev": {
+      "title": "USCCB — Revelation 13",
+      "url": "https://bible.usccb.org/bible/revelation/13"
+    },
+    "cluster_cor": {
+      "title": "USCCB — 1 Corinthians 14",
+      "url": "https://bible.usccb.org/bible/1corinthians/14?37="
+    },
+    "cluster_2cor": {
+      "title": "USCCB — 2 Corinthians 11",
+      "url": "https://bible.usccb.org/bible/2corinthians/11"
+    },
+    "cluster_jude": {
+      "title": "USCCB — Jude",
+      "url": "https://bible.usccb.org/bible/jude/1"
+    },
+    "cluster_actsintro": {
+      "title": "USCCB — Introduction to Acts",
+      "url": "https://bible.usccb.org/bible/acts/0"
+    },
+    "cluster_thessintro": {
+      "title": "USCCB — Introduction to 2 Thessalonians",
+      "url": "https://bible.usccb.org/bible/2thessalonians/0"
+    },
+    "cluster_nas": {
+      "title": "National Academy of Sciences (2008) — Science, Evolution, and Creationism",
+      "url": "https://nap.nationalacademies.org/catalog/11876/science-evolution-and-creationism",
+      "access_note": "Scientific evidence and distinction between scientific and religious questions."
     }
   },
   "claims": [
@@ -2594,7 +2751,9 @@
         "LD-005",
         "LD-006",
         "LD-025",
-        "LD-023"
+        "LD-023",
+        "LD-024",
+        "LD-026"
       ],
       "reviewed_on": "2026-12-09"
     },
@@ -3962,7 +4121,9 @@
         "LD-009",
         "LD-016",
         "LD-010",
-        "LD-025"
+        "LD-025",
+        "LD-024",
+        "LD-026"
       ],
       "reviewed_on": "2026-12-09"
     },
@@ -3971,7 +4132,7 @@
       "source_group": "last_days",
       "source_number": 24,
       "title": "Increasing false prophets",
-      "source_claim_summary": null,
+      "source_claim_summary": "Entry 24 asserts a rise in false prophets and names several non-Christian or disputed Christian leaders, including charismatic prophets. Its note incorrectly dates Muhammad to BCE and identifies Ellen White as Scientology's founder. It supplies no comparative incidence data.",
       "poster_claim_summary": null,
       "scripture_as_cited": [
         {
@@ -3979,23 +4140,204 @@
           "url": "https://www.biblegateway.com/passage/?search=Matthew+24%3A11&version=NRSVUE"
         }
       ],
-      "research_status": "not_reviewed",
+      "research_status": "draft",
       "assessment": {
-        "textual_support": "not_assessed",
-        "fulfilment": "not_assessed",
-        "evidential_value": "not_assessed",
-        "issues": []
+        "textual_support": "explicitly_supported",
+        "fulfilment": "partial",
+        "evidential_value": "not_established",
+        "issues": [
+          "undefined_measurement",
+          "ordinary_foreseeability",
+          "non_distinctive_prediction",
+          "unestablished_eschatological_timing",
+          "temporal_selection_bias",
+          "construct_validity",
+          "overlapping_claims",
+          "circular_reasoning",
+          "denominational_relativity",
+          "quantifier_expansion",
+          "media_visibility_incidence_conflation",
+          "special_pleading",
+          "source_factual_errors"
+        ],
+        "standard_review": {
+          "version": "1.2.0",
+          "criteria": {
+            "P1": {
+              "status": "satisfied",
+              "reason": "Explicit prediction of many false prophets and people misled; increase is additional.",
+              "source_ids": [
+                "cluster_matt",
+                "cluster_original"
+              ]
+            },
+            "P2": {
+              "status": "satisfied",
+              "reason": "Matthew predates the modern cases; date of underlying saying remains debated.",
+              "source_ids": [
+                "messiah_intro",
+                "cluster_camping"
+              ]
+            },
+            "P3": {
+              "status": "not_satisfied",
+              "reason": "No numerical threshold, baseline, fixed modern era or independent definition of false prophet.",
+              "source_ids": [
+                "cluster_matt",
+                "cluster_original",
+                "cluster_john"
+              ]
+            },
+            "P4": {
+              "status": "not_satisfied",
+              "reason": "No pre-specified failure condition for the claimed rise; confessional classifications differ.",
+              "source_ids": [
+                "cluster_original",
+                "cluster_sda",
+                "cluster_lds"
+              ]
+            },
+            "F1": {
+              "status": "satisfied",
+              "reason": "Camping's failed public forecasts and followers establish observable misleading or mistaken religious prediction.",
+              "source_ids": [
+                "cluster_camping",
+                "cluster_camping2",
+                "cluster_camping_follow"
+              ]
+            },
+            "F2": {
+              "status": "not_satisfied",
+              "reason": "No established modern rise, threshold of many, or complete classification of the named rivals.",
+              "source_ids": [
+                "cluster_original",
+                "cluster_camping3",
+                "cluster_jw"
+              ]
+            },
+            "E1": {
+              "status": "not_satisfied",
+              "reason": "Contested prophets and warnings were already familiar.",
+              "source_ids": [
+                "cluster_jer",
+                "cluster_deut18",
+                "cluster_didache"
+              ]
+            },
+            "E2": {
+              "status": "uncertain",
+              "reason": "Independent reporting confirms a specific failed forecast, not the complete eschatological claim.",
+              "source_ids": [
+                "cluster_camping2",
+                "cluster_camping_follow"
+              ]
+            },
+            "E3": {
+              "status": "not_satisfied",
+              "reason": "Confessional circularity, asymmetric evaluation, temporal selection and overlapping predictions remain.",
+              "source_ids": [
+                "cluster_john",
+                "cluster_deut13",
+                "cluster_original",
+                "messiah_grant"
+              ]
+            }
+          }
+        }
       },
-      "analysis": null,
-      "related_claims": [],
-      "reviewed_on": null
+      "analysis": {
+        "biblical_context": [
+          {
+            "reference": "Matthew 7:15-23",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%207%3A15-23&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 24:1-14",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2024%3A1-14&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 24:23-36",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2024%3A23-36&version=NRSVUE"
+          },
+          {
+            "reference": "Mark 13:21-23",
+            "url": "https://www.biblegateway.com/passage/?search=Mark%2013%3A21-23&version=NRSVUE"
+          },
+          {
+            "reference": "Deuteronomy 13:1-5",
+            "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2013%3A1-5&version=NRSVUE"
+          },
+          {
+            "reference": "Deuteronomy 18:20-22",
+            "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2018%3A20-22&version=NRSVUE"
+          },
+          {
+            "reference": "Jeremiah 28",
+            "url": "https://www.biblegateway.com/passage/?search=Jeremiah%2028&version=NRSVUE"
+          },
+          {
+            "reference": "1 Corinthians 14:29",
+            "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2014%3A29&version=NRSVUE"
+          },
+          {
+            "reference": "1 John 4:1-3",
+            "url": "https://www.biblegateway.com/passage/?search=1%20John%204%3A1-3&version=NRSVUE"
+          }
+        ],
+        "text_summary": "Matthew 24:11 predicts that many false prophets will arise and mislead many. The statement is explicit and future-oriented, but it does not say that the rate of false prophets will exceed every earlier era or that their number will continuously increase. Matthew 24:24 connects false prophets and rival messiahs with signs; LD-011 and LD-026 therefore overlap. The original source adds a modern upward trend and classifies religious rivals as false. The narrow observable prediction of multiple unsuccessful or misleading religious forecasts should not be dismissed where evidence exists.",
+        "literary_historical_context": "The Olivet discourse begins with the temple and its destruction (24:1–3); 24:4–14 addresses the disciples concerning rival claimants, troubles and persecution. The generation language (24:34) and denial of a precise day (24:36) are relevant to competing first-century, future and combined readings. Matthew is generally dated after 70 CE, though authorship and date of the underlying saying are debated (see LD-011). The Hebrew scriptures already depict conflicts among prophets: Jeremiah 28 presents Hananiah predicting relief from Babylon within two years, with Jeremiah contesting his message. Deuteronomy 18:20–22 gives a test involving failed predictions, while 13:1–5 rejects a prophet who advocates other gods even if a sign occurs. These texts do not provide an independent census or prove every narrated event; they establish that contested prophetic authority predates Christianity.\n\n1 John 4:1 describes many false prophets as already present in the author's own period and supplies a doctrinal test involving Jesus coming in the flesh. The Didache, chapters 11–13, sets rules for itinerant prophets, including demands for money and consistency between teaching and conduct. Paul urges weighing prophetic speech in 1 Corinthians 14:29. These witnesses to early Christian concern are evidence of an established social problem, not estimates of prevalence or evidence that all spiritual allegations are true.",
+        "original_language": "Matthew 24:11 uses polloi pseudoprophētai (many false prophets), egerthēsontai (will arise), and planēsousin pollous (will mislead many). The adjective many is not a comparative meaning more than previously. A false prophet is not necessarily every person who teaches a doctrine another community rejects. Misleading can involve a mistaken conviction, not necessarily conscious deceit. A prophet may also claim to communicate divine instruction without making a dated prediction; the Deuteronomy 18 test is applicable to specific unconditional forecasts, not automatically to every religious statement.",
+        "interpretation": "The source names Muhammad, Joseph Smith, Ellen White, Charles Taze Russell and charismatic prophets as examples. Two errors should be corrected: Muhammad lived in the sixth and seventh centuries CE, not the sixth century BCE; Ellen Gould White co-founded Seventh-day Adventism, not Scientology, whose founder was L. Ron Hubbard. These corrections matter because a historical chronology and accurate classification precede any trend claim. Official Latter-day Saint and Adventist sources explicitly affirm Joseph Smith and Ellen White respectively as prophetic figures; the Jehovah's Witnesses describe Russell as a Bible student and precursor of their movement. The cited site's description of him as a false prophet should not be inferred simply from his leadership. Muslims' recognition of Muhammad as a prophet is a competing theological claim, not independent proof of falsity. Membership numbers are not a count of persons deceived. A cessationist may reject modern prophecy on principle, whereas continuationists accept its possibility and evaluate specific claims; both positions require theological argument rather than being assumed as a neutral measurement rule.",
+        "empirical_verification": "A concrete case is Harold Camping's public prediction that the rapture would occur on May 21, 2011. After the expected observable event failed, Camping revised his interpretation and retained October 21 as the end of the world. The second predicted event also failed; in March 2012 he acknowledged that his predictions were mistaken and religiously wrong. Contemporary reports document followers and their responses. This is stronger evidence for failed religious prediction than simply counting people with rival beliefs. Camping's case establishes that a public, specific religious forecast was false and attracted followers; it does not establish that he knowingly lied, claimed fresh direct revelation, or that all followers were deceived to the same extent.\n\nThe named nineteenth-century religious movements and ancient warnings establish a long historical setting for competing prophetic authority. Their existence, and Camping's later case, support the broad phenomenon, but no consistently defined global count of false prophets or followers across comparable centuries was identified. Population growth, preservation of records, literacy, broadcasting and the internet alter both the reach and visibility of claims. Increased visibility is not necessarily increased incidence. No statistical graph is warranted from selected anecdotes.",
+        "logical_analysis": "A fair test separates (1) a publicly documented claim, (2) a testable forecast with its original conditions, (3) the observed outcome, (4) independent evidence of reliance or deception, and (5) any asserted supernatural source. A forecast that fails its specified conditions is demonstrably false irrespective of the claimant's religion. For example, the same standard should apply to Camping and to any biblical prophet, including Jesus. Matthew 24:34 and 16:28 invite debate about the scope and referent of the predictions; competing readings should be evaluated rather than declaring failure or fulfilment by fiat. A true prediction does not by itself establish divine inspiration (as Deuteronomy 13 itself illustrates). Likewise a failed claim does not alone prove intentional fraud or demonic agency.\n\nThe alternative standard of doctrinal orthodoxy risks circularity: assume a tradition true, label every competitor false, then cite the existence of competitors as evidence that the first tradition is true. That method would permit mutually incompatible traditions to use the same reasoning. The earlier texts and ordinary recurrence of religious disagreement also weaken distinctiveness. To evaluate the source's stronger modern-rise claim, predefine a denominator, case definition, observation window and failure condition; do not treat overlap with LD-011, 025 and 026 as independent successful predictions.",
+        "counterargument": "A defender can correctly observe that the verse predicts many rather than an increasing rate, so historical examples do not refute it. Documented failed forecasts and followers provide genuine broad correspondence. A defender may also apply confessional tests in Deuteronomy or 1 John; this can be coherent within a stated tradition but does not independently establish its truth. Some Christian groups distinguish prophetic revelation from fallible interpretation of biblical chronology, and Camping is therefore a strong example of a failed forecast rather than unambiguous proof of a person claiming direct revelation. A future concentrated fulfilment remains possible but cannot be counted as observed.",
+        "conclusion": "The warning is explicit; documented false religious forecasts and followers provide limited behavioural correspondence. The source's classification of entire rival traditions as false prophets is not independently established, and neither an increase nor a uniquely modern end-time interval is demonstrated. Overall partial correspondence, with no established supernatural evidential value. The same assessment standards apply to all religious claimants, including biblical figures.",
+        "source_ids": [
+          "cluster_original",
+          "cluster_matt",
+          "cluster_mark",
+          "cluster_deut13",
+          "cluster_deut18",
+          "cluster_jer",
+          "cluster_john",
+          "cluster_didache",
+          "cluster_cor",
+          "cluster_camping",
+          "cluster_camping2",
+          "cluster_camping3",
+          "cluster_camping_follow",
+          "cluster_muhammad",
+          "cluster_white",
+          "cluster_hubbard",
+          "cluster_sda",
+          "cluster_lds",
+          "cluster_jw",
+          "messiah_intro",
+          "messiah_grant",
+          "apostasy_calvin"
+        ],
+        "open_questions": [
+          "Collect original dated prophetic statements and stated conditions for individual examples if stronger case classifications are needed.",
+          "Verify contemporary evidence of reliance and distinguish claims of revelation from scriptural interpretation.",
+          "Locate a comparable longitudinal series before claiming increasing frequency.",
+          "Apply the same prediction test to relevant biblical claims in their own analyses."
+        ]
+      },
+      "related_claims": [
+        "LD-010",
+        "LD-011",
+        "LD-023",
+        "LD-025",
+        "LD-026"
+      ],
+      "reviewed_on": "2026-12-09"
     },
     {
       "id": "LD-025",
       "source_group": "last_days",
       "source_number": 25,
       "title": "Increasing false teachers",
-      "source_claim_summary": null,
+      "source_claim_summary": "Entry 25 says false teachers permeate the last days. The note assumes prophecy ceased with the apostles, portrays liberal churches and rival sects as false teaching, and associates evolution with rejection of supernatural creation. It gives no longitudinal data.",
       "poster_claim_summary": null,
       "scripture_as_cited": [
         {
@@ -4007,26 +4349,224 @@
           "url": "https://www.biblegateway.com/passage/?search=Acts+20&version=NRSVUE"
         }
       ],
-      "research_status": "not_reviewed",
+      "research_status": "draft",
       "assessment": {
-        "textual_support": "not_assessed",
-        "fulfilment": "not_assessed",
-        "evidential_value": "not_assessed",
-        "issues": []
+        "textual_support": "explicitly_supported",
+        "fulfilment": "partial",
+        "evidential_value": "not_established",
+        "issues": [
+          "undefined_measurement",
+          "ordinary_foreseeability",
+          "non_distinctive_prediction",
+          "unestablished_eschatological_timing",
+          "temporal_selection_bias",
+          "construct_validity",
+          "overlapping_claims",
+          "circular_reasoning",
+          "denominational_relativity",
+          "scope_expansion",
+          "affiliation_belief_conflation",
+          "causal_attribution_not_established",
+          "special_pleading",
+          "quantifier_expansion"
+        ],
+        "standard_review": {
+          "version": "1.2.0",
+          "criteria": {
+            "P1": {
+              "status": "satisfied",
+              "reason": "Explicit future warnings of false teachers; global increase and distant modern timing are additional.",
+              "source_ids": [
+                "cluster_pet",
+                "cluster_acts",
+                "cluster_original"
+              ]
+            },
+            "P2": {
+              "status": "satisfied",
+              "reason": "Texts predate modern examples, though priority over early disputes is not established.",
+              "source_ids": [
+                "cluster_petintro",
+                "cluster_actsintro",
+                "cluster_camping"
+              ]
+            },
+            "P3": {
+              "status": "not_satisfied",
+              "reason": "No common doctrinal case definition, quantitative threshold or modern period.",
+              "source_ids": [
+                "cluster_pet",
+                "cluster_acts",
+                "cluster_original"
+              ]
+            },
+            "P4": {
+              "status": "not_satisfied",
+              "reason": "Confessional criteria vary; no independent failure condition for a global increase.",
+              "source_ids": [
+                "apostasy_calvin",
+                "apostasy_trent",
+                "cluster_original"
+              ]
+            },
+            "F1": {
+              "status": "satisfied",
+              "reason": "Documented incorrect religious forecasts and doctrinal disagreements establish limited observable correspondence.",
+              "source_ids": [
+                "cluster_camping",
+                "cluster_camping2",
+                "apostasy_wesley"
+              ]
+            },
+            "F2": {
+              "status": "not_satisfied",
+              "reason": "Modern proliferation, complete descriptions and uniquely relevant timing are not established.",
+              "source_ids": [
+                "cluster_pet",
+                "cluster_acts",
+                "cluster_evolution"
+              ]
+            },
+            "E1": {
+              "status": "not_satisfied",
+              "reason": "Earlier disputes and local pastoral concerns supply ordinary antecedents.",
+              "source_ids": [
+                "cluster_petintro",
+                "cluster_jude",
+                "apostasy_galatians"
+              ]
+            },
+            "E2": {
+              "status": "uncertain",
+              "reason": "Independent empirical data establish specific beliefs or errors, not the entire theological classification.",
+              "source_ids": [
+                "cluster_evolution",
+                "cluster_camping2",
+                "cluster_nas"
+              ]
+            },
+            "E3": {
+              "status": "not_satisfied",
+              "reason": "Cessationist assumptions, confessional circularity, selective classification and overlap remain.",
+              "source_ids": [
+                "cluster_original",
+                "cluster_sda",
+                "cluster_lds",
+                "apostasy_calvin"
+              ]
+            }
+          }
+        }
       },
-      "analysis": null,
+      "analysis": {
+        "biblical_context": [
+          {
+            "reference": "2 Peter 1:16-21",
+            "url": "https://www.biblegateway.com/passage/?search=2%20Peter%201%3A16-21&version=NRSVUE"
+          },
+          {
+            "reference": "2 Peter 2:1-22",
+            "url": "https://www.biblegateway.com/passage/?search=2%20Peter%202%3A1-22&version=NRSVUE"
+          },
+          {
+            "reference": "Jude 3-16",
+            "url": "https://www.biblegateway.com/passage/?search=Jude%203-16&version=NRSVUE"
+          },
+          {
+            "reference": "Acts 20:17-38",
+            "url": "https://www.biblegateway.com/passage/?search=Acts%2020%3A17-38&version=NRSVUE"
+          },
+          {
+            "reference": "Galatians 1:6-9",
+            "url": "https://www.biblegateway.com/passage/?search=Galatians%201%3A6-9&version=NRSVUE"
+          },
+          {
+            "reference": "Galatians 2:11-14",
+            "url": "https://www.biblegateway.com/passage/?search=Galatians%202%3A11-14&version=NRSVUE"
+          },
+          {
+            "reference": "1 Timothy 4:1-5",
+            "url": "https://www.biblegateway.com/passage/?search=1%20Timothy%204%3A1-5&version=NRSVUE"
+          },
+          {
+            "reference": "2 Timothy 2:16-18",
+            "url": "https://www.biblegateway.com/passage/?search=2%20Timothy%202%3A16-18&version=NRSVUE"
+          },
+          {
+            "reference": "2 Timothy 4:3-4",
+            "url": "https://www.biblegateway.com/passage/?search=2%20Timothy%204%3A3-4&version=NRSVUE"
+          },
+          {
+            "reference": "1 Corinthians 12:28-31",
+            "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2012%3A28-31&version=NRSVUE"
+          },
+          {
+            "reference": "1 Corinthians 13:8-12",
+            "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2013%3A8-12&version=NRSVUE"
+          },
+          {
+            "reference": "1 Corinthians 14:29",
+            "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2014%3A29&version=NRSVUE"
+          },
+          {
+            "reference": "Ephesians 4:11-13",
+            "url": "https://www.biblegateway.com/passage/?search=Ephesians%204%3A11-13&version=NRSVUE"
+          }
+        ],
+        "text_summary": "2 Peter 2:1–2 predicts false teachers among the recipients, destructive teachings including denial of the Lord who bought them, and followers whose conduct discredits the way of truth. Acts 20:29–30 portrays Paul warning Ephesian elders that after his departure threatening outsiders and insiders drawing disciples after themselves will appear. These are real warnings, but neither establishes an increasing global incidence in a distant modern era. The original source's broad claim of pervasive modern heresy adds a specific cessationist and anti-evolution framework.",
+        "literary_historical_context": "2 Peter 2 explicitly draws an analogy between earlier false prophets and teachers in the Christian community. Later verses describe the opponents in present-tense polemical language and accuse them of exploitation, arrogance and sexual wrongdoing; these are the author's allegations rather than independently verified biographies. Authorship is disputed, with many scholars dating the letter after Peter's lifetime. Its literary relationship with Jude is significant: the USCCB introduction notes broad agreement that 2 Peter depends on Jude, where intruders have already entered the community. Thus the warning is not independent of existing controversy. Acts 20 places the speech at Miletus, addressed to Ephesian elders, and says Paul warned them for three years. Its literary composition is later than the narrative setting; the precise wording and historical priority over the local conflicts cannot be assumed from the setting. The two writings are not demonstrably independent modern forecasts with the same scope.\n\nGalatians 1:6–9 condemns a rival gospel; Galatians 2:11–14 depicts disagreement between Paul and Cephas concerning table fellowship. This latter disagreement is not a claim that either was a false teacher, but shows doctrinal and practical conflict among early leaders. Later communities made competing claims about the boundaries of orthodoxy. As shown in LD-023, Calvin interprets 1 Timothy 4 against Catholic practices, Trent condemns a particular account of justification, and Wesley condemns a predestinarian doctrine. These are examples of longstanding dispute, not a judgment that one side is demonic.",
+        "original_language": "2 Peter 2:1 uses pseudodidaskaloi (false teachers) and haireseis apōleias (destructive factions or teachings). The ancient term hairesis can denote a sect, school or faction; its later technical sense of doctrinal heresy should not be automatically projected onto every modern denominational difference. The text's future verb and many followers are not comparative statistics. Acts 20:29–30 uses the metaphor of savage wolves and refers specifically to people speaking distorted things to draw disciples away. The temporal marker after my departure gives the speech a local chronological anchor rather than an explicit prediction for the twenty-first century.",
+        "interpretation": "The source asserts that prophecy ended with the apostles and was replaced by teaching the completed canon, and treats liberal churches, competing sects, evolution and rejection of its theological positions as fulfilment. Cessationism is a theological interpretation, not a statement made in either cited passage. 1 Corinthians 13:8–12 anticipates the end of partial knowledge and prophecy when completeness comes; interpreters disagree over whether this means a completed canon, Christ's return or another referent. Ephesians 4:11–13 lists apostles, prophets, evangelists and teachers and relates these to the maturation of the community; it does not explicitly date the end of prophecy to the last apostle. The Adventist and Latter-day Saint traditions publicly affirm ongoing prophetic gifts or authority. Their claims do not prove continuationism, but demonstrate that cessation is not a denomination-independent premise.\n\nThe source associates teaching evolution with denying divine creation. These are not logically equivalent: a person may accept biological evolution and believe God acts through it. Scientific claims must be assessed against relevant evidence rather than a confessional label. A 2019 Pew survey-methods report found substantial variation in American Christians' views and sensitivity to question wording; it documents acceptance of evolution, not apostasy, fraud, or a time series of false teaching. The National Academy of Sciences describes the evidential basis for evolution; LD-021 should evaluate the specific evolutionary claim separately.",
+        "empirical_verification": "Documented intra-Christian doctrinal differences, including those discussed in LD-023, establish that teachers with competing views exist and attract followers. There are also testable errors in religious instruction: Camping's 2011 end-time calculations demonstrably failed, as documented in LD-024. Such a case is observable evidence of erroneous religious teaching, but the fact that a teacher made one erroneous claim does not establish the entire characterization in 2 Peter 2. The source's own misidentification of Ellen White as Scientology's founder illustrates why the accuracy of religious instruction can be tested independently of orthodoxy; it does not establish that the source author is a false teacher in the eschatological sense.\n\nPew's 2019 report records 66% of Catholics and 65% of mainline Protestants in one US survey format affirming human evolution. Many religious respondents also affirmed a divine role; question design matters. These percentages are descriptive estimates of beliefs, not counts of teachers, verified false doctrines, or evidence of an increasing rate. No harmonised historical dataset of false teachers, with a neutral case definition and comparable denominators, was identified. Increased denominations, new communication media or larger religious populations cannot by themselves establish a rise in the proportion of false teachers.",
+        "logical_analysis": "The critical distinction is between an empirically false factual claim, an interpretation contested by scholars, an incompatible theological doctrine and intentional deception. An empirically testable claim can be checked using the same evidence regardless of affiliation. A theological assertion may be logically incompatible with another assertion without showing which is true, whether its proponent is insincere or that a demon inspired it. Counting everyone outside one's confession makes the conclusion depend on an assumed standard whose validity is itself disputed. This would allow competing denominations to label one another fulfilments of the same prophecy. The same test applies to Jesus, biblical authors and the modern apologetic source: their factual and theological claims must not be immune to examination merely because they are treated as authoritative.\n\nA recurrence warning in a community already experiencing conflict has ordinary explanatory power. The explicit local scope of Acts and literary relation of 2 Peter to Jude weaken an inference of independent supernatural predictions of the modern period. Distinguish the narrow existence of erroneous teachings from the source's pervasive modern trend, and require independent evidence of the full descriptions and relevant timing. A single claimant or controversy can count as a messiah, prophet, teacher, apostasy case or sign performer; these overlapping categories cannot be treated as independent evidential successes.",
+        "counterargument": "A defender could formulate a precise theological standard and identify departures from it, or focus on measurable exploitation and demonstrably false teachings. This makes the assessment more specific, and the occurrence of some false instruction is supported. A Christian may argue that the scriptural standard is correct and that the warning applies to multiple periods, including the original recipients. Those are coherent possible readings; they do not establish the modern increase or the independent truth of the standard. Recognising a factual error by an apologist does not imply the writer's entire theology is false.",
+        "conclusion": "The cited texts explicitly warn of false teachers and local doctrinal threats. Erroneous religious teaching and longstanding disagreement are documented, providing limited broad correspondence. The stronger claim that false teachers increasingly permeate the modern world is not established by independent historical data. Cessationist and anti-evolution assumptions are interpretations rather than neutral case definitions; competing theological positions do not independently establish which teacher is false. Overall partial correspondence, evidential value not established.",
+        "source_ids": [
+          "cluster_original",
+          "cluster_pet",
+          "cluster_petintro",
+          "cluster_jude",
+          "cluster_acts",
+          "cluster_actsintro",
+          "cluster_2cor",
+          "cluster_cor",
+          "cluster_sda",
+          "cluster_lds",
+          "cluster_evolution",
+          "cluster_nas",
+          "cluster_camping",
+          "cluster_camping2",
+          "cluster_white",
+          "cluster_hubbard",
+          "apostasy_calvin",
+          "apostasy_trent",
+          "apostasy_wesley",
+          "apostasy_galatians",
+          "apostasy_usccb",
+          "moral_timothy"
+        ],
+        "open_questions": [
+          "Define the standard of false teaching before classifying individual teachers; separate factual errors from confessional disputes.",
+          "Investigate historical rates only with comparable records and denominators.",
+          "Assess the particular evolution claim in LD-021 without assuming scientific acceptance is apostasy.",
+          "Distinguish local fulfilment, ongoing recurrence and future eschatological readings."
+        ]
+      },
       "related_claims": [
         "LD-010",
-        "LD-023"
+        "LD-023",
+        "LD-011",
+        "LD-024",
+        "LD-026"
       ],
-      "reviewed_on": null
+      "reviewed_on": "2026-12-09"
     },
     {
       "id": "LD-026",
       "source_group": "last_days",
       "source_number": 26,
       "title": "Deceptive miracles",
-      "source_claim_summary": null,
+      "source_claim_summary": "Entry 26 predicts a modern counterfeit signs-and-wonders movement. The note contrasts the alleged divine signs of Moses and Jesus with Egyptian magicians and later Satanic signs, using Matthew 24:24, 2 Timothy 3:1,8 and 2 Thessalonians 2:9.",
       "poster_claim_summary": null,
       "scripture_as_cited": [
         {
@@ -4042,16 +4582,216 @@
           "url": "https://www.biblegateway.com/passage/?search=2+Thessalonians+2%3A9&version=NRSVUE"
         }
       ],
-      "research_status": "not_reviewed",
+      "research_status": "draft",
       "assessment": {
-        "textual_support": "not_assessed",
-        "fulfilment": "not_assessed",
-        "evidential_value": "not_assessed",
-        "issues": []
+        "textual_support": "interpretive_extension",
+        "fulfilment": "partial",
+        "evidential_value": "not_established",
+        "issues": [
+          "undefined_measurement",
+          "ordinary_foreseeability",
+          "non_distinctive_prediction",
+          "unestablished_eschatological_timing",
+          "temporal_selection_bias",
+          "construct_validity",
+          "overlapping_claims",
+          "circular_reasoning",
+          "denominational_relativity",
+          "scope_expansion",
+          "causal_attribution_not_established",
+          "unverifiable_supernatural_causation",
+          "special_pleading",
+          "affiliation_belief_conflation",
+          "media_visibility_incidence_conflation"
+        ],
+        "standard_review": {
+          "version": "1.2.0",
+          "criteria": {
+            "P1": {
+              "status": "uncertain",
+              "reason": "Matthew and 2 Thessalonians explicitly predict signs; 2 Timothy compares resistance to truth, not a new signs movement.",
+              "source_ids": [
+                "cluster_matt",
+                "cluster_thess",
+                "cluster_tim"
+              ]
+            },
+            "P2": {
+              "status": "satisfied",
+              "reason": "Ancient texts predate the modern investigated case, despite disputed authorship and literary relations.",
+              "source_ids": [
+                "messiah_intro",
+                "cluster_thessintro",
+                "cluster_popoff"
+              ]
+            },
+            "P3": {
+              "status": "not_satisfied",
+              "reason": "No operational modern threshold or independent criterion of supernatural agency; 2 Thessalonians specifies a separate figure and context.",
+              "source_ids": [
+                "cluster_matt",
+                "cluster_thess",
+                "cluster_original"
+              ]
+            },
+            "P4": {
+              "status": "not_satisfied",
+              "reason": "The modern movement is not given a defined timeframe or failure condition; doctrinal classification can be circular.",
+              "source_ids": [
+                "cluster_deut13",
+                "cluster_original"
+              ]
+            },
+            "F1": {
+              "status": "satisfied",
+              "reason": "Documented electronic information relay supports an apparent supernatural sign with an ordinary deceptive mechanism.",
+              "source_ids": [
+                "cluster_popoff"
+              ]
+            },
+            "F2": {
+              "status": "not_satisfied",
+              "reason": "No evidence of the complete lawless-one sequence, unique modern increase or Satanic cause.",
+              "source_ids": [
+                "cluster_thess",
+                "cluster_tim",
+                "cluster_popoff"
+              ]
+            },
+            "E1": {
+              "status": "not_satisfied",
+              "reason": "Earlier traditions already report competing signs; deception is an ordinary human possibility.",
+              "source_ids": [
+                "cluster_deut13",
+                "cluster_acts8",
+                "cluster_tacitus"
+              ]
+            },
+            "E2": {
+              "status": "uncertain",
+              "reason": "Independent reporting supports one mechanism of deception, not supernatural signs or their agent.",
+              "source_ids": [
+                "cluster_popoff",
+                "cluster_tacitus"
+              ]
+            },
+            "E3": {
+              "status": "not_satisfied",
+              "reason": "Asymmetric treatment of Jesus and rival figures, circular causation and overlapping predictions undermine the inference.",
+              "source_ids": [
+                "cluster_matt12",
+                "cluster_acts2",
+                "cluster_deut13",
+                "cluster_matt"
+              ]
+            }
+          }
+        }
       },
-      "analysis": null,
-      "related_claims": [],
-      "reviewed_on": null
+      "analysis": {
+        "biblical_context": [
+          {
+            "reference": "Matthew 7:21-23",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%207%3A21-23&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 12:22-30",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2012%3A22-30&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 24:4-14",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2024%3A4-14&version=NRSVUE"
+          },
+          {
+            "reference": "Matthew 24:23-36",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew%2024%3A23-36&version=NRSVUE"
+          },
+          {
+            "reference": "Mark 13:21-23",
+            "url": "https://www.biblegateway.com/passage/?search=Mark%2013%3A21-23&version=NRSVUE"
+          },
+          {
+            "reference": "Deuteronomy 13:1-5",
+            "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2013%3A1-5&version=NRSVUE"
+          },
+          {
+            "reference": "Exodus 7:8-13",
+            "url": "https://www.biblegateway.com/passage/?search=Exodus%207%3A8-13&version=NRSVUE"
+          },
+          {
+            "reference": "Exodus 7:20-22",
+            "url": "https://www.biblegateway.com/passage/?search=Exodus%207%3A20-22&version=NRSVUE"
+          },
+          {
+            "reference": "Exodus 8:5-19",
+            "url": "https://www.biblegateway.com/passage/?search=Exodus%208%3A5-19&version=NRSVUE"
+          },
+          {
+            "reference": "2 Timothy 3:1-9",
+            "url": "https://www.biblegateway.com/passage/?search=2%20Timothy%203%3A1-9&version=NRSVUE"
+          },
+          {
+            "reference": "2 Thessalonians 2:1-12",
+            "url": "https://www.biblegateway.com/passage/?search=2%20Thessalonians%202%3A1-12&version=NRSVUE"
+          },
+          {
+            "reference": "Acts 2:22-24",
+            "url": "https://www.biblegateway.com/passage/?search=Acts%202%3A22-24&version=NRSVUE"
+          },
+          {
+            "reference": "Acts 8:9-24",
+            "url": "https://www.biblegateway.com/passage/?search=Acts%208%3A9-24&version=NRSVUE"
+          },
+          {
+            "reference": "John 10:37-38",
+            "url": "https://www.biblegateway.com/passage/?search=John%2010%3A37-38&version=NRSVUE"
+          },
+          {
+            "reference": "Revelation 13:11-18",
+            "url": "https://www.biblegateway.com/passage/?search=Revelation%2013%3A11-18&version=NRSVUE"
+          }
+        ],
+        "text_summary": "Matthew 24:24 predicts false messiahs and false prophets performing impressive signs and wonders to mislead even the elect if possible. 2 Timothy 3:8 compares opponents of truth to Jannes and Jambres; it does not explicitly predict that the opponents will perform miracles. 2 Thessalonians 2:9 attributes signs and wonders to the coming of the lawless one in accordance with Satan's activity. The original claim combines these into a modern counterfeit signs-and-wonders movement. This requires distinguishing a reported marvel, an exposed trick, an unexplained event, an independently verified supernatural act and the specific causal and eschatological identity.",
+        "literary_historical_context": "Matthew 24 and Mark 13 share the warning concerning false messiahs and prophets, within the temple discourse; literary dependence means these are not independent confirmations of a single modern event. Earlier scriptural narratives already depict rival signs. Exodus 7–8 portrays Pharaoh's magicians imitating some of Moses' and Aaron's signs but eventually failing to reproduce another. The narrative does not independently demonstrate supernatural causation. Jannes and Jambres, names supplied by later tradition and 2 Timothy 3:8, are not named in Exodus. The immediate comparison is resistance to truth; 2 Timothy 3:6–9 describes opponents' existing activities and predicts limits to their progress. It does not say that a future religious healing movement will replicate their feats.\n\n2 Thessalonians 2 addresses alarm over the day of the Lord and describes a specific sequence involving rebellion, the lawless one, a restraining power, the lawless one's signs and destruction at Christ's coming. Authorship is disputed. Identifying any contemporary faith healer with this sequence requires additional evidence, not merely the existence of deceptive claims. Revelation 13:11–18 similarly attaches signs to a specific apocalyptic figure and setting. Deuteronomy 13:1–5 explicitly allows a rival prophet's sign or prediction to occur while rejecting their allegiance; thus the Bible itself does not treat impressive signs as sufficient proof of authentic divine authority. Acts 8 portrays Simon's earlier magic attracting followers before contrasting it with Christian signs. These are internal literary witnesses to a familiar concern, not empirical verification of all the events.",
+        "original_language": "Matthew 24:24 uses sēmeia megala kai terata (great signs and wonders) and planēsai (to mislead). The text does not specify whether a sign is simulated by ordinary methods or genuinely extraordinary. Its conditional expression concerning the elect does not provide a number of people actually deceived. 2 Thessalonians 2:9 uses dynamei kai sēmeiois kai terasin pseudous (power and signs and wonders of falsehood); the genitive may characterize the wonders or their deceptive purpose, not by itself settle their mechanism. The expression kat' energeian tou satana attributes the coming to Satan's activity. 2 Timothy 3:8 compares resistance to truth, not a directly stated prediction of new miraculous powers. The same vocabulary of powers, signs and wonders is used positively for Jesus in Acts 2:22; labels and vocabulary alone cannot independently identify the cause.",
+        "interpretation": "The source argues that Moses and Jesus performed authentic divine signs whereas rival agents perform counterfeit ones and that a comparable movement will arise in the last days. This creates a symmetry problem: if a rival miracle claim can be a deceptive sign, a Christian miracle report cannot establish the authenticity of its own messenger solely by being remarkable. Matthew 12:22–30 portrays Jesus' opponents attributing an exorcism to Beelzebul, and Jesus rejects the accusation with an argument about a divided kingdom. That is a reported intra-narrative dispute, not independent proof of either supernatural attribution. Matthew 7:21–23 depicts people claiming deeds in Jesus' name whom Jesus rejects, so even the claimed Christian affiliation of a performer does not settle the question.\n\nThis does not require the assumption that no miracles are possible or that Jesus was a fraud. It requires the same evidential test for Jesus, Moses, non-Christian healers and modern Christian healers: reliable independent documentation, a verified prior condition where relevant, an observed outcome, assessment of alternative explanations and independent evidence for the claimed agency. A Christian may appeal to doctrine, character or broader cumulative evidence, but these must be assessed rather than making an a priori exemption for a preferred tradition.",
+        "empirical_verification": "A documented modern case is the 1986 investigation of televangelist Peter Popoff. Contemporary Los Angeles Times reporting describes James Randi's team recording radio messages that relayed information gathered from audience members, as well as tests involving false names and invented ailments. This supports a specific mechanism for apparently supernatural knowledge and demonstrates deception in a religious healing setting. It does not show that every reported healing was fabricated, establish a clinical outcome for every participant, or independently demonstrate Satanic causation. The claim that all signs in the movement are counterfeit requires case-specific evidence.\n\nAncient non-Christian miracle accounts offer an important comparison. Tacitus, Histories 4.81, recounts Vespasian's purported healing of a blind man and a man with an impaired hand in Alexandria, associated with Serapis; the story also describes physicians discussing possible recovery and appeals to witnesses. Mark 8:22–26 and John 9 describe Jesus using saliva in healing blindness, but literary resemblance does not establish borrowing, historicity or identical methods. Tacitus is evidence that such accounts were written about a non-Christian figure, not independent clinical proof that the healings occurred supernaturally. The same distinction applies to Gospel miracle narratives. Reports of ancient signs and modern exposed deception show the phenomenon is not uniquely modern; they are not a harmonised incidence series. No dataset establishing a modern rise in counterfeit miracles or an independent test demonstrating the source's supernatural cause was located.",
+        "logical_analysis": "Distinguish five evidential steps: (1) someone reports a sign; (2) the event is independently observed; (3) ordinary explanations are evaluated; (4) supernatural causation is established; (5) the particular claimed agent and eschatological identity are established. Evidence at one step does not automatically settle the next. The Popoff investigation supplies positive evidence for an ordinary explanation of one performance technique, not merely an unexplained event. An unexplained recovery is not automatically a miracle, and an exposed trick does not establish the action of a demon. Conversely, demonstrating one ordinary deception does not disprove every miracle claim.\n\nThere is a circularity risk if Christian signs are deemed divine because Christianity is assumed true, rival signs demonic because they are rivals, and those assignments then used to prove Christianity's truth. Deuteronomy 13 explicitly separates sign occurrence from authentic allegiance, while Acts 2:22 uses signs as part of the argument for Jesus' authority. Both texts can be read coherently within a theological framework, but independent criteria are required if the inference is offered as public evidence. The reported miracles of Jesus should receive the same scrutiny as those of Vespasian or modern healers, not automatically classified as fraud or exempted from examination. Ordinary explanations can include mistaken testimony, selective reporting, misdiagnosis, spontaneous recovery or deliberate staging; assess them case by case. An inability to explain an event is not evidence that a specific supernatural agent caused it.\n\nThe cluster overlaps substantially with LD-011 and LD-024 because Matthew 24:24 explicitly connects rival messiahs, prophets and signs. The same performance may also involve false teaching or apostasy. Treating these as independent successful forecasts overcounts the evidence. Neither an increase in visibility from television and social media nor selected examples establishes a distinct modern rate or the lawless one's predicted sequence.",
+        "counterargument": "A defender may argue that counterfeit signs need not be genuine supernatural events, so the Popoff case can count as behavioural correspondence. That is reasonable if the claim is restricted to deceptive apparent signs. A defender might instead argue that true miraculous powers can be misused, and that theological and moral context distinguishes their source. That is a more demanding causal claim and requires separate justification. A Christian can accept the existence of false miracles while believing Jesus' miracles are authentic, but independent evidence rather than that belief alone must distinguish the cases. A future specific lawless-one fulfilment remains a possible theological reading; it cannot yet be scored as observed.",
+        "conclusion": "Matthew 24:24 and 2 Thessalonians 2:9 contain explicit warnings about deceptive signs; 2 Timothy 3:8 is an analogy about resistance to truth rather than an explicit prediction of counterfeit miracles. Independently documented ordinary deception in a religious setting supports the narrow observable phenomenon. It does not demonstrate a modern increase, a specific lawless-one sequence or Satanic agency. Overall partial correspondence, with no established supernatural evidential value. The same evidential standard must apply to the miracle claims of every tradition, including Christianity.",
+        "source_ids": [
+          "cluster_original",
+          "cluster_matt",
+          "cluster_mark",
+          "cluster_tim",
+          "cluster_thess",
+          "cluster_thessintro",
+          "cluster_deut13",
+          "cluster_matt12",
+          "cluster_acts2",
+          "cluster_acts8",
+          "cluster_rev",
+          "cluster_popoff",
+          "cluster_tacitus",
+          "messiah_intro",
+          "messiah_grant",
+          "moral_intro"
+        ],
+        "open_questions": [
+          "Investigate each alleged sign with original recordings, independent medical or other domain evidence and follow-up where available.",
+          "Separate the deceptive apparent-sign interpretation from the stronger supernatural-sign interpretation.",
+          "Specify which independent observations would identify the lawless one and the required sequence.",
+          "Do not infer a trend without comparable longitudinal data; apply the same criteria to Christian and non-Christian miracle narratives."
+        ]
+      },
+      "related_claims": [
+        "LD-010",
+        "LD-011",
+        "LD-023",
+        "LD-024",
+        "LD-025"
+      ],
+      "reviewed_on": "2026-12-09"
     },
     {
       "id": "LD-027",
