@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-013",
+  "figures": [
+    {
+      "id": "ld013-lot",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "Different biblical uses of the Sodom tradition",
+      "caption": "The narratives concern several distinct offenses and analogies. The list is not an exhaustive theological account of sexuality.",
+      "description": "Comparison of the evidence and relevant claim conditions.",
+      "source_ids": [
+        "final_luke",
+        "final_sodom",
+        "final_sodomjudges",
+        "final_jude"
+      ],
+      "columns": [
+        "Passage",
+        "Feature emphasized"
+      ],
+      "rows": [
+        [
+          "Genesis 19",
+          "Threatened sexual assault of guests; Lot offers his daughters"
+        ],
+        [
+          "Judges 19",
+          "Similar mob narrative and violence against a woman"
+        ],
+        [
+          "Ezekiel 16:49–50",
+          "Pride, abundance, neglect of poor and abominations"
+        ],
+        [
+          "Matthew 10:11–15",
+          "Rejection of messengers"
+        ],
+        [
+          "Jude 7",
+          "Sexual immorality and pursuit of other flesh"
+        ],
+        [
+          "Luke 17:28–30",
+          "Ordinary activities until sudden destruction"
+        ]
+      ]
+    },
+    {
+      "id": "ld013-scope",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "What Luke's analogy actually states",
+      "caption": "Greater LGBTQ+ visibility is a separate modern observation, not an explicit feature of this analogy.",
+      "description": "Comparison of the evidence and relevant claim conditions.",
+      "source_ids": [
+        "final_luke",
+        "final_lukegreek",
+        "final_original"
+      ],
+      "columns": [
+        "Explicit comparison",
+        "Additional claim"
+      ],
+      "rows": [
+        [
+          "Eating and drinking",
+          "Rising sexual immorality"
+        ],
+        [
+          "Buying and selling",
+          "Increasing same-sex behavior"
+        ],
+        [
+          "Planting and building",
+          "Increasing public identification"
+        ],
+        [
+          "Sudden judgment",
+          "A particular modern moral trend"
+        ]
+      ]
+    },
+    {
+      "id": "ld013-identity",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Self-reported LGBTQ+ identity in the United States",
+      "caption": "Gallup surveys, selected years. The aggregate includes multiple sexual orientations and gender identity; it is not the percentage of homosexual people. 2025 was statistically essentially unchanged from 2024.",
+      "description": "Shows the observed estimates without inferring an unmeasured trend.",
+      "source_ids": [
+        "final_gallup25",
+        "final_gallup24",
+        "final_gallup23"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of US adults",
+      "points": [
+        {
+          "label": "2012",
+          "value": 3.5
+        },
+        {
+          "label": "2020",
+          "value": 5.6
+        },
+        {
+          "label": "2023",
+          "value": 7.6
+        },
+        {
+          "label": "2024",
+          "value": 9.3
+        },
+        {
+          "label": "2025",
+          "value": 9
+        }
+      ]
+    },
+    {
+      "id": "ld013-constructs",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Four distinct concepts",
+      "caption": "Consensual relationships, orientation and public identity cannot be inferred from a narrative of assault or from a confessional moral judgment.",
+      "description": "Comparison of the evidence and relevant claim conditions.",
+      "source_ids": [
+        "final_sodom",
+        "final_sodomjudges",
+        "final_gallup25",
+        "final_acceptance",
+        "final_luke"
+      ],
+      "columns": [
+        "Measure or narrative",
+        "What it establishes",
+        "Not equivalent to"
+      ],
+      "rows": [
+        [
+          "Survey identification",
+          "Self-described identity",
+          "Frequency of sexual acts"
+        ],
+        [
+          "Social acceptance survey",
+          "Attitudes toward homosexuality",
+          "Prevalence of orientation"
+        ],
+        [
+          "Threatened sexual assault",
+          "Violence in the narrative",
+          "Consensual relationships"
+        ],
+        [
+          "Theological judgment",
+          "A moral interpretation",
+          "Independent evidence of prophetic fulfilment"
+        ]
+      ]
+    },
+    {
+      "id": "ld013-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "Observed social changes, imported prediction",
+      "caption": "The empirical observations deserve credit; the claimed textual match is not established.",
+      "description": "Separates observed findings from the wider prophetic assessment.",
+      "source_ids": [
+        "final_original",
+        "final_luke",
+        "final_gallup25",
+        "final_acceptance"
+      ],
+      "items": [
+        {
+          "label": "Observed change",
+          "text": "LGBTQ+ identification increased in US surveys and acceptance rose in many surveyed countries.",
+          "status": "observed"
+        },
+        {
+          "label": "Textual scope",
+          "text": "Luke emphasizes ordinary life and sudden judgment.",
+          "status": "observed"
+        },
+        {
+          "label": "Modern prediction",
+          "text": "The cited text does not explicitly predict increasing sexual orientation visibility.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Overall assessment",
+          "text": "Fulfilment not demonstrated; supernatural evidential value not established.",
+          "status": "neutral"
+        }
+      ]
+    }
+  ]
+}
