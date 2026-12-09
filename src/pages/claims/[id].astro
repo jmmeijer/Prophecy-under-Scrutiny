@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import IssueList from '../../components/IssueList.astro';
+import IssueBadge from '../../components/IssueBadge.astro';
 import AnalysisSection from '../../components/visualizations/AnalysisSection.astro';
 import { figuresFor } from '../../lib/visualizations';
 import data from '../../../data/claims.json';
@@ -30,7 +32,7 @@ const dimensions = [
     <div class="claim-meta"><span class="status-tag" data-status={claim.research_status}>{label(claim.research_status)}</span><span>{claim.scripture_as_cited[0]?.reference}</span>{claim.reviewed_on && <span>Research recorded {claim.reviewed_on}</span>}</div>
     <p class="fineprint">Claim under investigation, not an assertion of fact.</p>
   </header>
-  <nav class="section-nav" aria-label="Claim sections"><a href="#overview">Overview</a><a href="#scripture">Scripture</a>{analysis&&<a href="#analysis">Analysis</a>}{analysis&&<a href="#counterarguments">Counterarguments</a>}<a href="#assessment">Assessment</a>{analysis&&<a href="#sources">Sources</a>}{analysis&&<a href="#questions">Open questions</a>}</nav>
+  <nav class="section-nav" aria-label="Claim sections"><a href="#overview">Overview</a><a href="#scripture">Scripture</a>{analysis&&<a href="#analysis">Analysis</a>}{analysis&&<a href="#counterarguments">Counterarguments</a>}<a href="#assessment">Assessment</a>{claim.assessment.issues.length>0&&<a href="#identified-issues">Issues</a>}{analysis&&<a href="#sources">Sources</a>}{analysis&&<a href="#questions">Open questions</a>}</nav>
   <div class="detail-grid">
     <article class="research-article">
       <section id="overview"><h2>Overview</h2><h3>Original source</h3><p><a href={source.url}>{source.title}</a> — entry {claim.source_number}</p><p>{claim.source_claim_summary ?? 'Detailed source argument not yet reviewed.'}</p>
@@ -47,7 +49,7 @@ const dimensions = [
       <section id="assessment"><h2>Evidence assessment</h2><p class="fineprint"><a href={sitePath('methodology/#criteria')}>Evaluation standard v{standard.version} — nine criteria</a>. {analysis&&!criterionReview?'Earlier draft; formal criterion review pending.':!analysis?'Research pending.':'See criterion review below.'}</p>
         <dl class="assessment-list">{dimensions.map(([name,value])=><div><dt>{name}</dt><dd>{label(value)}</dd></div>)}</dl>
         {criterionReview && <details class="criterion-review"><summary>Criterion-by-criterion review · v{criterionReview.version}</summary><dl class="standard-definitions">{criteria.map(c=>{const r=criterionReview.criteria[c.id];return r&&<div><dt><a href={sitePath('methodology/#criterion-'+c.id)}>{c.id} · {c.title}</a></dt><dd><strong>{label(r.status)}</strong><p>{r.reason}</p>{r.source_ids.length>0&&<p class="fineprint">Sources: {r.source_ids.map((id,i)=><>{i>0&&'; '}<a href={registry[id].url}>{registry[id].title}</a></>)}</p>}</dd></div>})}</dl></details>}
-        {claim.assessment.issues.length>0 && <><h3>Identified issues</h3><ul class="issue-list">{claim.assessment.issues.map(issue=><li>{label(issue)}</li>)}</ul></>}
+        {claim.assessment.issues.length>0 && <><h3 id="identified-issues">Identified issues</h3><IssueList ids={claim.assessment.issues}/></>}
         {analysis?.conclusion && <div class="conclusion"><h3>Conclusion</h3><AnalysisSection section="conclusion" value={analysis.conclusion} record={figureRecord} sources={registry}/></div>}
         {claim.research_status==='not_reviewed'&&<p class="research-note">Research is pending. No conclusion is implied by inclusion in the inventory.</p>}
       </section>
@@ -58,6 +60,7 @@ const dimensions = [
     </article>
     <aside class="detail-sidebar" aria-label="Claim summary">
       <div class="summary-panel"><h2>At a glance</h2><dl><div><dt>Source</dt><dd>{groupLabel(claim.source_group)} #{claim.source_number}</dd></div><div><dt>Status</dt><dd>{label(claim.research_status)}</dd></div>{dimensions.map(([name,value])=><div><dt>{name}</dt><dd>{label(value)}</dd></div>)}</dl><p class="fineprint">These are separate dimensions, not a combined score.</p><a href={sitePath('methodology/#evaluation-standard')}>How we evaluate prophecy →</a></div>
+      {claim.assessment.issues.length>0&&<div class="summary-panel"><h2>Identified issues</h2><div class="issue-badge-list">{claim.assessment.issues.slice(0,4).map(id=><IssueBadge id={id}/>)}</div><p class="fineprint"><a href="#identified-issues">See all {claim.assessment.issues.length} identified issues →</a></p></div>}
       {claim.related_claims.length>0 && <div class="summary-panel"><h2>Related claims</h2><ul class="related-list">{claim.related_claims.map(id=><li><a href={sitePath('claims/'+id+'/')}><span>{id}</span>{data.claims.find(c=>c.id===id)?.title}</a></li>)}</ul></div>}
     </aside>
   </div>
