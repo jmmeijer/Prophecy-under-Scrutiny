@@ -1,0 +1,8 @@
+---
+import IssueIcon from './IssueIcon.astro';
+import { getIssue, categoryStyle } from '../lib/issues';
+import { sitePath } from '../lib/paths';
+const {id}=Astro.props as {id:string};
+const issue=getIssue(id);
+---
+<a class="issue-badge" style={categoryStyle(issue.category)} href={sitePath('methodology/issues/#issue-'+id)}><IssueIcon icon={issue.icon}/><span>{issue.label}</span></a>
