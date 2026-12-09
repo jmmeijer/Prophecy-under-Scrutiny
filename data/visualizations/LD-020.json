@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-020",
+  "figures": [
+    {
+      "id": "ld020-context",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "Restoration in the literary context of Isaiah 11",
+      "caption": "The second-Exodus interpretation is supported by verse 16 and the NET notes. Composition and the precise historical referent remain debated.",
+      "description": "Places the gathering passages within their wider oracle.",
+      "source_ids": [
+        "geo_isaiah",
+        "geo_is_net",
+        "geo_is_return"
+      ],
+      "columns": [
+        "Passage",
+        "Contextual condition or image"
+      ],
+      "rows": [
+        [
+          "11:1–5",
+          "Righteous Davidic ruler"
+        ],
+        [
+          "11:6–9",
+          "Peace and knowledge of God"
+        ],
+        [
+          "11:11–12",
+          "Recovery of dispersed Israel and Judah"
+        ],
+        [
+          "11:13–14",
+          "End of rivalry between Ephraim and Judah; conflict with neighbors"
+        ],
+        [
+          "11:15–16",
+          "Water crossings and a highway from Assyria, recalling the Exodus"
+        ]
+      ]
+    },
+    {
+      "id": "ld020-history",
+      "type": "timeline",
+      "section": "literary_historical_context",
+      "title": "Restoration and diaspora across history",
+      "caption": "Selected historical milestones, not a continuous demographic series. The Jewish diaspora predates the Roman wars.",
+      "description": "Shows that diaspora, return and continuing migration have a longer history than the modern state.",
+      "source_ids": [
+        "geo_diaspora",
+        "geo_diaspora_before",
+        "geo_aliyah",
+        "geo_declaration",
+        "geo_law_return"
+      ],
+      "events": [
+        {
+          "date": "c. 538 BCE",
+          "text": "Persian-era return from Babylonian exile."
+        },
+        {
+          "date": "Before 70 CE",
+          "text": "Jewish communities already exist outside Judaea."
+        },
+        {
+          "date": "70 and 135 CE",
+          "text": "Roman wars transform Jewish life; the diaspora grows in significance."
+        },
+        {
+          "date": "Late 19th century onward",
+          "text": "Modern organized migration and Zionist movements develop."
+        },
+        {
+          "date": "14 May 1948",
+          "text": "Israel declares independence and commits to Jewish immigration."
+        },
+        {
+          "date": "1950",
+          "text": "Law of Return provides an institutional mechanism for immigration."
+        }
+      ]
+    },
+    {
+      "id": "ld020-population",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Share of world Jewish population living in Israel",
+      "caption": "Two rounded historical snapshots from different publications: 650,000 of 11.5 million in May 1948, and 7.3 million of 15.8 million in October 2024. Not a harmonized time series; population includes natural increase as well as migration.",
+      "description": "Credits the scale of the demographic change without equating a population stock with migration.",
+      "source_ids": [
+        "geo_population1948",
+        "geo_population2024"
+      ],
+      "chart_type": "bar",
+      "unit": "percent of world Jewish population",
+      "points": [
+        {
+          "label": "May 1948",
+          "value": 5.7
+        },
+        {
+          "label": "Oct 2024",
+          "value": 46.2
+        }
+      ]
+    },
+    {
+      "id": "ld020-migration-flows",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Jewish Israeli emigrants and returning residents",
+      "caption": "CBS Table E/5, January 2026. Totals sum the Jewish columns for Israel-born and foreign-born residents. Years are determination years, one year after initial movement; 2025 is provisional. New immigrants are excluded from the returning-resident column.",
+      "description": "Shows outward and return movements rather than selecting immigration alone.",
+      "source_ids": [
+        "geo_cbs_e5"
+      ],
+      "columns": [
+        "Determination year",
+        "Jewish emigrants",
+        "Returning Jewish residents",
+        "Return minus emigration"
+      ],
+      "rows": [
+        [
+          "2022",
+          "28,655",
+          "18,455",
+          "−10,200"
+        ],
+        [
+          "2023",
+          "37,187",
+          "20,833",
+          "−16,354"
+        ],
+        [
+          "2024",
+          "48,245",
+          "18,741",
+          "−29,504"
+        ],
+        [
+          "2025 (provisional)",
+          "43,789",
+          "14,000",
+          "−29,789"
+        ]
+      ]
+    },
+    {
+      "id": "ld020-migration-deficit",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Excess Jewish emigrants over returning Jewish residents",
+      "caption": "CBS Table E/5; calculated emigrants minus returning residents. The years are classification years rather than departure years. 2025 is provisional. The measure omits new immigrants and is not the total net Jewish migration balance.",
+      "description": "Shows the increased outward imbalance among existing Jewish Israeli residents.",
+      "source_ids": [
+        "geo_cbs_e5"
+      ],
+      "chart_type": "bar",
+      "unit": "people (emigrants minus returning residents)",
+      "points": [
+        {
+          "label": "2022",
+          "value": 10200
+        },
+        {
+          "label": "2023",
+          "value": 16354
+        },
+        {
+          "label": "2024",
+          "value": 29504
+        },
+        {
+          "label": "2025*",
+          "value": 29789,
+          "note": "Provisional"
+        }
+      ]
+    },
+    {
+      "id": "ld020-departure-cohorts",
+      "type": "chart",
+      "section": "empirical_verification",
+      "title": "Israeli citizens abroad for at least three consecutive months",
+      "caption": "Tel Aviv University, 2026; departure-year cohorts, not CBS determination years. Citizens with less than three years of prior residence excluded. These figures are not Jewish-only or permanent-emigration counts.",
+      "description": "Shows persistent elevated departures during 2023–2025 using a distinct and clearly defined measure.",
+      "source_ids": [
+        "geo_tau"
+      ],
+      "chart_type": "bar",
+      "unit": "Israeli citizens",
+      "points": [
+        {
+          "label": "2023",
+          "value": 86509
+        },
+        {
+          "label": "2024",
+          "value": 91499
+        },
+        {
+          "label": "2025",
+          "value": 90922
+        }
+      ]
+    },
+    {
+      "id": "ld020-migration-measures",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Different demographic measures answer different questions",
+      "caption": "Do not combine distinct cohorts or infer motives from aggregate data. A growing population can coexist with negative migration because of natural increase.",
+      "description": "Distinguishes immigration, emigration, migration balance and population stocks.",
+      "source_ids": [
+        "geo_cbs_e5",
+        "geo_taub",
+        "geo_oecd",
+        "geo_population2024"
+      ],
+      "columns": [
+        "Measure",
+        "What it establishes",
+        "Limit"
+      ],
+      "rows": [
+        [
+          "New immigration",
+          "People entering under immigration rules",
+          "Not total net migration"
+        ],
+        [
+          "Jewish emigrants vs. returning residents",
+          "Outward imbalance among existing Jewish residents",
+          "Excludes new immigrants"
+        ],
+        [
+          "Overall net migration",
+          "Balance including new immigration; negative in 2024",
+          "Not Jewish-only"
+        ],
+        [
+          "Jewish population stock",
+          "Residents at a given date",
+          "Includes births and deaths"
+        ]
+      ]
+    },
+    {
+      "id": "ld020-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "Substantial return and substantial reverse migration",
+      "caption": "The narrow gathering prediction receives positive credit. Reverse migration qualifies the ongoing trajectory; it does not erase the historical return.",
+      "description": "Summarizes the separate demographic, textual and evidential findings.",
+      "source_ids": [
+        "geo_isaiah",
+        "geo_aliyah",
+        "geo_cbs_e5",
+        "geo_taub",
+        "geo_declaration"
+      ],
+      "items": [
+        {
+          "label": "Historical return",
+          "text": "Large-scale Jewish migration to the ancestral homeland is documented.",
+          "status": "observed"
+        },
+        {
+          "label": "Reverse migration",
+          "text": "Jewish-specific emigration exceeds returns of former residents in the reported years; total Israeli net migration was negative in 2024.",
+          "status": "observed"
+        },
+        {
+          "label": "Full modern interpretation",
+          "text": "The 1948 end-time identification and wider restoration conditions are not independently established.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Overall assessment",
+          "text": "Partial correspondence; supernatural evidential value not established.",
+          "status": "neutral"
+        }
+      ]
+    }
+  ]
+}
