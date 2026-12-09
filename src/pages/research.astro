@@ -8,6 +8,8 @@ const analyses=data.claims.filter(c=>c.analysis);
 <BaseLayout title="Research">
   <header class="page-heading"><p class="eyebrow">From the research desk</p><h1>Research</h1><p class="lead">Detailed investigations, textual analysis, independent evidence and open questions.</p></header>
   <p class="fineprint">Drafts are explicitly marked. The research remains open to correction and further evidence.</p>
+  <section aria-labelledby="collection-reports"><h2 id="collection-reports">Collection reports</h2><a class="editorial-card research-card" href={sitePath('research/last-days-synthesis/')}><span class="status-tag" data-status="draft">Draft synthesis</span><h3>Last Days prophecy claims</h3><p>Collection-wide outcomes, component-level correspondence, overlapping predictions and recurring methodological issues.</p><span class="read-more">Read synthesis →</span></a></section>
+  <h2>Individual claim analyses</h2>
   <div class="group-grid">{analyses.map(c=><a class="editorial-card research-card" href={sitePath('claims/'+c.id+'/')}><span class="status-tag" data-status={c.research_status}>{label(c.research_status)}</span><p class="eyebrow">{c.id} · {c.scripture_as_cited[0]?.reference}</p><h2>{c.title}</h2><p>{c.analysis?.text_summary}</p><span class="read-more">Read analysis →</span></a>)}</div>
   {analyses.length===0&&<p>No research analyses are available yet.</p>}
 </BaseLayout>

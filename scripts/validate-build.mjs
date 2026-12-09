@@ -53,3 +53,9 @@ for(const c of claims.filter(c=>c.fulfilment_scripture_as_cited?.length)){
   assert.ok(html.includes('data-scripture-role="prediction"')&&html.includes('data-scripture-role="claimed-fulfilment"'),'Missing separate scripture roles: '+c.id);
 }
 console.log('Verified separate prediction and claimed fulfilment panels.');
+
+const synthesis=await Deno.readTextFile(new URL('../dist/research/last-days-synthesis/index.html',import.meta.url));
+for(const section of ['counting','outcomes','components','criteria','overlap','issues','conclusion'])assert.ok(synthesis.includes('id="'+section+'"'),'Missing synthesis section: '+section);
+const researchIndex=await Deno.readTextFile(new URL('../dist/research/index.html',import.meta.url));
+assert.ok(researchIndex.includes('research/last-days-synthesis/'),'Missing synthesis navigation');
+console.log('Verified collection synthesis and research index link.');

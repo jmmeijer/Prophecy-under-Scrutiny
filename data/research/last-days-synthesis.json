@@ -1,0 +1,103 @@
+{
+  "title": "Last Days prophecy claims: collection synthesis",
+  "status": "draft",
+  "date": "2026-12-09",
+  "collection": "last_days",
+  "evaluation_version": "1.2.0",
+  "basis_commit": "2fbb6097607c551854d1c8ebdc1e5831229945d5",
+  "partial_cases": [
+    {
+      "ids": [
+        "LD-011"
+      ],
+      "supported": "People have claimed messianic status and attracted followers.",
+      "missing": "A distinctive modern interval, increased prevalence and the full scope of deception remain unestablished."
+    },
+    {
+      "ids": [
+        "LD-012"
+      ],
+      "supported": "Hatred and moral conflict are documented; the intended Matthew passage contains a warning about lawlessness and love growing cold.",
+      "missing": "The listed citation is incorrect; a distinct modern increase in lawlessness causing diminished love and the additional moral-inversion claim are not established."
+    },
+    {
+      "ids": [
+        "LD-020"
+      ],
+      "supported": "Substantial modern Jewish migration to Israel is independently documented; Isaiah describes the gathering of dispersed Israel and Judah.",
+      "missing": "The identification with 1948 and the end-time sequence, and the wider messianic and peace conditions in the proposed contextual reading, remain unestablished."
+    },
+    {
+      "ids": [
+        "LD-023"
+      ],
+      "supported": "People have left Christianity; modern disaffiliation is documented in many regions.",
+      "missing": "A distinctive modern period, the claimed doctrinal and causal interpretation, and any implied universal demographic decline are not established."
+    },
+    {
+      "ids": [
+        "LD-024"
+      ],
+      "supported": "Failed religious forecasts and adherents of their proponents are documented.",
+      "missing": "An increase, an independently defined category of false prophets and a uniquely modern end-time period are not established."
+    },
+    {
+      "ids": [
+        "LD-025"
+      ],
+      "supported": "Erroneous religious teaching and doctrinal disagreement are documented.",
+      "missing": "A modern increase, universal scope and the claimant's theological classification are not independently established."
+    },
+    {
+      "ids": [
+        "LD-026"
+      ],
+      "supported": "Ordinary deception in religious settings is documented.",
+      "missing": "A modern increase, supernatural agency and the specified lawless-one sequence have not been demonstrated."
+    },
+    {
+      "ids": [
+        "LD-028"
+      ],
+      "supported": "Wage withholding and forced labour are documented; some recent forced-labour indicators have increased.",
+      "missing": "James does not specify a quantitative modern trend; the full interpretation and predicted judgment are not established."
+    }
+  ],
+  "overlap_examples": [
+    {
+      "ids": [
+        "LD-001",
+        "LD-002"
+      ],
+      "passage": "Daniel 12:4",
+      "note": "The claims extract knowledge and travel from one passage. Separate components can be investigated, but neither should automatically count as a separate independent fulfilled prediction."
+    },
+    {
+      "ids": [
+        "LD-004",
+        "LD-005",
+        "LD-006"
+      ],
+      "passage": "Matthew 24:37–39 and Genesis 6",
+      "note": "Three claimed trends are drawn from the same Noah analogy. Its explicit focus on unexpected judgment does not make every narrative feature an independently predicted modern trend."
+    },
+    {
+      "ids": [
+        "LD-009",
+        "LD-016",
+        "LD-023"
+      ],
+      "passage": "1 Timothy 4:1–3",
+      "note": "Departure from the faith, marriage prohibitions and food prohibitions occur in one discourse. Examine their intended relationship and scope rather than multiplying independent confirmations."
+    },
+    {
+      "ids": [
+        "LD-010",
+        "LD-014",
+        "LD-015"
+      ],
+      "passage": "2 Timothy 3:1–13",
+      "note": "Multiple traits are extracted from a single description of difficult times. A shared timeframe and literary context must be retained."
+    }
+  ]
+}
