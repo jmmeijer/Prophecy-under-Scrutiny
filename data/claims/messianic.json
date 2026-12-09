@@ -1426,7 +1426,7 @@
     "source_group": "messianic",
     "source_number": 8,
     "title": "Jesus' priesthood patterned on Melchizedek",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' priesthood patterned on Melchizedek.",
+    "source_claim_summary": "The source treats Melchizedek's priesthood in Genesis 14:18 as a prediction of Jesus' priesthood after his order, citing Hebrews 6:20. The explicit expression about the order and enduring priesthood belongs to Psalm 110:4, separately listed as MP-154. No expanded source note accompanies entry 8.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -1440,23 +1440,158 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+6%3A20&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Genesis describes Melchizedek already serving as priest; it does not predict another priest. Psalm 110 supplies a separate oracle.",
+            "source_ids": [
+              "mp_mel_gen",
+              "mp_mel_ps110"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis is a pre-Christian text; its priority does not establish that the specific later typological interpretation existed before Jesus.",
+            "source_ids": [
+              "mp_day",
+              "mp_mel_gen"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future recipient, date, duration, heavenly office or identifying condition appears in Genesis 14:18.",
+            "source_ids": [
+              "mp_mel_gen"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The claimed heavenly priesthood lacks independently specified observational success and failure conditions in the cited narrative.",
+            "source_ids": [
+              "mp_mel_gen",
+              "mp_mel_heb6",
+              "mp_mel_heb7"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Hebrews asserts a heavenly and permanent priesthood, not independently verified performance of that office.",
+            "source_ids": [
+              "mp_mel_heb6",
+              "mp_mel_heb7"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Even granting Hebrews' theology, Genesis specifies no future priesthood to match; Psalm 110's wording is not part of the cited Genesis verse.",
+            "source_ids": [
+              "mp_mel_gen",
+              "mp_mel_ps110",
+              "mp_mel_heb6"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A royal priest provides a distinctive literary model but no specified future outcome or independently identifiable individual.",
+            "source_ids": [
+              "mp_mel_gen",
+              "mp_mel_net"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Hebrews explicitly invokes Melchizedek and quotes Psalm 110; this establishes literary dependence rather than independent evidence of supernatural fulfilment.",
+            "source_ids": [
+              "mp_mel_heb7",
+              "mp_mel_ps110"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Retrospective interpretation of an existing priest-king and Psalm 110 accounts for the connection; narrative silence does not establish immortality.",
+            "source_ids": [
+              "mp_mel_usccb",
+              "mp_mel_heb7"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 14:17-24",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2014%3A17-24&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 6:13-20",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%206%3A13-20&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 7",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%207&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 110",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20110&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 76:1-3",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2076%3A1-3&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Genesis identifies Melchizedek as a priest of God Most High. Hebrews 6:20 asserts Jesus has entered the heavenly sanctuary and become a permanent high priest according to Melchizedek's order. Genesis does not contain that expression or predict a later priest.",
+      "literary_historical_context": "Genesis 14:17–24 narrates Abram's return from defeating a coalition of kings. Melchizedek, king of Salem and priest of God Most High, brings bread and wine, blesses Abram and receives a tenth in the traditional reading. The context is a past encounter, not an announcement of a future Messiah. Salem is traditionally identified with Jerusalem, supported by Psalm 76:2. The historical identification and date of the character need not be settled to assess the passage's literary meaning. Psalm 110:4 separately invokes Melchizedek in a royal-priestly oracle; its own predictive claim is MP-154. Genesis 14:18 and Psalm 110:4 must not be conflated.",
+      "original_language": "The Hebrew kōhēn denotes a priest; the phrase le-El Elyon identifies the deity served. Genesis says he was priest, not that an order of future priests would arise. Hebrews employs the Greek priesthood terminology and kata tēn taxin Melchisedek (according to the order of Melchizedek), corresponding to the Greek Psalm 110 tradition. The term order/pattern need not signify a documented institution or hereditary succession. Hebrews 7:3 describes him as without recorded genealogy, birth or death in its interpretive portrait; the Genesis narrative itself simply does not supply these biographical details.",
+      "interpretation": "Hebrews 7:1–10 retells Genesis, interprets Melchizedek's names and the tithe as indicators of superiority to Abraham and by extension Levi, and presents Melchizedek as resembling the Son of God. Hebrews 7:11–17 explicitly acknowledges the problem that Jesus belongs to Judah rather than the Levitical priestly line, and appeals to Psalm 110 and indestructible life rather than hereditary qualification. The new priesthood thus serves a recognizable theological argument about superseding the Levitical system. Genesis gives no evidence that Melchizedek literally lacked parents or never died. The absence of genealogy can function as a literary type without proving biological parentlessness or immortality. The direction of resemblance in Hebrews 7:3 is also noteworthy: Melchizedek is made to resemble the Son, rather than Genesis announcing the Son's arrival.",
+      "empirical_verification": "The alleged fulfilment is a theological assertion about an exalted Jesus interceding in a heavenly sanctuary. It is not evidence that Jesus held an independently documented earthly priestly office. Hebrews itself distinguishes his priesthood from the Levitical institution. No independent observation establishes his permanent heavenly office; even granting it for argument's sake would not supply missing predictive content in Genesis.",
+      "logical_analysis": "The explicit literary reuse is not independent confirmation. Hebrews constructs a typological argument by selecting features of the older narrative, including information that it omits, and interpreting them through Psalm 110. An inference from silence to actual immortality is not justified, although a literary reading need not make that inference literally. MP-008–010 select different features of the same verse. Preserve their original numbering and evaluate each claim individually, but do not infer three independent predictions from three retrospective associations. MP-008 and MP-154 also share the Melchizedek priesthood tradition; the Psalm's distinct wording must be assessed separately. Typology is a legitimate theological interpretive practice, but assuming divine intent in the pattern and then using the pattern to demonstrate divine inspiration begs the question.",
+      "counterargument": "A strong Christian canonical reading sees Melchizedek as a divinely intended pattern of royal, non-Levitical priesthood and Psalm 110 as a genuine promise of an enduring priest. Hebrews can coherently use literary silence about descent and death as symbolism rather than claim that Melchizedek had no biological parents. This gives real support to a theological association but does not make Genesis 14:18 itself a prediction. Psalm 110 deserves separate examination; the alleged supernatural office also requires independent evidence.",
+      "conclusion": "Genesis 14:18 describes an existing priest-king, not a future priesthood. Hebrews' explicit application of the narrative and Psalm 110 is a theological interpretation, not independently established predictive fulfilment. The heavenly office is separately unverified, not disproved.",
+      "source_ids": [
+        "messianic",
+        "mp_day",
+        "mp_mel_gen",
+        "mp_mel_heb6",
+        "mp_mel_heb7",
+        "mp_mel_ps110",
+        "mp_mel_ps76",
+        "mp_mel_net",
+        "mp_mel_usccb",
+        "mp_mel_encyc"
+      ],
+      "open_questions": [
+        "Assess Psalm 110:4's royal context, wording and alleged fulfilment separately in MP-154.",
+        "Distinguish literary typology from historical claims about Melchizedek's birth and death."
+      ]
+    },
+    "related_claims": [
+      "MP-009",
+      "MP-010",
+      "MP-154"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-009",
     "source_group": "messianic",
     "source_number": 9,
     "title": "Messianic kingship of righteousness and peace",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Messianic kingship of righteousness and peace.",
+    "source_claim_summary": "The source identifies Melchizedek as a foreshadowing of Jesus as king of righteousness and peace (Genesis 14:18; Hebrews 7:2). Hebrews explicitly interprets the earlier name and place name; the Genesis verse describes the existing ruler of Salem. No expanded note is provided.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -1470,23 +1605,160 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+7%3A2&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Genesis gives a personal name and place of rule rather than predicting a future righteous or peaceful king.",
+            "source_ids": [
+              "mp_mel_gen",
+              "mp_mel_heb7"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis is a pre-Christian text; its priority does not establish that the specific later typological interpretation existed before Jesus.",
+            "source_ids": [
+              "mp_day",
+              "mp_mel_gen"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The text supplies no future king's identity, reign, date or measurable conditions of righteousness and peace.",
+            "source_ids": [
+              "mp_mel_gen"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The title could be interpreted morally, spiritually, politically or eschatologically; the source does not specify observable fulfilment conditions.",
+            "source_ids": [
+              "mp_mel_heb7",
+              "mp_mel_john"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Hebrews 7:2 interprets Melchizedek's name and title; it does not report or verify Jesus' reign as a king of peace and righteousness.",
+            "source_ids": [
+              "mp_mel_heb7"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The cited fulfilment refers directly to Melchizedek, not to an independently established reign of Jesus corresponding to a prior prediction.",
+            "source_ids": [
+              "mp_mel_gen",
+              "mp_mel_heb7"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Royal names or ideals of righteousness and peace are not unique identifiers; a related royal name appears in Joshua 10:1.",
+            "source_ids": [
+              "mp_mel_josh",
+              "mp_mel_fitz"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Hebrews explicitly reuses Genesis and supplies the etymological interpretation, not independent evidence.",
+            "source_ids": [
+              "mp_mel_heb7",
+              "mp_mel_usccb"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Wordplay, royal naming conventions and retrospective theological application account for the relationship without predictive foreknowledge.",
+            "source_ids": [
+              "mp_mel_fitz",
+              "mp_mel_ps76",
+              "mp_mel_usccb"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 14:17-24",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2014%3A17-24&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 7",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%207&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 76:1-3",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2076%3A1-3&version=NRSVUE"
+        },
+        {
+          "reference": "Joshua 10:1-5",
+          "url": "https://www.biblegateway.com/passage/?search=Joshua%2010%3A1-5&version=NRSVUE"
+        },
+        {
+          "reference": "John 18:33-38",
+          "url": "https://www.biblegateway.com/passage/?search=John%2018%3A33-38&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 110",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20110&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Genesis names Melchizedek as ruler of Salem. Hebrews 7:2 interprets his name as king of righteousness and his territorial title as king of peace. Both titles in the cited verse refer directly to Melchizedek; the comparison to Christ is supplied by the wider argument.",
+      "literary_historical_context": "Genesis 14:17–24 narrates Abram's return from defeating a coalition of kings. Melchizedek, king of Salem and priest of God Most High, brings bread and wine, blesses Abram and receives a tenth in the traditional reading. The context is a past encounter, not an announcement of a future Messiah. Salem is traditionally identified with Jerusalem, supported by Psalm 76:2. The historical identification and date of the character need not be settled to assess the passage's literary meaning. Psalm 110:4 separately invokes Melchizedek in a royal-priestly oracle; its own predictive claim is MP-154. Genesis 14:18 and Psalm 110:4 must not be conflated.",
+      "original_language": "Hebrews' Greek basileus dikaiosynēs (king of righteousness) and basileus eirēnēs (king of peace) are interpretive renderings of the name Melchizedek and the title king of Salem. Hebrew malki can mean my king; Fitzmyer proposes a theophoric reading involving the deity Ṣedeq or alternatively my king is righteousness. This is a historical-linguistic proposal, not a settled rejection of every other interpretation. Salem is a place name associated with Jerusalem (Psalm 76:2), and its association with shalom/peace permits wordplay rather than establishing that the historical ruler held an abstract title. Joshua 10:1 names another king of Jerusalem, Adoni-zedek, a related naming pattern.",
+      "interpretation": "Hebrews elaborates the semantic associations of Melchizedek's name and city in a larger argument about Jesus' priesthood. It does not claim that Genesis 14:18 contains an explicit forecast of Jesus' kingship. Even accepting the traditional translations of the name and city, a name's semantic association does not establish that it describes the character's conduct, much less predicts a later individual's reign. Psalm 76 treats Salem as a location, not a messianic title. Genesis 14 depicts the priest-king blessing Abram after a military victory, not announcing a future era of universal peace.",
+      "empirical_verification": "Hebrews 7:2 is not an event report about Jesus. Other Christian texts present Jesus as a spiritual king; John 18:36 distinguishes his kingdom from this world. No evidence is supplied of a historically verified political reign of Jesus in Salem or a specified realization of universal peace. Conversely, ongoing conflict does not by itself refute an undefined spiritual kingship. The claimant must specify which kind of reign and what measures of righteousness and peace count as fulfilment. Future or spiritual claims are not verified by the name interpretation.",
+      "logical_analysis": "A semantic resemblance between a name and a later theological title is not a prediction. The argument selects favorable associations and retroactively assigns them to Jesus. Even under the claimant's preferred etymology, it does not establish independent future-directed intent. Hebrews 7:2 directly refers to the earlier character and thus is not independent evidence of the alleged later outcome. MP-008–010 select different features of the same verse. Preserve their original numbering and evaluate each claim individually, but do not infer three independent predictions from three retrospective associations. MP-008 and MP-154 also share the Melchizedek priesthood tradition; the Psalm's distinct wording must be assessed separately. Typology is a legitimate theological interpretive practice, but assuming divine intent in the pattern and then using the pattern to demonstrate divine inspiration begs the question.",
+      "counterargument": "Christian interpreters can reasonably see the two names as symbolically suited to a righteous and peaceful Messiah, especially alongside the broader royal-priest theme in Psalm 110. The argument can be coherent even if the historical derivation of the names differs from the literary wordplay. But this illustrates canonical symbolism rather than independently establishing predictive content, a unique future recipient or a measurable reign. Other messianic peace texts should be assessed on their own wording, not imported into Genesis 14:18.",
+      "conclusion": "The name and place title of Melchizedek are retrospectively interpreted in Hebrews; they are not a prediction of Jesus' kingship. The alleged fulfilment verse concerns Melchizedek himself. Neither the specific prediction nor its independent fulfilment or evidential value is established.",
+      "source_ids": [
+        "messianic",
+        "mp_day",
+        "mp_mel_gen",
+        "mp_mel_heb7",
+        "mp_mel_ps76",
+        "mp_mel_josh",
+        "mp_mel_john",
+        "mp_mel_fitz",
+        "mp_mel_net",
+        "mp_mel_usccb",
+        "mp_mel_ps110"
+      ],
+      "open_questions": [
+        "Assess other claims of messianic kingship and peace independently according to their actual scope and completion conditions."
+      ]
+    },
+    "related_claims": [
+      "MP-008",
+      "MP-010",
+      "MP-154"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-010",
     "source_group": "messianic",
     "source_number": 10,
     "title": "Bread and wine anticipate the Lord's Supper",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Bread and wine anticipate the Lord's Supper.",
+    "source_claim_summary": "The source treats Melchizedek bringing bread and wine to Abram as a foreshadowing of Jesus' Last Supper (Matthew 26:26–29). Genesis does not describe the food as body and blood, a covenant rite or a future event; Matthew does not cite Melchizedek. No expanded note is supplied.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -1500,16 +1772,173 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A26-29&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Genesis narrates a provision of bread and wine, not a future meal or ritual.",
+            "source_ids": [
+              "mp_mel_gen"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Genesis is a pre-Christian text; its priority does not establish that the specific later typological interpretation existed before Jesus.",
+            "source_ids": [
+              "mp_day",
+              "mp_mel_gen"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future participant, occasion, body-and-blood symbolism, covenant meaning or commemorative rite is specified.",
+            "source_ids": [
+              "mp_mel_gen",
+              "mp_mel_matt",
+              "mp_mel_cor"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Without independent criteria for which meals qualify as foreshadowing, the broad association cannot be falsified as a prediction.",
+            "source_ids": [
+              "mp_mel_gen",
+              "mp_mel_sam25",
+              "mp_mel_catechism"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew and the earlier Pauline tradition attest a meal and its ritual interpretation; the precise historical details and sayings are not independently established by those texts alone. The Christian meal tradition itself is attested.",
+            "source_ids": [
+              "mp_mel_matt",
+              "mp_mel_cor"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The shared foods match a generic feature, not an independently specified future event. The distinctive sacramental meanings are absent in Genesis.",
+            "source_ids": [
+              "mp_mel_gen",
+              "mp_mel_matt",
+              "mp_mel_cor"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Bread and wine were used in ordinary provisioning; 1 Samuel contains explicit biblical counterexamples.",
+            "source_ids": [
+              "mp_mel_sam25",
+              "mp_mel_sam16"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew and Paul attest related meal traditions but neither invokes Melchizedek. Direct literary dependence on Genesis 14:18 is not established; retrospective association by the claimant is explicit.",
+            "source_ids": [
+              "mp_mel_matt",
+              "mp_mel_cor",
+              "mp_mel_catechism"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Ordinary hospitality, Passover/covenant symbolism and later Christian typology explain the resemblance without a predictive hypothesis.",
+            "source_ids": [
+              "mp_mel_gen",
+              "mp_mel_ex",
+              "mp_mel_matt",
+              "mp_mel_catechism"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Genesis 14:17-24",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2014%3A17-24&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26:17-30",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2026%3A17-30&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 11:23-26",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2011%3A23-26&version=NRSVUE"
+        },
+        {
+          "reference": "Exodus 24:3-8",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus%2024%3A3-8&version=NRSVUE"
+        },
+        {
+          "reference": "1 Samuel 25:17-19",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Samuel%2025%3A17-19&version=NRSVUE"
+        },
+        {
+          "reference": "1 Samuel 16",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Samuel%2016&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 7",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%207&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 76:1-3",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2076%3A1-3&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 110",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20110&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Melchizedek brings bread and wine when Abram returns from battle. Matthew recounts Jesus sharing bread and a cup during a Passover meal and attaching body, blood, forgiveness and covenant symbolism. Paul also reports a tradition about the meal in 1 Corinthians 11. Neither text links it to Melchizedek.",
+      "literary_historical_context": "Genesis 14:17–24 narrates Abram's return from defeating a coalition of kings. Melchizedek, king of Salem and priest of God Most High, brings bread and wine, blesses Abram and receives a tenth in the traditional reading. The context is a past encounter, not an announcement of a future Messiah. Salem is traditionally identified with Jerusalem, supported by Psalm 76:2. The historical identification and date of the character need not be settled to assess the passage's literary meaning. Psalm 110:4 separately invokes Melchizedek in a royal-priestly oracle; its own predictive claim is MP-154. Genesis 14:18 and Psalm 110:4 must not be conflated.",
+      "original_language": "Genesis uses leḥem (bread/food) and yayin (wine), and describes Melchizedek bringing them out. It does not explicitly say that he sacrificed the food to God, consecrated it or identified it with his body or blood. Matthew mentions bread and a cup, subsequently described as fruit of the vine; the comparison is real at the level of foods. Matthew's covenant-blood language has a closer explicit verbal parallel in Exodus 24:8. The different wording and contexts do not exclude later symbolism, but they do not supply a prior prediction.",
+      "interpretation": "The ordinary narrative explanation is hospitality or provisioning after battle, possibly with a diplomatic or cultic dimension given Melchizedek's royal and priestly status. The text does not specify a sacrifice of bread and wine. Other biblical passages depict the same foods in non-Eucharistic settings: Jesse sends bread and wine to Saul in 1 Samuel 16:20 and Abigail brings loaves and wine among other provisions in 25:18. Matthew explicitly situates the meal in a Passover context; 1 Corinthians 11:23–26 attaches remembrance and proclamation of Jesus' death to the meal. Hebrews 7 discusses Melchizedek at length without mentioning his bread or wine. This absence is not proof that no ancient Christian ever made the association, but shows it is not part of the cited Hebrews argument.",
+      "empirical_verification": "Paul's account is early evidence of a Christian meal tradition, and Matthew also recounts the meal. The basic existence of a final meal is historically plausible; the sources do not independently verify every detail or the claimed supernatural sacramental significance. Even granting all the meal details, the recurrence of ordinary foods would establish only resemblance. No need to disprove the meal itself to reject the claim as predictive evidence.",
+      "logical_analysis": "The shared food items are common and the distinctive features are omitted: Melchizedek brings provisions after a victory, Jesus shares a meal before his death, and only the later accounts assign the elements covenant/body/blood symbolism. Selectively comparing shared objects while overlooking their different narrative functions is insufficient. Neither Matthew nor Paul cites Genesis here, so direct literary dependency should not be asserted; the claimant's retrospective association and established Christian typology are sufficient explanations. A consciously enacted symbolic meal could also be shaped by existing traditions, but this specific influence is not shown. MP-008–010 select different features of the same verse. Preserve their original numbering and evaluate each claim individually, but do not infer three independent predictions from three retrospective associations. MP-008 and MP-154 also share the Melchizedek priesthood tradition; the Psalm's distinct wording must be assessed separately. Typology is a legitimate theological interpretive practice, but assuming divine intent in the pattern and then using the pattern to demonstrate divine inspiration begs the question.",
+      "counterargument": "The Catholic Catechism §1333 explicitly identifies Melchizedek's gesture as a prefiguration of the Eucharistic offering. A Christian may reasonably see a canonical pattern involving a priest-king, bread, wine and blessing, and may interpret the earlier gift as sacrificial in light of his priesthood. The association has genuine theological precedent, but Genesis does not explicitly identify a sacrifice or state that a future person would institute a body-and-blood ritual. The ordinary provisioning counterexamples do not disprove theological typology; they demonstrate that the shared materials alone lack predictive distinctiveness.",
+      "conclusion": "The bread-and-wine resemblance is real but generic and retrospective. Genesis does not predict the Last Supper, and Matthew and Paul do not identify Melchizedek as its precursor. The meal tradition is not disproved; the alleged predictive fulfilment and evidential value are not established.",
+      "source_ids": [
+        "messianic",
+        "mp_day",
+        "mp_mel_gen",
+        "mp_mel_matt",
+        "mp_mel_cor",
+        "mp_mel_ex",
+        "mp_mel_sam25",
+        "mp_mel_sam16",
+        "mp_mel_heb7",
+        "mp_mel_catechism",
+        "mp_mel_ps76",
+        "mp_mel_ps110"
+      ],
+      "open_questions": [
+        "If stronger historical evidence for the Last Supper is proposed, distinguish verification of the meal from evidence of prior predictive intent.",
+        "Distinguish Exodus covenant language and Passover traditions from the later Melchizedek association."
+      ]
+    },
+    "related_claims": [
+      "MP-008",
+      "MP-009"
+    ],
+    "reviewed_on": "2026-12-09"
   },
   {
     "id": "MP-011",
