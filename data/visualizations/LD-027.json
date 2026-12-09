@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "LD-027",
+  "figures": [
+    {
+      "id": "ld027-names",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Ancient names and modern identifications",
+      "caption": "Rosh as a proper noun is debated; a proper-noun reading does not independently establish a link to Russia. Other geographical identifications vary in strength.",
+      "description": "Distinguishes the text's ancient terms from the modern mapping.",
+      "source_ids": [
+        "geo_ezek",
+        "geo_ezek_net",
+        "geo_price",
+        "geo_rus",
+        "geo_ezek_net_geo"
+      ],
+      "columns": [
+        "Ancient name or term",
+        "Modern identification proposed",
+        "Assessment"
+      ],
+      "rows": [
+        [
+          "Rosh",
+          "Russia",
+          "Common-noun reading favored by NET; name resemblance is not historical evidence"
+        ],
+        [
+          "Gog of Magog",
+          "Putin / Russia",
+          "Identity disputed; modern ruler not named"
+        ],
+        [
+          "Meshech and Tubal",
+          "Often mapped to Russian cities",
+          "Ancient Anatolian associations are historically better grounded"
+        ],
+        [
+          "Persia",
+          "Iran",
+          "Substantial geographical continuity; not proof of an alliance"
+        ],
+        [
+          "Cush, Put, Gomer, Togarmah",
+          "Modern African and European/Asian states",
+          "Ancient geographical referents and modern borders differ"
+        ]
+      ]
+    },
+    {
+      "id": "ld027-context",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "The full restoration and invasion sequence",
+      "caption": "The text includes restoration, security, an invading coalition and divine defeat; Revelation reuses the imagery in another setting.",
+      "description": "Shows the sequence that must be considered rather than just matching a modern alliance.",
+      "source_ids": [
+        "geo_ezek",
+        "geo_lee",
+        "geo_rev20"
+      ],
+      "columns": [
+        "Passage",
+        "Described condition or event"
+      ],
+      "rows": [
+        [
+          "Ezekiel 37",
+          "Reunification under one Davidic ruler and enduring sanctuary"
+        ],
+        [
+          "38:8–12",
+          "Restored people dwelling securely; Gog seeks spoil"
+        ],
+        [
+          "38:18–23",
+          "Divine judgment defeats the threat"
+        ],
+        [
+          "39:9–16",
+          "Aftermath of the battle"
+        ],
+        [
+          "Revelation 20:7–10",
+          "Gog and Magog used for nations from across the earth after the millennium"
+        ]
+      ]
+    },
+    {
+      "id": "ld027-geopolitics",
+      "type": "timeline",
+      "section": "empirical_verification",
+      "title": "Russia's regional role is not a one-way trajectory",
+      "caption": "The 2015 intervention is documented, as are later changes. The August 2026 agreement is an announced arrangement, not proof all terms have been implemented.",
+      "description": "Compares the original apologetic note with subsequent developments.",
+      "source_ids": [
+        "geo_original",
+        "geo_syria2026",
+        "geo_syria_agreement",
+        "geo_syria_sana",
+        "geo_iran",
+        "geo_eth"
+      ],
+      "events": [
+        {
+          "date": "2015",
+          "text": "Russian intervention in Syria; source interprets it as a prophetic precursor."
+        },
+        {
+          "date": "December 2024",
+          "text": "Assad's regime falls, changing Russia's position in Syria."
+        },
+        {
+          "date": "January 2025",
+          "text": "Russia and Iran sign strategic partnership treaty; no mutual-defense obligation."
+        },
+        {
+          "date": "August 2026",
+          "text": "Syrian and Russian authorities announce agreement on the future of Tartous and Hmeimim, including proposed joint training centers."
+        }
+      ]
+    },
+    {
+      "id": "ld027-inference",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "A series of identifications is not an observed invasion",
+      "caption": "Each interpretive step requires its own independent evidence. A valid grammatical possibility cannot establish a modern geographical or political identification.",
+      "description": "Illustrates the difference between language, identification and fulfilment.",
+      "source_ids": [
+        "geo_original",
+        "geo_ezek_net",
+        "geo_price",
+        "geo_rus",
+        "geo_ezek",
+        "geo_syria_agreement"
+      ],
+      "nodes": [
+        {
+          "id": "text",
+          "type": "premise",
+          "text": "Ezekiel describes Gog and uses the Hebrew term rosh."
+        },
+        {
+          "id": "proper",
+          "type": "assumption",
+          "text": "Rosh is a proper noun rather than chief."
+        },
+        {
+          "id": "russia",
+          "type": "assumption",
+          "text": "The name refers specifically to modern Russia."
+        },
+        {
+          "id": "involvement",
+          "type": "premise",
+          "text": "Russia has documented Middle Eastern involvement."
+        },
+        {
+          "id": "event",
+          "type": "assumption",
+          "text": "The specified coalition, invasion and divine defeat have occurred."
+        },
+        {
+          "id": "result",
+          "type": "invalid_conclusion",
+          "text": "The regional involvement establishes prophetic fulfilment."
+        }
+      ],
+      "edges": [
+        {
+          "from": "text",
+          "to": "proper",
+          "type": "assumes"
+        },
+        {
+          "from": "proper",
+          "to": "russia",
+          "type": "invalid",
+          "label": "Requires independent historical link"
+        },
+        {
+          "from": "russia",
+          "to": "event",
+          "type": "assumes"
+        },
+        {
+          "from": "involvement",
+          "to": "event",
+          "type": "invalid",
+          "label": "Cooperation is not invasion"
+        },
+        {
+          "from": "event",
+          "to": "result",
+          "type": "assumes"
+        }
+      ]
+    },
+    {
+      "id": "ld027-safety",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Military strength is not necessarily dwelling in peace",
+      "caption": "The source emphasizes the absence of traditional city walls and Israel's military capacity; the text also describes security and rest.",
+      "description": "Tests the original source's selection of the oracle's conditions.",
+      "source_ids": [
+        "geo_original",
+        "geo_ezek",
+        "geo_syria2026"
+      ],
+      "columns": [
+        "Textual condition",
+        "Source's interpretation",
+        "Remaining question"
+      ],
+      "rows": [
+        [
+          "Dwelling securely and at rest",
+          "Military strength and relative safety",
+          "Does military capacity establish the specified rest?"
+        ],
+        [
+          "Unwalled settlements without bars or gates",
+          "Modern cities lack traditional walls",
+          "What degree of literal or symbolic correspondence is required?"
+        ],
+        [
+          "Coalition attacks to seize spoil",
+          "Economic resources and military ties exist",
+          "Where is independent evidence of the specified attack?"
+        ]
+      ]
+    },
+    {
+      "id": "ld027-assessment",
+      "type": "summary",
+      "section": "conclusion",
+      "title": "Regional involvement is not the Gog invasion",
+      "caption": "The real geopolitical developments receive credit; the claimed identification and event remain unestablished.",
+      "description": "Summarizes the historical, linguistic and empirical assessment.",
+      "source_ids": [
+        "geo_original",
+        "geo_ezek_net",
+        "geo_price",
+        "geo_syria_agreement",
+        "geo_iran"
+      ],
+      "items": [
+        {
+          "label": "Underlying oracle",
+          "text": "Ezekiel explicitly describes Gog's coalition attacking restored Israel.",
+          "status": "observed"
+        },
+        {
+          "label": "Russia identification",
+          "text": "Rosh is disputed; a linguistic connection to Russia is not demonstrated.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Observed geopolitics",
+          "text": "Russian regional involvement and Iran ties are real, but have changed over time.",
+          "status": "observed"
+        },
+        {
+          "label": "Specific predicted invasion",
+          "text": "Not independently demonstrated; supernatural evidential value not established.",
+          "status": "not_demonstrated"
+        }
+      ]
+    }
+  ]
+}
