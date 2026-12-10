@@ -8877,16 +8877,205 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A1&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "speculative_identification"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_solomon",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The covenant texts and the Jewish reception represented by 4Q174 precede Christianity; the precise compositional layers and actual historical date of Nathan's speech remain separate and unresolved.",
+            "source_ids": [
+              "dc_knoppers",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "Davidic biological ancestry is a bounded lineage condition under the messianic reading, although it does not uniquely identify Jesus. The original promise is more narrowly about a direct son.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_solomon"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "Biological ancestry is in principle testable with reliable genealogical or genetic evidence; a demonstrably non-Davidic candidate would fail. Legal lineage is a different condition.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_matthew",
+              "dc_luke_genealogy"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The genealogies and early Christian lineage assertions are not independent verification of biological descent; the virgin conception and divergent lines complicate establishing the claimed outcome.",
+            "source_ids": [
+              "dc_matthew",
+              "dc_luke_genealogy",
+              "dc_romans"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Matthew reports the correct broad ancestry category, but the cited assertion and Joseph's genealogical line do not establish the physical descent promised in the oracle.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_matthew"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Even genuine descent from David would be a shared ancestry property, not an unusual outcome uniquely identifying Jesus.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_sonship",
+              "dc_matthew"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The genealogies share inherited biblical ancestry and literary-theological aims. Their divergence and lack of independent corroboration prevent treating them as independent biological verification.",
+            "source_ids": [
+              "dc_matthew",
+              "dc_luke_genealogy"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The original Solomon context, later Jewish messianic reception, Christian reinterpretation and overlapping source accounts offer ordinary explanations for the correspondence. No independent evidence establishes the specifically Jesus-identifying fulfillment as supernatural foreknowledge.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_4q174",
+              "dc_knoppers",
+              "dc_matthew"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "2 Samuel 7:12 promises David a successor from his bodily offspring after his death. The claimant cites Matthew 1:1's Davidic designation. The immediate recipient is identified as Solomon in 1 Chronicles 22:9–10 and 28:5–7.",
+        "4Q174 attests an ancient future Davidic-messianic reading independent of Christianity; that does not establish Jesus' identity or actual fulfillment.",
+        "Matthew and Luke trace Joseph through different sons of David, disagree on Joseph's father and Shealtiel's father, and differ in generations. Both infancy narratives exclude Joseph's biological paternity.",
+        "Legal adoption and Marian ancestry are proposed harmonizations, not independently established facts. Friedeman contests Levin's view of adoption; the full response was not available.",
+        "Jeconiah's royal restriction in Jeremiah 22 complicates Matthew's line; Haggai's signet imagery may revise it, so it is not an uncontested disqualification.",
+        "Matthew 1:1 states ancestry, and 1:2–16 presents Joseph's genealogy; the narrative then excludes biological paternity. Neither the designation nor the list establishes the relevant physical ancestry independently.",
+        "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed."
+      ],
+      "biblical_context": [
+        {
+          "reference": "2 Samuel 7:1–17",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Samuel%207%3A1%E2%80%9317&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 17:1–15",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2017%3A1%E2%80%9315&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 22:7–10",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2022%3A7%E2%80%9310&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 28:5–7",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2028%3A5%E2%80%937&version=NRSVUE"
+        },
+        {
+          "reference": "1 Kings 8:17–21",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Kings%208%3A17%E2%80%9321&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:1–25",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A1%E2%80%9325&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3:23–38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%203%3A23%E2%80%9338&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 1:3–4",
+          "url": "https://www.biblegateway.com/passage/?search=Romans%201%3A3%E2%80%934&version=NRSVUE"
+        },
+        {
+          "reference": "Jeremiah 22:24–30",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah%2022%3A24%E2%80%9330&version=NRSVUE"
+        },
+        {
+          "reference": "Haggai 2:20–23",
+          "url": "https://www.biblegateway.com/passage/?search=Haggai%202%3A20%E2%80%9323&version=NRSVUE"
+        }
+      ],
+      "text_summary": "2 Samuel 7:12 promises David a successor from his bodily offspring after his death. The claimant cites Matthew 1:1's Davidic designation.",
+      "literary_historical_context": "Nathan's oracle in 2 Samuel 7:1–17 responds to David's wish to build a sanctuary. God instead promises David a house (dynasty) and his successor a kingdom; the successor builds a house for God's name. 1 Chronicles 17:11–14 retells the same oracle, omitting Samuel's provision for chastisement and shifting the emphasis to God's house and kingdom. 1 Chronicles 22:9–10 explicitly names Solomon; 28:5–7 again names him, and 1 Kings 8:17–21 presents Solomon's succession and temple construction as fulfillment. These are internal literary identifications, not independent verification of the oracle's supernatural origin. Knoppers discusses the different formulations and the coexistence of conditional and unconditional promises. The pre-Christian interpretive tradition represented by 4Q174 joins the Davidic oracle to an eschatological Davidic branch. Thus a later Jewish messianic interpretation is independently attested before Christianity, without demonstrating that Jesus was its intended individual or fulfilled it. Matthew 1:1–17 traces Joseph through Solomon and Jacob; Luke 3:23–38 traces him through Nathan and Heli. Both include Shealtiel and Zerubbabel, but assign Shealtiel different fathers (Jeconiah and Neri); the intervening generations differ substantially. Matthew explicitly groups the ancestry into three sets of fourteen and omits Ahaziah, Joash and Amaziah, showing telescoping and literary organization, not necessarily fabrication. Both infancy narratives deny Joseph's biological paternity, while neither genealogy explicitly traces Mary. Romans 1:3 independently attests an early Christian claim of fleshly Davidic descent but supplies no lineage. Matthew 1:11–12 includes Jeconiah; Jeremiah 22:24–30 restricts his offspring from prospering on David's throne in Judah. Haggai 2:23 calls Zerubbabel God's signet, echoing the earlier removal of the signet. Zerubbabel was governor, not a restored Davidic king. Whether Haggai reverses the earlier judgment, and whether Jeremiah's restriction extends beyond the immediate historical setting, are disputed. It does not explicitly prohibit a Messiah from that lineage.",
+      "original_language": "The Hebrew expression in 2 Samuel 7:12 uses zeraʿ (seed/offspring) with bodily origin; 1 Chronicles 17:11 specifies one of David's sons. In context the language refers to physical descent and direct succession, not an abstract title. Greek genealogical usage need not imply a modern civil register; legal and biological ancestry are distinct.",
+      "interpretation": "Matthew 1:1 states ancestry, and 1:2–16 presents Joseph's genealogy; the narrative then excludes biological paternity. Neither the designation nor the list establishes the relevant physical ancestry independently. The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed.",
+      "empirical_verification": "Ancestry could be verified in principle by reliable independent records, but none establishes Jesus' biological descent from David here. The Gospels and Paul are evidence for Christian belief and lineage attribution; the discrepancies do not prove he could not have had Davidic ancestry.",
+      "logical_analysis": "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed. The argument must distinguish possibility from proof: even an established ancient adoption custom does not prove a specific adoption, inheritance of a royal right or biological descent. Harmonizations that add an unnamed maternal line or alternate paternity need independent support. A title or assertion is not its own verification.",
+      "counterargument": "Christian harmonizations include legal fatherhood or adoption by Joseph, a maternal genealogy attributed to Luke, and levirate marriage or legal/biological dual paternity (Julius Africanus, discussed by Guignard). Levin argues that Jewish legal adoption was unavailable and proposes Roman legal background; Friedeman's 2020 abstract directly challenges this, arguing early Judaism recognized adoption. The full response was not accessible, so its detailed evidence is not assessed. Even if adoption existed, the historical act, its royal succession effect and its equivalence to physical ancestry are separate questions. Matthew's naming of the child and the Davidic title given to Joseph make a legal-literary reading plausible; no explicit adoption procedure or independent evidence of its dynastic effect is supplied. Luke never says Heli was Mary's father. The harmonizations are possible explanations, not demonstrated reconciliations. A maternal Davidic line remains possible but not established. Haggai's reversal reading is a genuine counterargument to a blanket Jeconiah disqualification.",
+      "conclusion": "The original covenant is a dynastic promise with Solomon as immediate named recipient; ancient Jewish messianic reception is acknowledged. Matthew reports the correct broad ancestry category, but the cited assertion and Joseph's genealogical line do not establish the physical descent promised in the oracle. The specifically Christian application remains an interpretive extension whose fulfillment and independent evidential value are not established.",
+      "source_ids": [
+        "messianic",
+        "dc_samuel",
+        "dc_chronicles",
+        "dc_solomon",
+        "dc_conditions",
+        "dc_kings",
+        "dc_knoppers",
+        "dc_sonship",
+        "dc_4q174",
+        "dc_matthew",
+        "dc_luke_genealogy",
+        "dc_romans",
+        "dc_levin",
+        "dc_friedeman",
+        "dc_guignard",
+        "dc_marian",
+        "dc_jeremiah",
+        "dc_haggai",
+        "dc_haggai_study"
+      ],
+      "open_questions": [
+        "Friedeman's full article was not accessible; the publisher abstract is used for his thesis only. Guignard's institutional abstract was consulted, not the full critical edition. Further primary evidence for ancient royal adoption and the actual genealogies would be needed.",
+        "The scope and possible reversal of Jeremiah's judgment and the actual identity of the ancestors remain uncertain.",
+        "4Q174 was consulted through scholarly synthesis and a text overview, not independent manuscript collation; exact composition dates and full literary dependence remain open."
+      ]
+    },
+    "related_claims": [
+      "MP-050",
+      "MP-052",
+      "MP-053",
+      "MP-054",
+      "MP-056",
+      "MP-057",
+      "MP-058"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-052",
@@ -8907,16 +9096,205 @@
         "url": "https://www.biblegateway.com/passage/?search=2+Peter+1%3A11&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "semantic_equivocation",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_solomon",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The covenant texts and the Jewish reception represented by 4Q174 precede Christianity; the precise compositional layers and actual historical date of Nathan's speech remain separate and unresolved.",
+            "source_ids": [
+              "dc_knoppers",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "A throne belonging to David's dynasty is a defined institutional expectation under a historical royal reading, though the duration, restoration and heavenly interpretations introduce ambiguity.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_conditions"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Historical occupation of a defined throne and interruption of a dynasty are observable. Eternal or heavenly sovereignty and indefinite future restoration lack an agreed empirical failure condition in the proposed application.",
+            "source_ids": [
+              "dc_psalm89",
+              "dc_exile",
+              "dc_luke1"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The cited New Testament statements do not independently demonstrate that Jesus occupied David's historical throne, sustained the dynasty or exercises eternal sovereignty.",
+            "source_ids": [
+              "dc_exile",
+              "dc_peter",
+              "dc_john"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "An eternal kingdom is a verbal/thematic correspondence; the historical Davidic throne and temple-building outcome are not demonstrated.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_peter",
+              "dc_john"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Royal restoration is an established dynastic hope; the alleged heavenly or enduring reign is not an independently documented unusual outcome.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_sonship",
+              "dc_peter",
+              "dc_john"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The cited texts articulate a prior scriptural expectation or later theology; independent confirmation of the reign is missing.",
+            "source_ids": [
+              "dc_4q174",
+              "dc_peter",
+              "dc_john"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The original Solomon context, later Jewish messianic reception, Christian reinterpretation and overlapping source accounts offer ordinary explanations for the correspondence. No independent evidence establishes the specifically Jesus-identifying fulfillment as supernatural foreknowledge.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_4q174",
+              "dc_knoppers",
+              "dc_peter",
+              "dc_john"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "2 Samuel 7:13 combines construction of a sanctuary with establishment of the successor's throne in perpetuity. The claimant cites 2 Peter 1:11's eternal kingdom. The immediate recipient is identified as Solomon in 1 Chronicles 22:9–10 and 28:5–7.",
+        "4Q174 attests an ancient future Davidic-messianic reading independent of Christianity; that does not establish Jesus' identity or actual fulfillment.",
+        "The political Davidic monarchy ended around 587/586 BCE; Psalm 89 voices the crisis and Chronicles also includes obedience conditions.",
+        "Solomon built the physical temple. John's bodily temple metaphor and heavenly or future kingship are possible theological readings, not the same empirically verified outcome.",
+        "2 Peter 1:11 promises entry into Jesus' eternal kingdom, but does not name David's throne, the temple or the covenant. The two texts use related kingdom concepts without establishing continuity of the institution or demonstrating the full oracle.",
+        "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed."
+      ],
+      "biblical_context": [
+        {
+          "reference": "2 Samuel 7:1–17",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Samuel%207%3A1%E2%80%9317&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 17:1–15",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2017%3A1%E2%80%9315&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 22:7–10",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2022%3A7%E2%80%9310&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 28:5–7",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2028%3A5%E2%80%937&version=NRSVUE"
+        },
+        {
+          "reference": "1 Kings 8:17–21",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Kings%208%3A17%E2%80%9321&version=NRSVUE"
+        },
+        {
+          "reference": "2 Peter 1:10–11",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Peter%201%3A10%E2%80%9311&version=NRSVUE"
+        },
+        {
+          "reference": "John 2:19–22",
+          "url": "https://www.biblegateway.com/passage/?search=John%202%3A19%E2%80%9322&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 89:30–51",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2089%3A30%E2%80%9351&version=NRSVUE"
+        },
+        {
+          "reference": "2 Kings 25:1–21",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Kings%2025%3A1%E2%80%9321&version=NRSVUE"
+        },
+        {
+          "reference": "2 Chronicles 7:17–22",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Chronicles%207%3A17%E2%80%9322&version=NRSVUE"
+        }
+      ],
+      "text_summary": "2 Samuel 7:13 combines construction of a sanctuary with establishment of the successor's throne in perpetuity. The claimant cites 2 Peter 1:11's eternal kingdom.",
+      "literary_historical_context": "Nathan's oracle in 2 Samuel 7:1–17 responds to David's wish to build a sanctuary. God instead promises David a house (dynasty) and his successor a kingdom; the successor builds a house for God's name. 1 Chronicles 17:11–14 retells the same oracle, omitting Samuel's provision for chastisement and shifting the emphasis to God's house and kingdom. 1 Chronicles 22:9–10 explicitly names Solomon; 28:5–7 again names him, and 1 Kings 8:17–21 presents Solomon's succession and temple construction as fulfillment. These are internal literary identifications, not independent verification of the oracle's supernatural origin. Knoppers discusses the different formulations and the coexistence of conditional and unconditional promises. The pre-Christian interpretive tradition represented by 4Q174 joins the Davidic oracle to an eschatological Davidic branch. Thus a later Jewish messianic interpretation is independently attested before Christianity, without demonstrating that Jesus was its intended individual or fulfilled it. The Judahite monarchy ceased with the Babylonian conquest of Jerusalem and removal of Zedekiah around 587/586 BCE. Psalm 89 juxtaposes an enduring promise with lament over a rejected king and ruined throne. 1 Chronicles 28:7 and 2 Chronicles 7:17–22 condition establishment of the kingdom on obedience; 2 Samuel 7:15–16 emphasizes enduring favor and the dynasty. The conditional/unconditional relationship cannot be resolved by selecting only one formulation. A dynastic promise may concern enduring legitimacy or restoration rather than uninterrupted rule; the historical gap is decisive only against the uninterrupted political reading. Jesus did not occupy the historical Judean royal office. John 2:19–22 interprets the temple saying as Jesus' body and resurrection; this offers a spiritual analogy, not the same action as building the physical sanctuary. John does not explicitly connect the saying to Nathan's oracle.",
+      "original_language": "Hebrew bayit (house) functions in the oracle for both temple and dynasty; kisseʾ denotes throne and ʿolam expresses enduring or perpetual duration in context. The phrase does not by itself specify heavenly government; God's house in Chronicles and David's house in Samuel must be read within the respective accounts.",
+      "interpretation": "2 Peter 1:11 promises entry into Jesus' eternal kingdom, but does not name David's throne, the temple or the covenant. The two texts use related kingdom concepts without establishing continuity of the institution or demonstrating the full oracle. The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed.",
+      "empirical_verification": "The existence and interruption of a political monarchy are historically testable. The New Testament declarations of eternal or future reign do not independently verify it, and a finite observation cannot prove endless duration. The bodily temple analogy requires an independently established resurrection and a justified semantic transfer.",
+      "logical_analysis": "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed. Selecting throne language while omitting the original temple-building role, historical interruption or obedience conditions risks selective correspondence. A claim of descent is not a claim of actual reign; changing political continuity to heavenly sovereignty changes the criterion being tested.",
+      "counterargument": "A Christian canonical reading can understand Solomon as the initial realization and Jesus as the ultimate Davidic ruler, whose reign is heavenly or will be manifest at a future return. The ancient messianic reception in 4Q174 makes the general future expectation more than a purely Christian invention. One can also understand God's house spiritually, including the resurrected Jesus (John 2:21). Such readings require distinguishing dynastic continuity from restoration, and an observable political kingdom from heavenly or future sovereignty. They do not independently verify that Jesus now occupies David's throne or that the original temple-building referent was Jesus.",
+      "conclusion": "The original covenant is a dynastic promise with Solomon as immediate named recipient; ancient Jewish messianic reception is acknowledged. An eternal kingdom is a verbal/thematic correspondence; the historical Davidic throne and temple-building outcome are not demonstrated. The specifically Christian application remains an interpretive extension whose fulfillment and independent evidential value are not established.",
+      "source_ids": [
+        "messianic",
+        "dc_samuel",
+        "dc_chronicles",
+        "dc_solomon",
+        "dc_conditions",
+        "dc_kings",
+        "dc_knoppers",
+        "dc_sonship",
+        "dc_4q174",
+        "dc_psalm89",
+        "dc_exile",
+        "dc_conditional",
+        "dc_john",
+        "dc_luke1",
+        "dc_peter"
+      ],
+      "open_questions": [
+        "The exact literary history of the covenant and the intended scope of perpetual or conditional kingship remain debated.",
+        "No independently verified heavenly or future reign has been identified.",
+        "4Q174 was consulted through scholarly synthesis and a text overview, not independent manuscript collation; exact composition dates and full literary dependence remain open."
+      ]
+    },
+    "related_claims": [
+      "MP-050",
+      "MP-051",
+      "MP-053",
+      "MP-054",
+      "MP-056",
+      "MP-057",
+      "MP-058"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-053",
@@ -8941,16 +9319,197 @@
         "url": "https://www.biblegateway.com/passage/?search=Romans+1%3A3-4&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "semantic_equivocation",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_solomon",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The covenant texts and the Jewish reception represented by 4Q174 precede Christianity; the precise compositional layers and actual historical date of Nathan's speech remain separate and unresolved.",
+            "source_ids": [
+              "dc_knoppers",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Royal father-son status applies to Solomon and other royal language; no unique identifying characteristic or claim of ontological divinity is specified.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_solomon",
+              "dc_sonship"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A royal appointment could be observed, but divine fatherhood or ontological divinity is not operationalized in the claimant's application.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_sonship",
+              "dc_luke1",
+              "dc_romans"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The cited theological statements do not independently establish divine sonship as an observable event or verify an ontological claim.",
+            "source_ids": [
+              "dc_luke1",
+              "dc_romans"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The father-son vocabulary corresponds, but the asserted divine status and original royal relationship are not necessarily equivalent.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_luke1",
+              "dc_romans"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Royal sonship is a recognized ancient category; a theological designation alone supplies no rare independently verified outcome.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_sonship",
+              "dc_luke1",
+              "dc_romans"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The cited texts apply inherited royal language to Jesus; explicit quotation or thematic reuse is evidence of literary reception, not independent confirmation.",
+            "source_ids": [
+              "dc_4q174",
+              "dc_luke1",
+              "dc_romans"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The original Solomon context, later Jewish messianic reception, Christian reinterpretation and overlapping source accounts offer ordinary explanations for the correspondence. No independent evidence establishes the specifically Jesus-identifying fulfillment as supernatural foreknowledge.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_4q174",
+              "dc_knoppers",
+              "dc_luke1",
+              "dc_romans"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "2 Samuel 7:14 describes God's father-son relationship with David's successor and provision for discipline. The claimant cites Luke 1:32 and Romans 1:3–4. The immediate recipient is identified as Solomon in 1 Chronicles 22:9–10 and 28:5–7.",
+        "4Q174 attests an ancient future Davidic-messianic reading independent of Christianity; that does not establish Jesus' identity or actual fulfillment.",
+        "Samuel's discipline provision and the identification of Solomon show that the father-son formula originally accommodates an ordinary human monarch.",
+        "Chronicles omits Samuel's chastisement clause; the royal sonship formula does not inherently assert ontological divinity.",
+        "Luke combines the Son of the Most High designation with Davidic throne language; Romans links fleshly Davidic descent and sonship in power with resurrection. These express Christian claims about Jesus rather than independent verification that the royal oracle predicted his divine nature.",
+        "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed."
+      ],
+      "biblical_context": [
+        {
+          "reference": "2 Samuel 7:1–17",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Samuel%207%3A1%E2%80%9317&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 17:1–15",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2017%3A1%E2%80%9315&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 22:7–10",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2022%3A7%E2%80%9310&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 28:5–7",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2028%3A5%E2%80%937&version=NRSVUE"
+        },
+        {
+          "reference": "1 Kings 8:17–21",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Kings%208%3A17%E2%80%9321&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:26–38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201%3A26%E2%80%9338&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 1:1–4",
+          "url": "https://www.biblegateway.com/passage/?search=Romans%201%3A1%E2%80%934&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 2:7",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%202%3A7&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 1:5",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%201%3A5&version=NRSVUE"
+        }
+      ],
+      "text_summary": "2 Samuel 7:14 describes God's father-son relationship with David's successor and provision for discipline. The claimant cites Luke 1:32 and Romans 1:3–4.",
+      "literary_historical_context": "Nathan's oracle in 2 Samuel 7:1–17 responds to David's wish to build a sanctuary. God instead promises David a house (dynasty) and his successor a kingdom; the successor builds a house for God's name. 1 Chronicles 17:11–14 retells the same oracle, omitting Samuel's provision for chastisement and shifting the emphasis to God's house and kingdom. 1 Chronicles 22:9–10 explicitly names Solomon; 28:5–7 again names him, and 1 Kings 8:17–21 presents Solomon's succession and temple construction as fulfillment. These are internal literary identifications, not independent verification of the oracle's supernatural origin. Knoppers discusses the different formulations and the coexistence of conditional and unconditional promises. The pre-Christian interpretive tradition represented by 4Q174 joins the Davidic oracle to an eschatological Davidic branch. Thus a later Jewish messianic interpretation is independently attested before Christianity, without demonstrating that Jesus was its intended individual or fulfilled it. 2 Samuel 7:14 gives the successor a father-son relationship with God and provides for chastisement if he does wrong. The latter is conditional, not a prediction that every recipient must sin; it does show that the original promise is suitable for a fallible human monarch. 1 Chronicles 17:13 omits the disciplinary clause; 22:9–10 names Solomon and repeats the father-son promise. Psalm 2:7 supplies a comparable royal sonship formula. The ancient royal context permits a covenantal or representative relationship rather than necessarily an assertion of divine essence. 4Q174 applies Davidic promise language to a future branch; Hebrews 1:5 later quotes the same promise alongside Psalm 2:7 in a developed Christological argument.",
+      "original_language": "Hebrew ʾav (father) and ben (son) express the royal covenant relationship in the oracle. The same formula applied to Solomon does not by itself define divine essence. The Greek formula in Hebrews 1:5 is shared by the parallel texts; its new context supplies its Christological force.",
+      "interpretation": "Luke combines the Son of the Most High designation with Davidic throne language; Romans links fleshly Davidic descent and sonship in power with resurrection. These express Christian claims about Jesus rather than independent verification that the royal oracle predicted his divine nature. The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed.",
+      "empirical_verification": "The biblical texts establish the literary association between God and the Davidic king, and the Christian attribution of sonship. Neither independently demonstrates divine essence or supernatural paternity. Lack of verification does not establish theological falsity.",
+      "logical_analysis": "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed. Selecting the first part of 2 Samuel 7:14 without considering the conditional discipline clause or explicit Solomon identification can obscure the original referent. A shared title is not proof of shared ontology. Later direct quotation is evidence of reception, not necessarily prediction.",
+      "counterargument": "Christian interpretation can distinguish Solomon's covenantal sonship from Jesus' unique sonship and treat the earlier king as a type. Hebrews 1 as a whole has a stronger Christological claim than the isolated oracle; that theological argument must not be denied merely because the original formula can apply to a human king. But the oracle itself neither defines the successor's divine essence nor specifies incarnation or resurrection. The conditional discipline clause need not be triggered if Jesus is sinless; the difficulty is selective transfer of the first clause while ignoring the original royal context, not a logical prediction that Jesus must sin.",
+      "conclusion": "The original covenant is a dynastic promise with Solomon as immediate named recipient; ancient Jewish messianic reception is acknowledged. The father-son vocabulary corresponds, but the asserted divine status and original royal relationship are not necessarily equivalent. The specifically Christian application remains an interpretive extension whose fulfillment and independent evidential value are not established.",
+      "source_ids": [
+        "messianic",
+        "dc_samuel",
+        "dc_chronicles",
+        "dc_solomon",
+        "dc_conditions",
+        "dc_kings",
+        "dc_knoppers",
+        "dc_sonship",
+        "dc_4q174",
+        "dc_luke1",
+        "dc_romans",
+        "dc_hebrews"
+      ],
+      "open_questions": [
+        "The precise semantic development from royal to ontological sonship and the full Christological argument in Hebrews warrant separate study.",
+        "4Q174 was consulted through scholarly synthesis and a text overview, not independent manuscript collation; exact composition dates and full literary dependence remain open."
+      ]
+    },
+    "related_claims": [
+      "MP-050",
+      "MP-051",
+      "MP-052",
+      "MP-054",
+      "MP-056",
+      "MP-057",
+      "MP-058"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-054",
@@ -8975,16 +9534,206 @@
         "url": "https://www.biblegateway.com/passage/?search=Revelation+22%3A16&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "semantic_equivocation",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_solomon",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The covenant texts and the Jewish reception represented by 4Q174 precede Christianity; the precise compositional layers and actual historical date of Nathan's speech remain separate and unresolved.",
+            "source_ids": [
+              "dc_knoppers",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "A throne belonging to David's dynasty is a defined institutional expectation under a historical royal reading, though the duration, restoration and heavenly interpretations introduce ambiguity.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_conditions"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Historical occupation of a defined throne and interruption of a dynasty are observable. Eternal or heavenly sovereignty and indefinite future restoration lack an agreed empirical failure condition in the proposed application.",
+            "source_ids": [
+              "dc_psalm89",
+              "dc_exile",
+              "dc_luke1"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The cited New Testament statements do not independently demonstrate that Jesus occupied David's historical throne, sustained the dynasty or exercises eternal sovereignty.",
+            "source_ids": [
+              "dc_exile",
+              "dc_luke_genealogy",
+              "dc_revelation"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The alleged fulfillments address Davidic identification, not the duration or continuity of his dynasty's rule.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_luke_genealogy",
+              "dc_revelation"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Royal restoration is an established dynastic hope; the alleged heavenly or enduring reign is not an independently documented unusual outcome.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_sonship",
+              "dc_luke_genealogy",
+              "dc_revelation"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The cited texts articulate a prior scriptural expectation or later theology; independent confirmation of the reign is missing.",
+            "source_ids": [
+              "dc_4q174",
+              "dc_luke_genealogy",
+              "dc_revelation"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The original Solomon context, later Jewish messianic reception, Christian reinterpretation and overlapping source accounts offer ordinary explanations for the correspondence. No independent evidence establishes the specifically Jesus-identifying fulfillment as supernatural foreknowledge.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_4q174",
+              "dc_knoppers",
+              "dc_luke_genealogy",
+              "dc_revelation"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "2 Samuel 7:16 promises enduring house, kingdom and throne. The claimant cites Luke 3:31 and Revelation 22:16, which identify Jesus with David's lineage. The immediate recipient is identified as Solomon in 1 Chronicles 22:9–10 and 28:5–7.",
+        "4Q174 attests an ancient future Davidic-messianic reading independent of Christianity; that does not establish Jesus' identity or actual fulfillment.",
+        "The political Davidic monarchy ended around 587/586 BCE; Psalm 89 voices the crisis and Chronicles also includes obedience conditions.",
+        "Solomon built the physical temple. John's bodily temple metaphor and heavenly or future kingship are possible theological readings, not the same empirically verified outcome.",
+        "Luke 3:31 and Revelation 22:16 concern ancestry or Davidic identity; neither describes uninterrupted dynastic reign. The continued existence of descendants does not entail continuation of the monarchy. The separate genealogy limitations in MP-051/056 also apply.",
+        "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed."
+      ],
+      "biblical_context": [
+        {
+          "reference": "2 Samuel 7:1–17",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Samuel%207%3A1%E2%80%9317&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 17:1–15",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2017%3A1%E2%80%9315&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 22:7–10",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2022%3A7%E2%80%9310&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 28:5–7",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2028%3A5%E2%80%937&version=NRSVUE"
+        },
+        {
+          "reference": "1 Kings 8:17–21",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Kings%208%3A17%E2%80%9321&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3:23–38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%203%3A23%E2%80%9338&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 22:16",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation%2022%3A16&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 89:30–51",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2089%3A30%E2%80%9351&version=NRSVUE"
+        },
+        {
+          "reference": "2 Kings 25:1–21",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Kings%2025%3A1%E2%80%9321&version=NRSVUE"
+        },
+        {
+          "reference": "2 Chronicles 7:17–22",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Chronicles%207%3A17%E2%80%9322&version=NRSVUE"
+        }
+      ],
+      "text_summary": "2 Samuel 7:16 promises enduring house, kingdom and throne. The claimant cites Luke 3:31 and Revelation 22:16, which identify Jesus with David's lineage.",
+      "literary_historical_context": "Nathan's oracle in 2 Samuel 7:1–17 responds to David's wish to build a sanctuary. God instead promises David a house (dynasty) and his successor a kingdom; the successor builds a house for God's name. 1 Chronicles 17:11–14 retells the same oracle, omitting Samuel's provision for chastisement and shifting the emphasis to God's house and kingdom. 1 Chronicles 22:9–10 explicitly names Solomon; 28:5–7 again names him, and 1 Kings 8:17–21 presents Solomon's succession and temple construction as fulfillment. These are internal literary identifications, not independent verification of the oracle's supernatural origin. Knoppers discusses the different formulations and the coexistence of conditional and unconditional promises. The pre-Christian interpretive tradition represented by 4Q174 joins the Davidic oracle to an eschatological Davidic branch. Thus a later Jewish messianic interpretation is independently attested before Christianity, without demonstrating that Jesus was its intended individual or fulfilled it. The Judahite monarchy ceased with the Babylonian conquest of Jerusalem and removal of Zedekiah around 587/586 BCE. Psalm 89 juxtaposes an enduring promise with lament over a rejected king and ruined throne. 1 Chronicles 28:7 and 2 Chronicles 7:17–22 condition establishment of the kingdom on obedience; 2 Samuel 7:15–16 emphasizes enduring favor and the dynasty. The conditional/unconditional relationship cannot be resolved by selecting only one formulation. A dynastic promise may concern enduring legitimacy or restoration rather than uninterrupted rule; the historical gap is decisive only against the uninterrupted political reading. Jesus did not occupy the historical Judean royal office. John 2:19–22 interprets the temple saying as Jesus' body and resurrection; this offers a spiritual analogy, not the same action as building the physical sanctuary. John does not explicitly connect the saying to Nathan's oracle.",
+      "original_language": "Hebrew bayit (house) functions in the oracle for both temple and dynasty; kisseʾ denotes throne and ʿolam expresses enduring or perpetual duration in context. The phrase does not by itself specify heavenly government; God's house in Chronicles and David's house in Samuel must be read within the respective accounts.",
+      "interpretation": "Luke 3:31 and Revelation 22:16 concern ancestry or Davidic identity; neither describes uninterrupted dynastic reign. The continued existence of descendants does not entail continuation of the monarchy. The separate genealogy limitations in MP-051/056 also apply. The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed.",
+      "empirical_verification": "The existence and interruption of a political monarchy are historically testable. The New Testament declarations of eternal or future reign do not independently verify it, and a finite observation cannot prove endless duration. The bodily temple analogy requires an independently established resurrection and a justified semantic transfer.",
+      "logical_analysis": "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed. Selecting throne language while omitting the original temple-building role, historical interruption or obedience conditions risks selective correspondence. A claim of descent is not a claim of actual reign; changing political continuity to heavenly sovereignty changes the criterion being tested.",
+      "counterargument": "A Christian canonical reading can understand Solomon as the initial realization and Jesus as the ultimate Davidic ruler, whose reign is heavenly or will be manifest at a future return. The ancient messianic reception in 4Q174 makes the general future expectation more than a purely Christian invention. One can also understand God's house spiritually, including the resurrected Jesus (John 2:21). Such readings require distinguishing dynastic continuity from restoration, and an observable political kingdom from heavenly or future sovereignty. They do not independently verify that Jesus now occupies David's throne or that the original temple-building referent was Jesus.",
+      "conclusion": "The original covenant is a dynastic promise with Solomon as immediate named recipient; ancient Jewish messianic reception is acknowledged. The alleged fulfillments address Davidic identification, not the duration or continuity of his dynasty's rule. The specifically Christian application remains an interpretive extension whose fulfillment and independent evidential value are not established.",
+      "source_ids": [
+        "messianic",
+        "dc_samuel",
+        "dc_chronicles",
+        "dc_solomon",
+        "dc_conditions",
+        "dc_kings",
+        "dc_knoppers",
+        "dc_sonship",
+        "dc_4q174",
+        "dc_psalm89",
+        "dc_exile",
+        "dc_conditional",
+        "dc_john",
+        "dc_luke1",
+        "dc_luke_genealogy",
+        "dc_revelation"
+      ],
+      "open_questions": [
+        "The exact literary history of the covenant and the intended scope of perpetual or conditional kingship remain debated.",
+        "No independently verified heavenly or future reign has been identified.",
+        "4Q174 was consulted through scholarly synthesis and a text overview, not independent manuscript collation; exact composition dates and full literary dependence remain open."
+      ]
+    },
+    "related_claims": [
+      "MP-050",
+      "MP-051",
+      "MP-052",
+      "MP-053",
+      "MP-056",
+      "MP-057",
+      "MP-058"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-055",
@@ -9039,16 +9788,213 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+9%3A27&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "speculative_identification"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_solomon",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The covenant texts and the Jewish reception represented by 4Q174 precede Christianity; the precise compositional layers and actual historical date of Nathan's speech remain separate and unresolved.",
+            "source_ids": [
+              "dc_knoppers",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "Davidic biological ancestry is a bounded lineage condition under the messianic reading, although it does not uniquely identify Jesus. The original promise is more narrowly about a direct son.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_solomon"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "Biological ancestry is in principle testable with reliable genealogical or genetic evidence; a demonstrably non-Davidic candidate would fail. Legal lineage is a different condition.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_matthew",
+              "dc_luke_genealogy"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The genealogies and early Christian lineage assertions are not independent verification of biological descent; the virgin conception and divergent lines complicate establishing the claimed outcome.",
+            "source_ids": [
+              "dc_matthew",
+              "dc_luke_genealogy",
+              "dc_romans"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Matthew's title and acclamation fit a Davidic identity at the level of assertion; neither shows that Jesus was David's direct son or independently verifies biological descent.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_matthew",
+              "dc_matthew9"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Even genuine descent from David would be a shared ancestry property, not an unusual outcome uniquely identifying Jesus.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_sonship",
+              "dc_matthew",
+              "dc_matthew9"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The genealogies share inherited biblical ancestry and literary-theological aims. Their divergence and lack of independent corroboration prevent treating them as independent biological verification.",
+            "source_ids": [
+              "dc_matthew",
+              "dc_luke_genealogy"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The original Solomon context, later Jewish messianic reception, Christian reinterpretation and overlapping source accounts offer ordinary explanations for the correspondence. No independent evidence establishes the specifically Jesus-identifying fulfillment as supernatural foreknowledge.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_4q174",
+              "dc_knoppers",
+              "dc_matthew",
+              "dc_matthew9"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "1 Chronicles 17:11 promises one of David's own sons as successor. The claimant cites Matthew 1:1 and the address to Jesus as Son of David in 9:27. The immediate recipient is identified as Solomon in 1 Chronicles 22:9–10 and 28:5–7.",
+        "4Q174 attests an ancient future Davidic-messianic reading independent of Christianity; that does not establish Jesus' identity or actual fulfillment.",
+        "Matthew and Luke trace Joseph through different sons of David, disagree on Joseph's father and Shealtiel's father, and differ in generations. Both infancy narratives exclude Joseph's biological paternity.",
+        "Legal adoption and Marian ancestry are proposed harmonizations, not independently established facts. Friedeman contests Levin's view of adoption; the full response was not available.",
+        "Jeconiah's royal restriction in Jeremiah 22 complicates Matthew's line; Haggai's signet imagery may revise it, so it is not an uncontested disqualification.",
+        "Chronicles makes the immediate son relationship particularly clear. Matthew 9:27 reports the blind men's royal acclamation, not a second genealogical source. Matthew 1:1 repeats the evidence already used in MP-051.",
+        "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed."
+      ],
+      "biblical_context": [
+        {
+          "reference": "2 Samuel 7:1–17",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Samuel%207%3A1%E2%80%9317&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 17:1–15",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2017%3A1%E2%80%9315&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 22:7–10",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2022%3A7%E2%80%9310&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 28:5–7",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2028%3A5%E2%80%937&version=NRSVUE"
+        },
+        {
+          "reference": "1 Kings 8:17–21",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Kings%208%3A17%E2%80%9321&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:1–25",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A1%E2%80%9325&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 9:27–31",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%209%3A27%E2%80%9331&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3:23–38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%203%3A23%E2%80%9338&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 1:3–4",
+          "url": "https://www.biblegateway.com/passage/?search=Romans%201%3A3%E2%80%934&version=NRSVUE"
+        },
+        {
+          "reference": "Jeremiah 22:24–30",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah%2022%3A24%E2%80%9330&version=NRSVUE"
+        },
+        {
+          "reference": "Haggai 2:20–23",
+          "url": "https://www.biblegateway.com/passage/?search=Haggai%202%3A20%E2%80%9323&version=NRSVUE"
+        }
+      ],
+      "text_summary": "1 Chronicles 17:11 promises one of David's own sons as successor. The claimant cites Matthew 1:1 and the address to Jesus as Son of David in 9:27.",
+      "literary_historical_context": "Nathan's oracle in 2 Samuel 7:1–17 responds to David's wish to build a sanctuary. God instead promises David a house (dynasty) and his successor a kingdom; the successor builds a house for God's name. 1 Chronicles 17:11–14 retells the same oracle, omitting Samuel's provision for chastisement and shifting the emphasis to God's house and kingdom. 1 Chronicles 22:9–10 explicitly names Solomon; 28:5–7 again names him, and 1 Kings 8:17–21 presents Solomon's succession and temple construction as fulfillment. These are internal literary identifications, not independent verification of the oracle's supernatural origin. Knoppers discusses the different formulations and the coexistence of conditional and unconditional promises. The pre-Christian interpretive tradition represented by 4Q174 joins the Davidic oracle to an eschatological Davidic branch. Thus a later Jewish messianic interpretation is independently attested before Christianity, without demonstrating that Jesus was its intended individual or fulfilled it. Matthew 1:1–17 traces Joseph through Solomon and Jacob; Luke 3:23–38 traces him through Nathan and Heli. Both include Shealtiel and Zerubbabel, but assign Shealtiel different fathers (Jeconiah and Neri); the intervening generations differ substantially. Matthew explicitly groups the ancestry into three sets of fourteen and omits Ahaziah, Joash and Amaziah, showing telescoping and literary organization, not necessarily fabrication. Both infancy narratives deny Joseph's biological paternity, while neither genealogy explicitly traces Mary. Romans 1:3 independently attests an early Christian claim of fleshly Davidic descent but supplies no lineage. Matthew 1:11–12 includes Jeconiah; Jeremiah 22:24–30 restricts his offspring from prospering on David's throne in Judah. Haggai 2:23 calls Zerubbabel God's signet, echoing the earlier removal of the signet. Zerubbabel was governor, not a restored Davidic king. Whether Haggai reverses the earlier judgment, and whether Jeremiah's restriction extends beyond the immediate historical setting, are disputed. It does not explicitly prohibit a Messiah from that lineage.",
+      "original_language": "The Hebrew expression in 2 Samuel 7:12 uses zeraʿ (seed/offspring) with bodily origin; 1 Chronicles 17:11 specifies one of David's sons. In context the language refers to physical descent and direct succession, not an abstract title. Greek genealogical usage need not imply a modern civil register; legal and biological ancestry are distinct.",
+      "interpretation": "Chronicles makes the immediate son relationship particularly clear. Matthew 9:27 reports the blind men's royal acclamation, not a second genealogical source. Matthew 1:1 repeats the evidence already used in MP-051. The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed.",
+      "empirical_verification": "Ancestry could be verified in principle by reliable independent records, but none establishes Jesus' biological descent from David here. The Gospels and Paul are evidence for Christian belief and lineage attribution; the discrepancies do not prove he could not have had Davidic ancestry.",
+      "logical_analysis": "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed. The argument must distinguish possibility from proof: even an established ancient adoption custom does not prove a specific adoption, inheritance of a royal right or biological descent. Harmonizations that add an unnamed maternal line or alternate paternity need independent support. A title or assertion is not its own verification.",
+      "counterargument": "Christian harmonizations include legal fatherhood or adoption by Joseph, a maternal genealogy attributed to Luke, and levirate marriage or legal/biological dual paternity (Julius Africanus, discussed by Guignard). Levin argues that Jewish legal adoption was unavailable and proposes Roman legal background; Friedeman's 2020 abstract directly challenges this, arguing early Judaism recognized adoption. The full response was not accessible, so its detailed evidence is not assessed. Even if adoption existed, the historical act, its royal succession effect and its equivalence to physical ancestry are separate questions. Matthew's naming of the child and the Davidic title given to Joseph make a legal-literary reading plausible; no explicit adoption procedure or independent evidence of its dynastic effect is supplied. Luke never says Heli was Mary's father. The harmonizations are possible explanations, not demonstrated reconciliations. A maternal Davidic line remains possible but not established. Haggai's reversal reading is a genuine counterargument to a blanket Jeconiah disqualification.",
+      "conclusion": "The original covenant is a dynastic promise with Solomon as immediate named recipient; ancient Jewish messianic reception is acknowledged. Matthew's title and acclamation fit a Davidic identity at the level of assertion; neither shows that Jesus was David's direct son or independently verifies biological descent. The specifically Christian application remains an interpretive extension whose fulfillment and independent evidential value are not established.",
+      "source_ids": [
+        "messianic",
+        "dc_samuel",
+        "dc_chronicles",
+        "dc_solomon",
+        "dc_conditions",
+        "dc_kings",
+        "dc_knoppers",
+        "dc_sonship",
+        "dc_4q174",
+        "dc_matthew",
+        "dc_luke_genealogy",
+        "dc_romans",
+        "dc_levin",
+        "dc_friedeman",
+        "dc_guignard",
+        "dc_marian",
+        "dc_jeremiah",
+        "dc_haggai",
+        "dc_haggai_study",
+        "dc_matthew9"
+      ],
+      "open_questions": [
+        "Friedeman's full article was not accessible; the publisher abstract is used for his thesis only. Guignard's institutional abstract was consulted, not the full critical edition. Further primary evidence for ancient royal adoption and the actual genealogies would be needed.",
+        "The scope and possible reversal of Jeremiah's judgment and the actual identity of the ancestors remain uncertain.",
+        "4Q174 was consulted through scholarly synthesis and a text overview, not independent manuscript collation; exact composition dates and full literary dependence remain open."
+      ]
+    },
+    "related_claims": [
+      "MP-050",
+      "MP-051",
+      "MP-052",
+      "MP-053",
+      "MP-054",
+      "MP-057",
+      "MP-058"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-057",
@@ -9069,16 +10015,199 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A32%2C+33&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "semantic_equivocation",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_solomon",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The covenant texts and the Jewish reception represented by 4Q174 precede Christianity; the precise compositional layers and actual historical date of Nathan's speech remain separate and unresolved.",
+            "source_ids": [
+              "dc_knoppers",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "A throne belonging to David's dynasty is a defined institutional expectation under a historical royal reading, though the duration, restoration and heavenly interpretations introduce ambiguity.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_conditions"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Historical occupation of a defined throne and interruption of a dynasty are observable. Eternal or heavenly sovereignty and indefinite future restoration lack an agreed empirical failure condition in the proposed application.",
+            "source_ids": [
+              "dc_psalm89",
+              "dc_exile",
+              "dc_luke1"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The cited New Testament statements do not independently demonstrate that Jesus occupied David's historical throne, sustained the dynasty or exercises eternal sovereignty.",
+            "source_ids": [
+              "dc_exile",
+              "dc_luke1"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Luke's announcement closely matches the throne and duration language, but actual reign and fulfillment remain unverified.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_luke1"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Royal restoration is an established dynastic hope; the alleged heavenly or enduring reign is not an independently documented unusual outcome.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_sonship",
+              "dc_luke1"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The cited texts articulate a prior scriptural expectation or later theology; independent confirmation of the reign is missing.",
+            "source_ids": [
+              "dc_4q174",
+              "dc_luke1"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The original Solomon context, later Jewish messianic reception, Christian reinterpretation and overlapping source accounts offer ordinary explanations for the correspondence. No independent evidence establishes the specifically Jesus-identifying fulfillment as supernatural foreknowledge.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_4q174",
+              "dc_knoppers",
+              "dc_luke1"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "1 Chronicles 17:12–13 promises the successor a temple-building role, enduring throne and sonship. Luke 1:32–33 announces David's throne and perpetual reign for Jesus. The immediate recipient is identified as Solomon in 1 Chronicles 22:9–10 and 28:5–7.",
+        "4Q174 attests an ancient future Davidic-messianic reading independent of Christianity; that does not establish Jesus' identity or actual fulfillment.",
+        "The political Davidic monarchy ended around 587/586 BCE; Psalm 89 voices the crisis and Chronicles also includes obedience conditions.",
+        "Solomon built the physical temple. John's bodily temple metaphor and heavenly or future kingship are possible theological readings, not the same empirically verified outcome.",
+        "Luke 1:32–33 supplies a close explicit conceptual application of the covenant to Jesus, but an announcement of future reign is not a report of its historical accomplishment. No coronation on the Judean throne is established; heavenly sovereignty is a theological claim.",
+        "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed."
+      ],
+      "biblical_context": [
+        {
+          "reference": "2 Samuel 7:1–17",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Samuel%207%3A1%E2%80%9317&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 17:1–15",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2017%3A1%E2%80%9315&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 22:7–10",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2022%3A7%E2%80%9310&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 28:5–7",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2028%3A5%E2%80%937&version=NRSVUE"
+        },
+        {
+          "reference": "1 Kings 8:17–21",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Kings%208%3A17%E2%80%9321&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:26–38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201%3A26%E2%80%9338&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 89:30–51",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2089%3A30%E2%80%9351&version=NRSVUE"
+        },
+        {
+          "reference": "2 Kings 25:1–21",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Kings%2025%3A1%E2%80%9321&version=NRSVUE"
+        },
+        {
+          "reference": "2 Chronicles 7:17–22",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Chronicles%207%3A17%E2%80%9322&version=NRSVUE"
+        },
+        {
+          "reference": "John 2:19–22",
+          "url": "https://www.biblegateway.com/passage/?search=John%202%3A19%E2%80%9322&version=NRSVUE"
+        }
+      ],
+      "text_summary": "1 Chronicles 17:12–13 promises the successor a temple-building role, enduring throne and sonship. Luke 1:32–33 announces David's throne and perpetual reign for Jesus.",
+      "literary_historical_context": "Nathan's oracle in 2 Samuel 7:1–17 responds to David's wish to build a sanctuary. God instead promises David a house (dynasty) and his successor a kingdom; the successor builds a house for God's name. 1 Chronicles 17:11–14 retells the same oracle, omitting Samuel's provision for chastisement and shifting the emphasis to God's house and kingdom. 1 Chronicles 22:9–10 explicitly names Solomon; 28:5–7 again names him, and 1 Kings 8:17–21 presents Solomon's succession and temple construction as fulfillment. These are internal literary identifications, not independent verification of the oracle's supernatural origin. Knoppers discusses the different formulations and the coexistence of conditional and unconditional promises. The pre-Christian interpretive tradition represented by 4Q174 joins the Davidic oracle to an eschatological Davidic branch. Thus a later Jewish messianic interpretation is independently attested before Christianity, without demonstrating that Jesus was its intended individual or fulfilled it. The Judahite monarchy ceased with the Babylonian conquest of Jerusalem and removal of Zedekiah around 587/586 BCE. Psalm 89 juxtaposes an enduring promise with lament over a rejected king and ruined throne. 1 Chronicles 28:7 and 2 Chronicles 7:17–22 condition establishment of the kingdom on obedience; 2 Samuel 7:15–16 emphasizes enduring favor and the dynasty. The conditional/unconditional relationship cannot be resolved by selecting only one formulation. A dynastic promise may concern enduring legitimacy or restoration rather than uninterrupted rule; the historical gap is decisive only against the uninterrupted political reading. Jesus did not occupy the historical Judean royal office. John 2:19–22 interprets the temple saying as Jesus' body and resurrection; this offers a spiritual analogy, not the same action as building the physical sanctuary. John does not explicitly connect the saying to Nathan's oracle.",
+      "original_language": "Hebrew bayit (house) functions in the oracle for both temple and dynasty; kisseʾ denotes throne and ʿolam expresses enduring or perpetual duration in context. The phrase does not by itself specify heavenly government; God's house in Chronicles and David's house in Samuel must be read within the respective accounts.",
+      "interpretation": "Luke 1:32–33 supplies a close explicit conceptual application of the covenant to Jesus, but an announcement of future reign is not a report of its historical accomplishment. No coronation on the Judean throne is established; heavenly sovereignty is a theological claim. The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed.",
+      "empirical_verification": "The existence and interruption of a political monarchy are historically testable. The New Testament declarations of eternal or future reign do not independently verify it, and a finite observation cannot prove endless duration. The bodily temple analogy requires an independently established resurrection and a justified semantic transfer.",
+      "logical_analysis": "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed. Selecting throne language while omitting the original temple-building role, historical interruption or obedience conditions risks selective correspondence. A claim of descent is not a claim of actual reign; changing political continuity to heavenly sovereignty changes the criterion being tested.",
+      "counterargument": "A Christian canonical reading can understand Solomon as the initial realization and Jesus as the ultimate Davidic ruler, whose reign is heavenly or will be manifest at a future return. The ancient messianic reception in 4Q174 makes the general future expectation more than a purely Christian invention. One can also understand God's house spiritually, including the resurrected Jesus (John 2:21). Such readings require distinguishing dynastic continuity from restoration, and an observable political kingdom from heavenly or future sovereignty. They do not independently verify that Jesus now occupies David's throne or that the original temple-building referent was Jesus.",
+      "conclusion": "The original covenant is a dynastic promise with Solomon as immediate named recipient; ancient Jewish messianic reception is acknowledged. Luke's announcement closely matches the throne and duration language, but actual reign and fulfillment remain unverified. The specifically Christian application remains an interpretive extension whose fulfillment and independent evidential value are not established.",
+      "source_ids": [
+        "messianic",
+        "dc_samuel",
+        "dc_chronicles",
+        "dc_solomon",
+        "dc_conditions",
+        "dc_kings",
+        "dc_knoppers",
+        "dc_sonship",
+        "dc_4q174",
+        "dc_psalm89",
+        "dc_exile",
+        "dc_conditional",
+        "dc_john",
+        "dc_luke1"
+      ],
+      "open_questions": [
+        "The exact literary history of the covenant and the intended scope of perpetual or conditional kingship remain debated.",
+        "No independently verified heavenly or future reign has been identified.",
+        "4Q174 was consulted through scholarly synthesis and a text overview, not independent manuscript collation; exact composition dates and full literary dependence remain open."
+      ]
+    },
+    "related_claims": [
+      "MP-050",
+      "MP-051",
+      "MP-052",
+      "MP-053",
+      "MP-054",
+      "MP-056",
+      "MP-058"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-058",
@@ -9099,16 +10228,192 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+1%3A5&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "semantic_equivocation",
+        "unverifiable_supernatural_causation",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_solomon",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The covenant texts and the Jewish reception represented by 4Q174 precede Christianity; the precise compositional layers and actual historical date of Nathan's speech remain separate and unresolved.",
+            "source_ids": [
+              "dc_knoppers",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Royal father-son status applies to Solomon and other royal language; no unique identifying characteristic or claim of ontological divinity is specified.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_solomon",
+              "dc_sonship"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A royal appointment could be observed, but divine fatherhood or ontological divinity is not operationalized in the claimant's application.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_sonship",
+              "dc_hebrews"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The cited theological statements do not independently establish divine sonship as an observable event or verify an ontological claim.",
+            "source_ids": [
+              "dc_hebrews"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Direct quotation establishes reception and intentional textual association, but not an independently demonstrated fulfillment of divine sonship.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_chronicles",
+              "dc_hebrews"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Royal sonship is a recognized ancient category; a theological designation alone supplies no rare independently verified outcome.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_sonship",
+              "dc_hebrews"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The cited texts apply inherited royal language to Jesus; explicit quotation or thematic reuse is evidence of literary reception, not independent confirmation.",
+            "source_ids": [
+              "dc_4q174",
+              "dc_hebrews"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The original Solomon context, later Jewish messianic reception, Christian reinterpretation and overlapping source accounts offer ordinary explanations for the correspondence. No independent evidence establishes the specifically Jesus-identifying fulfillment as supernatural foreknowledge.",
+            "source_ids": [
+              "dc_solomon",
+              "dc_4q174",
+              "dc_knoppers",
+              "dc_hebrews"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "1 Chronicles 17:13 describes God's father-son relationship with the successor. Hebrews 1:5 quotes the parallel formula also found in 2 Samuel 7:14. The immediate recipient is identified as Solomon in 1 Chronicles 22:9–10 and 28:5–7.",
+        "4Q174 attests an ancient future Davidic-messianic reading independent of Christianity; that does not establish Jesus' identity or actual fulfillment.",
+        "Samuel's discipline provision and the identification of Solomon show that the father-son formula originally accommodates an ordinary human monarch.",
+        "Chronicles omits Samuel's chastisement clause; the royal sonship formula does not inherently assert ontological divinity.",
+        "Hebrews 1:5 explicitly quotes the royal formula and Psalm 2:7, embedding them in an argument about the Son's superiority to angels. The identical formula in Samuel and Chronicles makes attribution to Chronicles alone uncertain; this is direct scriptural reuse, not a second independent prediction.",
+        "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed."
+      ],
+      "biblical_context": [
+        {
+          "reference": "2 Samuel 7:1–17",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Samuel%207%3A1%E2%80%9317&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 17:1–15",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2017%3A1%E2%80%9315&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 22:7–10",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2022%3A7%E2%80%9310&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 28:5–7",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2028%3A5%E2%80%937&version=NRSVUE"
+        },
+        {
+          "reference": "1 Kings 8:17–21",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Kings%208%3A17%E2%80%9321&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 1:1–5",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%201%3A1%E2%80%935&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 2:7",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%202%3A7&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:26–38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201%3A26%E2%80%9338&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 1:1–4",
+          "url": "https://www.biblegateway.com/passage/?search=Romans%201%3A1%E2%80%934&version=NRSVUE"
+        }
+      ],
+      "text_summary": "1 Chronicles 17:13 describes God's father-son relationship with the successor. Hebrews 1:5 quotes the parallel formula also found in 2 Samuel 7:14.",
+      "literary_historical_context": "Nathan's oracle in 2 Samuel 7:1–17 responds to David's wish to build a sanctuary. God instead promises David a house (dynasty) and his successor a kingdom; the successor builds a house for God's name. 1 Chronicles 17:11–14 retells the same oracle, omitting Samuel's provision for chastisement and shifting the emphasis to God's house and kingdom. 1 Chronicles 22:9–10 explicitly names Solomon; 28:5–7 again names him, and 1 Kings 8:17–21 presents Solomon's succession and temple construction as fulfillment. These are internal literary identifications, not independent verification of the oracle's supernatural origin. Knoppers discusses the different formulations and the coexistence of conditional and unconditional promises. The pre-Christian interpretive tradition represented by 4Q174 joins the Davidic oracle to an eschatological Davidic branch. Thus a later Jewish messianic interpretation is independently attested before Christianity, without demonstrating that Jesus was its intended individual or fulfilled it. 2 Samuel 7:14 gives the successor a father-son relationship with God and provides for chastisement if he does wrong. The latter is conditional, not a prediction that every recipient must sin; it does show that the original promise is suitable for a fallible human monarch. 1 Chronicles 17:13 omits the disciplinary clause; 22:9–10 names Solomon and repeats the father-son promise. Psalm 2:7 supplies a comparable royal sonship formula. The ancient royal context permits a covenantal or representative relationship rather than necessarily an assertion of divine essence. 4Q174 applies Davidic promise language to a future branch; Hebrews 1:5 later quotes the same promise alongside Psalm 2:7 in a developed Christological argument.",
+      "original_language": "Hebrew ʾav (father) and ben (son) express the royal covenant relationship in the oracle. The same formula applied to Solomon does not by itself define divine essence. The Greek formula in Hebrews 1:5 is shared by the parallel texts; its new context supplies its Christological force.",
+      "interpretation": "Hebrews 1:5 explicitly quotes the royal formula and Psalm 2:7, embedding them in an argument about the Son's superiority to angels. The identical formula in Samuel and Chronicles makes attribution to Chronicles alone uncertain; this is direct scriptural reuse, not a second independent prediction. The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed.",
+      "empirical_verification": "The biblical texts establish the literary association between God and the Davidic king, and the Christian attribution of sonship. Neither independently demonstrates divine essence or supernatural paternity. Lack of verification does not establish theological falsity.",
+      "logical_analysis": "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed. Selecting the first part of 2 Samuel 7:14 without considering the conditional discipline clause or explicit Solomon identification can obscure the original referent. A shared title is not proof of shared ontology. Later direct quotation is evidence of reception, not necessarily prediction.",
+      "counterargument": "Christian interpretation can distinguish Solomon's covenantal sonship from Jesus' unique sonship and treat the earlier king as a type. Hebrews 1 as a whole has a stronger Christological claim than the isolated oracle; that theological argument must not be denied merely because the original formula can apply to a human king. But the oracle itself neither defines the successor's divine essence nor specifies incarnation or resurrection. The conditional discipline clause need not be triggered if Jesus is sinless; the difficulty is selective transfer of the first clause while ignoring the original royal context, not a logical prediction that Jesus must sin.",
+      "conclusion": "The original covenant is a dynastic promise with Solomon as immediate named recipient; ancient Jewish messianic reception is acknowledged. Direct quotation establishes reception and intentional textual association, but not an independently demonstrated fulfillment of divine sonship. The specifically Christian application remains an interpretive extension whose fulfillment and independent evidential value are not established.",
+      "source_ids": [
+        "messianic",
+        "dc_samuel",
+        "dc_chronicles",
+        "dc_solomon",
+        "dc_conditions",
+        "dc_kings",
+        "dc_knoppers",
+        "dc_sonship",
+        "dc_4q174",
+        "dc_luke1",
+        "dc_romans",
+        "dc_hebrews"
+      ],
+      "open_questions": [
+        "The precise semantic development from royal to ontological sonship and the full Christological argument in Hebrews warrant separate study.",
+        "4Q174 was consulted through scholarly synthesis and a text overview, not independent manuscript collation; exact composition dates and full literary dependence remain open."
+      ]
+    },
+    "related_claims": [
+      "MP-050",
+      "MP-051",
+      "MP-052",
+      "MP-053",
+      "MP-054",
+      "MP-056",
+      "MP-057"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-059",
