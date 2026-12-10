@@ -8112,7 +8112,7 @@
     "source_group": "messianic",
     "source_number": 47,
     "title": "Commander figure identified with the agent of salvation",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Commander figure identified with the agent of salvation.",
+    "source_claim_summary": "The claimant identifies the commander of the Lord's army in Joshua 5:14–15 with Jesus as the captain of salvation in Hebrews 2:10, presenting the association as fulfilled messianic prophecy.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -8126,16 +8126,144 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+2%3A10&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "translation_dependency",
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Joshua narrates an encounter before the conquest of Jericho; the commander announces his present arrival and issues a present instruction, not a future messianic forecast.",
+            "source_ids": [
+              "mp047_josh",
+              "mp047_lxx"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Joshua's composition and transmission substantially predate Christianity on conventional historical dating. This establishes priority of the narrative, not of its proposed Christological interpretation; exact dating of the individual wording remains uncertain.",
+            "source_ids": [
+              "mp047_date",
+              "mp047_lxx"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The title specifies the figure's role in Joshua's encounter, not a future Messiah, suffering, salvation through death or any unique prospective outcome.",
+            "source_ids": [
+              "mp047_josh",
+              "mp047_heb"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The narrative supplies no future event or independent failure condition by which the proposed identification could be tested.",
+            "source_ids": [
+              "mp047_josh",
+              "mp047_steen"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The historical appearance and identity of the commander are not independently established, nor is the supernatural salvific role empirically verified. Hebrews supplies a theological account, not independent corroboration of Joshua's encounter.",
+            "source_ids": [
+              "mp047_josh",
+              "mp047_heb"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "There is a broad analogy of leadership, but no specified future event to match. The military role in Joshua and salvation through suffering in Hebrews are not identical descriptions.",
+            "source_ids": [
+              "mp047_lxx",
+              "mp047_greek",
+              "mp047_heb"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A leadership analogy can apply to many figures; no risky or distinctive prior forecast is stated.",
+            "source_ids": [
+              "mp047_josh",
+              "mp047_heb"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Hebrews does not explicitly cite Joshua 5 here. Direct literary dependence is not established; the modern comparison itself is retrospective and independent verification of the claimed identity is absent.",
+            "source_ids": [
+              "mp047_heb",
+              "messianic"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Different Greek titles and competing early Christian identifications allow alternative readings. The shared English rendering in some translations and later theological association explain the apparent match without requiring predictive foreknowledge.",
+            "source_ids": [
+              "mp047_lxx",
+              "mp047_greek",
+              "mp047_steen",
+              "messianic"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Joshua 5:13–15 recounts a present encounter with a commander before Jericho, rather than a prediction of the Messiah.",
+        "The Septuagint uses archistratēgos (military commander), while Hebrews 2:10 uses archēgos (leader, originator or pioneer). The KJV's shared English term captain does not establish a shared Greek title.",
+        "Early Christian readers disagreed about the figure's identity. Even accepting the Christophany reading would establish a proposed earlier appearance, not an announced future event."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Joshua 5:13-15",
+          "url": "https://www.biblegateway.com/passage/?search=Joshua+5%3A13-15&version=NRSVUE%3BKJV%3BNKJV"
+        },
+        {
+          "reference": "Hebrews 2:10-18",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+2%3A10-18&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Joshua encounters a man who identifies himself as commander of the Lord's army and instructs him to remove his sandal on holy ground. Hebrews describes the pioneer of salvation being perfected through suffering.",
+      "literary_historical_context": "The encounter immediately precedes the Jericho narrative. Joshua asks about allegiance, receives a response identifying the figure's present role, prostrates himself and obeys the holy-ground instruction. The episode recalls Exodus 3:5. Hebrews 2 develops Jesus' solidarity with humanity, suffering and priestly role; its explicit scriptural citations in verses 12–13 draw on Psalm 22 and Isaiah 8, not Joshua 5.",
+      "original_language": "The Septuagint of Joshua 5:14 has ἀρχιστράτηγος (archistratēgos), a military commander, and νυνὶ παραγέγονα, indicating present arrival. Hebrews 2:10 has ἀρχηγόν (archēgon, from archēgos), a leader or pioneer. The two words overlap semantically but are not identical; the KJV translates both as captain, while NRSVUE distinguishes commander and pioneer. The lexical difference does not exclude a thematic allusion but prevents the English match from establishing one.",
+      "interpretation": "The claimant's entry 47 juxtaposes Joshua and Hebrews without an attached explanatory note in the inspected table row. Hebrews does not explicitly identify its pioneer with Joshua's visitor. The proposal could be a thematic typology or a Christophany identification; these are distinct from a predictive statement. No direct literary dependence of Hebrews 2:10 on Joshua 5 is established.",
+      "empirical_verification": "The biblical texts document the respective literary and theological claims. They do not independently establish the identity of the visitor, an ancient appearance of Jesus or the divine efficacy of salvation. This absence is not a demonstration that the encounter could not have happened.",
+      "logical_analysis": "An earlier appearance of a person is not a prediction of that person's later actions. Even granting the proposed identity, a further independent argument is needed to show that Joshua anticipates Jesus' suffering or salvific role. Inferring identity from shared English leadership terminology equivocates between general semantic similarity and a unique identification. The theological claim cannot establish its own premises as independent evidence.",
+      "counterargument": "A serious Christian reading identifies the commander as the pre-incarnate Son: Joshua's prostration and the holy-ground instruction evoke divine presence, and the role of leading God's people may be read as a type of Christ. Steen documents Origen's Christological homily alongside his angelic reading in the Commentary on John and Michael identification in surviving Joshua fragments; Theodoret also identifies Michael, drawing on the angelic leadership tradition. These are historically attested alternatives, not proof of any supernatural identity. A canonical typological reading can have theological significance without meeting the standard for predictive prophecy.",
+      "conclusion": "Not an established prediction. Joshua describes an encounter in its own narrative setting, while Hebrews describes salvation through suffering. The proposed identity and thematic link are interpretive extensions, not demonstrated predictive fulfilment or independent evidence of supernatural foreknowledge.",
+      "source_ids": [
+        "messianic",
+        "mp047_josh",
+        "mp047_heb",
+        "mp047_lxx",
+        "mp047_greek",
+        "mp047_steen",
+        "mp047_date"
+      ],
+      "open_questions": [
+        "Exact verse-level textual dating was not independently established; conventional pre-Christian dating of Joshua supports temporal priority.",
+        "The claimant table row was consulted; no separate expanded explanation was identified there. No claim is made to have exhaustively surveyed all patristic sources or independently verified the encounter.",
+        "A thematic allusion in Hebrews is possible, but no direct quotation or independently demonstrated dependence on Joshua 5 was identified."
+      ]
+    },
+    "related_claims": [
+      "MP-040",
+      "MP-046"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-048",
