@@ -11665,7 +11665,7 @@
     "source_group": "messianic",
     "source_number": 65,
     "title": "God identifies Jesus as his beloved child",
-    "source_claim_summary": "The source interprets this passage as referring to the following: God identifies Jesus as his beloved child.",
+    "source_claim_summary": "Entry 65 interprets Psalm 2:7 as a declaration of the beloved Son and cites Matthew 3:17 and Romans 1:4.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -11683,23 +11683,176 @@
         "url": "https://www.biblegateway.com/passage/?search=Romans+1%3A4&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "semantic_equivocation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The king recites a divine royal sonship decree in the enthronement setting; it does not forecast a particular future declaration at baptism or resurrection.",
+            "source_ids": [
+              "ps2b_usccb",
+              "ps2b_calvin"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 2 belongs to pre-Christian Jewish scripture, with its opening attested in pre-Christian Qumran reception; the date of the underlying poem and the date of the proposed specific Christian interpretation must be distinguished.",
+            "source_ids": [
+              "ps2b_usccb",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Royal sonship is not uniquely identifying and the psalm does not specify baptism, a heavenly voice, or resurrection.",
+            "source_ids": [
+              "ps2_text",
+              "ps2b_matt",
+              "ps2b_rom"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The proposed divine designation is not independently testable as divine speech or metaphysical status; a literary use of the title is testable but a different claim.",
+            "source_ids": [
+              "ps2b_matt",
+              "ps2b_rom"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The Christian designation of Jesus as God's Son is textually documented. The supernatural voice and resurrection-based divine appointment are not independently established by the cited texts.",
+            "source_ids": [
+              "ps2b_matt",
+              "ps2b_rom"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Royal adoption at installation differs from a declaration at baptism or sonship in power through resurrection; neither cited event establishes the original royal installation.",
+            "source_ids": [
+              "ps2b_calvin",
+              "ps2b_matt",
+              "ps2b_rom"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Divine royal sonship is an inherited designation, not an unusual prediction of a uniquely identified person.",
+            "source_ids": [
+              "dc_sonship",
+              "ps2b_calvin"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Christian sonship language has an established scriptural background; the cited passages do not independently verify the divine status they assert.",
+            "source_ids": [
+              "ps2b_matt",
+              "ps2b_rom",
+              "dc_sonship"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The claim uses later theological interpretation to fix the referent and occasion of the earlier royal decree, and overlaps with the same decree in MP-066.",
+            "source_ids": [
+              "ps2b_calvin",
+              "ps2b_rom",
+              "messianic"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 2:7 is the king's recitation of a royal sonship decree associated with enthronement on Zion.",
+        "The father-son relation in the Davidic covenant supplies an immediate literary parallel; the language does not require literal divine procreation or ontological deity.",
+        "Matthew places a heavenly declaration at baptism; Romans associates sonship in power with resurrection. The two applications are distinct and neither is the coronation setting of the Psalm.",
+        "The phrase beloved Son is supplied by the New Testament rather than explicitly predicted by Psalm 2:7.",
+        "Different timing of declarations is not necessarily a contradiction: pre-existing sonship and later public recognition or exaltation can be distinguished."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 2",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%202&version=NRSVUE"
+        },
+        {
+          "reference": "2 Samuel 7:12-16",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Samuel%207%3A12-16&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 3:13-17",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%203%3A13-17&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 1:1-7",
+          "url": "https://www.biblegateway.com/passage/?search=Romans%201%3A1-7&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 1:5",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%201%3A5&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The installed king recounts YHWH's declaration of sonship. Matthew reports a voice at Jesus' baptism; Paul describes a Davidic descendant declared Son of God in power through resurrection.",
+      "literary_historical_context": "Psalm 2 is a royal poem portraying resistance to YHWH and his anointed king, installation on Zion, divine sonship, promised dominion, and a warning to rulers. The original royal setting is widely recognized, though the precise monarch and occasion remain unknown. The collapse of the monarchy and the psalm's canonical placement permit later messianic expectation. Pre-Christian Jewish reception of the opening verses in 4Q174 provides a basis for future application, not a prior identification of Jesus or all the specific Christian readings. The Davidic covenant in 2 Samuel 7:14 provides an explicit father-son relationship for the successor; royal adoption is a description of status, not a modern legal adoption procedure. The Calvin Institute exposition situates the decree in ancient royal protocol.",
+      "original_language": "Hebrew beni (my son), hayyom (today) and yelidtikha (I have begotten you) express the decree. Greek huios and gegenneka convey sonship and begetting. Matthew uses agapetos (beloved) rather than repeating the begetting formula. Romans uses horisthentos (designated or appointed) in connection with sonship in power. Neither cited passage explicitly quotes the whole Psalm 2 decree.",
+      "interpretation": "A historical royal-adoption reading explains the original speech without positing a future baptism or resurrection. A Christian reading may see Jesus as the ultimate Davidic Son whose existing status becomes publicly manifest at baptism and whose royal power is inaugurated through resurrection. This does not resolve the historical identification of the original king as Jesus.",
+      "empirical_verification": "The early Christian texts establish belief and proclamation of Jesus' sonship. They are evidence for that belief, not independent documentation of a heavenly voice or divine identity. The historicity of Jesus' baptism can be assessed separately from its supernatural interpretation.",
+      "logical_analysis": "A shared title does not establish a shared referent. The argument must distinguish royal covenant status, a supernatural declaration, and ontological sonship. Matthew and Romans need not contradict each other, because their theological claims need not concern the beginning of sonship. Conversely, treating either as fulfillment of a specific forecast presupposes that the psalm predicted Jesus' declaration, which the original royal context does not establish.",
+      "counterargument": "A Christian canonical reading can treat the historical Davidic king as a pattern of the ultimate Messiah and Jesus' resurrection as his royal enthronement. The Calvin Institute exposition explicitly connects the royal adoption formula and universal dominion to this theological interpretation. Such reception is meaningful even if it is not an independently verified predictive correspondence. Trinitarian interpreters can understand the Son as pre-existent and the two events as distinct manifestations of his role rather than his becoming divine. This addresses an apparent timing tension but not the absence of a specific prediction or independently verified divine declaration.",
+      "conclusion": "Royal sonship is textually present and Christian sonship is genuinely attested, but a specific forecast of Jesus' beloved-son declaration and its fulfillment as supernatural evidence are not established.",
+      "open_questions": [
+        "The precise original royal occasion and the history of early Christological formulations are not settled here.",
+        "No exhaustive review of baptism traditions or metaphysical arguments for divine sonship was performed."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps2_text",
+        "ps2b_usccb",
+        "ps2b_calvin",
+        "ps2b_net",
+        "dc_4q174",
+        "dc_sonship",
+        "ps2b_matt",
+        "ps2b_rom",
+        "dc_samuel",
+        "dc_hebrews",
+        "dc_romans"
+      ]
+    },
+    "related_claims": [
+      "MP-061",
+      "MP-062",
+      "MP-063",
+      "MP-064",
+      "MP-066",
+      "MP-067",
+      "MP-068"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-066",
     "source_group": "messianic",
     "source_number": 66,
     "title": "Jesus' death and rising anticipated",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' death and rising anticipated.",
+    "source_claim_summary": "Entry 66 interprets Psalm 2:7–8 as intimating crucifixion and resurrection and cites Acts 13:29–33.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -11713,23 +11866,168 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+13%3A29-33&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The royal decree concerns sonship and promised inheritance; neither death by crucifixion nor resurrection is predicted in these verses.",
+            "source_ids": [
+              "ps2_text",
+              "ps2b_calvin"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 2 belongs to pre-Christian Jewish scripture, with its opening attested in pre-Christian Qumran reception; the date of the underlying poem and the date of the proposed specific Christian interpretation must be distinguished.",
+            "source_ids": [
+              "ps2b_usccb",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No death, execution method, return from death, burial, or identifying sequence is specified.",
+            "source_ids": [
+              "ps2_text"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Crucifixion and resurrection are distinct potential events, but the claimed prediction supplies no advance conditions for either event.",
+            "source_ids": [
+              "ps2_text",
+              "ps2b_acts"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Execution under Pilate is historically well supported; the resurrection is asserted in Acts with reference to appearances but not independently demonstrated by the cited passage.",
+            "source_ids": [
+              "ps2_trial",
+              "ps2b_acts"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Acts' explicit quotation establishes reception, not a textual prediction of crucifixion or resurrection in Psalm 2:7–8.",
+            "source_ids": [
+              "ps2b_acts",
+              "ps2_text"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The Psalm does not specify the potentially extraordinary outcome of bodily resurrection, so its predictive risk cannot be credited for that event.",
+            "source_ids": [
+              "ps2_text"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Acts explicitly quotes the Psalm to interpret Jesus' raising; dependence of the interpretation is demonstrable without inferring invention of the execution or every reported event.",
+            "source_ids": [
+              "ps2b_acts",
+              "ps2b_lee"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The link requires a retrospective conceptual identification of resurrection with enthronement; the same royal decree is already used in MP-065.",
+            "source_ids": [
+              "ps2b_calvin",
+              "ps2b_acts",
+              "messianic"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 2:7–8 contains no death, crucifixion, burial, or resurrection language.",
+        "Acts 13 reports execution, burial, resurrection and appearances, then explicitly quotes Psalm 2:7 in connection with raising Jesus.",
+        "The verb raise in Acts 13:33 has been read as resurrection or raising up a deliverer; verse 34 explicitly introduces resurrection from death. Neither reading inserts a prediction of crucifixion into Psalm 2.",
+        "A substantive Christian interpretation connects resurrection to royal enthronement; Aquila H. I. Lee's abstract proposes Psalm 2:6 as the missing conceptual link.",
+        "The historical evidence for execution should not be conflated with evidence for resurrection or a predictive reading."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 2",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%202&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 13:16-41",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%2013%3A16-41&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 2:22-36",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%202%3A22-36&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 1:3-4",
+          "url": "https://www.biblegateway.com/passage/?search=Romans%201%3A3-4&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The decree grants royal sonship and offers the nations as inheritance. Acts narrates Jesus' execution and burial, asserts resurrection, and interprets his raising through the royal decree; subsequent verses cite other scriptures.",
+      "literary_historical_context": "Psalm 2 is a royal poem portraying resistance to YHWH and his anointed king, installation on Zion, divine sonship, promised dominion, and a warning to rulers. The original royal setting is widely recognized, though the precise monarch and occasion remain unknown. The collapse of the monarchy and the psalm's canonical placement permit later messianic expectation. Pre-Christian Jewish reception of the opening verses in 4Q174 provides a basis for future application, not a prior identification of Jesus or all the specific Christian readings. Acts presents a speech that reads Israel's scriptures through the Christian proclamation. Its quotation of Psalm 2 is direct evidence of canonical reception, not by itself evidence for the original intent of the earlier poem.",
+      "original_language": "Psalm 2 uses the language of begetting and inheritance, not dying and rising. Acts 13:33 uses anastesas (having raised up); verse 34 explicitly specifies raising from the dead. Whether verse 33 itself denotes resurrection or raising up Jesus as a deliverer, the proposed link rests on interpretation of royal sonship.",
+      "interpretation": "The strongest Christian reading does not have to argue that begetting literally means resurrection: resurrection can be understood as enthronement, with the royal decree defining the new status. The Calvin Institute develops this and Lee's 2012 English abstract identifies the installation in verse 6 as the conceptual bridge. That is a coherent retrospective theological connection, not an explicit prior forecast of crucifixion or bodily resurrection.",
+      "empirical_verification": "Execution under Pilate is supported beyond Acts, including Tacitus' later report. Acts asserts resurrection and witnesses; the cited speech is a textual report and not independent verification of a supernatural event. No exhaustive historical-resurrection investigation is attempted here, because even granting the event would not supply missing predictive content.",
+      "logical_analysis": "If a genuine death and resurrection were demonstrated, the earlier text would still need to anticipate them independently of Acts' interpretation. Royal enthronement can occur without death or resurrection. Inferring a specific prediction merely because the later author quotes the psalm reverses the evidential direction. This also reuses the same royal sonship formula counted in MP-065.",
+      "counterargument": "A Christian canonical reading can treat the historical Davidic king as a pattern of the ultimate Messiah and Jesus' resurrection as his royal enthronement. The Calvin Institute exposition explicitly connects the royal adoption formula and universal dominion to this theological interpretation. Such reception is meaningful even if it is not an independently verified predictive correspondence. Resurrection could be a unique means by which Jesus becomes the eternal Davidic ruler, and a Christian reader can see the earlier decree as having a fuller divine meaning. The proposed fuller meaning is not independently constrained by Psalm 2:7–8 and cannot establish the specific prediction under evaluation.",
+      "conclusion": "Acts provides an explicit and theologically significant application of Psalm 2. Crucifixion and resurrection are not predicted in the cited Psalm verses; their alleged predictive fulfillment is not demonstrated.",
+      "open_questions": [
+        "Lee's English abstract was consulted, not the full Korean article.",
+        "The precise sense of raising in Acts 13:33 is not asserted as uniquely settled; the assessment does not depend on resolving it."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps2_text",
+        "ps2b_usccb",
+        "ps2b_calvin",
+        "ps2b_net",
+        "dc_4q174",
+        "dc_sonship",
+        "ps2b_acts",
+        "ps2b_actsnotes",
+        "ps2b_lee",
+        "ps2b_rom",
+        "ps2_acts2",
+        "ps2_trial"
+      ]
+    },
+    "related_claims": [
+      "MP-061",
+      "MP-062",
+      "MP-063",
+      "MP-064",
+      "MP-065",
+      "MP-067",
+      "MP-068"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-067",
     "source_group": "messianic",
     "source_number": 67,
     "title": "Messiah exercises coercive rule over the nations",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Messiah exercises coercive rule over the nations.",
+    "source_claim_summary": "Entry 67 interprets Psalm 2:8–9 as ruling nations with an iron rod and cites Revelation 2:27, 12:5 and 19:15.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -11751,23 +12049,183 @@
         "url": "https://www.biblegateway.com/passage/?search=Revelation+19%3A15&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "unfulfilled_prediction",
+        "unestablished_eschatological_timing",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "scope_expansion",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Verses 8–9 contain a genuinely prospective royal promise of dominion, conditional in its invitation to ask; future messianic application is plausible, although Jesus-specific intent is not established.",
+            "source_ids": [
+              "ps2_text",
+              "ps2b_calvin"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 2 belongs to pre-Christian Jewish scripture, with its opening attested in pre-Christian Qumran reception; the date of the underlying poem and the date of the proposed specific Christian interpretation must be distinguished.",
+            "source_ids": [
+              "ps2b_usccb",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "The promised scope encompasses the nations and effective authority to subdue opposition; the imagery may be figurative, and no precise date or unique king is supplied.",
+            "source_ids": [
+              "ps2_text",
+              "ps2b_calvin"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Actual universal dominion is in principle observable, but no deadline or evidence that the stated request condition has been met is specified; a purely invisible reign is not independently testable.",
+            "source_ids": [
+              "ps2_text",
+              "ps2b_rev12"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The cited Revelation passages are promises or apocalyptic visions; they do not document historically realized worldwide rule by Jesus.",
+            "source_ids": [
+              "ps2b_rev2",
+              "ps2b_rev12",
+              "ps2b_rev19"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The reuse of the iron-rod image is genuine; the complete promised dominion has not been demonstrated by the cited visions.",
+            "source_ids": [
+              "ps2_text",
+              "ps2b_rev2",
+              "ps2b_rev19"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Actual universal dominion would be a substantial outcome, unlike merely being called king. Its predictive evidential weight cannot be established from the present unmatched claim.",
+            "source_ids": [
+              "ps2_text",
+              "ps2b_calvin"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Revelation reuses the identifiable Psalm imagery; this is evidence of literary reception rather than independent observation of the predicted dominion.",
+            "source_ids": [
+              "ps2b_revnet",
+              "ps2b_rev19"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Treating present invisible authority or an indefinitely future consummation as completed fulfillment leaves the claimed event without demonstrated occurrence.",
+            "source_ids": [
+              "ps2b_calvin",
+              "ps2b_rev12",
+              "beast_authority_heb2"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Unlike several other Psalm 2 claims, verses 8–9 contain an actual forward-looking royal promise; the prospective element should be credited.",
+        "The promise concerns the nations as inheritance and effective authority over opponents, not only a king's title.",
+        "Revelation 2:26–27 promises authority over nations to victorious believers, not exclusively Jesus; the authority is delegated from the Father through Jesus.",
+        "Revelation 12:5 describes the child as destined to rule and caught up to God's throne; the destination of rule is not reported as completed earthly government.",
+        "Revelation 19:15 appears within an apocalyptic vision of judgment rather than an independently documented historical account.",
+        "Hebrews 2:8 explicitly acknowledges that universal subjection is not yet visible; 1 Corinthians 15:24–28 similarly describes a process culminating in the defeat of enemies."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 2",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%202&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 2:18-29",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation%202%3A18-29&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 12:1-12",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation%2012%3A1-12&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 19:11-21",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation%2019%3A11-21&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 2:5-9",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%202%3A5-9&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15:24-28",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A24-28&version=NRSVUE"
+        }
+      ],
+      "text_summary": "YHWH offers the king the nations and coercive authority. Revelation uses the iron-scepter image for victorious believers, the male child, and the heavenly rider. Other New Testament texts distinguish present exaltation and eventual universal subjection.",
+      "literary_historical_context": "Psalm 2 is a royal poem portraying resistance to YHWH and his anointed king, installation on Zion, divine sonship, promised dominion, and a warning to rulers. The original royal setting is widely recognized, though the precise monarch and occasion remain unknown. The collapse of the monarchy and the psalm's canonical placement permit later messianic expectation. Pre-Christian Jewish reception of the opening verses in 4Q174 provides a basis for future application, not a prior identification of Jesus or all the specific Christian readings. The ancient royal imagery of shattering pottery can signify effective punitive rule without requiring literal iron weapons. The Calvin exposition identifies ancient Near Eastern royal imagery and the political scope of the promise. Universal royal language may function as idealized rhetoric rather than a precise prediction of modern nation-states.",
+      "original_language": "The Masoretic vocalization is commonly rendered break or smash; the Septuagint reads poimaneis, shepherd or rule. Revelation follows the Greek shepherd terminology, including the iron-scepter motif; the NET notes explicitly recognize this lexical connection. Both traditions preserve the image of effective rule and judgment.",
+      "interpretation": "A prospective royal grant is distinguishable from a mere title. Christian interpreters may understand universal authority as already inaugurated through resurrection, later manifest at the consummation, with the saints participating in it. The promise's invitation to ask and absence of an explicit deadline prevent a blanket claim that every possible future reading is already falsified.",
+      "empirical_verification": "None of the three citations establishes observed universal political rule by Jesus. Revelation 2 gives a conditional promise to believers, Revelation 12 depicts a destined ruler in visionary language, and Revelation 19 depicts future or symbolically interpreted judgment. Hebrews acknowledges the lack of visible universal subjection. Worldwide religious influence or allegiance of some followers is not equivalent to actual dominion over all opposing nations.",
+      "logical_analysis": "This claim should distinguish (1) a royal promise, (2) its later messianic identification, and (3) the realized outcome. A future expectation cannot be counted as completed fulfillment, while the lack of a deadline does not justify declaring it definitively failed. A claim of hidden spiritual rule is a different empirical proposition from visibly exercised authority. Revelation's literary reuse of the iron-scepter image establishes dependence of the imagery, not independent fulfillment. Granting MP-064's king title would not establish this outcome.",
+      "counterargument": "A Christian canonical reading can treat the historical Davidic king as a pattern of the ultimate Messiah and Jesus' resurrection as his royal enthronement. The Calvin Institute exposition explicitly connects the royal adoption formula and universal dominion to this theological interpretation. Such reception is meaningful even if it is not an independently verified predictive correspondence. The already/not-yet reading is grounded in Christian scripture itself, not necessarily an ad hoc modern excuse. If it is adopted, however, full visible dominion remains an outstanding expectation rather than completed evidence. Even if heavenly enthronement is accepted within the tradition, its supernatural reality requires independent justification to count as public evidence.",
+      "conclusion": "A prospective royal promise is present, and Revelation reuses its language. Universal dominion is not demonstrated as a completed event; the future interpretation remains pending rather than established or conclusively falsified.",
+      "open_questions": [
+        "Whether the original royal language was idealized rhetoric or intended as literal universal sovereignty remains interpretive.",
+        "The prayer/request condition, timing, and proposed observable fulfillment remain insufficiently established.",
+        "No exhaustive study of preterist, futurist, historicist and idealist readings of Revelation was performed."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps2_text",
+        "ps2b_usccb",
+        "ps2b_calvin",
+        "ps2b_net",
+        "dc_4q174",
+        "dc_sonship",
+        "ps2b_rev2",
+        "ps2b_rev12",
+        "ps2b_rev19",
+        "ps2b_revnet",
+        "beast_authority_heb2",
+        "beast_authority_1cor15"
+      ]
+    },
+    "related_claims": [
+      "MP-061",
+      "MP-062",
+      "MP-063",
+      "MP-064",
+      "MP-065",
+      "MP-066",
+      "MP-068"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-068",
     "source_group": "messianic",
     "source_number": 68,
     "title": "Eternal life through trust in Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Eternal life through trust in Jesus.",
+    "source_claim_summary": "Entry 68 interprets Psalm 2:12 as life through faith in him and cites John 20:31. The derivative title specifies eternal life, which is not explicit in either cited verse.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -11781,16 +12239,155 @@
         "url": "https://www.biblegateway.com/passage/?search=John+20%3A31&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "translation_dependency",
+        "semantic_equivocation",
+        "scope_expansion",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The ending warns rulers and blesses those taking refuge; it does not specifically predict that faith in a future Messiah will confer eternal life.",
+            "source_ids": [
+              "ps2b_net",
+              "ps2b_usccb"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 2 belongs to pre-Christian Jewish scripture, with its opening attested in pre-Christian Qumran reception; the date of the underlying poem and the date of the proposed specific Christian interpretation must be distinguished.",
+            "source_ids": [
+              "ps2b_usccb",
+              "dc_4q174",
+              "dc_sonship"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The referent of the pronoun and the difficult homage clause admit differing readings; eternal life, timing, and a specific future agent are not stated.",
+            "source_ids": [
+              "ps2b_ps12",
+              "ps2b_net"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A general blessing is not a prospective test of a specified future grant of eternal life.",
+            "source_ids": [
+              "ps2_text",
+              "ps2b_ps12"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "John's statement describes its persuasive purpose and promised life in Jesus' name, not independently documented eternal life.",
+            "source_ids": [
+              "ps2b_john"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Seeking protection from royal or divine anger is not equivalent to the Johannine promise of life in Jesus' name.",
+            "source_ids": [
+              "ps2b_calvin",
+              "ps2b_john"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Seeking protection through loyalty or trust is a widespread religious theme, not a uniquely identifying prediction.",
+            "source_ids": [
+              "ps2b_net",
+              "ps2b_calvin"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The canonical thematic connection is plausible, but direct dependence of John 20:31 on Psalm 2:12 is not established; neither text independently verifies the supernatural outcome.",
+            "source_ids": [
+              "ps2b_john",
+              "ps2b_ps12"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "A later promise of life cannot itself verify a prior promise of protection, and the claimed eternal-life meaning is supplied retrospectively.",
+            "source_ids": [
+              "ps2b_net",
+              "ps2b_john",
+              "messianic"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "The original entry says life through faith; the derivative title explicitly adds eternal life. Preserve the difference rather than attributing the stronger wording to the claimant.",
+        "Psalm 2:10–12 addresses rulers and warns of destruction from divine anger. The closing blessing concerns refuge and protection.",
+        "The Hebrew expression commonly translated kiss the son is disputed. NRSVUE renders homage to his feet, NET sincere homage, and the Septuagint refers to accepting instruction.",
+        "The NET notes understand the pronoun as referring to YHWH; other translations and readings may associate it with the royal son. Neither establishes Jesus as the specific referent.",
+        "John 20:31 states the Gospel's purpose and promises life through belief; it does not report anyone receiving demonstrable eternal life."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 2:10-12",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%202%3A10-12&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 34:8",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2034%3A8&version=NRSVUE"
+        },
+        {
+          "reference": "John 20:29-31",
+          "url": "https://www.biblegateway.com/passage/?search=John%2020%3A29-31&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The royal poem concludes with a warning and blessing for those seeking refuge. John explains that the narrative is written to elicit or sustain faith in Jesus and life in his name.",
+      "literary_historical_context": "Psalm 2 is a royal poem portraying resistance to YHWH and his anointed king, installation on Zion, divine sonship, promised dominion, and a warning to rulers. The original royal setting is widely recognized, though the precise monarch and occasion remain unknown. The collapse of the monarchy and the psalm's canonical placement permit later messianic expectation. Pre-Christian Jewish reception of the opening verses in 4Q174 provides a basis for future application, not a prior identification of Jesus or all the specific Christian readings. The closing appeal concerns the choice facing resistant rulers and others who seek protection. The Calvin exposition interprets refuge as trust in divine royal protection; the NET notes place homage in the setting of vassal loyalty.",
+      "original_language": "Hebrew nashqu bar admits disputed interpretations, including Aramaic bar as son or a Hebrew purity-related reading; NRSVUE uses an emended feet reading. The Septuagint has draxasthe paideias, taking hold of instruction, and identifies the Lord's anger. The concluding blessing uses the idiom of taking refuge (chasah). Neither eternal life nor an explicit name of Jesus occurs. John uses zoe (life); the adjective eternal is not explicit in John 20:31, though eternal life is a broader Johannine theme.",
+      "interpretation": "The ordinary royal context concerns safety through allegiance rather than a prediction of postmortem life. A Christian reader may connect trust in YHWH and his anointed king to Johannine salvation through Christ. That theological extension is not the same as the specific claim being present in the original passage.",
+      "empirical_verification": "The Gospel's stated purpose attests the author's invitation to believe and promise of life. It does not supply independent evidence that believers have obtained eternal life. A present spiritual-life interpretation likewise requires distinguishing subjective or theological claims from independently verifiable immortality.",
+      "logical_analysis": "The proposed correspondence shifts protection to salvation and a general blessing to an allegedly fulfilled event. Even granting kiss the son and a royal referent, the promise is not a prediction that a named future person will grant everlasting life. The two texts can express related beliefs without one documenting the fulfillment of the other. Direct literary borrowing is not assumed where the New Testament does not quote the earlier verse.",
+      "counterargument": "A Christian canonical reading can treat the historical Davidic king as a pattern of the ultimate Messiah and Jesus' resurrection as his royal enthronement. The Calvin Institute exposition explicitly connects the royal adoption formula and universal dominion to this theological interpretation. Such reception is meaningful even if it is not an independently verified predictive correspondence. John may intend life in its rich theological sense, including eternal life, and a Christian canonical reader can understand refuge in the divine king as anticipating salvation. The additional meaning still depends on theological interpretation rather than a constrained prediction and independently demonstrated outcome.",
+      "conclusion": "The refuge blessing and Johannine life promise are related at the thematic level, but neither a specific prediction of eternal life through Jesus nor verified fulfillment is established.",
+      "open_questions": [
+        "The Hebrew homage clause and pronoun referent remain disputed; no preferred reconstruction is asserted as definitive.",
+        "No exhaustive study of Johannine intertextuality or the theology of eternal life was undertaken."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps2_text",
+        "ps2b_usccb",
+        "ps2b_calvin",
+        "ps2b_net",
+        "dc_4q174",
+        "dc_sonship",
+        "ps2b_john",
+        "ps2b_ps12"
+      ]
+    },
+    "related_claims": [
+      "MP-061",
+      "MP-062",
+      "MP-063",
+      "MP-064",
+      "MP-065",
+      "MP-066",
+      "MP-067"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-069",
