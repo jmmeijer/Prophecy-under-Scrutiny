@@ -2465,5 +2465,50 @@
     "title": "2 Kings 25 (NRSVUE; NET)",
     "url": "https://www.biblegateway.com/passage/?search=2+Kings+25&version=NRSVUE%3BNET",
     "access_note": "Search excerpt consulted; Zedekiah and fall of Jerusalem."
+  },
+  "mp022_ex": {
+    "title": "Exodus 3:9–17 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Exodus+3%3A9-17&version=NRSVUE",
+    "access_note": "Passage and translation footnotes retrieved 2026-12-10; Moses' commission, name and promised deliverance."
+  },
+  "mp022_j4": {
+    "title": "John 4:4–26 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+4%3A4-26&version=NRSVUE",
+    "access_note": "Passage and footnote to 4:26 retrieved 2026-12-10."
+  },
+  "mp022_j8": {
+    "title": "John 8:47–59 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+8%3A47-59&version=NRSVUE",
+    "access_note": "Full cited context retrieved 2026-12-10."
+  },
+  "mp022_j9": {
+    "title": "John 9 (RSV; NRSVUE; NKJV; NIV)",
+    "url": "https://www.biblegateway.com/passage/?search=John+9&version=RSV%3BNRSVUE%3BNKJV%3BNIV",
+    "access_note": "NRSVUE section, including 9:8–9, retrieved 2026-12-10; single-translation range request failed, parallel page succeeded."
+  },
+  "mp022_lxx": {
+    "title": "BiblIndex — Exodus 3, Septuagint",
+    "url": "https://dapytains.biblindex.org/en/bible/septuaginta/ex-3",
+    "access_note": "Greek text excerpt consulted, including 3:14 and its repeated designation."
+  },
+  "mp022_j8gr": {
+    "title": "Bible Hub — John 8:58 Greek Text Analysis",
+    "url": "https://biblehub.com/text/john/8-58.htm",
+    "access_note": "Greek text and morphological excerpt consulted."
+  },
+  "mp022_j9gr": {
+    "title": "Bible Hub — John 9:9 Interlinear",
+    "url": "https://www.biblehub.com/interlinear/john/9-9.htm",
+    "access_note": "Interlinear search excerpt consulted; ordinary self-identification comparison."
+  },
+  "mp022_wallis": {
+    "title": "Ian Wallis — Difficult text: John 14.6 – is Jesus the only way? (2021), Theology",
+    "url": "https://journals.sagepub.com/doi/10.1177/0040571X211043174",
+    "access_note": "Relevant full-text paragraphs consulted; argues for intentional divine self-designation in John and distinguishes ordinary self-reference. Discusses Isaiah and Exodus backgrounds."
+  },
+  "mp022_hebrew": {
+    "title": "Lemma — Exodus 3:14 Hebrew interlinear",
+    "url": "https://lemma.gebible.app/v/exodus/3/14",
+    "access_note": "Search excerpt identifies Masoretic and Septuagint text; Hebrew interpretation supported by NRSVUE footnotes and Wallis; not an independent manuscript dating source."
   }
 }
