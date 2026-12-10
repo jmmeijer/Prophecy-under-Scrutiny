@@ -81,6 +81,15 @@ try{
     assert.ok(await page.locator('[data-scripture-role="prediction"]').getByText('Genesis 3:15').isVisible());
     assert.ok(await page.locator('[data-scripture-role="claimed-fulfilment"]').getByText('Galatians 4:4-5').isVisible());
     await noOverflow(page);
+    // Regression: summaries are not capped at three findings.
+    const extendedSummary=claims.find(c=>c.id==='MP-049');
+    assert.ok(extendedSummary.analysis.key_findings.length>3,'Regression fixture must exceed the former limit');
+    await page.goto(base+'claims/MP-049/');
+    const findingItems=page.locator('#key-findings .key-findings-list > li');
+    assert.equal(await findingItems.count(),extendedSummary.analysis.key_findings.length,'All findings must render');
+    assert.deepEqual(await findingItems.allTextContents(),extendedSummary.analysis.key_findings,'Finding text and order must be preserved');
+    for(const item of await findingItems.all())assert.ok(await item.isVisible(),'Finding is hidden');
+    await noOverflow(page);
     await page.goto(base+'claims/LD-018/');
     const issue=page.locator('details[data-issue="circular_reasoning"]');
     await issue.locator('summary').click();
