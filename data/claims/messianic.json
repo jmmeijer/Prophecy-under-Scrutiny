@@ -7292,7 +7292,7 @@
     "source_group": "messianic",
     "source_number": 42,
     "title": "Jesus identified as the expected prophet",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus identified as the expected prophet.",
+    "source_claim_summary": "The claimant connects the promised prophet in Deuteronomy 18:15 to the crowd's identification of Jesus in John 6:14 after the feeding narrative.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -7306,23 +7306,151 @@
         "url": "https://www.biblegateway.com/passage/?search=John+6%3A14&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "retrospective_interpretation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The promise is prospective and pre-Christian Qumran reception supplies evidence of a specific future-prophet expectation, though the original context also supports a continuing office.",
+            "source_ids": [
+              "mosaic_deut",
+              "mosaic_stenschke",
+              "balaam_4q"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The underlying Deuteronomy text and its first-century BCE reception in 4Q175 precede Jesus; this does not establish Mosaic authorship or a Jesus-specific interpretation.",
+            "source_ids": [
+              "balaam_4q",
+              "mosaic_stenschke"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Israelite origin and likeness to Moses identify a broad role rather than a unique individual or date.",
+            "source_ids": [
+              "mosaic_deut",
+              "mosaic_stenschke"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The verse gives no time limit or uniquely testable identification conditions; the wider law supplies a test for specific prophetic utterances.",
+            "source_ids": [
+              "mosaic_deut"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The crowd's reported recognition and miraculous feeding are not independently established by the cited narrative.",
+            "source_ids": [
+              "messianic",
+              "mosaic_stenschke"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The reported identification is a textual correspondence but does not independently establish that Jesus meets the divine appointment and Mosaic likeness conditions.",
+            "source_ids": [
+              "mosaic_deut",
+              "mosaic_stenschke"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The correspondence follows a widely available prophetic category rather than a distinctive, independently specified outcome.",
+            "source_ids": [
+              "mosaic_oxford",
+              "mosaic_stenschke"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John's depiction invokes a scriptural expectation and may reflect real popular expectation, but independence of the narrated event from literary shaping is not established.",
+            "source_ids": [
+              "mosaic_stenschke"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Existing prophetic traditions, pre-Christian expectation and subsequent Christian interpretation provide an alternative explanation of the association without requiring supernatural prediction.",
+            "source_ids": [
+              "mosaic_oxford",
+              "mosaic_stenschke",
+              "balaam_4q"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Deuteronomy promises a prophet from among Israel to mediate divine speech. John depicts a crowd identifying Jesus as the expected prophet after the feeding sign and then seeking to make him king.",
+        "A crowd's designation is a reception claim, not proof that the referent of Deuteronomy was Jesus. John 7 also distinguishes competing identifications.",
+        "These four claims share a single literary unit; pre-Christian reception is real but does not independently identify Jesus."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Deuteronomy 18:9-22",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2018%3A9-22&version=NRSVUE"
+        },
+        {
+          "reference": "Deuteronomy 34:9-12",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2034%3A9-12&version=NRSVUE"
+        },
+        {
+          "reference": "John 6:14",
+          "url": "https://www.biblegateway.com/passage/?search=John+6%3A14&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Deuteronomy promises a prophet from among Israel to mediate divine speech. John depicts a crowd identifying Jesus as the expected prophet after the feeding sign and then seeking to make him king.",
+      "literary_historical_context": "Deuteronomy 18:9–22 contrasts prohibited divination with authorized prophetic mediation after the Horeb request. Its immediate legal setting and provisions for false prophets support an ongoing office. Deuteronomy 34:9–12 both records Joshua's succession and distinguishes Moses from subsequent prophets. This tension supports the later expectation of an exceptional prophet without requiring that the original law exclusively predicted one person. Pre-Christian 4Q175 quotes Deuteronomy 18:18–19 without explicit commentary; 1QS IX anticipates a prophet alongside priestly and Israelite messiahs. These attest a prior expectation, not a consensus that the prophet is identical with the royal Messiah or Jesus.",
+      "original_language": "The Hebrew term nabi designates a prophet, and the comparison with Moses specifies likeness rather than an explicit personal name. The singular is compatible with an exemplary office or particular individual; context and reception must decide. The text does not provide a chronological marker for the figure.",
+      "interpretation": "A crowd's designation is a reception claim, not proof that the referent of Deuteronomy was Jesus. John 7 also distinguishes competing identifications.",
+      "empirical_verification": "The crowd's reported recognition and miraculous feeding are not independently established by the cited narrative. The reported identification is a textual correspondence but does not independently establish that Jesus meets the divine appointment and Mosaic likeness conditions.",
+      "logical_analysis": "Recognizing someone under a known religious category does not establish the category's truth or unique applicability. The four claimant entries derive from one passage and must not be added as independent predictions.",
+      "counterargument": "A Christian reading can appeal to Deuteronomy 34's distinction of Moses and to the independently documented expectation of a future prophet, then argue that Jesus uniquely embodies the role. These points make the interpretation historically intelligible, but the uniqueness and divine authorization require evidence independent of the interpretation itself. The assessment does not claim that the original office reading rules out every later theological application.",
+      "conclusion": "The pre-Christian expectation is credited where relevant. A crowd's designation is a reception claim, not proof that the referent of Deuteronomy was Jesus. John 7 also distinguishes competing identifications. The claimed fulfilment and independent evidential value are not established.",
+      "source_ids": [
+        "messianic",
+        "mosaic_deut",
+        "mosaic_end",
+        "mosaic_oxford",
+        "mosaic_stenschke",
+        "balaam_4q",
+        "balaam_collins"
+      ],
+      "open_questions": [
+        "More detailed examination of the manuscript evidence and composition history could clarify the relationship between the ongoing office and later individual expectation.",
+        "Direct combined BibleGateway retrieval failed; indexed passage results and opened scholarly discussions were used. Further primary-text and full-text checks remain desirable."
+      ]
+    },
+    "related_claims": [
+      "MP-041",
+      "MP-043",
+      "MP-044",
+      "MP-045"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-043",
     "source_group": "messianic",
     "source_number": 43,
     "title": "Belief in Moses linked to belief in Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Belief in Moses linked to belief in Jesus.",
+    "source_claim_summary": "The claimant treats Deuteronomy 18:15–16 as forecasting the assertion in John 5:45–47 that belief in Moses should lead to belief in Jesus.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -7336,23 +7464,152 @@
         "url": "https://www.biblegateway.com/passage/?search=John+5%3A45-47&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "retrospective_interpretation",
+        "unsupported_necessity_claim"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The shared promise is prospective, but these verses do not predict a future dispute in which belief in Moses is equated with belief in Jesus.",
+            "source_ids": [
+              "mosaic_deut",
+              "mosaic_stenschke",
+              "balaam_4q"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The underlying Deuteronomy text and its first-century BCE reception in 4Q175 precede Jesus; this does not establish Mosaic authorship or a Jesus-specific interpretation.",
+            "source_ids": [
+              "balaam_4q",
+              "mosaic_stenschke"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The cited verses neither name Jesus nor predict the argument attributed to him in John.",
+            "source_ids": [
+              "mosaic_deut",
+              "mosaic_stenschke"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A normative demand to heed a prophet is not a prediction that people will believe a later claimant or utter a particular statement.",
+            "source_ids": [
+              "mosaic_deut"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "No independent evidence establishes that Moses wrote specifically about Jesus or that the reported exchange occurred as narrated.",
+            "source_ids": [
+              "messianic",
+              "mosaic_stenschke"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "John asserts the conclusion rather than reporting an independently identified event predicted by Deuteronomy 18:15–16.",
+            "source_ids": [
+              "mosaic_deut",
+              "mosaic_stenschke"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The correspondence follows a widely available prophetic category rather than a distinctive, independently specified outcome.",
+            "source_ids": [
+              "mosaic_oxford",
+              "mosaic_stenschke"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The alleged match is an explicit appeal to the writings of Moses by the later text; the assertion of correspondence is not independent of the scriptural tradition.",
+            "source_ids": [
+              "mosaic_stenschke"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Existing prophetic traditions, pre-Christian expectation and subsequent Christian interpretation provide an alternative explanation of the association without requiring supernatural prediction.",
+            "source_ids": [
+              "mosaic_oxford",
+              "mosaic_stenschke",
+              "balaam_4q"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Deuteronomy commands Israel to heed a prophet and recalls the request at Horeb for mediated revelation. John attributes to Jesus an accusation that his opponents do not believe Moses, who wrote about him.",
+        "The statement in John is evidence for Johannine interpretation of Moses, not independent evidence that Moses anticipated Jesus. It does not explicitly quote this Deuteronomy passage.",
+        "These four claims share a single literary unit; pre-Christian reception is real but does not independently identify Jesus."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Deuteronomy 18:9-22",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2018%3A9-22&version=NRSVUE"
+        },
+        {
+          "reference": "Deuteronomy 34:9-12",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2034%3A9-12&version=NRSVUE"
+        },
+        {
+          "reference": "John 5:45-47",
+          "url": "https://www.biblegateway.com/passage/?search=John+5%3A45-47&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Deuteronomy commands Israel to heed a prophet and recalls the request at Horeb for mediated revelation. John attributes to Jesus an accusation that his opponents do not believe Moses, who wrote about him.",
+      "literary_historical_context": "Deuteronomy 18:9–22 contrasts prohibited divination with authorized prophetic mediation after the Horeb request. Its immediate legal setting and provisions for false prophets support an ongoing office. Deuteronomy 34:9–12 both records Joshua's succession and distinguishes Moses from subsequent prophets. This tension supports the later expectation of an exceptional prophet without requiring that the original law exclusively predicted one person. Pre-Christian 4Q175 quotes Deuteronomy 18:18–19 without explicit commentary; 1QS IX anticipates a prophet alongside priestly and Israelite messiahs. These attest a prior expectation, not a consensus that the prophet is identical with the royal Messiah or Jesus.",
+      "original_language": "The Hebrew term nabi designates a prophet, and the comparison with Moses specifies likeness rather than an explicit personal name. The singular is compatible with an exemplary office or particular individual; context and reception must decide. The text does not provide a chronological marker for the figure.",
+      "interpretation": "The statement in John is evidence for Johannine interpretation of Moses, not independent evidence that Moses anticipated Jesus. It does not explicitly quote this Deuteronomy passage.",
+      "empirical_verification": "No independent evidence establishes that Moses wrote specifically about Jesus or that the reported exchange occurred as narrated. John asserts the conclusion rather than reporting an independently identified event predicted by Deuteronomy 18:15–16.",
+      "logical_analysis": "When the assertion that Moses wrote about Jesus is used as proof of that very proposition, the argument begs the question. An independently established identification is needed before the obligation to heed the prophet can be transferred to Jesus.",
+      "counterargument": "A Christian reading can appeal to Deuteronomy 34's distinction of Moses and to the independently documented expectation of a future prophet, then argue that Jesus uniquely embodies the role. These points make the interpretation historically intelligible, but the uniqueness and divine authorization require evidence independent of the interpretation itself. The assessment does not claim that the original office reading rules out every later theological application.",
+      "conclusion": "The pre-Christian expectation is credited where relevant. The statement in John is evidence for Johannine interpretation of Moses, not independent evidence that Moses anticipated Jesus. It does not explicitly quote this Deuteronomy passage. The claimed fulfilment and independent evidential value are not established.",
+      "source_ids": [
+        "messianic",
+        "mosaic_deut",
+        "mosaic_end",
+        "mosaic_oxford",
+        "mosaic_stenschke",
+        "balaam_4q",
+        "balaam_collins"
+      ],
+      "open_questions": [
+        "More detailed examination of the manuscript evidence and composition history could clarify the relationship between the ongoing office and later individual expectation.",
+        "Direct combined BibleGateway retrieval failed; indexed passage results and opened scholarly discussions were used. Further primary-text and full-text checks remain desirable."
+      ]
+    },
+    "related_claims": [
+      "MP-041",
+      "MP-042",
+      "MP-044",
+      "MP-045"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-044",
     "source_group": "messianic",
     "source_number": 44,
     "title": "Jesus speaks God's message as his envoy",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus speaks God's message as his envoy.",
+    "source_claim_summary": "The claimant links Deuteronomy 18:18, in which God commissions a prophet to speak his words, to Jesus' reported statement in John 8:28–29 about speaking as the Father taught him.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -7366,23 +7623,152 @@
         "url": "https://www.biblegateway.com/passage/?search=John+8%3A28%2C+29&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The verse prospectively describes the role of a prophet; the later expectation of an individual prophet is independently attested, but the role is not unique to Jesus.",
+            "source_ids": [
+              "mosaic_deut",
+              "mosaic_stenschke",
+              "balaam_4q"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The underlying Deuteronomy text and its first-century BCE reception in 4Q175 precede Jesus; this does not establish Mosaic authorship or a Jesus-specific interpretation.",
+            "source_ids": [
+              "balaam_4q",
+              "mosaic_stenschke"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Speaking a deity's words is a defining feature of the prophetic office, not a distinctive identifying marker or date.",
+            "source_ids": [
+              "mosaic_deut",
+              "mosaic_stenschke"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Divine origin of speech is not independently observable as such; Deuteronomy 18:20–22 instead provides a concrete test for specific predictive utterances.",
+            "source_ids": [
+              "mosaic_deut"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The assertion that the Father taught Jesus does not independently verify supernatural communication.",
+            "source_ids": [
+              "messianic",
+              "mosaic_stenschke"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "A reported claim of divine commissioning matches the broad role linguistically but does not verify that commission actually occurred.",
+            "source_ids": [
+              "mosaic_deut",
+              "mosaic_stenschke"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The correspondence follows a widely available prophetic category rather than a distinctive, independently specified outcome.",
+            "source_ids": [
+              "mosaic_oxford",
+              "mosaic_stenschke"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The verses reflect the scriptural category of divine agency, but direct quotation of Deuteronomy 18:18 is not explicit and independent confirmation of the divine commission is lacking.",
+            "source_ids": [
+              "mosaic_stenschke"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Existing prophetic traditions, pre-Christian expectation and subsequent Christian interpretation provide an alternative explanation of the association without requiring supernatural prediction.",
+            "source_ids": [
+              "mosaic_oxford",
+              "mosaic_stenschke",
+              "balaam_4q"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Deuteronomy describes a divinely commissioned messenger. John reports Jesus describing his teaching and mission as dependent on the Father.",
+        "Many Israelite prophets are represented as conveying divine messages. Jesus' claim can fit the category without uniquely identifying him as the expected prophet.",
+        "These four claims share a single literary unit; pre-Christian reception is real but does not independently identify Jesus."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Deuteronomy 18:9-22",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2018%3A9-22&version=NRSVUE"
+        },
+        {
+          "reference": "Deuteronomy 34:9-12",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2034%3A9-12&version=NRSVUE"
+        },
+        {
+          "reference": "John 8:28, 29",
+          "url": "https://www.biblegateway.com/passage/?search=John+8%3A28%2C+29&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Deuteronomy describes a divinely commissioned messenger. John reports Jesus describing his teaching and mission as dependent on the Father.",
+      "literary_historical_context": "Deuteronomy 18:9–22 contrasts prohibited divination with authorized prophetic mediation after the Horeb request. Its immediate legal setting and provisions for false prophets support an ongoing office. Deuteronomy 34:9–12 both records Joshua's succession and distinguishes Moses from subsequent prophets. This tension supports the later expectation of an exceptional prophet without requiring that the original law exclusively predicted one person. Pre-Christian 4Q175 quotes Deuteronomy 18:18–19 without explicit commentary; 1QS IX anticipates a prophet alongside priestly and Israelite messiahs. These attest a prior expectation, not a consensus that the prophet is identical with the royal Messiah or Jesus.",
+      "original_language": "The Hebrew term nabi designates a prophet, and the comparison with Moses specifies likeness rather than an explicit personal name. The singular is compatible with an exemplary office or particular individual; context and reception must decide. The text does not provide a chronological marker for the figure.",
+      "interpretation": "Many Israelite prophets are represented as conveying divine messages. Jesus' claim can fit the category without uniquely identifying him as the expected prophet.",
+      "empirical_verification": "The assertion that the Father taught Jesus does not independently verify supernatural communication. A reported claim of divine commissioning matches the broad role linguistically but does not verify that commission actually occurred.",
+      "logical_analysis": "Self-attestation or its literary report does not independently establish supernatural authorization. The claimed role overlaps MP-042 and cannot be counted again as a distinct oracle.",
+      "counterargument": "A Christian reading can appeal to Deuteronomy 34's distinction of Moses and to the independently documented expectation of a future prophet, then argue that Jesus uniquely embodies the role. These points make the interpretation historically intelligible, but the uniqueness and divine authorization require evidence independent of the interpretation itself. The assessment does not claim that the original office reading rules out every later theological application.",
+      "conclusion": "The pre-Christian expectation is credited where relevant. Many Israelite prophets are represented as conveying divine messages. Jesus' claim can fit the category without uniquely identifying him as the expected prophet. The claimed fulfilment and independent evidential value are not established.",
+      "source_ids": [
+        "messianic",
+        "mosaic_deut",
+        "mosaic_end",
+        "mosaic_oxford",
+        "mosaic_stenschke",
+        "balaam_4q",
+        "balaam_collins"
+      ],
+      "open_questions": [
+        "More detailed examination of the manuscript evidence and composition history could clarify the relationship between the ongoing office and later individual expectation.",
+        "Direct combined BibleGateway retrieval failed; indexed passage results and opened scholarly discussions were used. Further primary-text and full-text checks remain desirable."
+      ]
+    },
+    "related_claims": [
+      "MP-041",
+      "MP-042",
+      "MP-043",
+      "MP-045"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-045",
     "source_group": "messianic",
     "source_number": 45,
     "title": "Accountability for rejecting Jesus' message",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Accountability for rejecting Jesus' message.",
+    "source_claim_summary": "The claimant connects Deuteronomy 18:19's warning of divine accountability to Acts 3:22–23, which explicitly applies the prophet passage to Jesus.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -7396,16 +7782,157 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+3%3A22-23&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "undefined_measurement"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The underlying prophet promise is prospective, but the cited verse is a conditional warning, not an unconditional forecast of a verifiable punishment or of Jesus' identity.",
+            "source_ids": [
+              "mosaic_deut",
+              "mosaic_stenschke",
+              "balaam_4q"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The underlying Deuteronomy text and its first-century BCE reception in 4Q175 precede Jesus; this does not establish Mosaic authorship or a Jesus-specific interpretation.",
+            "source_ids": [
+              "balaam_4q",
+              "mosaic_stenschke"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The original warning specifies no independently measurable punishment, time or named recipient.",
+            "source_ids": [
+              "mosaic_deut",
+              "mosaic_stenschke"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Neither the original accountability formula nor the citation in Acts establishes a deadline or observable outcome for rejecting Jesus.",
+            "source_ids": [
+              "mosaic_deut"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Acts pronounces a sanction; it does not independently report that divine punishment occurred to identifiable rejecters.",
+            "source_ids": [
+              "messianic",
+              "mosaic_stenschke"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The later citation is an application of the warning, not an observed fulfilment of the punishment, and its wording differs from the source.",
+            "source_ids": [
+              "mosaic_deut",
+              "mosaic_stenschke",
+              "mosaic_composite"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The correspondence follows a widely available prophetic category rather than a distinctive, independently specified outcome.",
+            "source_ids": [
+              "mosaic_oxford",
+              "mosaic_stenschke"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Acts explicitly cites and reworks Deuteronomy; the later formulation is literarily dependent on the source, regardless of the disputed additional source.",
+            "source_ids": [
+              "mosaic_stenschke",
+              "mosaic_composite"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Existing prophetic traditions, pre-Christian expectation and subsequent Christian interpretation provide an alternative explanation of the association without requiring supernatural prediction.",
+            "source_ids": [
+              "mosaic_oxford",
+              "mosaic_stenschke",
+              "balaam_4q"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Deuteronomy warns that God will hold those who ignore his prophet accountable. Acts applies the text to Jesus and expresses the sanction as removal from the people.",
+        "Acts 3:23 intensifies or specifies the sanction relative to Deuteronomy 18:19. The standard composite-source proposal is Leviticus 23:29; the Cambridge article argues instead for Numbers 15:30–31. Neither solution makes the citation a fulfilled event.",
+        "These four claims share a single literary unit; pre-Christian reception is real but does not independently identify Jesus."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Deuteronomy 18:9-22",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2018%3A9-22&version=NRSVUE"
+        },
+        {
+          "reference": "Deuteronomy 34:9-12",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2034%3A9-12&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 3:22-23",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+3%3A22-23&version=NRSVUE"
+        },
+        {
+          "reference": "Numbers 15:30-31",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers%2015%3A30-31&version=NRSVUE"
+        },
+        {
+          "reference": "Leviticus 23:29",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus%2023%3A29&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Deuteronomy warns that God will hold those who ignore his prophet accountable. Acts applies the text to Jesus and expresses the sanction as removal from the people.",
+      "literary_historical_context": "Deuteronomy 18:9–22 contrasts prohibited divination with authorized prophetic mediation after the Horeb request. Its immediate legal setting and provisions for false prophets support an ongoing office. Deuteronomy 34:9–12 both records Joshua's succession and distinguishes Moses from subsequent prophets. This tension supports the later expectation of an exceptional prophet without requiring that the original law exclusively predicted one person. Pre-Christian 4Q175 quotes Deuteronomy 18:18–19 without explicit commentary; 1QS IX anticipates a prophet alongside priestly and Israelite messiahs. These attest a prior expectation, not a consensus that the prophet is identical with the royal Messiah or Jesus.",
+      "original_language": "The Hebrew term nabi designates a prophet, and the comparison with Moses specifies likeness rather than an explicit personal name. The singular is compatible with an exemplary office or particular individual; context and reception must decide. The Greek quotation in Acts changes the consequence of refusal from divine accountability to being removed from the people; the extra source is debated.",
+      "interpretation": "Acts 3:23 intensifies or specifies the sanction relative to Deuteronomy 18:19. The standard composite-source proposal is Leviticus 23:29; the Cambridge article argues instead for Numbers 15:30–31. Neither solution makes the citation a fulfilled event.",
+      "empirical_verification": "Acts pronounces a sanction; it does not independently report that divine punishment occurred to identifiable rejecters. The later citation is an application of the warning, not an observed fulfilment of the punishment, and its wording differs from the source.",
+      "logical_analysis": "The threat depends on the prior identification of Jesus as God's prophet; it cannot independently establish that identity. A repeated or altered warning is not proof that its consequence happened.",
+      "counterargument": "A Christian reading can appeal to Deuteronomy 34's distinction of Moses and to the independently documented expectation of a future prophet, then argue that Jesus uniquely embodies the role. These points make the interpretation historically intelligible, but the uniqueness and divine authorization require evidence independent of the interpretation itself. The assessment does not claim that the original office reading rules out every later theological application.",
+      "conclusion": "The pre-Christian expectation is credited where relevant. Acts 3:23 intensifies or specifies the sanction relative to Deuteronomy 18:19. The standard composite-source proposal is Leviticus 23:29; the Cambridge article argues instead for Numbers 15:30–31. Neither solution makes the citation a fulfilled event. The claimed fulfilment and independent evidential value are not established.",
+      "source_ids": [
+        "messianic",
+        "mosaic_deut",
+        "mosaic_end",
+        "mosaic_oxford",
+        "mosaic_stenschke",
+        "balaam_4q",
+        "balaam_collins",
+        "mosaic_composite"
+      ],
+      "open_questions": [
+        "More detailed examination of the manuscript evidence and composition history could clarify the relationship between the ongoing office and later individual expectation.",
+        "Direct combined BibleGateway retrieval failed; indexed passage results and opened scholarly discussions were used. Further primary-text and full-text checks remain desirable."
+      ]
+    },
+    "related_claims": [
+      "MP-041",
+      "MP-042",
+      "MP-043",
+      "MP-044"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-046",
