@@ -5458,7 +5458,7 @@
     "source_group": "messianic",
     "source_number": 32,
     "title": "Christ's death as a pleasing offering to God",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Christ's death as a pleasing offering to God.",
+    "source_claim_summary": "The claimant compares Christ's sacrifice as pleasing to God with Leviticus 1:2–9, citing Ephesians 5:2. No linked explanatory note accompanies the entry.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -5472,23 +5472,146 @@
         "url": "https://www.biblegateway.com/passage/?search=Ephesians+5%3A2&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The source legislates ritual offerings rather than forecasting a Messiah.",
+            "source_ids": [
+              "levbatch_lev1",
+              "levbatch_eph"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Pentateuch predates the epistle.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "levbatch_lev1"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future person, date or event is specified.",
+            "source_ids": [
+              "levbatch_lev1",
+              "levbatch_eph"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Divine acceptance is not given a prospective test.",
+            "source_ids": [
+              "levbatch_lev1",
+              "levbatch_eph"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The execution does not verify divine acceptance.",
+            "source_ids": [
+              "levbatch_lev1",
+              "levbatch_eph"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Fragrance imagery matches, but not a specified future event or literal ritual.",
+            "source_ids": [
+              "levbatch_lev1",
+              "levbatch_eph"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Recurrent sacrificial language is not a distinctive forecast.",
+            "source_ids": [
+              "levbatch_lev1",
+              "levbatch_eph"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The later metaphor draws on established sacrificial language; dependence on this particular verse is not required.",
+            "source_ids": [
+              "levbatch_lev1",
+              "levbatch_eph",
+              "levbatch_aroma"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Retrospective metaphor accounts for the association without foreknowledge.",
+            "source_ids": [
+              "levbatch_lev1",
+              "levbatch_eph",
+              "levbatch_aroma"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Leviticus prescribes animal burnt offerings; it does not predict a later Messiah.",
+        "Ephesians explicitly applies established sacrificial fragrance imagery to Christ's self-giving.",
+        "The formula is recurrent rather than specific to one prophetic passage."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Leviticus 1",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+1&version=NRSVUE"
+        },
+        {
+          "reference": "Ephesians 5:1-14",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians+5%3A1-14&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Leviticus 1 lays out the procedure for voluntary burnt offerings, including animal selection, slaughter, blood handling and burning on the altar. Ephesians 5 urges loving conduct modeled on Christ's self-giving and describes that act using sacrificial fragrance imagery.",
+      "literary_historical_context": "The original genre is cultic legislation, not a future messianic oracle. The formula for acceptable offerings occurs repeatedly in the Pentateuch. The pre-Christian Greek Pentateuch establishes textual priority; it also makes the imagery available to later writers.",
+      "original_language": "The Hebrew formula for pleasing aroma (reaḥ niḥoaḥ) has a recurrent Greek equivalent using osmē and euōdia. Ephesians 5:2 uses this established expression metaphorically. The lexical parallel supports shared sacrificial language, not a unique identification of Leviticus 1 as a forecast.",
+      "interpretation": "The theological analogy is real: an acceptable offering is applied to Christ's loving self-giving. The actual Levitical procedure involves an animal and altar fire; the NT describes a human death as sacrifice, not a literal completion of those ritual instructions. The epistle does not expressly identify this particular ordinance as a prediction.",
+      "empirical_verification": "Historical evidence of Jesus' execution does not establish whether God accepted it as an offering. No independent evidence verifies the claimed divine evaluation.",
+      "logical_analysis": "Shared religious vocabulary is expected when a later author uses earlier sacrificial traditions. A general metaphor does not constrain a prospective prediction; selecting a resemblance while discarding material differences cannot establish predictive success.",
+      "counterargument": "Christian theology may understand the animal offerings as divinely intended types rather than literal reenactments. This explains why differences are not necessarily contradictions within that theology. It does not independently demonstrate the prior predictive intent required for evidential prophecy.",
+      "conclusion": "A genuine sacrificial metaphor exists; no independently testable messianic prediction or fulfilled forecast is established.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "levbatch_lev1",
+        "levbatch_eph",
+        "levbatch_aroma"
+      ],
+      "open_questions": [
+        "The claimant supplies no linked explanatory note; independent evidence of a pre-Christian messianic interpretation or more specific prospective conditions could warrant reassessment.",
+        "Some BibleGateway passages and scholarly sources were available only through indexed excerpts; full-text access limitations are recorded in the source registry."
+      ]
+    },
+    "related_claims": [
+      "MP-034",
+      "MP-036",
+      "MP-037"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-033",
     "source_group": "messianic",
     "source_number": 33,
     "title": "Healing of leprosy as a sign to priests",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Healing of leprosy as a sign to priests.",
+    "source_claim_summary": "The claimant links Leviticus 14:11 with cleansing a leper as a sign to priests, citing Luke 5:12–14 and Acts 6:7. No linked explanatory note accompanies the entry.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -5506,23 +5629,155 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+6%3A7&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "causal_attribution_not_established",
+        "potential_self_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The passage regulates purification following recovery.",
+            "source_ids": [
+              "levbatch_lev14",
+              "levbatch_luke",
+              "levbatch_acts"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The law predates Luke–Acts.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "levbatch_lev14"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future healer or priestly conversion is specified.",
+            "source_ids": [
+              "levbatch_lev14",
+              "levbatch_luke",
+              "levbatch_acts"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No prospective messianic outcome is set.",
+            "source_ids": [
+              "levbatch_lev14",
+              "levbatch_luke",
+              "levbatch_acts"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Healing and conversions are reported but independently unverified; the asserted causal link is absent.",
+            "source_ids": [
+              "levbatch_lev14",
+              "levbatch_luke",
+              "levbatch_acts"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Luke reports an instruction to obey the law, not completion of the full rite or a predicted conversion.",
+            "source_ids": [
+              "levbatch_lev14",
+              "levbatch_luke",
+              "levbatch_acts"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Recovery and observance of a known law are not distinctive forecasts.",
+            "source_ids": [
+              "levbatch_lev14",
+              "levbatch_luke",
+              "levbatch_acts"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The instruction explicitly appeals to the prior law; intentional compliance is a direct alternative explanation.",
+            "source_ids": [
+              "levbatch_lev14",
+              "levbatch_luke",
+              "levbatch_acts",
+              "levbatch_skin"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The association of Acts with the earlier healing is retrospective and causally unsupported.",
+            "source_ids": [
+              "levbatch_lev14",
+              "levbatch_luke",
+              "levbatch_acts",
+              "levbatch_skin"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
+    "analysis": {
+      "key_findings": [
+        "Leviticus 14 regulates purification after a skin condition has healed, not how a Messiah will heal it.",
+        "Luke explicitly invokes Moses' command; compliance with a known rule is not independent prediction.",
+        "Acts reports priests joining the movement but does not connect them causally to this healing."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Leviticus 14:1-32",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+14%3A1-32&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 5:12-16",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+5%3A12-16&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 6:7",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+6%3A7&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Leviticus 14 requires priestly examination of a person whose condition has healed, followed by purification and offerings. Verse 11 places the person and offerings before the LORD. Luke portrays Jesus healing a man and telling him to follow Moses' purification requirement. Acts reports that many priests later joined the faith.",
+      "literary_historical_context": "A recurring purification protocol presupposes recoveries; it does not announce an exceptional future healer. Luke explicitly makes the link to Mosaic law. Acts is a related literary work and gives no evidence that those priests witnessed this particular healing or converted because of it.",
+      "original_language": "Hebrew tsara'at describes a ritual category of defilement, not a secure modern diagnosis of Hansen disease; NRSVUE uses skin disease. The corresponding Greek disease terminology cannot establish a medically specific diagnosis from the narrative alone.",
+      "interpretation": "The linkage in Luke is explicit legal observance. The instruction to present oneself as testimony may be understood as a sign to priests, but Luke does not record completion of the entire procedure. Acts 6:7 supplies neither names nor a causal connection to the healed man.",
+      "empirical_verification": "The healing is reported, without an independent diagnosis, medical documentation or independent verification of miraculous causation. The conversion report does not establish the proposed causal chain.",
+      "logical_analysis": "A rule for what to do after healing is not a prediction that a particular healer will appear. A person familiar with a rule can deliberately comply with it; the compliance is not independent evidence of foreknowledge. Distinguish healing, ritual obedience and subsequent conversions.",
+      "counterargument": "A defender may interpret Jesus' healing ministry as a sign of messianic authority and his command as demonstrating respect for Torah. That is a coherent theological reading, but the cited Levitical verse does not predict the healer or priestly conversions. Other proposed messianic healing texts must be assessed separately.",
+      "conclusion": "Mosaic legal observance is explicitly invoked; predictive fulfilment and a causal link to priestly conversions are not demonstrated.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "levbatch_lev14",
+        "levbatch_luke",
+        "levbatch_acts",
+        "levbatch_skin"
+      ],
+      "open_questions": [
+        "The claimant supplies no linked explanatory note; independent evidence of a pre-Christian messianic interpretation or more specific prospective conditions could warrant reassessment.",
+        "Some BibleGateway passages and scholarly sources were available only through indexed excerpts; full-text access limitations are recorded in the source registry."
+      ]
+    },
     "related_claims": [],
-    "reviewed_on": null
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-034",
     "source_group": "messianic",
     "source_number": 34,
     "title": "Atonement ritual as a type of Jesus' unique sacrifice",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Atonement ritual as a type of Jesus' unique sacrifice.",
+    "source_claim_summary": "The claimant treats the Day of Atonement rite in Leviticus 16:15–17 as prefiguring Christ's once-for-all death, citing Hebrews 9:7–14. No linked explanatory note accompanies the entry.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -5536,23 +5791,163 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+9%3A7-14&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The text prescribes annual sanctuary purification rather than a future Messiah's death.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_heb9",
+              "levbatch_heb10"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Pentateuch predates Hebrews.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "levbatch_lev16"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The original conditions specify a recurring rite, not a later single sacrifice.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_heb9",
+              "levbatch_heb10"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No prospective messianic outcome or measurable permanent atonement is specified.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_heb9",
+              "levbatch_heb10"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Historical execution does not establish definitive atonement or heavenly priesthood.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_heb9",
+              "levbatch_heb10"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Annual repetition and multiple ritual roles contrast with one offering; no prior forecast matches.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_heb9",
+              "levbatch_heb10"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Existing ritual imagery supplies a ready interpretive framework.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_heb9",
+              "levbatch_heb10"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Hebrews explicitly reasons from the earlier ritual; the theological correspondence is not independent.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_heb9",
+              "levbatch_heb10",
+              "levbatch_jamieson",
+              "levbatch_eberhart"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Typological escalation accounts for similarities and differences without demonstrating foreknowledge.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_heb9",
+              "levbatch_heb10",
+              "levbatch_jamieson",
+              "levbatch_eberhart"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Leviticus 16:29–34 requires an annually recurring rite, not a single future death.",
+        "Hebrews deliberately contrasts repeated sacrifices with Christ's once-for-all offering.",
+        "The live goat, multiple victims, priest and sanctuary distinguish the original ritual from the later interpretation."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Leviticus 16",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+16&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 9:1-22",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+9%3A1-22&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 10:1-18",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+10%3A1-18&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Leviticus 16 describes the high priest's purification of the sanctuary and atonement for himself and Israel. It includes a bull, goats, blood manipulation and a live goat sent away. The concluding verses prescribe annual observance. Hebrews 9–10 interprets the sanctuary and repeated sacrifices in relation to Christ's single effective offering.",
+      "literary_historical_context": "The Day of Atonement is recurring cultic legislation, not a prediction of a single future death. Hebrews itself develops a contrast between earthly and heavenly sanctuary and between repeated and definitive offerings. Scholarship debates how death, self-offering and heavenly entrance relate in Hebrews.",
+      "original_language": "Levitical atonement concerns purification and reconciliation in a ritual setting. Hebrews uses sacrificial and priestly language, including the concept of a once-for-all act (ephapax). The later category is not an explicit future time condition in Leviticus.",
+      "interpretation": "The correspondence is an explicit theological type in Hebrews, but the ritual's repetition is a material difference rather than an accurate forecast of a single sacrifice. Jesus is presented both as priest and offering; the original rite separates those roles. The live goat is not killed as the goat offered to the LORD. These differences are part of the later author's theological contrast.",
+      "empirical_verification": "The execution can be historically investigated, but its definitive removal of sin and heavenly priestly activity cannot be independently verified through the cited accounts.",
+      "logical_analysis": "A contrast can be theologically meaningful without fulfilling a prediction. The annual ordinance cannot independently establish the claim that a future sacrifice will occur once. Treating the later author's declaration of a type as proof of prior divine intent risks assuming the conclusion.",
+      "counterargument": "Hebrews explicitly calls the law a shadow and regards repetition as evidence of incompleteness. Christian typology expects escalation and difference, not literal identity. Jamieson's survey shows several models of the offering and heavenly entrance. The assessment therefore does not treat the contrast as a disproof of Christian theology; it limits the claim of predictive evidence.",
+      "conclusion": "Explicit Christological typology is established; prior messianic predictive intent and verified once-for-all atonement are not.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "levbatch_lev16",
+        "levbatch_heb9",
+        "levbatch_heb10",
+        "levbatch_jamieson",
+        "levbatch_eberhart"
+      ],
+      "open_questions": [
+        "The claimant supplies no linked explanatory note; independent evidence of a pre-Christian messianic interpretation or more specific prospective conditions could warrant reassessment.",
+        "Some BibleGateway passages and scholarly sources were available only through indexed excerpts; full-text access limitations are recorded in the source registry."
+      ]
+    },
+    "related_claims": [
+      "MP-032",
+      "MP-035",
+      "MP-036",
+      "MP-037"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-035",
     "source_group": "messianic",
     "source_number": 35,
     "title": "Jesus suffers outside the settlement",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus suffers outside the settlement.",
+    "source_claim_summary": "The claimant associates Leviticus 16:27 with Jesus suffering outside the camp, citing Matthew 27:33 and Hebrews 13:11–12. No linked explanatory note accompanies the entry.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -5570,23 +5965,171 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+13%3A11%2C+12&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The source instructs disposal of sacrificial remains, not a future execution.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_mt27",
+              "levbatch_heb13",
+              "levbatch_heb13b"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The ordinance predates the first-century accounts.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "levbatch_lev16"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "It names no future Messiah, execution or city.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_mt27",
+              "levbatch_heb13",
+              "levbatch_heb13b"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A location condition for a future Messiah is not independently specified.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_mt27",
+              "levbatch_heb13",
+              "levbatch_heb13b"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Extramural location is plausible and reported; exact independent corroboration is limited.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_mt27",
+              "levbatch_heb13",
+              "levbatch_heb13b"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Disposal after death differs from suffering and dying outside a gate.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_mt27",
+              "levbatch_heb13",
+              "levbatch_heb13b"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A broad spatial resemblance is not a distinctive advance forecast.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_mt27",
+              "levbatch_heb13",
+              "levbatch_heb13b"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Hebrews' explicit analogy is dependent on earlier ritual imagery; independence of the historical location report remains uncertain.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_mt27",
+              "levbatch_heb13",
+              "levbatch_heb13b",
+              "levbatch_golgotha"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Retrospective selection of a location parallel explains the correspondence.",
+            "source_ids": [
+              "levbatch_lev16",
+              "levbatch_mt27",
+              "levbatch_heb13",
+              "levbatch_heb13b",
+              "levbatch_golgotha"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Leviticus instructs that remains of already slaughtered animals be burned outside the camp.",
+        "Hebrews explicitly compares this disposal location with Jesus suffering outside the gate.",
+        "Matthew names Golgotha but does not itself specify its position outside the walls."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Leviticus 16",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+16&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27:31-33",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A31-33&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 13:11-12",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+13%3A11-12&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 13:12-16",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+13%3A12-16&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Leviticus 16:27 directs removal and burning of the bull and goat whose blood was used in the sanctuary. Hebrews 13 compares this with Jesus suffering outside the city gate and urges believers to share his rejection. Matthew names Golgotha as the place of execution.",
+      "literary_historical_context": "The source is a disposal rule within the Day of Atonement ceremony. The animals are killed before their remains are removed. Hebrews reuses the ritual image in an exhortation. Archaeological discussion of Golgotha supports plausibility of an extramural location, while precise site and ancient wall reconstruction are disputed.",
+      "original_language": "Camp and gate denote related but distinct spatial settings. Burning carcasses and suffering are distinct actions; the comparison is analogical, not a claim of identical ritual performance.",
+      "interpretation": "The location parallel deserves credit as a potentially historical detail. Hebrews itself makes the association, whereas Matthew supplies a place-name rather than an explicit outside-the-city statement. The ritual does not say that its victims suffer or die outside the camp; it specifies what happens to their remains. This distinction matters for complete correspondence.",
+      "empirical_verification": "An extramural execution is plausible and reported in Hebrews, but independent confirmation of the precise location and circumstances remains limited. Even confirmation of the location would not establish supernatural efficacy or predictive intent.",
+      "logical_analysis": "The later writer selects spatial resemblance from a known practice. Shared location does not make two different actions identical. Roman execution outside populated areas is not in itself evidence of a uniquely predicted outcome. The exact literary dependence of the historical location report is not established.",
+      "counterargument": "Hebrews does not require Jesus to be literally burned; it uses the location as a theological analogy of rejection and sanctification. The analogy can be meaningful, but the original disposal rule does not predict an extramural messianic execution.",
+      "conclusion": "A possible historical location correspondence and explicit NT analogy exist, but no independently established prior prediction or complete predictive fulfilment follows.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "levbatch_lev16",
+        "levbatch_mt27",
+        "levbatch_heb13",
+        "levbatch_heb13b",
+        "levbatch_golgotha"
+      ],
+      "open_questions": [
+        "The claimant supplies no linked explanatory note; independent evidence of a pre-Christian messianic interpretation or more specific prospective conditions could warrant reassessment.",
+        "Some BibleGateway passages and scholarly sources were available only through indexed excerpts; full-text access limitations are recorded in the source registry."
+      ]
+    },
+    "related_claims": [
+      "MP-034",
+      "MP-036",
+      "MP-037"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-036",
     "source_group": "messianic",
     "source_number": 36,
     "title": "Life and redemption through sacrificial blood",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Life and redemption through sacrificial blood.",
+    "source_claim_summary": "The claimant links the association of blood and life in Leviticus 17:11 to Matthew 26:28 and Mark 10:45. No linked explanatory note accompanies the entry.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -5604,23 +6147,188 @@
         "url": "https://www.biblegateway.com/passage/?search=Mark+10%3A45&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The source explains a ritual practice, not a future redeemer.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_mt26",
+              "levbatch_mark",
+              "levbatch_heb9"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Leviticus predates the Gospel accounts.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "levbatch_lev17"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No particular future death or person is specified.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_mt26",
+              "levbatch_mark",
+              "levbatch_heb9"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The text gives no prospective test of supernatural redemption.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_mt26",
+              "levbatch_mark",
+              "levbatch_heb9"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Execution does not establish forgiveness or ransom as a metaphysical effect.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_mt26",
+              "levbatch_mark",
+              "levbatch_heb9"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Shared imagery exists, but Mark does not mention blood and no future ritual is specified.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_mt26",
+              "levbatch_mark",
+              "levbatch_heb9"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The blood-life relationship is not a distinctive advance prediction.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_mt26",
+              "levbatch_mark",
+              "levbatch_heb9"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Theological use of earlier imagery is clear; the precise dependence of the reported sayings on this verse is uncertain.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_mt26",
+              "levbatch_mark",
+              "levbatch_heb9",
+              "levbatch_peres",
+              "levbatch_jewish"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Retrospective sacrificial interpretation and duplicate source selection explain the match.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_mt26",
+              "levbatch_mark",
+              "levbatch_heb9",
+              "levbatch_peres",
+              "levbatch_jewish"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Leviticus 17 explains blood's ritual use on the altar and prohibits consuming it.",
+        "Matthew uses covenant-blood imagery; Mark describes giving life as ransom without mentioning blood.",
+        "MP-036 and MP-037 share the same source verse and overlapping claims about Jesus' death."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Leviticus 17:10-16",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+17%3A10-16&version=NRSVUE"
+        },
+        {
+          "reference": "Leviticus 5:1-13",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+5%3A1-13&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26:26-29",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A26-29&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 10:42-45",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+10%3A42-45&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 9:1-22",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+9%3A1-22&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Leviticus 17:10–16 explains the prohibition on eating blood through its connection to life and its designated use in altar atonement. Matthew portrays Jesus identifying the cup with covenant blood for forgiveness; Mark portrays him giving his life as a ransom.",
+      "literary_historical_context": "The source is legislation about slaughter, blood consumption and sacrifice. Its function is to explain existing ritual practice. Matthew and Mark articulate later Christian interpretations of Jesus' death. Covenant blood and ransom are related theological images but not identical ritual procedures.",
+      "original_language": "Hebrew nephesh in this setting denotes life; the verse connects blood and life to altar atonement. Greek lytron in Mark is ransom, not an explicit reference to blood. Matthew's covenant language is not identical to Leviticus' prohibition on blood consumption.",
+      "interpretation": "The theological parallel is meaningful, but Mark 10:45 does not explicitly mention blood or cite the verse. Matthew applies blood language to forgiveness. Leviticus prescribes blood on the altar, not the death of a future redeemer. Leviticus 5:11–13 also permits flour for specified sins when animal offerings are unaffordable, so blood is not universally required in all legal atonement provisions.",
+      "empirical_verification": "The historical execution does not demonstrate redemption or forgiveness as a supernatural effect. The cited sayings attest the Gospel portrayal, not independent verification of that effect.",
+      "logical_analysis": "A ritual rationale is not a future prediction. A shared symbolic vocabulary can be derived from known religious texts. MP-036 and MP-037 cannot be counted as independent prior predictions merely because the claimant selects different NT verses.",
+      "counterargument": "Christian readings may regard the life represented in blood as anticipating Jesus' voluntary self-giving, and distinguish limited ritual atonement from ultimate redemption. Such distinctions may reconcile the traditions internally; they do not establish predictive intent in the original verse. The flour provision challenges an unrestricted claim, not the claim that blood was important.",
+      "conclusion": "The association is theological and retrospective; predictive fulfilment and its supernatural efficacy remain unestablished.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "levbatch_lev17",
+        "levbatch_lev5",
+        "levbatch_mt26",
+        "levbatch_mark",
+        "levbatch_heb9",
+        "levbatch_peres",
+        "levbatch_jewish"
+      ],
+      "open_questions": [
+        "The claimant supplies no linked explanatory note; independent evidence of a pre-Christian messianic interpretation or more specific prospective conditions could warrant reassessment.",
+        "Some BibleGateway passages and scholarly sources were available only through indexed excerpts; full-text access limitations are recorded in the source registry."
+      ]
+    },
+    "related_claims": [
+      "MP-025",
+      "MP-034",
+      "MP-037"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-037",
     "source_group": "messianic",
     "source_number": 37,
     "title": "Atonement by Jesus' blood",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Atonement by Jesus' blood.",
+    "source_claim_summary": "The claimant connects atonement by blood in Leviticus 17:11 with Romans 3:23–24 and 1 John 1:7. No linked explanatory note accompanies the entry.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -5638,16 +6346,197 @@
         "url": "https://www.biblegateway.com/passage/?search=1+John+1%3A7&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "overlapping_claims",
+        "internal_counterexample",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The verse explains altar atonement rather than forecasting Jesus.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_rom",
+              "levbatch_john",
+              "levbatch_heb9",
+              "levbatch_heb10"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Pentateuch predates Romans and First John.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "levbatch_lev17"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future redeemer, death or timing is specified.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_rom",
+              "levbatch_john",
+              "levbatch_heb9",
+              "levbatch_heb10"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No independently measurable future forgiveness condition is supplied.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_rom",
+              "levbatch_john",
+              "levbatch_heb9",
+              "levbatch_heb10"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Historical death does not independently establish cleansing of sin.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_rom",
+              "levbatch_john",
+              "levbatch_heb9",
+              "levbatch_heb10"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Theological blood imagery matches in part, not a specified prediction; the legal system also permits flour.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_rom",
+              "levbatch_john",
+              "levbatch_heb9",
+              "levbatch_heb10"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Existing ritual vocabulary is not a risky forecast.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_rom",
+              "levbatch_john",
+              "levbatch_heb9",
+              "levbatch_heb10"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Later sacrificial theology is evident; exact direct dependence on this single verse is not demonstrated.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_rom",
+              "levbatch_john",
+              "levbatch_heb9",
+              "levbatch_heb10",
+              "levbatch_peres",
+              "levbatch_jewish"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Retrospective association, the flour exception and shared source undermine a distinct predictive success.",
+            "source_ids": [
+              "levbatch_lev17",
+              "levbatch_lev5",
+              "levbatch_rom",
+              "levbatch_john",
+              "levbatch_heb9",
+              "levbatch_heb10",
+              "levbatch_peres",
+              "levbatch_jewish"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Romans 3:25 is the more explicit blood-atonement verse; the claimant cites verses 23–24.",
+        "Leviticus 5:11–13 explicitly allows a bloodless flour purification offering with forgiveness.",
+        "Hebrews 9:22 qualifies purification with 'almost'; its forgiveness statement must be read alongside the legal exception."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Leviticus 17:10-16",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+17%3A10-16&version=NRSVUE"
+        },
+        {
+          "reference": "Leviticus 5:1-13",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+5%3A1-13&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 3:21-26",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+3%3A21-26&version=NRSVUE"
+        },
+        {
+          "reference": "1 John 1",
+          "url": "https://www.biblegateway.com/passage/?search=1+John+1&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 9:1-22",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+9%3A1-22&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 10:1-18",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+10%3A1-18&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Leviticus 17 explains blood as a means of atonement on the altar. Romans describes justification and redemption in Christ and, in verse 25, atonement through his blood. First John attributes cleansing from sin to Jesus' blood. Leviticus 5 prescribes a graded offering for specified sins, with flour available to those unable to afford birds.",
+      "literary_historical_context": "The earlier text concerns Israel's cultic law, while the NT authors apply sacrificial concepts to Christ. The flour exception is part of the same legal corpus, not a modern alternative invented to challenge Christian teaching. Peres investigates its significance for interpreting atonement; the Jewish counterargument likewise highlights the legal exception.",
+      "original_language": "Hebrew kipper is used for atonement, including in the flour provision. Romans 3:25 uses hilastērion, translated as sacrifice of atonement in NRSVUE with an alternative related to the mercy seat. Different metaphors need not imply a single identical mechanism.",
+      "interpretation": "The cited Romans verses do not themselves mention blood, so verse 25 is included to give the argument its strongest form. First John makes the blood-cleansing claim explicitly. Leviticus 5:11–13 contradicts an unrestricted proposition that every atonement or forgiveness in the Mosaic system required blood. Hebrews 9:22 qualifies its purification generalization with almost, while the following forgiveness clause is unqualified in wording. Its scope and relationship to the cultic system are interpretive questions.",
+      "empirical_verification": "No independently observable test of sins being forgiven or removed by Jesus' blood is provided. The legal exception is a textual fact; its ultimate metaphysical efficacy is also not independently established.",
+      "logical_analysis": "Distinguish blood as an authorized means from blood as a necessary condition in every instance. An explicit bloodless legal alternative defeats the latter universal claim in its ordinary ritual sense. A defender may propose that flour relies indirectly on the larger blood-sacrifice system, but that is a further explanatory premise, not something the flour rule expressly states. Neither this dispute nor the shared imagery provides a prior messianic prediction. MP-036 and MP-037 share one source verse.",
+      "counterargument": "Christian interpretations may distinguish forgiveness under the old covenant from ultimate atonement, or treat bloodless offerings as effective through the broader sacrificial order. Hebrews' qualification allows exceptions in purification. These proposals should not be conflated with an absolute claim about every Mosaic offering. Even granting them, the original text does not specify Christ's future death.",
+      "conclusion": "Blood atonement is a real biblical theme, not a uniquely predictive forecast. The legal flour exception limits universal blood-necessity arguments; predictive fulfilment remains unestablished.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "levbatch_lev17",
+        "levbatch_lev5",
+        "levbatch_rom",
+        "levbatch_john",
+        "levbatch_heb9",
+        "levbatch_heb10",
+        "levbatch_peres",
+        "levbatch_jewish",
+        "levbatch_mt26",
+        "levbatch_mark"
+      ],
+      "open_questions": [
+        "The claimant supplies no linked explanatory note; independent evidence of a pre-Christian messianic interpretation or more specific prospective conditions could warrant reassessment.",
+        "Some BibleGateway passages and scholarly sources were available only through indexed excerpts; full-text access limitations are recorded in the source registry."
+      ]
+    },
+    "related_claims": [
+      "MP-025",
+      "MP-034",
+      "MP-036"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-038",

@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-035",
+  "figures": [
+    {
+      "id": "mp035-outside-camp",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Same spatial theme, different action",
+      "caption": "The animals are killed before the remains are removed. Hebrews applies the outside location to Jesus' suffering; it does not say that Jesus was burned.",
+      "description": "Compares ritual disposal and the later theological analogy.",
+      "source_ids": [
+        "levbatch_lev16",
+        "levbatch_mt27",
+        "levbatch_heb13",
+        "levbatch_heb13b"
+      ],
+      "columns": [
+        "Aspect",
+        "Leviticus 16:27",
+        "Hebrews 13:11–13"
+      ],
+      "rows": [
+        [
+          "Action",
+          "Removal and burning of remains after slaughter",
+          "Jesus suffers outside the gate"
+        ],
+        [
+          "Location",
+          "Outside the camp",
+          "Outside the city gate"
+        ],
+        [
+          "Function",
+          "Ritual disposal",
+          "Sanctification and exhortation"
+        ],
+        [
+          "Predictive wording",
+          "No future Messiah specified",
+          "Later interpretation"
+        ]
+      ]
+    }
+  ]
+}

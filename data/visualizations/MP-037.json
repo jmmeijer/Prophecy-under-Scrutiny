@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-037",
+  "figures": [
+    {
+      "id": "mp037-bloodless-atonement",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Blood is an authorized means, not the only legal offering",
+      "caption": "Leviticus 5:11–13 explicitly provides a flour exception for specified sins. It does not imply that blood is irrelevant to the wider sacrificial system or settle the Christian question of ultimate atonement.",
+      "description": "Compares the graded offerings and later theological generalization.",
+      "source_ids": [
+        "levbatch_lev5",
+        "levbatch_lev17",
+        "levbatch_heb9",
+        "levbatch_peres"
+      ],
+      "columns": [
+        "Text",
+        "Means",
+        "Claimed effect"
+      ],
+      "rows": [
+        [
+          "Leviticus 17:11",
+          "Blood on altar",
+          "Atonement"
+        ],
+        [
+          "Leviticus 5:6–10",
+          "Sheep/goat or birds",
+          "Atonement"
+        ],
+        [
+          "Leviticus 5:11–13",
+          "Flour for those unable to afford birds",
+          "Atonement and forgiveness"
+        ],
+        [
+          "Hebrews 9:22",
+          "Blood; purification qualified as almost all",
+          "Forgiveness associated with blood"
+        ]
+      ]
+    },
+    {
+      "id": "mp037-shared-source",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "Two entries, one earlier verse",
+      "caption": "Different NT citations do not create two independent advance predictions. Both entries draw on the same Levitical rationale and the theological significance attributed to Jesus' death.",
+      "description": "Shows the shared source and overlapping interpretation.",
+      "source_ids": [
+        "levbatch_lev17",
+        "levbatch_mt26",
+        "levbatch_mark",
+        "levbatch_rom",
+        "levbatch_john"
+      ],
+      "nodes": [
+        {
+          "id": "lev",
+          "type": "premise",
+          "text": "Leviticus 17:11: blood, life and altar atonement."
+        },
+        {
+          "id": "a",
+          "type": "assumption",
+          "text": "MP-036: life and redemption, Matthew and Mark."
+        },
+        {
+          "id": "b",
+          "type": "assumption",
+          "text": "MP-037: atonement and cleansing, Romans and First John."
+        },
+        {
+          "id": "c",
+          "type": "conclusion",
+          "text": "One shared source passage; overlapping theological evidence."
+        }
+      ],
+      "edges": [
+        {
+          "from": "lev",
+          "to": "a",
+          "type": "supports",
+          "label": "claimed association"
+        },
+        {
+          "from": "lev",
+          "to": "b",
+          "type": "supports",
+          "label": "same verse"
+        },
+        {
+          "from": "a",
+          "to": "c",
+          "type": "supports"
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "type": "supports"
+        }
+      ]
+    }
+  ]
+}
