@@ -8270,7 +8270,7 @@
     "source_group": "messianic",
     "source_number": 48,
     "title": "Family redemption as a type of Christ's redemption",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Family redemption as a type of Christ's redemption.",
+    "source_claim_summary": "The claimant presents Boaz's familial redemption in Ruth 4:4–10 as a messianic prophecy fulfilled by Christ's redemption of believers in Ephesians 1:3–7.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -8284,16 +8284,145 @@
         "url": "https://www.biblegateway.com/passage/?search=Ephesians+1%3A3-7&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Ruth recounts a negotiation and its resolution in a family inheritance and marriage. It does not announce a future messiah who will redeem people from sin.",
+            "source_ids": [
+              "mp048_ruth",
+              "mp048_context"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The book of Ruth predates Christianity; scholarship reports pre-Christian manuscripts despite disagreement about composition date. This does not establish a pre-Christian messianic interpretation of the episode.",
+            "source_ids": [
+              "mp048_date"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The narrative identifies particular people, property and a marriage in its own setting, but specifies no future redemptive event, messianic identity or atoning death.",
+            "source_ids": [
+              "mp048_ruth",
+              "mp048_eph"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No independently identifiable future outcome or failure condition is specified. The proposed typological relationship is not a testable forecast.",
+            "source_ids": [
+              "mp048_ruth",
+              "mp048_typology"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The narrative's historical transaction is not independently verified here; Ephesians asserts redemption and forgiveness through Christ's blood, whose theological efficacy cannot be established merely by evidence of an execution.",
+            "source_ids": [
+              "mp048_ruth",
+              "mp048_eph"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Both texts concern redemption broadly, but Boaz acquires family property and marries Ruth to preserve a deceased relative's name; Ephesians concerns forgiveness through Christ's blood. No forecast establishes these as equivalent outcomes.",
+            "source_ids": [
+              "mp048_ruth",
+              "mp048_eph"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An already existing institution and a broad redemption analogy do not constitute a distinctive, risky prediction.",
+            "source_ids": [
+              "mp048_ruth",
+              "mp048_typology"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Ephesians 1 does not expressly cite Ruth or identify Boaz as a type. Direct literary dependence is not established, although the claimant's selection of the pair is retrospective.",
+            "source_ids": [
+              "mp048_eph",
+              "messianic",
+              "mp048_typology"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The comparison is compatible with a later canonical theological reading and ordinary reuse of redemption motifs. It does not independently distinguish divine design from retrospective selection.",
+            "source_ids": [
+              "mp048_ruth",
+              "mp048_eph",
+              "mp048_typology",
+              "mp048_embry"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Ruth 4 describes an existing familial and legal institution, not an announcement of a future Messiah.",
+        "A nearer relative initially agrees to redeem the property, then declines because of the consequences for his inheritance; Boaz takes over the right and marries Ruth. The episode is not a uniquely messianic redemption procedure.",
+        "Ephesians 1:7 describes forgiveness through Christ's blood without mentioning Boaz or Ruth; the proposed link is typological, not an explicit NT fulfilment citation."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Ruth 4",
+          "url": "https://search.biblegateway.com/passage/?search=Ruth+4&version=NRSVUE"
+        },
+        {
+          "reference": "Ephesians 1:3-14",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians+1%3A3-14&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Boaz negotiates with a nearer relative in the presence of witnesses, acquires the family property and takes Ruth as his wife to preserve the deceased relative's name. Ephesians praises God for spiritual blessings in Christ, including adoption, redemption and forgiveness.",
+      "literary_historical_context": "Ruth is set in the judges period but was composed later; proposed dates and purposes range across the monarchic and postexilic periods. The story concerns family survival, kinship, loyalty, the status of a Moabite woman and David's ancestry. The property redemption resembles Leviticus 25, while the marriage has affinities with Deuteronomy 25's levirate institution, but Boaz is not simply the deceased man's brother and the precise legal relationship is debated. Embry argues that the combination may also carry theological significance in relation to Yahweh and his people. Neither social nor theological significance alone establishes predictive intent.",
+      "original_language": "The Hebrew root g-ʾ-l concerns redemption by a relative in this context; the participial form goʾel designates a redeemer. In Ruth 4 the Septuagint uses anchisteuō and related kinship terms. Ephesians 1:7 uses apolytrōsis, redemption or release, in connection with blood and forgiveness. Semantic overlap is real, but the Greek words and immediate referents differ. Different terms do not exclude an intertextual relationship; neither does a shared English translation establish one.",
+      "interpretation": "Entry 48 of the claimant's numbered table pairs Ruth 4:4–10 with Ephesians 1:3–7; no attached explanation was visible in the inspected row. The proposed association is a theological analogy between the family redeemer and Christ. Ruth's concluding genealogy leads to David and Matthew later includes Boaz and Ruth in Jesus' genealogy; that genealogical connection is distinct from a prediction of atonement. Ephesians does not expressly invoke the Ruth episode.",
+      "empirical_verification": "The texts establish what their authors narrate or assert. Neither an independently corroborated ancient family transaction nor the divine efficacy of forgiveness was verified in this assessment. Even a historical execution of Jesus would not by itself establish the proposed mechanism of spiritual redemption or a forecast in Ruth.",
+      "logical_analysis": "A person performing an existing social role is not thereby predicting a future person who will perform an analogous spiritual role. The nearer relative's ability to exercise the right demonstrates that the legal category is not unique to Boaz. The analogy selects common features such as willingness, cost and restoration while treating the concrete land and marriage details figuratively. That can be legitimate typological interpretation, but independent prospective constraints are needed before counting it as evidence of foreknowledge. Assuming a divine author intended the parallel cannot independently prove divine authorship.",
+      "counterargument": "A substantive evangelical defence in A True and Greater Boaz argues for correspondence and escalation along the covenantal trajectory: the redeemer bears a cost, restores the vulnerable, acts within kinship, and the marriage joins a foreigner to Israel; Jesus' work is understood as a greater redemption and inclusion of the nations. It expressly addresses whether interpreters may identify types not identified by NT authors and acknowledges Christian disagreement. This is stronger than an English word association and may be coherent within canonical theology. However, the proposed divine design is a theological premise, and the analogy does not identify a future atoning event in Ruth or provide independent evidence for that premise.",
+      "conclusion": "Not an established prediction. The book provides a narrative of familial redemption with possible wider theological significance. The Christological typology is an interpretive extension; neither predictive fulfilment nor independent supernatural foreknowledge is demonstrated.",
+      "source_ids": [
+        "messianic",
+        "mp048_ruth",
+        "mp048_eph",
+        "mp048_lxx",
+        "mp048_greek",
+        "mp048_typology",
+        "mp048_date",
+        "mp048_context",
+        "mp048_embry"
+      ],
+      "open_questions": [
+        "Exact dating of the individual verses and the historical transaction were not independently established; the book's pre-Christian existence is supported.",
+        "The complete Embry article was not reviewed; its indexed abstract and excerpts inform the discussion only.",
+        "The Hebrew terminology was checked through the scholarly discussion rather than a separate critical Hebrew edition. No exhaustive study of pre-Christian reception or potential allusions in Ephesians is claimed."
+      ]
+    },
+    "related_claims": [
+      "MP-040",
+      "MP-046",
+      "MP-047"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-049",
