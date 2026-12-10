@@ -12967,7 +12967,7 @@
     "source_group": "messianic",
     "source_number": 72,
     "title": "Jesus' body does not decay",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' body does not decay.",
+    "source_claim_summary": "Entry 72 claims that the Messiah would not undergo corruption, citing Psalm 16:10 and Acts 2:31; 13:35. No entry-specific expanded note or link was visible in the original table.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -12985,23 +12985,159 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+13%3A35&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "semantic_equivocation",
+        "translation_dependency"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The psalm expects divine preservation; whether this extends beyond death is disputed. Specific resurrection intent is not established.",
+            "source_ids": [
+              "ps16_text",
+              "ps16_trull",
+              "ps16_nabre"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 16 belongs to pre-Christian Jewish scripture and its Greek translation tradition precedes Christianity; exact manuscript collation remains open.",
+            "source_ids": [
+              "ps16_lex",
+              "ps16_cuany"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No named future Messiah, death followed by preservation, or duration is specified. The faithful one is grammatically parallel to the speaker.",
+            "source_ids": [
+              "ps16_text",
+              "ps16_lex"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Bodily decay after an identified death could in principle be tested, but the original text does not constrain the referent or specify whether death occurs.",
+            "source_ids": [
+              "ps16_text",
+              "ps16_lex"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Acts reports resurrection and absence of corruption in speeches; the cited evidence does not independently establish the physical condition of the body.",
+            "source_ids": [
+              "ps16_acts2",
+              "ps16_acts13"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The Greek wording fits the Christian claim if its event and referent are granted; the Hebrew preservation reading and physical outcome remain unresolved.",
+            "source_ids": [
+              "ps16_lex",
+              "ps16_acts2"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An extraordinary verified resurrection would be distinctive; the prior wording does not uniquely predict it rather than ordinary survival.",
+            "source_ids": [
+              "ps16_text",
+              "ps16_nabre"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Acts explicitly quotes the psalm, so wording correspondence is not independent. Event independence is unestablished, not disproved.",
+            "source_ids": [
+              "ps16_acts2",
+              "ps16_acts13"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue splits preservation and resurrection into two claims from the same passage. David's eventual death does not exclude temporary deliverance.",
+            "source_ids": [
+              "messianic",
+              "ps16_text",
+              "ps16_acts2"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 16:10 in NRSVUE expresses confidence in avoiding Sheol and the Pit, not explicitly undergoing death.",
+        "The Greek wording allows the corruption interpretation used by Acts; that reading is not solely a Christian translation.",
+        "Acts 2:29–31 contrasts David's death with the claim about Jesus; Acts 13:35–37 repeats the contrast. Both belong to the same literary work.",
+        "The alternative that David sought protection in his own life remains viable even if he eventually died.",
+        "MP-073 shares the same predictive unit and alleged resurrection event; these are not independent evidential successes."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 16",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+16&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 2:22–36",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A22-36&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 13",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+13&version=NRSVUE"
+        }
+      ],
+      "text_summary": "A prayer of confidence in divine protection becomes, in Acts, an argument concerning Jesus' bodily resurrection and lack of decay.",
+      "literary_historical_context": "The Davidic superscription is traditional attribution, not an independently dated autograph. Psalm 16 is a first-person prayer of trust and protection. Verses 1–8 establish devotion and refuge; verses 9–11 express confidence in continued life and divine presence. Exact composition and manuscript chronology were not independently collated.",
+      "original_language": "Hebrew sheol is the realm of the dead; shachat can be read as pit or corruption, with the parallelism favoring pit in NRSVUE and NABRE. Chasid denotes a faithful or devoted one, not uniquely a messianic title. Greek Psalm 15:10 uses diaphthora, corruption or destruction, and Acts adopts that wording. The Greek translation is not a Christian invention; the lexical difference does not by itself establish an intended prediction of resurrection.",
+      "interpretation": "Avoidance of premature death is contextually plausible. A hope extending beyond death is possible, but the psalm does not explicitly identify a future Messiah or state that the speaker first dies.",
+      "empirical_verification": "The textual reuse and early Christian proclamation are attested. Acts asserts non-decay; its two speeches cannot automatically be treated as independent inspection reports. No independently corroborated physical observation of non-decay was established in this review.",
+      "logical_analysis": "An argument from David's eventual death to a different intended speaker assumes the promise was permanent rather than situational. Even on the Greek reading, not experiencing decay does not entail that death first occurred. Separate the extraordinary event claim from the textual interpretation and avoid counting MP-072 and MP-073 twice.",
+      "counterargument": "Trull's opening excerpt distinguishes preservation from resurrection interpretations and defends Davidic authorship. Ash argues that the promise of preservation belongs ultimately to a perfectly devoted Davidic successor, because David died and Jesus, in Christian belief, alone meets that condition. Cuany proposes that Acts uses the psalm to explain the divine necessity of resurrection on account of righteousness, rather than primarily to prove it by prediction. These readings take the text seriously but require theological premises or a post-event identification not independently established by the psalm. Laato's abstract documents both Christological and Davidic-distress readings in early Christian reception.",
+      "conclusion": "The non-decay reading has a legitimate Greek textual basis, but the specifically messianic prediction and physical fulfilment are not established by the cited evidence. This does not disprove resurrection.",
+      "open_questions": [
+        "No independent manuscript collation or exhaustive search for pre-Christian messianic interpretation was completed.",
+        "Trull and Cuany were consulted through partial access; Laato through the abstract. Ash's published article was read.",
+        "No exhaustive historical assessment of resurrection evidence was conducted; the finding is limited to the evidence offered for this catalogue entry."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps16_text",
+        "ps16_lex",
+        "ps16_nabre",
+        "ps16_acts2",
+        "ps16_acts13",
+        "ps16_trull",
+        "ps16_cuany",
+        "ps16_laato",
+        "ps16_ash"
+      ]
+    },
+    "related_claims": [
+      "MP-073",
+      "MP-074",
+      "MP-066"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-073",
     "source_group": "messianic",
     "source_number": 73,
     "title": "Rising from death",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Rising from death.",
+    "source_claim_summary": "Entry 73 claims that the Messiah would rise from the dead, citing Psalm 16:9–11 and John 20:9. No entry-specific expanded note or link was visible in the original table.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -13015,23 +13151,157 @@
         "url": "https://www.biblegateway.com/passage/?search=John+20%3A9&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "semantic_equivocation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The prayer expects security and life; resurrection is a disputed extension, not an explicit sequence of death and return.",
+            "source_ids": [
+              "ps16_text",
+              "ps16_trull",
+              "ps16_laato"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm and its Greek translation tradition precede Christianity; exact dating and collation not completed.",
+            "source_ids": [
+              "ps16_lex",
+              "ps16_cuany"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The passage does not identify a future Messiah, death, resurrection sequence or timing.",
+            "source_ids": [
+              "ps16_text"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A bodily return to life after verified death is in principle testable; the psalm does not clearly specify that outcome or referent.",
+            "source_ids": [
+              "ps16_text",
+              "ps16_john"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John reports an empty tomb and belief; the cited verse reports scriptural understanding, not independent observation of a transition from death to life.",
+            "source_ids": [
+              "ps16_john"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "If resurrection occurred, it could fit the extended reading; continued-life and return-to-life meanings are not equivalent.",
+            "source_ids": [
+              "ps16_text",
+              "ps16_john"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The extraordinary nature of resurrection cannot be credited as specificity when the prior text also supports ordinary preservation.",
+            "source_ids": [
+              "ps16_text",
+              "ps16_nabre"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John 20:9 refers to scripture without naming Psalm 16. Direct dependence on this psalm is not demonstrated; independent event evidence remains unresolved.",
+            "source_ids": [
+              "ps16_john",
+              "ps16_acts2"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The proposed link is retrospective and overlaps MP-072; the generic reference to scripture does not independently establish this particular antecedent.",
+            "source_ids": [
+              "messianic",
+              "ps16_john",
+              "ps16_text"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "The same passage supplies MP-072 and MP-073; both appeal to the same alleged resurrection.",
+        "Psalm 16 does not explicitly describe a death followed by a return to life.",
+        "John 20:9 does not identify the scripture it has in view.",
+        "The narrative initially reports Mary's inference that the body was removed; an empty tomb alone does not distinguish resurrection from all alternatives.",
+        "Acts explicitly connects Psalm 16 with resurrection, unlike the cited Johannine verse."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 16",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+16&version=NRSVUE"
+        },
+        {
+          "reference": "John 20:1–10",
+          "url": "https://www.biblegateway.com/passage/?search=John+20%3A1-10&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 2:22–36",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A22-36&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 16 expresses security and life; John 20 reports an empty tomb, belief and a retrospective reference to scripture.",
+      "literary_historical_context": "The Davidic superscription is traditional attribution, not an independently dated autograph. Psalm 16 is a first-person prayer of trust and protection. Verses 1–8 establish devotion and refuge; verses 9–11 express confidence in continued life and divine presence. Exact composition and manuscript chronology were not independently collated.",
+      "original_language": "Hebrew sheol is the realm of the dead; shachat can be read as pit or corruption, with the parallelism favoring pit in NRSVUE and NABRE. Chasid denotes a faithful or devoted one, not uniquely a messianic title. Greek Psalm 15:10 uses diaphthora, corruption or destruction, and Acts adopts that wording. The Greek translation is not a Christian invention; the lexical difference does not by itself establish an intended prediction of resurrection.",
+      "interpretation": "The path of life and security in God's presence can be read as continued earthly life or, in a theological extension, life beyond death. John does not identify Psalm 16 as the scriptural referent.",
+      "empirical_verification": "John's account is relevant ancient testimony to Christian resurrection belief. Verse 9 is not an independent verification of resurrection or of the specific Psalm 16 connection; the surrounding empty-tomb account does not alone identify its cause.",
+      "logical_analysis": "The move from preservation to restoration adds a material condition, prior death, not clearly present in the psalm. The interpretation cannot be established solely by a later claim that scripture required resurrection. Direct literary dependence of John on Psalm 16 is not asserted. Shared event and wording prevent independent counting of MP-072 and MP-073.",
+      "counterargument": "Trull's opening excerpt distinguishes preservation from resurrection interpretations and defends Davidic authorship. Ash argues that the promise of preservation belongs ultimately to a perfectly devoted Davidic successor, because David died and Jesus, in Christian belief, alone meets that condition. Cuany proposes that Acts uses the psalm to explain the divine necessity of resurrection on account of righteousness, rather than primarily to prove it by prediction. These readings take the text seriously but require theological premises or a post-event identification not independently established by the psalm. Laato's abstract documents both Christological and Davidic-distress readings in early Christian reception.",
+      "conclusion": "A Christian resurrection reading is coherent within the later canonical framework, but a prior specific prediction and independently demonstrated fulfilment are not established here.",
+      "open_questions": [
+        "No independent manuscript collation or exhaustive search for pre-Christian messianic interpretation was completed.",
+        "Trull and Cuany were consulted through partial access; Laato through the abstract. Ash's published article was read.",
+        "No exhaustive historical assessment of resurrection evidence was conducted; the finding is limited to the evidence offered for this catalogue entry."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps16_text",
+        "ps16_lex",
+        "ps16_nabre",
+        "ps16_acts2",
+        "ps16_acts13",
+        "ps16_trull",
+        "ps16_cuany",
+        "ps16_laato",
+        "ps16_ash",
+        "ps16_john"
+      ]
+    },
+    "related_claims": [
+      "MP-072",
+      "MP-074",
+      "MP-066"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-074",
     "source_group": "messianic",
     "source_number": 74,
     "title": "Jesus' return to life",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' return to life.",
+    "source_claim_summary": "Entry 74 presents Psalm 17:15 as predicting resurrection and cites Luke 24:6. No entry-specific expanded note or link was visible in the original table.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -13045,16 +13315,139 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+24%3A6&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "semantic_equivocation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The prayer anticipates vindication and awakening; resurrection is a possible but disputed reading of awakening.",
+            "source_ids": [
+              "ps17_text",
+              "ps17_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 17 belongs to pre-Christian Jewish scripture; the exact wording's manuscript history was not independently collated.",
+            "source_ids": [
+              "ps17_text",
+              "ps17_usccb"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The verse specifies neither a future Messiah nor death, burial, a return from death or a third-day timetable.",
+            "source_ids": [
+              "ps17_text",
+              "ps17_net"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Resurrection could in principle be tested, but awakening also describes ordinary sleep; the referent and failure conditions are not independently constrained.",
+            "source_ids": [
+              "ps17_text",
+              "ps17_net"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke reports an empty tomb and a resurrection announcement; it does not independently establish the bodily event.",
+            "source_ids": [
+              "ps17_luke"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Luke's reported resurrection could fit a metaphorical awakening interpretation; beholding God's likeness and the original prayer's vindication are not specifically matched in the cited verse.",
+            "source_ids": [
+              "ps17_text",
+              "ps17_luke"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Ordinary awakening following danger is familiar; the psalm does not uniquely specify the extraordinary alternative.",
+            "source_ids": [
+              "ps17_text",
+              "ps17_net"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Luke recalls Jesus' own prediction without citing Psalm 17. Direct dependence on this psalm is not established, nor is independent verification of the event.",
+            "source_ids": [
+              "ps17_luke"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The link selects a metaphorical reading after the alleged event, which is shared with the Psalm 16 entries.",
+            "source_ids": [
+              "messianic",
+              "ps17_text",
+              "ps17_luke"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 17 is a prayer for vindication and protection from enemies; the speaker asks to be rescued from danger.",
+        "Verse 3 mentions nighttime examination; verse 15 anticipates awakening and seeing God's likeness.",
+        "NET notes acknowledge a resurrection interpretation but favor a divine encounter or assurance of deliverance upon awakening.",
+        "Luke 24:6–7 recalls Jesus' own words, not Psalm 17; the NRSVUE footnote notes that some witnesses lack the resurrection announcement at the verse boundary.",
+        "The catalogue counts the same resurrection event again after MP-072 and MP-073."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 17",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+17&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 24:1–12",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+24%3A1-12&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalmist anticipates vindication and divine presence upon awakening. Luke narrates a resurrection announcement and remembrance of Jesus' earlier words.",
+      "literary_historical_context": "The psalm is traditionally attributed to David and frames its hope through a first-person appeal against persecutors. Nighttime examination in verse 3 supplies an immediate context for awakening in verse 15. The precise historical setting and date are uncertain.",
+      "original_language": "The Hebrew expression for awakening can be literal or metaphorical. NET notes that temunah denotes form or likeness and discuss the possibility of a divine manifestation. Neither the awakening term nor the surrounding language explicitly says the speaker has died.",
+      "interpretation": "Ordinary awakening to vindication or divine encounter is a strong contextual alternative. Awakening from the sleep of death is a possible theological reading, but it does not independently identify Jesus.",
+      "empirical_verification": "Luke provides a literary account of an empty tomb and announced resurrection. The cited verse and surrounding passage do not independently document the actual transition from death to life, or explicitly link it to Psalm 17.",
+      "logical_analysis": "Awakening from sleep and resurrection are not interchangeable without establishing the metaphor. The later report does not determine the prior meaning; neither direct dependence on Psalm 17 nor deliberate fabrication is inferred. The claim shares the resurrection evidence with neighboring entries.",
+      "counterargument": "A Christian interpreter can understand the contrast with worldly prosperity in verse 14 and seeing God in verse 15 as hope beyond death, fulfilled paradigmatically in Christ. NET explicitly acknowledges this reading while preferring a nighttime encounter. Even if the verse expresses afterlife hope, general hope does not uniquely forecast Jesus' death and resurrection.",
+      "conclusion": "The resurrection interpretation is possible as a theological extension, but the specific prediction and its fulfilment are not independently established.",
+      "open_questions": [
+        "No independent manuscript collation or exhaustive pre-Christian reception survey was completed.",
+        "No exhaustive historical resurrection assessment was undertaken.",
+        "The degree of eschatological intent in verse 15 remains debated."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps17_text",
+        "ps17_net",
+        "ps17_usccb",
+        "ps17_luke"
+      ]
+    },
+    "related_claims": [
+      "MP-072",
+      "MP-073",
+      "MP-066"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-075",

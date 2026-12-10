@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-072",
+  "figures": [
+    {
+      "id": "mp072-preservation-resurrection",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Preservation, corruption and resurrection",
+      "caption": "The Greek wording permits the later interpretation but neither translation alone identifies Jesus. MP-072 and MP-073 share one passage and one alleged event.",
+      "description": "Compares the Hebrew contextual reading, the Greek lexical rendering and the explicit application in Acts; distinguishes a textual match from independent event verification.",
+      "source_ids": [
+        "ps16_text",
+        "ps16_lex",
+        "ps16_nabre",
+        "ps16_acts2",
+        "ps16_cuany",
+        "ps16_ash"
+      ],
+      "columns": [
+        "Question",
+        "Hebrew / NRSVUE",
+        "Greek tradition",
+        "Acts 2"
+      ],
+      "rows": [
+        [
+          "Danger",
+          "Sheol and the Pit",
+          "Hades and corruption",
+          "Death and corruption"
+        ],
+        [
+          "Sequence",
+          "Protection and continued life",
+          "Avoiding corruption; death sequence not explicit",
+          "Death then resurrection asserted"
+        ],
+        [
+          "Referent",
+          "First-person faithful speaker",
+          "First-person devoted one",
+          "Jesus identified retrospectively"
+        ],
+        [
+          "Evidence",
+          "Prayer of trust",
+          "Prior translation tradition",
+          "Explicit scriptural reuse; independent physical verification not established"
+        ]
+      ]
+    }
+  ]
+}
