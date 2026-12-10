@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-040",
+  "figures": [
+    {
+      "id": "mp040-serpent-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Immediate remedy and Johannine typology",
+      "caption": "John expressly draws an analogy; the original narrative does not predict a future crucifixion.",
+      "description": "Compares context, object, response and outcome.",
+      "source_ids": [
+        "typ_num21",
+        "typ_j3j12",
+        "typ_wis",
+        "typ_kings"
+      ],
+      "columns": [
+        "Aspect",
+        "Numbers 21",
+        "John 3 and 12"
+      ],
+      "rows": [
+        [
+          "Crisis",
+          "Snakebite in wilderness",
+          "Sin and salvation in the Gospel's theology"
+        ],
+        [
+          "Raised",
+          "Bronze serpent on a pole",
+          "Son of Man lifted up"
+        ],
+        [
+          "Response",
+          "Look at the object",
+          "Believe"
+        ],
+        [
+          "Outcome",
+          "Survival of snakebite",
+          "Eternal life"
+        ],
+        [
+          "Genre",
+          "Narrative and immediate conditional remedy",
+          "Explicit later theological comparison"
+        ]
+      ]
+    }
+  ]
+}

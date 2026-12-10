@@ -6543,7 +6543,7 @@
     "source_group": "messianic",
     "source_number": 38,
     "title": "Drink offering linked to Jesus' invitation to the thirsty",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Drink offering linked to Jesus' invitation to the thirsty.",
+    "source_claim_summary": "The claimant links festival drink offerings in Leviticus 23:36–37 with Jesus inviting the thirsty to drink in John 7:37.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -6557,23 +6557,182 @@
         "url": "https://www.biblegateway.com/passage/?search=John+7%3A37&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The passage is festival legislation.",
+            "source_ids": [
+              "typ_lev23",
+              "typ_num15",
+              "typ_j7",
+              "typ_mish",
+              "typ_mishdate",
+              "typ_net7"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Pentateuch predates John.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "typ_lev23"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future speaker or invitation is identified.",
+            "source_ids": [
+              "typ_lev23",
+              "typ_num15",
+              "typ_j7",
+              "typ_mish",
+              "typ_mishdate",
+              "typ_net7"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No prospective messianic test is specified.",
+            "source_ids": [
+              "typ_lev23",
+              "typ_num15",
+              "typ_j7",
+              "typ_mish",
+              "typ_mishdate",
+              "typ_net7"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The speech is reported in John but not independently verified.",
+            "source_ids": [
+              "typ_lev23",
+              "typ_num15",
+              "typ_j7",
+              "typ_mish",
+              "typ_mishdate",
+              "typ_net7"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Wine libations, water ceremony and invitation differ; no explicit prediction is matched.",
+            "source_ids": [
+              "typ_lev23",
+              "typ_num15",
+              "typ_j7",
+              "typ_mish",
+              "typ_mishdate",
+              "typ_net7"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Festival imagery is available to any participant or later narrator.",
+            "source_ids": [
+              "typ_lev23",
+              "typ_num15",
+              "typ_j7",
+              "typ_mish",
+              "typ_mishdate",
+              "typ_net7"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Festival influence is plausible; direct dependence on this verse is not established.",
+            "source_ids": [
+              "typ_lev23",
+              "typ_num15",
+              "typ_j7",
+              "typ_mish",
+              "typ_mishdate",
+              "typ_net7"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Contextual metaphor and known festival traditions explain the association.",
+            "source_ids": [
+              "typ_lev23",
+              "typ_num15",
+              "typ_j7",
+              "typ_mish",
+              "typ_mishdate",
+              "typ_net7"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
+    "analysis": {
+      "key_findings": [
+        "Leviticus 23:37 summarizes festival offerings, not an announcement of a Messiah.",
+        "Numbers 15 specifies wine for ordinary sacrificial libations; the Sukkot water ceremony is a distinct tradition.",
+        "John 7:39 interprets the water imagery in terms of the Spirit; the exact festival day is debated."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Leviticus 23:33-44",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus%2023%3A33-44&version=NRSVUE"
+        },
+        {
+          "reference": "Numbers 15:1-12",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers%2015%3A1-12&version=NRSVUE"
+        },
+        {
+          "reference": "John 7:2",
+          "url": "https://www.biblegateway.com/passage/?search=John%207%3A2&version=NRSVUE"
+        },
+        {
+          "reference": "John 7:37-39",
+          "url": "https://www.biblegateway.com/passage/?search=John%207%3A37-39&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Leviticus 23 schedules Sukkot for seven days followed by an eighth-day assembly. Verse 37 summarizes the appointed festivals and their offerings. John depicts Jesus inviting thirsty people to drink on the festival's final great day and interprets the imagery as referring to the Spirit.",
+      "literary_historical_context": "The legal text establishes recurrent worship. Numbers 15:5–10 specifies wine for the drink offerings accompanying animals. The Mishnah Sukkah 4 describes water libation at the Temple; its compilation around 190–230 CE is later than John and may preserve earlier practice. Its evidence should not be treated as contemporary documentation of the specific speech. The seventh versus eighth day is debated; the Mishnah gives a seven-day rule and records Rabbi Judah's eight-day position.",
+      "original_language": "Hebrew nesekh denotes a poured offering or libation; the word by itself does not specify water. In Numbers 15 its prescribed liquid is wine. John uses thirst and living-water imagery, interpreted by the narrator as the Spirit. The scriptural formula in John 7:38 does not uniquely identify Leviticus 23:37.",
+      "interpretation": "Sukkot provides a plausible symbolic context for the Johannine discourse. But ordinary wine offerings, a later-attested water ceremony, and a spiritual invitation are distinct. The original law does not tell worshipers to drink from a future person; John does not identify the cited Leviticus verse as a prediction.",
+      "empirical_verification": "The Gospel is the source of the speech and its spiritual interpretation; no independent report of this specific speech or of supernatural reception of the Spirit is established by these sources.",
+      "logical_analysis": "A speech situated in a known festival can intentionally draw on its imagery. A contextually apt metaphor is not an independent prediction; the earlier text specifies no future speaker or action. Conflating different liquids and ritual functions makes the apparent match more specific than the source supports.",
+      "counterargument": "Christian interpreters reasonably connect the water imagery with Sukkot and regard Jesus as the source of spiritual life. Even if the water ceremony occurred as traditionally described and the speech is historical, the contextual association is not evidence of an explicit prior prediction.",
+      "conclusion": "A meaningful festival association is plausible, but the cited ordinance does not predict the invitation or demonstrate supernatural foreknowledge.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "typ_lev23",
+        "typ_num15",
+        "typ_j7",
+        "typ_mish",
+        "typ_mishdate",
+        "typ_net7"
+      ],
+      "open_questions": [
+        "Independent evidence of prior messianic predictive intent or specific historical detail could refine the assessment.",
+        "New sources were consulted through indexed excerpts; full-text access limitations are recorded."
+      ]
+    },
     "related_claims": [],
-    "reviewed_on": null
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-039",
     "source_group": "messianic",
     "source_number": 39,
     "title": "No broken bones at Jesus' death",
-    "source_claim_summary": "The source interprets this passage as referring to the following: No broken bones at Jesus' death.",
+    "source_claim_summary": "The claimant links Numbers 9:12's prohibition on breaking the Passover animal's bones to John 19:31–36, repeating the association in MP-027.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -6587,23 +6746,185 @@
         "url": "https://www.biblegateway.com/passage/?search=John+19%3A31-36&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The verse repeats a ritual instruction.",
+            "source_ids": [
+              "pass_ex",
+              "pass_num9",
+              "pass_j19",
+              "pass_ps34",
+              "pass_bonesnet",
+              "pass_tac"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Numbers predates John.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "pass_ex"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future human victim or execution is specified.",
+            "source_ids": [
+              "pass_ex",
+              "pass_num9",
+              "pass_j19",
+              "pass_ps34",
+              "pass_bonesnet",
+              "pass_tac"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The prohibition is not a prospective messianic condition.",
+            "source_ids": [
+              "pass_ex",
+              "pass_num9",
+              "pass_j19",
+              "pass_ps34",
+              "pass_bonesnet",
+              "pass_tac"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John asserts testimony; independent corroboration of the physical detail is absent.",
+            "source_ids": [
+              "pass_ex",
+              "pass_num9",
+              "pass_j19",
+              "pass_ps34",
+              "pass_bonesnet",
+              "pass_tac"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Physical correspondence is limited to a reported detail; no original future forecast exists.",
+            "source_ids": [
+              "pass_ex",
+              "pass_num9",
+              "pass_j19",
+              "pass_ps34",
+              "pass_bonesnet",
+              "pass_tac"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The rule is repeated from Exodus and is not a new distinctive prediction.",
+            "source_ids": [
+              "pass_ex",
+              "pass_num9",
+              "pass_j19",
+              "pass_ps34",
+              "pass_bonesnet",
+              "pass_tac"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John explicitly interprets Scripture; independence of the physical event remains uncertain.",
+            "source_ids": [
+              "pass_ex",
+              "pass_num9",
+              "pass_j19",
+              "pass_ps34",
+              "pass_bonesnet",
+              "pass_tac"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Ordinary reason and retrospective interpretation explain the association; evidence is shared.",
+            "source_ids": [
+              "pass_ex",
+              "pass_num9",
+              "pass_j19",
+              "pass_ps34",
+              "pass_bonesnet",
+              "pass_tac"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Numbers 9 reiterates the Passover rules, including provision for delayed observance.",
+        "John reports soldiers refraining from breaking Jesus' legs because he was already dead.",
+        "MP-027, MP-039 and MP-101 share the same reported event; MP-027 and MP-039 also repeat the same legal prohibition."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Numbers 9:1-14",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers%209%3A1-14&version=NRSVUE"
+        },
+        {
+          "reference": "Exodus 12:46",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus%2012%3A46&version=NRSVUE"
+        },
+        {
+          "reference": "John 19:31-36",
+          "url": "https://www.biblegateway.com/passage/?search=John%2019%3A31-36&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 34:19-20",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2034%3A19-20&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Numbers 9 recounts Passover observance in the wilderness and permits a second-month observance for those unable to participate at the usual time. The prohibition of breaking bones repeats Exodus 12:46. John reports a decision not to break Jesus' legs, followed by a scriptural fulfilment formula.",
+      "literary_historical_context": "Numbers 9 is legal and narrative context for recurring Passover, including delayed observance. Its rules concern the animal, not a future human execution. The prior study of MP-027 identifies Exodus, Numbers and Psalm 34 as possible backgrounds for John's wording; the NET note identifies all three.",
+      "original_language": "The Numbers prohibition concerns what observers must not do to the Passover animal. John describes bones being preserved in a fulfilment formula; the shift from a prohibition to a narrated event matters. The cited John passage specifically reports legs not being broken rather than a complete forensic examination.",
+      "interpretation": "John's paschal interpretation is substantial and explicit. The actual event, if historical, may correspond to the prohibition in a limited physical respect. But John gives a straightforward reason for the soldiers' action, and the text does not identify Numbers uniquely as its scriptural source.",
+      "empirical_verification": "Independent evidence for execution under Pilate is not independent evidence for the particular leg-breaking decision. John asserts eyewitness testimony in verse 35; this is positive narrative evidence but its attribution and the detail are not independently verified here. No fabrication is inferred.",
+      "logical_analysis": "MP-027 already evaluates the same rule and event. Numbers 9:12 is a repeated ritual prescription, not a new independent forecast. Psalm 34 is a different potential intertext but MP-101 uses the same later account. Correlated evidence cannot legitimately be multiplied into three independent confirmations.",
+      "counterargument": "The soldiers are not said to obey Passover law, and Jesus cannot direct their actions after his death. Thus the event might be a genuine non-orchestrated correspondence. Nevertheless, an ordinary reason is stated, the detail lacks independent corroboration and the earlier text is not a predictive oracle.",
+      "conclusion": "A genuine narrative correspondence and explicit scriptural interpretation are present; independent predictive fulfilment remains unestablished. Reuse the evidential assessment of MP-027 rather than counting a separate success.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "pass_ex",
+        "pass_num9",
+        "pass_j19",
+        "pass_ps34",
+        "pass_bonesnet",
+        "pass_tac"
+      ],
+      "open_questions": [
+        "Independent evidence of prior messianic predictive intent or specific historical detail could refine the assessment.",
+        "New sources were consulted through indexed excerpts; full-text access limitations are recorded."
+      ]
+    },
+    "related_claims": [
+      "MP-027",
+      "MP-101"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-040",
     "source_group": "messianic",
     "source_number": 40,
     "title": "Raised serpent as a type of crucifixion",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Raised serpent as a type of crucifixion.",
+    "source_claim_summary": "The claimant links the raised bronze serpent in Numbers 21:9 to Jesus being lifted up, citing John 3:14–18 and 12:32.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -6621,16 +6942,172 @@
         "url": "https://www.biblegateway.com/passage/?search=John+12%3A32&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The immediate conditional remedy is not a future messianic prediction.",
+            "source_ids": [
+              "typ_num21",
+              "typ_kings",
+              "typ_j3j12",
+              "typ_wis",
+              "pass_tac"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Numbers predates John.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "typ_num21"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future Messiah or crucifixion is specified.",
+            "source_ids": [
+              "typ_num21",
+              "typ_kings",
+              "typ_j3j12",
+              "typ_wis",
+              "pass_tac"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The prospective condition concerns contemporary snakebite, not a later death.",
+            "source_ids": [
+              "typ_num21",
+              "typ_kings",
+              "typ_j3j12",
+              "typ_wis",
+              "pass_tac"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Execution is historically supported but eternal-life efficacy is not independently verified.",
+            "source_ids": [
+              "typ_num21",
+              "typ_kings",
+              "typ_j3j12",
+              "typ_wis",
+              "pass_tac"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The analogy matches lifting and life metaphorically, not a specified future event.",
+            "source_ids": [
+              "typ_num21",
+              "typ_kings",
+              "typ_j3j12",
+              "typ_wis",
+              "pass_tac"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The story is available to later interpreters.",
+            "source_ids": [
+              "typ_num21",
+              "typ_kings",
+              "typ_j3j12",
+              "typ_wis",
+              "pass_tac"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "John explicitly invokes the earlier story; the comparison is not independent.",
+            "source_ids": [
+              "typ_num21",
+              "typ_kings",
+              "typ_j3j12",
+              "typ_wis",
+              "pass_tac"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Retrospective typology explains the match without requiring foreknowledge.",
+            "source_ids": [
+              "typ_num21",
+              "typ_kings",
+              "typ_j3j12",
+              "typ_wis",
+              "pass_tac"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Numbers 21 provides an immediate conditional remedy for snakebite; it is not a forecast of a future Messiah.",
+        "John explicitly compares Moses' serpent with the Son of Man being lifted up and associates belief with eternal life.",
+        "2 Kings 18:4 and Wisdom 16:5–7 provide different earlier interpretations of the serpent, neither of which explicitly predicts crucifixion."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Numbers 21:4-9",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers%2021%3A4-9&version=NRSVUE"
+        },
+        {
+          "reference": "2 Kings 18:4",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Kings%2018%3A4&version=NRSVUE"
+        },
+        {
+          "reference": "Wisdom of Solomon 16:5-7",
+          "url": "https://www.biblegateway.com/passage/?search=Wisdom%20of%20Solomon%2016%3A5-7&version=NRSVUE"
+        },
+        {
+          "reference": "John 3:14-18",
+          "url": "https://www.biblegateway.com/passage/?search=John%203%3A14-18&version=NRSVUE"
+        },
+        {
+          "reference": "John 12:32-34",
+          "url": "https://www.biblegateway.com/passage/?search=John%2012%3A32-34&version=NRSVUE"
+        }
+      ],
+      "text_summary": "In Numbers 21 the people complain, suffer snakebite and ask Moses to intercede. God instructs Moses to make a serpent on a pole so those bitten may look at it and live. John 3 compares the raised serpent to the Son of Man being lifted up, and John 12:33 interprets the lifting up in relation to the kind of death Jesus would die.",
+      "literary_historical_context": "The narrative concerns a wilderness crisis and its remedy. The command includes a prospective conditional promise to those bitten within that episode; this is not the alleged long-range messianic prediction. Second Kings reports Hezekiah destroying the bronze serpent because it received offerings. Wisdom 16 interprets the object as a sign of salvation while attributing rescue to God rather than the object. These illustrate other ways of receiving the story. No claim of direct literary dependence between Wisdom and John is required.",
+      "original_language": "The Hebrew nes in Numbers 21 denotes a pole or standard, not specifically a Roman cross. John's Greek hypsoō can mean lifting up and exaltation; John 12:33 supplies the death interpretation. The original action is looking at an object to survive snakebite, whereas the later analogy connects belief with eternal life.",
+      "interpretation": "John explicitly draws a typological comparison; the correspondence is not merely a modern claimant's invention. Yet the object, agent, crisis, response and outcome differ. The analogy is theological rather than a literal reenactment. John contains future-oriented speech attributed to Jesus, but that is a distinct question from whether Numbers predicted crucifixion.",
+      "empirical_verification": "Jesus' execution is independently attested in broad terms, not the exact historical wording of the Johannine speech or the eternal-life effect. The snakebite remedy and its miraculous causation are narrative claims, not independently verified by the cited texts.",
+      "logical_analysis": "The later Gospel explicitly invokes the earlier story. That establishes literary and theological dependence of the comparison, not fabrication of the execution. Treating the later interpretation as proof that the older story was divinely intended to forecast Jesus assumes the proposition under test if the purported prophecy is then used to establish divine authority.",
+      "counterargument": "Christian typology can see the shared pattern of divine provision, lifting up and life as a deliberate divine design. It does not require a bronze object and a human victim to be identical. That is coherent given its theological premises; it does not independently establish the original author's predictive intent or supernatural foresight.",
+      "conclusion": "The explicit Johannine typology is established; a predictive messianic oracle in Numbers and independently verified eternal-life effects are not.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "typ_num21",
+        "typ_kings",
+        "typ_j3j12",
+        "typ_wis",
+        "pass_tac"
+      ],
+      "open_questions": [
+        "Independent evidence of prior messianic predictive intent or specific historical detail could refine the assessment.",
+        "New sources were consulted through indexed excerpts; full-text access limitations are recorded."
+      ]
+    },
+    "related_claims": [
+      "MP-030"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-041",
