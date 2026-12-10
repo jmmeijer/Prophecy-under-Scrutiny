@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-041",
+  "figures": [
+    {
+      "id": "mp041-royal-oracle-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Royal oracle and proposed fulfilments",
+      "caption": "David is a strong contextual candidate at the level of the Samuel narrative. Pre-Christian messianic reception is independently attested, but the cited NT verses do not establish the full oracle's conditions.",
+      "description": "Compares the oracle's specific and vague elements against the Davidic narrative and the claimant's NT references.",
+      "source_ids": [
+        "balaam_num",
+        "balaam_david",
+        "balaam_nt",
+        "balaam_4q",
+        "balaam_collins"
+      ],
+      "columns": [
+        "Condition",
+        "Numbers 24",
+        "David (2 Samuel 8)",
+        "Jesus (cited NT)"
+      ],
+      "rows": [
+        [
+          "Royal figure",
+          "Star and sceptre from Israel",
+          "Israelite king",
+          "Son sent by God; Word becomes flesh"
+        ],
+        [
+          "Timing",
+          "Future, unspecified",
+          "Narrative of David's reign",
+          "Fullness of time; no matching deadline"
+        ],
+        [
+          "Moab",
+          "Defeat",
+          "Subjugation narrated",
+          "Not established"
+        ],
+        [
+          "Edom / Seir",
+          "Possession",
+          "Subjugation narrated",
+          "Not established"
+        ],
+        [
+          "Prior messianic reception",
+          "4Q175 reuses oracle",
+          "Historical candidate does not exclude later reception",
+          "Prior expectation does not identify Jesus"
+        ]
+      ]
+    },
+    {
+      "id": "mp041-reception-timeline",
+      "type": "timeline",
+      "section": "literary_historical_context",
+      "title": "From royal oracle to messianic reception",
+      "caption": "The date of the oracle's composition is uncertain. The first-century BCE anthology is independent evidence of reception before Jesus, not proof of the later Christian fulfilment.",
+      "description": "Separates literary setting, possible historical referent, pre-Christian textual evidence and Christian application.",
+      "source_ids": [
+        "balaam_num",
+        "balaam_david",
+        "mp_jacob_lxx",
+        "balaam_4q",
+        "balaam_collins",
+        "balaam_reception",
+        "balaam_nt"
+      ],
+      "events": [
+        {
+          "date": "Narrative setting; composition disputed",
+          "text": "Balaam foretells an Israelite ruler and regional victories. The story's setting does not establish the date of composition.",
+          "source_ids": [
+            "balaam_num"
+          ]
+        },
+        {
+          "date": "Traditionally tenth century BCE",
+          "text": "David's reign is the setting of the Moab and Edom conquests reported in 2 Samuel 8; precise historicity and relationship to the oracle remain open.",
+          "source_ids": [
+            "balaam_david"
+          ]
+        },
+        {
+          "date": "Third century BCE",
+          "text": "The Greek Pentateuch is translated, providing broad pre-Christian textual priority.",
+          "source_ids": [
+            "mp_jacob_lxx"
+          ]
+        },
+        {
+          "date": "First century BCE",
+          "text": "4Q175 anthologizes the Balaam oracle and other expectation texts; pre-Christian royal-messianic reception is strongly supported.",
+          "source_ids": [
+            "balaam_4q",
+            "balaam_collins"
+          ]
+        },
+        {
+          "date": "First century CE",
+          "text": "The cited Christian passages express incarnation and divine timing, without explicitly citing Balaam or documenting the named conquests.",
+          "source_ids": [
+            "balaam_nt"
+          ]
+        }
+      ]
+    }
+  ]
+}
