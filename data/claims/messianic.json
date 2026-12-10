@@ -9740,7 +9740,7 @@
     "source_group": "messianic",
     "source_number": 55,
     "title": "Elijah's departure as a type of Jesus' ascension",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Elijah's departure as a type of Jesus' ascension.",
+    "source_claim_summary": "The claimant's entry 55 describes 2 Kings 2:11 as an illustration of the bodily ascension to heaven and cites Luke 24:51. Entry 4 uses the same description for Enoch; neither is explicitly a prediction.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -9754,16 +9754,231 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+24%3A51&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment",
+        "internal_counterexample",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Kings narrates Elijah's departure and Elisha's succession, not a future messianic ascent. Malachi and Sirach instead attest expectation of Elijah's return; no pre-Christian interpretation predicting the Messiah's ascent from this verse was identified.",
+            "source_ids": [
+              "mp055_kings",
+              "mp055_malachi",
+              "mp055_sirach"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The underlying Jewish narrative predates Christianity. Sirach 48 attests its reception before Christianity; the antiquity of the narrative is distinct from the antiquity of its specific Christological application.",
+            "source_ids": [
+              "mp055_kings",
+              "mp055_sirach",
+              "mp055_miller"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future Messiah, time, place or prospective identifying condition appears. The narrative details concern Elijah, including the whirlwind and succession of Elisha.",
+            "source_ids": [
+              "mp055_kings",
+              "mp055_luke"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The later illustration has no advance success or failure criteria. Multiple earlier removal narratives are counted as foreshadowings of the same outcome, and the heavenly destination can itself be reinterpreted.",
+            "source_ids": [
+              "mp_enoch_note",
+              "mp055_kings",
+              "mp055_burkett",
+              "messianic"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Luke-Acts attests Christian belief in Jesus' ascent and reports witnesses, but does not independently establish arrival in a supernatural realm. The two accounts belong to the same literary work; the textual variant does not remove the Acts narrative.",
+            "source_ids": [
+              "mp055_luke",
+              "mp055_acts",
+              "mp055_zwiep_text"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The shared departure motif is real, but the narratives differ in death/resurrection, means of ascent and successors. Neither cited narrative specifies a prior prediction fulfilled in Jesus.",
+            "source_ids": [
+              "mp055_kings",
+              "mp055_luke",
+              "mp055_riemersma"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Enoch and Elijah supply overlapping retrospective removal motifs. The unusual nature of the alleged event does not make an unspecified prediction distinctive.",
+            "source_ids": [
+              "mp_enoch_gen",
+              "mp055_kings",
+              "mp055_zwiep_book"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Luke-Acts is written within Jewish scriptural and ascent traditions, offering a plausible literary explanation for the parallels; independent verification is lacking. Literary influence does not itself establish invented events.",
+            "source_ids": [
+              "mp055_riemersma",
+              "mp055_zwiep_book",
+              "mp055_miller",
+              "mp055_acts"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "No independent criterion selects Jesus as the prophetic referent or separates divine design from retrospective selection. John 3:13 introduces a tension if both ascents reach the same heaven; harmonization does not establish predictive intent.",
+            "source_ids": [
+              "mp_enoch_john",
+              "mp055_keener",
+              "mp055_keil",
+              "mp055_burkett",
+              "mp055_malachi"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "2 Kings 2:11 is a narrative of Elijah's departure and Elisha's succession, not an announced future messianic ascent. The claimant calls it an illustration while counting it among fulfilled prophecies.",
+        "Pre-Christian Malachi and Sirach expect Elijah's return and restoration; no pre-Christian reading of his departure as predicting a Messiah's ascension was identified in the examined sources.",
+        "Luke associates John with Elijah's expected return and Jesus with Elijah-like ministry. John 1:21 denies literal identity; Matthew 11:14 and 17:10–13 identify John as the expected Elijah; Luke 1:17 supplies a representative interpretation.",
+        "Luke-Acts and Kings share departure and succession motifs, but Elijah does not die and rise beforehand, and the whirlwind, chariot and mantle differ from Jesus' departure and the cloud.",
+        "The Luke 24:51 ascension clause is absent in some witnesses but attested by P75; Acts 1 independently of that variant preserves the narrative, not independent authorship.",
+        "John 3:13 creates an apparent tension if both figures ascended to the same heaven. A revelation-context reading is a serious counterargument; the taken-up versus self-ascent distinction is insufficient by itself.",
+        "MP-004 and MP-055 duplicate the same alleged outcome under the same claimant description. These are not two independently specified predictive successes."
+      ],
+      "biblical_context": [
+        {
+          "reference": "2 Kings 2:1–18",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Kings%202%3A1%E2%80%9318&version=NRSVUE"
+        },
+        {
+          "reference": "2 Chronicles 21:12–15",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Chronicles%2021%3A12%E2%80%9315&version=NRSVUE"
+        },
+        {
+          "reference": "Malachi 4:5–6",
+          "url": "https://www.biblegateway.com/passage/?search=Malachi%204%3A5%E2%80%936&version=NRSVUE"
+        },
+        {
+          "reference": "Sirach 48:9–12",
+          "url": "https://www.biblegateway.com/passage/?search=Sirach%2048%3A9%E2%80%9312&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:13–17",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201%3A13%E2%80%9317&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 9:7–9, 18–36",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%209%3A7%E2%80%939%2C%2018%E2%80%9336&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 11:7–15",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2011%3A7%E2%80%9315&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 16:13–16",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2016%3A13%E2%80%9316&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 17:1–13",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2017%3A1%E2%80%9313&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:19–23",
+          "url": "https://www.biblegateway.com/passage/?search=John%201%3A19%E2%80%9323&version=NRSVUE"
+        },
+        {
+          "reference": "John 3:11–13",
+          "url": "https://www.biblegateway.com/passage/?search=John%203%3A11%E2%80%9313&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 24:36–53",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2024%3A36%E2%80%9353&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1:1–11",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%201%3A1%E2%80%9311&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 2:1–4",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%202%3A1%E2%80%934&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 5:24",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%205%3A24&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Elijah and Elisha cross the Jordan. Elisha requests a double share of Elijah's spirit; a fiery chariot and horses separate them and Elijah ascends in a whirlwind. Elisha takes up his mantle, crosses the Jordan and is recognized by the prophetic community as successor. The narrative subsequently reports an unsuccessful search for Elijah. Luke 24:50–53 describes Jesus blessing his disciples and departing; Acts 1:1–11 recounts a post-resurrection departure after forty days, a cloud obscuring him, and promised return, followed by the Spirit in Acts 2. Neither text explicitly identifies 2 Kings 2:11 as fulfilled prophecy.",
+      "literary_historical_context": "The function of 2 Kings 2 is the transfer of prophetic authority from Elijah to Elisha. Its description of divine removal was known before Christianity, as evidenced by Sirach 48 (early second century BCE), which associates Elijah's departure with an expected future restorative role. Malachi 4:5–6 (3:23–24 in Hebrew numbering), conventionally placed in the Persian period, promises the sending of Elijah before the day of the Lord. It does not state that a different person will come with his spirit and power or that the Messiah will repeat his ascent. In Matthew 16:13–14 and Luke 9:7–9, 18–19, some people speculate that Jesus is Elijah; Matthew 11:14 and 17:10–13 instead associate the expected Elijah with John. John 1:21 records John's denial that he is Elijah; Luke 1:17 explains John's role in terms of Elijah's spirit and power. Elijah also appears as a distinct figure beside Jesus at the Transfiguration. Miller (2007, publisher abstract) distinguishes the Elijah of Kings associated with Jesus from the Elijah of Malachi associated with John. These different associations need not be logically incompatible as literary or theological analogies, but the explicit expectation is of Elijah's return, not a repetition of his departure by the Messiah. The latter is not identified in the ancient reception examined.",
+      "original_language": "The Hebrew in 2 Kings 2:11 uses the ordinary verb for going up (alah) and shamayim (sky/heavens); the whirlwind is the stated means, while the chariot and horses separate the two prophets. The Greek Septuagint uses ascent/taking-up terminology. Riemersma highlights shared taking-up language with Acts 1:11 alongside substantial differences. Luke 24:51 has anephereto (was carried up) in the longer reading; Acts 1:9 likewise describes Jesus being lifted. John 3:13 uses anabebeken (has ascended). The lexical distinctions alone do not settle the destination or establish a theological distinction of agency. The first hand of Sinaiticus and Codex Bezae omit Luke's explicit ascent clause; P75 and the broad tradition attest it. Zwiep's published extract notes the prevailing preference for the longer reading. No independent collation was undertaken, and the Acts narrative remains regardless.",
+      "interpretation": "Zwiep (1997, book description) situates Luke-Acts within Jewish heavenly removal traditions involving Enoch, Elijah and others. Riemersma (2023, accessible excerpts) compares Elijah and Jesus in Luke-Acts and identifies limited verbal overlap amid narrative differences. Elijah's departure and Elisha's subsequent prophetic authority resemble Jesus' departure and the disciples' reception of the Spirit, without requiring identical mechanisms or predictive intent. Traditional Christian commentators Keil and Delitzsch explicitly regard Elijah's ascent as a prediction or type of Christ's ascent, grounding this in canonical theology. In contrast, Burkett (2022, author summary) argues that the whirlwind relocated Elijah on earth, drawing in part on Elijah's letter to Jehoram (2 Chronicles 21:12–15). That alternative is disputed and is not necessary to the main assessment. Even if Elijah and Jesus both entered heaven, resemblance alone does not establish an earlier forecast. Luke's portrayal and later Christian typology are distinct from a pre-Christian interpretation.",
+      "empirical_verification": "The narrative in Kings reports Elisha seeing Elijah depart; Acts narrates disciples witnessing Jesus' departure. These are textual reports, not independent empirical confirmation of bodily arrival in a supernatural realm. Luke and Acts are closely related accounts conventionally attributed to the same author; the presence of the ascension in Acts corroborates the author's motif, not independent testimony. The two accounts also present different apparent chronological framing (Luke's narrative flow versus Acts' explicit forty days). This is not necessary to reject the predictive claim, and no independent historical resolution is asserted. Literary shaping is a plausible alternative, not proof of fabrication.",
+      "logical_analysis": "The claimant's wording 'illustrated' correctly signals analogy rather than a stated prediction; inclusion in a catalogue titled 356 fulfilled prophecies nevertheless conflates categories unless an independent predictive criterion is supplied. The prospective-reader test asks what future event could be inferred from the earlier passage without knowing the alleged outcome. Kings supplies no basis for selecting a Messiah's ascent, while Malachi and Sirach provide positive evidence for a different prospective expectation, Elijah's return. This is not proof that no ancient reader ever proposed a messianic ascent interpretation. A later writer or reader can select earlier narrative motifs retrospectively. Without pre-specified selection rules, negative cases or failure conditions, the number of such connections is open-ended; intentional dishonesty cannot be inferred from the count alone. MP-004 uses the same description for Enoch and even entertains a different referent (the church's rapture). Counting both as independent successes overstates the evidence. Moreover John 3:13 says that no one has ascended into heaven except the descending Son of Man. On a literal common-destination reading this stands in tension with Elijah's ascent, which explicitly mentions heaven, more directly than Genesis' description of Enoch. If Elijah's destination is redefined as the sky or an earthly location, the asserted correspondence of bodily ascension to heaven is weakened. If the same heaven is intended, the apparent tension requires interpretation. The identity of the speaker in John 3:13 is also debated because Greek manuscripts lack modern quotation marks; the tension concerns the Gospel's statement regardless. This does not prove that theological harmonization is impossible.",
+      "counterargument": "A Christian canonical reading can distinguish predictive oracle from providential type, identify Jesus as the culmination of Israel's prophetic patterns, and understand the Spirit's transfer to Elisha as anticipating the disciples' empowerment. Keil and Delitzsch explicitly endorse typological prediction; the shared narrative pattern is substantive and not dismissed. However, divine design is the theological premise, not an independently established result of the comparison. Regarding John 3:13, Keener's commentary situates the statement in the context of heavenly knowledge and Jesus' unique origin and authority as revealer; verses 11–12 make this a serious contextual harmonization. Bible.org likewise discusses heavenly revelation and return. Other explanations distinguish heavens or being taken up from ascending by one's own power. The latter distinction alone is weakened by Luke 24:51 and Acts 1:9–11 portraying Jesus as taken up; the texts do not uniformly contrast passive Elijah with active Jesus. The alternative destination reading, exemplified by Burkett, weakens the specific typological claim. John 1:21 can be reconciled with Matthew by distinguishing literal identity from prophetic role, as Luke 1:17 does; that does not provide an advance prediction of Jesus' ascent. Even a successful harmonization of all these texts leaves the predictive-intent and independent-verification problems unresolved.",
+      "conclusion": "Elijah's departure is an established scriptural narrative with meaningful literary and theological parallels to Jesus' ascension. Its application as a Christological type is an interpretive extension, not an independently established predictive messianic prophecy. The examined pre-Christian reception concerns Elijah's return rather than a Messiah's ascent; the later association remains retrospective. Neither fulfilment of a specific prior prediction nor independent evidential value for supernatural foreknowledge is demonstrated. This assessment does not establish that the reported ascent did not occur or that the claimant knowingly misrepresented evidence.",
+      "source_ids": [
+        "messianic",
+        "mp_enoch_note",
+        "mp_enoch_gen",
+        "mp_enoch_john",
+        "mp_enoch_elijah",
+        "mp055_kings",
+        "mp055_luke",
+        "mp055_acts",
+        "mp055_malachi",
+        "mp055_sirach",
+        "mp055_miller",
+        "mp055_riemersma",
+        "mp055_zwiep_book",
+        "mp055_zwiep_text",
+        "mp055_variants",
+        "mp055_keil",
+        "mp055_burkett",
+        "mp055_keener",
+        "mp055_bibleorg",
+        "mp055_john_elijah",
+        "mp055_matt_elijah",
+        "mp055_luke_elijah",
+        "mp055_letter",
+        "mp055_acts2"
+      ],
+      "open_questions": [
+        "No exhaustive search of all surviving Second Temple Jewish texts was undertaken; absence of identified pre-Christian messianic ascent interpretation is bounded by the sources examined.",
+        "Miller and Zwiep were consulted at abstract, book-description or extract level; Riemersma through accessible author-uploaded excerpts; Burkett through his published summary. No complete manuscript collation or comprehensive chronology of Elijah's letter was attempted.",
+        "The interpretation of Malachi's expected Elijah and John's denial will be assessed separately under MP-355 and MP-356. MP-004 already records the overlapping ascension and Johannine tension.",
+        "Independent empirical confirmation of heavenly arrival was not identified."
+      ]
+    },
+    "related_claims": [
+      "MP-004",
+      "MP-355",
+      "MP-356"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-056",
