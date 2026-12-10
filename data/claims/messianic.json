@@ -8636,16 +8636,227 @@
         "url": "https://www.biblegateway.com/passage/?search=John+12%3A15&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "semantic_equivocation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The song is thanksgiving with a prospective royal closing in its narrative setting; specific predictive intent concerning Jesus is not established. An expectation of Israelite kingship is distinct from an individual messianic forecast. The royal closing may also represent retrospective literary foreshadowing rather than historically prior prediction.",
+            "source_ids": [
+              "mp050_hannah",
+              "mp050_net",
+              "mp050_bezzel",
+              "mp050_kratz"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Samuel belongs to pre-Christian Jewish scripture; temporal priority relative to Jesus is accepted. Actual composition before Saul or David is not established; the dating of the song and precise manuscript wording are separate questions. McCarter's provisional monarchic-era dating (via Kauhanen) and Kratz's insertion hypothesis do not undermine pre-Christian priority but preclude treating narrative placement as evidence of premonarchic composition.",
+            "source_ids": [
+              "mp050_intro",
+              "mp050_tov",
+              "mp050_bezzel",
+              "mp050_kratz",
+              "mp050_mccarter_via_kauhanen"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The parallel royal expressions specify neither a name, dynasty, time, place, unique deed nor a criterion distinguishing Jesus from other anointed kings. The possessive suffix is not a messianic exclusion test.",
+            "source_ids": [
+              "mp050_hebrew",
+              "mp050_saul",
+              "mp050_david"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Royal appointment and political success are observable in principle, but the alleged universal heavenly authority and vague exaltation have no specified observable failure condition in this application.",
+            "source_ids": [
+              "mp050_hannah",
+              "mp050_matthew"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The entry narrative and Matthew's assertion of heavenly and earthly authority do not independently establish divine empowerment or installation in the royal office contemplated by Hannah. The historical event and theological attribution must be distinguished.",
+            "source_ids": [
+              "mp050_john",
+              "mp050_matthew",
+              "mp050_hannah"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Royal acclamation and authority are thematic parallels; neither cited Gospel explicitly applies Hannah's verse. John quotes Zechariah and Matthew echoes Daniel. Luke's stronger echoes do not establish the specific predicted outcome.",
+            "source_ids": [
+              "mp050_john",
+              "mp050_matthew",
+              "mp050_luke",
+              "mp050_david"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Divine support of a king is a broad royal motif with multiple narrative candidates; no unusual prospectively specified identifying outcome is supplied.",
+            "source_ids": [
+              "mp050_saul",
+              "mp050_david",
+              "mp050_net"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "John expressly presents the entry through earlier scripture and later remembrance; Matthew's Danielic language and Luke's scriptural hymns make literary dependence a live explanation. Independent reporting of divine authority is absent; deliberate fabrication is not inferred.",
+            "source_ids": [
+              "mp050_john",
+              "mp050_matthew",
+              "mp050_luke"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The association does not establish prospective selection of Jesus over Saul, David or a general kingship expectation. Counting an earlier royal application as partial fulfillment and the later one as ultimate needs independent textual constraints.",
+            "source_ids": [
+              "mp050_saul",
+              "mp050_david",
+              "mp050_cambridge",
+              "mp050_bezzel"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Hannah's thanksgiving ends with divine empowerment of an anointed king; within the narrative it anticipates the monarchy established through her son Samuel, not an explicitly identified future Messiah.",
+        "Hebrew meshicho means his anointed one, parallel to his king. Anointing was a designation of office, not inherently a claim of sinlessness or eternal rule: Saul remains the Lord's anointed even after divine rejection.",
+        "David's song in 2 Samuel 22:51 explicitly associates God's anointed with David and his descendants. Bezzel reads the two songs as a literary frame around early monarchy culminating in David; narrative placement is not proof of premonarchic composition.",
+        "McCarter provisionally dates the poem to the ninth or late tenth century BCE (reported by Kauhanen); Kratz's comparison of the Masoretic Text, Septuagint and 4Q51 supports secondary insertion. Narrative foreshadowing and historically prior prediction are distinct, and the precise composition order remains uncertain.",
+        "Matthew 28:18 echoes Daniel 7:13–14 and John 12:15 quotes Zechariah 9:9. Neither cited passage identifies Hannah's prayer as a fulfilled prediction.",
+        "Luke's Magnificat echoes Hannah's reversals and Luke 1:69 possibly echoes her horn imagery. These stronger intertexts and the Christian partial-to-ultimate fulfillment reading deserve consideration, but do not establish specific prediction or independent verification."
+      ],
+      "biblical_context": [
+        {
+          "reference": "1 Samuel 1:9–28",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Samuel%201%3A9%E2%80%9328&version=NRSVUE"
+        },
+        {
+          "reference": "1 Samuel 2:1–10",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Samuel%202%3A1%E2%80%9310&version=NRSVUE"
+        },
+        {
+          "reference": "1 Samuel 10:1",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Samuel%2010%3A1&version=NRSVUE"
+        },
+        {
+          "reference": "1 Samuel 15:26–28",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Samuel%2015%3A26%E2%80%9328&version=NRSVUE"
+        },
+        {
+          "reference": "1 Samuel 16:13",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Samuel%2016%3A13&version=NRSVUE"
+        },
+        {
+          "reference": "1 Samuel 24:6",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Samuel%2024%3A6&version=NRSVUE"
+        },
+        {
+          "reference": "2 Samuel 22:51",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Samuel%2022%3A51&version=NRSVUE"
+        },
+        {
+          "reference": "Exodus 28:41",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus%2028%3A41&version=NRSVUE"
+        },
+        {
+          "reference": "1 Kings 19:16",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Kings%2019%3A16&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 45:1",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2045%3A1&version=NRSVUE"
+        },
+        {
+          "reference": "Daniel 7:13–14",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%207%3A13%E2%80%9314&version=NRSVUE"
+        },
+        {
+          "reference": "Zechariah 9:9",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%209%3A9&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:46–55",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201%3A46%E2%80%9355&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:68–79",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201%3A68%E2%80%9379&version=NRSVUE"
+        },
+        {
+          "reference": "John 12:12–16",
+          "url": "https://www.biblegateway.com/passage/?search=John%2012%3A12%E2%80%9316&version=NRSVUE"
+        }
+      ],
+      "text_summary": "After Samuel's birth and dedication at Shiloh, Hannah's song praises God for reversals of fortune, protection of the faithful and judgment of opponents. Its closing pair of clauses describes God strengthening his king and raising his anointed one's horn (a metaphor for power). God is the grammatical agent; Samuel is neither the agent nor the king. The claimant pairs the verse with Jesus' asserted universal authority in Matthew and his royal entry in John.",
+      "literary_historical_context": "The narrative places Hannah before Israel's monarchy; Samuel later anoints Saul and David. Saul is rejected for disobedience in 1 Samuel 15 but remains king until his death and David still respects his anointed status in chapter 24. David's thanksgiving in 2 Samuel 22:51 explicitly names David and his seed as the recipients of divine favor. Bezzel (2019) argues for a relatively late insertion of Hannah's song into the birth narrative and an intentional literary frame with David's song, focused on David's reign; this is a critical proposal, not a settled composition date. The NET notes interpret the closing imperfects prospectively in the story. Both readings accommodate the royal context without presupposing a prediction of Jesus. The books of Samuel have pre-Christian textual traditions, but the study does not establish a premonarchic witness to the prayer. McCarter (1980, pp. 75–76), as reported by Kauhanen (2014), provisionally dates the poem to the ninth or late tenth century BCE, within the monarchic era. Kratz (2018, pp. 34–36) compares the order of the song and the child's handover, worship and departure in the Masoretic Text, Septuagint and Qumran manuscript 4Q51 (4QSamᵃ). He argues that these differing transitions support insertion of the poem into an existing birth narrative. In the final literary form, placing a royal poem near the beginning can anticipate the monarchy and give David's concluding song a thematic counterpart. This explains why an editor might add it even if the stories of the kings were already known. The dates of the poem, its insertion, and the surrounding narrative are separate questions; neither the exact sequence of all literary layers nor a precise composition date follows from the manuscript variants. A premonarchic expectation of kingship is possible but not established by narrative placement.",
+      "original_language": "The Hebrew parallel uses le-malko (to his king) and meshicho (his anointed one), from mashiach. The possessive suffix makes the expression definite; lack of the article ha- does not alone disprove messianic intent. The lexical meaning and local parallel favor a royal office; they do not uniquely identify an eschatological individual. Horn (qeren) is figurative strength, as in the opening of Hannah's song. Priests are anointed in Exodus 28:41, Elisha is designated for prophetic anointing in 1 Kings 19:16 (the narrative does not explicitly describe the oil rite), and Cyrus is termed God's anointed in Isaiah 45:1. Royal and priestly anointing are more commonly attested than prophetic anointing. The NET notes a Greek expansion in verse 10; a full textual-critical collation is not attempted.",
+      "interpretation": "The two references in the claimant's inventory share royal or authority themes rather than an explicit quotation from Hannah. Matthew 28:18 uses language comparable to Daniel 7:13–14 in Greek, according to the USCCB note. John 12:15 invokes Zechariah 9:9, while 12:16 describes the disciples' later recognition of scriptural significance. Luke 1:46–55 reuses Hannah's reversals of status; Luke 1:69 links a horn of salvation to David's house, possibly recalling Hannah alongside common biblical horn imagery. This is a stronger case for literary and theological reuse, but none of these texts explicitly declares 1 Samuel 2:10 fulfilled in Jesus. The specific pairings in entry 50 are the claimant's interpretive associations; other Christian interpreters independently propose a messianic reading.",
+      "empirical_verification": "An earthly king's installation, reign and political victories would be observable events. John reports acclamation and a symbolic entrance; neither proves a coronation to Israel's political throne. Matthew reports a post-resurrection declaration of universal authority, not independent observation of that authority being granted or exercised. The theological attribution of divine strengthening and heavenly rule is not independently established by these passages. Lack of empirical confirmation is not a demonstration of theological falsity.",
+      "logical_analysis": "The category of anointed person is not identical to a unique future Messiah. Treating every instance of mashiach as a technical Christological title risks semantic equivocation. Saul provides a particularly useful internal contextual control: the title remains applicable despite his rejection, so it does not intrinsically signify moral perfection or irrevocable divine approval. This does not contradict Hannah's prayer, which does not promise every king perpetual support; it undermines the inference that the term itself uniquely identifies Jesus. Even if Hannah's closing statement is prospective, a generic expectation of royal empowerment does not establish a second or ultimate application. The distinct scriptural sources of the cited Gospel texts weaken the claimed link. Literary allusion, intentional enactment and retrospective theological interpretation must be distinguished from independent predictive fulfillment. A text can foreshadow an event within a story even when composed or placed after the event. The literary order of Hannah's prayer and the royal narratives is therefore not independent evidence of historical priority over Saul or David. This observation does not negate the song's pre-Christian priority relative to Jesus, but weakens any inference from its narrative setting to supernatural foreknowledge.",
+      "counterargument": "The Cambridge commentary reads historical kings as partial realizations and Christ as the ultimate realization of Hannah's expansive expectations. A Christian canonical argument can appeal to the universal judgment imagery in verse 10, Davidic promises and Luke's reuse of the song, and regard Jesus' universal authority as a culmination rather than a direct one-to-one quotation. This is more substantial than a lexical match and should not be dismissed simply because the Hebrew lacks the definite article. However, universal divine judgment in the poem is attributed to God, and neither a second fulfillment nor a unique royal identity is specified. The interpretive bridge depends on later canonical theology. It is possible as a theological reading without being established as a distinctive, independently verified prediction. Even if the poem were composed before Israel's monarchy, rather than inserted from a monarchic-era setting, its general royal language would still require a separate argument identifying Jesus as the intended referent.",
+      "conclusion": "The text provides a royal expectation in its narrative setting and a strong literary connection to Davidic kingship. The application to Jesus is an interpretive extension; neither cited Gospel establishes direct predictive intent, complete correspondence or independently verifiable divine empowerment. Luke's echoes strengthen the case for scriptural reuse, not independent evidence of supernatural foreknowledge.",
+      "source_ids": [
+        "messianic",
+        "mp050_hannah",
+        "mp050_hebrew",
+        "mp050_jps",
+        "mp050_net",
+        "mp050_bezzel",
+        "mp050_cambridge",
+        "mp050_saul",
+        "mp050_david",
+        "mp050_offices",
+        "mp050_matthew",
+        "mp050_john",
+        "mp050_luke",
+        "mp050_intro",
+        "mp050_tov",
+        "beast_daniel7",
+        "messiah_zechariah",
+        "messiah_entry_bible_gateway",
+        "mp050_kratz",
+        "mp050_mccarter_via_kauhanen"
+      ],
+      "open_questions": [
+        "Exact composition and redaction history remain debated. Bezzel and Kratz were consulted in accessible online texts; McCarter's provisional dating is cited indirectly via Kauhanen. The precise relative order of the poem, birth narrative and later royal narratives remains unresolved.",
+        "Pre-Christian priority of Samuel is accepted; Kratz's published comparison of textual witnesses was consulted, but no independent manuscript collation or witness predating the monarchy was established.",
+        "Possible additional allusions in the New Testament are not excluded; the two claimant references and the strongest identified Lukan parallels were examined.",
+        "No independent test of universal heavenly authority or divine empowerment was identified."
+      ]
+    },
+    "related_claims": [
+      "MP-049",
+      "MP-051",
+      "MP-052",
+      "MP-053",
+      "MP-054"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-051",
