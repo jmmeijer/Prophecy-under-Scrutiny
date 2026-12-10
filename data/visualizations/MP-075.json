@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-075",
+  "figures": [
+    {
+      "id": "mp075-horn-role-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "One royal metaphor, different referents and outcomes",
+      "caption": "The phrase is shared, but Psalm 18's retrospective thanksgiving, Psalm 132's dynastic expectation and Luke's announcement should not be treated as identical predictions.",
+      "description": "Compares the role of God, the Davidic figure and the intended beneficiaries in three passages. The final column records what the text asserts, not independent historical verification.",
+      "source_ids": [
+        "ps18_text",
+        "ps18_sam",
+        "ps18_132",
+        "ps18_luke",
+        "ps18_ivp",
+        "ps18_moraff"
+      ],
+      "columns": [
+        "Feature",
+        "Psalm 18",
+        "Psalm 132",
+        "Luke 1"
+      ],
+      "rows": [
+        [
+          "Horn imagery",
+          "God is the king's saving horn",
+          "God will cause a horn for David to flourish",
+          "God raises a saving horn in David's house"
+        ],
+        [
+          "Beneficiary",
+          "Davidic speaker",
+          "Davidic dynasty and Zion",
+          "Israel, the covenant people"
+        ],
+        [
+          "Temporal emphasis",
+          "Past rescue and continuing confidence",
+          "Prospective dynastic provision",
+          "Deliverer announced; rescue anticipated"
+        ],
+        [
+          "What is established",
+          "Royal thanksgiving text",
+          "Royal expectation text",
+          "Literary application; completed rescue not established"
+        ]
+      ]
+    }
+  ]
+}
