@@ -7939,7 +7939,7 @@
     "source_group": "messianic",
     "source_number": 46,
     "title": "Crucifixion associated with a curse",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Crucifixion associated with a curse.",
+    "source_claim_summary": "The claimant presents the curse associated with hanging on a tree in Deuteronomy 21:23 as a messianic prophecy fulfilled in Jesus' crucifixion, citing Paul's explicit application in Galatians 3:10–13.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -7953,16 +7953,159 @@
         "url": "https://www.biblegateway.com/passage/?search=Galatians+3%3A10-13&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Deuteronomy 21:22–23 is conditional case law regulating the treatment of an executed person's remains, not a prediction of a future Messiah or execution.",
+            "source_ids": [
+              "curse_deut",
+              "curse_caneday"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The underlying Deuteronomic legislation and its Greek translation predate Jesus. This establishes textual priority, not prior messianic predictive intent.",
+            "source_ids": [
+              "curse_deut",
+              "mp_jacob_lxx"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The rule applies generally to anyone meeting its legal conditions, with no messianic identity, unique person, date or prediction of crucifixion.",
+            "source_ids": [
+              "curse_deut",
+              "curse_josh"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The burial requirement is testable as legal compliance; the passage contains no independently specified future messianic event or failure condition.",
+            "source_ids": [
+              "curse_deut"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Jesus' execution has historical support, but the claim that he thereby bore a divine curse and redeemed others is not independently verified.",
+            "source_ids": [
+              "pass_tac",
+              "curse_gal"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The crucifixion has a broad physical analogy with suspension on wood, but the law concerns exposure following execution and provides no predicted messianic event to match.",
+            "source_ids": [
+              "curse_deut",
+              "curse_josh",
+              "curse_gal"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A general legal category can be applied to many people; the correspondence is not a distinctive or risky forecast.",
+            "source_ids": [
+              "curse_deut",
+              "curse_josh"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Paul explicitly quotes the earlier law to explain the meaning of Christ's death. Literary dependency is established for the interpretation, not for the underlying historical execution.",
+            "source_ids": [
+              "curse_gal",
+              "curse_retrodiction",
+              "curse_fresh"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Retrospective scriptural interpretation of a known execution accounts for the textual connection without requiring supernatural foreknowledge.",
+            "source_ids": [
+              "curse_gal",
+              "curse_retrodiction",
+              "curse_caneday"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Deuteronomy 21:22–23 is a general law, not a prophecy: it regulates the handling of the body of someone executed for a capital offence, including same-day burial.",
+        "The legal condition is not unique to Jesus or any Messiah. Joshua 10:26–27 depicts five kings killed and subsequently displayed on trees; the text illustrates the broader practice, not historical verification of each execution.",
+        "Paul himself explicitly quotes the curse clause in Galatians 3:13. The biblical connection is genuine, but a later theological application of existing law is not independent predictive fulfilment."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Deuteronomy 21:18-23",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2021%3A18-23&version=NRSVUE"
+        },
+        {
+          "reference": "Joshua 10:26-27",
+          "url": "https://www.biblegateway.com/passage/?search=Joshua%2010%3A26-27&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 3:10-14",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians%203%3A10-14&version=NRSVUE"
+        },
+        {
+          "reference": "Numbers 21:4-9",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers%2021%3A4-9&version=NRSVUE"
+        },
+        {
+          "reference": "John 3:14-18",
+          "url": "https://www.biblegateway.com/passage/?search=John%203%3A14-18&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Deuteronomy states a rule for the burial of a person executed for a capital offence whose body is subsequently exposed on a tree. Paul quotes the curse clause in his argument that Christ redeemed people from the curse of the law.",
+      "literary_historical_context": "The surrounding verses contain Israelite case laws, including a capital offence in 21:18–21. The immediate sequence in 21:22–23 is conviction, execution, exposure of the body and burial that day to avoid defiling the land. It does not prescribe hanging as the method of execution or address suicide by hanging. Reading verse 23 in isolation could broaden its scope, but that would move beyond the stated legal setting. Joshua 10:26–27 depicts a comparable sequence for five kings. Later Jewish reception could extend the law to execution by suspension or crucifixion; the extent and theological implications of that association are debated, as O’Brien cautions.",
+      "original_language": "The Hebrew term ʿēṣ can denote a tree or wooden pole, not specifically a Roman cross. Paul's Greek citation uses xylon (wood/tree) and differs from the Septuagint wording, notably omitting the explicit reference to being cursed by God; the reason for the change and its theological implications are debated. The law's conditional construction is legislative rather than a forecast.",
+      "interpretation": "The connection is explicit in Galatians 3:13 rather than invented by the modern claimant. Paul draws on an existing scriptural category to interpret the significance of Jesus' death. He does not establish that the original law predicted the Messiah or that Jesus was uniquely identified by it. Compare MP-040, in which John explicitly relates the bronze serpent to Jesus, and MP-027/039, which apply Passover regulations to Jesus' death.",
+      "empirical_verification": "The historical execution of Jesus can be assessed independently of Paul's theological interpretation. However, historical evidence of crucifixion does not verify a divine curse, redemption from the law or the original author's intention to predict Jesus. The law's generality and distinct original treatment of a corpse prevent treating the execution as fulfilment of a specified forecast.",
+      "logical_analysis": "A conditional norm is not a forecast that its antecedent will happen. A rule applying to all qualifying cases cannot uniquely identify one of them as Messiah. Treating Paul's theological application as proof of original prophetic intent conflates reception with prediction; assuming divine typological design as evidence for divine design begs the question unless separately supported. Explicit textual dependency explains the later wording without requiring prediction or implying that the underlying execution was fabricated.",
+      "counterargument": "A confessional reading, represented by Caneday, argues that repeated exposure of covenant breakers typologically anticipates Christ bearing the law's curse on behalf of others; the correspondence is primarily about bearing a curse rather than the execution method. This can be coherent within a theology of divine authorship, and later Jewish extensions of the law to crucifixion make the association historically intelligible. But neither establishes a publicly identifiable prospective prediction or independent evidence of supernatural redemption. Jewish reception was not uniform; the restricted O’Brien article cautions against universalizing it.",
+      "conclusion": "The passage fails the threshold requirement of predictive prophecy: it is a general legal regulation, not a future messianic forecast. Paul's application is a genuine biblical intertext and a theological interpretation, not independent fulfilment of a prediction. The crucifixion's historicity is distinct from the theological claim of curse-bearing redemption; the alleged predictive evidential value is not established.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "pass_tac",
+        "typ_num21",
+        "typ_j3j12",
+        "curse_deut",
+        "curse_gal",
+        "curse_josh",
+        "curse_caneday",
+        "curse_obrien",
+        "curse_retrodiction",
+        "curse_fresh"
+      ],
+      "open_questions": [
+        "Further full-text study of Second Temple reception and the Hebrew and Greek textual variants could refine the interpretation of the curse; no uniform Jewish reading is assumed.",
+        "Direct combined BibleGateway retrieval and the retrodiction article failed; indexed texts and accessible scholarship were consulted. Some scholarly full texts remain restricted."
+      ]
+    },
+    "related_claims": [
+      "MP-027",
+      "MP-039",
+      "MP-040"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-047",
