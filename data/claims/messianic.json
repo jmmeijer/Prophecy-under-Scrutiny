@@ -12762,7 +12762,7 @@
     "source_group": "messianic",
     "source_number": 71,
     "title": "Jesus as just judge of humanity",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus as just judge of humanity.",
+    "source_claim_summary": "Entry 71 states that the Messiah judges the world in righteousness, citing Psalm 9:7–10 and Acts 17:31. The source lists it among fulfilled prophecies; the derivative title explicitly identifies the judge as Jesus.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -12776,16 +12776,191 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+17%3A31&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "translation_dependency",
+        "semantic_equivocation",
+        "possibility_actuality_conflation",
+        "unfulfilled_prediction",
+        "non_distinctive_prediction",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "Psalm 9 chiefly gives thanks for divine justice and expresses confidence in God's continuing rule. The Hebrew imperfect also allows a future worldwide judgment reading, but a prediction about Jesus specifically is not established.",
+            "source_ids": [
+              "ps9_text",
+              "ps9_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 9 belongs to pre-Christian Jewish scripture and its Greek translation tradition predates Christianity; exact composition date and manuscript collation remain outside this assessment.",
+            "source_ids": [
+              "ps9_usccb",
+              "ps9_lxx"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The text identifies the Lord as judge; no appointed messianic agent, incarnation, resurrection or identifiable judgment date is specified.",
+            "source_ids": [
+              "ps9_text",
+              "ps9_lxx",
+              "ps9_acts31"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A general assertion of continuing divine justice or undated future judgment supplies no bounded test of the proposed Jesus-specific interpretation. A future universal judgment would be a distinct outcome if reliably observed.",
+            "source_ids": [
+              "ps9_text",
+              "ps9_net",
+              "ps9_acts31"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Acts 17:31 announces future judgment and asserts resurrection as assurance. It does not report that the world has been judged or document such an outcome independently.",
+            "source_ids": [
+              "ps9_acts",
+              "ps9_acts31",
+              "ps9_keener"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Even granting an appointed judge or the resurrection assertion, appointment and assurance are not the completed universal righteous judgment claimed in the table.",
+            "source_ids": [
+              "ps9_acts31",
+              "ps9_egt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Divine justice and future judgment are familiar religious themes, repeated in several psalms and found in other ancient traditions. Psalm 9 provides no distinctive prior identification of Jesus.",
+            "source_ids": [
+              "ps9_text",
+              "ps9_keener"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The later statement reuses established scriptural judgment language. Psalm 9, 96 and 98 share the expression, so exclusive direct dependence on Psalm 9 is not established; no independent occurrence is reported.",
+            "source_ids": [
+              "ps9_lxx",
+              "ps9_keener",
+              "ps9_egt"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue treats a future expectation as fulfilled and retrospectively identifies Jesus with the original divine judge. Theological appointment or assurance cannot substitute for completed judgment.",
+            "source_ids": [
+              "messianic",
+              "ps9_text",
+              "ps9_acts31"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 9:7–10 identifies YHWH as the enduring judge and refuge of the oppressed; it names no future human or messianic agent.",
+        "Verses 3–6 and 15–16 celebrate judgments understood by the psalmist as already executed. Verses 13 and 19 also request further protection and justice.",
+        "The Hebrew imperfects in verse 8 admit habitual action or future worldwide judgment; the NRSVUE uses present tense, while the Septuagint uses future tense. A prospective reading is therefore not excluded.",
+        "Acts 17:31 states that God will judge through an appointed man; it does not report that judgment has already taken place.",
+        "The Greek expression about judging the inhabited world in righteousness also occurs in Psalms 96:13 and 98:9. The shared scriptural idiom is not unique to Psalm 9.",
+        "Acts presents resurrection as assurance of the future event, not the event itself. Even if the resurrection were independently established, it would not demonstrate that worldwide judgment had occurred.",
+        "The Christian interpretation of Jesus as God's commissioned judge or as sharing divine identity is coherent as theology, but the original text does not independently establish either identification.",
+        "Other catalogue claims about judgment overlap this theme and should not be counted as independent predictive successes."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 9",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%209&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 10",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2010&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 67:4",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2067%3A4&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 96:10-13",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2096%3A10-13&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 98:7-9",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2098%3A7-9&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 17:22-34",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%2017%3A22-34&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 10:42",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%2010%3A42&version=NRSVUE"
+        },
+        {
+          "reference": "John 5:22-29",
+          "url": "https://www.biblegateway.com/passage/?search=John%205%3A22-29&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 25:31-46",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2025%3A31-46&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 20:11-15",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation%2020%3A11-15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 9 celebrates the Lord's justice, kingship and protection of the afflicted, while asking for further deliverance. Acts depicts Paul announcing a fixed future day of judgment by God's appointed agent and presenting resurrection as assurance.",
+      "literary_historical_context": "Psalms 9 and 10 form an incomplete alphabetic acrostic and are combined in the ancient Greek and Latin traditions. Psalm 9's superscription attributes it to David, but does not establish a precise historical occasion. The poem mixes thanksgiving for past deliverance, general claims about God's justice and requests for continued intervention. A future worldwide judgment is a plausible reading of verse 8, not the only one. Acts situates the later statement in a speech to Athenians about God as creator, humanity's relationship to God, repentance and impending judgment. Keener places the speech within Jewish expectations of final divine judgment and notes analogues in Greek and other ancient traditions; the text does not independently establish a verbatim transcript of Paul's speech.",
+      "original_language": "The Hebrew subject in verse 7 is YHWH. Verse 8 uses shaphat (judge) and the related parallel verb din, with tevel (world), tsedeq (righteousness) and meisharim (equity). NET notes explain that the imperfect forms allow habitual or prospective action. In LXX Psalm 9:9, corresponding to English 9:8, the wording krinei ten oikoumenen en dikaiosyne is future. Acts 17:31 uses mellei krinein ten oikoumenen en dikaiosyne, explicitly prospective, with en andri (by or through a man) whom God appointed. Psalms 96:13 and 98:9 contain the same Greek judgment idiom. The later text distinguishes God as appointing authority and the agent of judgment; it does not settle later debates about divine identity.",
+      "interpretation": "The ordinary reading is confidence in YHWH's justice, potentially extending to a future universal judgment. The text does not specify that this will occur through Jesus. Christians may interpret the appointed agent in Acts as the realization of God's promised judicial authority, whether through divine delegation or Christ's participation in divine identity. The appointment is distinct from execution of judgment. A future judgment reading can be credited without granting the claim that it is already fulfilled.",
+      "empirical_verification": "The textual parallel and the early Christian belief in a future judgment are demonstrable. Acts reports no completed worldwide judgment; instead it gives a future-oriented announcement, with resurrection asserted as assurance. The historical or theological case for resurrection is separate from verifying the subsequent event. No independent evidence of the specified universal judgment was identified, and the absence of an explicit calendar deadline precludes declaring it definitively failed solely on elapsed time. The alleged appointment or an invisible present judicial office is not independently testable here.",
+      "logical_analysis": "There are two distinct inferential gaps: identifying the psalm's divine subject with a specific future agent, and treating appointment, expectation or claimed assurance as completed fulfilment. To reason that the psalm predicts Jesus because Acts assigns him this role presupposes the identification it is meant to establish unless supported independently. The repeated judgment formula in the Psalter supplies an ordinary literary explanation for Acts' wording; the exclusive source is uncertain. Even on the strongest prospective reading, a later prediction of the same event cannot constitute confirmation that it occurred. Do not equate present-tense divine justice with completed eschatological judgment or treat overlapping judgment claims as independent evidence.",
+      "counterargument": "A Christian canonical reading can understand Psalm 9 as anticipating final judgment and Acts as revealing the divinely appointed judge. This is supported by a wider New Testament pattern in which Jesus exercises a role in God's judgment, including Acts 10:42 and John 5:22–29. Keener recognizes divine agency as a concept within Jewish tradition and notes the shared psalm language. The resurrection may be understood as God's guarantee of the eventual judgment and appointment as an inaugurated aspect of fulfilment. These are coherent theological readings, but the catalogue's outcome is the righteous judgment of the world itself, not merely appointment or assurance. No independent demonstration of that completed event is offered. A future reading is not ruled out merely because it has not yet been fulfilled.",
+      "conclusion": "The psalm praises YHWH's justice and can accommodate an expectation of future universal judgment. It does not independently predict Jesus as its agent. Acts announces, rather than documents, the alleged judgment. Consequently neither specific predictive correspondence nor completed fulfilment nor evidence of supernatural foreknowledge is established.",
+      "open_questions": [
+        "Exact dating and independent manuscript collation of Psalm 9 were not undertaken.",
+        "The NET note was retrieved through indexed excerpts; direct access to the selected NET page failed.",
+        "No exhaustive investigation of pre-Christian messianic interpretations of Psalm 9 or source-critical reconstruction of the Areopagus speech was undertaken.",
+        "The exact literary source among the parallel psalms remains uncertain; the assessment does not assert exclusive dependence on Psalm 9."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps9_text",
+        "ps9_usccb",
+        "ps9_net",
+        "ps9_lxx",
+        "ps9_acts",
+        "ps9_acts31",
+        "ps9_keener",
+        "ps9_egt"
+      ]
+    },
+    "related_claims": [
+      "MP-067",
+      "MP-194",
+      "MP-195",
+      "MP-223"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-072",
