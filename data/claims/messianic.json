@@ -12394,7 +12394,7 @@
     "source_group": "messianic",
     "source_number": 69,
     "title": "Children acclaim Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Children acclaim Jesus.",
+    "source_claim_summary": "Entry 69 interprets Psalm 8:2 as infants perfecting Jesus' praise and cites Matthew 21:16. The derivative title describes the reported acclamation of Jesus by children.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -12408,23 +12408,170 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+21%3A16&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "translation_dependency",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Psalm 8 praises the Lord's strength and majesty; it does not announce a future temple incident or a Messiah's reception.",
+            "source_ids": [
+              "ps8_text",
+              "ps8_net",
+              "ps8_rts"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 8 belongs to pre-Christian Jewish scripture and its Greek translation tradition precedes Christianity; exact manuscript collation and composition dating were not undertaken.",
+            "source_ids": [
+              "ps8_net",
+              "ps8_usccb",
+              "ps8_rts"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Children or infants are mentioned, but no future individual, temple, occasion, messianic title or date is specified.",
+            "source_ids": [
+              "ps8_text",
+              "ps8_mt"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The hymn's description of divine action does not establish a bounded future event with independent success and failure conditions.",
+            "source_ids": [
+              "ps8_text",
+              "ps8_rts"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew reports children acclaiming Jesus; the particular scene is not independently corroborated by the sources examined. This is insufficient to establish the incident independently, not evidence that it did not occur.",
+            "source_ids": [
+              "ps8_mt",
+              "ps8_intertext"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The narrative matches the motif of praise by children in the Greek version, but the psalm addresses God, not a specified future individual, and does not forecast the temple event.",
+            "source_ids": [
+              "ps8_mt",
+              "ps8_net",
+              "ps8_intertext"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Children joining a public acclamation is an ordinary possibility, and no unusually specific prospective details constrain the proposed match.",
+            "source_ids": [
+              "ps8_mt",
+              "ps8_text"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Matthew explicitly quotes the earlier Greek scripture. The report's literary independence is therefore limited; it is unknown whether historical participants knew or acted on the verse.",
+            "source_ids": [
+              "ps8_mt",
+              "ps8_intertext"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Retrospective selection of a suitable hymn and its Greek rendering can explain the correspondence without a prior prediction; the Christian typological interpretation explicitly allows such application.",
+            "source_ids": [
+              "messianic",
+              "ps8_rts",
+              "ps8_intertext"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 8 is a hymn addressed to the Lord, framing its reflection with praise of divine majesty.",
+        "The Hebrew word oz denotes strength or power, whereas the Greek Septuagint uses ainos, praise; Matthew follows the latter.",
+        "The verse contrasts vulnerable infants with God's adversaries; it does not predict a future Messiah, temple visit or public acclamation.",
+        "Matthew 21:15–16 reports children crying Hosanna to the Son of David and Jesus defending them with Psalm 8; the citation itself is a demonstrable literary connection.",
+        "The psalm's addressee is God. Identifying praise of Jesus with praise of God is a Christian theological inference, not an independently established prior referent.",
+        "The specific children's acclamation is not independently corroborated in the sources reviewed; possible historical occurrence and the text's theological shaping are distinct.",
+        "A Christian scholarly reading in Reformed Faith & Practice treats the scene as an instance of God's recurring pattern of action, not direct predictive prophecy."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 8",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%208&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21:9-17",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2021%3A9-17&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 11:25",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2011%3A25&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 18:1-5",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2018%3A1-5&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 11:15-19",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2011%3A15-19&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 19:45-48",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2019%3A45-48&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalm celebrates God's majesty and strength through the weak; Matthew depicts children acclaiming Jesus and Jesus using the Greek psalm to justify their praise.",
+      "literary_historical_context": "Psalm 8 is a hymn of creation and divine majesty. Its opening and closing identify the Lord as the addressee, and the intervening verses contrast human smallness with God-given dignity. The traditional Davidic superscription does not establish an exact date or occasion. In Matthew the episode follows the entry into Jerusalem and the temple action; adult crowds already use the Davidic acclamation in 21:9. The corresponding temple episodes in Mark and Luke do not recount the children's exchange. Absence of the detail is not proof of invention. Emanuel's discussion, available in excerpt, connects Matthew's use to the Gospel's wider interest in children's receptivity.",
+      "original_language": "Psalm 8:2 in English corresponds to 8:3 in Hebrew and Greek numbering. Hebrew oz means strength; the Septuagint's ainos means praise. The Greek katartizo expresses establishing or preparing; Matthew follows this Greek expression. The Hebrew text's adversary-silencing purpose and the hymn's divine addressee remain important. Matthew reports children (paides), whereas the quotation speaks of infants and nursing babies; these categories overlap conceptually but are not identical descriptions. The source's perfecting language reflects a traditional English rendering of the Greek.",
+      "interpretation": "The original hymn celebrates God's power manifest through the weak. Matthew applies that motif to a dispute about children's praise of Jesus. This may function as a Christological identification or as an analogy of divine action. Neither approach turns the original statement into a specific forecast without additional premises.",
+      "empirical_verification": "The textual quotation and Matthew's reported scene can be verified as literary data. No independent testimony to the particular children's acclamation was identified in the sources consulted. Even if historical, the acclamation would be an ordinary event and not independently establish a supernatural prediction or divine identity.",
+      "logical_analysis": "The claim moves from a description of divine action to a future event involving a specific person not identified in the passage. The Greek rendering supplies the most direct verbal connection. Matthew's explicit quotation establishes reporting dependence at least at the level of interpretation; possible deliberate enactment or editorial construction cannot be inferred as fact. Using the later application to establish the original referent would be circular unless independently supported.",
+      "counterargument": "A Christian reader can understand the Lord's praise in the psalm as fulfilled through Jesus because of his divine identity, or regard the weak confounding the powerful as a recurring divine pattern. Reformed Faith & Practice explicitly supports the latter reading without treating the psalm as a direct forecast. The Greek rendering is an ancient Jewish interpretation rather than a translation newly created by Matthew. These points strengthen the theological connection but not the claim of advance knowledge of a specific episode.",
+      "conclusion": "The New Testament quotation is genuine, and the Greek praise motif is relevant. The psalm is not an established prediction of children acclaiming Jesus, and the occurrence and evidential significance of the particular incident are not independently demonstrated.",
+      "open_questions": [
+        "No independent collation of Psalm 8 manuscript witnesses or precise dating of the individual Greek wording was undertaken.",
+        "Emanuel's chapter was consulted only through an attributed excerpt; no exhaustive Gospel source-critical analysis was undertaken.",
+        "Whether the particular incident occurred historically or the quotation was spoken by Jesus cannot be established from the evidence reviewed."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps8_text",
+        "ps8_mt",
+        "ps8_net",
+        "ps8_usccb",
+        "ps8_rts",
+        "ps8_intertext"
+      ]
+    },
+    "related_claims": [
+      "MP-070"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-070",
     "source_group": "messianic",
     "source_number": 70,
     "title": "Jesus' abasement followed by glorification",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' abasement followed by glorification.",
+    "source_claim_summary": "Entry 70 interprets Psalm 8:5–6 as Jesus' humiliation and exaltation and cites Hebrews 2:5–9.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -12438,16 +12585,177 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+2%3A5-9&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "translation_dependency",
+        "semantic_equivocation",
+        "scope_expansion",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The psalm describes humanity's created rank, honor and dominion; no future humiliation, death, resurrection or exaltation of a specific person is announced.",
+            "source_ids": [
+              "ps8_text",
+              "ps8_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 8 and its Greek translation tradition belong to pre-Christian Jewish scripture. This establishes priority of the text in general, not of its specifically Christian reading.",
+            "source_ids": [
+              "ps8_usccb",
+              "ps8_rts"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The referent is generic humanity and the dominion described concerns creatures; neither a named Messiah, death nor a temporal transition is specified in the Hebrew context.",
+            "source_ids": [
+              "ps8_text",
+              "ps8_net"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No future two-stage humiliation and exaltation with independently specified success or failure conditions is expressed in the psalm.",
+            "source_ids": [
+              "ps8_text",
+              "ps8_heb"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Jesus' death is historically supported, but Hebrews' claim of postmortem heavenly glorification is theological testimony, not independently established observation; complete subjection is acknowledged as not yet seen.",
+            "source_ids": [
+              "ps8_heb",
+              "ps8_themelios",
+              "mp_tacitus"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Hebrews adds death as the reason for exaltation and broadens animal dominion into all-encompassing rule over the coming world. Those elements are not demonstrated as fulfilled predictions of Psalm 8.",
+            "source_ids": [
+              "ps8_text",
+              "ps8_heb",
+              "ps8_rts"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The original general account of human status does not provide a distinctive forecast of a particular individual's life or death.",
+            "source_ids": [
+              "ps8_text",
+              "ps8_net"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Hebrews expressly quotes Psalm 8 and reasons from it; the Christological application is textually dependent. The historical death itself need not have been caused by this psalm.",
+            "source_ids": [
+              "ps8_heb",
+              "ps8_themelios"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The move from relative rank to duration and the widened scope of dominion are explicable through retrospective theological interpretation. Unobserved complete subjection cannot be counted as verified success.",
+            "source_ids": [
+              "ps8_usccb",
+              "ps8_rts",
+              "ps8_themelios"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "The question about humans in Psalm 8:4 establishes the referent of verses 5–6; verses 7–8 specify animals as the domain of human rule.",
+        "Genesis 1:26–28 supplies a close conceptual parallel: humanity is granted rule over animals, not a prediction of one person's humiliation.",
+        "Hebrew enosh and ben adam denote human beings or mortals in poetic parallelism; the latter is not necessarily a titular Messiah.",
+        "Hebrew elohim may mean God or divine beings; the Septuagint renders it angels. The NRSVUE main text uses God and acknowledges alternatives.",
+        "The psalm's relative rank is read temporally in Hebrews using the Greek brachy ti, which permits degree or duration; the latter is not an explicit Hebrew prophecy of a temporary incarnation.",
+        "Hebrews identifies Jesus' suffering and death as the reason for his exaltation, concepts not stated in Psalm 8:5–6.",
+        "Hebrews 2:8 acknowledges that complete subjection is not yet visible; this does not prove that a future theological expectation is false, but it does not establish its fulfilment.",
+        "Christian representative-humanity and new-Adam interpretations explain the literary and theological connection without providing independent predictive evidence."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 8:1-9",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%208%3A1-9&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 1:26-28",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%201%3A26-28&version=NRSVUE"
+        },
+        {
+          "reference": "Job 7:17-18",
+          "url": "https://www.biblegateway.com/passage/?search=Job%207%3A17-18&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 144:3",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20144%3A3&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 1:3-14",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%201%3A3-14&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 2:5-18",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%202%3A5-18&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15:20-28",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A20-28&version=NRSVUE"
+        },
+        {
+          "reference": "Ephesians 1:20-23",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians%201%3A20-23&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 8 reflects on humanity's honored status in God's creation and its rule over other creatures. Hebrews cites the psalm and applies it to Jesus' death and exaltation and the destiny of humanity in the coming world.",
+      "literary_historical_context": "The psalm's creation imagery and description of animal dominion correspond closely to Genesis 1. Its rhetorical question has parallels in Job 7:17 and Psalm 144:3. The Davidic superscription is traditional attribution rather than definitive composition dating. Hebrews 1 emphasizes the Son's superiority to angels, and chapter 2 considers his solidarity with humanity and suffering. Hebrews 2:5 introduces the coming world; verses 8–9 contrast incomplete subjection with Jesus' claimed glory. Christian scholarly discussion differs on whether Hebrews first reads the psalm anthropologically and then applies it to Jesus or understands it Christologically from the outset. Either position concerns the later author's reading, not automatic evidence of the original author's intent.",
+      "original_language": "Hebrew enosh and ben adam form a parallel describing mortal humanity. The singular forms are generic; NRSVUE renders them in the plural. Me'at expresses small degree in the context of human rank. Elohim permits God or divine beings; the Septuagint uses angelous. Greek brachy ti can be read as a little or for a short time, and Hebrews' NRSVUE footnotes preserve the alternative. The Hebrew describes God granting humanity its status and dominion, not an explicit sequence of descent, death and heavenly ascent. Hebrews' temporal and Christological application is interpretive rather than a necessary reading of the Hebrew.",
+      "interpretation": "The psalm celebrates the surprising dignity of ordinary human beings. Hebrews rereads this dignity as a destiny realized in Jesus and anticipated for others, relating it to suffering and the world to come. A Christian canonical interpretation can treat Jesus as representative humanity or the second Adam and regard the psalm as a pattern or promise; such a reading is distinct from a specific predictive claim about Jesus.",
+      "empirical_verification": "Jesus' execution is supported by non-Christian historical testimony such as Tacitus, though that testimony does not establish the psalm's interpretation or supernatural exaltation. Hebrews reports or affirms Jesus' heavenly glory as part of its argument; the text does not provide independent access to that state. Its acknowledgment of incomplete visible subjection reinforces the distinction between theological confidence and demonstrated universal rule. No historical measurement of supernatural dominion is available.",
+      "logical_analysis": "The claim changes the generic human referent into an individual Messiah, relative rank into a temporal humiliation, and dominion over animals into cosmic authority. The term all must be read with the psalm's following list rather than silently expanded. A later interpretation that accounts for both observed lack of universal subjection and asserted hidden glory may be coherent but cannot treat hidden or future conditions as verified. Jesus' historically attested death does not demonstrate a prediction that the psalm does not contain. Literary dependence explains the verbal correspondence without requiring advance knowledge.",
+      "counterargument": "The strongest Christian reading treats Jesus as the representative human who fulfills humanity's intended destiny, not merely an isolated person. The Greek translation supports the language of angels, and the author of Hebrews connects Psalm 8 with Psalm 110 and the future world. Reformed Faith & Practice argues for typological expansion; the 2024 Themelios article interprets the unrealized dominion in relation to humanity's condition and Jesus' present glory. This makes the theological argument more sophisticated than a simple word match. It still requires acceptance of Christ's exaltation and a future universal dominion, neither established by independent evidence here; the original text does not explicitly predict his death.",
+      "conclusion": "Psalm 8's original subject is humanity's dignity and created dominion. Hebrews' Christological rereading is textually demonstrable, but a specific prediction of Jesus' humiliation and exaltation and its independently verified fulfilment are not established.",
+      "open_questions": [
+        "The precise composition date and manuscript history of Psalm 8 were not independently collated.",
+        "The full range of scholarly positions on whether Hebrews' quotation begins anthropologically or Christologically was not exhaustively reviewed.",
+        "No independent empirical test of heavenly exaltation or future universal subjection was identified."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps8_text",
+        "ps8_heb",
+        "ps8_net",
+        "ps8_usccb",
+        "ps8_rts",
+        "ps8_themelios",
+        "mp_tacitus"
+      ]
+    },
+    "related_claims": [
+      "MP-069",
+      "MP-065",
+      "MP-066",
+      "MP-067"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-071",
