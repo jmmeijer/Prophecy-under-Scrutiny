@@ -3993,7 +3993,7 @@
     "source_group": "messianic",
     "source_number": 23,
     "title": "Presentation of Jesus four days before Passover",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Presentation of Jesus four days before Passover.",
+    "source_claim_summary": "The claimant links the selection of the Passover animal four days before slaughter (Exodus 12:3–6) to Jesus' presentation to Israel in Mark 11:7–11.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -4007,23 +4007,173 @@
         "url": "https://www.biblegateway.com/passage/?search=Mark+11%3A7-11&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "temporal_selection_bias",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The passage is a ritual prescription or a promise concerning Egypt and its commemoration, not a forecast of the specified messianic outcome.",
+            "source_ids": [
+              "pass_ex",
+              "messianic"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Pentateuch and its Greek translation predate the first-century alleged fulfilment; this does not establish that the specific Christian interpretation predates Jesus.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "pass_ex"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The concrete ritual requirements refer to household animals and Israel's deliverance, not a future individual. The proposed mapping requires retrospective selection of symbolic details.",
+            "source_ids": [
+              "pass_ex"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "There is no independently defined future messianic condition or failure threshold in the passage; ritual compliance is testable but is a different proposition.",
+            "source_ids": [
+              "pass_ex"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The entry is reported, but its exact date and relation to slaughter are not independently established.",
+            "source_ids": [
+              "pass_mk11",
+              "pass_mk14",
+              "pass_j12",
+              "pass_chron",
+              "pass_tac"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Nisan 10 is plausible under one Johannine anchor, but the cited Mark passage gives no explicit date; selecting an animal is not the same act as entering a city.",
+            "source_ids": [
+              "pass_ex",
+              "pass_mk11",
+              "pass_j12",
+              "pass_byu"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An existing recurrent ritual offers readily available imagery for interpreting a later death. No distinctively risky forecast of the alleged messianic outcome is stated.",
+            "source_ids": [
+              "pass_ex",
+              "pass_saet"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The Gospel reports are scripturally framed and chronology disputed. Neither intentional staging of this interval nor direct borrowing of the four-day detail is demonstrated.",
+            "source_ids": [
+              "pass_mk11",
+              "pass_j12",
+              "pass_chron"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Alternative anchors and chronologies produce different intervals, and the selection/presentation analogy is retrospective.",
+            "source_ids": [
+              "pass_ex",
+              "pass_j12",
+              "pass_chron",
+              "pass_oxford"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Exodus prescribes selection on day 10 and slaughter on day 14; Mark 11 gives no explicit calendar date for the entry.",
+        "John 12 places the entry on the day after an arrival six days before Passover. Exact correspondence depends on which day is meant by Passover and which chronology is used.",
+        "A possible calendrical analogy does not establish prior messianic predictive intent."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Exodus 12",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+12&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 11",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+11&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John+12&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The alleged four-day correspondence equates an animal's selection for a household meal with a public royal entry. Mark 11:7–11 describes the entry and temple visit, not a selection of a sacrificial victim.",
+      "literary_historical_context": "Exodus 12 situates the ordinance in Egypt before the final plague. The stated purpose is protection of households that mark their doors, liberation, and recurrent remembrance (12:14, 24–27, 42). The chapter specifies a household animal from sheep or goats, a year-old male, selection on the tenth, slaughter on the fourteenth at twilight, consumption in one house with unleavened bread and bitter herbs, and disposal of leftovers. It neither names a future Messiah nor identifies these rules as a coded forecast of his death. The near-term conditional protection in 12:13 is genuinely future-oriented within the narrative, but that is a different claim. The text is pre-Christian; a Christian canonical typology can be meaningful without being an independently established prior prediction.",
+      "original_language": "Exodus 12:3–6 distinguishes taking an animal, keeping it and slaughtering it; the four-day interval comes from the numbered dates, not a prophecy of a public presentation. The festival label Passover can refer to slaughter, the meal or the broader festival, an important distinction in chronological reconstruction.",
+      "interpretation": "Mark 11:12 and 11:20 identify successive days; Mark 14:1 gives a two-day marker before Passover and 14:12 places meal preparation when lambs are slaughtered. The cited entry alone supplies no date. John 12:1,12 places the entry the next day after an arrival six days before Passover: five days before the stated anchor on ordinary exclusive reckoning. If the anchor is Nisan 15, the entry can be Nisan 10 and the death Nisan 14; if the anchor is Nisan 14, the entry would be Nisan 9 on that reckoning. These are illustrative conditional calculations, not independently established calendar dates. Mark conventionally places death on Nisan 15 after the Passover meal, John on Nisan 14 before the feast; harmonizations invoke inclusive reckoning, calendar differences or broader festival terminology. Do not equate four days before slaughter with four days before the meal without specifying the anchor.",
+      "empirical_verification": "The execution under Pilate is historically supported, but no independent calendar record establishes the exact entry date or the proposed interval. The date and interpretation of the entry remain dependent on Gospel chronologies. A four-day reconstruction is possible under assumptions, not an independently verified unique match.",
+      "logical_analysis": "The older ritual requires selection, not public recognition, and the proposed date is reconstructed from later sources. A precise calendar match, if established, would deserve credit as correspondence; it still would not establish predictive intent or independence. The Gospel's entry also invokes royal scriptural imagery, and the event could be deliberately staged or its narrative interpreted through scripture; neither is proven for the specific Passover interval. MP-023–027 are five entries drawn from the same ritual and Christian sacrificial interpretation, not five independent predictive tests. MP-012 also invokes lamb imagery; MP-039 repeats the bone rule in Numbers 9 and MP-101 uses Psalm 34 with the same Johannine episode. Related links preserve this shared evidential unit without merging or renumbering claims.",
+      "counterargument": "A Christian interpreter can take John 12's festival anchor as Nisan 15 and the death as Nisan 14, yielding a plausible Nisan 10 selection parallel. BYU authors consider inclusive chronology and alternative readings, while the Oxford chapter excerpt discusses broader festival usage. Such reconciliations merit consideration, not automatic dismissal. They do not independently date the event or show that Exodus anticipated it.",
+      "conclusion": "The date match is possible under some reconstructions but not demonstrated; the ritual is not a prior messianic forecast.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "pass_saet",
+        "pass_ex",
+        "pass_mk11",
+        "pass_mk14",
+        "pass_j12",
+        "pass_j19",
+        "pass_four",
+        "pass_chron",
+        "pass_byu",
+        "pass_oxford",
+        "messiah_entry_mark",
+        "pass_tac"
+      ],
+      "open_questions": [
+        "An independently dated entry and explicit justification of the festival anchor would strengthen the timing assessment; the exact year and date remain disputed."
+      ]
+    },
+    "related_claims": [
+      "MP-012",
+      "MP-024",
+      "MP-025",
+      "MP-026",
+      "MP-027"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-024",
     "source_group": "messianic",
     "source_number": 24,
     "title": "Jesus as an unblemished sacrifice",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus as an unblemished sacrifice.",
+    "source_claim_summary": "The claimant treats the physically unblemished Passover animal of Exodus 12:5 as fulfilled by Hebrews 9:14 and 1 Peter 1:19, which describe Christ in sacrificial terms.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -4041,23 +4191,156 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Peter+1%3A19&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "semantic_equivocation",
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The passage is a ritual prescription or a promise concerning Egypt and its commemoration, not a forecast of the specified messianic outcome.",
+            "source_ids": [
+              "pass_ex",
+              "messianic"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Pentateuch and its Greek translation predate the first-century alleged fulfilment; this does not establish that the specific Christian interpretation predates Jesus.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "pass_ex"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The concrete ritual requirements refer to household animals and Israel's deliverance, not a future individual. The proposed mapping requires retrospective selection of symbolic details.",
+            "source_ids": [
+              "pass_ex"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "There is no independently defined future messianic condition or failure threshold in the passage; ritual compliance is testable but is a different proposition.",
+            "source_ids": [
+              "pass_ex"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The later texts assert worthiness and redemption, not independently verifiable sinlessness or sacrificial efficacy.",
+            "source_ids": [
+              "pass_heb9",
+              "pass_1pet"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Physical soundness and spiritual perfection are distinct; a justified analogy is not a complete predictive match.",
+            "source_ids": [
+              "pass_ex",
+              "pass_net",
+              "pass_1pet"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An existing recurrent ritual offers readily available imagery for interpreting a later death. No distinctively risky forecast of the alleged messianic outcome is stated.",
+            "source_ids": [
+              "pass_ex",
+              "pass_saet"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The comparison is explicitly literary in 1 Peter, with sacrificial language reused in Hebrews; it is not independent evidence for a forecast.",
+            "source_ids": [
+              "pass_1pet",
+              "pass_heb9",
+              "pass_greek"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Selecting blemish imagery while treating other concrete requirements as non-transferable depends on retrospective mapping.",
+            "source_ids": [
+              "pass_ex",
+              "pass_1pet",
+              "pass_fred"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "The animal requirement is physical soundness, not moral sinlessness; a goat is equally permitted.",
+        "Hebrews 9 chiefly invokes high-priestly sanctuary rites; 1 Peter explicitly compares Christ to an unblemished lamb.",
+        "The comparison is genuine theological imagery but does not independently verify sinlessness."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Exodus 12",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+12&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 9",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+9&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 1",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Exodus requires a physically sound year-old male animal. Hebrews presents Christ's self-offering in a high-priestly argument, and 1 Peter uses an explicit lamb simile to explain redemption.",
+      "literary_historical_context": "Exodus 12 situates the ordinance in Egypt before the final plague. The stated purpose is protection of households that mark their doors, liberation, and recurrent remembrance (12:14, 24–27, 42). The chapter specifies a household animal from sheep or goats, a year-old male, selection on the tenth, slaughter on the fourteenth at twilight, consumption in one house with unleavened bread and bitter herbs, and disposal of leftovers. It neither names a future Messiah nor identifies these rules as a coded forecast of his death. The near-term conditional protection in 12:13 is genuinely future-oriented within the narrative, but that is a different claim. The text is pre-Christian; a Christian canonical typology can be meaningful without being an independently established prior prediction.",
+      "original_language": "Hebrew tamim in Exodus 12:5 concerns an animal's physical integrity (NET note). Seh denotes a sheep or goat in this context. In 1 Peter 1:19 hos introduces a comparison, and amomos and aspilos describe unblemished and spotless qualities. The imagery can be transferred to moral or cultic worthiness; the semantic shift must not be treated as literal identity.",
+      "interpretation": "Hebrews 9:7–14 compares Jesus' blood with annual sanctuary rites, goats, bulls and heifer ashes; it is not exclusively a Passover reference. First Peter 1:18–21 makes the comparison explicit and asserts divine foreordination. Those are later theological interpretations, not a pre-event prediction in Exodus. Physical soundness is not the same proposition as moral perfection; a human adult is not a year-old sheep or goat. This is not a demand that metaphors be literal, but a reason not to count selectively chosen similarities as independent forecasts.",
+      "empirical_verification": "The texts attest a theological conviction about the quality and efficacy of Jesus' sacrifice. A universal absence of sin cannot be independently established by applying an animal's physical inspection criterion.",
+      "logical_analysis": "The moral sense of unblemished is supplied by the later application; ordinary sacrificial vocabulary is reused in several Christian accounts. Neither the two New Testament applications nor the several lamb claims are independent prediction units. MP-023–027 are five entries drawn from the same ritual and Christian sacrificial interpretation, not five independent predictive tests. MP-012 also invokes lamb imagery; MP-039 repeats the bone rule in Numbers 9 and MP-101 uses Psalm 34 with the same Johannine episode. Related links preserve this shared evidential unit without merging or renumbering claims.",
+      "counterargument": "A Christian typological reading reasonably distinguishes the physical type from a spiritually perfect antitype and does not require the animal's age or species to transfer literally. First Peter explicitly supports this reading. However, the criteria for which details transfer and why must be justified independently to establish a prediction.",
+      "conclusion": "A genuine sacrificial metaphor is present; a prior prediction and its independently verified fulfilment are not established.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "pass_saet",
+        "pass_ex",
+        "pass_heb9",
+        "pass_1pet",
+        "pass_net",
+        "pass_greek",
+        "pass_fred"
+      ],
+      "open_questions": [
+        "No pre-Christian evidence establishing the specific proposed messianic prediction was identified in the sources consulted; further evidence could warrant revision."
+      ]
+    },
+    "related_claims": [
+      "MP-012",
+      "MP-023",
+      "MP-025",
+      "MP-026",
+      "MP-027"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-025",
     "source_group": "messianic",
     "source_number": 25,
     "title": "Deliverance from divine wrath through Jesus' blood",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Deliverance from divine wrath through Jesus' blood.",
+    "source_claim_summary": "The claimant links blood protecting Israelite households in Exodus 12:13 to Jesus' death in Romans 5:8; the adjacent verse 9 explicitly refers to salvation from divine wrath.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -4071,23 +4354,148 @@
         "url": "https://www.biblegateway.com/passage/?search=Romans+5%3A8&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "scope_expansion",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation",
+        "causal_attribution_not_established",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The passage is a ritual prescription or a promise concerning Egypt and its commemoration, not a forecast of the specified messianic outcome.",
+            "source_ids": [
+              "pass_ex",
+              "messianic"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Pentateuch and its Greek translation predate the first-century alleged fulfilment; this does not establish that the specific Christian interpretation predates Jesus.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "pass_ex"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The concrete ritual requirements refer to household animals and Israel's deliverance, not a future individual. The proposed mapping requires retrospective selection of symbolic details.",
+            "source_ids": [
+              "pass_ex"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "There is no independently defined future messianic condition or failure threshold in the passage; ritual compliance is testable but is a different proposition.",
+            "source_ids": [
+              "pass_ex"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Jesus' death is historically supported, but future divine rescue or justification is not independently verified.",
+            "source_ids": [
+              "pass_rom5",
+              "pass_tac"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "A marked house spared a specified plague is not the same outcome as future salvation through Jesus' death; the relation is typological.",
+            "source_ids": [
+              "pass_ex",
+              "pass_rom5"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An existing recurrent ritual offers readily available imagery for interpreting a later death. No distinctively risky forecast of the alleged messianic outcome is stated.",
+            "source_ids": [
+              "pass_ex",
+              "pass_saet"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Paul uses inherited Jewish sacrificial language; direct literary dependence of Romans 5:8–9 on Exodus 12 specifically is not established.",
+            "source_ids": [
+              "pass_rom5",
+              "pass_saet",
+              "pass_fred"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The later application changes scope and time, and the alleged protection is not observed independently.",
+            "source_ids": [
+              "pass_ex",
+              "pass_rom5"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "The blood is a sign on houses, protecting against an immediate plague, not an explicit atoning sacrifice for sins.",
+        "Romans 5:9, not the cited verse 8 alone, states future rescue from divine wrath.",
+        "Jesus' death and the claimed supernatural protection are distinct propositions."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Exodus 12",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+12&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 5",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+5&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Exodus 12:12–13 promises that marked households will be spared the impending plague. Romans 5:8 describes Christ's death for sinners; 5:9–10 adds justification and future rescue.",
+      "literary_historical_context": "Exodus 12 situates the ordinance in Egypt before the final plague. The stated purpose is protection of households that mark their doors, liberation, and recurrent remembrance (12:14, 24–27, 42). The chapter specifies a household animal from sheep or goats, a year-old male, selection on the tenth, slaughter on the fourteenth at twilight, consumption in one house with unleavened bread and bitter herbs, and disposal of leftovers. It neither names a future Messiah nor identifies these rules as a coded forecast of his death. The near-term conditional protection in 12:13 is genuinely future-oriented within the narrative, but that is a different claim. The text is pre-Christian; a Christian canonical typology can be meaningful without being an independently established prior prediction.",
+      "original_language": "Exodus describes blood as a sign at the house; Romans uses the language of justification and salvation from wrath. The shared motif of blood and deliverance is meaningful, but the referents, mechanism and time differ.",
+      "interpretation": "The protection in Exodus is concrete and local to the threatened Egyptian households in the narrative, with a specific impending night and condition. The Passover blood wards off the plague; the text does not describe the animal as a sin offering that forgives its participants' sins. Romans applies death and blood to reconciliation and future rescue from wrath. This is a genuine conceptual analogy; direct dependence of Romans 5:8–9 on Exodus 12 alone is not demonstrated, since Paul's sacrificial vocabulary has multiple backgrounds.",
+      "empirical_verification": "The execution of Jesus under Pilate is supported historically. It does not establish that people are justified through his blood or will be spared future divine judgment; those are theological claims. This review does not purport to determine historicity of the Exodus plague or falsify an eschatological claim merely because it has not been observed.",
+      "logical_analysis": "A conditional promise within the Exodus story and a later theological future promise are different predictive units. An observed execution is not an observation of supernatural rescue. The verse cited by the claimant alone does not state the full proposed analogy; the adjacent verse supplies it, so the contextual argument is credited rather than rejected on a citation technicality. MP-023–027 are five entries drawn from the same ritual and Christian sacrificial interpretation, not five independent predictive tests. MP-012 also invokes lamb imagery; MP-039 repeats the bone rule in Numbers 9 and MP-101 uses Psalm 34 with the same Johannine episode. Related links preserve this shared evidential unit without merging or renumbering claims.",
+      "counterargument": "A Christian may see the plague as a type of judgment and Passover protection as a type of salvation, a coherent analogy supported by broader New Testament sacrificial themes. St Andrews' discussion distinguishes protection and bearing sin while acknowledging the analogy. The typological interpretation does not independently establish its metaphysical efficacy or an original forecast.",
+      "conclusion": "The thematic parallel is clear; actual messianic predictive fulfilment and rescue from divine wrath are not independently demonstrated.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "pass_saet",
+        "pass_ex",
+        "pass_rom5",
+        "pass_tac",
+        "pass_fred"
+      ],
+      "open_questions": [
+        "No pre-Christian evidence establishing the specific proposed messianic prediction was identified in the sources consulted; further evidence could warrant revision."
+      ]
+    },
+    "related_claims": [
+      "MP-012",
+      "MP-023",
+      "MP-024",
+      "MP-026",
+      "MP-027"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-026",
     "source_group": "messianic",
     "source_number": 26,
     "title": "Passover as a type of Christ",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Passover as a type of Christ.",
+    "source_claim_summary": "The claimant identifies the Passover ordinance of Exodus 12:21–27 with Paul's explicit identification of Christ as the paschal sacrifice in 1 Corinthians 5:7.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -4101,23 +4509,147 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+5%3A7&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The passage is a ritual prescription or a promise concerning Egypt and its commemoration, not a forecast of the specified messianic outcome.",
+            "source_ids": [
+              "pass_ex",
+              "messianic"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Pentateuch and its Greek translation predate the first-century alleged fulfilment; this does not establish that the specific Christian interpretation predates Jesus.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "pass_ex"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The concrete ritual requirements refer to household animals and Israel's deliverance, not a future individual. The proposed mapping requires retrospective selection of symbolic details.",
+            "source_ids": [
+              "pass_ex"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "There is no independently defined future messianic condition or failure threshold in the passage; ritual compliance is testable but is a different proposition.",
+            "source_ids": [
+              "pass_ex"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The death and Paul's application are documented, but no independently verified event establishes the claimed divine typological intention.",
+            "source_ids": [
+              "pass_1cor",
+              "pass_tac"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The text explicitly applies festival imagery but the older text does not forecast a messianic counterpart.",
+            "source_ids": [
+              "pass_ex",
+              "pass_1cor"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An existing recurrent ritual offers readily available imagery for interpreting a later death. No distinctively risky forecast of the alleged messianic outcome is stated.",
+            "source_ids": [
+              "pass_ex",
+              "pass_saet"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The association is explicitly generated by Paul's application of inherited festival imagery, not independent predictive reporting.",
+            "source_ids": [
+              "pass_1cor",
+              "pass_fred"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The known ritual supplies the interpretation after the death; no independently specified selection rule or prior prediction distinguishes divine foreknowledge.",
+            "source_ids": [
+              "pass_ex",
+              "pass_1cor",
+              "pass_fred"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Exodus explicitly defines the ceremony as remembrance of Israel's deliverance.",
+        "Paul explicitly applies Passover and unleavened bread imagery to Christ and Corinthian community conduct.",
+        "A later author's deliberate analogy is not independent verification of a prior prediction."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Exodus 12",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+12&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 5",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+5&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Exodus 12:21–27 instructs the elders on the rite and its explanation to future children. Paul in 1 Corinthians 5:6–8 uses Passover and leaven imagery in addressing misconduct in the congregation.",
+      "literary_historical_context": "Exodus 12 situates the ordinance in Egypt before the final plague. The stated purpose is protection of households that mark their doors, liberation, and recurrent remembrance (12:14, 24–27, 42). The chapter specifies a household animal from sheep or goats, a year-old male, selection on the tenth, slaughter on the fourteenth at twilight, consumption in one house with unleavened bread and bitter herbs, and disposal of leftovers. It neither names a future Messiah nor identifies these rules as a coded forecast of his death. The near-term conditional protection in 12:13 is genuinely future-oriented within the narrative, but that is a different claim. The text is pre-Christian; a Christian canonical typology can be meaningful without being an independently established prior prediction.",
+      "original_language": "The Passover sacrifice and feast are denoted by pesach in Hebrew and pascha in Greek; Paul's explicit use of the festival term and leaven imagery identifies the Jewish ritual background. A metaphorical identification is different from an advance announcement.",
+      "interpretation": "Exodus itself states the meaning of the ritual as commemoration of protection and deliverance. In Corinth, Paul draws on the existing festival to urge ethical renewal and removal of corrupting conduct. Fredriksen stresses the exhortative function of the paschal imagery. This need not exclude Christological significance; it shows that the passage has a purpose other than reporting a fulfilled predictive event.",
+      "empirical_verification": "The death of Jesus is historically supported, and the letter is evidence that early Christians used the Passover analogy. It does not independently establish that God intended Exodus as a prediction or that the death had the asserted supernatural meaning.",
+      "logical_analysis": "A later statement expressly identifying a person with a known rite is evidence of interpretation, not independent evidence of prior prediction. The identification is not a second event independent of the crucifixion or the other Passover entries. An explicit New Testament application may establish canonical correspondence without establishing prophetic foreknowledge. MP-023–027 are five entries drawn from the same ritual and Christian sacrificial interpretation, not five independent predictive tests. MP-012 also invokes lamb imagery; MP-039 repeats the bone rule in Numbers 9 and MP-101 uses Psalm 34 with the same Johannine episode. Related links preserve this shared evidential unit without merging or renumbering claims.",
+      "counterargument": "A defender can appeal to Paul's authoritative interpretation and a divinely intended pattern spanning Scripture. This is a coherent confessional account and the textual connection is stronger than a merely coincidental verbal parallel. The predictive argument, however, requires independent warrant for the proposed prior meaning rather than assuming the later author's authority.",
+      "conclusion": "Explicit New Testament typology is established. Predictive fulfilment and independent evidential value are not.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "pass_saet",
+        "pass_ex",
+        "pass_1cor",
+        "pass_fred",
+        "pass_tac"
+      ],
+      "open_questions": [
+        "No pre-Christian evidence establishing the specific proposed messianic prediction was identified in the sources consulted; further evidence could warrant revision."
+      ]
+    },
+    "related_claims": [
+      "MP-012",
+      "MP-023",
+      "MP-024",
+      "MP-025",
+      "MP-027"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-027",
     "source_group": "messianic",
     "source_number": 27,
     "title": "Jesus' bones remain intact at crucifixion",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' bones remain intact at crucifixion.",
+    "source_claim_summary": "The claimant links the prohibition on breaking a Passover animal's bones in Exodus 12:46 to John's report that the soldiers did not break Jesus' legs (John 19:31–36).",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -4131,16 +4663,156 @@
         "url": "https://www.biblegateway.com/passage/?search=John+19%3A31-36&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The passage is a ritual prescription or a promise concerning Egypt and its commemoration, not a forecast of the specified messianic outcome.",
+            "source_ids": [
+              "pass_ex",
+              "messianic"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Pentateuch and its Greek translation predate the first-century alleged fulfilment; this does not establish that the specific Christian interpretation predates Jesus.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "pass_ex"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The concrete ritual requirements refer to household animals and Israel's deliverance, not a future individual. The proposed mapping requires retrospective selection of symbolic details.",
+            "source_ids": [
+              "pass_ex"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "There is no independently defined future messianic condition or failure threshold in the passage; ritual compliance is testable but is a different proposition.",
+            "source_ids": [
+              "pass_ex"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John reports the unbroken legs and asserts eyewitness testimony; the precise detail is not independently corroborated by the execution evidence.",
+            "source_ids": [
+              "pass_j19",
+              "pass_tac"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "John's reported unbroken legs correspond to the prohibition metaphorically, but no future messianic condition is stated in Exodus and the report does not verify every bone.",
+            "source_ids": [
+              "pass_ex",
+              "pass_j19",
+              "pass_num9"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An existing recurrent ritual offers readily available imagery for interpreting a later death. No distinctively risky forecast of the alleged messianic outcome is stated.",
+            "source_ids": [
+              "pass_ex",
+              "pass_saet"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The fulfilment formula demonstrates scriptural framing; whether the underlying event was shaped in reporting is uncertain. The soldiers' decision is explained by prior death.",
+            "source_ids": [
+              "pass_j19",
+              "pass_bonesnet",
+              "pass_chron"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Three source entries rely on the same reported event and overlapping scriptural material. The ordinary explanation and lack of an original forecast prevent distinctive confirmation.",
+            "source_ids": [
+              "pass_ex",
+              "pass_num9",
+              "pass_ps34",
+              "pass_j19"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Exodus 12:46 is an instruction about consuming the Passover animal; Numbers 9:12 repeats it.",
+        "John explicitly frames the unbroken legs as scriptural fulfilment and explains that Jesus was already dead.",
+        "The same reported event supports MP-027, MP-039 and MP-101; it cannot count as three independent confirmations."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Exodus 12",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+12&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        },
+        {
+          "reference": "Numbers 9",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+9&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 34",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+34&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The Passover ordinance requires consumption in one house and prohibits breaking the animal's bones. John reports that soldiers did not break Jesus' legs because he was already dead, and explicitly associates the episode with Scripture.",
+      "literary_historical_context": "Exodus 12 situates the ordinance in Egypt before the final plague. The stated purpose is protection of households that mark their doors, liberation, and recurrent remembrance (12:14, 24–27, 42). The chapter specifies a household animal from sheep or goats, a year-old male, selection on the tenth, slaughter on the fourteenth at twilight, consumption in one house with unleavened bread and bitter herbs, and disposal of leftovers. It neither names a future Messiah nor identifies these rules as a coded forecast of his death. The near-term conditional protection in 12:13 is genuinely future-oriented within the narrative, but that is a different claim. The text is pre-Christian; a Christian canonical typology can be meaningful without being an independently established prior prediction.",
+      "original_language": "Exodus 12:46 and Numbers 9:12 express prohibitions directed to observers; John 19:36 expresses the preservation of bones in a fulfilment formula. Psalm 34:20 supplies another formulation concerning protection of the righteous; the NET note identifies all three passages as quotation backgrounds. The precise combination of sources is not assumed to be uniquely established.",
+      "interpretation": "John's Passover setting, hyssop imagery and unbroken legs make an intentional paschal interpretation plausible. The instruction in Exodus concerns preparation and consumption of an animal, not the execution of a human. John reports that the soldiers omit leg-breaking after observing death. The claim that no bone anywhere was broken extends beyond the specific reported observation. Psalm 34 concerns divine rescue of the righteous and is not a separate eyewitness source.",
+      "empirical_verification": "The execution under Pilate is supported independently of this detail. No independent report of the soldiers' decision or examination of Jesus' bones is identified. John 19:35 asserts eyewitness testimony; this is relevant positive evidence within the narrative and should not be ignored, but the claimed witness is not independently authenticated here. The ordinary explanation given by the text is that he was already dead. We do not infer that the report was fabricated or that bones were in fact broken.",
+      "logical_analysis": "A detailed correspondence may be more notable than a broad metaphor, particularly if independently corroborated. The explicit fulfilment formula establishes interpretive dependence on scripture, not fabrication of the event. Numbers 9:12 is a repetition of the same ritual prohibition, and Psalm 34 provides another potential intertext; all three claims cite the same later account. They cannot be treated as independent predictive successes. MP-023–027 are five entries drawn from the same ritual and Christian sacrificial interpretation, not five independent predictive tests. MP-012 also invokes lamb imagery; MP-039 repeats the bone rule in Numbers 9 and MP-101 uses Psalm 34 with the same Johannine episode. Related links preserve this shared evidential unit without merging or renumbering claims.",
+      "counterargument": "A strong Christian argument notes that the soldiers are not presented as deliberately obeying Jewish Passover law and Jesus could not control their actions after death. John also asserts eyewitness testimony. If independently established, the physical detail could be a genuine correspondence not directly orchestrated by Jesus. But an ordinary explanation is stated, independent corroboration is lacking, and the older text is a ritual command rather than a messianic prediction.",
+      "conclusion": "The narrative correspondence and deliberate scriptural interpretation are substantial, but the prior messianic prediction and independently verified physical detail remain unestablished.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "pass_saet",
+        "pass_ex",
+        "pass_j19",
+        "pass_num9",
+        "pass_ps34",
+        "pass_bonesnet",
+        "pass_tac",
+        "pass_chron"
+      ],
+      "open_questions": [
+        "Independent attestation of the leg-breaking episode, or evidence identifying John's precise quotation source, would refine the correspondence assessment."
+      ]
+    },
+    "related_claims": [
+      "MP-012",
+      "MP-023",
+      "MP-024",
+      "MP-025",
+      "MP-026",
+      "MP-039",
+      "MP-101"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-028",
