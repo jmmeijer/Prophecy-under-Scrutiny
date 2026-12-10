@@ -10635,7 +10635,7 @@
     "source_group": "messianic",
     "source_number": 59,
     "title": "Jesus as intermediary between humanity and God",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus as intermediary between humanity and God.",
+    "source_claim_summary": "Entry 59 describes Job 9:32–33 as a mediator between man and God and cites 1 Timothy 2:5 as fulfilment.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -10649,23 +10649,174 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Timothy+2%3A5&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "semantic_equivocation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Job laments the absence of an arbiter in his own dispute with God; the speech neither promises nor predicts a future messianic mediator.",
+            "source_ids": [
+              "job59_job9",
+              "job59_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The underlying wisdom text is pre-Christian, although its precise composition date and the historicity of the dialogue are uncertain.",
+            "source_ids": [
+              "job59_intro",
+              "job59_date"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No named future agent, time, place, or identifying conditions occur; the stated concern is a fair hearing for Job.",
+            "source_ids": [
+              "job59_job9"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "An expression of need provides no prospective conditions for identifying a successful fulfilment or disconfirmation.",
+            "source_ids": [
+              "job59_job9",
+              "messianic"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "1 Timothy asserts Jesus' unique mediatorial role; it does not independently establish supernatural reconciliation or a judicial intervention in Job's case.",
+            "source_ids": [
+              "job59_tim"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The roles overlap broadly but differ in function: arbitration of a dispute versus mediation associated with ransom for humanity.",
+            "source_ids": [
+              "job59_net",
+              "job59_tim",
+              "job59_jfb"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A general desire for an intermediary does not uniquely identify Jesus or a specific future event.",
+            "source_ids": [
+              "job59_job9",
+              "job59_tim"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Thematic analogy and later canonical reading are plausible explanations for the association; independent verification is not provided.",
+            "source_ids": [
+              "job59_henry",
+              "job59_jfb"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "No independent evidence distinguishes supernatural foreknowledge from retrospective Christological application.",
+            "source_ids": [
+              "job59_job9",
+              "job59_tim",
+              "messianic"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Job 9:32–33 belongs to Job's response to Bildad and expresses frustration at the absence of a fair forum for his dispute with God.",
+        "The Hebrew mokhiakh denotes a dispute-settling arbiter in this forensic setting; the Greek tradition uses mediation language, so lexical resemblance is real but not decisive.",
+        "Job wants relief from fear and the opportunity to plead his case (9:34–35), not an explicitly foretold sacrifice for sins.",
+        "1 Timothy 2:5–6 calls Christ the unique mediator and connects his role to ransom for all; it does not cite Job or report him arbitrating Job's dispute.",
+        "Job 42:5–7 describes direct encounter and God's judgment concerning the friends' speech; 42:8–10 then presents Job interceding for his friends. No future messianic intervention is required to explain the narrative's outcome.",
+        "Traditional Christian commentators identify Christ as the answer to Job's need; Jamieson, Fausset and Brown explicitly qualify the analogy by distinguishing Christ from an umpire.",
+        "A wish can be answered or interpreted typologically, but that does not make its original expression a predictive prophecy."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Job 9:1–35",
+          "url": "https://www.biblegateway.com/passage/?search=Job%209%3A1%E2%80%9335&version=NRSVUE"
+        },
+        {
+          "reference": "Job 13:3–23",
+          "url": "https://www.biblegateway.com/passage/?search=Job%2013%3A3%E2%80%9323&version=NRSVUE"
+        },
+        {
+          "reference": "Job 16:18–21",
+          "url": "https://www.biblegateway.com/passage/?search=Job%2016%3A18%E2%80%9321&version=NRSVUE"
+        },
+        {
+          "reference": "Job 19:23–27",
+          "url": "https://www.biblegateway.com/passage/?search=Job%2019%3A23%E2%80%9327&version=NRSVUE"
+        },
+        {
+          "reference": "Job 38:1–3",
+          "url": "https://www.biblegateway.com/passage/?search=Job%2038%3A1%E2%80%933&version=NRSVUE"
+        },
+        {
+          "reference": "Job 42:1–17",
+          "url": "https://www.biblegateway.com/passage/?search=Job%2042%3A1%E2%80%9317&version=NRSVUE"
+        },
+        {
+          "reference": "1 Timothy 2:1–7",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Timothy%202%3A1%E2%80%937&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Job replies to Bildad by describing the imbalance between himself and God. He cannot challenge God as an equal litigant. He wishes for a third party capable of restraining the situation and allowing him to speak without terror. In contrast, 1 Timothy urges prayer for all people and presents Christ as the mediator who gave himself as ransom for all.",
+      "literary_historical_context": "Job is a wisdom composition exploring innocent suffering, divine justice and the inadequacy of simplistic explanations. Its date is disputed, with early postexilic composition a common scholarly position; its literary setting does not establish the date of an actual speech. The friends insist on explanations Job contests. Job 9, 13 and 16 repeatedly invoke forensic language and a hoped-for hearing. God's direct response in chapters 38–42 brings the dispute to its narrative resolution without introducing a messianic arbiter. This does not imply every question is answered or that Job receives an explanation for his suffering.",
+      "original_language": "The Hebrew participle mokhiakh (from y-k-h) has the contextual sense of an arbiter or one who decides a dispute, as the NET translation notes explain. The Greek Septuagint uses mesites language in Job 9:33, creating a genuine lexical parallel to mesites in 1 Timothy 2:5. However, the same broad mediation vocabulary can denote different roles; the surrounding actions and purposes determine the relevant sense. No independent manuscript collation was undertaken.",
+      "interpretation": "A Christian canonical interpretation can understand Job's need for mediation as anticipating the role of Christ without claiming that Job consciously predicted him. Matthew Henry makes this connection; Jamieson, Fausset and Brown explicitly acknowledge that Christ is not an umpire in the same sense. A contextual reading recognizes Job's desire for a fair hearing in a dispute in which God is the overwhelmingly powerful party. These readings can coexist as theological application and literary exegesis but are not equivalent as evidence of predictive intent.",
+      "empirical_verification": "1 Timothy 2:5–6 supplies a theological assertion about mediation and ransom, not an independently observable arbitration of Job's grievance or independently verifiable supernatural reconciliation. The cited passage does not explicitly reference Job. This limits its evidential value without adjudicating the truth of Christian soteriology.",
+      "logical_analysis": "The claimed inference changes both speech act and referent: a lament about an absent arbiter becomes a prediction of a future savior, and Job's specific lawsuit becomes humanity's need for reconciliation. Neither change is established by lexical similarity alone. A prospective reader could identify the need for a fair hearing but not infer a specific messianic person or future event. Job 42 offers a narrative response to the need for divine encounter and vindication, though not the appointment of the requested neutral arbiter. A later theological answer to a general problem is not evidence that the earlier speaker forecast that answer.",
+      "counterargument": "Christian readers may understand Job's longing as a divinely prepared pattern answered by Christ, and the shared Greek mediation vocabulary strengthens a canonical analogy. Christ's human and divine nature may be understood as uniquely bridging both parties. These are coherent theological readings given their premises. Yet the cited passages do not establish that Job intended or was understood before Christianity to predict such a mediator; the distinct legal and soteriological functions also limit the correspondence. Even accepting the theological answer does not establish prior predictive specificity or independent fulfilment.",
+      "conclusion": "Job's lament supplies a meaningful theological analogy to Christian mediation but not a specified future messianic prediction. The cited fulfilment is a theological claim with a different immediate function; predictive fulfilment and evidential value for supernatural foreknowledge are not demonstrated.",
+      "source_ids": [
+        "messianic",
+        "job59_intro",
+        "job59_date",
+        "job59_job9",
+        "job59_net",
+        "job59_tim",
+        "job59_jfb",
+        "job59_henry",
+        "job60_job42",
+        "job60_lxx"
+      ],
+      "open_questions": [
+        "The exact date and compositional history of Job remain disputed; only the Oxford Bibliographies abstract was consulted.",
+        "No exhaustive survey of pre-Christian interpretations or independent collation of Septuagint witnesses was performed.",
+        "The direct BibleGateway reference for 1 Timothy is retained; the USCCB page was not accessible in this pass."
+      ]
+    },
+    "related_claims": [
+      "MP-060"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-060",
     "source_group": "messianic",
     "source_number": 60,
     "title": "Anticipation of resurrection",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Anticipation of resurrection.",
+    "source_claim_summary": "Entry 60 describes Job 19:23–27 as a prediction of the resurrection and cites John 5:24–29 as fulfilment.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -10679,16 +10830,165 @@
         "url": "https://www.biblegateway.com/passage/?search=John+5%3A24-29&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "unestablished_eschatological_timing",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Job voices confidence in personal vindication and seeing God; bodily resurrection is disputed and no future Messiah is identified.",
+            "source_ids": [
+              "job60_job19",
+              "job60_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The underlying wisdom text and ancient Jewish Greek translation precede Christianity; the exact wording and chronology of reception are distinct from the later Vulgate.",
+            "source_ids": [
+              "job59_date",
+              "job60_lxx",
+              "job60_ziegert"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No time or circumstances for a messianic or general resurrection are specified; the speaker concerns himself.",
+            "source_ids": [
+              "job60_job19"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The ambiguous language permits multiple outcomes, including vindication within the narrative; no prospective disconfirmation conditions are specified.",
+            "source_ids": [
+              "job60_job19",
+              "job60_job42"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "John describes present spiritual life and announces future emergence from tombs; it does not document the general resurrection or Job rising.",
+            "source_ids": [
+              "job60_john"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "A first-person hope of vindication is not equivalent to a general resurrection teaching; even a bodily reading does not establish the stated event occurred.",
+            "source_ids": [
+              "job60_job19",
+              "job60_john"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A broad expectation of seeing God or resurrection does not uniquely predict Jesus or distinguish his teaching from another teacher's affirmation.",
+            "source_ids": [
+              "job60_job19",
+              "job60_john"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Narrative resolution, translation differences and canonical reception provide plausible alternative explanations of the correspondence.",
+            "source_ids": [
+              "job60_job42",
+              "job60_ziegert",
+              "job60_preacher"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "A later announcement of a future event does not independently verify the earlier expectation or establish divine foreknowledge.",
+            "source_ids": [
+              "job60_john",
+              "messianic"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Job 19:23–27 is a first-person declaration of hope for vindication amid suffering; it does not name or predict a Messiah.",
+        "The Hebrew text is difficult and the timing and manner of seeing God are disputed. Bodily resurrection is a possible reception, not an uncontested original meaning.",
+        "The Hebrew describes the vindicator standing on dust; the Vulgate shifts the rising to Job himself. The ancient Jewish Greek translation already supplies wording conducive to a resurrection reading, without establishing a specific messianic interpretation.",
+        "Job 42:5 presents Job seeing God while alive; USCCB's note explicitly relates this to 19:25–27. He is restored and lives another 140 years before dying, providing an internal narrative alternative to postmortem vindication.",
+        "John 5:24–25 includes present spiritual life and an hour already arriving, but 5:28–29 announces the future resurrection of those in tombs. It does not report that event or Job's resurrection.",
+        "Even if Job expected bodily resurrection, the cited New Testament teaching would reiterate a related expectation rather than document its fulfilment.",
+        "Christian liturgical and theological use of Job 19 as resurrection hope is legitimate reception history but must be distinguished from proof of predictive prophecy."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Job 14:7–17",
+          "url": "https://www.biblegateway.com/passage/?search=Job%2014%3A7%E2%80%9317&version=NRSVUE"
+        },
+        {
+          "reference": "Job 16:18–21",
+          "url": "https://www.biblegateway.com/passage/?search=Job%2016%3A18%E2%80%9321&version=NRSVUE"
+        },
+        {
+          "reference": "Job 19:1–29",
+          "url": "https://www.biblegateway.com/passage/?search=Job%2019%3A1%E2%80%9329&version=NRSVUE"
+        },
+        {
+          "reference": "Job 38:1–3",
+          "url": "https://www.biblegateway.com/passage/?search=Job%2038%3A1%E2%80%933&version=NRSVUE"
+        },
+        {
+          "reference": "Job 42:1–17",
+          "url": "https://www.biblegateway.com/passage/?search=Job%2042%3A1%E2%80%9317&version=NRSVUE"
+        },
+        {
+          "reference": "John 5:19–29",
+          "url": "https://www.biblegateway.com/passage/?search=John%205%3A19%E2%80%9329&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Job wishes his words to be preserved and expresses confidence in a living vindicator and in seeing God despite his deteriorating condition. The prose conclusion portrays Job encountering God, being restored, living another 140 years and dying. John 5 distinguishes present passage from death to life and a future hour in which those in tombs emerge to life or judgment.",
+      "literary_historical_context": "Job's speech follows accusations and social abandonment. The hope of a vindicator belongs to the larger struggle for vindication before God and humans. The identity of the vindicator and the timing of vindication remain disputed. Job 14 raises the question of life after death and expresses longing for renewed relationship; it should not be treated as a systematic resurrection doctrine. The final encounter in 42:5 offers a plausible internal resolution, explicitly linked to Job 19 by the USCCB annotation and by a Luther Seminary commentary. A reader may nevertheless understand the earlier poem as looking beyond the narrative's conclusion.",
+      "original_language": "Hebrew goel denotes a redeemer or vindicator, often a person acting to defend another's rights; its application to Christ is not determined by the word. In 19:25 the subject of standing on dust is the vindicator, not Job. The difficult syntax of 19:26, including the sense of seeing God from or apart from the flesh, admits different translations. The Vulgate's first-person rising strengthens a bodily resurrection reading. The Greek Septuagint includes language about raising Job's afflicted skin, making resurrection-oriented reception possible before Christianity, without settling its exact meaning. Ziegert's 2021 abstract treats the versions as involving theological interpretation; no claim of full article review or independent textual collation is made.",
+      "interpretation": "The NET notes and USCCB emphasize uncertainty in the Hebrew and ancient versions. Christian traditions have frequently used this text as resurrection hope; the USCCB funeral readings and Working Preacher commentary illustrate this reception. The latter also links Job's hope to his encounter in 42:5. An original-context reading sees personal vindication as the central concern, whether before or after death. Even a postmortem interpretation cannot by itself identify Jesus as the vindicator or transform a personal expectation into a specific prophecy of general resurrection.",
+      "empirical_verification": "John 5:24–29 asserts a present transition to life for believers and promises a future resurrection and judgment. Verses 28–29 explicitly concern those in tombs. No independently established fulfilment of that general resurrection is reported in the cited passage, nor does it report Job rising. This conclusion is about the cited evidence, not a claim that no resurrection belief or other resurrection narrative exists.",
+      "logical_analysis": "Three distinct propositions must not be conflated: Job may anticipate bodily resurrection; such anticipation may be understood as messianic; and the event may be fulfilled through Jesus. The first is textually disputed and does not entail either of the latter two. Job's first-person hope is not a prediction that a Messiah will himself rise or raise everyone. John teaches a future event rather than documenting its occurrence; agreement between two texts about an anticipated event is not fulfilment. An internal alternative is the living encounter with God in Job 42:5 and subsequent restoration. The USCCB connection supports the literary reading but does not establish that it is the only possible interpretation. No advance criteria select Jesus as the unique referent.",
+      "counterargument": "A Christian canonical reading can identify the living redeemer with Christ and take the ancient translations, especially the Vulgate, as supporting bodily resurrection. John 5 may be understood as inaugurating resurrection life through Jesus' authority while anticipating its future completion; verses 24–25 give real textual support for this already/not-yet reading. Such an interpretation establishes a thematic relationship within Christian theology, not independent evidence that Job's own bodily resurrection has happened. The future general event in verses 28–29 remains an announcement in the cited text, and the original passage does not specify a Messiah. This distinction holds even if the strongest resurrection reading of Job is granted.",
+      "conclusion": "Job 19 expresses confidence in vindication and seeing God; bodily resurrection remains a disputed interpretation with ancient roots. Job 42 supplies a plausible narrative resolution without resurrection. Even granting a resurrection reading, John 5 teaches a related future event rather than demonstrating its occurrence. A specific messianic prediction, fulfilment and evidential value for supernatural foreknowledge are not established.",
+      "source_ids": [
+        "messianic",
+        "job59_intro",
+        "job59_date",
+        "job60_job19",
+        "job60_job42",
+        "job60_net",
+        "job60_ziegert",
+        "job60_lxx",
+        "job60_preacher",
+        "job60_john",
+        "job60_funeral"
+      ],
+      "open_questions": [
+        "The precise Hebrew syntax and chronology of vindication remain disputed; no preferred reconstruction is asserted as certain.",
+        "Ziegert's abstract was consulted, not the full article; no exhaustive study of Jewish reception or independent manuscript collation was performed.",
+        "The literary connection to Job 42 is plausible rather than proof that postmortem readings are impossible."
+      ]
+    },
+    "related_claims": [
+      "MP-059"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-061",
