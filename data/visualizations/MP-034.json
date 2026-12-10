@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-034",
+  "figures": [
+    {
+      "id": "mp034-annual-versus-once",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Annual rite versus a single offering",
+      "caption": "Hebrews deliberately contrasts the recurring ritual with a definitive offering. The contrast is theologically significant, but the earlier ordinance does not forecast a single messianic death.",
+      "description": "Compares material aspects of Leviticus 16 and Hebrews 9–10.",
+      "source_ids": [
+        "levbatch_lev16",
+        "levbatch_heb9",
+        "levbatch_heb10"
+      ],
+      "columns": [
+        "Aspect",
+        "Leviticus 16",
+        "Hebrews 9–10"
+      ],
+      "rows": [
+        [
+          "Frequency",
+          "Annual (16:29–34)",
+          "Once for all"
+        ],
+        [
+          "Priest",
+          "Aaron and successors",
+          "Christ as high priest"
+        ],
+        [
+          "Victims",
+          "Bull and goats; one goat sent away alive",
+          "Christ's self-offering"
+        ],
+        [
+          "Setting",
+          "Earthly sanctuary",
+          "Heavenly sanctuary in the author's theology"
+        ],
+        [
+          "Purpose",
+          "Recurring purification and atonement",
+          "Definitive sanctification in the author's theology"
+        ]
+      ]
+    }
+  ]
+}
