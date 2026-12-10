@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-027",
+  "figures": [
+    {
+      "id": "mp027-shared-bone-evidence",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "Three listed claims, one reported event",
+      "caption": "Exodus 12:46 and Numbers 9:12 repeat a ritual prohibition; Psalm 34:20 concerns preservation of the righteous. All three listed applications rely on John 19:31–36. The graph shows shared evidence, not proof of the claims or proof of fabrication.",
+      "description": "One Johannine report is connected to three proposed scriptural correspondences, illustrating why they cannot be counted as independent evidential confirmations.",
+      "source_ids": [
+        "pass_ex",
+        "pass_num9",
+        "pass_ps34",
+        "pass_j19",
+        "pass_bonesnet"
+      ],
+      "nodes": [
+        {
+          "id": "report",
+          "type": "premise",
+          "text": "John 19:31–36: soldiers reportedly leave Jesus' legs unbroken; the author invokes Scripture."
+        },
+        {
+          "id": "exodus",
+          "type": "assumption",
+          "text": "MP-027 · Exodus 12:46: Passover animal's bones must not be broken."
+        },
+        {
+          "id": "numbers",
+          "type": "assumption",
+          "text": "MP-039 · Numbers 9:12: repeated Passover bone prohibition."
+        },
+        {
+          "id": "psalm",
+          "type": "assumption",
+          "text": "MP-101 · Psalm 34:20: preservation of the righteous person's bones."
+        }
+      ],
+      "edges": [
+        {
+          "from": "report",
+          "to": "exodus",
+          "type": "supports",
+          "label": "claimed correspondence"
+        },
+        {
+          "from": "report",
+          "to": "numbers",
+          "type": "supports",
+          "label": "same reported event"
+        },
+        {
+          "from": "report",
+          "to": "psalm",
+          "type": "supports",
+          "label": "same reported event"
+        }
+      ]
+    }
+  ]
+}

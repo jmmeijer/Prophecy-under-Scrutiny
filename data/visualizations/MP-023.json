@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-023",
+  "figures": [
+    {
+      "id": "mp023-passover-four-day-timeline",
+      "type": "timeline",
+      "section": "original_language",
+      "title": "Passover ordinance: four days from selection to slaughter",
+      "caption": "The four-day interval comes from the numbered ritual dates in Exodus 12:3–6. The meal follows the slaughter at twilight. This is a household ritual timetable, not a calendar date assigned to Jesus by the original text.",
+      "description": "Three chronological entries distinguish the animal's selection on Nisan 10, the intervening keeping period, and its slaughter on Nisan 14, followed by the meal. Timeline spacing is not proportional to elapsed time.",
+      "source_ids": [
+        "pass_ex",
+        "pass_four"
+      ],
+      "events": [
+        {
+          "date": "Nisan 10",
+          "text": "Each household selects a physically sound animal from the sheep or goats.",
+          "source_ids": [
+            "pass_ex"
+          ]
+        },
+        {
+          "date": "Nisan 10–14",
+          "text": "The selected animal is kept until the fourteenth day. The numbered dates are four days apart.",
+          "source_ids": [
+            "pass_ex",
+            "pass_four"
+          ]
+        },
+        {
+          "date": "Nisan 14 · twilight",
+          "text": "The assembly slaughters the animals; the meal is eaten that night, conventionally at the transition into Nisan 15.",
+          "source_ids": [
+            "pass_ex"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mp023-gospel-calendar-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Does the entry match the four-day interval?",
+      "caption": "The Johannine examples use ordinary exclusive counting and different possible meanings of the festival anchor. They illustrate conditional reconstructions, not independently verified dates. The conventional Mark and John crucifixion dates differ; harmonizing readings exist.",
+      "description": "Compares the Exodus ritual calendar with Mark's relative chronology and two possible interpretations of John's festival anchor. A four-day entry-to-death interval is possible on one reconstruction but is not uniquely established.",
+      "source_ids": [
+        "pass_ex",
+        "pass_mk11",
+        "pass_mk14",
+        "pass_j12",
+        "pass_j19",
+        "pass_chron",
+        "pass_byu",
+        "pass_oxford"
+      ],
+      "columns": [
+        "Event",
+        "Exodus 12",
+        "Mark",
+        "John"
+      ],
+      "rows": [
+        [
+          "Selection / entry",
+          "Nisan 10: animal selected.",
+          "Mark 11:7–11: public entry; no explicit Nisan date.",
+          "John 12:1,12: entry five days before the stated Passover anchor on exclusive reckoning."
+        ],
+        [
+          "Slaughter / death",
+          "Nisan 14 at twilight.",
+          "Conventionally Nisan 15, after the Passover meal (Mark 14).",
+          "Conventionally Nisan 14, on preparation day (John 19)."
+        ],
+        [
+          "Meal / festival",
+          "Meal that night, conventionally Nisan 15.",
+          "Passover meal precedes Jesus' arrest and death.",
+          "Death before the festival meal on the conventional reading."
+        ],
+        [
+          "Four-day test",
+          "14 − 10 = 4 days.",
+          "Exact entry date not independently established.",
+          "If anchor = Nisan 15: entry Nisan 10, death Nisan 14 (4 days). If anchor = Nisan 14: entry Nisan 9, death Nisan 14 (5 days)."
+        ]
+      ]
+    }
+  ]
+}
