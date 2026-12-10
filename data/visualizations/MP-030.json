@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-030",
+  "figures": [
+    {
+      "id": "mp030-rock-interpretation",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Wilderness provision and Paul's interpretation",
+      "caption": "The explicit Christological identification occurs in Paul. The earlier narratives provide water but do not state a future messianic prediction or an accompanying rock.",
+      "description": "Compares the source narrative, another water episode, scriptural imagery and Paul's interpretation.",
+      "source_ids": [
+        "exbatch_ex17",
+        "exbatch_num",
+        "exbatch_ps",
+        "exbatch_cor"
+      ],
+      "columns": [
+        "Passage",
+        "What it states",
+        "Messianic prediction?"
+      ],
+      "rows": [
+        [
+          "Exodus 17:1–7",
+          "Moses strikes a rock; Israel receives water.",
+          "No future Messiah specified."
+        ],
+        [
+          "Numbers 20:1–13",
+          "Water comes from a rock in another wilderness episode.",
+          "No future Messiah specified."
+        ],
+        [
+          "Psalm 78:15–35",
+          "God provides water; God is described as Israel's rock.",
+          "Divine imagery, not a specific messianic forecast."
+        ],
+        [
+          "1 Corinthians 10:1–13",
+          "Paul identifies the accompanying spiritual rock with Christ.",
+          "Explicit later Christological interpretation."
+        ]
+      ]
+    },
+    {
+      "id": "mp030-conditional-circularity",
+      "type": "argument",
+      "section": "logical_analysis",
+      "title": "When a theological identification becomes circular evidence",
+      "caption": "The circular inference is conditional on using the alleged fulfilment to establish the same authority that was assumed. Paul does not explicitly make this complete apologetic argument in 1 Corinthians 10. Literary reinterpretation is an alternative explanation.",
+      "description": "Distinguishes the earlier account, Paul's interpretation, an assumed authoritative reading and the unsupported claim of predictive fulfilment.",
+      "source_ids": [
+        "exbatch_ex17",
+        "exbatch_cor",
+        "exbatch_enns",
+        "exbatch_beale",
+        "exbatch_rockstudy"
+      ],
+      "nodes": [
+        {
+          "id": "exodus",
+          "type": "premise",
+          "text": "Exodus: God provides water; no future Messiah is specified."
+        },
+        {
+          "id": "paul",
+          "type": "premise",
+          "text": "Paul identifies the spiritual rock with Christ."
+        },
+        {
+          "id": "authority",
+          "type": "assumption",
+          "text": "Assume Paul's identification independently establishes the original divine intent."
+        },
+        {
+          "id": "prediction",
+          "type": "invalid_conclusion",
+          "text": "Therefore Exodus predicted Christ and that prediction was fulfilled."
+        },
+        {
+          "id": "proof",
+          "type": "invalid_conclusion",
+          "text": "Use the alleged fulfilment as proof of the authority already assumed."
+        },
+        {
+          "id": "alternative",
+          "type": "alternative",
+          "text": "Paul's retrospective scriptural interpretation explains the textual connection without requiring predictive foreknowledge."
+        }
+      ],
+      "edges": [
+        {
+          "from": "exodus",
+          "to": "paul",
+          "type": "supports",
+          "label": "earlier narrative reused"
+        },
+        {
+          "from": "paul",
+          "to": "prediction",
+          "type": "invalid",
+          "label": "later reading is not a prior forecast"
+        },
+        {
+          "from": "authority",
+          "to": "prediction",
+          "type": "assumes",
+          "label": "assumed predictive intent"
+        },
+        {
+          "from": "prediction",
+          "to": "proof",
+          "type": "invalid",
+          "label": "alleged evidential success"
+        },
+        {
+          "from": "proof",
+          "to": "authority",
+          "type": "circular",
+          "label": "if used to prove assumed authority"
+        },
+        {
+          "from": "paul",
+          "to": "alternative",
+          "type": "supports",
+          "label": "retrospective reading"
+        }
+      ]
+    }
+  ]
+}
