@@ -13638,7 +13638,7 @@
     "source_group": "messianic",
     "source_number": 76,
     "title": "Abandonment of Jesus on account of human sin",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Abandonment of Jesus on account of human sin.",
+    "source_claim_summary": "Entry 76 interprets the psalmist's forsakenness as Jesus being abandoned because of other people's sins, citing Psalm 22:1 and 2 Corinthians 5:21. No entry-specific expanded notes or links appear in the claimant's row.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -13652,23 +13652,159 @@
         "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+5%3A21&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "causal_attribution_not_established",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The opening is a lament about current distress, not a forecast of another person's abandonment for human sin.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_calvin"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 22 is pre-Christian scripture, including its Greek translation tradition; exact manuscript collation was not performed.",
+            "source_ids": [
+              "ps22_combs",
+              "ps22_relecture"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future Messiah, vicarious sin-bearing or cause of the perceived abandonment is identified in the Hebrew passage; the Greek refers to the speaker's own transgressions.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_combs"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The claim of divine abandonment due to imputed sin lacks an independent observational test, and the original verse does not specify those conditions.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_paul"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Paul attests Christian belief in reconciliation through Christ; the cause of divine abandonment is a theological inference rather than independently documented occurrence.",
+            "source_ids": [
+              "ps22_paul",
+              "ps22_byu"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Paul speaks of Christ being made sin for others but does not state that God forsook him or cite Psalm 22; the psalm does not attribute distress to others' sins.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_paul"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The general experience of divine distance in lament does not distinctly anticipate a vicarious atonement doctrine.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_calvin"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The cited Pauline text does not quote Psalm 22. Direct dependence is not established, and the theological causal explanation is not independently verified.",
+            "source_ids": [
+              "ps22_paul",
+              "ps22_combs"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The proposed connection depends on combining the psalm with a later atonement interpretation and shares the abandonment motif with MP-077. The original poem's resolution must be retained.",
+            "source_ids": [
+              "messianic",
+              "ps22_text",
+              "ps22_paul"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 22:1 asks why the speaker experiences divine distance; it supplies no explanation involving other people's sins.",
+        "Verse 24 says that God heard the afflicted speaker and did not hide his face. This complicates claims of absolute or permanent abandonment.",
+        "The Greek translation of the opening verse refers to the speaker's own transgressions, unlike the Hebrew groaning language; it does not explicitly refer to transferred guilt.",
+        "Paul's reconciliation argument in 2 Corinthians 5:14–21 says God acted through Christ and made the sinless one sin for others. It does not cite Psalm 22 or explicitly state abandonment.",
+        "The catalogue derives two claims from the same opening verse. A doctrinal cause and a reported utterance are not independent predictions."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "2 Corinthians 5:11–21",
+          "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+5%3A11-21&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalmist expresses anguish at perceived divine distance. Paul develops an account of reconciliation through Christ's death, including a theological statement about sin and righteousness.",
+      "literary_historical_context": "Psalm 22 is a first-person individual lament with a traditional Davidic superscription, not an independently dated autobiographical transcript. Its current form moves through distress, trust, requests for help and praise for deliverance; compositional unity and the historical occasion have been debated. Its opening verses describe the speaker's present predicament, not an explicit future oracle. Hebrew and Greek numbering differ: English Psalm 22:1–2 corresponds to MT 22:2–3 and LXX 21:2–3. Paul's letter addresses reconciliation and the apostolic ministry; the passage is not a passion narrative or transcript of Jesus' experience.",
+      "original_language": "The Hebrew azav verb denotes leaving or forsaking; the parallel reference is to the speaker's groaning. Combs notes that the Septuagint instead speaks of the speaker's transgressions. In the Pauline text the contrast is between sinlessness, being made sin on behalf of others and becoming God's righteousness. The precise sense of 'sin' in this Pauline construction has been debated; the cited verse does not itself specify the mechanism of abandonment.",
+      "interpretation": "The psalm can be understood as the prayer of an afflicted individual experiencing divine silence and eventually rescue. A Christian canonical interpretation can associate this lament with Jesus' sacrificial death. The additional causal proposition that others' sins explain God's abandonment is not independently stated by the psalm.",
+      "empirical_verification": "The early Christian reconciliation belief is attested by Paul. Whether God withdrew his presence or imputed guilt to Jesus is not directly observable. The claim that Jesus felt forsaken and the claim that God actually forsook him for a particular reason must be distinguished.",
+      "logical_analysis": "A later theological premise is needed to move from the lament to the proposed cause. If that premise is justified only by assuming the psalm is a messianic prophecy, the argument is circular. Psalm 22:24 resolves the initial complaint with divine hearing; this is tension with permanent abandonment, not necessarily a contradiction of temporary distress. The Greek reference to the speaker's own wrongdoing cannot be equated with another person's sins without an added representative interpretation.",
+      "counterargument": "A representative or substitutionary reading can treat Jesus as taking on humanity's sin and speaking on its behalf. The BYU Studies essay explicitly connects the lament with Paul; Combs argues that Mark's reversal of a Greek psalm associated with transgression can portray Jesus bringing deliverance by entering suffering. Christian interpretations also understand the ending as vindication and distinguish felt abandonment from rupture within the Trinity. These are coherent interpretive proposals, not evidence that the earlier Hebrew verse explicitly predicts the asserted cause.",
+      "conclusion": "The association is a theological extension. Neither the prior prediction of abandonment because of others' sins nor the asserted divine causal event is established by the cited texts.",
+      "open_questions": [
+        "Exact dating, manuscript collation and exhaustive pre-Christian reception research were not completed.",
+        "The Hebrew reader exposed only indexed excerpts; Greek wording and reception were examined through published scholarship.",
+        "The Carey thesis abstract and relevant Harvard Theological Review notes were accessible; their full arguments were not independently examined.",
+        "An exhaustive comparison of atonement models and the disputed sense of Paul's sin language was outside this batch."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_hebrew",
+        "ps22_combs",
+        "ps22_calvin",
+        "ps22_relecture",
+        "ps22_paul",
+        "ps22_matt",
+        "ps22_byu"
+      ]
+    },
+    "related_claims": [
+      "MP-077",
+      "MP-078",
+      "MP-084",
+      "MP-088"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-077",
     "source_group": "messianic",
     "source_number": 77,
     "title": "Jesus' cry of abandonment",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' cry of abandonment.",
+    "source_claim_summary": "Entry 77 treats the opening cry of Psalm 22:1 as a prediction of Jesus' words in Matthew 27:46. No entry-specific expanded notes or links appear in the claimant's row.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -13682,23 +13818,163 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A46&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Psalm 22:1 is a present-tense complaint in a lament; it does not announce a future speaker reciting the words.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_calvin"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm predates Christianity; the Greek textual tradition and Jewish reuse support temporal priority, though manuscript collation was not undertaken.",
+            "source_ids": [
+              "ps22_combs",
+              "ps22_relecture"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The words themselves are identifiable, but the original text does not identify a future person, execution or occasion on which they must be repeated.",
+            "source_ids": [
+              "ps22_text"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Whether a particular person uttered these words could in principle be observed; the prior psalm does not constrain the future speaker or occasion.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_matt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew and Mark report the cry. Their literary relationship and lack of an independent transcript leave the exact historical utterance uncertain.",
+            "source_ids": [
+              "ps22_matt",
+              "ps22_mark",
+              "ps22_relecture"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The reported utterance genuinely matches the opening line in meaning; the historical utterance and the predictive referent remain unestablished.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_matt",
+              "ps22_mark"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Recitation of a familiar lament is a possible ordinary response to distress; the exact verbal match is not surprising under intentional quotation or literary reuse.",
+            "source_ids": [
+              "ps22_calvin",
+              "ps22_combs"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The quotation establishes dependence of the wording on scripture, whether uttered by Jesus or placed in the narrative. It does not establish that the event was fabricated.",
+            "source_ids": [
+              "ps22_matt",
+              "ps22_mark",
+              "ps22_combs"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue counts the same opening verse twice and multiple motifs in the same passion narrative. The larger lament and its resolution must be examined rather than extracting the opening alone.",
+            "source_ids": [
+              "messianic",
+              "ps22_calvin",
+              "ps22_combs"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "There is a real and close verbal correspondence between the reported cry and Psalm 22:1.",
+        "The Semitic forms reported by Mark and Matthew differ slightly; both supply a Greek translation. The Greek psalm is not identical to the gospel translation in every detail.",
+        "The original text does not predict that someone else will recite this prayer.",
+        "Combs identifies an inverted sequence of Psalm 22 motifs in Mark: garments, mockery and finally forsakenness, in contrast to the psalm's progression.",
+        "An actual quotation by Jesus, literary shaping of a received tradition and a narrative composition are distinguishable possibilities; the textual match alone cannot decide among them.",
+        "Psalm 22:24 affirms divine hearing, supporting Christian readings of the lament as distress together with ultimate vindication."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15:24–39",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A24-39&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew and Mark report a cry corresponding closely to the psalm's opening lament. The correspondence is demonstrable at the literary level, independently of whether it is an accurately preserved historical utterance.",
+      "literary_historical_context": "Psalm 22 is a first-person individual lament with a traditional Davidic superscription, not an independently dated autobiographical transcript. Its current form moves through distress, trust, requests for help and praise for deliverance; compositional unity and the historical occasion have been debated. Its opening verses describe the speaker's present predicament, not an explicit future oracle. Hebrew and Greek numbering differ: English Psalm 22:1–2 corresponds to MT 22:2–3 and LXX 21:2–3. The passion narrative uses several motifs from the psalm. The usual Markan-priority model treats Matthew as reworking Mark, so these two accounts should not be automatically counted as independent testimonies.",
+      "original_language": "The Hebrew opening is eli eli lamah azavtani. Matthew gives Eli and Mark Eloi, with the Aramaic-derived sabachthani rather than Hebrew azavtani. Both gloss the cry in Greek as a question about forsakenness. The relecture study notes differences from the Septuagint wording. These features establish close quotation or allusion without deciding the historicity or exact transmission of Jesus' words.",
+      "interpretation": "A sufferer can apply a familiar prayer to their own circumstances without the prayer predicting that use. The Christian reading of Jesus as the righteous sufferer who embodies and fulfills the psalm is a broader canonical interpretation. The verbal match is not disputed; prior predictive intent is.",
+      "empirical_verification": "The literary correspondence and the existence of the gospel tradition are established. The exact utterance at the cross has no independent recording in the sources examined. This uncertainty is not a claim that Jesus could not or did not say it.",
+      "logical_analysis": "The evidence is compatible with actual recitation of a known prayer and with the evangelist's literary adaptation. Neither requires foreknowledge. Even if the words were independently verified as historically spoken, a prior text available to the speaker can explain the match. The reversed motif order identified by Combs is positive evidence of literary arrangement, not proof of wholesale invention. Overlapping claims should not be multiplied as independent evidence.",
+      "counterargument": "Carey's doctoral thesis argues that early Markan readers would recognize the wider psalm and identify Jesus as the distressed righteous sufferer destined for vindication. The Calvin Institute commentary likewise reads the whole psalm as a key to the passion. The actual utterance is plausible in this theological and historical setting; a Christian may see typological fulfillment in the pattern. That does not turn a first-person lament into an independently constrained prior prediction of its own recitation.",
+      "conclusion": "A genuine textual match is established, but the text does not independently predict a future recitation, and the exact historical utterance is not independently verified here. The match has no established evidential weight for supernatural foreknowledge.",
+      "open_questions": [
+        "Exact dating, manuscript collation and exhaustive pre-Christian reception research were not completed.",
+        "The Hebrew reader exposed only indexed excerpts; Greek wording and reception were examined through published scholarship.",
+        "The Carey thesis abstract and relevant Harvard Theological Review notes were accessible; their full arguments were not independently examined.",
+        "The relative contributions of historical tradition, actual scriptural recitation and evangelist redaction cannot be isolated from the cited reports."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_hebrew",
+        "ps22_combs",
+        "ps22_calvin",
+        "ps22_relecture",
+        "ps22_matt",
+        "ps22_mark",
+        "ps22_carey"
+      ]
+    },
+    "related_claims": [
+      "MP-076",
+      "MP-078",
+      "MP-079",
+      "MP-080",
+      "MP-084",
+      "MP-088"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-078",
     "source_group": "messianic",
     "source_number": 78,
     "title": "Three-hour darkness at the crucifixion",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Three-hour darkness at the crucifixion.",
+    "source_claim_summary": "Entry 78 reads Psalm 22:2 as forecasting three hours of darkness at Calvary, citing Matthew 27:45. No entry-specific expanded notes or links appear in the claimant's row.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -13712,16 +13988,162 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A45&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "semantic_equivocation",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The verse describes the speaker crying during day and night; it does not predict a darkening of daylight.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_hebrew"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm predates Christianity, but chronological priority of a text is not chronological priority of an interpretation.",
+            "source_ids": [
+              "ps22_combs",
+              "ps22_relecture"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No extraordinary darkness, midday onset, duration, location or execution is specified in the cited psalm.",
+            "source_ids": [
+              "ps22_text"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The later three-hour darkness claim is testable in principle; the psalm does not state that forecast or a bounded test of it.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_matt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The darkness is reported in the synoptic tradition. The surviving indirect references to Thallus and Phlegon do not establish an independently documented event of the claimed timing and duration.",
+            "source_ids": [
+              "ps22_mark",
+              "ps22_matt",
+              "ps22_craig",
+              "ps22_carrier"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Even if Matthew's darkness occurred, day-and-night prayer does not specify daytime darkness or a three-hour period. The claimed correspondence is missing.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_matt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An independently documented extraordinary darkness could be unusual, but those distinctive details are supplied by the later narrative rather than the earlier psalm.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_matt"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Psalm 22:2 is not explicitly cited for the darkness; Amos 8 supplies a closer scriptural parallel. Direct dependence on either passage for the reported event is not demonstrated.",
+            "source_ids": [
+              "ps22_amos",
+              "ps22_mark",
+              "ps22_matt"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The claim retrospectively converts ordinary day/night language into a physical event and imports details from Matthew, rather than deriving them prospectively from the psalm.",
+            "source_ids": [
+              "messianic",
+              "ps22_text",
+              "ps22_matt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 22:2 contrasts continuous cries by day and night with divine silence. It does not say the day becomes night.",
+        "Matthew 27:45 reports darkness from noon until mid-afternoon; these details occur only on the alleged fulfilment side of this comparison.",
+        "Mark 15:33 contains the parallel darkness account. Synoptic literary dependence limits independent corroboration.",
+        "Amos 8:9 contains a much closer image of daytime darkness, in a different context of judgment. It is not the verse cited by this entry.",
+        "Christian philosopher William Lane Craig acknowledges uncertainty about whether lost accounts by Thallus and Phlegon explicitly concerned Jesus or relied on independent knowledge. Carrier disputes the proposed independent corroboration.",
+        "Even establishing the historical darkness would not establish this particular prediction."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15:24–39",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A24-39&version=NRSVUE"
+        },
+        {
+          "reference": "Amos 8",
+          "url": "https://www.biblegateway.com/passage/?search=Amos+8&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalm describes unanswered prayer throughout the daily cycle. Matthew's narrative describes an extraordinary darkening during Jesus' crucifixion; the claimed physical event is absent from the source verse.",
+      "literary_historical_context": "Psalm 22 is a first-person individual lament with a traditional Davidic superscription, not an independently dated autobiographical transcript. Its current form moves through distress, trust, requests for help and praise for deliverance; compositional unity and the historical occasion have been debated. Its opening verses describe the speaker's present predicament, not an explicit future oracle. Hebrew and Greek numbering differ: English Psalm 22:1–2 corresponds to MT 22:2–3 and LXX 21:2–3. Biblical darkness can function as judgment or mourning imagery; Amos 8 addresses Israel's injustice and announced judgment. Its relevance as a possible background is not proof of direct literary dependence.",
+      "original_language": "The Hebrew yomam (by day) and laylah (night) express a temporal contrast in the speaker's crying. They do not designate a transformation of day into darkness. The gospel narrative adds an explicit darkness event and a bounded period; NRSVUE notes that the geographical expression may refer to land or earth.",
+      "interpretation": "Continuous lament is the straightforward contextual reading. A typological reading might associate the night imagery with the passion darkness, but the three-hour event cannot be extracted from the original verse without knowledge of the later account.",
+      "empirical_verification": "Matthew and Mark attest a tradition of darkness. Carrier's study challenges the popular claim that Thallus independently records the crucifixion event. Craig notes that neither lost author's work is directly available and cautions against inferring non-occurrence from sparse surviving records. Neither position establishes the actual event with independent, contemporary observations. The extent, mechanism and historicity remain uncertain.",
+      "logical_analysis": "The claim conflates a time at which someone prays with an unexpected change in illumination. The details of the alleged outcome are projected backward into the psalm. Even granting the later event, the match fails as a constrained predictive statement. Amos 8 is a stronger thematic comparator, but substituting it would change the original catalogue claim and requires separate assessment. No direct dependence or fabrication is asserted solely on thematic similarity.",
+      "counterargument": "A Christian canonical reading can see darkness as a sign of judgment accompanying Christ's suffering and the psalm's day/night lament as fitting that experience. Craig argues that sparse historical records and potentially local impact make an argument from silence weak, and the possibility of early extrabiblical attestation cannot simply be excluded. These considerations leave the historical event open, but do not supply a prior prediction of darkness in Psalm 22:2.",
+      "conclusion": "The specified darkness is not stated by the cited psalm. The historical event is not independently established in this review, and even its confirmation would not repair the textual mismatch. The predictive evidential claim is not demonstrated.",
+      "open_questions": [
+        "Exact dating, manuscript collation and exhaustive pre-Christian reception research were not completed.",
+        "The Hebrew reader exposed only indexed excerpts; Greek wording and reception were examined through published scholarship.",
+        "The Carey thesis abstract and relevant Harvard Theological Review notes were accessible; their full arguments were not independently examined.",
+        "The full history, chronology and transmission of Thallus and Phlegon fragments were not independently reconstructed; Carrier was consulted through indexed excerpts.",
+        "No physical reconstruction of the alleged darkness or exhaustive survey of historical witnesses was conducted."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_hebrew",
+        "ps22_combs",
+        "ps22_calvin",
+        "ps22_relecture",
+        "ps22_matt",
+        "ps22_mark",
+        "ps22_amos",
+        "ps22_craig",
+        "ps22_carrier"
+      ]
+    },
+    "related_claims": [
+      "MP-076",
+      "MP-077",
+      "MP-084",
+      "MP-088"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-079",
