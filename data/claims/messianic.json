@@ -4819,7 +4819,7 @@
     "source_group": "messianic",
     "source_number": 28,
     "title": "Exaltation of Jesus linked to Yeshua",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Exaltation of Jesus linked to Yeshua.",
+    "source_claim_summary": "The claimant connects Exodus 15:2 with Jesus' exaltation and the name Yeshua, citing Acts 7:55–56. No linked explanatory note accompanies the entry.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -4833,23 +4833,148 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+7%3A55%2C+56&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "semantic_equivocation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The hymn celebrates rescue and expresses the singer's praise, not a future Messiah's exaltation.",
+            "source_ids": [
+              "exbatch_ex15",
+              "exbatch_ex15heb"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The pre-Christian Pentateuch precedes the alleged first-century vision.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "exbatch_ex15",
+              "exbatch_acts7"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Neither a named future person nor a heavenly scene is specified.",
+            "source_ids": [
+              "exbatch_ex15",
+              "exbatch_name",
+              "exbatch_noun"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No prior messianic success or failure condition is specified.",
+            "source_ids": [
+              "exbatch_ex15",
+              "exbatch_acts7"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The vision is reported, but its heavenly referent is not independently verified.",
+            "source_ids": [
+              "exbatch_acts7"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Praising God for deliverance differs from a reported vision of Jesus beside God; the common noun is not the proper name.",
+            "source_ids": [
+              "exbatch_ex15heb",
+              "exbatch_name",
+              "exbatch_acts7"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Salvation language and praise are broad, not a risky advance forecast.",
+            "source_ids": [
+              "exbatch_ex15",
+              "exbatch_noun"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The claimant's retrospective pairing is apparent; dependence of the reported vision on this particular verse is not established.",
+            "source_ids": [
+              "exbatch_ex15",
+              "exbatch_acts7"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Related words and theological association readily explain the selected match without predictive foreknowledge.",
+            "source_ids": [
+              "exbatch_ex15heb",
+              "exbatch_name",
+              "exbatch_acts7"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "The song celebrates deliverance from Egypt; its resolve to exalt God is praise, not a forecast of a heavenly enthronement.",
+        "The Hebrew common noun yeshuah is related to, but distinct from, the personal name Yeshua.",
+        "Acts reports Stephen's vision of Jesus at God's right hand; it does not explicitly cite Exodus 15:2 or independently establish heavenly exaltation."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Exodus 15:1-21",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+15%3A1-21&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 7:54-60",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+7%3A54-60&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Exodus 15 follows the sea crossing. Moses and Israel praise the LORD for deliverance, victory and protection. Verse 2 describes God as the speaker's salvation and expresses praise and exaltation of the ancestral God. Acts 7 describes Stephen seeing Jesus alongside God in a vision before his death.",
+      "literary_historical_context": "The Song of the Sea is a victory hymn. Later verses look toward Israel's journey and settlement, but verse 2 concerns deliverance already celebrated and the singer's response. The Pentateuch predates Christianity; this establishes textual priority, not the proposed later reading. The two cited passages differ in genre, agent and event.",
+      "original_language": "Hebrew לִישׁוּעָה (lishuʿah, for salvation) contains the feminine common noun יְשׁוּעָה (yeshuah, H3444), whereas יֵשׁוּעַ (Yeshua, H3442) is a masculine proper name, a shortened form of Yehoshua. The words are related to deliverance but are not identical in spelling or grammatical function. The first-person verb expressing exaltation has the singer as subject and God as object; it is not a passive prediction that a person named Jesus will be exalted.",
+      "interpretation": "A Christian canonical reading may associate salvation with Jesus and God's glory with his exaltation. Acts 7:55–56, however, presents Jesus standing at God's right hand rather than a singer praising the God who rescued Israel. It does not make the alleged wordplay or explicitly identify Exodus 15:2 as fulfilled. The wider speech mentions Moses and the exodus, which does not establish this particular association.",
+      "empirical_verification": "Acts is textual evidence that the vision is reported; it does not independently establish the heavenly event or that Stephen saw an objectively existing exalted Jesus. Even granting the vision's occurrence as a subjective experience does not independently verify its supernatural referent.",
+      "logical_analysis": "Distinguish related etymology, contextual reference, praise and future prediction. A common noun does not identify a particular later bearer of a related personal name. Earlier bearers of Yeshua further reduce specificity. Reading a heavenly exaltation into a resolve to praise changes both the agent and the act; it is retrospective fitting, not an independently constrained match.",
+      "counterargument": "A Christian may regard God's saving action as an anticipation of salvation in Christ and see a coherent resonance with Jesus' name and heavenly glory. The thematic relation is intelligible; even accepting the theology, the hymn does not specify a future person or heavenly scene. The name association does not supply the missing advance prediction.",
+      "conclusion": "A linguistic and theological association is possible, but no messianic prediction, complete fulfilment or independent evidence of supernatural foreknowledge is established.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "exbatch_ex15",
+        "exbatch_acts7",
+        "exbatch_ex15heb",
+        "exbatch_name",
+        "exbatch_noun"
+      ],
+      "open_questions": [
+        "No linked explanation establishes precisely how the claimant derives a prediction of exaltation from the hymn; any independently attested prior reading would warrant review."
+      ]
+    },
+    "related_claims": [
+      "MP-029",
+      "MP-198"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-029",
     "source_group": "messianic",
     "source_number": 29,
     "title": "Jesus' holiness",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' holiness.",
+    "source_claim_summary": "The claimant applies God's holiness in Exodus 15:11 to Jesus, citing Luke 1:35 and Acts 4:27, without a linked explanatory note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -4867,23 +4992,155 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+4%3A27&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The passage praises God in a victory song; it does not anticipate a future holy Messiah.",
+            "source_ids": [
+              "exbatch_ex15"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The pre-Christian Pentateuch predates the NT narrative.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "exbatch_ex15",
+              "exbatch_lk35"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Holiness is not uniquely messianic and no future person or event is specified.",
+            "source_ids": [
+              "exbatch_ex15",
+              "exbatch_lev"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The source gives no prospective test of a future person's holiness.",
+            "source_ids": [
+              "exbatch_ex15",
+              "exbatch_lev"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Luke–Acts attests theological attribution, not independent verification of absolute holiness.",
+            "source_ids": [
+              "exbatch_lk35",
+              "exbatch_acts4"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The shared attribute is present, but there is no predicted event; Acts explicitly quotes Psalm 2 in its context.",
+            "source_ids": [
+              "exbatch_ex15",
+              "exbatch_lk35",
+              "exbatch_acts4"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Holiness is a recurrent religious descriptor, not a distinctive forecast.",
+            "source_ids": [
+              "exbatch_lev",
+              "exbatch_ex15"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The later theological descriptions are evident; dependence on this particular Exodus verse is not demonstrated.",
+            "source_ids": [
+              "exbatch_lk35",
+              "exbatch_acts4",
+              "exbatch_ex15"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Retrospective association of religious attributes accounts for the match without foreknowledge.",
+            "source_ids": [
+              "exbatch_ex15",
+              "exbatch_lev",
+              "exbatch_acts4"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Exodus praises the LORD's incomparable holiness in a victory hymn, not a future Messiah's holiness.",
+        "Luke and Acts call Jesus holy; Acts 4 explicitly cites Psalm 2 rather than Exodus 15.",
+        "Holiness is also applied to Israel in Leviticus 19:2; the shared description is not a unique predictive marker."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Exodus 15:1-21",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+15%3A1-21&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:26-38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A26-38&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 4:23-31",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+4%3A23-31&version=NRSVUE"
+        },
+        {
+          "reference": "Leviticus 19:1–2, 15–18",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A1%E2%80%932%2C+15%E2%80%9318&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Exodus 15:11 praises God's unparalleled holiness and deeds in the context of Israel's rescue. Luke 1:35 portrays an angel announcing the child's holiness and divine sonship. Acts 4:23–31 portrays a community praying to God and describing Jesus as God's holy, anointed servant.",
+      "literary_historical_context": "The Song of the Sea praises Israel's God. Luke's annunciation is a separate future-oriented statement within its own narrative, not evidence that Exodus predicted it. In Acts the prayer quotes Psalm 2:1–2 and applies its opposition motif to Jesus; the cited verse is not a quotation of Exodus 15. Luke and Acts are closely related literary works, so two descriptions do not constitute independent testimony.",
+      "original_language": "Exodus 15:11 uses qodesh, holiness, in a phrase describing God's majesty. Luke and Acts use holiness language of Jesus. Shared semantic territory does not establish identical referents, absolute moral perfection, or a forecast. No claim of exact lexical quotation is made.",
+      "interpretation": "The cited NT passages genuinely describe Jesus as holy, so the citation is relevant to that attribute, not simply erroneous. Acts explicitly links the opposition against Jesus to Psalm 2 rather than Exodus 15. The proposed Exodus connection is the claimant's association; a wider theological echo cannot be excluded. Leviticus 19:2 applies holiness to Israel as well, without equating Israel with God or a unique Messiah.",
+      "empirical_verification": "The texts establish the authors' or portrayed speakers' attribution of holiness. They do not independently measure or establish absolute moral perfection or divine identity. Holiness as a theological status is not a directly observable historical event.",
+      "logical_analysis": "The inference from God's holiness to a later holy person is underconstrained: holiness is not a unique identifying criterion. Even if Jesus were holy in the intended Christian sense, that would not turn an earlier hymn into an advance prediction. The two NT descriptions are not two separate predictive successes.",
+      "counterargument": "A high Christological reading may understand Jesus' holiness as reflecting God's unique holiness rather than ordinary human sanctity. Luke's sonship language and Acts' anointing support theological significance beyond a bare adjective. Even granting this, Exodus 15:11 supplies no future messianic referent or event to test.",
+      "conclusion": "The theological attribution is present in Luke–Acts; a prior predictive connection to Exodus is not established.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "exbatch_ex15",
+        "exbatch_lk35",
+        "exbatch_acts4",
+        "exbatch_lev",
+        "exbatch_holy"
+      ],
+      "open_questions": [
+        "No explicit explanation establishes whether the claimant intends a shared attribute, a divine identity claim, or a particular allusion."
+      ]
+    },
+    "related_claims": [
+      "MP-028",
+      "MP-031"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-030",
     "source_group": "messianic",
     "source_number": 30,
     "title": "Wilderness rock identified with Christ",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Wilderness rock identified with Christ.",
+    "source_claim_summary": "The claimant identifies the wilderness rock in Exodus 17:6 with Christ on the basis of 1 Corinthians 10:4. No linked explanatory note accompanies the entry.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -4897,23 +5154,159 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+10%3A4&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "literary_shaping_of_fulfilment",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The only immediate future instruction concerns water at Horeb; there is no future messianic forecast.",
+            "source_ids": [
+              "exbatch_ex17",
+              "exbatch_cor"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Pentateuch predates Paul's first-century letter; priority of the text is established.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "exbatch_ex17",
+              "exbatch_cor"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Neither a future Messiah nor accompanying spiritual rock is specified by the source passage.",
+            "source_ids": [
+              "exbatch_ex17",
+              "exbatch_corgr"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No prospective criterion distinguishes a future Christological fulfilment from alternative readings.",
+            "source_ids": [
+              "exbatch_ex17",
+              "exbatch_cor"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Paul's interpretation is documented, but the asserted preexistent presence is not independently verified.",
+            "source_ids": [
+              "exbatch_cor",
+              "exbatch_rockstudy"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "A later theological identification is not occurrence of an independently specified messianic event.",
+            "source_ids": [
+              "exbatch_ex17",
+              "exbatch_cor"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A rock metaphor and divine provision are available to an interpreter of earlier Scripture, not a risky prior forecast.",
+            "source_ids": [
+              "exbatch_ps",
+              "exbatch_cor",
+              "exbatch_beale"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Paul explicitly retells the wilderness episode, so the textual correspondence is not independent; the particular mobile-well source remains uncertain.",
+            "source_ids": [
+              "exbatch_cor",
+              "exbatch_enns",
+              "exbatch_beale",
+              "exbatch_rockstudy"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Retrospective exegesis and disputed inherited traditions provide alternatives; assuming the identification to prove the prediction begs the question.",
+            "source_ids": [
+              "exbatch_ex17",
+              "exbatch_cor",
+              "exbatch_rockstudy"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
+    "analysis": {
+      "key_findings": [
+        "Exodus 17 gives an immediate instruction concerning water in the wilderness; neither it nor Numbers 20 predicts a future Messiah or a travelling rock.",
+        "Paul explicitly identifies the accompanying spiritual rock with Christ while using Israel's experiences as warnings for Corinth.",
+        "Scriptural rock imagery and debated Jewish mobile-well traditions offer interpretive explanations; Paul's assertion does not independently verify a prior prediction."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Exodus 17:1-7",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+17%3A1-7&version=NRSVUE"
+        },
+        {
+          "reference": "Numbers 20:1-13",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+20%3A1-13&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 10:1-13",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+10%3A1-13&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 78",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+78&version=NRSVUE"
+        }
+      ],
+      "text_summary": "At Rephidim the Israelites lack water. God directs Moses to strike the rock at Horeb so the people may drink; the narrative concludes with the naming of Massah and Meribah. Numbers 20 narrates a separate water-from-rock episode. Paul recalls Israel's wilderness experiences, identifies the spiritual rock with Christ and warns his readers against idolatry and other misconduct.",
+      "literary_historical_context": "The exodus story is a narrative about provision and testing God. Its immediate promise of water is directed to Moses and the Israelites, not to a future Messiah. Psalm 78 recalls water from rocks and uses rock imagery of God. Paul writes to a Christian community in the first century and explicitly describes wilderness events as examples in 1 Corinthians 10:6,11. Enns argues that Paul's accompanying-rock motif reflects Jewish mobile-well interpretation; Beale disputes how securely that tradition can be dated to Paul's time and proposes a scriptural-theological derivation. The 2023 Religions study also cautions against treating differing Jewish symbols as identical. Direct dependence on a particular extrabiblical tradition is not established.",
+      "original_language": "Paul uses the Greek expression pneumatikēs akolouthousēs petras, a spiritual rock accompanying them, and explicitly equates the rock with Christ. The accompanying and Christological qualifications are not stated in Exodus 17. The wording need not mean that a literal geological object rolled behind the Israelites.",
+      "interpretation": "Unlike the other three entries in this batch, the association is explicitly made in the NT itself. Paul can be read as asserting Christ's preexistent activity, using a typological analogy, or both. His warning to Corinth draws on Israel's experience as a pattern for believers. None of these readings independently establishes predictive intent in Exodus. A reader relying on that original text alone could not derive a determinate expectation of Jesus from the water episode; this is a statement about textual support, not a claim to know what every ancient Israelite believed.",
+      "empirical_verification": "The texts document the narrative and Paul's later interpretation. They do not independently establish a supernatural travelling rock, Christ's presence at Horeb or even the historical details of the wilderness event. Paul is not an independent eyewitness to that event, and his theological assertion does not verify its metaphysical content.",
+      "logical_analysis": "Paul demonstrably reuses the wilderness narratives; the direction of literary reuse is from earlier Scripture to later interpretation. A particular extrabiblical source remains debated. The claimed fulfilment can arise entirely through exegesis rather than a new observed event. Question-begging arises if the claimant treats Paul's Christological identification as proof of the earlier passage's predictive meaning while assuming that interpretation is divinely authoritative. Using the supposed fulfilment in turn to prove that authority creates a circular argument. Paul himself is not explicitly constructing that apologetic argument here; the short claimant entry does not spell out a full circular proof. The figure marks the conditional inference, not a charge of deception.",
+      "counterargument": "A Christian canonical interpretation may regard the preexistent Christ as genuinely present in Israel's deliverance. Beale argues that Paul's rock language can be explained through biblical theology rather than dependence on a later Jewish legend. A theological type may intentionally anticipate a later reality in a divine plan even if the original human author did not see it. These readings deserve recognition but require independent evidence to function as public proof of foreknowledge; the older text alone does not specify the alleged correspondence.",
+      "conclusion": "Paul's explicit Christological interpretation is established, but a prior messianic prediction and its fulfilment are not. Scriptural reinterpretation is sufficient to explain the textual connection without requiring supernatural foreknowledge; this does not disprove Christ's preexistence.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "exbatch_ex17",
+        "exbatch_num",
+        "exbatch_cor",
+        "exbatch_ps",
+        "exbatch_corgr",
+        "exbatch_enns",
+        "exbatch_beale",
+        "exbatch_rockstudy"
+      ],
+      "open_questions": [
+        "The exact origin and dating of the accompanying-rock tradition remain disputed; the Enns article was consulted through its abstract, with fuller counterarguments available in Beale and the Religions study.",
+        "A demonstrable pre-Christian reading predicting a specific Messiah from Exodus 17 would warrant reassessment; none was identified."
+      ]
+    },
     "related_claims": [],
-    "reviewed_on": null
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-031",
     "source_group": "messianic",
     "source_number": 31,
     "title": "Jesus' merciful character",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' merciful character.",
+    "source_claim_summary": "The claimant treats God's mercy in Exodus 33:19 as a prediction of Jesus' merciful character, citing Luke 1:72. No linked explanatory note accompanies the entry.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -4927,16 +5320,138 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A72&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "speculative_identification"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "God's declaration concerns his own sovereign mercy in the Moses narrative, not a future Messiah's character.",
+            "source_ids": [
+              "exbatch_ex33"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Pentateuch precedes the first-century NT texts.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "exbatch_ex33",
+              "exbatch_lk72"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No messianic person, specified merciful act or date is provided.",
+            "source_ids": [
+              "exbatch_ex33",
+              "exbatch_lk72"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The declaration does not specify a testable future messianic outcome.",
+            "source_ids": [
+              "exbatch_ex33"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Luke reports covenantal mercy in theological language, not an independent test of Jesus' character.",
+            "source_ids": [
+              "exbatch_lk72"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Luke attributes mercy to God; no prior messianic event matches the declaration.",
+            "source_ids": [
+              "exbatch_ex33",
+              "exbatch_lk72"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Mercy is a recurring divine attribute, not a distinctive advance forecast.",
+            "source_ids": [
+              "exbatch_ex33",
+              "exbatch_rom",
+              "exbatch_lk72"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The claimant's association is retrospective; direct dependence of Luke's phrase on this specific verse is not established.",
+            "source_ids": [
+              "exbatch_ex33",
+              "exbatch_lk72",
+              "exbatch_rom"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Shared covenantal and mercy language explains the correspondence without predictive foreknowledge.",
+            "source_ids": [
+              "exbatch_ex33",
+              "exbatch_lk72"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Exodus 33 describes God's freedom to grant grace and compassion to Moses and Israel.",
+        "Luke 1:72 attributes covenantal mercy to the God of Israel, not directly to Jesus' personal character.",
+        "Romans 9:15 directly quotes Exodus 33:19 in a different theological argument, illustrating the distinction between quotation and retrospective association."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Exodus 33:12-23",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+33%3A12-23&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:67-79",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A67-79&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 9:14-18",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+9%3A14-18&version=NRSVUE"
+        }
+      ],
+      "text_summary": "After the golden calf episode Moses intercedes and asks to see God's glory. God assures Moses of his presence and declares his freedom to show grace and compassion. In Luke 1:67–79 Zechariah blesses Israel's God for redemption and covenantal mercy, including the oath to Abraham. Romans 9 quotes God's words to Moses when discussing divine mercy and choice.",
+      "literary_historical_context": "Exodus concerns Moses' intercession and divine self-revelation. The declaration includes future or ongoing divine action, but no forecast of a future Messiah's character. Luke's Benedictus is a prophetic hymn within its own narrative, with covenant and Davidic salvation imagery. Its particular reference to mercy invokes God's faithfulness to the ancestors; this is not an explicit citation of Exodus 33:19.",
+      "original_language": "The source uses parallel expressions of divine graciousness and compassion; the NRSVUE renders Luke's statement in terms of mercy promised to the ancestors. The shared semantic field is real, but no identity of wording, agent or predictive proposition follows. Romans 9:15 provides an explicit quotation control.",
+      "interpretation": "Luke presents messianic salvation as a means by which God acts mercifully. The claimant's description of Jesus' personal mercy goes beyond the grammatical subject of Luke 1:72. A Christian reading may understand divine mercy as embodied in Christ, but that is not the same as a prediction of an observable trait in Exodus. The explicit quotation by Paul elsewhere does not supply the missing messianic link.",
+      "empirical_verification": "The cited sources attest theological statements about God's disposition and covenantal action. They do not establish an independently verified future manifestation of Jesus' character corresponding to a previously specified test.",
+      "logical_analysis": "Distinguish a shared concept, the agent of an action and an advance prediction. A declaration about God's freedom to show mercy is not a specific forecast that Jesus will display mercy. Luke's attribution to God and its covenant setting undermine the proposed direct character correspondence. No supernatural inference is necessary to explain a shared biblical theme.",
+      "counterargument": "A Christian may argue that Jesus embodies God's mercy and that Zechariah's hymn announces the fulfilment of broader covenantal promises. This is compatible with the text's theology; the claim here concerns the specific verse in Exodus, which does not independently forecast Jesus or a particular merciful act.",
+      "conclusion": "The cited passages share the theme of divine mercy, but the claimed messianic prediction and its predictive fulfilment are not demonstrated.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "exbatch_ex33",
+        "exbatch_lk72",
+        "exbatch_rom"
+      ],
+      "open_questions": [
+        "The claimant supplies no precise action or condition that would distinguish fulfilment from a general application of divine mercy."
+      ]
+    },
+    "related_claims": [
+      "MP-029"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-032",
