@@ -3745,5 +3745,68 @@
     "title": "Expositor’s Greek Testament — Acts 17:31",
     "url": "https://biblehub.com/commentaries/acts/17-31.htm",
     "access_note": "Greek phrasing and multiple psalm parallels; collected Christian commentary also distinguishes appointment from future judgment. Consulted 2026-12-10."
+  },
+  "ps16_text": {
+    "title": "Psalm 16 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+16&version=NRSVUE"
+  },
+  "ps17_text": {
+    "title": "Psalm 17 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+17&version=NRSVUE"
+  },
+  "ps16_acts2": {
+    "title": "Acts 2:22–36 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A22-36&version=NRSVUE"
+  },
+  "ps16_acts13": {
+    "title": "Acts 13 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+13&version=NRSVUE",
+    "access_note": "Whole chapter accessible; narrower passage request failed."
+  },
+  "ps16_john": {
+    "title": "John 20:1–10 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+20%3A1-10&version=NRSVUE"
+  },
+  "ps17_luke": {
+    "title": "Luke 24:1–12 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+24%3A1-12&version=NRSVUE"
+  },
+  "ps16_lex": {
+    "title": "Lemma — Psalm 16:10 Hebrew and Septuagint lexical comparison",
+    "url": "https://lemma.gebible.app/v/psalms/16/10",
+    "access_note": "Hebrew text and Greek lemma forms; not an independent manuscript collation."
+  },
+  "ps16_nabre": {
+    "title": "NABRE — Psalm 16:10 translation note",
+    "url": "https://search.biblegateway.com/passage/?search=Psalm+16%3A10&version=NABRE",
+    "access_note": "Indexed translation note consulted."
+  },
+  "ps17_net": {
+    "title": "NET — Psalm 17:15 translation and interpretive notes",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+17&version=CSB%3BNET"
+  },
+  "ps16_trull": {
+    "title": "Gregory V. Trull — An Exegesis of Psalm 16:10, Bibliotheca Sacra 161 (2004)",
+    "url": "https://www.galaxie.com/article/bsac161-643-04",
+    "access_note": "Opening excerpt only; full article behind subscription."
+  },
+  "ps16_cuany": {
+    "title": "Monique Cuany — The Divine Necessity of the Resurrection: A Re-Assessment of the Use of Psalm 16 in Acts 2, NTS 66 (2020), 392–405",
+    "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/divine-necessity-of-the-resurrection-a-reassessment-of-the-use-of-psalm-16-in-acts-2/4A352A46F38E4277DA164A989DF7762F",
+    "access_note": "Abstract and indexed excerpt; full article not accessed."
+  },
+  "ps16_laato": {
+    "title": "Antti Laato — Psalm 16 in the New Testament and in Early Christian Literature (2025), 142–166",
+    "url": "https://research.abo.fi/en/publications/psalm-16-in-the-new-testament-and-in-early-christian-literature/",
+    "access_note": "Peer-reviewed chapter; bibliographic record and abstract consulted."
+  },
+  "ps16_ash": {
+    "title": "Christopher Ash — How David Prophesied the Resurrection of Christ (2025)",
+    "url": "https://www.crossway.org/articles/how-david-prophesied-the-resurrection-of-christ/"
+  },
+  "ps17_usccb": {
+    "title": "USCCB — Psalm 17 commentary",
+    "url": "https://bible.usccb.org/bible/psalms/17",
+    "access_note": "Indexed excerpt consulted."
   }
 }
