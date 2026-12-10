@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-025",
+  "figures": [
+    {
+      "id": "mp025-blood-protection-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Blood and deliverance: two different claimed outcomes",
+      "caption": "The analogy is meaningful, but the original ordinance concerns protection against the impending plague, whereas Romans 5:8–10 concerns reconciliation, justification and future salvation. Historical evidence of Jesus' death does not independently verify the latter theological outcome.",
+      "description": "A side-by-side comparison of the objects, beneficiaries, danger and outcomes of the blood imagery in Exodus and Romans.",
+      "source_ids": [
+        "pass_ex",
+        "pass_rom5",
+        "pass_saet"
+      ],
+      "columns": [
+        "Aspect",
+        "Exodus 12:12–13",
+        "Romans 5:8–10"
+      ],
+      "rows": [
+        [
+          "Sign / means",
+          "Animal blood on houses",
+          "Christ's death and blood"
+        ],
+        [
+          "Beneficiaries",
+          "Marked households",
+          "Those justified and reconciled through Christ"
+        ],
+        [
+          "Danger",
+          "Impending physical plague",
+          "Divine wrath"
+        ],
+        [
+          "Timing",
+          "Specified night",
+          "Future salvation, following reconciliation"
+        ],
+        [
+          "Claimed outcome",
+          "Households spared",
+          "Justification and rescue from wrath"
+        ]
+      ]
+    }
+  ]
+}
