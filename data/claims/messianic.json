@@ -3816,7 +3816,7 @@
     "source_group": "messianic",
     "source_number": 22,
     "title": "Jesus identified with the divine self-designation",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus identified with the divine self-designation.",
+    "source_claim_summary": "The claimant lists Exodus 3:13–15 under the divine self-designation “The Great I AM” and cites John 4:26 and 8:58 as fulfilment. The numbered entry has no linked explanatory note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -3834,16 +3834,159 @@
         "url": "https://www.biblegateway.com/passage/?search=John+8%3A58&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "semantic_equivocation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Exodus 3:13–15 answers Moses' question about God's name and instructs him what to tell Israel; the adjacent promises concern the exodus, not a future Messiah or incarnation.",
+            "source_ids": [
+              "mp022_ex",
+              "messianic"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Pentateuch and its Greek translation predate the first-century setting of the Johannine sayings. This establishes priority of the wording, not of a specific Christological interpretation.",
+            "source_ids": [
+              "mp022_lxx",
+              "mp_jacob_lxx"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The older passage supplies no future messianic speaker, event, or condition requiring a later declaration of divine identity. Its naming formula cannot be turned into a specific forecast without added assumptions.",
+            "source_ids": [
+              "mp022_ex",
+              "mp022_j4",
+              "mp022_j8"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No independently specified future messianic outcome or failure condition is given. A proposed divine identity is not established by someone using the same expression.",
+            "source_ids": [
+              "mp022_ex",
+              "mp022_j9",
+              "mp022_j9gr"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "John attests the literary presentation of Jesus as Messiah and preexistent; the passages do not independently verify actual preexistence, divine identity, or the exact historical utterances.",
+            "source_ids": [
+              "mp022_j4",
+              "mp022_j8",
+              "mp022_wallis"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "There is a possible verbal and theological correspondence but no predicted messianic event to match. The Septuagint's naming formula includes ho on; John 4:26 answers a messianic question and 8:58 asserts preexistence.",
+            "source_ids": [
+              "mp022_ex",
+              "mp022_lxx",
+              "mp022_j4",
+              "mp022_j8",
+              "mp022_j8gr"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The two-word expression is ordinary Greek, as shown by John 9:9. The unusual temporal contrast in John 8:58 may be significant, but no risky advance forecast of it is present in Exodus.",
+            "source_ids": [
+              "mp022_j9",
+              "mp022_j9gr",
+              "mp022_j8gr",
+              "mp022_ex"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John's theological use of biblical divine self-identification is plausible; an allusion to Exodus or Isaiah is not evidence that the sayings were invented, and direct dependence on Exodus alone or the historical speaker's intention cannot be established from the parallel.",
+            "source_ids": [
+              "mp022_wallis",
+              "mp022_lxx",
+              "mp022_j8"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Ordinary self-reference, Christological allusion and retrospective canonical association account for the linguistic match without establishing foreknowledge. The theological reading may be coherent but cannot supply the missing prior prediction.",
+            "source_ids": [
+              "mp022_j4",
+              "mp022_j9",
+              "mp022_wallis",
+              "mp022_ex"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
+    "analysis": {
+      "key_findings": [
+        "Exodus 3:13–15 concerns divine self-identification in Moses' commission, not a future messianic prediction.",
+        "John 4:26 identifies Jesus as Messiah; John 8:58 claims preexistence and plausibly evokes divine self-identification. John 9:9 shows that ego eimi is not intrinsically a divine name.",
+        "Even granting the strongest Johannine Christological interpretation, neither a prior predictive statement nor independent verification of divine identity is established."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Exodus 3:9-17",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+3%3A9-17&version=NRSVUE"
+        },
+        {
+          "reference": "John 4:4-26",
+          "url": "https://www.biblegateway.com/passage/?search=John+4%3A4-26&version=NRSVUE"
+        },
+        {
+          "reference": "John 8:47-59",
+          "url": "https://www.biblegateway.com/passage/?search=John+8%3A47-59&version=NRSVUE"
+        },
+        {
+          "reference": "John 9",
+          "url": "https://www.biblegateway.com/passage/?search=John+9&version=RSV%3BNRSVUE%3BNKJV%3BNIV"
+        }
+      ],
+      "text_summary": "At the burning bush Moses asks how to identify the God who commissions him. Exodus supplies God's self-designation and the name YHWH, and promises deliverance from Egypt in the surrounding verses. In John 4 a Samaritan woman refers to the expected Messiah and Jesus identifies himself as that person. In John 8 the discussion turns to Abraham, Jesus' identity and his relationship to the Father; Jesus asserts existence before Abraham, provoking a hostile response.",
+      "literary_historical_context": "Exodus 3 is a commissioning narrative. The future-oriented assurances in verses 12 and 17 concern Moses' mission and Israel's deliverance. Verse 15 also gives the name continuing significance across generations, but neither this continuing designation nor the name's explanation predicts a future person claiming it. The Greek Pentateuch is pre-Christian; the Gospel of John presents these later sayings in an explicitly theological narrative. The antiquity of the underlying text does not establish a pre-Christian expectation of the specific Johannine correspondence.",
+      "original_language": "Hebrew ʾehyeh ʾasher ʾehyeh (Exodus 3:14) uses the first-person form of the verb to be; the NRSVUE footnote allows present and future renderings. Verse 15 identifies YHWH, which the translation connects with that verb. The Septuagint renders the initial expression egō eimi ho ōn (I am the one who is), and the designation in the instruction that follows is ho ōn, not the standalone egō eimi. John 4:26 uses egō eimi in response to the woman's messianic expectation, with the following expression identifying the speaker. John 8:58 contrasts Abraham's coming into existence (genesthai) with Jesus' present egō eimi. The same two-word expression is also used by the formerly blind man in John 9:9, where it is ordinary self-identification. This controls for lexical ambiguity, not for the distinctive temporal construction of 8:58. The Septuagint divine declarations in Isaiah provide another plausible intertextual background, as Wallis discusses.",
+      "interpretation": "The plain contextual sense of John 4:26 is messianic self-identification; a further theological resonance is possible. John 8:58 more strongly suggests preexistence and a deliberate divine allusion given its temporal contrast, the ensuing attempt to stone Jesus and the Gospel's wider Christology. This is stronger evidence of the evangelist's theological portrayal than the mere shared phrase. Nevertheless, preexistence does not logically entail identity with YHWH, and the hostile reaction does not specify exactly what the hearers inferred. John 8:54–55 also distinguishes Jesus' self-reference from the Father whom his interlocutors call their God; a Trinitarian reading can accommodate that distinction, so it is not treated as a disproof of divinity. A direct claim to the divine name by the historical Jesus is not conclusively established by these verses alone.",
+      "empirical_verification": "The text provides evidence of the Gospel's literary and theological claims; it does not independently corroborate the historical utterances or their metaphysical content. Even historical confirmation that Jesus spoke these words would not independently demonstrate preexistence or divine identity. No messianic event is specified in Exodus against which the later account can be tested.",
+      "logical_analysis": "Distinguish lexical overlap, intended intertextual allusion, historical speech, divine identity and successful prediction. They are separate propositions. John 9:9 refutes the inference that every instance of egō eimi identifies its speaker as YHWH, not the possibility that Jesus' specific usage has additional meaning. Treating a later theological identification as proof of a forecast that never appears in the source risks retrospective fitting. If the argument additionally assumes Jesus' divinity to establish prophetic fulfilment and then uses that fulfilment to establish divinity, it would be circular; the short claimant entry does not explicitly make that full argument, so circularity is not assigned as a demonstrated issue. The two Johannine verses are not independent predictions.",
+      "counterargument": "A strong Christian reading, represented by Ian Wallis, understands the absolute use of egō eimi in John 8:58 as intentional divine self-designation in light of Exodus, Isaiah and John's prologue. The argument does not rest on the phrase alone and deserves serious consideration. A defender may also understand revelation of God's name as a canonical anticipation of Jesus' identity. Even accepting that theological reading, a later revelation or intertextual association does not establish that Exodus originally anticipated this particular future event. The assessment does not require denying Jesus' divinity or excluding allusion.",
+      "conclusion": "A meaningful divine allusion in John, especially 8:58, is plausible. However, the source passage does not establish a messianic prediction, the language alone does not establish identification with YHWH, and the later narrative does not independently verify that theological identity. Predictive fulfilment and evidential value are not established; no metaphysical disproof is claimed.",
+      "source_ids": [
+        "messianic",
+        "mp022_ex",
+        "mp022_j4",
+        "mp022_j8",
+        "mp022_j9",
+        "mp022_lxx",
+        "mp022_j8gr",
+        "mp022_j9gr",
+        "mp022_wallis",
+        "mp022_hebrew",
+        "mp_jacob_lxx"
+      ],
+      "open_questions": [
+        "The claimant gives no explanation beyond the short table entry; any more precise proposed fulfilment conditions or independently attested pre-Christian messianic reading of Exodus 3:13–15 would warrant reconsideration.",
+        "The precise intertextual background and historical speaker's intended meaning remain debated; no independent evidence of the exact utterances is supplied."
+      ]
+    },
     "related_claims": [],
-    "reviewed_on": null
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-023",
