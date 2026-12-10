@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-038",
+  "figures": [
+    {
+      "id": "mp038-libation-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Wine offering, water libation and living water",
+      "caption": "Three distinct practices or images; the festival setting makes the later metaphor plausible without establishing a predictive ordinance.",
+      "description": "Distinguishes the Torah's prescribed libations from the later-attested Temple water rite and John's spiritual invitation.",
+      "source_ids": [
+        "typ_lev23",
+        "typ_num15",
+        "typ_mish",
+        "typ_mishdate",
+        "typ_j7"
+      ],
+      "columns": [
+        "Source",
+        "Liquid or image",
+        "Function"
+      ],
+      "rows": [
+        [
+          "Leviticus 23:37; Numbers 15",
+          "Wine in ordinary prescribed offerings",
+          "Offerings to God"
+        ],
+        [
+          "Mishnah Sukkah 4",
+          "Water libation",
+          "Festival Temple ritual; later-attested tradition"
+        ],
+        [
+          "John 7:37–39",
+          "Living water",
+          "Invitation and Spirit imagery"
+        ]
+      ]
+    }
+  ]
+}
