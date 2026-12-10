@@ -7114,7 +7114,7 @@
     "source_group": "messianic",
     "source_number": 41,
     "title": "Messianic arrival at a later time",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Messianic arrival at a later time.",
+    "source_claim_summary": "The claimant interprets Numbers 24:17 as predicting that the Messiah would arrive at a later time, citing John 1:14 and Galatians 4:4. Neither cited NT passage explicitly quotes Balaam.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -7132,16 +7132,160 @@
         "url": "https://www.biblegateway.com/passage/?search=Galatians+4%3A4&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "undefined_measurement",
+        "unestablished_eschatological_timing"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle is genuinely prospective in literary form and its inclusion in pre-Christian 4Q175 alongside other expectation texts supports an independently attested royal-messianic reading.",
+            "source_ids": [
+              "balaam_num",
+              "balaam_4q",
+              "balaam_collins"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Pentateuch and first-century BCE 4Q175 precede Jesus; this dates the text and its reception, not necessarily the oracle before David.",
+            "source_ids": [
+              "mp_jacob_lxx",
+              "balaam_4q"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The claimant's later-time condition provides no calendar date or bounded period. Military and territorial conditions are more specific, but are not supplied by the alleged fulfilment.",
+            "source_ids": [
+              "balaam_num",
+              "balaam_nt"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "An indefinite future arrival has no deadline or meaningful timing test; the wider military conditions are testable but not established for Jesus.",
+            "source_ids": [
+              "balaam_num",
+              "balaam_david",
+              "balaam_nt"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Jesus' historical existence and execution do not verify an incarnation, divine timing, or conquest of Moab and Edom.",
+            "source_ids": [
+              "pass_tac",
+              "balaam_nt",
+              "balaam_num"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The cited NT verses do not report the royal and military actions in the oracle, and neither cites it explicitly.",
+            "source_ids": [
+              "balaam_num",
+              "balaam_nt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An unspecified later arrival is not distinctive; a royal candidate matching the broader oracle would need additional identification.",
+            "source_ids": [
+              "balaam_num",
+              "balaam_david"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The earlier Jewish expectation is independent of Christianity; direct dependence of the two cited NT passages on this particular oracle is not established.",
+            "source_ids": [
+              "balaam_4q",
+              "balaam_collins",
+              "balaam_nt"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Davidic royal history, subsequent Jewish reinterpretation and retrospective Christian application explain the association without requiring a specifically Jesus-identifying prediction.",
+            "source_ids": [
+              "balaam_david",
+              "balaam_reception",
+              "balaam_byu"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Numbers 24:17–19 is a genuinely future-oriented royal oracle, including defeat of Moab and possession of Edom.",
+        "Pre-Christian 4Q175 independently attests the use of the oracle in an anthology widely interpreted as messianic or eschatological; this is positive evidence of prior expectation.",
+        "The oracle gives no bounded arrival date, and the cited NT passages do not establish the military or territorial outcomes."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Numbers 24:15-19",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers%2024%3A15-19&version=NRSVUE"
+        },
+        {
+          "reference": "2 Samuel 8:1-14",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Samuel%208%3A1-14&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:14",
+          "url": "https://www.biblegateway.com/passage/?search=John%201%3A14&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 4:4-5",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians%204%3A4-5&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Balaam sees a future ruler symbolized by a star and sceptre. The vision associates him with Israelite ascendancy, the defeat of Moab and possession of Edom and Seir. John 1:14 describes the Word becoming flesh; Galatians 4:4 describes God's sending of his Son at the fullness of time. Neither explicitly identifies Numbers 24:17 as its source.",
+      "literary_historical_context": "The oracle occurs within the story of Balak of Moab commissioning Balaam against Israel. The royal and military imagery makes sense in that setting. Second Samuel 8 narrates David's subjugation of Moab and Edom, making David or Davidic royal ideology a strong historical candidate; the narrative alone does not independently verify each conquest or the oracle's composition before those events. The exact composition date and relationship to royal history are debated. Independently, 4Q175 (Testimonia), commonly dated palaeographically to the first century BCE, places Numbers 24:15–17 alongside the prophet-like-Moses text, a Levitical blessing and a Joshua-related quotation. The anthology has no explicit commentary, but its arrangement is widely read as messianic or eschatological. The War Scroll deploys the star oracle in an expected conflict, and the Damascus Document distinguishes the star as an interpreter of the Law from the sceptre as a leader of the congregation; the latter passage's historical versus messianic referents are debated. These witnesses establish pre-Christian Jewish reception independent of Jesus, not unanimous Jewish belief or a single fixed interpretation.",
+      "original_language": "Hebrew kokhav (star) and shevet (sceptre or staff) are parallel royal images in the oracle. The temporal wording indicates remoteness rather than a date. The unusual designation sons of Sheth and some details of the text are debated; the clear references to Moab and Edom remain central. Galatians' fullness-of-time expression is not a numerical calendar prediction.",
+      "interpretation": "Distinguish the original literary royal oracle, its later pre-Christian messianic reception, and the specific Christian fulfilment claim. The first is prospective, the second is independently evidenced by 4Q175 and related texts, and the third remains to be tested. The prior expectation does not independently identify Jesus. David is a strong contextual candidate, but the possibility of a royal ideology later reapplied to a future ruler remains open. The claimant selects the vague future arrival while omitting the military conditions in the same verse and its immediate continuation.",
+      "empirical_verification": "Jesus' first-century historical existence and execution are distinguishable from theological incarnation or divinely appointed timing. The cited NT passages provide no independent evidence that Jesus defeated Moab or took possession of Edom. There is no established deadline in the source by which his arrival could be assessed. The first-century BCE manuscript 4Q175 verifies earlier reception, not fulfilment. The Davidic military narrative is a textual comparison, not an independently verified account of all events.",
+      "logical_analysis": "Prior messianic expectation is an important positive criterion and should not be conflated with retrospective Christian invention. Nevertheless, prior expectation does not entail successful fulfilment. A prediction that someone will arrive at an unspecified later time has low discriminatory power. If the wider oracle is treated as a single predictive unit, its military conditions must not be discarded solely because they do not fit the proposed claimant. A spiritual or future eschatological reinterpretation requires independent justification; a still-future fulfilment is not evidence of an already fulfilled prophecy.",
+      "counterargument": "A Christian interpretation can regard David as an initial or partial fulfilment and Jesus as an ultimate royal Messiah, with conquest understood spiritually or deferred to a future return. The pre-Christian reuse of the oracle supports the legitimacy of considering a renewed messianic expectation. Such a reading does not demonstrate that the specific Christian timing or spiritual reinterpretation was independently fixed beforehand; deferred events remain unverified. Neither the absence of a full match nor the existence of earlier Jewish interpretations by itself disproves Christian theology.",
+      "conclusion": "Credit the genuinely prospective oracle and independently attested pre-Christian messianic reception. The specific claim of Jesus' arrival at a later time lacks a bounded timeframe, and the wider royal and military conditions are not established for Jesus. Predictive fulfilment and evidential value remain unestablished.",
+      "source_ids": [
+        "messianic",
+        "mp_jacob_lxx",
+        "pass_tac",
+        "balaam_num",
+        "balaam_david",
+        "balaam_nt",
+        "balaam_4q",
+        "balaam_collins",
+        "balaam_byu",
+        "balaam_reception",
+        "balaam_cd"
+      ],
+      "open_questions": [
+        "More detailed source-critical dating of the oracle relative to Davidic history, and full-text examination of the Qumran reception studies, could refine the original-referent assessment.",
+        "The anthology contains no explicit interpretive commentary; the precise identities and roles of its expected figures remain open."
+      ]
+    },
+    "related_claims": [
+      "MP-017",
+      "MP-018",
+      "MP-042",
+      "MP-044",
+      "MP-045",
+      "MP-051"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-042",
