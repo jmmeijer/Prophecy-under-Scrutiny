@@ -13454,7 +13454,7 @@
     "source_group": "messianic",
     "source_number": 75,
     "title": "Davidic deliverance through Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Davidic deliverance through Jesus.",
+    "source_claim_summary": "Entry 75 identifies the horn of salvation as a fulfilled messianic prophecy, citing Psalm 18:2–3 and Luke 1:69–71. The original table was inspected; this row contains no entry-specific expanded note or link.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -13468,16 +13468,170 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A69-71&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "semantic_equivocation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The cited verses address the Lord as the speaker's protector in a royal thanksgiving for deliverance. Verse 3 expresses continuing confidence, not an announcement of a future Davidic savior. Verse 50 extends the theme to David's descendants but is not the cited predictive unit.",
+            "source_ids": [
+              "ps18_text",
+              "ps18_usccb",
+              "ps18_sam"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 18 and its parallel in Samuel are pre-Christian Jewish scripture; the Greek translation tradition is prior to Luke. Exact composition and dated manuscript collation were not undertaken.",
+            "source_ids": [
+              "ps18_text",
+              "ps18_sam",
+              "ps18_lxx"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The original horn metaphor refers to YHWH's protection of the first-person speaker. No future agent, birth, location, timetable or distinctive outcome concerning Jesus is specified.",
+            "source_ids": [
+              "ps18_hebrew",
+              "ps18_text"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "General confidence in protection is not a bounded Jesus-specific prediction. National deliverance could be tested if independently specified, but the cited psalm does not forecast it through a later Davidic agent.",
+            "source_ids": [
+              "ps18_text",
+              "ps18_luke"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke records a hymn announcing divine action and expected rescue. It is not independent verification of completed deliverance from enemies or forgiveness of sins; the latter is theological.",
+            "source_ids": [
+              "ps18_luke",
+              "ps18_history"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The shared metaphor and Davidic setting correspond literarily. The psalm describes God rescuing the king, whereas Luke describes God raising a deliverer for the people. Completed rescue from enemies is not documented by the cited hymn.",
+            "source_ids": [
+              "ps18_text",
+              "ps18_luke",
+              "ps18_ivp"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An established royal image for strength and rescue carries no distinctive prior identification of Jesus; related horn language occurs in multiple Israelite texts.",
+            "source_ids": [
+              "ps18_usccb",
+              "ps18_132",
+              "ps18_ivp"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The exact Greek noun phrase and common royal imagery make scriptural reuse a strong explanation of the wording. A unique source in Psalm 18 is not demonstrable; the hymn cannot independently verify the event merely by echoing that imagery.",
+            "source_ids": [
+              "ps18_lxx",
+              "ps18_greek",
+              "ps18_ivp"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue treats a shared metaphor as a fulfilled prediction. Other Davidic covenant claims draw on overlapping expectations; appointment, anticipated deliverance and spiritual salvation must be kept distinct.",
+            "source_ids": [
+              "messianic",
+              "ps18_132",
+              "ps18_luke",
+              "ps18_moraff"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 18's heading and parallel in 2 Samuel 22 place the song after David's rescue from Saul and other enemies.",
+        "The saving horn in the cited verses is an epithet of YHWH, alongside images of refuge and defense.",
+        "Luke 1:69 uses the same Greek noun phrase, but God now raises a deliverer for Israel in David's house. The shift of referent is material.",
+        "Psalm 132:17 and the broader royal tradition provide related and more explicitly prospective Davidic imagery; the verbal correspondence does not identify a unique source.",
+        "Psalm 18:50 does extend divine loyalty to David and his descendants, strengthening a canonical Davidic reading without turning verses 2–3 into a specific forecast.",
+        "Luke 1:71 and 74 speak of rescue from enemies and fearless service; verse 77 adds forgiveness. The hymn anticipates the deliverer's mission rather than documenting its completion.",
+        "Roman domination continued after Jesus' lifetime; a claim of completed national political rescue is not established. A future or spiritual reading is distinct and should be assessed on its own terms."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 18",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+18&version=NRSVUE"
+        },
+        {
+          "reference": "2 Samuel 22",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:67–79",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A67-79&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 132",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+132&version=NRSVUE"
+        }
+      ],
+      "text_summary": "A Davidic royal thanksgiving describes the Lord as a source of strength and rescue; Zechariah's hymn in Luke uses the saving horn image to announce a Davidic deliverer and anticipated rescue for Israel.",
+      "literary_historical_context": "Psalm 18 and 2 Samuel 22 preserve closely related versions of a royal thanksgiving. The superscription locates it in David's past deliverance, although that attribution does not settle historical composition. The psalm combines recollection of rescue, military victory and confidence in continuing divine protection. Its concluding reference to David's descendants supplies a dynastic horizon. Luke places Zechariah's hymn after John's birth, before Jesus' public activity; the poem combines Davidic and Abrahamic promises, national rescue, forgiveness and peace. The literary setting does not independently authenticate the speech or its precise date.",
+      "original_language": "The Hebrew expression qeren yishi means horn of my salvation or deliverance. The suffix is first-person singular; YHWH is the referent in the list of protective metaphors. Greek Psalm 17:3 has keras soterias mou, corresponding to English Psalm 18:2. Luke 1:69 uses keras soterias hemin and the verb egeiren, raising up a horn for us, followed by the Davidic-house expression. NRSVUE translates the metaphor as a mighty savior and supplies the Greek wording in a footnote. The Greek overlap is genuine but the syntax and beneficiary differ. The image of an animal's horn denotes power or protection, not necessarily a proper title. NRSVUE verse 3 uses prospective language for recurring rescue, while USCCB translates the corresponding verse as completed deliverance; neither specifies Jesus.",
+      "interpretation": "The cited psalm primarily praises the existing divine protector. In Luke a royal deliverer is raised by God, and the same image is employed in a new setting. A canonical reading can link the psalm's Davidic ending with Psalm 132 and the covenant promises, but such a cumulative theological interpretation must not be presented as a narrow prior prediction in Psalm 18:2–3. The other texts deserve separate assessment under their own conditions.",
+      "empirical_verification": "The textual parallel and the early Christian depiction of Jesus as a Davidic deliverer are established. The hymn itself is not a record of a completed rescue from national enemies. Roman governance and later conflict persisted; this weighs against a reading that makes completed liberation from Rome the historical outcome of Jesus' lifetime. It does not refute an unspecified future deliverance. The claim that sins are forgiven through Jesus is theological and not independently measured here. No claim is made that the psalm's original Davidic military events were independently verified.",
+      "logical_analysis": "A shared metaphor is evidence of a literary or conceptual relationship, not on its own of predictive intent. The roles differ: God is the horn for the king in the psalm; God raises a horn in the king's dynasty for the people in Luke. Luke's use of the expression can be explained by inherited scriptural language without assuming either that the event was fabricated or that Psalm 18 was the sole direct source. Distinguish the asserted provision of a deliverer from actual rescue, and the political and spiritual dimensions of salvation. Counting each reuse of Davidic imagery as an independent prediction would obscure the shared textual tradition.",
+      "counterargument": "Bock's IVP commentary explicitly reads the hymn as fulfillment of the Davidic and Abrahamic promises, with both political and spiritual dimensions; the horn symbolizes royal power and deliverance. Moraff's post-supersessionist reading likewise connects Israel's national restoration with forgiveness and continuing covenant faithfulness, not simply replacement of national deliverance with individual spirituality. The final verse of Psalm 18 and the prospective language of Psalm 132 strengthen a wider canonical reading. These arguments explain the Christian interpretation and are more substantial than mere verbal similarity, but do not independently establish a specific prediction in verses 2–3 or completed fulfillment of all the promised outcomes.",
+      "conclusion": "The shared royal rescue metaphor and the broader Davidic scriptural tradition are real. The cited psalm is not an established specific prediction of Jesus; Luke's hymn announces a deliverer and describes expected salvation without independently demonstrating the complete outcome. The evidential value for supernatural foreknowledge is not established, rather than the theology having been disproved.",
+      "open_questions": [
+        "Exact dating, manuscript collation and earliest reception of Psalm 18 were not independently investigated.",
+        "The exact literary source or combination of sources for Luke's horn imagery cannot be isolated.",
+        "NET, Hebrew interlinear, Septuagint and historical reference were consulted through indexed excerpts; the main NRSVUE passages, USCCB and Christian interpretive articles were accessible.",
+        "A full historical assessment of Jesus' Davidic ancestry, Roman Judea and competing eschatological models is outside this bounded claim assessment."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps18_text",
+        "ps18_sam",
+        "ps18_luke",
+        "ps18_usccb",
+        "ps18_net",
+        "ps18_hebrew",
+        "ps18_lxx",
+        "ps18_greek",
+        "ps18_132",
+        "ps18_ivp",
+        "ps18_moraff",
+        "ps18_history"
+      ]
+    },
+    "related_claims": [
+      "MP-050",
+      "MP-051",
+      "MP-052",
+      "MP-054",
+      "MP-056",
+      "MP-057",
+      "MP-160"
+    ],
+    "reviewed_on": "2026-12-10"
   },
   {
     "id": "MP-076",
