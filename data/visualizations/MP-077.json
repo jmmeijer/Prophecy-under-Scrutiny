@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-077",
+  "figures": [
+    {
+      "id": "mp077-reversed-motifs",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Psalm 22 motifs appear in reverse order in Mark",
+      "caption": "Combs (2024) argues that the sequence is an inverted allusion. The comparison demonstrates literary arrangement, not that any underlying event was invented. Later claims about mockery and garments remain to be individually assessed.",
+      "description": "Lists corresponding motifs in their textual order, contrasting the psalm's progression with the passion narrative. References use English Psalm numbering.",
+      "source_ids": [
+        "ps22_text",
+        "ps22_mark",
+        "ps22_combs"
+      ],
+      "columns": [
+        "Order",
+        "Psalm 22",
+        "Mark 15"
+      ],
+      "rows": [
+        [
+          "First",
+          "22:1 — Cry of forsakenness",
+          "15:24 — Garments distributed"
+        ],
+        [
+          "Second",
+          "22:7–8 — Mockery and rescue taunt",
+          "15:29–32 — Mockery and rescue taunts"
+        ],
+        [
+          "Third",
+          "22:18 — Garments distributed",
+          "15:34 — Cry of forsakenness"
+        ],
+        [
+          "Direction",
+          "Distress toward deliverance and praise",
+          "Toward forsakenness; interpreted in Mark as salvific"
+        ]
+      ]
+    }
+  ]
+}
