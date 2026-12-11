@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-092",
+  "figures": [
+    {
+      "id": "mp092-sovereignty-and-worship",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Sovereignty, creation and recognition",
+      "caption": "The passages share a theological theme but do not describe an identical event.",
+      "description": "Compares the textual propositions and the additional inference needed for the alleged fulfilment.",
+      "source_ids": [
+        "ps22_text",
+        "ps22_col1",
+        "ps22_1cor15",
+        "ps22_waltke"
+      ],
+      "columns": [
+        "Passage",
+        "What it states",
+        "Evidential distinction"
+      ],
+      "rows": [
+        [
+          "Psalm 22:27",
+          "Nations will turn and worship",
+          "Future recognition of YHWH"
+        ],
+        [
+          "Psalm 22:28",
+          "YHWH rules the nations",
+          "Existing divine sovereignty"
+        ],
+        [
+          "Colossians 1:16",
+          "Creation through and for Christ",
+          "Cosmic assertion, not a report of universal worship"
+        ],
+        [
+          "1 Corinthians 15:24–28",
+          "Final subjection and defeat of death anticipated",
+          "Present reign distinguished from consummation"
+        ]
+      ]
+    }
+  ]
+}

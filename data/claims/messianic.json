@@ -16417,7 +16417,7 @@
     "source_group": "messianic",
     "source_number": 92,
     "title": "Jesus' authority over all peoples",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' authority over all peoples.",
+    "source_claim_summary": "Entry 92 identifies the governor of the nations as Jesus, citing Psalm 22:27–28 and Colossians 1:16. No entry-specific expanded note is linked.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -16431,23 +16431,157 @@
         "url": "https://www.biblegateway.com/passage/?search=Colossians+1%3A16&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "Verse 27 really is future-oriented, but verse 28 grounds it in the LORD's existing rule; a future acquisition of dominion by Jesus is not independently specified.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_waltke"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm predates Christian reception; that does not establish a prior Jesus-specific interpretation.",
+            "source_ids": [
+              "ps22_combs",
+              "ps22_lxx_rahlfs"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The named ruler is YHWH; the projected worship includes all families of nations, not a specified human Messiah's accession.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_hebrew"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Public universal worship could be evaluated if scope and timing were fixed; invisible cosmic sovereignty is not operationalized, and the psalm supplies no deadline.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_col1"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The letter attests cosmic Christology, not independently documented divine creation or complete universal worship.",
+            "source_ids": [
+              "ps22_col1",
+              "ps22_col_hymn"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Creation through Christ and universal worship of YHWH are different propositions; the cited verse does not report the latter occurring.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_col1"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The assertion of cosmic supremacy is not a demonstrated risky outcome; spreading worship is different from universal worship.",
+            "source_ids": [
+              "ps22_waltke",
+              "ps22_col_hymn"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Shared scriptural and Wisdom traditions provide plausible theological backgrounds; direct dependence of this hymn on Psalm 22 is not demonstrated.",
+            "source_ids": [
+              "ps22_col_hymn",
+              "ps22_col1"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "A Christological identification and a shift from universal worship to cosmic creation are needed; the shared closing praise unit must not be counted twice.",
+            "source_ids": [
+              "messianic",
+              "ps22_text",
+              "ps22_1cor15"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 22:27 anticipates widespread worship; verse 28 identifies the existing sovereign as YHWH, not a newly enthroned human king.",
+        "Colossians 1:16 asserts cosmic creation through and for Christ, not the occurrence of universal worship.",
+        "Christian canonical identification of Jesus with divine sovereignty is a theological interpretation, not independently established by this correspondence.",
+        "Waltke explicitly regards universal praise as still being fulfilled; 1 Corinthians 15 distinguishes present reign from final subjection."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "Colossians 1",
+          "url": "https://www.biblegateway.com/passage/?search=Colossians+1&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The closing praise expands from the congregation to the nations and future generations. Verse 28 explains the anticipated turning of the nations by affirming the LORD's sovereignty. Colossians describes the Son's cosmic role in creation and reconciliation.",
+      "literary_historical_context": "The psalm moves from distress and rescue to public testimony, shared worship and transgenerational praise. The future orientation in verse 27 should be credited rather than treating every line as present lament. The causal statement in verse 28 is about YHWH's sovereignty, not an announcement of a future change in ruler. The universal hope is part of the same closing unit as verse 31. Waltke reads the widening praise as a genuine ongoing Christian prophecy; his reading goes beyond a claim of completed fulfilment.",
+      "original_language": "Hebrew 22:29 (English 28) says ki la-YHWH hammelukhah, sovereignty belongs to YHWH, followed by a participial expression of ruling the nations (umoshel baggoyim). Verse 27 uses future-oriented expressions of remembering, turning and worshipping. Greek Psalm 21:29 similarly attributes kingship to the Lord and uses the present despozei for ruling. Colossians 1:16 instead uses creation language with ta panta, all things, and describes creation in, through and for Christ. These are compatible theological themes, not the same lexical proposition.",
+      "interpretation": "Three readings must be distinguished: YHWH is already sovereign and peoples will recognize him; Jesus shares or exercises divine sovereignty; Jesus will become an observable ruler of all nations. The first is explicit in the psalm; the second is a Christian canonical inference; the third would require an outcome distinct from a statement of belief. The Working Preacher discussion places Colossians' cosmic language in the context of Jewish Wisdom traditions. No direct Psalm 22 citation is established in Colossians 1:16.",
+      "empirical_verification": "Colossians attests early Christian belief about Christ's role in creation, not independent observation of a supernatural creation event or universal political rule. Christianity's broad historical spread is relevant to a weaker, collective reading of the psalm but is not equivalent to every family worshipping the LORD. No comprehensive worldwide worship census is attempted. If the verse envisages future universal acknowledgment, completion is not demonstrated by the first-century letter; the lack of a deadline means it cannot be called a conclusively failed forecast. First Corinthians 15:24–28 explicitly anticipates final subjection of enemies, the defeat of death and the Son's subjection to God; this supplies an internal Christian distinction between present reign and future consummation.",
+      "logical_analysis": "A later theological assertion that Jesus shares divine authority does not independently establish that he is YHWH or that the psalm predicted him. Using that identification to read the psalm and then using the psalm as proof of the identification would be circular absent independent evidence. The alternative of future universal worship should be tested on its own scope: collective recognition by peoples is not necessarily every individual, but even that cannot be established from Colossians 1:16. The same praise unit and Christian reception overlap with MP-091 and MP-093.",
+      "counterargument": "A strong Christian reading, represented by Waltke, interprets rescue as resurrection and widening praise as the gradual worldwide acknowledgment of the LORD through Christ. Colossians 1:15–20 provides real theological grounding for a cosmic Christology, and an inaugurated reign can coexist with a future consummation (1 Corinthians 15). These readings are coherent within their theological framework; they do not prove the prior text refers uniquely to Jesus or that the complete outcome has already occurred. The psalm's future-oriented language is genuine even though the catalogue's specific identification is unestablished.",
+      "conclusion": "The psalm explicitly anticipates universal recognition of YHWH's sovereignty. Jesus' cosmic authority is a later interpretive application; the cited verse does not demonstrate the proposed fulfilment. Future universal worship is not ruled out, but it is not established by this evidence.",
+      "open_questions": [
+        "Original catalogue rows and cited chapter contexts accessed; no linked expanded note.",
+        "Hebrew indexed bilingual text and online Greek editions consulted; no independent manuscript collation.",
+        "No independent empirical test of cosmic creation or complete universal worship established. Collective and individual readings of the universal language remain distinguishable."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_hebrew",
+        "ps22_combs",
+        "ps22_lxx_rahlfs",
+        "ps22_lxx_vat",
+        "ps22_col1",
+        "ps22_waltke",
+        "ps22_col_hymn",
+        "ps22_1cor15"
+      ]
+    },
+    "related_claims": [
+      "MP-091",
+      "MP-093"
+    ],
+    "reviewed_on": "2026-12-11"
   },
   {
     "id": "MP-093",
     "source_group": "messianic",
     "source_number": 93,
     "title": "Jesus' final declaration of completion",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' final declaration of completion.",
+    "source_claim_summary": "Entry 93 connects the Messiah's final words of completion to Psalm 22:31, citing John 19:30 and Hebrews 10:10, 12, 14, 18. No entry-specific expanded note is linked.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -16465,16 +16599,155 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+10%3A10%2C+12%2C+14%2C+18&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "semantic_equivocation",
+        "retrospective_interpretation",
+        "potential_self_fulfilment",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Future proclamation is explicit, but the statement of God's action is not a prediction that the sufferer will utter final words before death.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_patterson"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm's closing praise predates the Gospel; a prior prediction of this utterance is not established.",
+            "source_ids": [
+              "ps22_combs",
+              "ps22_lxx_vat"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The general completion sense does not constrain a dying speaker, words, sacrificial event or timing.",
+            "source_ids": [
+              "ps22_hebrew",
+              "ps22_patterson",
+              "ps22_john_greek"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "An exact future utterance would be testable if specified; this identification of speakers and event is not independently constrained.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_john19"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John reports the utterance; no independent confirmation of the exact words or the supernatural effectiveness of the sacrifice is established.",
+            "source_ids": [
+              "ps22_john19",
+              "ps22_heb10_full"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The psalm's later generations proclaim God's deliverance, while John reports Jesus' declaration before death; Hebrews concerns sacrificial efficacy.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_john19",
+              "ps22_heb10_full"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A broad completion motif is not an unusually specific prior prediction of a final utterance.",
+            "source_ids": [
+              "ps22_patterson",
+              "ps22_john_greek"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Scriptural shaping or conscious allusion is plausible given John 19's explicit use of the psalm elsewhere, but exact dependence or deliberate enactment of this utterance is not established.",
+            "source_ids": [
+              "ps22_john19",
+              "ps22_john_commentary"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The argument equates different speakers and acts, and adds the sacrifice interpretation from a later text drawing explicitly on other scriptures.",
+            "source_ids": [
+              "messianic",
+              "ps22_heb10_full",
+              "ps22_heb_sacrifice"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 22:30–31 anticipates later generations telling others of God's saving action; it does not explicitly predict a dying speaker's words.",
+        "Hebrew ki asah means that/because he has acted or done it; John's tetelestai means it has been completed. Semantic overlap is real, but these are not identical quotations.",
+        "Patterson gives a substantive completion-sense defense while acknowledging a primary historical meaning distinct from canonical rereading.",
+        "Hebrews 10 explains the efficacy of Christ's single offering, explicitly drawing on Psalm 40, Psalm 110 and Jeremiah 31 rather than quoting Psalm 22:31."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 10",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+10&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalm ends with generations proclaiming God's righteousness or deliverance. John reports Jesus declaring completion before dying. Hebrews describes the once-for-all sacrifice and forgiveness. These have a shared completion motif but distinct speakers and actions.",
+      "literary_historical_context": "The final line belongs to the widening thanksgiving section, not the description of the sufferer's physical distress. Posterity tells an unborn people of God's saving action. The Gospel's final utterance instead follows the sour-wine episode; John explicitly connects the thirst to scripture in verse 28 and elsewhere quotes Psalm 22 for clothing in verse 24. Hebrews 10 contrasts repeated sacrifices with one offering and quotes Psalm 40:6–8, Psalm 110:1 and Jeremiah 31:33–34. The cited verses do not explicitly identify Psalm 22:31 as a prediction of final words.",
+      "original_language": "Hebrew 22:32 (English 31) ends ki asah, with asah a third-person masculine singular perfect of the broad verb do/make; the contextual agent is YHWH. The Greek Vaticanus-based online text has hon epoiesen ho kyrios, with the Lord explicitly the actor and a relative clause concerning the people; the Rahlfs-Hanhart indexed rendering has hoti epoiesen ho kyrios, that/because the Lord acted. John 19:30 uses tetelestai, perfect middle/passive indicative third-person singular of teleo, it has been completed. Patterson notes that the Septuagint sometimes translates asah with completion verbs and cites a different reading syntelesthe in a Rahlfs edition (p. 230 n. 92); the indexed current edition instead has epoiesen. This discrepancy is not resolved here, so no categorical claim about all Greek witnesses is made. Neither semantic equivalence nor a possible closer Greek variant would identify the psalm's future proclaimers with a dying Jesus.",
+      "interpretation": "The closing words are a report of what God has done, to be transmitted by future generations. They are not written as a direct prediction of the sufferer's final speech. John's internal completion motif is visible already in 19:28; the Bible.org commentary connects 19:30 to completion of the Father's work (17:4). A Christian reader may see the psalm's end as a fitting canonical echo of accomplished redemption, but the text does not specify a sacrifice for sin at this point. The Hebrews passage offers theological explanation rather than evidence of the exact utterance.",
+      "empirical_verification": "John 19 is the cited account of the particular final declaration. No independent confirmation of these exact words is established by Hebrews, which does not report them. Jesus' historical death is not the same event as demonstrable forgiveness of sins or the efficacy of a sacrifice. Hebrews is evidence of early Christian sacrificial interpretation, not independent observation of its supernatural effects. No conclusion that the words could not have been uttered is warranted.",
+      "logical_analysis": "Even granting the completion meaning, a report by later generations about God's act is different from predicting a particular dying person's words. The correspondence can reflect canonical interpretation, conscious allusion, narrative shaping or general semantic resemblance; no direct dependence of this particular expression on the psalm has been demonstrated. A deliberate quotation, if historical, would not be an independent prediction match. Hebrews' discussion of sacrifice has distinct scriptural grounds and cannot count as an independent confirmation of John's utterance. This claim also shares the closing praise unit with MP-092 and passion narrative evidence with the earlier Psalm 22 assessments.",
+      "counterargument": "Patterson (2004, pp. 230–231) defends the semantic connection using examples where Greek completion verbs render Hebrew asah, and argues for reading the entire psalm canonically in light of Christ. His conclusion explicitly distinguishes the primary historical setting from the later canonical message. The possibility of an intentional thematic echo is therefore credible; the lack of identical Greek wording in the editions examined does not rule it out. But the stronger claim of independently specified predictive words is not secured, and later theological application cannot by itself establish supernatural foreknowledge.",
+      "conclusion": "The completion motif offers a plausible Christian canonical association. Psalm 22:31 does not independently specify Jesus' last words or the sacrifice's efficacy; the catalogue's claimed fulfilment and evidential value remain not demonstrated.",
+      "open_questions": [
+        "Original rows and cited NRSVUE chapter contexts accessed, with no linked expanded note.",
+        "Patterson's PDF pages 230–231 examined; his footnote's Rahlfs reading differs from the indexed Rahlfs-Hanhart text and requires critical apparatus verification.",
+        "Hebrews sacrifice study available as abstract; no independent reconstruction of Jesus' exact last words or supernatural sacrificial effect."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_hebrew",
+        "ps22_combs",
+        "ps22_lxx_rahlfs",
+        "ps22_lxx_vat",
+        "ps22_john19",
+        "ps22_john_greek",
+        "ps22_john_commentary",
+        "ps22_heb10_full",
+        "ps22_heb_sacrifice",
+        "ps22_patterson"
+      ]
+    },
+    "related_claims": [
+      "MP-091",
+      "MP-092",
+      "MP-084"
+    ],
+    "reviewed_on": "2026-12-11"
   },
   {
     "id": "MP-094",
