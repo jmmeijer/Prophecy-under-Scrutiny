@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-095",
+  "figures": [
+    {
+      "id": "mp095-ascent-contexts",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Three distinct senses of ascent and exaltation",
+      "caption": "Sanctuary access, heavenly departure and exalted status are distinct. Justin's later reading links the divine entrance to Christ; that identification is not independently established by verse 3.",
+      "description": "Comparison of the literary referents and functions in Psalm 24, Acts, Philippians and Justin's reception.",
+      "source_ids": [
+        "ps24_text",
+        "ps24_acts",
+        "ps24_phil",
+        "ps24_botha",
+        "ps24_justin"
+      ],
+      "columns": [
+        "Passage",
+        "Referent / outcome",
+        "Function"
+      ],
+      "rows": [
+        [
+          "Psalm 24:3–6",
+          "Worshippers approach holy place",
+          "Ethical eligibility and blessing"
+        ],
+        [
+          "Psalm 24:7–10",
+          "YHWH enters as King of glory",
+          "Divine entrance; ritual or rhetorical imagery"
+        ],
+        [
+          "Acts 1:9–11",
+          "Jesus taken from sight toward heaven",
+          "Narrated departure and promised return"
+        ],
+        [
+          "Philippians 2:9–11",
+          "God exalts Jesus",
+          "Grant of supreme status and homage"
+        ],
+        [
+          "Justin, Dialogue 36",
+          "Christ enters heavenly gates",
+          "Second-century Christological reception"
+        ]
+      ]
+    }
+  ]
+}
