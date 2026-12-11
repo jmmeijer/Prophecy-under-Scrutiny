@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-083",
+  "figures": [
+    {
+      "id": "mp083-suffering-unit",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "One poetic suffering unit, four catalogue claims",
+      "caption": "Genuine thematic similarities do not establish independent predictions. The same verses and passion episode are reused; the blood-and-water detail is supplied by John, and the exact thirst intertext remains debated.",
+      "description": "Compares the explicit content of Psalm 22:12–15 with the catalogue's selected Gospel details. See MP-085 for the Psalm 69 alternative.",
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_metaphors",
+        "ps22_john19",
+        "ps22_mark15_full",
+        "ps22_ps69",
+        "ps22_tabb"
+      ],
+      "columns": [
+        "Claim",
+        "Earlier text",
+        "Later report",
+        "Evidential distinction"
+      ],
+      "rows": [
+        [
+          "MP-082",
+          "12–13: threatening animals as enemies",
+          "John 19:6: demand for execution",
+          "Broad hostility; specific actors and procedure not stated"
+        ],
+        [
+          "MP-083",
+          "14: speaker like poured-out water; bodily dissolution",
+          "John 19:34: blood and water from side after death",
+          "Specific wound and blood absent from earlier text"
+        ],
+        [
+          "MP-084",
+          "14–15: dissolution and dryness",
+          "Mark 15:34–37: cries and death",
+          "General suffering; overlaps MP-083 and MP-085"
+        ],
+        [
+          "MP-085",
+          "15: dry tongue; strength/mouth variant",
+          "John 19:28–29: thirst and sour wine",
+          "Plausible motif; compare Psalm 69:21 and MP-127"
+        ]
+      ]
+    }
+  ]
+}

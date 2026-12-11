@@ -14691,7 +14691,7 @@
     "source_group": "messianic",
     "source_number": 82,
     "title": "Opponents seek Jesus' execution",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Opponents seek Jesus' execution.",
+    "source_claim_summary": "Entry 82 claims that people would seek the Messiah's death, citing Psalm 22:12–13 and John 19:6. No linked expanded note appears in the row.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -14705,23 +14705,157 @@
         "url": "https://www.biblegateway.com/passage/?search=John+19%3A6&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The lament describes enemies presently surrounding the speaker; it does not explicitly forecast a future execution.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_metaphors"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to pre-Christian Jewish scripture and its Greek translation tradition precedes the Gospels. Exact earliest witnesses to this individual wording were not independently collated.",
+            "source_ids": [
+              "ps22_combs",
+              "ps22_metaphors"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Animal imagery conveys severe threat but does not specify Jesus, a judicial process or a mode of execution.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_metaphors"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A demand for a specified person's death could be historically tested; the psalm does not supply a future referent or occasion.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_john19"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John reports a demand for crucifixion by chief priests and police; Mark reports a related demand by a crowd stirred up by chief priests. The specific exchange and independence of traditions are not established in this review.",
+            "source_ids": [
+              "ps22_john19",
+              "ps22_mark15_full"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Threatening opponents and calls for death are compatible at the thematic level, but the psalm does not describe the specific legal demand; exact historical correspondence remains uncertain.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_john19"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Opposition and danger of death are familiar experiences of persecuted people; the broadly applicable animal imagery does not uniquely identify one person.",
+            "source_ids": [
+              "ps22_metaphors",
+              "ps22_text"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The passion traditions are shaped by scripture, but no direct verbal dependence of John 19:6 on these two verses is established. Historical opposition and literary shaping can coexist.",
+            "source_ids": [
+              "ps22_john19",
+              "ps22_combs"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue retrospectively identifies the hostile actors and divides one suffering narrative into multiple claims. The same opposition is invoked in other entries.",
+            "source_ids": [
+              "messianic",
+              "ps22_text",
+              "ps22_mark15_full"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "The animal imagery describes enemies closing in on the speaker with potentially lethal hostility.",
+        "John 19:6 reports chief priests and police demanding Jesus' crucifixion; the psalm does not identify those groups or a Roman judicial procedure.",
+        "Mark 15:11–15 reports a related demand from a crowd incited by chief priests; the accounts should not be assumed to provide independent exact quotations.",
+        "The thematic parallel is real but broad, and neither a specific messianic prediction nor direct Psalm 22:12–13 dependence in John is established."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalm's speaker describes threatening enemies using bulls and a roaring lion as metaphors. John narrates a demand for execution in the trial before Pilate.",
+      "literary_historical_context": "Psalm 22 is a first-person lament traditionally attributed to David, with an uncertain original historical occasion. In English verses 12–15 the speaker moves from threatening animal imagery to bodily dissolution, dryness and danger of death. Verses 19–21 request rescue; the later praise section celebrates divine hearing. Ellen van Wolde interprets the images as connected rhetorical metaphors of threat, loss and dependence on God, rather than a medical inventory. Her Hebrew verse numbering is one higher than the English numbering. The pre-Christian psalm is not thereby proved to be a prediction.",
+      "original_language": "The Hebrew images of bulls of Bashan and a lion depict encirclement and predatory threat. Van Wolde analyzes their mapping to human enemies. John reports an imperative to crucify; the animal imagery and the judicial demand are not a distinctive lexical match. No independent Greek manuscript collation was performed.",
+      "interpretation": "The animal figures can reasonably denote hostile people, and their threat can be mortal. This credits the claim's general sense without assigning specific historical opponents to the original poem. Christian typology can identify Jesus with the endangered sufferer, while direct prediction requires additional evidence.",
+      "empirical_verification": "The crucifixion itself is historically well supported. The specific demand and its speakers are attested in the Gospels; no independent record of the precise exchange was identified. The accounts cannot be used to assign collective responsibility to Jewish people; the cited narratives identify particular actors and the Roman governor.",
+      "logical_analysis": "A broad description of mortal danger can fit many people. The prediction is supplied by the catalogue's identification of the speaker with Jesus; the later report cannot by itself establish the prior identification. The same hostile episode is invoked again by later entries such as MP-099; these are not independent evidential events.",
+      "counterargument": "Mark Hassler (Detroit Baptist Theological Seminary, 2022) defends a direct predictive reading of the whole psalm, arguing that details such as the garment division and contested hand/foot wording are hard to fit a known event in David's life and appealing to New Testament reception. This is a serious whole-psalm argument. But the lack of a known biographical occasion does not exclude poetic lament, and the later application cannot independently establish predictive intent for every individual image. The death-seeking motif is compatible with a passion reading, but the judicial detail remains supplied by the later narrative.",
+      "conclusion": "Thematic correspondence is present. Specific predictive intent, independent verification of the precise exchange and distinctive evidence of supernatural foreknowledge are not established.",
+      "open_questions": [
+        "The claimant's original numbered rows 82–85 were inspected; none has an entry-specific expanded-note link. NRSVUE chapter texts were accessible.",
+        "No exhaustive manuscript collation or independent reconstruction of all passion traditions was performed. Exact composition date and original occasion of the lament remain uncertain.",
+        "No independent source confirming the particular exchange or pre-Christian interpretation identifying these verses with a future Messiah was established."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_metaphors",
+        "ps22_hassler",
+        "ps22_combs",
+        "ps22_john19",
+        "ps22_mark15_full",
+        "ps22_medical_review"
+      ]
+    },
+    "related_claims": [
+      "MP-079",
+      "MP-080",
+      "MP-083",
+      "MP-084",
+      "MP-085",
+      "MP-099"
+    ],
+    "reviewed_on": "2026-12-11"
   },
   {
     "id": "MP-083",
     "source_group": "messianic",
     "source_number": 83,
     "title": "Blood flowing from Jesus' pierced side",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Blood flowing from Jesus' pierced side.",
+    "source_claim_summary": "Entry 83 claims that the Messiah's blood would flow when his side was pierced, citing Psalm 22:14 and John 19:34. No linked expanded note appears in the row.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -14735,23 +14869,160 @@
         "url": "https://www.biblegateway.com/passage/?search=John+19%3A34&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "semantic_equivocation",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The speaker describes bodily dissolution in an existing lament; the verse does not announce a future wound.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_metaphors"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to pre-Christian Jewish scripture and its Greek translation tradition precedes the Gospels. Exact earliest witnesses to this individual wording were not independently collated.",
+            "source_ids": [
+              "ps22_combs",
+              "ps22_metaphors"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The water simile specifies neither blood, a side wound, nor an instrument. The alleged details are supplied by John.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_john19"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A defined future wound would be testable, but the verse does not constrain such an outcome. Treating any liquid or weakness as a match lacks a stable failure condition.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_metaphors"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John reports blood and water from a wound after Jesus was judged dead and includes a testimony assertion. Wilkinson argues medical possibility; no independent confirmation of this specific incident or diagnosis is established.",
+            "source_ids": [
+              "ps22_john19",
+              "ps22_wilkinson",
+              "ps22_medical_review"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "A person metaphorically poured out like water is not an explicit report of blood and water from a pierced side. John places the incident after death; the psalm's speaker is describing distress and requesting help.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_john19",
+              "ps22_metaphors"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Loss of strength is a familiar lament motif. Fluid loss from injury, if historical, is not independently specified by the prior text.",
+            "source_ids": [
+              "ps22_metaphors",
+              "ps22_wilkinson"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John frames nearby details through scripture and expressly cites piercing and unbroken bones, but does not identify Psalm 22:14 as the source for the fluid report. Direct dependence is unestablished.",
+            "source_ids": [
+              "ps22_john19",
+              "ps22_tabb"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue selects the water simile for the blood claim and reuses the same verse for agony; John 19:34 is also used for MP-086. No independence of these matches is demonstrated.",
+            "source_ids": [
+              "messianic",
+              "ps22_text",
+              "ps22_john19"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "The Hebrew simile compares the speaker himself to water being poured out, alongside disjointed bones and a heart melting like wax.",
+        "Psalm 22:14 does not mention blood, a pierced side or the instrument of piercing.",
+        "John 19:34 reports blood and water after Jesus is judged already dead; the lament instead depicts a speaker in present distress appealing for help.",
+        "John 19:36–37 explicitly invokes other scripture concerning bones and piercing; Psalm 22:14 is not explicitly cited for the fluid detail.",
+        "Medical possibility is not evidence that the specific incident occurred, still less that the psalm predicted it."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The lament compares bodily dissolution to water and melted wax. John's post-death wound narrative reports actual blood and water.",
+      "literary_historical_context": "Psalm 22 is a first-person lament traditionally attributed to David, with an uncertain original historical occasion. In English verses 12–15 the speaker moves from threatening animal imagery to bodily dissolution, dryness and danger of death. Verses 19–21 request rescue; the later praise section celebrates divine hearing. Ellen van Wolde interprets the images as connected rhetorical metaphors of threat, loss and dependence on God, rather than a medical inventory. Her Hebrew verse numbering is one higher than the English numbering. The pre-Christian psalm is not thereby proved to be a prediction.",
+      "original_language": "Hebrew כמים נשפכתי (kamayim nishpakhti) is a first-person water simile, not a clause naming blood as the poured-out substance. The adjacent wax image and bones contribute to the poetic network. John names blood and water as substances emerging from the side. The two descriptions have a general fluid association rather than an equivalent proposition.",
+      "interpretation": "The water imagery can evoke weakness or dissolution and may be applied to Jesus' suffering. Reading it as a particular later bodily fluid discharge requires substituting concrete details not given by the text. Literalizing the water image while treating the adjacent wax and bones figuratively requires a consistent interpretive justification.",
+      "empirical_verification": "John 19:35 claims eyewitness testimony within the narrative; this deserves consideration but is not an independently accessible witness statement. Wilkinson's publisher extract defends historical intent and medical possibility while acknowledging uncertain diagnosis. A medical review discusses multiple hypotheses and their historical limitations. None independently verifies the reported event. No retrospective diagnosis is adopted.",
+      "logical_analysis": "Separate four propositions: the psalm's simile, the Gospel's report, the medical possibility of that report, and predictive intent. None entails the next. The contrast between present distress and a post-death event is material to the proposed mapping. MP-084 shares this verse; MP-086 shares John's cited episode. These cannot be counted as independent successes merely because the catalogue lists them separately.",
+      "counterargument": "Mark Hassler (Detroit Baptist Theological Seminary, 2022) defends a direct predictive reading of the whole psalm, arguing that details such as the garment division and contested hand/foot wording are hard to fit a known event in David's life and appealing to New Testament reception. This is a serious whole-psalm argument. But the lack of a known biographical occasion does not exclude poetic lament, and the later application cannot independently establish predictive intent for every individual image. Wilkinson further argues that John intends an historical report and that the fluid event is medically possible. Both points can be granted without establishing that Psalm 22:14 independently predicts the event. The interpretation is not rejected merely because the passage is poetic.",
+      "conclusion": "The claimed specific detail is absent from the source verse. A broad metaphorical association remains possible, but the proposed fulfilment and distinctive evidential value are not established.",
+      "open_questions": [
+        "The claimant's original numbered rows 82–85 were inspected; none has an entry-specific expanded-note link. NRSVUE chapter texts were accessible.",
+        "No exhaustive manuscript collation or independent reconstruction of all passion traditions was performed. Exact composition date and original occasion of the lament remain uncertain.",
+        "Only the publisher extract of Wilkinson's article was accessible; no primary clinical or archaeological evidence of this particular incident exists in the material examined."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_metaphors",
+        "ps22_hassler",
+        "ps22_combs",
+        "ps22_john19",
+        "ps22_tabb",
+        "ps22_wilkinson",
+        "ps22_medical_review",
+        "ps22_mark15_full",
+        "ps22_ps69"
+      ]
+    },
+    "related_claims": [
+      "MP-082",
+      "MP-084",
+      "MP-085",
+      "MP-086",
+      "MP-101"
+    ],
+    "reviewed_on": "2026-12-11"
   },
   {
     "id": "MP-084",
     "source_group": "messianic",
     "source_number": 84,
     "title": "Jesus' distress on the cross",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' distress on the cross.",
+    "source_claim_summary": "Entry 84 claims that the Messiah would suffer agony at Calvary, citing Psalm 22:14–15 and Mark 15:34–37. No linked expanded note appears in the row.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -14765,23 +15036,155 @@
         "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A34-37&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The bodily images express present suffering in a lament, not an explicit future prediction.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_metaphors"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to pre-Christian Jewish scripture and its Greek translation tradition precedes the Gospels. Exact earliest witnesses to this individual wording were not independently collated.",
+            "source_ids": [
+              "ps22_combs",
+              "ps22_metaphors"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The text conveys severe distress but does not specify Calvary, crucifixion, date or future individual.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_metaphors"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Physical distress in a specified execution could be tested; the psalm lacks that bounded future identification.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_mark15_full"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Jesus' execution by crucifixion is historically well supported, and severe suffering is an ordinary consequence. This does not independently establish the exact cry, sensations or medical condition.",
+            "source_ids": [
+              "ps22_mark15_full",
+              "ps22_medical_review"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Severe distress broadly corresponds. Mark reports cries, sour wine and death, not every bodily detail of the psalm; literal versus metaphorical conditions must be distinguished.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_mark15_full",
+              "ps22_metaphors"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Agony is expected in a brutal execution and in many other circumstances; no distinctive outcome is specified.",
+            "source_ids": [
+              "ps22_metaphors",
+              "ps22_medical_review"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Mark explicitly reproduces Psalm 22:1 in this scene. Combs identifies broader literary arrangement. Historical suffering is compatible with scriptural narrative shaping; the report is not independent confirmation of a predictive reading.",
+            "source_ids": [
+              "ps22_mark15_full",
+              "ps22_combs"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same two verses are split across MP-083–085 and the cry is already used in MP-077. Treating each motif as independent evidence ignores shared text and event.",
+            "source_ids": [
+              "messianic",
+              "ps22_text",
+              "ps22_mark15_full"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Agony is a genuine thematic correspondence between the lament and the execution narrative.",
+        "Mark 15:34–37 reports the cry of abandonment, the offer of sour wine and death. It does not explicitly describe bones out of joint or a heart melting.",
+        "The cry itself quotes Psalm 22:1, already assessed under MP-077; the specific citation is not a new independent witness to Psalm 22:14–15.",
+        "Expected suffering from execution has low distinctiveness absent a constrained prior prediction."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalm describes physical and emotional devastation. Mark portrays distress in Jesus' final moments and uses the lament's opening words.",
+      "literary_historical_context": "Psalm 22 is a first-person lament traditionally attributed to David, with an uncertain original historical occasion. In English verses 12–15 the speaker moves from threatening animal imagery to bodily dissolution, dryness and danger of death. Verses 19–21 request rescue; the later praise section celebrates divine hearing. Ellen van Wolde interprets the images as connected rhetorical metaphors of threat, loss and dependence on God, rather than a medical inventory. Her Hebrew verse numbering is one higher than the English numbering. The pre-Christian psalm is not thereby proved to be a prediction.",
+      "original_language": "The Hebrew images are similes and bodily metaphors of dissolution and drying, not a technical diagnostic description. NRSVUE's mouth in verse 15 is a conjectural reading; its footnote identifies Hebrew strength. Mark's transliterated cry corresponds to Psalm 22:1, not a verbatim rendering of verses 14–15.",
+      "interpretation": "The lament can express severe physical and emotional distress without requiring each image to describe a specific anatomical event. The passion provides a compelling theological application; it does not by itself specify the original referent.",
+      "empirical_verification": "The historical crucifixion and the inference of severe suffering are strong. Mark's particular words and sequence are narrative testimony; the precise internal sensations or diagnoses are not independently verifiable from the material examined. The medical review shows the uncertainty of reconstruction.",
+      "logical_analysis": "Credit the ordinary historical event while distinguishing the prediction question. Conditional on crucifixion, distress is expected. If every metaphor is converted into a separate prediction after the fact, the evidential total is inflated. Mark's direct Psalm 22:1 quotation supplies a concrete literary connection but does not independently establish the historical origin of every detail.",
+      "counterargument": "Mark Hassler (Detroit Baptist Theological Seminary, 2022) defends a direct predictive reading of the whole psalm, arguing that details such as the garment division and contested hand/foot wording are hard to fit a known event in David's life and appealing to New Testament reception. This is a serious whole-psalm argument. But the lack of a known biographical occasion does not exclude poetic lament, and the later application cannot independently establish predictive intent for every individual image. A Christian reading may see the entire cluster as a remarkably fitting portrait of crucifixion. That fit should be credited at the thematic level, without counting ordinary consequences or unspecified metaphorical details as separate risky forecasts.",
+      "conclusion": "Severe suffering is historically plausible and strongly supported by the mode of execution. The claim that Psalm 22:14–15 independently predicts that particular suffering is not demonstrated.",
+      "open_questions": [
+        "The claimant's original numbered rows 82–85 were inspected; none has an entry-specific expanded-note link. NRSVUE chapter texts were accessible.",
+        "No exhaustive manuscript collation or independent reconstruction of all passion traditions was performed. Exact composition date and original occasion of the lament remain uncertain.",
+        "No medical diagnosis or exact reconstruction of Jesus' subjective experience is asserted."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_metaphors",
+        "ps22_hassler",
+        "ps22_combs",
+        "ps22_mark15_full",
+        "ps22_medical_review",
+        "ps22_net_suffering"
+      ]
+    },
+    "related_claims": [
+      "MP-077",
+      "MP-082",
+      "MP-083",
+      "MP-085",
+      "MP-125",
+      "MP-126"
+    ],
+    "reviewed_on": "2026-12-11"
   },
   {
     "id": "MP-085",
     "source_group": "messianic",
     "source_number": 85,
     "title": "Thirst during crucifixion",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Thirst during crucifixion.",
+    "source_claim_summary": "Entry 85 claims that the Messiah would thirst, citing Psalm 22:15 and John 19:28. No linked expanded note appears in the row.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -14795,16 +15198,162 @@
         "url": "https://www.biblegateway.com/passage/?search=John+19%3A28&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "literary_shaping_of_fulfilment",
+        "translation_dependency"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The dry tongue and loss of strength or dry mouth express the lamenter's current distress, without an explicit future prediction.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_metaphors"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to pre-Christian Jewish scripture and its Greek translation tradition precedes the Gospels. Exact earliest witnesses to this individual wording were not independently collated.",
+            "source_ids": [
+              "ps22_combs",
+              "ps22_metaphors"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Dryness and thirst are identifiable motifs, but the psalm provides no future individual, execution context or unique circumstances.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_ps69"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Thirst in a specified future individual could be tested, but the source does not identify such an event or person.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_john19"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John explicitly reports Jesus' thirst statement and sour wine; thirst in these circumstances is plausible. Exact words and the associated incident lack independent verification here.",
+            "source_ids": [
+              "ps22_john19",
+              "ps22_mark15_full",
+              "ps22_tabb"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The dry tongue is consistent with thirst, but John does not report that precise physical detail. Psalm 69:21 more specifically parallels thirst plus sour wine; the exact scriptural referent of John's formula is debated.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_ps69",
+              "ps22_tabb"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Thirst is a common physiological response to severe distress and deprivation. The source does not constrain the occurrence in a distinctive way.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_metaphors"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "John explicitly explains Jesus' statement in terms of scriptural accomplishment. A deliberate historical statement and literary shaping are both possible; independent reporting is not established. Tabb favors Psalm 69 over Psalm 22 as the particular intertext.",
+            "source_ids": [
+              "ps22_john19",
+              "ps22_tabb",
+              "ps22_john_commentary"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue divides Psalm 22:15 between agony and thirst, and later MP-127 claims the vinegar episode using Psalm 69:21. These overlap in the passion motif; selection of Psalm 22 is not uniquely justified.",
+            "source_ids": [
+              "messianic",
+              "ps22_ps69",
+              "ps22_tabb"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 22:15 depicts extreme dryness; the tongue sticking to the jaws supports an inference of thirst.",
+        "NRSVUE's mouth is conjectural (footnote: Hebrew strength); the tongue line remains relevant even without the emendation.",
+        "John 19:28 explicitly connects Jesus' statement of thirst with the accomplishment of scripture; the exact scripture is not named.",
+        "Psalm 69:21 contains both thirst and vinegar, making it a particularly strong alternative intertext for John 19:28–29.",
+        "Evangelical scholar Brian Tabb argues for Psalm 69 as the likely source and distinguishes John's fulfillment language from a simple predictive proof-text. Psalm 22 remains a possible thematic influence.",
+        "Actual thirst and literary shaping or a deliberate utterance can coexist; neither establishes an independent predictive match."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 69",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+69&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The lament describes dryness, loss of vigor and danger of death. John reports a thirst statement and sour wine, framing the statement as completion of scripture.",
+      "literary_historical_context": "Psalm 22 is a first-person lament traditionally attributed to David, with an uncertain original historical occasion. In English verses 12–15 the speaker moves from threatening animal imagery to bodily dissolution, dryness and danger of death. Verses 19–21 request rescue; the later praise section celebrates divine hearing. Ellen van Wolde interprets the images as connected rhetorical metaphors of threat, loss and dependence on God, rather than a medical inventory. Her Hebrew verse numbering is one higher than the English numbering. The pre-Christian psalm is not thereby proved to be a prediction. Psalm 69 is also a first-person lament, and its verse 21 explicitly joins thirst with vinegar. John uses Psalm 69 elsewhere, according to Tabb; both psalms participate in righteous-sufferer imagery.",
+      "original_language": "The traditional Hebrew text has strength (kochi) where NRSVUE conjecturally reads mouth; the footnote explicitly records the difference. The tongue adhering to the jaws is not dependent on that emendation. John uses the Greek verb dipso (I thirst); Tabb identifies the related noun for thirst and the sour-wine term in Greek Psalm 68:22 (English Psalm 69:21), whereas Psalm 22 provides the dryness imagery rather than the same two-part verbal parallel.",
+      "interpretation": "Physical thirst is a reasonable interpretation of the dry tongue and is consistent with the passion. The exact scriptural source behind John's fulfillment formula is debated; Tabb and the Bible.org commentary prefer Psalm 69 while the latter acknowledges Psalm 22. Christian theological interpretation can connect the motif with Jesus as giver of living water; that is distinct from a prior forecast of a physical symptom.",
+      "empirical_verification": "John reports thirst and sour wine, and Mark reports sour wine without the same explicit thirst statement. Severe physical distress makes thirst plausible, but the exact historical utterance and its motivation are not independently confirmed in the sources examined. No assumption that the author fabricated a symptom is necessary.",
+      "logical_analysis": "John's purpose clause connects the statement with scriptural accomplishment. If Jesus knowingly spoke in reference to scripture, the prior text could influence the outcome; if the evangelist shaped the report, it could influence the evidence. Neither possibility proves fabrication, and neither is distinguishable as supernatural foreknowledge merely from verbal correspondence. The alternative Psalm 69 intertext and the overlapping MP-084 and MP-127 entries prevent independent counting.",
+      "counterargument": "Mark Hassler (Detroit Baptist Theological Seminary, 2022) defends a direct predictive reading of the whole psalm, arguing that details such as the garment division and contested hand/foot wording are hard to fit a known event in David's life and appealing to New Testament reception. This is a serious whole-psalm argument. But the lack of a known biographical occasion does not exclude poetic lament, and the later application cannot independently establish predictive intent for every individual image. Tabb offers a distinct evangelical reading: Jesus consciously brings the scriptural pattern to completion, with physical and spiritual significance, rather than merely fulfilling an isolated forecast. This gives the narrative theological coherence but does not supply independent evidence of prior predictive intent or an independent historical report.",
+      "conclusion": "Thirst is a plausible thematic match, but its commonness, the explicit fulfillment framing and the competing Psalm 69 intertext leave predictive fulfilment and distinctive evidence unestablished.",
+      "open_questions": [
+        "The claimant's original numbered rows 82–85 were inspected; none has an entry-specific expanded-note link. NRSVUE chapter texts were accessible.",
+        "No exhaustive manuscript collation or independent reconstruction of all passion traditions was performed. Exact composition date and original occasion of the lament remain uncertain.",
+        "The exact balance of Psalm 22, Psalm 69 and wider Johannine imagery is disputed. Tabb's article was read in an accessible transcription with imperfect Greek OCR; the NRSVUE footnote was checked directly."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_metaphors",
+        "ps22_hassler",
+        "ps22_combs",
+        "ps22_john19",
+        "ps22_mark15_full",
+        "ps22_ps69",
+        "ps22_tabb",
+        "ps22_john_commentary",
+        "ps22_net_suffering"
+      ]
+    },
+    "related_claims": [
+      "MP-083",
+      "MP-084",
+      "MP-088",
+      "MP-127"
+    ],
+    "reviewed_on": "2026-12-11"
   },
   {
     "id": "MP-086",
