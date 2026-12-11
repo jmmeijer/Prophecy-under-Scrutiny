@@ -6,7 +6,7 @@
       "id": "mp086-textual-variants",
       "type": "comparison",
       "section": "original_language",
-      "title": "Ancient readings of Psalm 22:16",
+      "title": "Ancient witnesses and modern interpretations of Psalm 22:16",
       "caption": "A verbal reading has substantial ancient support, but the original Hebrew and its precise meaning remain disputed. English verse 16 is Hebrew verse 17.",
       "description": "Distinguishes manuscript readings from a proposed lexical reconstruction and the modern translation choice.",
       "source_ids": [
@@ -14,7 +14,10 @@
         "ps22_gren",
         "ps22_hopkin",
         "ps22_jewish_response",
-        "ps22_swenson_excerpt"
+        "ps22_swenson_excerpt",
+        "ps22_flowers",
+        "ps22_postell_justiss",
+        "ps22_lingering_lion"
       ],
       "columns": [
         "Witness or proposal",
@@ -33,9 +36,9 @@
           "Irregular form; verbal interpretation disputed"
         ],
         [
-          "Proposed reconstruction",
+          "Regular dig form / proposed 4Q88 reconstruction",
           "כרו",
-          "Regular plural of dig; reconstruction, not the reported fragment spelling"
+          "Regular plural of dig; reconstruction of damaged fragment reported by Postell and Justiss (2026)"
         ],
         [
           "Greek Septuagint",
@@ -46,6 +49,11 @@
           "NRSVUE",
           "Binding",
           "Modern translation choice; Hebrew uncertain"
+        ],
+        [
+          "Postell and Justiss (2025–26)",
+          "כארי",
+          "Retain consonants; proposed poetic dig/lion wordplay"
         ]
       ]
     },
@@ -84,6 +92,104 @@
           "label": "Distinctive foreknowledge",
           "text": "Not established by the preceding evidence.",
           "status": "not_demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "mp086-alternative-meanings",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Families of scholarly interpretations",
+      "caption": "Selected categories from Flowers's thirteen-proposal survey and later scholarship. These are not equally likely readings or thirteen distinct manuscript witnesses.",
+      "description": "Distinguishes manuscript-based readings, supplied actions, conjectural emendations, lexical proposals and literary wordplay.",
+      "source_ids": [
+        "ps22_flowers",
+        "ps22_text",
+        "ps22_swenson_excerpt",
+        "ps22_postell_justiss",
+        "ps22_lingering_lion"
+      ],
+      "columns": [
+        "Interpretive family",
+        "Approach",
+        "Principal difficulty"
+      ],
+      "rows": [
+        [
+          "Lion imagery",
+          "Retain MT; infer action from context",
+          "No expressed verb; exact action uncertain"
+        ],
+        [
+          "Digging or piercing",
+          "Ancient verbal evidence; regular dig root",
+          "Bodily object is unusual; not diagnostic of crucifixion"
+        ],
+        [
+          "Restraint",
+          "Several lexical reconstructions or emendations",
+          "Transmission or lexical assumptions differ"
+        ],
+        [
+          "Deterioration or pain",
+          "Conjectural emendations or cognate arguments",
+          "Not all supported by Hebrew manuscript evidence"
+        ],
+        [
+          "Predatory injury",
+          "Proposed alternative root or combined reading",
+          "Requires additional linguistic assumptions"
+        ],
+        [
+          "Intentional wordplay",
+          "Retain consonants with dual literary sense",
+          "A contested modern proposal, not settled meaning"
+        ]
+      ]
+    },
+    {
+      "id": "mp086-preinvention-chronology",
+      "type": "summary",
+      "section": "logical_analysis",
+      "title": "Does the verse predict crucifixion before its invention?",
+      "caption": "The popular chronology claim adds further requirements to the textual and historical correspondence. Even accepting piercing does not resolve them.",
+      "description": "Separates the textual sense, identification, predictive intent, chronology and actual outcome.",
+      "source_ids": [
+        "ps22_flowers",
+        "ps22_text",
+        "ps22_postell_justiss",
+        "ps22_sots_dating",
+        "ps22_crucifixion_cook",
+        "ps22_crucifixion_oxford",
+        "ps22_convergence",
+        "ps22_john20",
+        "ps22_luke24"
+      ],
+      "items": [
+        {
+          "label": "Original wording and sense",
+          "text": "Ancient verbal reading is credible; precise meaning remains disputed.",
+          "status": "uncertain"
+        },
+        {
+          "label": "Specific execution method",
+          "text": "Limb injury does not uniquely imply suspension or a cross.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Predictive intent",
+          "text": "Future Messiah is not independently established by the lament.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Before invention",
+          "text": "Pre-Christian textual priority is not proof of priority before the punishment's origin.",
+          "status": "uncertain"
+        },
+        {
+          "label": "Complete historical correspondence",
+          "text": "Hand nail marks reported; specific feet injuries not explicitly documented in the cited passages.",
+          "status": "uncertain"
         }
       ]
     }
