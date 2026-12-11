@@ -15404,18 +15404,23 @@
           },
           "P2": {
             "status": "uncertain",
-            "reason": "The psalm and Greek translation tradition predate Christianity, but the exact original wording is disputed.",
+            "reason": "The underlying psalm and Greek verbal tradition predate Jesus. The exact original wording is disputed; the stronger claim of priority before the invention of crucifixion is a separate, unestablished chronological assertion.",
             "source_ids": [
               "ps22_gren",
-              "ps22_hopkin"
+              "ps22_hopkin",
+              "ps22_flowers",
+              "ps22_sots_dating",
+              "ps22_crucifixion_oxford"
             ]
           },
           "P3": {
             "status": "uncertain",
-            "reason": "The verbal reading constrains the bodily locations but not the referent, execution method or timing.",
+            "reason": "The verbal reading constrains bodily locations, but Flowers's competing linguistic proposals and the later dig/lion wordplay demonstrate unresolved meaning. Even granting piercing, the referent and execution method are not independently specified.",
             "source_ids": [
               "ps22_gren",
-              "ps22_text"
+              "ps22_text",
+              "ps22_flowers",
+              "ps22_postell_justiss"
             ]
           },
           "P4": {
@@ -15446,10 +15451,14 @@
           },
           "E1": {
             "status": "not_satisfied",
-            "reason": "The text does not specify the distinctive execution details needed to distinguish the proposed outcome from other attacks or suffering.",
+            "reason": "The claim of a yet-uninvented punishment requires evidence of the composition date and the punishment's origin; neither is established here. Injury to extremities alone is not diagnostic of crucifixion.",
             "source_ids": [
               "ps22_text",
-              "ps22_gren"
+              "ps22_gren",
+              "ps22_crucifixion_cook",
+              "ps22_crucifixion_oxford",
+              "ps22_sots_dating",
+              "ps22_convergence"
             ]
           },
           "E2": {
@@ -15462,11 +15471,13 @@
           },
           "E3": {
             "status": "not_satisfied",
-            "reason": "The catalogue selects a contested translation and reuses the side-wound report from entry 83; competing readings and missing feet evidence prevent robust independent counting.",
+            "reason": "The catalogue selects a contested translation and reuses the side-wound report from entry 83. The alternative readings, disputed chronology of the stronger apologetic claim, and missing feet evidence prevent robust independent counting.",
             "source_ids": [
               "messianic",
               "ps22_gren",
-              "ps22_john19"
+              "ps22_john19",
+              "ps22_flowers",
+              "ps22_convergence"
             ]
           }
         }
@@ -15477,7 +15488,10 @@
         "NRSVUE renders the disputed clause as binding hands and feet; other versions retain the lion image or adopt a verbal piercing reading.",
         "The Masoretic כארי, the reported Naḥal Ḥever כארו and Greek ὤρυξαν support genuine textual uncertainty rather than a simple Christian invention.",
         "Even a verbal piercing reading does not specify a future Messiah, crucifixion or nails.",
-        "John 19:34 describes the side; 19:37 invokes another scripture (Zechariah 12:10). John 20:25 mentions nail marks in hands, but neither the cited verses nor Luke 24:39–40 explicitly describes pierced feet."
+        "John 19:34 describes the side; 19:37 invokes another scripture (Zechariah 12:10). John 20:25 mentions nail marks in hands, but neither the cited verses nor Luke 24:39–40 explicitly describes pierced feet.",
+        "Flowers (2021) evaluates thirteen proposals, including distinct conjectural emendations and multiple derivations of the same form. These are not thirteen equally credible manuscript variants.",
+        "Postell and Justiss (2025–26) defend a deliberate dig/lion wordplay and connect the complaint to the later plea for rescue from a sword; this offers a possible wound reading without uniquely specifying crucifixion.",
+        "The stronger apologetic claim that the psalm predates the invention of crucifixion requires chronology beyond the established pre-Christian age of the text; neither composition nor invention has a securely established date in this assessment."
       ],
       "biblical_context": [
         {
@@ -15498,17 +15512,19 @@
         }
       ],
       "text_summary": "A first-person sufferer is surrounded by enemies; the disputed clause concerns hands and feet. The catalogue maps this onto Jesus' crucifixion and subsequent appearances.",
-      "literary_historical_context": "Psalm 22 moves from present distress and hostile animal imagery to petition and praise for divine hearing. English verse 16 is Hebrew verse 17 and Greek Psalm 21:17. The lion reading fits the surrounding lions, dogs and bovine images; the difficult syntax does not rule out a verbal reading. The psalm and its Greek translation tradition are pre-Christian, but the precise original reading is disputed. Neither the identity of the historical sufferer nor the date of the original composition is established here.",
-      "original_language": "Masoretic כארי (like a lion) has no explicit verb in this clause. The Naḥal Ḥever fragment is commonly transcribed כארו, ending in waw rather than yod, but the form is irregular: the ordinary plural of כרה (dig) is כרו without aleph. Greek ὤρυξαν means dug or gouged; piercing is a possible contextual rendering, not the only lexical possibility. Gren argues that the Hebrew variant and Greek rendering together strongly support a verbal reading, noting the frequent correspondence of כרה and ὀρύσσω. Hopkin likewise supports it. Swenson's alternative supplies the enclosing action from context; Jewish counter-missionary discussion favors the lion reading. The NRSVUE binding rendering illustrates the continuing uncertainty. No independent collation of manuscript images is claimed.",
-      "interpretation": "The strongest Christian case is that an ancient verbal reading refers to actual wounds of hands and feet and that the whole psalm anticipates Christ. Granting the verbal reading does not establish a prediction: the first-person account of present distress can also be interpreted as a literal or metaphorical attack. A pre-event identification of a future Messiah in this clause has not been established. The psalm's rescue petitions and subsequent praise should remain part of the contextual analysis.",
+      "literary_historical_context": "Psalm 22 moves from present distress and hostile animal imagery to petition and praise for divine hearing. English verse 16 is Hebrew verse 17 and Greek Psalm 21:17. The lion reading fits the surrounding lions, dogs and bovine images; the difficult syntax does not rule out a verbal reading. The psalm and its Greek translation tradition are pre-Christian, but the precise original reading is disputed. Neither the identity of the historical sufferer nor the date of the original composition is established here.\n\nA stronger chronological assertion occurs in CrossExamined's Messianic Convergence essay, which places Psalm 22 centuries before the invention of crucifixion. That is a claim additional to the original catalogue row. SOTS explains why dating individual psalms by language, genre and proposed historical setting is difficult; the Davidic heading alone does not establish the date of the clause. Cook distinguishes ancient impalement from prolonged penal suspension and discusses evidence for Roman crucifixion in the era of the Second Punic War (218–201 BCE), with possible earlier Carthaginian practice. The Oxford Bibliographies overview identifies both definition and origins as disputed. Earliest surviving attestation is not an invention date. The ancient Greek tradition supports priority before Jesus, not automatically priority before the punishment itself. This assessment does not establish the opposite chronological ordering either.",
+      "original_language": "Masoretic כארי (like a lion) has no explicit verb in this clause. The Naḥal Ḥever fragment is commonly transcribed כארו, ending in waw rather than yod, but the form is irregular: the ordinary plural of כרה (dig) is כרו without aleph. Greek ὤρυξαν means dug or gouged; piercing is a possible contextual rendering, not the only lexical possibility. Gren argues that the Hebrew variant and Greek rendering together strongly support a verbal reading, noting the frequent correspondence of כרה and ὀρύσσω. Hopkin likewise supports it. Swenson's alternative supplies the enclosing action from context; Jewish counter-missionary discussion favors the lion reading. The NRSVUE binding rendering illustrates the continuing uncertainty. No independent collation of manuscript images is claimed.\n\nFlowers's 2021 survey treats thirteen proposals rather than a binary choice. These include supplying an action with the Masoretic lion reading, a digging verb, an ugliness or disfigurement reading, three distinct linguistic accounts of restraint, conjectural readings of torn, exhausted or painful extremities, predatory stripping imagery (including a combined reading), and proposals involving contraction or loss of function. Some rely on otherwise unattested Hebrew senses or cognates; others require changes to the transmitted consonants. Flowers rejects several and acknowledges the difficulty of ranking the remaining alternatives: the regular dig root is economical if the verbal form is original, but its application to limbs is philologically awkward. The binding and wasting readings are contextually attractive yet have their own textual difficulties. The number of proposals alone is not evidence that they are equally probable.\n\nPostell and Justiss (2025) argue for retaining Masoretic consonants while reading an unconventional participial spelling of the dig root with an intentional lion echo. Their 2026 response to Feigenbaum argues that the sequence of complaints and corresponding rescue requests (particularly the sword) favors an injury sense in addition to animal imagery. They also report accepting a possible reconstruction of כרו in fragment 4Q88 while doubting its value for reconstructing the earliest text. These are scholarly reconstructions, not direct manuscript observations made in this project. The critique itself was not independently obtained. In a regular finite verbal reading, the third-person plural form has the enemies as the natural subject; the grammar does not establish self-digging or a lexical sense of disarmament.",
+      "interpretation": "The strongest Christian case is that an ancient verbal reading refers to actual wounds of hands and feet and that the whole psalm anticipates Christ. Granting the verbal reading does not establish a prediction: the first-person account of present distress can also be interpreted as a literal or metaphorical attack. A pre-event identification of a future Messiah in this clause has not been established. The psalm's rescue petitions and subsequent praise should remain part of the contextual analysis.\n\nIn the lament, attacks or restraint of the hands and feet can evoke inability to defend oneself or escape. This is a thematic interpretation, not a new Hebrew lexical proposal. The lion reading needs an implied or lost action; a verbal reading likewise needs a plausible interpretation of its bodily object. The recent wordplay proposal offers an additional way to read violent injury in the poem's context. Neither it nor a straightforward piercing rendering supplies suspension, a cross, fastening with nails, or a death sentence. These are not requirements imposed on all predictions: they are examples of diagnostic features that would support the specific claimed identification of an execution method.",
       "empirical_verification": "The historical crucifixion is not in dispute here. John 19 reports a side wound, and John 20:25 reports Thomas's reference to nail marks in Jesus' hands. John 20:27 refers to hands and side. Luke 24:39–40 additionally refers to hands and feet but does not state that both were pierced. The resurrection narratives are later reports, not independently accessible physical evidence. The specific manner of fastening both feet remains unverified, not disproved.",
-      "logical_analysis": "An ancient reading, a messianic prediction, an actual matching event and evidence of foreknowledge are four separate propositions. Evidence for the first does not entail the others. John explicitly cites scripture for the side wound, but not Psalm 22:16. This is shared evidence with MP-083, not a separate confirmation of both a side wound and pierced feet. Even accepting the traditional piercing translation, the proposed referent and failure conditions are not independently established.",
-      "counterargument": "Gren and Hopkin give substantive evidence against dismissing the verbal reading as a late Christian invention. Hassler argues that the unusually close passion correspondences and the absence of an identifiable occasion in David's life support a direct messianic reading. These arguments deserve credit; however, lexical reconstruction and the lack of a known biographical setting do not independently establish a future referent. The counter-reading is supported by the animal imagery and poetic syntax, though it too is not certain.",
-      "conclusion": "The piercing reading is textually defensible but disputed. The Messiah-specific predictive interpretation and the complete cited outcome are not established. This is not a demonstration that Jesus' feet were unpierced.",
+      "logical_analysis": "An ancient reading, a messianic prediction, an actual matching event and evidence of foreknowledge are four separate propositions. Evidence for the first does not entail the others. John explicitly cites scripture for the side wound, but not Psalm 22:16. This is shared evidence with MP-083, not a separate confirmation of both a side wound and pierced feet. Even accepting the traditional piercing translation, the proposed referent and failure conditions are not independently established.\n\nThe stronger pre-invention claim requires distinct support for the disputed wording and sense, identification of the injury with crucifixion rather than another attack, future predictive intent, and a composition date preceding the origin of the punishment. A historical correspondence with Jesus then requires its own evidence. Granting the piercing translation and even a traditionally early date does not make the injury description uniquely diagnostic of crucifixion. Conversely, demonstrating ancient suspension punishments does not by itself establish that the specific later Roman form existed when this psalm was composed. The CrossExamined essay makes a cumulative case from multiple suffering motifs; such convergence deserves consideration, but the entries share a passage and passion reports and the claimed chronology and predictive intent are not independently secured. No numerical evidential weight is adopted from its proposed Bayes factor.",
+      "counterargument": "Gren and Hopkin give substantive evidence against dismissing the verbal reading as a late Christian invention. Hassler argues that the unusually close passion correspondences and the absence of an identifiable occasion in David's life support a direct messianic reading. These arguments deserve credit; however, lexical reconstruction and the lack of a known biographical setting do not independently establish a future referent. The counter-reading is supported by the animal imagery and poetic syntax, though it too is not certain.\n\nThe later wordplay proposal is another substantive defense of an injury interpretation, not a reason to dismiss it. The 2026 response specifically links the complaint to rescue from a sword, a connection that need not point to Roman crucifixion. The CrossExamined argument appeals to the cumulative pattern of suffering and a very early date, rather than only the isolated verb. This can strengthen thematic resemblance, but the date of the relevant wording relative to the origin of the punishment remains unestablished. We need not settle the textual crux or disprove the Christian reading to reject the claim that an unambiguous prediction has been demonstrated.",
+      "conclusion": "The piercing reading is textually defensible but disputed. The Messiah-specific predictive interpretation and the complete cited outcome are not established. This is not a demonstration that Jesus' feet were unpierced. The stronger claim that this verse unambiguously forecasts crucifixion before its invention is not established by the available linguistic or chronological evidence. A definitive alternative translation is not required for this limited conclusion.",
       "open_questions": [
         "No entry-specific expanded note is linked in the original row; catalogue and NRSVUE chapters accessed.",
         "No independent palaeographic inspection or full critical apparatus collation was performed; Swenson and Jews for Judaism were available only as indexed excerpts.",
-        "No independent record of the precise limb wounds of Jesus was established."
+        "No independent record of the precise limb wounds of Jesus was established.",
+        "Flowers's introduction and concluding survey were consulted, not a full critical comparison of each proposal. Feigenbaum's critique was consulted only indirectly through the response.",
+        "No exact composition date or invention date is established; Oxford Bibliographies was accessible only as an abstract."
       ],
       "source_ids": [
         "messianic",
@@ -15522,7 +15538,14 @@
         "ps22_swenson_excerpt",
         "ps22_john19",
         "ps22_john20",
-        "ps22_luke24"
+        "ps22_luke24",
+        "ps22_flowers",
+        "ps22_postell_justiss",
+        "ps22_lingering_lion",
+        "ps22_sots_dating",
+        "ps22_crucifixion_cook",
+        "ps22_crucifixion_oxford",
+        "ps22_convergence"
       ]
     },
     "related_claims": [
