@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-093",
+  "figures": [
+    {
+      "id": "mp093-completion-context",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Who speaks, and what is completed?",
+      "caption": "A shared completion theme is compatible with canonical reception without establishing a prediction of an exact dying utterance.",
+      "description": "Compares the textual propositions and the additional inference needed for the alleged fulfilment.",
+      "source_ids": [
+        "ps22_text",
+        "ps22_john19",
+        "ps22_heb10_full",
+        "ps22_patterson",
+        "ps22_lxx_rahlfs"
+      ],
+      "columns": [
+        "Passage",
+        "What it states",
+        "Evidential distinction"
+      ],
+      "rows": [
+        [
+          "Psalm 22:30–31",
+          "Future generations proclaim God's saving action",
+          "Hebrew asah; God is the actor"
+        ],
+        [
+          "John 19:28–30",
+          "Jesus announces completion before dying",
+          "Greek tetelestai; specific speech reported"
+        ],
+        [
+          "Hebrews 10:10–18",
+          "Single offering and forgiveness",
+          "Theological efficacy, not independent attestation of the utterance"
+        ]
+      ]
+    }
+  ]
+}
