@@ -4219,5 +4219,65 @@
     "title": "John 19:30 — Greek text comparison",
     "url": "https://www.openbible.com/text/john/19-30.htm",
     "access_note": "Indexed Greek text consulted; no critical apparatus collation."
+  },
+  "ps23_text": {
+    "title": "Psalm 23 and John 10:1–18 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+23%2CJohn+10%3A1-18&version=NRSVUE",
+    "access_note": "Both passages read in context on 2026-12-11, including translation footnotes."
+  },
+  "ps23_john10": {
+    "title": "John 10 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+10&version=NRSVUE",
+    "access_note": "Chapter retrieved 2026-12-11; discourse 1–18 and relationship to Father in later verses."
+  },
+  "ps23_pet2": {
+    "title": "1 Peter 2 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=1+Peter+2&version=NRSVUE",
+    "access_note": "Chapter accessed; verses 18–25 and Isaiah 53 connections."
+  },
+  "ps23_ezek34": {
+    "title": "Ezekiel 34 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Ezekiel+34&version=NRSVUE",
+    "access_note": "Chapter accessed; divine rescue and Davidic shepherd, verses 11–31. Separate predictive passage, not the catalogue's source for MP-094."
+  },
+  "ps23_isa53": {
+    "title": "Isaiah 53 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE",
+    "access_note": "Chapter retrieved; verses 5–6 separately accessed and compared with 1 Peter 2:24–25."
+  },
+  "ps23_gen48": {
+    "title": "Genesis 48:15–16 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis+48%3A15-16&version=NRSVUE",
+    "access_note": "Jacob's retrospective description of divine shepherding consulted."
+  },
+  "ps23_sam5": {
+    "title": "2 Samuel 5:2 (NRSVUE, NIV, KJV)",
+    "url": "https://www.biblegateway.com/passage/?search=2+Samuel+5%3A2&version=NRSVUE%3BNIV%3BKJV",
+    "access_note": "NRSVUE text read; human royal shepherd example."
+  },
+  "ps23_hebrew_lxx": {
+    "title": "StudyLight — Psalm 23:1 Hebrew and Greek interlinear",
+    "url": "https://www.studylight.org/interlinear-study-bible/greek/psalms/23-1.html",
+    "access_note": "Hebrew editions and Greek present verb examined; no independent critical manuscript collation."
+  },
+  "ps23_greek_nt": {
+    "title": "Bibelvers — Psalm 23:1 and related Greek passages",
+    "url": "https://bibelvers.no/en/biblecontext/psalms/23/1",
+    "access_note": "Greek forms in John 10:11 and 1 Peter 2:25 inspected; not a critical edition. Used for text comparison, not for site's interpretive glosses."
+  },
+  "ps23_vos": {
+    "title": "Cas J. A. Vos — The Lord is my Shepherd in Suffering, Old Testament Essays 33.3 (2020)",
+    "url": "https://scielo.org.za/scielo.php?pid=S1010-99192020000300014&script=sci_arttext",
+    "access_note": "Open HTML, abstract and sections on composition, metaphors, confession and royal imagery consulted."
+  },
+  "ps23_ivp": {
+    "title": "IVP New Testament Commentary — Jesus Is the Good Shepherd Who Is Gathering His Flock",
+    "url": "https://www.biblegateway.com/resources/commentaries/IVP-NT/John/Jesus-Good-Shepherd-Who-Flock",
+    "access_note": "Accessible commentary sections on John 9–10 and Ezekiel 34 consulted; strong Christian argument for combined divine and messianic role."
+  },
+  "ps23_kostenberger": {
+    "title": "Andreas J. Köstenberger — Jesus the Good Shepherd Who Will Also Bring Other Sheep (John 10:16), Bulletin for Biblical Research 12.1 (2002)",
+    "url": "https://www.galaxie.com/article/bbr12-1-05",
+    "access_note": "Abstract and opening paragraphs consulted; full text restricted at publisher mirror. Argues for historical Jesus' messianic self-understanding and convergence of prophetic motifs."
   }
 }
