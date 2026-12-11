@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-081",
+  "figures": [
+    {
+      "id": "mp081-birth-and-salvation-roles",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Receiving divine care versus being a saviour",
+      "caption": "The comparison credits the common birth imagery while keeping the roles and textual assertions distinct. The angelic title is reported in Luke 2:11, not the catalogue's cited verse 7.",
+      "description": "Compares the lament's birth imagery, an independent contextual parallel within the Psalter and the later infancy narrative.",
+      "source_ids": [
+        "ps22_text",
+        "ps22_birth_ps71",
+        "ps22_birth_luke",
+        "ps22_birth_ubs",
+        "ps22_birth_fields2"
+      ],
+      "columns": [
+        "Feature",
+        "Psalm 22:9–10",
+        "Psalm 71:5–6",
+        "Luke 2:7, 11"
+      ],
+      "rows": [
+        [
+          "Birth",
+          "Speaker recalls own birth",
+          "Speaker recalls own birth",
+          "Jesus' birth narrated"
+        ],
+        [
+          "Role of child",
+          "Recipient of divine care",
+          "Recipient of divine care",
+          "Identified as Saviour in v. 11"
+        ],
+        [
+          "Time orientation",
+          "Past care grounds present trust",
+          "Lifelong trust grounds prayer",
+          "Birth reported and identity proclaimed"
+        ],
+        [
+          "Evidential distinction",
+          "No explicit future saviour",
+          "Parallel non-exclusive imagery",
+          "Theological identification; not independent verification"
+        ]
+      ]
+    }
+  ]
+}

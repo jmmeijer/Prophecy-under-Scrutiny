@@ -14510,7 +14510,7 @@
     "source_group": "messianic",
     "source_number": 81,
     "title": "Birth of Jesus as saviour",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Birth of Jesus as saviour.",
+    "source_claim_summary": "Entry 81 describes Psalm 22:9–10 as predicting that the Messiah would be born the Saviour, citing Luke 2:7. The original table row was consulted on 2026-12-11; no entry-specific expanded-note link is displayed.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -14524,16 +14524,167 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A7&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "semantic_equivocation",
+        "non_distinctive_prediction",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The speaker recalls divine protection since birth as a ground for trusting God in present distress. The verses do not independently announce a future birth or a saviour's mission.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_birth_fields2",
+              "ps22_birth_ubs"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 22 belongs to pre-Christian Jewish scripture and its Greek translation tradition precedes Luke. Independent collation of the exact wording's earliest witnesses was not undertaken.",
+            "source_ids": [
+              "ps22_combs",
+              "ps22_birth_fields1"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The verses specify the speaker's dependence on God from birth, not a future child identified as saviour. They specify no unique birth circumstances or salvific outcome.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_birth_fields1",
+              "ps22_birth_luke"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Being born is observable, but the prior text does not constrain a future referent or outcome for a saviour claim. Divine protection and salvation from sin require separately defined evidence.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_birth_ps71",
+              "beast_luke2"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Jesus' birth is an ordinary and historically plausible event; Luke attests the birth and announces the child's salvific identity. The specific birth circumstances and divine commission are not independently verified here.",
+            "source_ids": [
+              "ps22_birth_luke",
+              "beast_luke2",
+              "ps22_birth_usccb1"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Luke 2:7 reports a birth but does not state that the child saves others; verse 11 supplies the title. Even taking that title into account, the psalm's speaker is the recipient of divine protection, not explicitly the saviour of others.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_birth_luke",
+              "ps22_birth_ubs"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Birth and the religious interpretation of care from infancy are familiar and non-exclusive. Psalm 71:5–6 uses comparable imagery of dependence on God from the womb.",
+            "source_ids": [
+              "ps22_birth_ps71",
+              "ps22_text",
+              "ps22_birth_bibleorg"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Luke does not explicitly cite Psalm 22:9–10 here. General scriptural shaping of the infancy narrative is well supported, but direct dependence on these verses is not established; the salvific identification is theologically interpreted.",
+            "source_ids": [
+              "ps22_birth_luke",
+              "ps22_birth_usccb1",
+              "ps22_birth_bc"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The proposed identification is supplied retrospectively by the catalogue, and it switches from receiving protection to being a saviour. A reading of lifelong trust accounts for the original passage without the Jesus-specific identification.",
+            "source_ids": [
+              "messianic",
+              "ps22_birth_fields2",
+              "ps22_birth_ps71",
+              "ps22_birth_luke"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 22:9–10 recalls God's care from the speaker's birth as a contrast to his present distress; verse 11 asks for renewed help.",
+        "The infant receives protection; neither verse says that the infant will save other people.",
+        "The catalogue cites Luke 2:7, which narrates Jesus' birth, wrapping and placement in a manger. The designation Saviour occurs in Luke 2:11, not verse 7.",
+        "Psalm 71:5–6 provides a close parallel: the speaker recalls lifelong reliance on God from the womb. This is not a uniquely messianic pattern.",
+        "Hebrew specialist Lee Fields identifies the verses as a profession of trust alternating with the lament's descriptions of trouble. The UBS commentary interprets the birth imagery as divine care, not necessarily literal divine midwifery.",
+        "Christian readings can identify the voice with Jesus or interpret the imagery as prenatal calling; neither establishes that this unit independently predicts a saviour's birth.",
+        "Luke's theological identification of Jesus as Saviour is attested, but ordinary birth and a divine saving mission are distinct propositions."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 71",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+71&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 2",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalm recalls divine protection in childbirth and infancy to support a current prayer for rescue. Luke narrates Jesus' birth and subsequently identifies him as Saviour through an angelic announcement.",
+      "literary_historical_context": "Psalm 22 is a first-person lament traditionally attributed to David; its exact historical occasion and composition date are uncertain. The first eleven verses alternate distress with appeals to God's prior faithfulness, first to the ancestors and then to the individual speaker. The birth references function retrospectively within this structure. Fields reads the passage as a profession of trust. Luke's infancy narrative instead establishes Jesus' identity through birth scenes and interpretive announcements. The USCCB notes recognize both inherited traditions and literary-theological shaping; this is not an assertion that the underlying birth was invented.",
+      "original_language": "English Psalm 22:9–10 corresponds to Hebrew verses 10–11. The Hebrew employs first-person references to the womb, nursing and dependence on God. Fields discusses rare vocabulary and a possible prenatal/postnatal chiastic pattern; UBS commentary explains the childbirth imagery as protection from birth. The exact nuance of the rare verb for bringing out of the womb is uncertain. In Luke 2 the ordinary birth statement in verse 7 is distinct from the explicit title soter (Saviour) in verse 11. The latter is not a lexical equivalent of being an infant cared for by God. No exhaustive Hebrew or Greek manuscript collation was undertaken.",
+      "interpretation": "The contextual reading is that a sufferer recalls lifelong divine care and appeals for help in the present. The psalm may be applied typologically to Jesus, and a direct-prophecy Christian reading can assign its entire first-person voice to the future Messiah. However, that identification must be established independently of the later Christian application. Even on that reading, these two verses emphasize the Messiah receiving divine care rather than explicitly announcing his future role in saving others.",
+      "empirical_verification": "The birth of Jesus as a historical person is not seriously at issue in this narrow assessment; the particular circumstances of Luke's account and the angelic announcement are different matters. Luke provides literary evidence of early Christian belief about Jesus' identity. No independent observation verifies a divine commission or salvation from sin in the cited verse. The USCCB notes discuss the disputed census chronology; this limits confidence in the wider narrative details but does not demonstrate that Jesus was not born or directly decide the Psalm 22 correspondence.",
+      "logical_analysis": "The central distinction is between the recipient of protection and an agent of salvation. God's saving or caring action toward a newborn does not entail that the newborn is a saviour. Treating the two as equivalent requires an additional premise. A claim that Jesus was born cannot acquire distinctive predictive value from a passage that retrospectively describes ordinary childbirth and divine dependence. The later title in Luke 2:11 establishes what the narrative claims about Jesus, not the truth of that claim independently. Direct literary dependence of Luke 2:7 on this psalm is not asserted. Psalm 71 provides a contextual control against assigning the birth imagery exclusively to Jesus.",
+      "counterargument": "Mark Hassler's direct-prediction defense argues that Psalm 22 speaks in the Messiah's voice in advance, appealing to New Testament reception, prophetic Davidic authorship and parallels in Isaiah. BYU Studies explicitly applies the birth verses to Jesus as a child protected by God and potentially called as Messiah from before birth. Bible.org connects the verses with divine purpose and covenant language. These Christian readings provide a serious alternative to a purely autobiographical interpretation. However, the proposed calling and salvific identity are additional interpretive propositions. Even granting a messianic speaker, the cited unit does not expressly predict a saviour's birth as a distinct future outcome. The wider canonical case cannot be counted again as independent evidence for every detail.",
+      "conclusion": "The passage offers a meaningful theological analogy of care from birth. It does not independently establish a predictive statement that Jesus would be born as Saviour, and Luke's assertion of his identity does not independently verify the salvific role. Evidential value for supernatural foreknowledge is not established; the finding does not disprove Christian theology.",
+      "open_questions": [
+        "Exact manuscript chronology and exhaustive pre-Christian reception of these individual verses were not investigated.",
+        "A comprehensive historical reconstruction of the infancy narratives and census chronology is outside the scope of this batch.",
+        "Fields' linguistic essays and UBS commentary are accessible specialist interpretations; no independent lexical database or manuscript apparatus was exhaustively examined.",
+        "The direct-prophecy and typological models differ in their wider theological premises; neither is adjudicated solely by this entry."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_combs",
+        "ps22_hassler",
+        "ps22_byu",
+        "beast_luke2",
+        "ps22_birth_luke",
+        "ps22_birth_ps71",
+        "ps22_birth_fields1",
+        "ps22_birth_fields2",
+        "ps22_birth_ubs",
+        "ps22_birth_bibleorg",
+        "ps22_birth_usccb1",
+        "ps22_birth_bc"
+      ]
+    },
+    "related_claims": [
+      "MP-075",
+      "MP-076",
+      "MP-077",
+      "MP-080"
+    ],
+    "reviewed_on": "2026-12-11"
   },
   {
     "id": "MP-082",
