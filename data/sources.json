@@ -3996,5 +3996,47 @@
   "ps22_birth_bc": {
     "title": "Boston College — Infancy Narrative Commentaries, Luke",
     "url": "https://www.bc.edu/content/bc-web/schools/stm/sites/crossroads/resources/mini-course/birth-of-jesus/infancy-narrative.html"
+  },
+  "ps22_john19": {
+    "title": "John 19 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+  },
+  "ps22_mark15_full": {
+    "title": "Mark 15 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+  },
+  "ps22_metaphors": {
+    "title": "Ellen van Wolde — A network of conventional and deliberate metaphors in Psalm 22 (2020), Journal for the Study of the Old Testament",
+    "url": "https://journals.sagepub.com/doi/full/10.1177/0309089219862816",
+    "access_note": "Full-text HTML sections on animal and bodily metaphors and conclusion consulted; Hebrew numbering is one verse higher than English."
+  },
+  "ps22_net_suffering": {
+    "title": "NET Bible — Psalm 22:12–15, translation notes",
+    "url": "https://classic.net.bible.org/passage.php?passage=Psa+22%3A12-15",
+    "access_note": "Indexed notes only; direct page returned an access error. NRSVUE footnote and van Wolde used for the principal textual distinction."
+  },
+  "ps22_ps69": {
+    "title": "Psalm 69 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+69&version=NRSVUE"
+  },
+  "ps22_tabb": {
+    "title": "Brian Tabb — Jesus’s Thirst at the Cross: Irony and Intertextuality in John 19:28, Evangelical Quarterly 85.4 (2013), 338–351",
+    "url": "https://www.academia.edu/8939817/_Jesus_s_Thirst_at_the_Cross_Irony_and_Intertextuality_in_John_19_28_",
+    "access_note": "Accessible article transcription, especially source identification, syntax and conclusion; Greek OCR is imperfect."
+  },
+  "ps22_john_commentary": {
+    "title": "Bible.org — Exegetical Commentary on John 19",
+    "url": "https://bible.org/book/export/html/2715",
+    "access_note": "Relevant commentary on John 19:28–30 consulted; Psalm 69 preferred, Psalm 22 also considered."
+  },
+  "ps22_wilkinson": {
+    "title": "John Wilkinson — The Incident of the Blood and Water in John 19.34, Scottish Journal of Theology 28.2 (1975), 149–172",
+    "url": "https://www.cambridge.org/core/journals/scottish-journal-of-theology/article/abs/incident-of-the-blood-and-water-in-john-1934/BB2AE69F9338A71F13454C5E8A5B2B78",
+    "access_note": "Publisher extract only; medical possibility defended, exact diagnosis acknowledged uncertain."
+  },
+  "ps22_medical_review": {
+    "title": "Medical views on the death by crucifixion of Jesus Christ (2021), review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8545147/",
+    "access_note": "Accessible review of competing medical hypotheses and historical criticism; no retrospective diagnosis adopted."
   }
 }

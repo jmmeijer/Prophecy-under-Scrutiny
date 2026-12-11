@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-085",
+  "figures": [
+    {
+      "id": "mp085-competing-thirst-intertexts",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Which scripture is accomplished in John 19:28–29?",
+      "caption": "Psalm 69 is favored by Tabb and the Bible.org commentary; Psalm 22 is a plausible thematic comparator. Neither is explicitly named in John 19:28, so direct exclusive dependence is not asserted.",
+      "description": "Compares the thirst and drink motifs and the narrative purpose clause; English verse numbering.",
+      "source_ids": [
+        "ps22_text",
+        "ps22_ps69",
+        "ps22_john19",
+        "ps22_tabb",
+        "ps22_john_commentary"
+      ],
+      "columns": [
+        "Feature",
+        "Psalm 22:15",
+        "Psalm 69:21",
+        "John 19:28–29"
+      ],
+      "rows": [
+        [
+          "Thirst",
+          "Dry tongue implies thirst",
+          "Explicit thirst",
+          "Explicit thirst statement"
+        ],
+        [
+          "Drink",
+          "No drink mentioned",
+          "Vinegar provided",
+          "Sour wine provided"
+        ],
+        [
+          "Context",
+          "Lament in distress",
+          "Lament about mistreatment",
+          "Scriptural accomplishment explicitly invoked"
+        ],
+        [
+          "Interpretation",
+          "Possible thematic parallel",
+          "Stronger combined verbal/motif parallel",
+          "Exact prior passage not named"
+        ]
+      ]
+    }
+  ]
+}
