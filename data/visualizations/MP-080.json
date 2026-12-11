@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-080",
+  "figures": [
+    {
+      "id": "mp080-mockery-intertexts",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Shared mockery motifs and Matthew's additional taunt",
+      "caption": "The comparison establishes textual correspondences, not the historical origin of the words. Wisdom 2 is a possible additional intertext, not proven direct dependence. MP-077 contains the related reversed-motif comparison.",
+      "description": "Distinguishes the Psalm 22 lament, Mark's account and Matthew's expansion, with Wisdom 2 as an additional thematic comparator.",
+      "source_ids": [
+        "ps22_text",
+        "ps22_mark",
+        "ps22_matt",
+        "ps22_wisdom",
+        "ps22_berkovitz",
+        "ps22_combs"
+      ],
+      "columns": [
+        "Motif",
+        "Psalm 22:7–8",
+        "Mark 15:29–32",
+        "Matthew 27:39–44"
+      ],
+      "rows": [
+        [
+          "Head-shaking",
+          "Present",
+          "Present",
+          "Present"
+        ],
+        [
+          "Lip gesture",
+          "Present",
+          "Verbal insults; no distinct lip gesture",
+          "Verbal insults; no distinct lip gesture"
+        ],
+        [
+          "Demand for rescue",
+          "God challenged to rescue the sufferer",
+          "Jesus challenged to save himself",
+          "Self-rescue challenge and added appeal to God"
+        ],
+        [
+          "Divine sonship",
+          "No explicit sonship in taunt",
+          "Messiah / King of Israel",
+          "Explicit Son of God; compare Wisdom 2:18"
+        ],
+        [
+          "Evidence",
+          "Prior lament",
+          "Reported passion scene",
+          "Related account with additional scriptural language"
+        ]
+      ]
+    }
+  ]
+}
