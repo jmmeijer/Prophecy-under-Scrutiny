@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-088",
+  "figures": [
+    {
+      "id": "mp088-parallelism",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "One poetic pair and its Gospel applications",
+      "caption": "Direct textual correspondence is real; the relation between the narrative details and historical events remains uncertain.",
+      "description": "Compares the two lines of Psalm 22:18 with the combined Synoptic allocation and John's separate actions.",
+      "source_ids": [
+        "ps22_text",
+        "ps22_john19",
+        "ps22_mark15_full",
+        "ps22_matt",
+        "ps22_luke23",
+        "ps22_ivp_garments",
+        "ps22_brown_garments"
+      ],
+      "columns": [
+        "Text",
+        "Garment division",
+        "Casting lots"
+      ],
+      "rows": [
+        [
+          "Psalm 22:18",
+          "Clothes divided",
+          "Lots cast for clothing; parallel clause"
+        ],
+        [
+          "Mark 15:24; Matthew 27:35; Luke 23:34",
+          "Clothing allocated",
+          "Lots as allocation mechanism"
+        ],
+        [
+          "John 19:23–24",
+          "Four shares of garments",
+          "Separate seamless tunic assigned by lot"
+        ]
+      ]
+    },
+    {
+      "id": "mp088-inverted-allusion",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "Psalm 22 motifs in reverse order in Mark 15",
+      "caption": "Combs (2024) argues for a deliberate inverted allusion. This literary pattern does not establish whether the underlying events occurred.",
+      "description": "English Psalm numbering. Motifs arranged in Psalm order, with their corresponding positions in Mark.",
+      "source_ids": [
+        "ps22_text",
+        "ps22_mark15_full",
+        "ps22_combs"
+      ],
+      "columns": [
+        "Psalm 22 order",
+        "Motif",
+        "Mark 15 position"
+      ],
+      "rows": [
+        [
+          "1",
+          "Forsakenness",
+          "34 (last)"
+        ],
+        [
+          "6",
+          "Reproach",
+          "32"
+        ],
+        [
+          "7–8",
+          "Mockery",
+          "29"
+        ],
+        [
+          "18",
+          "Clothing",
+          "24 (first)"
+        ]
+      ]
+    }
+  ]
+}
