@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-086",
+  "figures": [
+    {
+      "id": "mp086-textual-variants",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Ancient readings of Psalm 22:16",
+      "caption": "A verbal reading has substantial ancient support, but the original Hebrew and its precise meaning remain disputed. English verse 16 is Hebrew verse 17.",
+      "description": "Distinguishes manuscript readings from a proposed lexical reconstruction and the modern translation choice.",
+      "source_ids": [
+        "ps22_text",
+        "ps22_gren",
+        "ps22_hopkin",
+        "ps22_jewish_response",
+        "ps22_swenson_excerpt"
+      ],
+      "columns": [
+        "Witness or proposal",
+        "Form",
+        "Meaning and limitation"
+      ],
+      "rows": [
+        [
+          "Masoretic Hebrew",
+          "כארי",
+          "Like a lion; verb not explicit"
+        ],
+        [
+          "Naḥal Ḥever fragment (reported reading)",
+          "כארו",
+          "Irregular form; verbal interpretation disputed"
+        ],
+        [
+          "Proposed reconstruction",
+          "כרו",
+          "Regular plural of dig; reconstruction, not the reported fragment spelling"
+        ],
+        [
+          "Greek Septuagint",
+          "ὤρυξαν",
+          "Dug or gouged; piercing possible"
+        ],
+        [
+          "NRSVUE",
+          "Binding",
+          "Modern translation choice; Hebrew uncertain"
+        ]
+      ]
+    },
+    {
+      "id": "mp086-evidential-steps",
+      "type": "summary",
+      "section": "logical_analysis",
+      "title": "Four distinct evidential questions",
+      "caption": "Support for one step does not automatically establish the next.",
+      "description": "Separates textual criticism, prediction, historical evidence and inference of divine foreknowledge.",
+      "source_ids": [
+        "ps22_gren",
+        "ps22_hopkin",
+        "ps22_text",
+        "ps22_john19",
+        "ps22_john20",
+        "ps22_luke24"
+      ],
+      "items": [
+        {
+          "label": "Ancient verbal reading",
+          "text": "Credible support, but original wording disputed.",
+          "status": "uncertain"
+        },
+        {
+          "label": "Future messianic prediction",
+          "text": "The lament does not establish this referent independently.",
+          "status": "not_demonstrated"
+        },
+        {
+          "label": "Complete historical match",
+          "text": "Hands reported; pierced feet not explicit in cited passages.",
+          "status": "uncertain"
+        },
+        {
+          "label": "Distinctive foreknowledge",
+          "text": "Not established by the preceding evidence.",
+          "status": "not_demonstrated"
+        }
+      ]
+    }
+  ]
+}
