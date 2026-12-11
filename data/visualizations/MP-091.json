@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-091",
+  "figures": [
+    {
+      "id": "mp091-deliverance-comparison",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Deliverance from death versus through death",
+      "caption": "Easter cites Craigie in recognizing the difference. Resurrection is a possible Christian rereading, not a necessary event in the psalm's sequence.",
+      "description": "Compares the literary transition and its later Christological application.",
+      "source_ids": [
+        "ps22_text",
+        "ps22_combs",
+        "ps22_easter",
+        "ps22_heb2",
+        "ps22_john20",
+        "ps22_resurrection_bibleorg"
+      ],
+      "columns": [
+        "Stage",
+        "Psalm 22",
+        "Christian messianic reading"
+      ],
+      "rows": [
+        [
+          "Distress",
+          "Threat of death",
+          "Jesus' suffering"
+        ],
+        [
+          "Transition",
+          "God answers or rescue is anticipated",
+          "Death and resurrection inferred"
+        ],
+        [
+          "Praise",
+          "Speaker proclaims God's name",
+          "Risen Jesus identifies with siblings (Hebrews 2:12)"
+        ],
+        [
+          "Evidential distinction",
+          "No explicit death and return to life",
+          "Requires independent support for resurrection and predictive intent"
+        ]
+      ]
+    }
+  ]
+}
