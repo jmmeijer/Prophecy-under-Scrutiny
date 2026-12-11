@@ -14150,7 +14150,7 @@
     "source_group": "messianic",
     "source_number": 79,
     "title": "Mocking gestures directed at Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Mocking gestures directed at Jesus.",
+    "source_claim_summary": "Entry 79 claims that people would sneer with their lips and shake their heads at the Messiah, citing Psalm 22:7 and Matthew 27:39–44. No entry-specific expanded note or link appears in the original row.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -14164,23 +14164,173 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A39-44&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "literary_shaping_of_fulfilment",
+        "non_distinctive_prediction",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The verse describes the lamenter's existing humiliation, not explicitly a future person or event. A later Christological interpretation is possible but predictive intent is not independently established.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_hassler"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 22 and its Greek translation tradition predate the passion narratives. Exact manuscript dating of the individual words was not collated here.",
+            "source_ids": [
+              "ps22_combs",
+              "ps22_berkovitz"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Mockery, a lip gesture and head-shaking are concrete details, but no future referent, execution setting or distinctive timing is stated.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_gesture"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "The gestures could in principle be observed and the claim about a specified person tested. The psalm does not itself specify that future person or occasion.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_matt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Mark and Matthew attest head-shaking and verbal ridicule. Their literary relationship and the absence of independent confirmation of the individual gestures leave their historical occurrence uncertain.",
+            "source_ids": [
+              "ps22_mark",
+              "ps22_matt",
+              "ps22_berkovitz"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Head-shaking and mockery closely correspond at the narrative level. The specific lip gesture is not separately described in the cited Matthew passage; historical verification is incomplete.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_matt",
+              "ps22_gesture"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Head-shaking was a conventional gesture of derision, illustrated by Psalm 109:25 and Lamentations 2:15. It is not a uniquely identifying detail.",
+            "source_ids": [
+              "ps22_gesture_parallels",
+              "ps22_gesture_net"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The Greek lexical overlap and the wider pattern of Psalm 22 motifs provide evidence of scriptural shaping of the report. Actual historical mockery remains possible; independent reporting of the details is not established.",
+            "source_ids": [
+              "ps22_byu",
+              "ps22_combs",
+              "ps22_berkovitz"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same mocking episode and adjacent lament supply MP-080 and form part of the shared passion motif sequence. Counting the correspondences separately as independent predictions would overstate the evidence.",
+            "source_ids": [
+              "messianic",
+              "ps22_combs",
+              "ps22_matt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 22:7 describes the speaker's existing ridicule, including a facial gesture and head-shaking.",
+        "Matthew 27:39 explicitly reports head-shaking and insults; it does not separately describe the specific lip gesture claimed in the catalogue.",
+        "Mark 15:29 contains essentially the same head-shaking motif, so Matthew does not necessarily provide a second independent witness.",
+        "Greek Psalm 21:8 and the gospel wording share the roots for moving/shaking and head; this is a genuine literary correspondence.",
+        "Psalm 109:25 and Lamentations 2:15 illustrate conventional use of head-shaking in humiliation or contempt; the gesture is not unique to Jesus.",
+        "The adjacent mockery of trust in God (MP-080) and other Psalm 22 motifs share the same literary evidence."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15:24–39",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A24-39&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 22:7; Psalm 109:25; Lamentations 2:15; Matthew 27:39",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22%3A7%2CPsalm+109%3A25%2CLamentations+2%3A15%2CMatthew+27%3A39&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalm describes people deriding the afflicted speaker with their mouths and heads. Matthew reports passersby insulting Jesus while shaking their heads and other groups joining the ridicule.",
+      "literary_historical_context": "Psalm 22 is a first-person lament traditionally attributed to David, moving from distress and social humiliation to a plea for help and praise for rescue. Verses 4–5 recall the ancestors' deliverance; verses 6–8 contrast the speaker's treatment with that history; verses 9–11 recall divine care from birth. The psalm does not explicitly identify a future Messiah in this unit. Its date, original situation and compositional history are uncertain. Under the common Markan-priority model, Matthew reworks Mark's passion narrative; the two reports must not be automatically counted as independent testimony. Combs (2024) identifies a reversed sequence of Psalm 22 motifs in Mark, discussed and visualized in MP-077.",
+      "original_language": "The Hebrew expression concerning the lip (patar with saphah) is interpreted as opening or protruding the mouth in contempt; NRSVUE conveys the sense as sneering. The following head gesture is explicit. Greek Psalm 21:8 uses the roots kineo and kephale, also found in Matthew 27:39 and Mark 15:29 (kinountes tas kephalas). The forms are not identical quotations in every respect. The Greek wording describes speaking with the lips; Matthew records spoken insults but does not independently describe the physical lip movement.",
+      "interpretation": "The ordinary reading is a description of humiliation within a lament. A typological Christian reading identifies Jesus with the righteous sufferer and takes the verbal correspondences as literary and theological fulfillment. A direct predictive reading requires independent justification of the future referent, rather than deriving it only from Matthew.",
+      "empirical_verification": "The report of head-shaking is explicit and the verbal match is demonstrable. The exact gestures and words of the historical bystanders are not independently established by the sources examined. Ordinary historical mockery of a condemned person is plausible; the lack of independent confirmation is not proof of invention.",
+      "logical_analysis": "A conventional contempt gesture has a plausible ordinary explanation whether it occurred historically or was used in shaping the account. The shared Greek roots and surrounding motif sequence strengthen the literary explanation; they cannot distinguish an actual incident narrated with scriptural language from the invention of a detail. Distinguish the reported head gesture from the less explicit lip gesture. MP-080 and the surrounding Psalm 22 claims should not be treated as independent evidential events.",
+      "counterargument": "The Detroit Baptist Theological Seminary defense takes the psalm as the Messiah's first-person words written in advance, invoking canonical parallels, NT reception and the prophetic status accorded to Davidic psalms in Second Temple Judaism. O'Donnell reads Matthew's repeated Psalm 22 allusions as conveying the theology of Jesus' suffering. Such readings accommodate the genuine correspondence; general prophetic status of the Psalter and post-event Christian application do not independently establish that this particular lament forecast these specific gestures. Even an independently verified gesture would not settle that question.",
+      "conclusion": "The narrative correspondence is real but predictive intent, independent historical verification and distinctive evidential value are not established. The specifically claimed lip gesture is less directly matched than head-shaking.",
+      "open_questions": [
+        "No independent manuscript collation, exhaustive study of pre-Christian reception or full reconstruction of the historical passion tradition was performed.",
+        "The original table and NRSVUE Psalm 22, Matthew 27 and Mark 15 were accessible individually. Neither entry has a linked expanded note in the table.",
+        "The BYU Studies lexical comparisons, NET note and selected historical commentary were accessed through excerpts; Brown is represented by a secondary quotation, not by direct examination of his book.",
+        "No independent source confirming the individual bystanders' actions was identified in this bounded review."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_matt",
+        "ps22_mark",
+        "ps22_combs",
+        "ps22_hassler",
+        "ps22_berkovitz",
+        "ps22_byu",
+        "ps22_tgc",
+        "ps22_gesture",
+        "ps22_gesture_parallels",
+        "ps22_gesture_net",
+        "ps22_brown_excerpt"
+      ]
+    },
+    "related_claims": [
+      "MP-076",
+      "MP-077",
+      "MP-080",
+      "MP-084",
+      "MP-088"
+    ],
+    "reviewed_on": "2026-12-11"
   },
   {
     "id": "MP-080",
     "source_group": "messianic",
     "source_number": 80,
     "title": "Mockery of Jesus' reliance on God for rescue",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Mockery of Jesus' reliance on God for rescue.",
+    "source_claim_summary": "Entry 80 claims that the Messiah would be taunted about trusting God for deliverance, citing Psalm 22:8 and Matthew 27:43. No entry-specific expanded note or link appears in the original row.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -14194,16 +14344,166 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A43&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "literary_shaping_of_fulfilment",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The verse presents the lamenter's opponents' taunt in the current distress narrative, not explicitly a future prediction about Jesus.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_hassler"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm and its Greek translation tradition precede Christianity; the precise manuscript history of this verse was not independently reconstructed.",
+            "source_ids": [
+              "ps22_combs",
+              "ps22_berkovitz"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The taunt is identifiable, but its original text does not specify a future Messiah, crucifixion or who would utter it. Matthew adds a sonship claim not expressed in the psalm's taunt.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_matt"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "An independently specified future utterance could be tested historically, but the prior text does not establish a future speaker, target or setting.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_matt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew explicitly reports the taunt. Mark reports related mockery but not this exact added wording. Independent confirmation of the specific utterance is not established.",
+            "source_ids": [
+              "ps22_mark",
+              "ps22_matt",
+              "ps22_berkovitz"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The trust-and-rescue motif corresponds closely; Matthew modifies the phrasing and introduces explicit divine sonship. Exact historical correspondence cannot be verified.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_matt",
+              "ps22_brown_excerpt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Taunting someone over failed expectations of rescue is not an unusually constrained outcome. Precise verbal similarity is expected if the known psalm is quoted or adapted.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_hassler"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The verbal correspondence and Matthew's expansion of Mark's mockery support scriptural shaping of the report. Intentional quotation by historical opponents is also possible; neither possibility establishes independent predictive evidence.",
+            "source_ids": [
+              "ps22_berkovitz",
+              "ps22_brown_excerpt",
+              "ps22_hassler"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The claim shares the passage and episode with MP-079. The sonship/rescue motif also appears in Wisdom 2; retrospective identification and multiple related scriptural motifs prevent treating the verbal match as independent proof.",
+            "source_ids": [
+              "messianic",
+              "ps22_wisdom",
+              "ps22_matt",
+              "ps22_combs"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 22:8 puts a taunt about divine rescue into the mouths of the lamenter's opponents.",
+        "Matthew 27:43 closely reproduces its trust, rescue and divine-favor language, but adds an explicit statement about being God's Son.",
+        "Mark 15:29–32 reports mockery and demands for self-rescue; it lacks the specific additional taunt of Matthew 27:43.",
+        "Wisdom of Solomon 2:12–20 supplies a parallel righteous-sufferer motif involving divine sonship, testing and deliverance. This is a plausible additional intertext, not established direct dependence.",
+        "The Hebrew taunt begins with an imperative, rendered in the Septuagint as a third-person statement of trust. Matthew resembles the Greek form while using different vocabulary for trust.",
+        "The historical quotation hypothesis advanced by Christian interpreters would itself be compatible with ordinary use of a familiar scriptural text."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15:24–39",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A24-39&version=NRSVUE"
+        },
+        {
+          "reference": "Wisdom 2",
+          "url": "https://www.biblegateway.com/passage/?search=Wisdom+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 22 depicts opponents ridiculing a sufferer's reliance on God. Matthew adds a closely related taunt to the mockery also reported by Mark, connecting rescue explicitly with Jesus' claimed divine sonship.",
+      "literary_historical_context": "Psalm 22 is a first-person lament traditionally attributed to David, moving from distress and social humiliation to a plea for help and praise for rescue. Verses 4–5 recall the ancestors' deliverance; verses 6–8 contrast the speaker's treatment with that history; verses 9–11 recall divine care from birth. The psalm does not explicitly identify a future Messiah in this unit. Its date, original situation and compositional history are uncertain. Under the common Markan-priority model, Matthew reworks Mark's passion narrative; the two reports must not be automatically counted as independent testimony. Combs (2024) identifies a reversed sequence of Psalm 22 motifs in Mark, discussed and visualized in MP-077. Wisdom 2 depicts the reasoning of the ungodly against the righteous person and frames divine rescue as a test of filial status; the shared theme is relevant to Matthew's wording without establishing a particular source history.",
+      "original_language": "Hebrew gol el YHWH is naturally read as an imperative to commit one's cause to the Lord, as in NRSVUE. Greek Psalm 21:9 renders the beginning with elpisen, a third-person expression of hope or trust; Matthew uses pepoithen, has trusted, rather than the same verb. The Greek rescue language and divine desire/favor motif closely correspond, though Matthew changes wording and adds the statement about being God's Son. The differences are compatible with adaptation rather than verbatim repetition of the entire verse.",
+      "interpretation": "In the psalm the taunt contrasts the lamenter's apparent lack of rescue with the ancestors' experience and the speaker's reliance on God. Matthew's account can be understood as a Christian application of this existing literary pattern. A typological or direct-prophecy reading may be defended theologically; the original referent and predictive intention cannot be established from the later correspondence alone.",
+      "empirical_verification": "Matthew attests the specific utterance; Mark provides a related but not identical scene. The sources examined do not independently verify the exact words spoken by the chief priests, scribes and elders. An actual scriptural taunt is historically possible. No claim is made that Matthew invented it merely because it echoes the psalm.",
+      "logical_analysis": "The exact resemblance is not equivalent to independent fulfillment evidence. Under the common Markan-priority model, the distinctive addition in Matthew, the psalm's known wording and the wider repeated motif pattern provide a concrete explanation through literary shaping. Alternatively opponents might deliberately quote the psalm, as the direct-prophecy defense proposes; in that case knowledge of scripture explains the wording even if the taunt is historical. Wisdom 2 supplies a further conceptual comparator, not a proven exclusive source. MP-079 and MP-080 are subdivisions of the same ridicule episode; no independent probability multiplication is justified.",
+      "counterargument": "The direct-prophecy defense published by Detroit Baptist Theological Seminary argues that the opponents themselves mockingly quoted Psalm 22 because they understood it as messianic. It appeals to early Jewish views of Davidic psalms as prophetic and to Christological NT usage. The Pulpit Commentary similarly reads Matthew as reporting an actual quotation. These are possible reconstructions, but the specific pre-Christian messianic interpretation of this verse and the exact historical words require independent evidence. General Second Temple prophetic reception does not establish either. Even intentional quotation would make the correspondence dependent on knowledge of the text rather than an independently distinctive forecast.",
+      "conclusion": "There is strong literary correspondence, including an identifiable adaptation of rescue language. The cited psalm does not independently establish a predictive statement about Jesus, and the precise utterance is not independently verified. The evidential value for supernatural foreknowledge is not established.",
+      "open_questions": [
+        "No independent manuscript collation, exhaustive study of pre-Christian reception or full reconstruction of the historical passion tradition was performed.",
+        "The original table and NRSVUE Psalm 22, Matthew 27 and Mark 15 were accessible individually. Neither entry has a linked expanded note in the table.",
+        "The BYU Studies lexical comparisons, NET note and selected historical commentary were accessed through excerpts; Brown is represented by a secondary quotation, not by direct examination of his book.",
+        "The precise contribution of oral tradition, Markan material, direct Psalm 22 reuse and possible Wisdom 2 influence cannot be isolated.",
+        "No pre-Christian source identifying this specific taunt as a prediction of the Messiah was independently established in this review."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_matt",
+        "ps22_mark",
+        "ps22_combs",
+        "ps22_hassler",
+        "ps22_berkovitz",
+        "ps22_byu",
+        "ps22_tgc",
+        "ps22_wisdom",
+        "ps22_pulpit",
+        "ps22_brown_excerpt"
+      ]
+    },
+    "related_claims": [
+      "MP-076",
+      "MP-077",
+      "MP-079",
+      "MP-084",
+      "MP-088"
+    ],
+    "reviewed_on": "2026-12-11"
   },
   {
     "id": "MP-081",
