@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-094",
+  "figures": [
+    {
+      "id": "mp094-shepherd-contexts",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Shepherd imagery: confession, prediction and Christian reception",
+      "caption": "The shepherd metaphor has multiple scriptural uses. Ezekiel's future appointment is a distinct claim; a shared title does not turn Psalm 23 into a prediction.",
+      "description": "Compares the referent and literary function of the shepherd motif across six contexts.",
+      "source_ids": [
+        "ps23_text",
+        "ps23_gen48",
+        "ps23_sam5",
+        "ps23_ezek34",
+        "ps23_john10",
+        "ps23_pet2",
+        "ps23_isa53",
+        "ps23_ivp"
+      ],
+      "columns": [
+        "Passage",
+        "Shepherd / image",
+        "Literary function"
+      ],
+      "rows": [
+        [
+          "Genesis 48:15",
+          "God",
+          "Retrospective confession of lifelong care"
+        ],
+        [
+          "Psalm 23:1",
+          "YHWH",
+          "Present trust and anticipated continued provision"
+        ],
+        [
+          "2 Samuel 5:2",
+          "David",
+          "Human royal leadership"
+        ],
+        [
+          "Ezekiel 34:11–24",
+          "YHWH and servant David",
+          "Explicit future rescue and shepherd appointment"
+        ],
+        [
+          "John 10:11–18",
+          "Jesus",
+          "Self-identification and sacrificial care"
+        ],
+        [
+          "1 Peter 2:24–25",
+          "Christ",
+          "Return of believers; Isaiah 53 sheep imagery"
+        ]
+      ]
+    }
+  ]
+}
