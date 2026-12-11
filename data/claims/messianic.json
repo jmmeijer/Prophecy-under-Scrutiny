@@ -16754,7 +16754,7 @@
     "source_group": "messianic",
     "source_number": 94,
     "title": "Jesus as shepherd of believers",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus as shepherd of believers.",
+    "source_claim_summary": "Entry 94 links Psalm 23:1 to Jesus' Good Shepherd declaration and the shepherd imagery of 1 Peter 2:25. The catalogue row has no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -16772,16 +16772,220 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Peter+2%3A25&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The psalm opens with a confession of existing divine care. The speaker's expectation of continued provision is not a forecast of a future shepherd or messianic utterance.",
+            "source_ids": [
+              "ps23_text",
+              "ps23_vos",
+              "ps23_hebrew_lxx"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The ancient psalm and Greek Psalter tradition predate the New Testament; exact composition date and pre-event identification with Jesus are not established.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps23_hebrew_lxx"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "YHWH is named as the shepherd, but no future human Messiah, distinctive event or exact utterance is specified. The shepherd metaphor is shared by divine and human rulers. The Davidic role is a separate qualification in a dynastic reading of Ezekiel 34; anointed shepherd kingship is already applied to David.",
+            "source_ids": [
+              "ps23_text",
+              "ps23_gen48",
+              "ps23_sam5",
+              "mp_mel_sam16",
+              "ps23_ezek34"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The title does not supply a constrained future event or a test of spiritual guardianship; an exact utterance could be tested if independently predicted, which it is not.",
+            "source_ids": [
+              "ps23_text",
+              "ps23_pet2"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John reports the declaration and 1 Peter attests Christian belief and conversion; the exact utterance and supernatural guardianship are not independently established here.",
+            "source_ids": [
+              "ps23_john10",
+              "ps23_pet2"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "A shared shepherd role is a genuine thematic match, but the New Testament texts do not fulfil an independently stated future shepherd prediction in Psalm 23:1.",
+            "source_ids": [
+              "ps23_text",
+              "ps23_pet2",
+              "ps23_ezek34"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An established metaphor for care and leadership offers no distinctive forecast of Jesus; its later use is unsurprising in a community familiar with Jewish scripture.",
+            "source_ids": [
+              "ps23_vos",
+              "ps23_sam5",
+              "ps23_ivp"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Shared scriptural vocabulary and Ezekiel/Isaiah parallels support a literary and theological background; specific dependence on Psalm 23 or the origin of the exact utterance remains unestablished.",
+            "source_ids": [
+              "ps23_ivp",
+              "ps23_kostenberger",
+              "ps23_isa53"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The identification imports later Christology into a confession about YHWH. Other shepherd texts and the distinct, explicitly future Davidic oracle must not be conflated with this claimed prediction. The Davidic-successor argument also depends on the unverified ancestry evaluated in MP-051 and MP-056; a shared title cannot independently resolve that lineage.",
+            "source_ids": [
+              "messianic",
+              "ps23_ezek34",
+              "ps23_gen48",
+              "mp_shem_matt",
+              "mp_shem_luke",
+              "mp_matt_birth",
+              "mp_luke_birth",
+              "dc_samuel",
+              "ps2b_rom"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 23:1 identifies YHWH as the psalmist's existing shepherd; its future-oriented expectation concerns continued provision, not the arrival of another shepherd.",
+        "The Hebrew nominal clause and Greek present-tense shepherding verb support this contextual reading.",
+        "John 10 combines divine care and Davidic shepherd traditions; Ezekiel 34:23 actually contains an explicit future shepherd appointment, unlike Psalm 23:1.",
+        "1 Peter 2:24–25 also echoes Isaiah 53:5–6. The shepherd metaphor establishes Christian reception and a shared theological theme, not a uniquely specified prediction.",
+        "David is himself an anointed king and shepherd of Israel. A Davidic-successor reading of Ezekiel 34 adds a qualification whose fulfilment in Jesus remains unverified (MP-051 and MP-056)."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 23; John 10:1–18",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+23%2CJohn+10%3A1-18&version=NRSVUE"
+        },
+        {
+          "reference": "John 10",
+          "url": "https://www.biblegateway.com/passage/?search=John+10&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 2",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+2&version=NRSVUE"
+        },
+        {
+          "reference": "Ezekiel 34",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+34&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 48:15–16",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+48%3A15-16&version=NRSVUE"
+        },
+        {
+          "reference": "2 Samuel 5:2",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+5%3A2&version=NRSVUE%3BNIV%3BKJV"
+        },
+        {
+          "reference": "1 Samuel 16",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Samuel%2016&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:1–17",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A1-17&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:18–25",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A18-25&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3:23–38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%203%3A23-38&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:26–38",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201%3A26-38&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 1:3–4",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+1%3A3-4&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 23 is a first-person expression of confidence in YHWH's protection and provision. John depicts Jesus describing himself as the exemplary shepherd who gives his life for the flock. First Peter depicts Christ as the guardian to whom formerly wandering believers have returned.",
+      "literary_historical_context": "The psalm develops shepherd imagery in verses 1–4, then portrays God as a generous host in verses 5–6. Vos treats the opening as a confession and relates the metaphor to ancient royal language; its confidence operates amid danger, not as a promise of immunity from suffering. The divine name frames the poem. The Davidic superscription is not by itself a secure composition date. Genesis 48:15 similarly portrays God as Jacob's lifelong shepherd. Second Samuel 5:2 uses the role for David as Israel's ruler. These comparisons show the metaphor was not exclusive to a future Messiah. Ezekiel 34, by contrast, explicitly anticipates divine gathering of the scattered flock and appointment of a Davidic shepherd. That prophecy is a distinct source and should be assessed under its own contextual conditions, not substituted for Psalm 23.\n\nDavid is not merely a generic example of leadership: 1 Samuel 16:13 describes his anointing, and 2 Samuel 5:2 assigns him the shepherd role. He is a messiah in the ordinary royal sense of an anointed one (Hebrew mashiach), not necessarily the later eschatological Messiah. Thus both anointed kingship and shepherd imagery were established before Christianity; neither description alone distinguishes Jesus.",
+      "original_language": "The Hebrew יְהוָה רֹעִי (YHWH ro'i) is a nominal clause: YHWH is my shepherd. Ro'i derives from the shepherding verb with a first-person singular suffix. The following לֹא אֶחְסָר (lo eḥsar) expresses confidence that the speaker will not lack. Greek Psalm 22:1 (LXX numbering) uses κύριος ποιμαίνει με, the Lord tends me, with a present active indicative; the following verb is future. John 10:11 uses ἐγώ εἰμι ὁ ποιμὴν ὁ καλός, I am the good shepherd; 1 Peter 2:25 uses the related noun ποιμένα and ἐπίσκοπον for shepherd and overseer. The common lexical field is real, but the clauses differ in subject, grammatical form and function. No full critical apparatus or direct manuscript inspection is claimed.",
+      "interpretation": "The psalm's primary literary meaning concerns YHWH's care for the speaker. A Christian canonical reading can apply that role to Jesus either as sharing divine identity or as exercising God's delegated shepherding authority. Those are theological interpretations that require independent justification. John 10:11–18 develops sacrificial care, knowledge of the flock and gathering other sheep; the chapter later relates Jesus' protection of the sheep to the Father's. Ezekiel 34 supplies a more explicitly future-oriented parallel, with both YHWH as shepherd and the appointment of his servant David. The IVP commentary connects John's discourse to both dimensions. First Peter 2:24–25 links Christ's suffering to the wandering-sheep motif of Isaiah 53:5–6. These connections are compatible with conscious scriptural reuse without showing that Psalm 23 independently predicted Jesus.\n\nIf Ezekiel 34's servant David is read as a future dynastic successor, the Christian convergence argument introduces a separate Davidic qualification. MP-051 and MP-056 examine the royal covenant's bodily offspring and succession language. Matthew and Luke trace Joseph through Solomon and Nathan respectively, disagree on Joseph's father and other links, and their infancy narratives exclude Joseph's biological paternity. Neither explicitly gives a genealogy of Mary. Romans 1:3 is important early testimony to the claim of descent according to the flesh, but does not independently establish a genealogical chain. The earlier assessments therefore find biological descent not demonstrated, not disproved. This limitation affects the proposed Davidic identification; Ezekiel's precise meaning and fulfilment remain separate questions.",
+      "empirical_verification": "The cited texts document the presence of shepherd Christology in early Christianity and provide evidence for followers' identification with it. John records a specific utterance; Köstenberger argues that it can reflect the historical Jesus' self-understanding. This study has not independently authenticated the exact words. First Peter is not a second eyewitness report of that speech. If the proposed fulfilment is instead actual spiritual protection or salvation, the title and followers' testimony do not independently verify a supernatural mechanism. If it is merely that Jesus led a community, ordinary leadership is observable in principle but the psalm did not uniquely specify this outcome. No claim that Christian experiences of care are false is made.",
+      "logical_analysis": "A descriptive confession, a subsequent claim to share the described role and a successful prior prediction are distinct propositions. The inference from YHWH being a shepherd and Jesus being described as a shepherd to Jesus being YHWH is invalid without an additional exclusive-role premise; David's shepherd role in 2 Samuel shows that the metaphor itself is not exclusive. This does not refute an independently argued Christology. Conversely, assuming Jesus' divine identity to read Psalm 23 as a prediction and then using that reading as proof of the identity would be circular. Even granting the identity, the text's existing-care statement is not thereby a forecast of an incarnation, speech or sacrificial death. Literary dependence on the broader shepherd tradition is plausible; exclusive direct dependence on this psalm is not demonstrated. Related MP-092 likewise distinguishes divine sovereignty from later Christological identification.\n\nThe Davidic shepherd argument must not assume fulfilment of the contested ancestry claims in order to prove another fulfilment. Shared shepherd imagery and royal titles are compatible with later Christological interpretation even if lineage is uncertain. If Jesus is identified as the Davidic successor on the strength of the genealogies, the evidential dependence on MP-051 and MP-056 should be acknowledged rather than counted as independent confirmation. Even granting Davidic ancestry, Psalm 23:1 still supplies no forecast of a future shepherd.",
+      "counterargument": "The strongest Christian case does not rest solely on the shared noun. The IVP commentary interprets John 10 as a convergence of YHWH's promised shepherding and the Davidic shepherd of Ezekiel 34, arguing that Jesus presents himself as both Messiah and the means of God's own care. Köstenberger's article argues that this reflects Jesus' own eschatological messianic consciousness as well as the evangelist's literary presentation; it identifies multiple prophetic and Davidic backgrounds. This is a substantial canonical argument, and its theological coherence should be distinguished from proof of predictive fulfilment. Even if Jesus deliberately used the role or truly shares divine identity, neither proposition supplies a future messianic prediction in Psalm 23:1. The distinct claims of Ezekiel 34 require their own assessment.\n\nChristian harmonizations appeal to legal or adoptive Davidic status through Joseph or biological ancestry through Mary. MP-051 and MP-056 discuss Levin's and Friedeman's differing accounts of Jewish adoption and a proposed Marian genealogy. Legal status and physical descent are distinct; neither the proposed harmonization nor its applicability to Jesus is independently established here. An early assertion such as Romans 1:3 deserves credit as evidence of early belief or tradition, but is not independent verification of the full ancestry. This does not exclude Jesus having Davidic ancestry.",
+      "conclusion": "The shepherd correspondence is a meaningful theological application of an established image. Psalm 23:1 expresses trust in the already named YHWH rather than predicting the arrival or declaration of a future Messiah. Fulfilment and evidential value as predictive prophecy are not demonstrated; this does not disprove the Christian theological identification.",
+      "open_questions": [
+        "Original catalogue row and NRSVUE contexts accessed; no linked expanded note.",
+        "Köstenberger's abstract and opening text only; no claim to full article review. Greek and Hebrew online texts consulted without independent manuscript collation.",
+        "Historical authenticity of the exact Johannine declaration and empirical criteria for supernatural guardianship remain unestablished. Ezekiel 34 is not evaluated as an independent prophecy in this batch.",
+        "Davidic ancestry is a linked evidential dependency (MP-051, MP-056); no new full genealogy or adoption study is attempted here. Friedeman's full article was not available in the prior assessment."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps23_text",
+        "ps23_john10",
+        "ps23_pet2",
+        "ps23_ezek34",
+        "ps23_isa53",
+        "ps23_gen48",
+        "ps23_sam5",
+        "ps23_hebrew_lxx",
+        "ps23_greek_nt",
+        "ps23_vos",
+        "ps23_ivp",
+        "ps23_kostenberger",
+        "mp_mel_sam16",
+        "mp_shem_matt",
+        "mp_shem_luke",
+        "mp_matt_birth",
+        "mp_luke_birth",
+        "dc_samuel",
+        "dc_chronicles",
+        "dc_levin",
+        "dc_friedeman",
+        "dc_marian",
+        "ps2b_rom"
+      ]
+    },
+    "related_claims": [
+      "MP-092",
+      "MP-051",
+      "MP-056"
+    ],
+    "reviewed_on": "2026-12-11"
   },
   {
     "id": "MP-095",
