@@ -16992,7 +16992,7 @@
     "source_group": "messianic",
     "source_number": 95,
     "title": "Jesus' ascent and glorification",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' ascent and glorification.",
+    "source_claim_summary": "Entry 95 presents Psalm 24:3 as a prediction of Jesus' exaltation, with Acts 1:11 and Philippians 2:9 as fulfilment references. The catalogue row has no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -17010,16 +17010,166 @@
         "url": "https://www.biblegateway.com/passage/?search=Philippians+2%3A9&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "semantic_equivocation",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The interrogative and its answer describe eligibility to approach YHWH's sanctuary, not a forecast of the Messiah's departure into heaven. The later gate scene names YHWH.",
+            "source_ids": [
+              "ps24_text",
+              "ps24_botha",
+              "ps24_hebrew"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The ancient psalm predates Christianity; Botha proposes a post-exilic setting for its present form. Exact composition date and a pre-event Christological identification are not established.",
+            "source_ids": [
+              "ps24_botha",
+              "ps22_sots_dating"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The question specifies sacred space and ethical qualifications but not Jesus, a post-resurrection bodily ascent, heaven or a divine grant of supreme status.",
+            "source_ids": [
+              "ps24_text",
+              "ps24_hebrew",
+              "ps24_acts",
+              "ps24_phil"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No independently constrained future messianic event is specified. The claimed visible departure could in principle be investigated historically, but the spiritual destination and exalted status are not directly observable.",
+            "source_ids": [
+              "ps24_text",
+              "ps24_acts",
+              "ps24_phil"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Acts narrates departure from sight and reports an interpretation of its destination; Philippians attests early exaltation belief, not a second eyewitness account of the departure. Independent confirmation of the heavenly event is not established.",
+            "source_ids": [
+              "ps24_acts",
+              "ps24_phil",
+              "mp055_zwiep_book",
+              "mp055_zwiep_text"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "There is a thematic ascent/exaltation analogy, but the sanctuary question, physical departure report and grant of status are not equivalent material conditions of a prior prediction.",
+            "source_ids": [
+              "ps24_text",
+              "ps24_acts",
+              "ps24_phil"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The text provides no distinctively risky forecast of a particular miraculous ascent; generic access to sacred space and divine blessing do not specify the extraordinary event later claimed.",
+            "source_ids": [
+              "ps24_text",
+              "ps24_botha"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The later texts are compatible with broader Jewish scriptural and exaltation traditions. Neither explicitly cites Psalm 24:3; direct dependence or intentional construction from this verse is not established.",
+            "source_ids": [
+              "ps24_acts",
+              "ps24_phil",
+              "mp055_zwiep_book",
+              "ps24_justin"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The proposed match substitutes heavenly ascent for sanctuary access and selects one worshipper despite the community in verse 6. Justin's broader reading depends on identifying Christ with the divine king; the same claimed ascension also underlies MP-004 and MP-055 and cannot be counted independently.",
+            "source_ids": [
+              "messianic",
+              "ps24_text",
+              "ps24_justin",
+              "ps24_acts",
+              "ps24_phil"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 24:3 is a question about access to YHWH's holy place; verses 4–6 answer it with ethical requirements and identify a worshipping community.",
+        "The Hebrew imperfect in an interrogative does not by itself establish a future predictive oracle; the destination is YHWH's hill, not explicitly heaven.",
+        "Acts 1 narrates a departure into heaven; Philippians 2 describes God granting Jesus supreme status. Spatial departure and exaltation in rank are distinct propositions.",
+        "Justin Martyr offers a substantive early Christian reading of the whole psalm as Christ entering heaven, particularly verses 7–10. This is post-event reception and requires a Christological identification.",
+        "The claimed heavenly ascent has already been invoked in MP-004 and MP-055. Repeated scriptural analogies do not supply independent evidence of the event."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 24",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2024&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%201&version=NRSVUE"
+        },
+        {
+          "reference": "Philippians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Philippians%202&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 24 opens with divine sovereignty, asks who may approach YHWH's holy place, and answers in terms of integrity and blessing before depicting the arrival of the divine King of glory. Acts 1 reports Jesus being lifted from the disciples' sight and identifies his destination as heaven. Philippians 2 presents God's exaltation of Jesus following his obedience and death as part of an exhortation to humility.",
+      "literary_historical_context": "The psalm's three units are creation and sovereignty (1–2), access to the sanctuary (3–6), and the divine king's entrance (7–10). Verses 4–6 answer the question with ethical qualifications and a community seeking God. Botha's 2009 study distinguishes the conventional entrance-liturgy hypothesis from his reading of the questions as rhetorical in the final form, highlighting faithful worshippers and YHWH's military splendour. He proposes a post-exilic community setting. The exact date, original ritual occasion and stages of composition remain uncertain; the Davidic superscription is not itself a secure date. Neither the liturgical nor rhetorical reading requires a future individual ascending to heaven.",
+      "original_language": "Psalm 24:3 begins מִי־יַעֲלֶה בְהַר־יְהוָה (mi ya'aleh behar YHWH), asking who may ascend YHWH's hill. Ya'aleh is Qal imperfect third-person masculine singular of עלה, and the parallel yaq um (יָקוּם) asks who may stand in his holy place. The imperfect can express prospective or modal action in a question; a future-sounding translation is not sufficient to establish prophecy. The answer in verses 4–6 describes qualifying worshippers, not a unique named person. Acts 1:11 uses ἀναλημφθείς, a passive participle of ἀναλαμβάνω (take up), with εἰς τὸν οὐρανόν (into heaven). Philippians 2:9 uses ὑπερύψωσεν, an aorist active verb for highly exalting, with God as subject. The passages do not use identical propositions: hill/sanctuary access, heavenly destination and elevation in rank must be distinguished. No full critical apparatus or direct manuscript inspection is claimed.",
+      "interpretation": "The immediate answer to the sanctuary question is a class of morally qualified people. A Christian reading may see Jesus as exemplifying those qualifications or as opening access to God for others. That is compatible with the literary theme, but not a uniquely specified prediction. A more expansive Christian reading identifies Jesus with YHWH's entrance as King of glory in verses 7–10. This requires interpreting the gates as heavenly gates and the divine king as Christ; those are additional theological premises, not specifications made in verse 3. Neither cited New Testament passage explicitly identifies itself as fulfilling this verse. Acts 1 describes departure and a promise of return; Philippians 2:9–11 describes exalted status and universal homage, not a narrated ascent.",
+      "empirical_verification": "Acts is evidence for an early Christian account of Jesus' departure and the claim of witnesses. Within the story a cloud obscures him and two figures interpret the destination; disappearance from view is distinct from observation of arrival in heaven. Philippians independently attests exaltation belief in the sense of a distinct early text, but does not independently narrate the departure or establish that the heavenly status was observed. Luke and Acts are two volumes of the same literary project, not automatically separate eyewitness testimony. The earlier MP-055 assessment discusses Zwiep's work on ascension traditions and textual transmission. No independent confirmation of heavenly arrival or supernatural exaltation has been identified in this batch; the evidence is not dismissed simply because it is Christian.",
+      "logical_analysis": "A shared upward metaphor is not equivalent to a prior prediction. A worshipper's approach to a holy hill, a body being taken into heaven and a person being elevated in status have different truth conditions. Reading the question as an oracle about Jesus requires an independently justified identification; assuming that identity in order to prove it through fulfilment would be circular. A theological typology can be meaningful without providing prospective evidence. Direct literary dependence of Acts or Philippians on Psalm 24:3 is not demonstrated. MP-004 and MP-055 likewise invoke the same claimed ascension; separate proposed antecedents do not independently corroborate the event. Later claims concerning ascent will require their own textual assessment.",
+      "counterargument": "Justin Martyr's Dialogue with Trypho 36 gives a historically significant Christian argument. He quotes the whole psalm, challenges the identification of the glorious king with Solomon or the ark, and interprets the gates as heavenly gates opened for the risen Christ, who then sits at the Father's right hand. His reading takes divine titles seriously rather than merely matching an upward verb. A Christian canonical interpretation can therefore connect the worshipper's purity, God's entrance and Christ's exaltation in a coherent theological narrative. Yet the psalm itself identifies the glorious king as YHWH, not Solomon; an ark procession can symbolize YHWH's presence without identifying the object or human ruler as YHWH. Justin's argument is attested after the alleged event, and his emphasis on the gates in verses 7–10 goes beyond the catalogue's verse 3. The theological reading does not independently establish a predictive identification or actual heavenly arrival.",
+      "conclusion": "Psalm 24:3 describes eligibility to approach YHWH's sanctuary. The later Christian ascent and exaltation readings have theological and reception-historical significance, but the psalm does not establish a specific predictive oracle about Jesus' heavenly departure or elevation in status. Predictive fulfilment and evidential value are not demonstrated; this does not establish that the Christian belief is false.",
+      "open_questions": [
+        "Original catalogue entry 95 inspected; no linked expanded note. NRSVUE chapter contexts accessed.",
+        "Botha's publisher abstract consulted, not the full article; precise ritual setting and dating remain uncertain. Hebrew and Greek online texts consulted without manuscript collation; Septuagint comparison not completed.",
+        "No independent eyewitness document establishing arrival in heaven or observation of supernatural exaltation identified. Earlier Zwiep sources retain their original access limitations.",
+        "Justin is a post-event Christian witness to interpretation, not independent evidence of the first-century event. Further pre-Christian reception research could refine the interpretation."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps24_text",
+        "ps24_acts",
+        "ps24_phil",
+        "ps24_botha",
+        "ps24_hebrew",
+        "ps24_acts_greek",
+        "ps24_phil_greek",
+        "ps24_justin",
+        "mp055_zwiep_book",
+        "mp055_zwiep_text"
+      ]
+    },
+    "related_claims": [
+      "MP-004",
+      "MP-055",
+      "MP-028"
+    ],
+    "reviewed_on": "2026-12-12"
   },
   {
     "id": "MP-096",
