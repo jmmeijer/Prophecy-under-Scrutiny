@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-089",
+  "figures": [
+    {
+      "id": "mp089-prayer-comparison",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "A rescue petition and a dying prayer",
+      "caption": "Psalm 31 is Luke's closer verbal parallel. The common trust motif does not establish a future prediction.",
+      "description": "Compares the cited Psalm 22 with the closer Psalm 31 wording and Luke's reported utterance.",
+      "source_ids": [
+        "ps22_text",
+        "ps22_ps31",
+        "ps22_luke23",
+        "ps22_ps31_reception"
+      ],
+      "columns": [
+        "Passage",
+        "Action",
+        "Context"
+      ],
+      "rows": [
+        [
+          "Psalm 22:20–21",
+          "Requests rescue of life",
+          "Danger and hostile enemies"
+        ],
+        [
+          "Psalm 31:5",
+          "Entrusts spirit to God",
+          "Trust amid trouble"
+        ],
+        [
+          "Luke 23:46",
+          "Entrusts spirit to Father",
+          "Reported final prayer before death"
+        ]
+      ]
+    }
+  ]
+}

@@ -15875,7 +15875,7 @@
     "source_group": "messianic",
     "source_number": 89,
     "title": "Jesus entrusts his life to God",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus entrusts his life to God.",
+    "source_claim_summary": "Entry 89 claims that the Messiah would commit himself to God, citing Psalm 22:20–21 and Luke 23:46. No entry-specific expanded note is linked.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -15889,23 +15889,163 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+23%3A46&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The cited text is a plea for rescue, not an announcement of a future utterance.",
+            "source_ids": [
+              "ps22_text"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to the pre-Christian Hebrew and Greek scripture tradition.",
+            "source_ids": [
+              "ps22_combs"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The text specifies neither a future speaker nor a dying declaration.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_luke23"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "General trust does not define a constrained future event or a stable failure condition.",
+            "source_ids": [
+              "ps22_text"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke reports the utterance; exact wording is not independently established.",
+            "source_ids": [
+              "ps22_luke23",
+              "ps22_mark15_full"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Trust is thematically shared, but Psalm 31:5 is the closer verbal parallel; a rescue prayer is not the same act as surrendering one's spirit at death.",
+            "source_ids": [
+              "ps22_ps31",
+              "ps22_luke23",
+              "ps22_text"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A religious sufferer appealing to God or reciting a known prayer is not distinctive.",
+            "source_ids": [
+              "ps22_ps31_reception",
+              "ps22_ps31_wp"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The Psalm 31 echo allows conscious recitation or literary shaping; neither mechanism is proved for the historical utterance.",
+            "source_ids": [
+              "ps22_ps31_reception",
+              "ps22_luke23"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue selects a broad thematic match while omitting the closer scriptural parallel and reusing the same rescue passage.",
+            "source_ids": [
+              "messianic",
+              "ps22_ps31",
+              "ps22_text"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 22:20–21 asks God to rescue the speaker's life from threatening enemies.",
+        "Luke 23:46 more directly echoes Psalm 31:5 (Hebrew verse 6), rather than the cited verses of Psalm 22.",
+        "The prayer is a general expression of trust and can be consciously recited; a later report can also employ scriptural language.",
+        "Early Jewish reception of Psalm 31 offers a non-exclusive righteous-sufferer context for Luke's words."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 31",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+31&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 23",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+23&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 5",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+5&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 22 asks for rescue from the sword and animal threats; Luke portrays Jesus entrusting his spirit to the Father as he dies. The more direct scriptural parallel is Psalm 31:5.",
+      "literary_historical_context": "The rescue petition continues Psalm 22's individual lament and precedes thanksgiving. Psalm 31 likewise combines confidence with petitions for deliverance. The publisher abstract of a study of Luke 23:46 and Psalm 31:6 argues that the verse was used in early Jewish traditions concerning the deaths of righteous sufferers, rather than necessarily being a customary bedtime prayer. Working Preacher also stresses that the original psalm's setting is a request for rescue. The same prayer can be adapted to a new setting without requiring a future prediction.",
+      "original_language": "Psalm 22:20 uses נַפְשִׁי (my life/self) in a rescue imperative and a parallel expression for the speaker's precious life. Psalm 31:5 uses רוּחִי (my spirit) and entrustment into God's hand. Luke 23:46 has the corresponding Greek expression πνεῦμά μου (my spirit) with παρατίθεμαι (I entrust), and adds the address Father. The language and action correspond much more closely to Psalm 31 than to the Psalm 22 petition. The Hebrew numbering of these verses is one higher than the English.",
+      "interpretation": "The catalogue identifies common reliance on God, a legitimate thematic association. But a request to survive danger is not identical to entrusting one's spirit at death. Christian theology may interpret Jesus' death as voluntary and his deliverance as resurrection; that is a further interpretive step, not stated in the cited Psalm 22 clauses. No future Messiah or deathbed declaration is specified.",
+      "empirical_verification": "Luke records Jesus' final utterance. Mark 15:34–37 reports a different articulated cry followed by a loud cry and death, without recording Luke's wording. Multiple utterances are possible, so this is not a demonstrated contradiction. No independent testimony establishes the exact last words. The event of crucifixion is not itself disputed here.",
+      "logical_analysis": "A prayer is not a forecast of someone later making that prayer. A known scriptural text may influence what a person says or how an author presents that speech. The identifiable Psalm 31 echo is evidence of scriptural use, but not proof that Luke invented the utterance. The Psalm 22 rescue and Psalm 31 trust language should not be conflated. The same Psalm 22 verses are reused by MP-090 and linked to the deliverance reading of MP-091.",
+      "counterargument": "Gill reads the petition Christologically and interprets Jesus' death as voluntary rather than his life being taken from him. Hassler's direct-prediction interpretation of the whole psalm allows Jesus to be its speaker. Easter's account of Hebrews 5 explains how the prayer for deliverance may be understood as trust in resurrection. These are coherent theological readings, but the original rescue request does not independently establish a predicted statement at death; the closer verbal source remains Psalm 31.",
+      "conclusion": "The texts share a theme of trust, but the alleged predictive correspondence is interpretive extension. The exact utterance and its independence are unverified, and supernatural foreknowledge is not established.",
+      "open_questions": [
+        "Original catalogue row and NRSVUE chapters accessed; no linked expanded note.",
+        "Early Jewish reception study available only as publisher abstract; no independent survey of primary Jewish witnesses or manuscript collation.",
+        "Exact final utterance and possible sequence of sayings remain uncertain."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_metaphors",
+        "ps22_combs",
+        "ps22_hassler",
+        "ps22_ps31",
+        "ps22_luke23",
+        "ps22_mark15_full",
+        "ps22_heb5",
+        "ps22_ps31_reception",
+        "ps22_ps31_wp",
+        "ps22_gill",
+        "ps22_easter"
+      ]
+    },
+    "related_claims": [
+      "MP-090",
+      "MP-091",
+      "MP-076"
+    ],
+    "reviewed_on": "2026-12-11"
   },
   {
     "id": "MP-090",
     "source_group": "messianic",
     "source_number": 90,
     "title": "Satan's power harms the redeemer",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Satan's power harms the redeemer.",
+    "source_claim_summary": "Entry 90 claims Satanic power would bruise the redeemer's heel, citing Psalm 22:20–21 and Hebrews 2:14. No entry-specific expanded note is linked.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -15919,23 +16059,166 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+2%3A14&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "conflation_of_passages",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The source is a plea for deliverance, not a prediction of Satan injuring the Messiah.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_metaphors"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The ancient psalm predates Hebrews; this establishes textual priority, not the later identification.",
+            "source_ids": [
+              "ps22_combs"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Neither Satan nor a heel injury is specified in the psalm.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_gen3"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No constrained future event or test of supernatural agency is provided.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_heb2"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The death of Jesus is historically supported, but Satan's agency and the claimed injury are not established by Hebrews.",
+            "source_ids": [
+              "ps22_heb2",
+              "ps22_heb_sil"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Hebrews describes defeating the devil through death, not an observed heel injury; the earlier passage also lacks that detail.",
+            "source_ids": [
+              "ps22_heb2",
+              "ps22_text",
+              "ps22_gen3"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The proposed distinctive elements are imported rather than specified by the prior text.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_gen3"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Hebrews explicitly uses scripture in its theological exposition; the specific causal attribution is not independently verifiable.",
+            "source_ids": [
+              "ps22_heb2",
+              "ps22_gill"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The animal identifications are non-unique and the heel and victory motifs duplicate earlier catalogue claims.",
+            "source_ids": [
+              "messianic",
+              "ps22_gill",
+              "ps22_pet5",
+              "ps22_gen3"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Neither cited passage mentions a heel or bruising it.",
+        "Psalm 22 uses sword, dog, lion and wild oxen to depict mortal danger; Satan is not named.",
+        "Hebrews 2:14 attributes defeat of the devil's death-related power to Jesus' death, not a narrated heel injury.",
+        "The catalogue's heel language echoes Genesis 3:15 and overlaps MP-002–003; the lion identification is a possible Christian metaphor, not a necessary identification."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 2",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+2&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 3",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+3&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 5",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+5&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalmist requests rescue from threatening animals and a sword. Hebrews interprets Jesus' death as disabling the devil's power. The catalogue adds a heel injury absent from both cited passages.",
+      "literary_historical_context": "The imagery continues the surrounding bulls, lions and dogs in Psalm 22:12–16. It plausibly portrays hostile enemies in a lament. Genesis 3:15 supplies the heel motif in a different context, involving a serpent and the woman's offspring. First Peter 5:8 uses a lion simile for the devil, demonstrating that Christian tradition can associate that image with Satan, not that every earlier lion image necessarily had this referent. Hebrews 2 discusses solidarity, suffering and salvation; its explicit Psalm 22 quotation in verse 12 concerns praise among siblings, not the animal imagery in verses 20–21.",
+      "original_language": "The Hebrew clauses use terms for sword (חֶרֶב), dog (כֶּלֶב), lion (אַרְיֵה) and wild oxen (רֵמִים). Neither the term for heel nor an explicit designation of Satan appears. Hebrews 2:14 uses διάβολος for devil and καταργέω for rendering ineffective or abolishing power; the purpose clause describes overcoming the devil through death. It does not specify the manner of bodily injury or assert that Satan personally drove the nails. SIL notes different understandings of the devil's power of death.",
+      "interpretation": "Gill identifies the dog and lion as possible Satan figures, but also gives human persecutors and powerful enemies as alternatives. Such a reading can form part of a Christian theology of the passion. The catalogue's specific heel-bruising claim requires importing Genesis 3:15 and identifying these separate images with a single event. Neither that identification nor the proposed causal agency is independently constrained by Psalm 22.",
+      "empirical_verification": "Jesus' execution is historically supported, but a supernatural agent's causal role cannot be inferred merely from its occurrence. Hebrews presents a theological explanation of death and salvation, not an independently witnessed act of Satan bruising a heel. John 19 and 20 do not establish the specified injury either, as discussed in MP-086. No empirical criterion or record of the devil's defeat is supplied in the catalogue.",
+      "logical_analysis": "The catalogue moves from animal danger to Satan, then from a different passage's heel motif to Jesus' execution, and from Hebrews' theological account of victory to an alleged physical injury. Each identification requires independent justification. A metaphorical interpretation is possible but cannot establish a precise forecast of a heel wound. MP-002 and MP-003 already treat Genesis 3:15 and Hebrews 2:14; this entry is not independent confirmation. The direction of agency also matters: Hebrews says Jesus overcomes the devil through death, not that the devil is observed causing the claimed wound.",
+      "counterargument": "Gill's Christological commentary shows that Satan as dog or lion is a traditional interpretation, and 1 Peter 5:8 supplies an explicit New Testament lion comparison. A defender can combine this with the Genesis 3:15 victory motif and Hebrews' account of Jesus defeating death's power. That synthesis is coherent within Christian theology, but the animal terms in the psalm do not independently identify Satan or a heel injury. Gill himself admits human-enemy alternatives. No metaphysical impossibility of Satan's involvement is assumed.",
+      "conclusion": "The specific claim is absent from both cited passages. A retrospective theological synthesis is possible; predictive fulfilment and distinctive evidential value are not established.",
+      "open_questions": [
+        "Original entry 90 and chapter contexts accessed; no linked expanded note.",
+        "SIL notes consulted through indexed excerpts; no independent manuscript collation.",
+        "No independent evidence or operational test for the claimed supernatural agency was established."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_metaphors",
+        "ps22_combs",
+        "ps22_hassler",
+        "ps22_heb2",
+        "ps22_gen3",
+        "ps22_pet5",
+        "ps22_gill",
+        "ps22_heb_sil",
+        "ps22_john19",
+        "ps22_john20"
+      ]
+    },
+    "related_claims": [
+      "MP-002",
+      "MP-003",
+      "MP-086",
+      "MP-089",
+      "MP-091"
+    ],
+    "reviewed_on": "2026-12-11"
   },
   {
     "id": "MP-091",
     "source_group": "messianic",
     "source_number": 91,
     "title": "Jesus' rising announced",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' rising announced.",
+    "source_claim_summary": "Entry 91 claims that the Messiah's resurrection would be declared, citing Psalm 22:22 and John 20:17. No entry-specific expanded note is linked.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -15949,16 +16232,162 @@
         "url": "https://www.biblegateway.com/passage/?search=John+20%3A17&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The proclamation is a future expression of the lament speaker's praise, not an independently established prediction of death and resurrection.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_combs"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm predates Christianity; the resurrection interpretation has not been established before the alleged event.",
+            "source_ids": [
+              "ps22_combs",
+              "ps22_easter"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No death, restoration to life, date or future messianic referent is specified by the cited verse.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_resurrection_bibleorg"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The proposed insertion of death and resurrection is not required by the transition; no constrained predictive failure condition is established.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_easter"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John and Paul report resurrection appearances; these attest claims and belief but this study has not independently verified a return to life.",
+            "source_ids": [
+              "ps22_john20",
+              "ps22_1cor15"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Psalmic praise after or in anticipation of rescue is not an explicit resurrection announcement; John's cited speech concerns ascent.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_john20",
+              "ps22_heb2"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Resurrection would be distinctive if independently predicted and verified, but a survivor's expression of praise is not that prediction.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_easter"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Hebrews directly quotes the psalm; a theological adaptation is evident, while independence of the claimed historical event is not established by that quotation.",
+            "source_ids": [
+              "ps22_heb2",
+              "ps22_easter"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The messianic reading inserts the disputed event into the transition and reuses the same rescue material as adjacent entries.",
+            "source_ids": [
+              "messianic",
+              "ps22_easter",
+              "ps22_resurrection_bibleorg"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 22 moves from a plea for rescue to praise and the declaration of God's name; it does not explicitly state that the speaker died and rose.",
+        "John 20:17 reports an instruction to Mary to announce Jesus' impending ascent, while 20:18 reports her testimony of seeing him.",
+        "Hebrews 2:12 explicitly quotes Psalm 22:22 and places it in Jesus' speech; this is stronger evidence of Christian reception than the catalogue's John reference.",
+        "Christian scholarship distinguishes the psalmist's escape from death from Jesus' proposed deliverance through death by resurrection."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "John 20",
+          "url": "https://www.biblegateway.com/passage/?search=John+20&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 2",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+2&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 5",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+5&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "After pleading for deliverance, the psalmist promises to proclaim God's name among his kin and praise God in the congregation. John portrays the risen Jesus instructing Mary to tell his brothers of his forthcoming ascent. Hebrews quotes the praise verse directly.",
+      "literary_historical_context": "In the Masoretic reading the closing clause of English verse 21 marks the transition with divine answering; the NRSVUE expresses rescue. The Greek tradition continues the petition at this point, and the praise can express confidence in anticipated deliverance. Combs discusses both thanksgiving after rescue and praise in expectation of rescue. Neither reading explicitly inserts the speaker's death and return to life. The remainder celebrates God's hearing and communal praise. Early Christian reception applies this language to Jesus' vindication.",
+      "original_language": "The Hebrew עֲנִיתָנִי at the end of English verse 21 means that God has answered the speaker; the NET notes treat it as a transition to praise. Verse 22 announces God's name to the speaker's brothers or kin, with no explicit resurrection verb. Greek Psalm 21:23 and Hebrews 2:12 share the proclamation-to-brothers and praise-in-assembly wording. John 20:17 uses ascent language (ἀναβαίνω), not an explicit declaration in the psalm of rising from death. The kinship motif is a meaningful parallel but does not equate ascent, resurrection and rescue.",
+      "interpretation": "The primary literary reading is deliverance from mortal distress. The Christian direct-prediction case places Jesus' resurrection between verses 21 and 22; the indexed Bible.org commentary explicitly acknowledges that the psalm does not state it outright. Easter, citing Craigie, distinguishes escape from death in the psalm from deliverance through death in a messianic rereading. Easter also interprets Hebrews 5:7–9 as a prayer for resurrection rather than avoidance of death. That is a substantial theological interpretation but depends on the later Christological context. Hebrews 2:12 establishes reception, not a pre-event predictive interpretation.",
+      "empirical_verification": "John 20 describes an empty tomb and appearances, including Mary's report. First Corinthians 15 provides earlier testimony to resurrection belief and reported appearances, which deserves historical consideration. Neither passage supplies direct, independently reproducible verification that a dead person returned to life. This limited assessment does not attempt to adjudicate the whole historical resurrection debate. In particular John 20:17 primarily concerns the impending ascent; its narrative setting assumes resurrection. Hebrews' quotation does not provide an independent record of a historical utterance of Psalm 22:22.",
+      "logical_analysis": "Survival of threatened death and restoration to life after actual death are distinct claims. The transition from lament to praise does not require the second event. If the death and resurrection are first assumed and then inserted into the transition, that interpretation cannot independently establish them. The argument is not that deliverance through death is logically impossible, but that it is not uniquely specified by the psalm. The adjacent catalogue entries reuse the same rescue motif, and the shared Hebrews context must not be counted as independent evidential support.",
+      "counterargument": "Hassler argues that the whole psalm directly predicts Jesus and that Hebrews 2:12 identifies him as its speaker. Easter's detailed interpretation gives a strong theological rationale for Jesus' trust in God's resurrecting power, including Hebrews 5. The Bible.org exposition similarly locates resurrection between verses 21 and 22. These readings take the change in tone seriously. Yet the distinction acknowledged by Craigie and Easter is decisive for a predictive claim: a later messianic rereading of rescue through death is not the same proposition as the original lament's escape from death. The historical resurrection claim would need to be evaluated on its own evidence.",
+      "conclusion": "The psalm directly describes proclamation and praise in connection with deliverance. Resurrection is an interpretive extension, not an explicit prediction. Its fulfilment and evidential value are not demonstrated by the cited correspondence.",
+      "open_questions": [
+        "Original row and NRSVUE chapter contexts accessed; no linked expanded note.",
+        "The exact earliest wording of the transition has not been independently collated; NET notes and Combs's discussion consulted.",
+        "Craigie is cited indirectly through Easter; Bible.org direct access failed, so only indexed excerpt was used.",
+        "The broader resurrection evidence requires a separate study; no conclusion of historical impossibility is claimed."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_metaphors",
+        "ps22_combs",
+        "ps22_hassler",
+        "ps22_john20",
+        "ps22_heb2",
+        "ps22_heb5",
+        "ps22_1cor15",
+        "ps22_easter",
+        "ps22_net_rescue",
+        "ps22_resurrection_bibleorg"
+      ]
+    },
+    "related_claims": [
+      "MP-089",
+      "MP-090",
+      "MP-092"
+    ],
+    "reviewed_on": "2026-12-11"
   },
   {
     "id": "MP-092",

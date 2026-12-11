@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-090",
+  "figures": [
+    {
+      "id": "mp090-motif-sources",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Where the elements of the heel claim come from",
+      "caption": "The catalogue combines motifs from distinct passages; the physical injury and Satanic agency are not directly specified in the cited Psalm.",
+      "description": "Separates the textual origins of animal imagery, heel injury and victory over the devil.",
+      "source_ids": [
+        "messianic",
+        "ps22_text",
+        "ps22_gen3",
+        "ps22_heb2",
+        "ps22_pet5",
+        "ps22_gill"
+      ],
+      "columns": [
+        "Passage",
+        "Explicit motif",
+        "Not established"
+      ],
+      "rows": [
+        [
+          "Psalm 22:20–21",
+          "Rescue from sword and animals",
+          "Satan or bruised heel"
+        ],
+        [
+          "Genesis 3:15",
+          "Serpent and offspring; heel",
+          "Identity of Jesus as offspring in original context"
+        ],
+        [
+          "Hebrews 2:14",
+          "Victory over devil through death",
+          "Specific physical heel wound"
+        ],
+        [
+          "1 Peter 5:8",
+          "Devil compared to lion",
+          "Identity of Psalm 22's lion"
+        ]
+      ]
+    }
+  ]
+}
