@@ -15,7 +15,7 @@ const issues=[...statistics.issues].sort((a,b)=>b.count-a.count);
 const p2=statistics.criteria.find(c=>c.id==='P2')!;
 const cards=[
   {label:'Interpretive extension',count:statistics.verdicts.textual_support.interpretive_extension,key:'textual'},
-  {label:'Demonstrated fulfilment',count:(statistics.verdicts.fulfilment as Record<string,number>).demonstrated??0,key:'fulfilment'},
+  {label:'Demonstrated fulfilment',count:(statistics.verdicts.fulfilment as Record<string,number>).fulfilled??0,key:'fulfilment'},
   {label:'Evidential value established',count:(statistics.verdicts.evidential_value as Record<string,number>).established??0,key:'evidence'},
   {label:'Temporal priority satisfied (P2)',count:p2.counts.satisfied,key:'temporal'}
 ];
