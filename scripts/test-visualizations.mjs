@@ -287,6 +287,36 @@ try{
     console.log('Verified citation copying, failure fallback, CSL JSON/RIS and all-matching exports at '+viewport.width+'px.');
 
     await page.goto(base);
+
+    await page.goto(base+'claims/passages/?q=Psalm+22%3A16');
+    await page.waitForSelector('#passage-directory[data-ready="true"]');
+    const passageRecords=(await readClaims()).claims;
+    const recordedPassages=new Set(passageRecords.flatMap(c=>[...c.scripture_as_cited,...(c.fulfilment_scripture_as_cited??[]),...(c.analysis?.biblical_context??[])].map(s=>s.reference)));
+    assert.equal(await page.locator('[data-passage]').count(),recordedPassages.size);
+    assert.ok(await page.locator('[data-passage]:visible').count()>0);
+    const totalMatching=Number(await page.locator('#passage-results').getAttribute('data-matching'));
+    await page.locator('#passage-role').selectOption('prediction');
+    assert.ok(Number(await page.locator('#passage-results').getAttribute('data-matching'))<=totalMatching);
+    assert.ok(await page.locator('[data-passage]:visible [data-role="prediction"]:visible').count()>0);
+    assert.equal(await page.locator('[data-passage]:visible [data-role="context"]:visible').count(),0);
+    await page.goBack();
+    assert.equal(await page.locator('#passage-role').inputValue(),'all');
+    await page.reload();await page.waitForSelector('#passage-directory[data-ready="true"]');
+    assert.equal(await page.locator('#passage-query').inputValue(),'Psalm 22:16');
+    await page.locator('#passage-clear').click();
+    assert.equal(await page.locator('[data-passage]:visible').count(),25);
+    await page.locator('#passage-next').click();
+    assert.equal(await page.locator('#passage-results').getAttribute('data-page'),'2');
+    await page.goBack();assert.equal(await page.locator('#passage-results').getAttribute('data-page'),'1');
+    await page.locator('#passage-query').fill('zzzz-unmatched-passage');
+    assert.ok(await page.locator('#passage-empty').isVisible());
+    await page.goto(base+'claims/MP-001/');
+    await page.locator('#scripture a[href*="claims/passages/"]').first().click();
+    await page.waitForSelector('#passage-directory[data-ready="true"]');
+    assert.ok(await page.locator('[data-passage]:visible [data-passage-claim="MP-001"]').count()>0);
+    await noOverflow(page);
+    console.log('Verified passage directory, role filtering, history and claim navigation at '+viewport.width+'px.');
+    await page.goto(base);
     const standardLink=page.locator('.home-standard a[href*="methodology/#evaluation-standard"]');
     assert.equal(await standardLink.count(),1,'Homepage evaluation standard link missing');
     await standardLink.click();
@@ -667,6 +697,10 @@ try{
     staticLink.press('Enter')
   ]);
   assert.ok(await staticPage.locator('#issue-circular_reasoning').isVisible(),'Static glossary unavailable');
+  await noOverflow(staticPage);
+  await staticPage.goto(base+'claims/passages/');
+  assert.ok(await staticPage.locator('[data-passage]:visible').count()>25);
+  assert.equal(await staticPage.locator('#passage-controls').isVisible(),false);
   await noOverflow(staticPage);await nojs.close();
   // Print commands must preserve disclosure state, including on cancellation.
   const printContext=await browser.newContext({viewport:{width:1280,height:800},colorScheme:'dark'});

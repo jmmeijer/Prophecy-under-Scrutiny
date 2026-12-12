@@ -18,7 +18,7 @@ const cases = [
   ['unreviewed','claims/'+pending.id+'/'],
   ['methodology','methodology/'],
   ['glossary','methodology/issues/'],
-  ['research','research/'], ['sources','sources/'],
+  ['research','research/'], ['sources','sources/'], ['passages','claims/passages/?q=Psalm+22%3A16'],
   ['messianic-synthesis','research/messianic-interim-096/'], ['last-days-synthesis','research/last-days-synthesis/']
 ];
 const sizes = [{width:1440,height:900},{width:1280,height:800},{width:768,height:1024},{width:390,height:844},{width:320,height:800}];
@@ -176,6 +176,11 @@ try {
             assert.equal(await page.locator('[data-source-id]:visible').count(),25);
             assert.ok(await page.locator('#source-query').isVisible());
           }
+          if(name==='passages'){
+            await page.waitForSelector('#passage-directory[data-ready="true"]');
+            assert.ok(await page.locator('#passage-query').isVisible());
+            assert.ok(await page.locator('[data-passage]:visible').count()>0);
+          }
           const screen=await save(page,key);
           const navigation=await inspectNavigation(page);
           const entry={name,path,viewport,colorScheme,screen,...await inspect(page),navigation,keyboard:[],detailScreens:[],pageErrors:errors};
@@ -193,6 +198,10 @@ try {
           const expectedOrder=['Skip to content','Prophecy Under Scrutiny home',...(navigation.compact?[themeLabel,...destinations]:[...destinations,themeLabel])];
           assert.deepEqual(entry.keyboard.slice(0,7).map(x=>x.label),expectedOrder,'Header keyboard order');
           assert.ok(entry.keyboard.slice(0,7).every(x=>x.inViewport&&x.outline==='solid 2px'),'Header keyboard focus missing or obscured');
+          if(name==='passages'){
+            assert.ok(!entry.overflow,'Passage directory overflow');
+            assert.equal(entry.contrast.distinctFlags,0,'Passage directory sampled contrast warning');
+          }
           if(name==='sources'){
             assert.ok(!entry.overflow,'Source directory overflow');
             assert.equal(entry.contrast.distinctFlags,0,'Source directory sampled contrast warning');

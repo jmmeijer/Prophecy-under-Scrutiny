@@ -221,3 +221,19 @@ for(const path of ['claims/MP-001/index.html','claims/LD-003/index.html','resear
   assert.ok(html.includes('data-print-research')&&html.includes('print-publication')&&html.includes('print-url'),'Missing print controls or document attribution '+path);
 }
 console.log('Verified print controls and static publication attribution.');
+
+const passageHtml=await Deno.readTextFile(new URL('../dist/claims/passages/index.html',import.meta.url));
+assert.ok(passageHtml.includes('id="passage-directory"'));
+const expectedPassages=new Set(claims.flatMap(c=>[...c.scripture_as_cited,...(c.fulfilment_scripture_as_cited??[]),...(c.analysis?.biblical_context??[])].map(s=>s.reference)));
+assert.equal((passageHtml.match(/ data-passage="/g)??[]).length,expectedPassages.size,'Recorded passage directory coverage');
+const {parsePassages,matchesPassage}=await import('../src/lib/passage-search.ts');
+for(const [citation,query,expected] of [
+ ['Psalm 22:1–18','Ps 22:16',true],['Psalm 22:16','Psalm 22:1',false],
+ ['Revelation 10:11-11:14','Rev 11:9',true],['2 Timothy 3:1, 13','2 Tim 3:8',false],
+ ['2 Timothy 3:1, 13','2 Tim 3:13',true],['Psalm 23; John 10:1–18','John 10:9',true],
+ ['Isaiah 40:10.','Isaiah 40:10.',true],['Zechariah 13:','Zechariah 13:',true],
+ ['Jude 6','Jude 7',false],['Sirach 48:9–12','Sirach 48:10',true],
+ ['Wisdom 2:12–20','Wisdom of Solomon 2:15',true]
+])assert.equal(matchesPassage(citation,query),expected,citation+' vs '+query);
+assert.equal(parsePassages('Zechariah 13:'),null);
+console.log('Verified all recorded passage strings and conservative range matching.');
