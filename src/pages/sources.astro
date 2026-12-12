@@ -5,6 +5,7 @@ import asset from '../../data/assets.json';
 import standard from '../../data/evaluation-standard.json';
 import {sitePath} from '../lib/paths';
 import {sourceDirectory} from '../lib/source-directory';
+import CitationTools from '../components/CitationTools.astro';
 const sources=sourceDirectory();
 const roleName=(value:string)=>value.replaceAll('_',' ').replace(/^./,c=>c.toUpperCase());
 const roles=[...new Set(sources.map(s=>s.role).filter((r):r is string=>!!r))].sort((a,b)=>roleName(a).localeCompare(roleName(b)));
@@ -28,6 +29,11 @@ const roles=[...new Set(sources.map(s=>s.role).filter((r):r is string=>!!r))].so
       </form>
       <p id="source-results" tabindex="-1" aria-live="polite" data-total={sources.length}>{sources.length} registered sources</p>
       <noscript><p class="fineprint">The complete directory and all reference details remain available below. Use your browser's Find feature to search this page.</p></noscript>
+      <section id="source-export" class="citation-export" aria-label="Export matching sources" hidden>
+        <p class="fineprint">Export all matching sources across pages, using recorded metadata only.</p>
+        <div class="citation-export-actions"><label class="citation-format-label">Export format<select id="source-export-format"><option value="csl">CSL JSON</option><option value="ris">RIS</option><option value="text">Plain text</option></select></label><button type="button" class="button button--secondary" id="source-export-button">Export matching sources</button></div>
+        <p id="source-export-status" class="citation-status" role="status"></p>
+      </section>
       <p id="source-empty" hidden>No matching sources. Try different search terms or clear the filters.</p>
       <ol class="source-directory" id="source-directory">
         {sources.map(s=><li id={'source-'+s.id} data-source-id={s.id} data-role={s.role??'unrecorded'} data-cited={s.claims.length?'cited':'uncited'} data-claim-count={s.claims.length}>
@@ -40,6 +46,7 @@ const roles=[...new Set(sources.map(s=>s.role).filter((r):r is string=>!!r))].so
             <details class="source-backlinks"><summary>{s.claims.length} {s.claims.length===1?'claim record':'claim records'} with explicit references</summary>
               {s.claims.length?<ul>{s.claims.map(c=><li data-backlink-claim={c.id}><a href={sitePath('claims/'+c.id+'/')}>{c.id} · {c.title}</a><ul>{c.locations.map(l=><li><a href={sitePath('claims/'+c.id+'/#'+l.fragment)}>{l.label}</a></li>)}</ul></li>)}</ul>:<p class="fineprint">No explicit source-ID references from claim research are recorded. The source may have another role in the project.</p>}
             </details>
+            <CitationTools record={{id:'pus-source-'+s.id,title:s.title,url:s.url,publisher:s.publisher,note:[s.translation&&'Recorded translation: '+s.translation,s.role&&'Recorded role: '+s.role,s.access_note&&'Recorded access note: '+s.access_note].filter(Boolean).join(' '),registryUrl:new URL(sitePath('sources/#source-'+s.id),Astro.site).href}} />
             <a class="source-permalink" href={'#source-'+s.id}>Permanent source reference <span aria-hidden="true">¶</span></a>
           </div>
         </li>)}

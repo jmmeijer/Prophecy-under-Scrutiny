@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readClaims } from './read-claims.mjs';
+import {plainCitation,serializeCitations} from '../src/lib/citations.ts';
 const dir=new URL('../data/visualizations/',import.meta.url);
 let count=0;
 for await(const entry of Deno.readDir(dir)){
@@ -198,3 +199,19 @@ for(const c of claims.filter(c=>c.analysis)){
   for(const id of c.analysis.source_ids)assert.ok(html.includes('sources/#source-'+id),'Missing claim registry link '+c.id+' '+id);
 }
 console.log('Verified complete source directory and claim registry links.');
+
+const citationFixture={id:'pus-test',title:'Recorded title & punctuation — example',url:'https://example.org/a?x=1&y=2',publisher:'Recorded publisher',note:'Access note.\nSecond line.',registryUrl:'https://example.org/sources/#source-test'};
+assert.ok(plainCitation(citationFixture).includes(citationFixture.title));
+const cslFixture=JSON.parse(serializeCitations([citationFixture],'csl'));
+assert.equal(cslFixture[0].title,citationFixture.title);assert.equal(cslFixture[0].URL,citationFixture.url);
+assert.equal(cslFixture[0].publisher,citationFixture.publisher);assert.ok(!('author' in cslFixture[0])&&!('issued' in cslFixture[0]));
+assert.ok(cslFixture[0].note.includes('Access note. Second line.'));
+const risFixture=serializeCitations([citationFixture],'ris');
+assert.ok(risFixture.includes('TY  - GEN\r\n')&&risFixture.includes('UR  - '+citationFixture.url+'\r\n'));
+assert.ok(!risFixture.includes('AU  - ')&&!risFixture.includes('PY  - '));
+assert.ok(directoryHtml.includes('data-citation=')&&directoryHtml.includes('id="source-export"'));
+for(const path of ['claims/MP-001/index.html','research/messianic-interim-096/index.html','research/last-days-synthesis/index.html']){
+  const html=await Deno.readTextFile(new URL('../dist/'+path,import.meta.url));
+  assert.ok(html.includes('data-citation=')&&html.includes('data-citation-reference'),'Missing static citation '+path);
+}
+console.log('Verified descriptive citation serialization and static references.');
