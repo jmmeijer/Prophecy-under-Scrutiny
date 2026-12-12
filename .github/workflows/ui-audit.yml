@@ -6,6 +6,8 @@ on:
       - 'src/layouts/**'
       - 'src/pages/claims/**'
       - 'src/pages/index.astro'
+      - 'src/pages/research.astro'
+      - 'src/pages/research/**'
       - 'src/components/Brand.astro'
       - 'src/components/ClaimExplorer.vue'
       - 'src/lib/scripture-search.ts'
