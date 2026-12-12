@@ -178,3 +178,11 @@ for(const c of standard.stages.flatMap(s=>s.criteria))assert.ok(synthesis.includ
 for(const id of new Set(ldRecords.flatMap(c=>c.assessment.issues)))assert.ok(synthesis.includes('data-issue-row="'+id+'"'),'Missing Last Days issue '+id);
 assert.ok(synthesis.includes('Live collection coverage'));
 console.log('Verified harmonized Last Days report anchors and memberships.');
+
+const researchTotals=Object.fromEntries(['draft','reviewed','not_reviewed'].map(s=>[s,claims.filter(c=>c.research_status===s).length]));
+for(const [s,n] of Object.entries(researchTotals))assert.ok(researchIndex.includes('data-total-status="'+s+'" data-count="'+n+'"'),'Research index status count '+s);
+for(const key of new Set(claims.map(c=>c.source_group)))assert.ok(researchIndex.includes('data-collection-coverage="'+key+'"'),'Missing research coverage '+key);
+for(const id of ['collection-reports','research-coverage','research-patterns','individual-research'])assert.ok(researchIndex.includes('id="'+id+'"'),'Missing research index section '+id);
+assert.ok(!researchIndex.includes('Individual claim analyses</h2>'),'Duplicated inventory heading');
+assert.ok(!researchIndex.includes('href="/Prophecy-under-Scrutiny/claims/MP-001/"'),'Research index duplicates individual records');
+console.log('Verified synthesis-oriented research index and live coverage counts.');

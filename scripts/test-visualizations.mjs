@@ -74,7 +74,49 @@ try{
 
     // Frozen synthesis: exact data mapping, keyboard drilldowns, theme and back navigation.
     await page.goto(base+'research/');
-    await page.locator('a[href$="research/messianic-interim-096/"]').click();
+    const researchClaims=(await readClaims()).claims;
+    const researchAssessed=researchClaims.filter(c=>c.research_status==='draft'||c.research_status==='reviewed');
+    assert.equal(await page.locator('[data-report]').count(),2);
+    assert.equal(await page.locator('main a[href*="/claims/MP-"],main a[href*="/claims/LD-"],main a[href*="/claims/FT-"]').count(),0,'Research duplicates individual inventory');
+    assert.deepEqual(await page.locator('[data-report] time').evaluateAll(els=>els.map(e=>e.dateTime)),['2026-12-12','2026-12-09']);
+    for(const s of ['draft','reviewed','not_reviewed']){
+      const link=page.locator('[data-total-status="'+s+'"]');
+      assert.equal(Number(await link.getAttribute('data-count')),researchClaims.filter(c=>c.research_status===s).length);
+      assert.equal(new URL(await link.getAttribute('href'),base).searchParams.get('status'),s);
+    }
+    for(const key of new Set(researchClaims.map(c=>c.source_group))){
+      const row=page.locator('[data-collection-coverage="'+key+'"]');
+      for(const s of ['draft','reviewed','not_reviewed']){
+        const link=row.locator('[data-coverage-status="'+s+'"]');
+        assert.equal(Number(await link.getAttribute('data-count')),researchClaims.filter(c=>c.source_group===key&&c.research_status===s).length);
+        const url=new URL(await link.getAttribute('href'),base);
+        assert.equal(url.searchParams.get('group'),key);
+        assert.equal(url.searchParams.get('status'),s);
+      }
+    }
+    const patterns=await page.locator('[data-pattern]').all();
+    assert.equal(patterns.length,Math.min(10,new Set(researchAssessed.flatMap(c=>c.assessment.issues)).size));
+    for(const row of patterns){
+      const id=await row.getAttribute('data-pattern');
+      assert.equal(Number(await row.getAttribute('data-count')),researchAssessed.filter(c=>c.assessment.issues.includes(id)).length);
+      for(const link of await row.locator('[data-pattern-status]').all()){
+        const s=await link.getAttribute('data-pattern-status');
+        const url=new URL(await link.getAttribute('href'),base);
+        assert.equal(url.searchParams.get('issue'),id);assert.equal(url.searchParams.get('status'),s);
+        assert.equal(Number(await link.getAttribute('data-count')),researchAssessed.filter(c=>c.research_status===s&&c.assessment.issues.includes(id)).length);
+      }
+    }
+    await page.locator('[data-collection-coverage="messianic"] [data-coverage-status="draft"]').click();
+    await verifyResults(page,researchClaims.filter(c=>c.source_group==='messianic'&&c.research_status==='draft').map(c=>c.id));
+    await page.goBack();await page.waitForURL('**/research/');
+    const issueLink=page.locator('[data-pattern-status]').first();
+    const url=new URL(await issueLink.getAttribute('href'),base);
+    await issueLink.click();
+    await verifyResults(page,researchClaims.filter(c=>c.research_status===url.searchParams.get('status')&&c.assessment.issues.includes(url.searchParams.get('issue'))).map(c=>c.id));
+    await page.goBack();await page.waitForURL('**/research/');
+    await noOverflow(page);
+    console.log('Verified research index reports, live counts, filtered explorer links and Back at '+viewport.width+'px.');
+    await page.locator('h3 a[href$="research/messianic-interim-096/"]').click();
     await page.waitForURL('**/research/messianic-interim-096/');
     const snapshot=JSON.parse(await Deno.readTextFile(new URL('../data/research/messianic-interim-096.json',import.meta.url)));
     const statusOrder=['satisfied','uncertain','not_satisfied'];
