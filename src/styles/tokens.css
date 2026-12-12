@@ -1,0 +1,96 @@
+/* Editorial design tokens: palette, themes and shared component roles. */
+:root{
+  color-scheme:light;
+  --ink:#0b1f33;
+  --ivory:#f5f3ec;
+  --brass:#b89a62;
+  --slate:#2d5b7b;
+  --graphite:#30343b;
+  --bg:#f5f3ec;
+  --surface:#fffdf8;
+  --soft:#ece9e1;
+  --text:#172b3b;
+  --muted:#52606b;
+  --line:#d5d0c5;
+  --link:#24516c;
+  --focus:#2d5b7b;
+  --tag-bg:#e8e8e4;
+  --tag-text:#414b52;
+  --draft-bg:#e9dfc8;
+  --draft-text:#624b23;
+  --review-bg:#dbe5e8;
+  --review-text:#24495a;
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --max:74rem;
+  --gutter:clamp(1rem,3vw,2.25rem);
+
+  /* Shared editorial roles; keep component-specific values local. */
+  --font-size-body:1rem;
+  --font-size-article:1.0625rem;
+  --font-size-caption:.72rem;
+  --font-size-meta:.85rem;
+  --font-size-small:.9rem;
+  --line-body:1.65;
+  --line-article:1.8;
+  --line-heading:1.2;
+  --space-1:.25rem;
+  --space-2:.5rem;
+  --space-3:.75rem;
+  --space-4:1rem;
+  --space-6:1.5rem;
+  --space-8:2rem;
+  --space-12:3rem;
+  --space-16:4rem;
+  --radius-small:3px;
+  --radius-control:4px;
+  --border-default:1px solid var(--line);
+  --focus-width:2px;
+  --focus-offset:4px;
+  --focus-offset-inset:2px;
+  --focus-on-ink:#e3cda2;
+  --width-prose:49rem;
+  --control-min-height:2.75rem;
+  --control-compact-height:2.6rem;
+  --control-button-height:2.8rem;
+  --on-ink-muted:#e0e5e8;
+  --on-ink-accent:#d4bd8e;
+  --primary-action:#d6bd8b;
+  --primary-action-hover:#ead3a3;
+  --figure-not-demonstrated:#b05252;
+  --figure-observed:#6395bc;
+}
+:root[data-theme=dark]{
+  color-scheme:dark;
+  --bg:#101e2b;
+  --surface:#162736;
+  --soft:#203443;
+  --text:#f1eee5;
+  --muted:#b9c3c9;
+  --line:#3a4b59;
+  --link:#a7d0e7;
+  --focus:#c6a462;
+  --tag-bg:#34434e;
+  --tag-text:#e0e5e7;
+  --draft-bg:#4d402b;
+  --draft-text:#f2d89e;
+  --review-bg:#254653;
+  --review-text:#b7dbe6;
+}
+@media(prefers-color-scheme:dark){:root:not([data-theme]){
+  color-scheme:dark;
+  --bg:#101e2b;
+  --surface:#162736;
+  --soft:#203443;
+  --text:#f1eee5;
+  --muted:#b9c3c9;
+  --line:#3a4b59;
+  --link:#a7d0e7;
+  --focus:#c6a462;
+  --tag-bg:#34434e;
+  --tag-text:#e0e5e7;
+  --draft-bg:#4d402b;
+  --draft-text:#f2d89e;
+  --review-bg:#254653;
+  --review-text:#b7dbe6;
+}}
