@@ -151,6 +151,11 @@ try {
             const wide=await page.evaluate(()=>matchMedia('(min-width: 64em)').matches);
             assert.equal(await panel.getAttribute('open')!==null,wide,'Filter initial layout incorrect');
             if(name==='filtered')assert.equal(await page.locator('.active-filter[data-filter="group"]').count(),1);
+            const matching=Number(await page.locator('#claim-results').getAttribute('data-matching-count'));
+            for(const id of ['claim-status','claim-book','claim-textual','claim-fulfilment','claim-evidence']){
+              const selected=page.locator('#'+id+' option[value="all"]');
+              assert.equal(Number(await selected.getAttribute('data-count')),matching,'Incorrect all-facet count: '+id);
+            }
           }
           const screen=await save(page,key);
           const navigation=await inspectNavigation(page);

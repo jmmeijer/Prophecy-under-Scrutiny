@@ -2,13 +2,14 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { categories, issues, getIssue, categoryStyle } from '../lib/issues';
 import { groupLabel, label } from '../lib/presentation';
-import { normalizeSearch, referenceQuery, matchesReference } from '../lib/scripture-search';
+import { normalizeSearch, referenceQuery, matchesReference, citedBook, bookLabel } from '../lib/scripture-search';
 import manifest from '../../data/collections.json';
 
-type Claim={id:string;title:string;source_group:string;research_status:string;scripture_as_cited:{reference:string}[];fulfilment_scripture_as_cited:{reference:string}[];issues:string[]};
-type ExplorerState={q:string;group:string;status:string;sort:string;category:string;issue:string;page:number;size:number;mode:'continuous'|'pages';loaded:number;auto:boolean};
+type AssessmentFacet='textual'|'fulfilment'|'evidence';
+type Claim={assessment:Record<AssessmentFacet,string>;id:string;title:string;source_group:string;research_status:string;scripture_as_cited:{reference:string}[];fulfilment_scripture_as_cited:{reference:string}[];issues:string[]};
+type ExplorerState={q:string;group:string;status:string;sort:string;category:string;issue:string;book:string;textual:string;fulfilment:string;evidence:string;page:number;size:number;mode:'continuous'|'pages';loaded:number;auto:boolean};
 const props=defineProps<{claims:Claim[];base:string}>();
-const defaults=():ExplorerState=>({q:'',group:'all',status:'all',sort:'source',category:'all',issue:'all',page:1,size:25,mode:'continuous',loaded:25,auto:true});
+const defaults=():ExplorerState=>({q:'',group:'all',status:'all',sort:'source',category:'all',issue:'all',book:'all',textual:'all',fulfilment:'all',evidence:'all',page:1,size:25,mode:'continuous',loaded:25,auto:true});
 const state=ref(defaults());
 const ready=ref(false);
 const restoringPosition=ref(false);
@@ -36,7 +37,12 @@ const autoLoading=computed({get:()=>state.value.auto,set:(auto:boolean)=>{
   writeUrl('push');
 }});
 
-type FacetKey='group'|'status'|'category'|'issue';
+type FacetKey='group'|'status'|'category'|'issue'|'book'|AssessmentFacet;
+const assessmentDimensions:{key:AssessmentFacet;name:string}[]=[
+  {key:'textual',name:'Textual support'},
+  {key:'fulfilment',name:'Fulfilment'},
+  {key:'evidence',name:'Evidential value'}
+];
 const filterDetails=ref<HTMLDetailsElement|null>(null);
 const filterSummary=ref<HTMLElement|null>(null);
 const activeFacets=computed(()=>{
@@ -46,6 +52,8 @@ const activeFacets=computed(()=>{
   if(s.status!=='all')facets.push({key:'status',name:'Status',value:label(s.status)});
   if(s.category!=='all')facets.push({key:'category',name:'Issue category',value:categories[s.category].label});
   if(s.issue!=='all')facets.push({key:'issue',name:'Issue',value:getIssue(s.issue).label});
+  if(s.book!=='all')facets.push({key:'book',name:'Cited book',value:bookLabel(s.book)});
+  for(const d of assessmentDimensions)if(s[d.key]!=='all')facets.push({key:d.key,name:d.name,value:d.name+': '+label(s[d.key])});
   return facets;
 });
 async function removeFacet(key:FacetKey){
@@ -65,25 +73,55 @@ function syncFilterLayout(){
   if(!wideFilters.matches&&filterDetails.value.contains(document.activeElement)&&document.activeElement!==filterSummary.value)return;
   filterDetails.value.open=wideFilters.matches;
 }
-const categoryOptions=Object.entries(categories);
-const issueOptions=computed(()=>Object.entries(issues).filter(([,i])=>state.value.category==='all'||i.category===state.value.category).sort(([,a],[,b])=>a.label.localeCompare(b.label)));
 function claimCategories(c:Claim){return [...new Set(c.issues.map(id=>getIssue(id).category))];}
-const groups=computed(()=>[{key:'all',name:'All claims',count:props.claims.length},...manifest.collections.map(g=>({key:g.key,name:g.short_name,count:props.claims.filter(c=>c.source_group===g.key).length}))]);
 const searchIndex=computed(()=>props.claims.map(c=>{
   const references=[...c.scripture_as_cited,...c.fulfilment_scripture_as_cited].map(s=>s.reference);
-  return {claim:c,references,haystack:normalizeSearch([c.id,c.title,...references,...c.issues.map(id=>getIssue(id).label)].join(' '))};
+  const books=[...new Set(references.map(citedBook).filter((b):b is string=>b!==null))];
+  return {claim:c,references,books,categories:claimCategories(c),haystack:normalizeSearch([c.id,c.title,...references,...c.issues.map(id=>getIssue(id).label)].join(' '))};
+}));
+const bookOptions=computed(()=>[...new Set(searchIndex.value.flatMap(entry=>entry.books))].sort((a,b)=>bookLabel(a).localeCompare(bookLabel(b))));
+const assessmentOptions=computed(()=>Object.fromEntries(assessmentDimensions.map(d=>[d.key,[...new Set(props.claims.map(c=>c.assessment[d.key]))].sort((a,b)=>label(a).localeCompare(label(b)))])) as Record<AssessmentFacet,string[]>);
+const queryMatches=computed(()=>{
+  const q=normalizeSearch(state.value.q),scripture=referenceQuery(q);
+  return searchIndex.value.filter(({references,haystack})=>!q||(scripture?references.some(r=>matchesReference(r,scripture)):haystack.includes(q)));
+});
+type Entry=(typeof searchIndex.value)[number];
+function matchesFacets(entry:Entry,s:ExplorerState){
+  const c=entry.claim;
+  return (s.group==='all'||c.source_group===s.group)&&
+    (s.status==='all'||c.research_status===s.status)&&
+    (s.category==='all'||entry.categories.includes(s.category))&&
+    (s.issue==='all'||c.issues.includes(s.issue))&&
+    (s.book==='all'||entry.books.includes(s.book))&&
+    assessmentDimensions.every(d=>s[d.key]==='all'||c.assessment[d.key]===s[d.key]);
+}
+// The candidate count predicts the actual selection, including the dependent
+// issue reset when switching to an incompatible issue category.
+function facetSelection(s:ExplorerState,key:FacetKey,value:string):ExplorerState {
+  const next={...s,[key]:value};
+  if(next.issue!=='all'&&next.category!=='all'&&getIssue(next.issue).category!==next.category)next.issue='all';
+  return next;
+}
+type Option={value:string;name:string;count:number};
+function options(key:FacetKey,allLabel:string,values:{value:string;name:string}[]):Option[]{
+  return [{value:'all',name:allLabel},...values].map(option=>{
+    const candidate=facetSelection(state.value,key,option.value);
+    return {...option,count:queryMatches.value.filter(entry=>matchesFacets(entry,candidate)).length};
+  });
+}
+const facetOptions=computed<Record<FacetKey,Option[]>>(()=>({
+  group:options('group','All claims',manifest.collections.map(g=>({value:g.key,name:g.short_name}))),
+  status:options('status','All statuses',['not_reviewed','draft','reviewed'].map(value=>({value,name:label(value)}))),
+  category:options('category','All categories',Object.entries(categories).map(([value,c])=>({value,name:c.label}))),
+  issue:options('issue','All issues',Object.entries(issues).filter(([,i])=>state.value.category==='all'||i.category===state.value.category).sort(([,a],[,b])=>a.label.localeCompare(b.label)).map(([value,i])=>({value,name:i.label}))),
+  book:options('book','All cited books',bookOptions.value.map(value=>({value,name:bookLabel(value)}))),
+  textual:options('textual','Any textual support',assessmentOptions.value.textual.map(value=>({value,name:label(value)}))),
+  fulfilment:options('fulfilment','Any fulfilment',assessmentOptions.value.fulfilment.map(value=>({value,name:label(value)}))),
+  evidence:options('evidence','Any evidential value',assessmentOptions.value.evidence.map(value=>({value,name:label(value)})))
 }));
 const filtered=computed(()=>{
   const s=state.value;
-  const q=normalizeSearch(s.q);
-  const scripture=referenceQuery(q);
-  const result=searchIndex.value.filter(({claim:c,references,haystack})=>
-    (s.group==='all'||c.source_group===s.group)&&
-    (s.status==='all'||c.research_status===s.status)&&
-    (s.category==='all'||claimCategories(c).includes(s.category))&&
-    (s.issue==='all'||c.issues.includes(s.issue))&&
-    (!q||(scripture?references.some(r=>matchesReference(r,scripture)):haystack.includes(q)))
-  ).map(entry=>entry.claim);
+  const result=queryMatches.value.filter(entry=>matchesFacets(entry,s)).map(entry=>entry.claim);
   if(s.sort==='title')result.sort((a,b)=>a.title.localeCompare(b.title));
   if(s.sort==='status'){const order:Record<string,number>={reviewed:0,draft:1,not_reviewed:2};result.sort((a,b)=>(order[a.research_status]??3)-(order[b.research_status]??3));}
   return result;
@@ -205,7 +243,7 @@ function binding<K extends keyof ExplorerState>(key:K){
     apply({[key]:value} as Partial<ExplorerState>);
   }});
 }
-const group=binding('group'),status=binding('status'),sort=binding('sort'),category=binding('category'),issue=binding('issue'),size=binding('size');
+const group=binding('group'),status=binding('status'),sort=binding('sort'),category=binding('category'),issue=binding('issue'),size=binding('size'),book=binding('book'),textual=binding('textual'),fulfilment=binding('fulfilment'),evidence=binding('evidence');
 const query=computed({get:()=>state.value.q,set:(value:string)=>{
   apply({q:value},searchEditing?'replace':'push');
   searchEditing=true;
@@ -228,6 +266,9 @@ function restore(){
     next.issue=i;
     if(next.category!=='all'&&getIssue(i).category!==next.category)next.category=getIssue(i).category;
   }
+  const b=p.get('book');
+  if(b&&bookOptions.value.includes(b))next.book=b;
+  for(const d of assessmentDimensions){const value=p.get(d.key);if(value&&assessmentOptions.value[d.key].includes(value))next[d.key]=value;}
   if(page&&/^[1-9]\d*$/.test(page)&&Number.isSafeInteger(Number(page)))next.page=Number(page);
   if(pageSize==='50')next.size=50;
   state.value=next;
@@ -283,15 +324,26 @@ async function goToPage(page:number){
         <summary ref="filterSummary" id="claim-filter-summary"><span>Filters &amp; sorting<span v-if="activeFacets.length"> ({{ activeFacets.length }})</span></span></summary>
         <div class="filter-panel-body">
           <div class="filter-grid">
-            <label for="claim-group">Collection<select id="claim-group" v-model="group"><option v-for="g in groups" :key="g.key" :value="g.key">{{ g.name }} ({{ g.count }})</option></select></label>
-            <label for="claim-status">Status<select id="claim-status" v-model="status"><option value="all">All statuses</option><option value="not_reviewed">Awaiting review</option><option value="draft">Draft analysis</option><option value="reviewed">Reviewed</option></select></label>
-            <label for="claim-issue-category">Issue category<select id="claim-issue-category" v-model="category"><option value="all">All categories</option><option v-for="[id,c] in categoryOptions" :key="id" :value="id">{{ c.label }}</option></select></label>
-            <label for="claim-issue">Specific issue<select id="claim-issue" v-model="issue"><option value="all">All issues</option><option v-for="[id,i] in issueOptions" :key="id" :value="id">{{ i.label }}</option></select></label>
+            <label for="claim-group">Collection<select id="claim-group" v-model="group"><option v-for="o in facetOptions.group" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
+            <label for="claim-status">Research status<select id="claim-status" v-model="status"><option v-for="o in facetOptions.status" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
+            <label for="claim-book">Cited biblical book<select id="claim-book" v-model="book"><option v-for="o in facetOptions.book" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
+            <label for="claim-issue-category">Issue category<select id="claim-issue-category" v-model="category"><option v-for="o in facetOptions.category" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
+            <label for="claim-issue">Specific issue<select id="claim-issue" v-model="issue"><option v-for="o in facetOptions.issue" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
             <label for="claim-sort">Sort by<select id="claim-sort" v-model="sort"><option value="source">Source order</option><option value="title">Title A–Z</option><option value="status">Research status</option></select></label>
             <label for="claim-browsing-mode">Browse<select id="claim-browsing-mode" v-model="browsingMode"><option value="continuous">Continuous</option><option value="pages">Pages</option></select></label>
             <label v-if="!continuous" for="claim-page-size">Per page<select id="claim-page-size" v-model.number="size"><option :value="25">25</option><option :value="50">50</option></select></label>
             <label v-if="continuous" class="auto-loading-control"><input id="claim-auto-loading" v-model="autoLoading" type="checkbox" /> Automatic loading</label>
           </div>
+          <fieldset class="assessment-filters">
+            <legend>Evidence assessment</legend>
+            <p class="facet-note">Three separate dimensions, not a combined score. Not assessed means research is pending for that dimension.</p>
+            <div class="filter-grid">
+            <label for="claim-textual">Textual support<select id="claim-textual" v-model="textual"><option v-for="o in facetOptions.textual" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
+            <label for="claim-fulfilment">Fulfilment<select id="claim-fulfilment" v-model="fulfilment"><option v-for="o in facetOptions.fulfilment" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
+            <label for="claim-evidence">Evidential value<select id="claim-evidence" v-model="evidence"><option v-for="o in facetOptions.evidence" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
+            </div>
+          </fieldset>
+          <p class="facet-note">Counts reflect the current search and other filters. Zero-count choices remain available. Cited books include both the claimant’s original and proposed fulfilment passages.</p>
           <div class="filter-panel-actions">
             <a class="text-button" :href="base+'methodology/issues/'">Issue glossary →</a>
             <button type="button" class="button button--secondary" @click="closeFilters">Done</button>
@@ -358,6 +410,9 @@ async function goToPage(page:number){
 .filter-grid select { display:block; width:100%; min-width:0; max-width:100%; margin-top:var(--space-1); min-height:var(--control-min-height); padding:var(--space-2); border:var(--border-default); border-radius:var(--radius-control); color:var(--text); background:var(--bg); font-size:var(--font-size-small); }
 .filter-grid .auto-loading-control { display:flex; align-items:center; gap:var(--space-2); min-height:var(--control-min-height); }
 .auto-loading-control input { width:1.2rem; height:1.2rem; flex-shrink:0; accent-color:var(--link); }
+.assessment-filters { border:0; border-top:var(--border-default); margin:var(--space-4) 0 0; padding:var(--space-2) 0 0; min-width:0; }
+.assessment-filters legend { padding-right:var(--space-2); color:var(--text); font-size:var(--font-size-meta); font-weight:650; }
+.facet-note { color:var(--muted); font-size:var(--font-size-meta); margin:var(--space-2) 0 var(--space-3); line-height:1.5; }
 .filter-panel-actions { display:flex; align-items:center; justify-content:space-between; gap:var(--space-2); margin-top:var(--space-3); }
 .active-filter-bar { display:flex; align-items:center; flex-wrap:wrap; gap:var(--space-1) var(--space-2); border-top:var(--border-default); padding-top:var(--space-2); }
 .active-filter-list { display:flex; flex-wrap:wrap; gap:var(--space-1) var(--space-2); list-style:none; margin:0; padding:0; min-width:0; }

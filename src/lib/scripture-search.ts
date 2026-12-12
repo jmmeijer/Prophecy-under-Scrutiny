@@ -28,6 +28,15 @@ function normalizeReference(value:string):string|null {
   const book=aliases.get(bookKey(match[1]));
   return book?book+' '+match[2]:null;
 }
+// Match only explicitly identified cited books, never infer contextual passages.
+export function citedBook(value:string):string|null {
+  const normalized=normalizeReference(value);
+  return normalized?.match(/^(.*?) \d/ )?.[1]??null;
+}
+export function bookLabel(book:string):string {
+  if(book==='psalm')return 'Psalms';
+  return book.replace(/\b[a-z]/g,c=>c.toUpperCase());
+}
 export function referenceQuery(value:string):string|null {
   const normalized=normalizeReference(value);
   return normalized&&/ \d+(?::\d+[a-z]?)?(?:-\d+(?::\d+[a-z]?)?)?$/.test(normalized)?normalized:null;
