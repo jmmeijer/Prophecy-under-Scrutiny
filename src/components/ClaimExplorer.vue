@@ -36,6 +36,35 @@ const autoLoading=computed({get:()=>state.value.auto,set:(auto:boolean)=>{
   writeUrl('push');
 }});
 
+type FacetKey='group'|'status'|'category'|'issue';
+const filterDetails=ref<HTMLDetailsElement|null>(null);
+const filterSummary=ref<HTMLElement|null>(null);
+const activeFacets=computed(()=>{
+  const s=state.value;
+  const facets:{key:FacetKey;name:string;value:string}[]=[];
+  if(s.group!=='all')facets.push({key:'group',name:'Collection',value:manifest.collections.find(c=>c.key===s.group)?.short_name??s.group});
+  if(s.status!=='all')facets.push({key:'status',name:'Status',value:label(s.status)});
+  if(s.category!=='all')facets.push({key:'category',name:'Issue category',value:categories[s.category].label});
+  if(s.issue!=='all')facets.push({key:'issue',name:'Issue',value:getIssue(s.issue).label});
+  return facets;
+});
+async function removeFacet(key:FacetKey){
+  searchEditing=false;
+  apply({[key]:'all'});
+  await nextTick();
+  // Removing the focused chip must leave focus in a predictable place.
+  filterSummary.value?.focus({preventScroll:true});
+}
+function closeFilters(){
+  if(filterDetails.value)filterDetails.value.open=false;
+  filterSummary.value?.focus({preventScroll:true});
+}
+let wideFilters:MediaQueryList|undefined;
+function syncFilterLayout(){
+  if(!filterDetails.value||!wideFilters)return;
+  if(!wideFilters.matches&&filterDetails.value.contains(document.activeElement)&&document.activeElement!==filterSummary.value)return;
+  filterDetails.value.open=wideFilters.matches;
+}
 const categoryOptions=Object.entries(categories);
 const issueOptions=computed(()=>Object.entries(issues).filter(([,i])=>state.value.category==='all'||i.category===state.value.category).sort(([,a],[,b])=>a.label.localeCompare(b.label)));
 function claimCategories(c:Claim){return [...new Set(c.issues.map(id=>getIssue(id).category))];}
@@ -211,6 +240,9 @@ function restore(){
 onMounted(()=>{
   originalScrollRestoration.value=history.scrollRestoration;
   history.scrollRestoration='manual';
+  wideFilters=matchMedia('(min-width: 64em)');
+  syncFilterLayout();
+  wideFilters.addEventListener('change',syncFilterLayout);
   ready.value=true;
   restore();
   window.addEventListener('popstate',restore);
@@ -222,6 +254,7 @@ onBeforeUnmount(()=>{
   window.removeEventListener('scroll',onScroll);
   window.removeEventListener('pagehide',savePosition);
   observer?.disconnect();
+  wideFilters?.removeEventListener('change',syncFilterLayout);
   if(scrollFrame)cancelAnimationFrame(scrollFrame);
   history.scrollRestoration=originalScrollRestoration.value;
 });
@@ -246,25 +279,33 @@ async function goToPage(page:number){
     <div class="explorer-controls">
       <label for="claim-search" class="field-label">Search the inventory</label>
       <div class="search-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="claim-search" v-model="query" @blur="endSearchEdit" @keydown.enter="endSearchEdit" type="search" placeholder="Search title, scripture, ID or issue…" /></div>
-      <div class="filters">
-        <div class="group-tabs" role="group" aria-label="Source group">
-          <button v-for="g in groups" :key="g.key" type="button" :aria-pressed="group===g.key" :class="{active:group===g.key}" @click="group=g.key">{{ g.name }} <span>{{ g.count }}</span></button>
+      <details ref="filterDetails" id="claim-filter-panel" class="claim-filter-panel">
+        <summary ref="filterSummary" id="claim-filter-summary"><span>Filters &amp; sorting<span v-if="activeFacets.length"> ({{ activeFacets.length }})</span></span></summary>
+        <div class="filter-panel-body">
+          <div class="filter-grid">
+            <label for="claim-group">Collection<select id="claim-group" v-model="group"><option v-for="g in groups" :key="g.key" :value="g.key">{{ g.name }} ({{ g.count }})</option></select></label>
+            <label for="claim-status">Status<select id="claim-status" v-model="status"><option value="all">All statuses</option><option value="not_reviewed">Awaiting review</option><option value="draft">Draft analysis</option><option value="reviewed">Reviewed</option></select></label>
+            <label for="claim-issue-category">Issue category<select id="claim-issue-category" v-model="category"><option value="all">All categories</option><option v-for="[id,c] in categoryOptions" :key="id" :value="id">{{ c.label }}</option></select></label>
+            <label for="claim-issue">Specific issue<select id="claim-issue" v-model="issue"><option value="all">All issues</option><option v-for="[id,i] in issueOptions" :key="id" :value="id">{{ i.label }}</option></select></label>
+            <label for="claim-sort">Sort by<select id="claim-sort" v-model="sort"><option value="source">Source order</option><option value="title">Title A–Z</option><option value="status">Research status</option></select></label>
+            <label for="claim-browsing-mode">Browse<select id="claim-browsing-mode" v-model="browsingMode"><option value="continuous">Continuous</option><option value="pages">Pages</option></select></label>
+            <label v-if="!continuous" for="claim-page-size">Per page<select id="claim-page-size" v-model.number="size"><option :value="25">25</option><option :value="50">50</option></select></label>
+            <label v-if="continuous" class="auto-loading-control"><input id="claim-auto-loading" v-model="autoLoading" type="checkbox" /> Automatic loading</label>
+          </div>
+          <div class="filter-panel-actions">
+            <a class="text-button" :href="base+'methodology/issues/'">Issue glossary →</a>
+            <button type="button" class="button button--secondary" @click="closeFilters">Done</button>
+          </div>
         </div>
-        <div class="select-fields">
-          <label for="claim-status">Status<select id="claim-status" v-model="status"><option value="all">All statuses</option><option value="not_reviewed">Awaiting review</option><option value="draft">Draft analysis</option><option value="reviewed">Reviewed</option></select></label>
-          <label for="claim-sort">Sort by<select id="claim-sort" v-model="sort"><option value="source">Source order</option><option value="title">Title A–Z</option><option value="status">Research status</option></select></label>
-          <button class="text-button" type="button" @click="clear">Clear filters</button>
-        </div>
+      </details>
+      <div v-if="activeFacets.length||query" class="active-filter-bar">
+        <ul v-if="activeFacets.length" class="active-filter-list" aria-label="Active filters">
+          <li v-for="facet in activeFacets" :key="facet.key">
+            <button type="button" class="active-filter" :data-filter="facet.key" :aria-label="'Remove '+facet.name+': '+facet.value" @click="removeFacet(facet.key)"><span>{{ facet.value }}</span><span aria-hidden="true">×</span></button>
+          </li>
+        </ul>
+        <button class="text-button clear-active-filters" type="button" @click="clear(); filterSummary?.focus({preventScroll:true})">Clear filters</button>
       </div>
-      <div class="issue-filter-row select-fields">
-        <label for="claim-issue-category">Issue category<select id="claim-issue-category" v-model="category"><option value="all">All categories</option><option v-for="[id,c] in categoryOptions" :key="id" :value="id">{{ c.label }}</option></select></label>
-        <label for="claim-issue">Specific issue<select id="claim-issue" v-model="issue"><option value="all">All issues</option><option v-for="[id,i] in issueOptions" :key="id" :value="id">{{ i.label }}</option></select></label>
-        <a class="text-button" :href="base+'methodology/issues/'">Issue glossary →</a>
-      </div>
-    </div>
-    <div class="explorer-browsing-controls">
-      <label for="claim-browsing-mode">Browse <select id="claim-browsing-mode" v-model="browsingMode"><option value="continuous">Continuous</option><option value="pages">Pages</option></select></label>
-      <label v-if="continuous" class="auto-loading-control"><input id="claim-auto-loading" v-model="autoLoading" type="checkbox" /> Automatic loading</label>
     </div>
     <div class="explorer-result-bar">
       <p ref="resultSummary" id="claim-results" class="result-count" tabindex="-1" aria-live="polite" :data-matching-count="filtered.length" :data-page="currentPage" :data-page-size="size" :data-browsing-mode="state.mode" :data-visible-count="visibleClaims.length">
@@ -272,7 +313,6 @@ async function goToPage(page:number){
         <template v-else>No matching claims</template>
         <span class="inventory-count"> · {{ claims.length }} total</span>
       </p>
-      <label v-if="!continuous" class="page-size-label" for="claim-page-size">Per page <select id="claim-page-size" v-model.number="size"><option :value="25">25</option><option :value="50">50</option></select></label>
     </div>
     <div v-if="filtered.length" class="table-wrap">
       <table class="claim-table">
@@ -288,7 +328,7 @@ async function goToPage(page:number){
         </tbody>
       </table>
     </div>
-    <div v-else class="empty-state"><h2>No matching claims</h2><p>Try a different search term or clear your filters.</p><button class="button button--secondary" type="button" @click="clear">Clear filters</button></div>
+    <div v-else class="empty-state"><h2>No matching claims</h2><p>Try a different search term or clear your filters.</p><button class="button button--secondary" type="button" @click="clear(); filterSummary?.focus({preventScroll:true})">Clear filters</button></div>
     <div v-if="continuous&&filtered.length" class="continuous-results-end" :data-auto-stop="atStop">
       <div v-if="canLoadMore" ref="sentinel" class="claim-load-sentinel" aria-hidden="true"></div>
       <p v-if="!canLoadMore">All {{ filtered.length }} matching claims displayed.</p>
@@ -307,19 +347,32 @@ async function goToPage(page:number){
 </template>
 
 <style scoped>
-.explorer-browsing-controls { display:flex; flex-wrap:wrap; align-items:center; gap:var(--space-2) var(--space-6); margin-top:var(--space-4); font-size:var(--font-size-meta); color:var(--muted); }
-.explorer-browsing-controls label { display:flex; align-items:center; gap:var(--space-2); }
-.explorer-browsing-controls select { min-height:var(--control-min-height); max-width:100%; padding:var(--space-1) var(--space-2); border:var(--border-default); border-radius:var(--radius-control); color:var(--text); background:var(--bg); }
-.auto-loading-control { min-height:var(--control-min-height); }
-.auto-loading-control input { width:1.2rem; height:1.2rem; accent-color:var(--link); }
+.explorer-controls { padding:var(--space-3); }
+.search-field { margin-bottom:var(--space-2); }
+.search-field input { min-height:var(--control-min-height); }
+.claim-filter-panel { border-top:var(--border-default); }
+.claim-filter-panel summary { cursor:pointer; padding:var(--space-2) var(--space-1); min-height:var(--control-min-height); color:var(--text); font-weight:650; font-size:var(--font-size-meta); }
+.filter-panel-body { padding-block:var(--space-2); }
+.filter-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap:var(--space-3); align-items:end; }
+.filter-grid label { display:block; min-width:0; color:var(--muted); font-size:var(--font-size-meta); font-weight:600; }
+.filter-grid select { display:block; width:100%; min-width:0; max-width:100%; margin-top:var(--space-1); min-height:var(--control-min-height); padding:var(--space-2); border:var(--border-default); border-radius:var(--radius-control); color:var(--text); background:var(--bg); font-size:var(--font-size-small); }
+.filter-grid .auto-loading-control { display:flex; align-items:center; gap:var(--space-2); min-height:var(--control-min-height); }
+.auto-loading-control input { width:1.2rem; height:1.2rem; flex-shrink:0; accent-color:var(--link); }
+.filter-panel-actions { display:flex; align-items:center; justify-content:space-between; gap:var(--space-2); margin-top:var(--space-3); }
+.active-filter-bar { display:flex; align-items:center; flex-wrap:wrap; gap:var(--space-1) var(--space-2); border-top:var(--border-default); padding-top:var(--space-2); }
+.active-filter-list { display:flex; flex-wrap:wrap; gap:var(--space-1) var(--space-2); list-style:none; margin:0; padding:0; min-width:0; }
+.active-filter-list li { margin:0; max-width:100%; min-width:0; }
+.active-filter { display:inline-flex; align-items:center; gap:var(--space-2); min-height:var(--control-min-height); max-width:100%; padding:var(--space-1) var(--space-2); border:var(--border-default); border-radius:var(--radius-control); background:var(--soft); color:var(--text); font-size:var(--font-size-meta); text-align:left; overflow-wrap:anywhere; }
+.active-filter:hover { text-decoration:underline; }
+.active-filter span:last-child { font-size:1.15rem; flex-shrink:0; }
+.clear-active-filters { min-height:var(--control-min-height); }
 .continuous-results-end { text-align:center; padding:var(--space-6) var(--space-2); color:var(--muted); font-size:var(--font-size-meta); }
 .claim-load-sentinel { height:1px; }
-.explorer-result-bar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:var(--space-2) var(--space-4); margin-block:var(--space-4) var(--space-2); }
+.explorer-result-bar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:var(--space-2) var(--space-4); margin-block:var(--space-3) var(--space-2); }
 .explorer-result-bar .result-count { margin:0; flex:1 1 13rem; }
 .inventory-count { white-space:nowrap; }
-.page-size-label { display:flex; align-items:center; gap:var(--space-2); font-size:var(--font-size-meta); color:var(--muted); }
-.page-size-label select { min-height:var(--control-min-height); padding:var(--space-1) var(--space-2); border:var(--border-default); border-radius:var(--radius-control); background:var(--bg); color:var(--text); }
 .claim-pagination { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:var(--space-3); padding-block:var(--space-6); font-size:var(--font-size-meta); }
 .claim-pagination button:disabled { opacity:.65; cursor:default; }
+@media(max-width:40em) { .filter-grid { grid-template-columns:minmax(0,1fr); } .explorer-controls { padding:var(--space-2); } }
 @media(max-width:24em) { .claim-pagination { gap:var(--space-2); } .claim-pagination .button { padding-inline:var(--space-2); } }
 </style>

@@ -141,6 +141,17 @@ try {
             const expected=name==='filtered'?claims.filter(c=>c.source_group==='messianic').length:claims.length;
             await page.waitForFunction(n=>document.querySelector('.explorer')?.dataset.ready==='true'&&document.querySelector('#claim-results')?.dataset.browsingMode==='continuous'&&Number(document.querySelector('#claim-results')?.dataset.matchingCount)===n&&document.querySelectorAll('.claim-table tbody tr').length===Math.min(n,25),expected,{timeout:30000});
           }
+          const toggle=page.locator('#theme-toggle');
+          const expectedIcon=colorScheme==='dark'?'sun':'moon';
+          assert.equal(await toggle.getAttribute('data-next-theme'),colorScheme==='dark'?'light':'dark');
+          assert.ok(await toggle.locator('[data-theme-icon="'+expectedIcon+'"]').isVisible(),'Wrong theme icon');
+          assert.equal(await toggle.locator('[data-theme-icon="'+(expectedIcon==='sun'?'moon':'sun')+'"]').isVisible(),false,'Both theme icons visible');
+          if(name==='claims'||name==='filtered'){
+            const panel=page.locator('#claim-filter-panel');
+            const wide=await page.evaluate(()=>matchMedia('(min-width: 64em)').matches);
+            assert.equal(await panel.getAttribute('open')!==null,wide,'Filter initial layout incorrect');
+            if(name==='filtered')assert.equal(await page.locator('.active-filter[data-filter="group"]').count(),1);
+          }
           const screen=await save(page,key);
           const navigation=await inspectNavigation(page);
           const entry={name,path,viewport,colorScheme,screen,...await inspect(page),navigation,keyboard:[],detailScreens:[],pageErrors:errors};
@@ -158,6 +169,13 @@ try {
           const expectedOrder=['Skip to content','Prophecy Under Scrutiny home',...(navigation.compact?[themeLabel,...destinations]:[...destinations,themeLabel])];
           assert.deepEqual(entry.keyboard.slice(0,7).map(x=>x.label),expectedOrder,'Header keyboard order');
           assert.ok(entry.keyboard.slice(0,7).every(x=>x.inViewport&&x.outline==='solid 2px'),'Header keyboard focus missing or obscured');
+          if((name==='claims'||name==='filtered')&&[320,390,1280].includes(viewport.width)){
+            const panel=page.locator('#claim-filter-panel');
+            if(await panel.getAttribute('open')===null)await panel.locator('summary').click();
+            await panel.scrollIntoViewIfNeeded();
+            entry.detailScreens.push(await save(page,key+'-filters-expanded'));
+            assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Expanded filters overflow');
+          }
           if(['assessment','figures','unreviewed'].includes(name)){
             const contents=page.locator('#claim-contents');
             const spacious=await page.evaluate(()=>matchMedia('(min-width: 70em) and (min-height: 32em)').matches);
@@ -205,9 +223,15 @@ try {
       await page.waitForFunction(()=>document.activeElement?.id==='main-content');
       await page.locator('#theme-toggle').focus();
       await page.locator('#theme-toggle').click();
+      assert.ok(await page.locator('#theme-toggle [data-theme-icon="sun"]').isVisible());
+      assert.equal(await page.locator('#theme-toggle [data-theme-icon="moon"]').isVisible(),false);
       await page.getByRole('navigation',{name:'Main navigation'}).getByRole('link',{name:'Sources',exact:true}).click();
       await page.waitForURL('**/sources/');
       assert.equal(await page.locator('html').getAttribute('data-theme'),'dark','Theme preference lost after navigation');
+      assert.ok(await page.locator('#theme-toggle [data-theme-icon="sun"]').isVisible());
+      await page.locator('#theme-toggle').focus();
+      await page.locator('#theme-toggle').press('Enter');
+      assert.ok(await page.locator('#theme-toggle [data-theme-icon="moon"]').isVisible());
       assert.equal(await page.locator('.site-header nav a[aria-current=page]').innerText(),'Sources');
       console.log('NAVIGATION INTERACTION '+viewport.width+'px passed');
     }finally{await context.close();}
