@@ -411,6 +411,31 @@ try {
       console.log('NAVIGATION ENLARGED TEXT '+viewport.width+'px passed');
     }finally{await context.close();}
   }
+
+  // Actual paginated PDFs are separate from the 120 screen configurations.
+  report.printDocuments=[];
+  const printContext=await browser.newContext({viewport:{width:1280,height:900},colorScheme:'dark'});
+  try{
+    const page=await printContext.newPage();
+    for(const [name,path] of [['claim','claims/MP-001/'],['figures','claims/LD-003/'],['messianic','research/messianic-interim-096/'],['last-days','research/last-days-synthesis/']]){
+      await page.goto(origin+prefix+path);
+      await page.locator('[data-print-research]').waitFor({state:'visible'});
+      await page.evaluate(()=>document.fonts.ready);
+      await page.evaluate(()=>window.dispatchEvent(new Event('beforeprint')));
+      await page.emulateMedia({media:'print'});
+      assert.equal(await page.locator('.site-header').isVisible(),false);
+      assert.ok(await page.locator('[data-citation-reference]').isVisible());
+      assert.ok(await page.locator('.print-url').isVisible());
+      const file='print-'+name+'.pdf';
+      const bytes=await page.pdf({path:new URL(file,output).pathname,format:'A4',printBackground:false,preferCSSPageSize:false,tagged:true});
+      assert.ok(new TextDecoder().decode(bytes.slice(0,5))==='%PDF-','Invalid PDF output');
+      assert.ok(bytes.length>10000,'Unexpectedly small print output');
+      report.printDocuments.push({name,file,bytes:bytes.length});
+      await page.emulateMedia({media:'screen'});
+      await page.evaluate(()=>window.dispatchEvent(new Event('afterprint')));
+      console.log('PRINT PDF '+name+' '+bytes.length+' bytes');
+    }
+  }finally{await printContext.close();}
 } finally {
   await browser?.close();
   await server.shutdown();

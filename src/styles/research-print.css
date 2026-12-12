@@ -1,0 +1,78 @@
+/* Only loaded on individual assessments and collection synthesis pages. */
+.print-only{display:none}
+.research-print-tools{margin-block:var(--space-2)}
+@page{size:auto;margin:17mm 16mm 18mm}
+@media print{
+  :root,:root[data-theme=dark],:root:not([data-theme]){
+    color-scheme:light!important;
+    --bg:#fff;--surface:#fff;--soft:#f4f4f4;--text:#172b3b;--muted:#414b52;--line:#c8c8c8;--link:#24516c;
+    --tag-bg:#fff;--tag-text:#172b3b;--draft-bg:#fff;--draft-text:#624b23;--review-bg:#fff;--review-text:#24495a;
+    --font-size-body:10.5pt;--font-size-article:11pt;--font-size-small:9.5pt;--font-size-meta:8.5pt;--font-size-caption:8pt;
+    --line-body:1.45;--line-article:1.52;
+    --control-min-height:0px;--control-button-height:0px;
+    scroll-padding-top:0!important;
+  }
+  html,body{background:#fff!important;color:var(--text);margin:0!important;padding:0!important;scroll-behavior:auto!important}
+  .site-header,.site-footer,.skip-link,.breadcrumbs,.claim-contents,.report-contents,
+  [data-print-research],[data-citation-controls],.criterion-permalink,
+  .criterion-drilldown,.issue-drilldown>p,.issue-drilldown>.claim-links,
+  .print-online-only,.research-print-tools noscript{display:none!important}
+  .main,.main--wide{width:auto!important;max-width:none!important;min-height:0!important;margin:0!important;padding:0!important}
+  .claim-detail-grid,.detail-grid,.detail-sidebar,.snapshot-report,.snapshot-heading,.research-article{
+    display:block!important;width:auto!important;max-width:none!important;min-width:0!important;margin-inline:0!important;overflow:visible!important
+  }
+  .page-heading{padding-left:9pt!important;margin:0 0 12pt!important;break-inside:avoid}
+  .page-heading h1,.claim-heading h1{font-size:23pt!important;line-height:1.15!important;max-width:none}
+  .research-article h2{font-size:16pt!important;margin:12pt 0 6pt}
+  .research-article h3{font-size:13pt!important;margin:9pt 0 4pt}
+  h1,h2,h3,h4,h5,summary,figcaption{break-after:avoid;page-break-after:avoid}
+  p,li,dd{orphans:3;widows:3}
+  .research-article section{padding-bottom:8pt;margin-bottom:12pt;break-inside:auto}
+  .research-article p{margin-block:4pt 7pt}
+  .research-note,.summary-panel,.scripture-panel,.conclusion,.claim-key-findings,.citation-body{background:#fff!important}
+  .summary-panel,.scripture-panel,.assessment-list>div,.verdict-card,.criterion-row,.case-fields>div{break-inside:avoid}
+  .scripture-comparison{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .scripture-comparison:has(> :only-child){grid-template-columns:1fr!important}
+  .assessment-list{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  .status-tag{border:1px solid var(--line);font-size:8pt}
+  .print-only{display:block!important}
+  .print-publication,.print-url{font:8.5pt/1.35 var(--sans);overflow-wrap:anywhere;margin:3pt 0!important;color:var(--muted)}
+  .citation-tools{margin:5pt 0;border:0;break-inside:avoid}
+  .citation-tools summary{display:none}
+  .citation-body{border:0;padding:0}
+  .citation-reference{font-size:8.5pt!important}
+  .citation-body>.fineprint{display:none}
+  /* CSS fallback for engines that implement ::details-content, including
+     Chromium with JavaScript disabled. The print events also open details. */
+  #criterion-review::details-content,.research-article details[data-issue]::details-content,
+  .figure-data::details-content,#all-issues::details-content,#criterion-table::details-content,
+  .print-expand::details-content,.citation-tools::details-content{content-visibility:visible!important;display:block!important;height:auto!important;overflow:visible!important}
+  .criterion-review summary,.report-details summary,.issue-drilldown summary,.figure-data summary{min-height:0!important;padding:3pt 0!important}
+  .issue-drilldown .row-label::before{content:none!important}
+  .research-figure,.report-figure{background:#fff!important;color:var(--text)!important;margin:10pt 0;padding:7pt;border:1px solid var(--line);break-inside:auto!important;overflow:visible!important}
+  .chart-live,.argument-live,.chart-dark{display:none!important}
+  .chart-static,.chart-light,.argument-static{display:block!important}
+  .chart-static svg{width:100%;height:auto;max-height:140mm;min-height:0!important}
+  .chart-stack,.argument-nodes,.concept-panels,.overlap-tree,.verdict-distribution{break-inside:avoid}
+  /* The argument is already shown in its static text representation. */
+  .argument-stack + .figure-data{display:none!important}
+  .figure-table-wrap{overflow:visible!important;max-width:none!important}
+  table{width:100%;table-layout:fixed;border-collapse:collapse;overflow-wrap:anywhere}
+  thead{display:table-header-group}
+  tr{break-inside:avoid}
+  .research-figure th,.research-figure td,.report-table th,.report-table td{min-width:0!important;padding:3pt!important;font-size:8.5pt!important}
+  .snapshot-report{--sat:#356080!important;--unc:#95651d!important;--not:#8a365b!important}
+  .report-track,.criterion-track,.legend-swatch,.bar-coverage,.bar-issue,[class*="segment-"]{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .report-track,.criterion-track{height:8pt}
+  .claim-links a,.source-links a,.report-sources a{min-height:0!important;padding:0!important;background:transparent!important;border:0!important;display:inline!important}
+  .claim-links{gap:2pt 6pt}
+  .case-fields,.overlap-branches{display:block!important}
+  .case-fields>div,.overlap-branches>li{margin-block:5pt}
+  .overlap-root::after,.overlap-branches>li::before{content:none!important}
+  .overlap-branches{border:0!important;padding:0 0 0 10pt!important;margin:5pt 0!important}
+  .overlap-branches>li{break-inside:avoid}
+  /* Include actual external addresses in the paper record, but avoid
+     expanding every internal navigation/claim link into a long URL. */
+  .research-article a[href^="http"]::after{content:" (" attr(href) ")";font:8pt/1.35 var(--sans);color:var(--muted);overflow-wrap:anywhere}
+  .research-article a{overflow-wrap:anywhere}
+}
