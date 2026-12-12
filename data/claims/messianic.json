@@ -17176,7 +17176,7 @@
     "source_group": "messianic",
     "source_number": 96,
     "title": "Jesus raised from death",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus raised from death.",
+    "source_claim_summary": "Entry 96 presents Psalm 30:3 as a prediction of Jesus' resurrection and cites Acts 2:32 as fulfilment. The row contains no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -17190,16 +17190,155 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A32&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Psalm 30 recounts the speaker's deliverance and thanksgiving. Healing in verse 2 and the plea against death in verse 9 support a recovery reading; even a literal past resurrection would not itself be a future prediction.",
+            "source_ids": [
+              "ps30_text",
+              "ps30_lemon"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The ancient Psalter precedes Christianity; the precise origin and occasion of Psalm 30 are uncertain. No pre-event identification of Jesus has been established.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps30_mathis"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The text does not identify a future Messiah, execution, burial or a return after actual death. The alternative reading explicitly permits preservation from death.",
+            "source_ids": [
+              "ps30_text",
+              "ps30_net"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A resurrection could in principle be assessed against reliable evidence of death and subsequent life; this psalm supplies no independently specified future event, person or failure conditions.",
+            "source_ids": [
+              "ps30_text",
+              "ps16_acts2"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Acts presents Peter's assertion of witnesses; Paul's earlier tradition attests resurrection belief and reported appearances. This is historical evidence of claims, but independent verification of death followed by restored bodily life is not established in this batch.",
+            "source_ids": [
+              "ps16_acts2",
+              "ps30_cor"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The theme of divine rescue from death is meaningful, but preservation or recovery does not establish correspondence to resurrection after death, and no prior messianic forecast is identified.",
+            "source_ids": [
+              "ps30_text",
+              "ps30_net",
+              "ps16_acts2"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Recovery from danger and gratitude are not distinctive forecasts of a miraculous future resurrection; the extraordinary character of the later claim cannot supply missing predictive specificity.",
+            "source_ids": [
+              "ps30_text",
+              "ps30_lemon"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Acts explicitly interprets Psalm 16, not Psalm 30, and Paul refers generally to scriptures. Scriptural shaping of resurrection interpretation is relevant; direct dependence of Acts 2:32 on Psalm 30:3 is not demonstrated.",
+            "source_ids": [
+              "ps16_acts2",
+              "ps30_cor",
+              "ps16_cuany"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "A predictive resurrection reading must account for the healing, plea to avoid death and alternate reading, not only death imagery. Augustine's later canonical reading does not establish prospective identification. The claimed resurrection overlaps MP-066 and MP-073.",
+            "source_ids": [
+              "messianic",
+              "ps30_text",
+              "ps30_augustine",
+              "ps16_acts2"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 30 is a thanksgiving for deliverance, recalling healing, distress and a plea against death; the exact nature of the original crisis is uncertain.",
+        "The NRSVUE footnote at verse 3 gives an alternative reading in which the speaker is kept from descending into the Pit.",
+        "Even if the speaker had literally returned from death, the verse recounts a deliverance rather than identifying a future Messiah or predicting his resurrection.",
+        "Acts 2:25–31 explicitly cites and interprets Psalm 16, not Psalm 30. Acts 2:32 is a resurrection assertion and witness claim, not an explicit fulfilment citation of this psalm.",
+        "Augustine interprets the psalm as concerning Christ and the Church's resurrection; this is significant later Christian reception, not a pre-event interpretation or independent confirmation."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 30",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2030&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 2:22–36",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%202%3A22-36&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15:3–8",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A3-8&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalm praises YHWH for deliverance and healing, recalls the speaker's previous confidence and distress, recalls a plea to avoid death, and celebrates restored joy and continued praise. Acts 2:32 reports Peter's proclamation that God raised Jesus and that the speakers are witnesses. The common theme of divine deliverance is genuine; the proposed predictive relationship is a separate question.",
+      "literary_historical_context": "Psalm 30 is an individual thanksgiving in literary form, with an invitation to communal praise. The superscription associates it with dedication and David, but does not establish a precise occasion or author. Mathis notes uncertain origins and subsequent individual and communal uses. LeMon describes distress at the boundary of death rather than likely literal resurrection in the original context. Verse 2 describes healing; verses 8–10 recall a prayer for rescue, including the question of what advantage there would be in death when dust cannot praise God. The final verses celebrate deliverance. The nature of the crisis is uncertain: it may have involved illness, enemies or both. The NRSVUE heading favors grave illness, but that heading is modern editorial interpretation rather than original scripture.",
+      "original_language": "The Hebrew הֶעֱלִיתָ (he'elita, brought up) and חִיִּיתַנִי (ḥiyyitani, kept me alive/restored me to life) in English verse 3 (Hebrew verse 4) describe the speaker's deliverance as accomplished. Nefesh can denote the person or life, rather than requiring a separately existing soul. According to the NET translation note, the written consonantal Ketiv refers to rescue from among those descending into the Pit; the traditional Qere refers to being kept alive so as not to descend. NRSVUE places the latter sense in its footnote. The former can sound like literal resurrection but does not require that interpretation; the latter explicitly favors prevention of death. Neither introduces a future messianic referent. The language of Acts 2:32 describes God raising Jesus; its surrounding narrative specifies his prior killing. No independent manuscript collation or full Septuagint analysis is claimed.",
+      "interpretation": "Three readings should be distinguished: rescue from a life-threatening crisis, an actual past return from death, and a prophetic anticipation of a future resurrection. The first is supported by the healing, plea against death and genre; the second is possible as a reading of the stronger death imagery but not established as historical occurrence. The third requires additional grounds for a future messianic speaker, beyond either of the first two. Later use of the psalm in Easter worship is an intelligible canonical application. Acts 2:25–31, however, quotes Psalm 16:8–11 and explicitly interprets that text as concerning the Messiah; verse 32 does not cite Psalm 30. MP-073 examines the Psalm 16 argument separately.",
+      "empirical_verification": "The resurrection claim is historical in form: death followed by restored life. Acts 2:22–36 states the killing, raising and witness claim in a narrated speech. The distinction between an author's representation of testimony and independently accessible testimony from each witness matters. First Corinthians 15:3–8 supplies earlier evidence of a received resurrection tradition and reported appearances, including Paul's own claim, rather than a record of observing the transition from death to life. The two texts are valuable evidence of early Christian belief and testimony; neither is excluded because of its religious character. This batch does not establish the reliability of each appearance, the precise relationship among traditions, or independent verification of death followed by restored bodily life. The broader resurrection historiography is beyond the scope of this passage-specific review.",
+      "logical_analysis": "A person being rescued from a lethal threat and a person being restored after death are distinguishable outcomes. A figurative description of the former cannot establish the latter without independent evidence. Even if the psalm recounts a genuine resurrection, an accomplished event described in a thanksgiving is not automatically a prediction of another event. Inferring a future messianic speaker from the later narrative and then treating the correspondence as independent evidence risks hindsight. Direct literary dependence of Acts 2:32 on Psalm 30:3 is not demonstrated; explicit use of Psalm 16 is documented. The same alleged resurrection supports earlier MP-066 and MP-073, so multiple passages cannot be counted as independent event verification.",
+      "counterargument": "Augustine's Exposition on Psalm 30 reads the poem in terms of resurrection and bodily renewal to immortality, encompassing Jesus and the Church. This gives the psalm a coherent Christian theological horizon rather than isolating a single phrase. Mathis likewise draws out Easter significance and recognizes the uncertain original occasion and later communal uses. A Christian advocate might argue for a divine authorial intention extending beyond the human speaker, or a prophetic past tense. Neither possibility can be excluded purely by grammar. But establishing a distinctive predictive intention would require evidence independent of the later Christological interpretation. The surrounding verses and alternate reading support a non-resurrection explanation of the original poem. Even the stronger literal-resurrection reading does not specify another future individual. Paul's general reference to scriptures and Acts' explicit Psalm 16 interpretation do not establish that Psalm 30 was the intended prediction.",
+      "conclusion": "Psalm 30:3 expresses gratitude for deliverance from death or deathlike distress. A literal resurrection reading is possible at the level of imagery, but a historical resurrection of the speaker is not established and the text does not identify a future messianic resurrection. Christian reception is meaningful; predictive fulfilment and evidential value are not demonstrated. This does not disprove Jesus' resurrection.",
+      "open_questions": [
+        "Original catalogue entry 96 and NRSVUE contexts accessed; no linked expanded note.",
+        "Exact original crisis and date uncertain. Ketiv/Qere distinction checked through indexed NET notes and NRSVUE footnote; no independent manuscript collation or comprehensive Septuagint comparison.",
+        "LeMon and Mathis consulted via indexed excerpts, not full commentary review. No full survey of resurrection historiography or pre-Christian reception of Psalm 30 was performed.",
+        "Psalm 16 is explicitly used in Acts 2 and treated separately in MP-073; no direct Psalm 30 dependence is asserted."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps16_acts2",
+        "ps16_cuany",
+        "ps30_text",
+        "ps30_net",
+        "ps30_hebrew",
+        "ps30_lemon",
+        "ps30_mathis",
+        "ps30_augustine",
+        "ps30_cor"
+      ]
+    },
+    "related_claims": [
+      "MP-066",
+      "MP-073",
+      "MP-060"
+    ],
+    "reviewed_on": "2026-12-12"
   },
   {
     "id": "MP-097",
