@@ -1,0 +1,27 @@
+---
+import {sitePath} from '../../lib/paths';
+interface Props {rows:{id:string;stage:string;title:string;counts:Record<string,number>;claim_ids_by_status:Record<string,string[]>}[];n:number;historical:boolean}
+const {rows,n,historical}=Astro.props;
+const statuses=['satisfied','uncertain','not_satisfied',...['not_applicable','missing'].filter(s=>rows.some(c=>(c.counts[s]??0)>0))];
+const statusLabels:Record<string,string>={satisfied:'Satisfied',uncertain:'Uncertain',not_satisfied:'Not satisfied',not_applicable:'Not applicable',missing:'Missing'};
+const stages=[{id:'prediction',title:'Prediction'},{id:'fulfilment',title:'Fulfilment'},{id:'evidence',title:'Evidential significance'}];
+const claimLink=(id:string)=>sitePath('claims/'+id+'/');
+---
+<figure class="report-figure" aria-labelledby="criterion-chart-title">
+        <figcaption id="criterion-chart-title">Recorded criterion statuses · {n} claims per row (100%)</figcaption>
+        <ul class="criterion-legend">{statuses.map(status=><li><span class:list={['legend-swatch','segment-'+status]} aria-hidden="true"></span>{statusLabels[status]}</li>)}</ul>
+        <div class="scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+        {stages.map(stage=><div class="criterion-stage"><h3>{stage.title}</h3>
+          {rows.filter(c=>c.stage===stage.id).map(c=><div class="criterion-row" data-criterion={c.id}>
+            <h4><a href={sitePath('methodology/#criterion-'+c.id)}>{c.id} · {c.title}</a></h4>
+            <div class="criterion-track" aria-hidden="true">{statuses.filter(s=>(c.counts[s]??0)>0).map(s=><span class:list={['segment-'+s]} data-segment={s} style={{width:((c.counts[s]??0)/n*100)+'%'}}></span>)}</div>
+            <dl class="criterion-counts">{statuses.map(s=><div><dt>{statusLabels[s]}</dt><dd data-status-count={s}>{(c.counts[s]??0)}</dd></div>)}</dl>
+            <details class="report-details criterion-drilldown"><summary>View {historical?'snapshot':'live'} claims by status</summary>
+              {statuses.map(s=><div class="status-membership" data-membership={s}><h5>{statusLabels[s]} ({(c.counts[s]??0)})</h5>{(c.claim_ids_by_status[s]??[]).length?<ul class="claim-links">{(c.claim_ids_by_status[s]??[]).map(id=><li><a href={claimLink(id)+(s==='missing'?'':'#criterion-'+c.id)}>{id}</a></li>)}</ul>:<p class="fineprint">No claims.</p>}</div>)}
+            </details>
+          </div>)}
+        </div>)}
+        <details class="report-details" id="criterion-table"><summary>View criterion count table</summary>
+          <table class="report-table"><caption>Recorded counts (denominator: {n} per criterion)</caption><thead><tr><th scope="col">Criterion</th>{statuses.map(s=><th scope="col">{statusLabels[s]}</th>)}</tr></thead><tbody>{rows.map(c=><tr><th scope="row">{c.id}</th>{statuses.map(s=><td>{(c.counts[s]??0)}</td>)}</tr>)}</tbody></table>
+        </details>
+      </figure>

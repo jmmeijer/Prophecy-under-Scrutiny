@@ -1,0 +1,15 @@
+---
+import {label} from '../../lib/presentation';
+interface Props {dimensions:{name:string;values:Record<string,number>}[];n:number}
+const {dimensions,n}=Astro.props;
+// Use visual roles only within each dimension, not a common score.
+const role=(status:string)=>['explicitly_supported','fulfilled','established'].includes(status)?'satisfied':status==='partial'?'uncertain':['not_assessed','missing','not_applicable'].includes(status)?'missing':'not_satisfied';
+---
+<figure class="report-figure" aria-labelledby="verdict-chart-title">
+ <figcaption id="verdict-chart-title">Recorded assessment dimensions · {n} claims per dimension</figcaption>
+ {dimensions.map(d=><div class="verdict-distribution" data-dimension={d.name}>
+  <h3>{d.name}</h3>
+  <div class="criterion-track" aria-hidden="true">{Object.entries(d.values).filter(([,count])=>count>0).map(([status,count])=><span class={'segment-'+role(status)} style={{width:(n?count/n*100:0)+'%'}}></span>)}</div>
+  <ul>{Object.entries(d.values).map(([status,count])=><li data-verdict-status={status} data-count={count}><span aria-hidden="true" class={'legend-swatch segment-'+role(status)}></span><span>{label(status)}</span><strong>{count} / {n}</strong></li>)}</ul>
+ </div>)}
+</figure>

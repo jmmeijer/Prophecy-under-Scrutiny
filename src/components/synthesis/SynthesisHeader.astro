@@ -1,0 +1,10 @@
+---
+interface Props {title:string;date:string;status:string;version:string;basis:string;range?:string;historical:boolean}
+const {title,date,status,version,basis,range,historical}=Astro.props;
+---
+<header class="page-heading snapshot-heading">
+    <p class="eyebrow">Collection report · <time datetime={date}>{date}</time></p>
+    <h1>{title}</h1>
+    <p class="snapshot-meta"><span class="status-tag" data-status={status}>Draft synthesis</span>{range&&<span>{range}</span>}<span>Evaluation standard v{version}</span></p>
+    <p class="fineprint">{historical?'Frozen research snapshot':'Dated report · live numerical summary'} · <a href={'https://github.com/jmmeijer/Prophecy-under-Scrutiny/commit/'+basis}>Basis commit <code>{basis.slice(0,8)}</code></a>. {historical?'Claim links lead to current records; the counts and claim memberships below are historical.':'Counts and claim memberships reflect current collection records; narrative examples reflect the report date.'}</p>
+  </header>

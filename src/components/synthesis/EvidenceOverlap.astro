@@ -1,0 +1,12 @@
+---
+import {sitePath} from '../../lib/paths';
+import data from '../../lib/claim-data';
+interface Props {examples:{title:string;passage:string;groups:{label:string;claim_ids:string[]}[];note:string;source_ids?:string[]}[]}
+const {examples}=Astro.props;
+const claimLink=(id:string)=>sitePath('claims/'+id+'/');
+---
+{examples.map((e,i)=><figure class="report-figure overlap-figure" data-overlap={i+1} aria-labelledby={'overlap-title-'+i}>
+        <figcaption id={'overlap-title-'+i}>{e.title}</figcaption>
+        <ul class="overlap-tree" aria-label="Shared passage and grouped claim records"><li><div class="overlap-root">{e.passage}</div><ul class="overlap-branches">{e.groups.map(g=><li><strong>{g.label}</strong><ul class="claim-links">{g.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul></li>)}</ul></li></ul>
+        <p>{e.note}</p>{!!e.source_ids?.length&&<><p class="fineprint">Cited sources</p><ul class="source-links">{e.source_ids.map(id=><li><a href={'#source-'+id}>{data.sources[id].title}</a></li>)}</ul></>}
+      </figure>)}

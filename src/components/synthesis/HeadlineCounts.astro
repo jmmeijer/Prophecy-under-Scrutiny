@@ -1,0 +1,8 @@
+---
+interface Props {cards:{label:string;count:number;key:string}[];n:number}
+const {cards,n}=Astro.props;
+---
+<div class="verdict-grid" aria-label="Recorded verdicts and temporal priority">
+        {cards.map(card=><div class="verdict-card" data-verdict={card.key} data-count={card.count}><strong>{card.count}<span> / {n}</span></strong><p>{card.label}</p></div>)}
+      </div>
+      <p class="fineprint">Three recorded verdict dimensions and one individual criterion, not a combined score or a count of successful predictions.</p>

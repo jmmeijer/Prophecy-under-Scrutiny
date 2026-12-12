@@ -1,0 +1,5 @@
+---
+interface Props {sections:string[][]}
+const {sections}=Astro.props;
+---
+<details class="report-contents"><summary>On this page</summary><nav aria-label="Synthesis sections"><ul>{sections.map(([id,title])=><li><a href={'#'+id}>{title}</a></li>)}</ul></nav></details>

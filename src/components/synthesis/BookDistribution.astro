@@ -1,0 +1,9 @@
+---
+interface Props {rows:{book:string;count:number}[];n:number}
+const {rows,n}=Astro.props;
+const pct=(count:number)=>n?(count/n*100).toFixed(1):'0.0';
+---
+<figure class="report-figure" aria-labelledby="book-chart-title">
+        <figcaption id="book-chart-title">First-cited prophecy books · {n} claims</figcaption>
+        <table class="report-table book-table"><thead><tr><th scope="col">Book</th><th scope="col">Count</th><th scope="col">Share</th></tr></thead><tbody>{rows.map(b=><tr><th scope="row">{b.book}</th><td>{b.count}</td><td>{pct(b.count)}%</td></tr>)}</tbody></table>
+      </figure>

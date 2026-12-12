@@ -215,14 +215,14 @@ try {
             assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Claim contents introduced horizontal overflow');
             if(name!=='unreviewed')entry.detailScreens.push(await save(page,key+'-findings'));
           }
-          if(name==='messianic-synthesis'){
-            assert.equal(await page.locator('[data-issue-row]:visible').count(),10);
+          if(name==='messianic-synthesis'||name==='last-days-synthesis'){
+            assert.equal(await page.locator('[data-issue-row]:visible').count(),Math.min(10,await page.locator('[data-issue-row]').count()));
             assert.equal(await page.locator('[data-criterion]').count(),9);
             const measurements=await page.evaluate(()=>{
               const rgb=s=>s.match(/[\d.]+/g).slice(0,3).map(Number);
               const lum=c=>c.map(x=>x/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);
               const ratio=(a,b)=>{const x=lum(rgb(a)),y=lum(rgb(b));return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);};
-              return [...document.querySelectorAll('.criterion-track [data-segment],.legend-swatch')].map(el=>{
+              return [...document.querySelectorAll('#criteria .criterion-track [data-segment],#criteria .legend-swatch')].map(el=>{
                 const figure=el.closest('.report-figure'),r=el.getBoundingClientRect();
                 return {ratio:ratio(getComputedStyle(el).backgroundColor,getComputedStyle(figure).backgroundColor),width:r.width};
               });
@@ -233,7 +233,7 @@ try {
             const encodings=await page.evaluate(()=>{
               const names=['satisfied','uncertain','not_satisfied'];
               return names.map(name=>{
-                const swatch=document.querySelector('.legend-swatch.segment-'+name);
+                const swatch=document.querySelector('#criteria .legend-swatch.segment-'+name);
                 const style=el=>{const s=getComputedStyle(el);return [s.backgroundColor,s.backgroundImage,s.backgroundSize];};
                 return {name,legend:style(swatch),segments:[...document.querySelectorAll('.criterion-track [data-segment="'+name+'"]')].map(style)};
               });
@@ -247,7 +247,7 @@ try {
               await page.locator('#'+section).scrollIntoViewIfNeeded();
               entry.detailScreens.push(await save(page,key+'-'+section));
             }
-            await page.locator('#all-issues summary').first().press('Enter');
+            if(await page.locator('#all-issues').count())await page.locator('#all-issues summary').first().press('Enter');
             await page.locator('[data-criterion="F1"] .criterion-drilldown summary').press('Enter');
             await page.locator('#criterion-table summary').press('Enter');
             assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Expanded synthesis overflow');
