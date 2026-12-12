@@ -165,6 +165,12 @@ try {
             assert.ok(search.y+search.height<=viewport.height+1,'Homepage search must be in the first viewport');
             assert.equal(await page.locator('.collection-entry').count(),3);
           }
+          if(name==='research'){
+            assert.equal(await page.locator('[data-report]').count(),2);
+            assert.equal(await page.locator('[data-collection-coverage]').count(),3);
+            assert.equal(await page.locator('main a[href*="/claims/MP-"],main a[href*="/claims/LD-"],main a[href*="/claims/FT-"]').count(),0);
+            assert.ok(await page.evaluate(()=>document.querySelector('#collection-reports').getBoundingClientRect().top<document.querySelector('#research-coverage').getBoundingClientRect().top),'Reports must precede coverage');
+          }
           const screen=await save(page,key);
           const navigation=await inspectNavigation(page);
           const entry={name,path,viewport,colorScheme,screen,...await inspect(page),navigation,keyboard:[],detailScreens:[],pageErrors:errors};
@@ -182,6 +188,16 @@ try {
           const expectedOrder=['Skip to content','Prophecy Under Scrutiny home',...(navigation.compact?[themeLabel,...destinations]:[...destinations,themeLabel])];
           assert.deepEqual(entry.keyboard.slice(0,7).map(x=>x.label),expectedOrder,'Header keyboard order');
           assert.ok(entry.keyboard.slice(0,7).every(x=>x.inViewport&&x.outline==='solid 2px'),'Header keyboard focus missing or obscured');
+          if(name==='research'){
+            assert.ok(!entry.overflow,'Research index overflow');
+            assert.equal(entry.contrast.distinctFlags,0,'Research index contrast warning');
+            if([320,390,1280].includes(viewport.width)){
+              for(const section of ['research-coverage','research-patterns','individual-research']){
+                await page.locator('#'+section).scrollIntoViewIfNeeded();
+                entry.detailScreens.push(await save(page,key+'-'+section));
+              }
+            }
+          }
           if(name==='home'&&[320,390,1280].includes(viewport.width)){
             await page.locator('#collections-heading').scrollIntoViewIfNeeded();
             entry.detailScreens.push(await save(page,key+'-collections'));

@@ -1,16 +1,135 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import {sitePath} from '../lib/paths';
-import {label} from '../lib/presentation';
+import {getIssue} from '../lib/issues';
 import data from '../lib/claim-data';
 import interim from '../../data/research/messianic-interim-096.json';
-const analyses=data.claims.filter(c=>c.analysis);
+import lastDays from '../../data/research/last-days-synthesis.json';
+const statuses=[{key:'draft',name:'Draft analyses'},{key:'reviewed',name:'Reviewed'},{key:'not_reviewed',name:'Awaiting review'}] as const;
+const totals=(claims:typeof data.claims)=>({
+  total:claims.length,
+  draft:claims.filter(c=>c.research_status==='draft').length,
+  reviewed:claims.filter(c=>c.research_status==='reviewed').length,
+  not_reviewed:claims.filter(c=>c.research_status==='not_reviewed').length
+});
+const all=totals(data.claims);
+const groups=data.collections.map(g=>({...g,...totals(data.claims.filter(c=>c.source_group===g.key))}));
+const assessed=data.claims.filter(c=>c.research_status==='draft'||c.research_status==='reviewed');
+const pct=(n:number,total:number)=>total?(100*n/total).toFixed(1):'0.0';
+const explorer=(params:Record<string,string>={})=>sitePath('claims/'+(Object.keys(params).length?'?'+new URLSearchParams(params).toString():''));
+const issueRows=[...new Set(assessed.flatMap(c=>c.assessment.issues))].map(id=>({
+  id,label:getIssue(id).label,
+  count:assessed.filter(c=>c.assessment.issues.includes(id)).length
+})).sort((a,b)=>b.count-a.count||a.label.localeCompare(b.label));
+// Counts exclude awaiting-review records; both draft and reviewed status links
+// are provided separately because the explorer has a single status facet.
+const issueLinks=(id:string)=>statuses.filter(s=>s.key!=='not_reviewed').map(s=>({
+  ...s,count:assessed.filter(c=>c.research_status===s.key&&c.assessment.issues.includes(id)).length
+})).filter(s=>s.count>0);
+const reports=[
+  {title:interim.title,status:interim.status,date:interim.date,path:'research/messianic-interim-096/',scope:interim.scope.assessed+' of '+interim.scope.total+' claims assessed · '+interim.scope.first_claim+'–'+interim.scope.last_claim,description:'Recorded verdicts, criterion distributions, case studies and shared evidence.',kind:'Frozen research snapshot',link:'Read interim synthesis'},
+  {title:lastDays.title,status:lastDays.status,date:lastDays.date,path:'research/last-days-synthesis/',scope:'Complete Last Days claimant inventory',description:'Collection-wide outcomes, component-level correspondence, overlapping predictions and recurring methodological issues.',kind:'Dated report · live numerical summary',link:'Read synthesis'}
+].sort((a,b)=>b.date.localeCompare(a.date)||a.title.localeCompare(b.title));
 ---
 <BaseLayout title="Research">
-  <header class="page-heading"><p class="eyebrow">From the research desk</p><h1>Research</h1><p class="lead">Detailed investigations, textual analysis, independent evidence and open questions.</p></header>
-  <p class="fineprint">Drafts are explicitly marked. The research remains open to correction and further evidence.</p>
-  <section aria-labelledby="collection-reports"><h2 id="collection-reports">Collection reports</h2><div class="group-grid"><a class="editorial-card research-card" href={sitePath('research/messianic-interim-096/')}><span class="status-tag" data-status={interim.status}>Draft snapshot · {interim.date}</span><h3>{interim.title}</h3><p>{interim.scope.assessed} of {interim.scope.total} claims assessed · {interim.scope.first_claim}–{interim.scope.last_claim}. Recorded verdicts, criterion distributions, case studies and shared evidence.</p><span class="read-more">Read interim synthesis →</span></a><a class="editorial-card research-card" href={sitePath('research/last-days-synthesis/')}><span class="status-tag" data-status="draft">Draft synthesis</span><h3>Last Days prophecy claims</h3><p>Collection-wide outcomes, component-level correspondence, overlapping predictions and recurring methodological issues.</p><span class="read-more">Read synthesis →</span></a></div></section>
-  <h2>Individual claim analyses</h2>
-  <div class="group-grid">{analyses.map(c=><a class="editorial-card research-card" href={sitePath('claims/'+c.id+'/')}><span class="status-tag" data-status={c.research_status}>{label(c.research_status)}</span><p class="eyebrow">{c.id} · {c.scripture_as_cited[0]?.reference}</p><h2>{c.title}</h2><p>{c.analysis?.text_summary}</p><span class="read-more">Read analysis →</span></a>)}</div>
-  {analyses.length===0&&<p>No research analyses are available yet.</p>}
+  <header class="page-heading research-index-heading">
+    <p class="eyebrow">From the research desk</p><h1>Research</h1>
+    <p class="lead">Collection syntheses, research coverage and recurring methodological questions.</p>
+    <p class="fineprint">Drafts are explicitly marked. The research remains open to correction and further evidence.</p>
+  </header>
+  <div class="research-index">
+    <section aria-labelledby="collection-reports" class="research-index-section">
+      <h2 id="collection-reports">Collection reports</h2>
+      <p class="section-intro">Read the published syntheses for findings, evidence limitations and detailed case studies. Report dates are not dates of independent review.</p>
+      <div class="report-index-list">
+        {reports.map(r=><article class="report-index-entry" data-report={r.path}>
+          <div class="report-index-meta"><span class="status-tag" data-status={r.status}>Draft synthesis</span><time datetime={r.date}>{r.date}</time><span>{r.kind}</span></div>
+          <h3><a href={sitePath(r.path)}>{r.title}</a></h3>
+          <p class="report-index-scope">{r.scope}</p><p>{r.description}</p>
+          <a class="report-index-read" aria-label={r.link+': '+r.title} href={sitePath(r.path)}>{r.link} →</a>
+        </article>)}
+      </div>
+    </section>
+    <section aria-labelledby="research-coverage" class="research-index-section">
+      <h2 id="research-coverage">Research coverage</h2>
+      <p class="section-intro"><strong>{assessed.length} of {all.total}</strong> inventoried claims have draft or reviewed research ({pct(assessed.length,all.total)}%). This is live build-time coverage, not the coverage at a report's historical basis commit.</p>
+      <div class="coverage-overall" aria-label="All collections research status">
+        {statuses.map(s=><a data-total-status={s.key} data-count={all[s.key]} href={explorer({status:s.key})}><strong>{all[s.key]}</strong><span>{s.name}</span></a>)}
+      </div>
+      <div class="collection-coverage">
+        {groups.map(g=><article class="coverage-row" data-collection-coverage={g.key}>
+          <h3><a href={explorer({group:g.key})}>{g.name}</a></h3>
+          <p class="coverage-label"><strong>{g.draft+g.reviewed} / {g.total} assessed</strong><span>{pct(g.draft+g.reviewed,g.total)}%</span></p>
+          <div class="coverage-track" aria-hidden="true">
+            {g.draft>0&&<span class="coverage-draft" style={{width:pct(g.draft,g.total)+'%'}}></span>}
+            {g.reviewed>0&&<span class="coverage-reviewed" style={{width:pct(g.reviewed,g.total)+'%'}}></span>}
+          </div>
+          <ul class="coverage-statuses">{statuses.map(s=><li><a data-coverage-status={s.key} data-count={g[s.key]} href={explorer({group:g.key,status:s.key})}>{g[s.key]} {s.name.toLowerCase()}</a></li>)}</ul>
+        </article>)}
+      </div>
+      <p class="research-note">These are claim-record counts, not counts of distinct predictions, independent evidence units or successful fulfilments. Draft analysis is not completed review. Collections are claimant-supplied inventories, not representative samples of all biblical prophecy.</p>
+    </section>
+    <section aria-labelledby="research-patterns" class="research-index-section">
+      <h2 id="research-patterns">Recurring methodological issues</h2>
+      <p class="section-intro">Explore issue tags in the {assessed.length} draft or reviewed claim records across all collections. Counts are nonexclusive and do not measure error severity or statistical independence. See the collection reports for interpretation in context.</p>
+      {issueRows.length>0?<figure class="pattern-figure" aria-labelledby="pattern-caption">
+        <figcaption id="pattern-caption">Most frequently recorded issues · {assessed.length} assessed claims</figcaption>
+        <div class="pattern-scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+        <ol class="pattern-list">{issueRows.slice(0,10).map(row=><li data-pattern={row.id} data-count={row.count}>
+          <div class="pattern-label"><a href={sitePath('methodology/issues/#issue-'+row.id)}>{row.label}</a><strong>{row.count} · {pct(row.count,assessed.length)}%</strong></div>
+          <div class="pattern-track" aria-hidden="true"><span style={{width:pct(row.count,assessed.length)+'%'}}></span></div>
+          <div class="pattern-links">{issueLinks(row.id).map(s=><a data-pattern-status={s.key} data-count={s.count} href={explorer({issue:row.id,status:s.key})}>{s.count} {s.key==='draft'?'draft':'reviewed'} claims →</a>)}</div>
+        </li>)}</ol>
+      </figure>:<p>No issue tags are recorded on assessed claims yet.</p>}
+      <p><a href={sitePath('methodology/issues/')}>Browse all methodological issue definitions →</a></p>
+      <p class="fineprint">The top ten are ranked by frequency, with alphabetical ordering for ties. These live aggregates do not replace the frozen counts in dated syntheses.</p>
+    </section>
+    <section aria-labelledby="individual-research" class="research-index-section research-tools">
+      <h2 id="individual-research">Investigate individual claims</h2>
+      <p>Use the Claim Explorer for individual assessments, scripture references, evidence filters and full research-text search. Every claim remains accessible there, including those awaiting review.</p>
+      <div class="actions"><a class="button button--primary" href={explorer()}>Open Claim Explorer</a><a class="button button--secondary" href={explorer({status:'draft'})}>Read draft analyses</a></div>
+      <p class="fineprint">For the criteria used to assess these claims, see the <a href={sitePath('methodology/#evaluation-standard')}>evaluation standard</a> and <a href={sitePath('sources/')}>source registry</a>.</p>
+    </section>
+  </div>
 </BaseLayout>
+<style>
+.research-index-heading,.research-index{max-width:var(--width-prose);margin-inline:auto}
+.research-index-section{padding-block:var(--space-5);border-top:var(--border-default)}
+.research-index-section h2{margin:0 0 var(--space-2)}
+.section-intro{color:var(--muted);max-width:var(--width-prose);margin-block:var(--space-2) var(--space-4)}
+.report-index-list{border-bottom:var(--border-default)}
+.report-index-entry{padding-block:var(--space-4);border-top:var(--border-default)}
+.report-index-meta{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2) var(--space-3);color:var(--muted);font-size:var(--font-size-meta)}
+.report-index-entry h3{margin-block:var(--space-2);font-size:clamp(1.2rem,2.4vw,1.5rem)}
+.report-index-entry p{margin-block:var(--space-1)}
+.report-index-scope{font-weight:600;font-size:var(--font-size-small)}
+.report-index-read{display:inline-flex;align-items:center;min-height:var(--control-min-height)}
+.coverage-overall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-2);margin-block:var(--space-4)}
+.coverage-overall a{display:flex;flex-direction:column;justify-content:center;min-height:var(--control-min-height);min-width:0;padding:var(--space-2);border:var(--border-default);background:var(--surface);text-decoration:none;color:var(--text);overflow-wrap:anywhere}
+.coverage-overall a:hover span{text-decoration:underline}
+.coverage-overall strong{font:1.75rem/1.2 var(--serif);font-variant-numeric:tabular-nums}
+.coverage-overall span{font-size:var(--font-size-meta);color:var(--link)}
+.collection-coverage{border-block:var(--border-default)}
+.coverage-row{padding-block:var(--space-4);border-bottom:var(--border-default)}
+.coverage-row:last-child{border-bottom:0}
+.coverage-row h3{margin:0 0 var(--space-2)}
+.coverage-label,.pattern-label{display:flex;align-items:baseline;justify-content:space-between;gap:var(--space-2);font-size:var(--font-size-small);margin-block:var(--space-1)}
+.coverage-label span,.pattern-label strong{white-space:nowrap;font-variant-numeric:tabular-nums}
+.coverage-track,.pattern-track{height:.75rem;display:flex;width:100%;border:1px solid var(--line);background:var(--soft);overflow:hidden}
+.coverage-track span,.pattern-track span{height:100%;display:block;flex-shrink:0}
+.coverage-draft,.pattern-track span{background:var(--link)}
+.coverage-reviewed{background:var(--link);background-image:repeating-linear-gradient(135deg,transparent 0 4px,var(--surface) 4px 5px)}
+.coverage-statuses{list-style:none;padding:0;margin:var(--space-2) 0 0;display:flex;flex-wrap:wrap;gap:0 var(--space-3)}
+.coverage-statuses li{margin:0}
+.coverage-statuses a,.pattern-links a{display:inline-flex;align-items:center;min-height:var(--control-min-height);font-size:var(--font-size-meta)}
+.pattern-figure{margin:var(--space-4) 0;padding:var(--space-3);border:var(--border-default);background:var(--surface)}
+.pattern-figure figcaption{font-weight:650;margin-bottom:var(--space-3)}
+.pattern-scale{display:flex;justify-content:space-between;font-size:var(--font-size-caption);color:var(--muted)}
+.pattern-list{list-style:none;padding:0;margin:0}
+.pattern-list li{border-bottom:var(--border-default);padding-block:var(--space-2);margin:0}
+.pattern-list li:last-child{border-bottom:0}
+.pattern-label a{min-width:0;overflow-wrap:anywhere}
+.pattern-links{display:flex;flex-wrap:wrap;gap:0 var(--space-3)}
+.research-tools .actions{margin-block:var(--space-3)}
+@media(max-width:24em){.coverage-overall strong{font-size:1.45rem}.coverage-overall{gap:var(--space-1)}.pattern-figure{padding:var(--space-2)}.pattern-label{font-size:var(--font-size-meta)}}
+</style>
