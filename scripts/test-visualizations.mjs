@@ -78,7 +78,7 @@ try{
     await verifyResults(page,claims.map(c=>c.id));
     assert.equal(new URL(page.url()).search,'');
     await noOverflow(page);
-    await page.goto(base+'claims/?group=messianic');
+    await page.goto(base+'claims/?group=messianic&mode=pages');
     const messianicIds=claims.filter(c=>c.source_group==='messianic').map(c=>c.id);
     await verifyResults(page,messianicIds);
     await page.locator('.claim-pagination button').last().click();
@@ -111,6 +111,54 @@ try{
     assert.equal(new URL(page.url()).searchParams.has('status'),false);
     await noOverflow(page);
     console.log('Verified shareable search, exact paginated result membership, history and empty state at '+viewport.width+'px.');
+    // Continuous browsing is default; auto batches never skip or duplicate rows.
+    await page.goto(base+'claims/?group=messianic');
+    await verifyResults(page,messianicIds);
+    assert.equal(await page.locator('#claim-browsing-mode').inputValue(),'continuous');
+    const loaded=async count=>page.waitForFunction(({ids,count})=>{
+      const summary=document.querySelector('#claim-results');
+      const actual=[...document.querySelectorAll('.claim-table tbody tr')].map(r=>r.dataset.claimId);
+      return document.querySelector('.explorer')?.dataset.ready==='true'&&summary?.dataset.browsingMode==='continuous'&&Number(summary.dataset.matchingCount)===ids.length&&JSON.stringify(actual)===JSON.stringify(ids.slice(0,count));
+    },{ids:messianicIds,count});
+    const approachEnd=()=>page.locator('.claim-load-sentinel').evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+    for(const count of [50,75,100]){
+      await approachEnd();
+      await loaded(count);
+    }
+    assert.equal(await page.locator('.continuous-results-end').getAttribute('data-auto-stop'),'true');
+    await approachEnd();
+    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+    await loaded(100);
+    assert.equal(new URL(page.url()).searchParams.get('loaded'),'100');
+    // Explicit continuation from the stopping point restores focus to the first new result.
+    await page.getByRole('button',{name:'Load 25 more claims'}).click();
+    await loaded(125);
+    assert.equal(await page.evaluate(()=>document.activeElement?.closest('tr')?.dataset.claimId),messianicIds[100]);
+    await page.locator('#claim-auto-loading').uncheck();
+    await approachEnd();
+    await loaded(125);
+    assert.equal(new URL(page.url()).searchParams.get('auto'),'0');
+    // Return to a result below the initial batch, with the same row and viewport offset.
+    const returning=page.locator('.claim-table tr[data-claim-id="'+messianicIds[110]+'"] .claim-title a');
+    await returning.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+    const rowOffset=await returning.evaluate(el=>el.closest('tr').getBoundingClientRect().top);
+    await returning.click();
+    await page.waitForURL('**/claims/'+messianicIds[110]+'/');
+    await page.goBack();
+    await loaded(125);
+    await page.waitForFunction(({id,offset})=>{
+      const row=document.querySelector('tr[data-claim-id="'+id+'"]');
+      return row&&Math.abs(row.getBoundingClientRect().top-offset)<8;
+    },{id:messianicIds[110],offset:rowOffset});
+    await page.reload();await loaded(125);
+    await page.locator('#claim-browsing-mode').selectOption('pages');
+    await verifyResults(page,messianicIds);
+    assert.equal(new URL(page.url()).searchParams.get('mode'),'pages');
+    await page.locator('#claim-browsing-mode').selectOption('continuous');
+    await loaded(25);
+    await noOverflow(page);
+    console.log('Verified continuous batches, stopping point, manual loading, return position and browsing-mode switch at '+viewport.width+'px.');
     await page.goto(base+'claims/MP-001/');
     assert.ok(await page.locator('#key-findings').isVisible());
     assert.ok(await page.locator('#assessment').isVisible());
