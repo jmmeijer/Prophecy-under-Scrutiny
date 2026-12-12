@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-096",
+  "figures": [
+    {
+      "id": "mp096-deliverance-resurrection",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Deliverance from death versus resurrection after death",
+      "caption": "The Hebrew reading traditions and literary context allow rescue from mortal danger; even literal past resurrection would not establish a future messianic prediction. Acts expressly quotes Psalm 16, a separate claim.",
+      "description": "Compares the textual readings, literary functions and evidential implications of Psalm 30 and the cited resurrection proclamation.",
+      "source_ids": [
+        "ps30_text",
+        "ps30_net",
+        "ps30_lemon",
+        "ps16_acts2",
+        "ps30_augustine",
+        "ps30_cor"
+      ],
+      "columns": [
+        "Text or reading",
+        "What it describes",
+        "Evidential distinction"
+      ],
+      "rows": [
+        [
+          "Psalm 30:2, 8–10",
+          "Healing and plea against death",
+          "Supports recovery from danger"
+        ],
+        [
+          "Psalm 30:3 — Ketiv (NET note)",
+          "Rescue from among those descending to the Pit",
+          "Death imagery; literal death not established"
+        ],
+        [
+          "Psalm 30:3 — Qere (NET note)",
+          "Preservation from descending into the Pit",
+          "Prevention of death"
+        ],
+        [
+          "Acts 2:22–32",
+          "Killing and subsequent raising of Jesus",
+          "Narrated witness assertion; explicitly invokes Psalm 16"
+        ],
+        [
+          "1 Corinthians 15:3–8",
+          "Resurrection tradition and appearances",
+          "Early testimony; not direct observation of the transition"
+        ],
+        [
+          "Augustine, Exposition",
+          "Resurrection of Christ and Church",
+          "Later theological reception"
+        ]
+      ]
+    }
+  ]
+}
