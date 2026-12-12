@@ -94,11 +94,11 @@ console.log('Verified reading order, summary fallback and contextual reference p
 // The separately generated public index must cover the current canonical inventory.
 const researchIndexPath=new URL('../dist/claims/search-index.json',import.meta.url);
 const researchIndexText=await Deno.readTextFile(researchIndexPath);
-const researchIndex=JSON.parse(researchIndexText);
-assert.equal(researchIndex.version,1);
-assert.deepEqual(researchIndex.records.map(r=>r.id),claims.map(c=>c.id),'Research index inventory mismatch');
+const researchTextIndex=JSON.parse(researchIndexText);
+assert.equal(researchTextIndex.version,1);
+assert.deepEqual(researchTextIndex.records.map(r=>r.id),claims.map(c=>c.id),'Research index inventory mismatch');
 for(const [i,c] of claims.entries()){
-  const sections=researchIndex.records[i].sections;
+  const sections=researchTextIndex.records[i].sections;
   const page=await Deno.readTextFile(new URL('../dist/claims/'+c.id+'/index.html',import.meta.url));
   for(const section of sections){
     assert.ok(typeof section.text==='string'&&section.text.trim(),'Empty research text '+c.id);
@@ -113,4 +113,4 @@ for(const [i,c] of claims.entries()){
   }
 }
 assert.ok(!explorer.includes('exclusive maternity'),'Full analysis text embedded in explorer HTML');
-console.log('Verified public research search index: '+researchIndex.records.length+' claims, '+new TextEncoder().encode(researchIndexText).length+' uncompressed bytes.');
+console.log('Verified public research search index: '+researchTextIndex.records.length+' claims, '+new TextEncoder().encode(researchIndexText).length+' uncompressed bytes.');
