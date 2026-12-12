@@ -14,6 +14,15 @@ const server=Deno.serve({hostname:'127.0.0.1',port:0,onListen:()=>{}},async req=
 });
 let browser;
 const base='http://127.0.0.1:'+server.addr.port+prefix;
+async function verifyResults(page,expectedIds,number=1,size=25){
+  await page.waitForFunction(({ids,number,size})=>{
+    const summary=document.querySelector('#claim-results');
+    const actual=[...document.querySelectorAll('.claim-table tbody tr')].map(r=>r.dataset.claimId);
+    return document.querySelector('.explorer')?.dataset.ready==='true'&&
+      Number(summary?.dataset.matchingCount)===ids.length&&Number(summary?.dataset.page)===number&&Number(summary?.dataset.pageSize)===size&&
+      JSON.stringify(actual)===JSON.stringify(ids.slice((number-1)*size,number*size));
+  },{ids:expectedIds,number,size});
+}
 async function noOverflow(page){const over=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);assert.equal(over,false,'Page exceeds viewport width');}
 async function ready(page,id,kind){
   const fig=page.locator('#'+id);await fig.scrollIntoViewIfNeeded();
@@ -56,21 +65,52 @@ try{
     await page.waitForFunction(()=>document.querySelector('#claim-issue')?.value==='circular_reasoning');
     const registry=JSON.parse(await Deno.readTextFile(new URL('../data/methodological-issues.json',import.meta.url)));
     const claims=(await readClaims()).claims;
-    const expected=claims.filter(c=>c.assessment.issues.includes('circular_reasoning')).length;
-    await page.waitForFunction(n=>document.querySelectorAll('.claim-table tbody tr').length===n,expected);
-    assert.ok(expected>0);
+    const expected=claims.filter(c=>c.assessment.issues.includes('circular_reasoning')).map(c=>c.id);
+    assert.ok(expected.length>0);
+    await verifyResults(page,expected);
     await page.locator('#claim-issue-category').selectOption('measurement');
     await page.waitForFunction(()=>document.querySelector('#claim-issue')?.value==='all');
-    const categoryCount=claims.filter(c=>c.assessment.issues.some(id=>registry.issues[id].category==='measurement')).length;
-    await page.waitForFunction(n=>document.querySelectorAll('.claim-table tbody tr').length===n,categoryCount);
+    const categoryIds=claims.filter(c=>c.assessment.issues.some(id=>registry.issues[id].category==='measurement')).map(c=>c.id);
+    await verifyResults(page,categoryIds);
+    assert.equal(new URL(page.url()).searchParams.get('category'),'measurement');
+    assert.equal(new URL(page.url()).searchParams.has('issue'),false);
     await page.locator('.explorer-controls button.text-button').click();
-    await page.waitForFunction(n=>document.querySelectorAll('.claim-table tbody tr').length===n,claims.length);
+    await verifyResults(page,claims.map(c=>c.id));
+    assert.equal(new URL(page.url()).search,'');
     await noOverflow(page);
     await page.goto(base+'claims/?group=messianic');
-    const messianicCount=claims.filter(c=>c.source_group==='messianic').length;
-    await page.waitForFunction(n=>document.querySelectorAll('.claim-table tbody tr').length===n,messianicCount);
-    await page.locator('#claim-search').fill('Galatians 4:4-5');
-    await page.waitForFunction(n=>[...document.querySelectorAll('.claim-table tbody tr')].some(r=>r.textContent.includes('MP-001'))&&document.querySelectorAll('.claim-table tbody tr').length<n,messianicCount);
+    const messianicIds=claims.filter(c=>c.source_group==='messianic').map(c=>c.id);
+    await verifyResults(page,messianicIds);
+    await page.locator('.claim-pagination button').last().click();
+    await verifyResults(page,messianicIds,2);
+    assert.equal(new URL(page.url()).searchParams.get('page'),'2');
+    await page.goBack();await verifyResults(page,messianicIds);
+    await page.goForward();await verifyResults(page,messianicIds,2);
+    await page.reload();await verifyResults(page,messianicIds,2);
+    await page.locator('#claim-page-size').selectOption('50');
+    await verifyResults(page,messianicIds,1,50);
+    assert.equal(new URL(page.url()).searchParams.get('size'),'50');
+    assert.equal(new URL(page.url()).searchParams.has('page'),false);
+    await page.locator('#claim-status').selectOption('draft');
+    const draftIds=claims.filter(c=>c.source_group==='messianic'&&c.research_status==='draft').map(c=>c.id);
+    await verifyResults(page,draftIds,1,50);
+    await page.goBack();await verifyResults(page,messianicIds,1,50);
+    const search=page.locator('#claim-search');
+    await search.fill('Galatians 4:4-5');
+    await page.waitForFunction(()=>[...document.querySelectorAll('.claim-table tbody tr')].some(r=>r.dataset.claimId==='MP-001')&&Number(document.querySelector('#claim-results')?.dataset.matchingCount)<356);
+    const fullReferenceIds=await page.locator('.claim-table tbody tr').evaluateAll(rows=>rows.map(r=>r.dataset.claimId));
+    await search.fill('Gal 4:4–5');
+    await verifyResults(page,fullReferenceIds,1,50);
+    assert.equal(new URL(page.url()).searchParams.get('q'),'Gal 4:4–5');
+    await page.reload();await verifyResults(page,fullReferenceIds,1,50);
+    await page.locator('#claim-search').fill('nonexistent-claim-fixture-xyz');
+    await verifyResults(page,[],1,50);
+    assert.ok(await page.locator('.empty-state').isVisible());
+    await page.goto(base+'claims/?group=messianic&page=999999&size=50&status=invalid');
+    await verifyResults(page,messianicIds,Math.ceil(messianicIds.length/50),50);
+    assert.equal(new URL(page.url()).searchParams.has('status'),false);
+    await noOverflow(page);
+    console.log('Verified shareable search, exact paginated result membership, history and empty state at '+viewport.width+'px.');
     await page.goto(base+'claims/MP-001/');
     assert.ok(await page.locator('#key-findings').isVisible());
     assert.ok(await page.locator('#assessment').isVisible());
@@ -172,7 +212,12 @@ try{
   }
   assert.deepEqual(errors,[],'Browser page errors');
   const nojs=await browser.newContext({viewport:{width:390,height:844},javaScriptEnabled:false,colorScheme:'dark',reducedMotion:'reduce'});
-  const staticPage=await nojs.newPage();await staticPage.goto(base+'claims/LD-003/');
+  const staticPage=await nojs.newPage();
+  await staticPage.goto(base+'claims/');
+  const allClaims=(await readClaims()).claims;
+  assert.equal(await staticPage.locator('.static-claim-index li a').count(),allClaims.length,'Complete no-JS inventory missing');
+  assert.equal(await staticPage.locator('.explorer').isVisible(),false,'Inert explorer visible without JavaScript');
+  await staticPage.goto(base+'claims/LD-003/');
   assert.ok(await staticPage.locator('#ld003-connectivity .chart-dark svg').isVisible(),'Static dark chart unavailable');
   assert.ok(await staticPage.locator('#ld003-possibility .argument-static').isVisible(),'Static argument unavailable');
   await staticPage.locator('#ld003-connectivity summary').click();assert.ok(await staticPage.locator('#ld003-connectivity table').isVisible());

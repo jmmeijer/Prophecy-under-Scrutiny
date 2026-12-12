@@ -6,6 +6,8 @@ on:
       - 'src/layouts/**'
       - 'src/pages/claims/**'
       - 'src/components/Brand.astro'
+      - 'src/components/ClaimExplorer.vue'
+      - 'src/lib/scripture-search.ts'
       - 'scripts/audit-ui.mjs'
       - '.github/workflows/ui-audit.yml'
   workflow_dispatch:
