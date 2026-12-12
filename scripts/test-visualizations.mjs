@@ -71,6 +71,63 @@ try{
     await verifyResults(page,homeClaims.filter(c=>c.source_group==='messianic').map(c=>c.id));
     await page.goto(base);
     console.log('Verified homepage discovery, counts, featured selection and search at '+viewport.width+'px.');
+
+    // Frozen synthesis: exact data mapping, keyboard drilldowns, theme and back navigation.
+    await page.goto(base+'research/');
+    await page.locator('a[href$="research/messianic-interim-096/"]').click();
+    await page.waitForURL('**/research/messianic-interim-096/');
+    const snapshot=JSON.parse(await Deno.readTextFile(new URL('../data/research/messianic-interim-096.json',import.meta.url)));
+    const statusOrder=['satisfied','uncertain','not_satisfied'];
+    assert.equal(await page.locator('[data-coverage="assessed"]').innerText(),String(snapshot.scope.assessed));
+    assert.deepEqual(await page.locator('.verdict-card').evaluateAll(rows=>rows.map(r=>Number(r.dataset.count))),[96,0,0,95]);
+    assert.equal(await page.locator('[data-issue-row]:visible').count(),10);
+    await page.locator('#all-issues summary').first().press('Enter');
+    assert.equal(await page.locator('[data-issue-row]:visible').count(),snapshot.statistics.issues.length);
+    for(const issue of snapshot.statistics.issues){
+      const row=page.locator('[data-issue-row="'+issue.id+'"]');
+      assert.equal(Number(await row.getAttribute('data-count')),issue.count);
+      assert.deepEqual(await row.locator('.claim-links a').evaluateAll(els=>els.map(e=>e.textContent)),issue.claim_ids);
+    }
+    const firstIssue=page.locator('[data-issue-row]').first();
+    await firstIssue.locator('summary').press('Enter');
+    assert.ok(await firstIssue.locator('.claim-links a').first().isVisible());
+    assert.equal(await firstIssue.locator('summary').evaluate(e=>document.activeElement===e),true);
+    for(const c of snapshot.statistics.criteria){
+      const row=page.locator('[data-criterion="'+c.id+'"]');
+      assert.deepEqual(await row.locator('[data-status-count]').evaluateAll(els=>els.map(e=>[e.dataset.statusCount,Number(e.textContent)])),statusOrder.map(s=>[s,c.counts[s]]));
+      assert.deepEqual(await row.locator('[data-segment]').evaluateAll(els=>els.map(e=>e.dataset.segment)),statusOrder.filter(s=>c.counts[s]>0));
+      for(const s of statusOrder)assert.deepEqual(await row.locator('[data-membership="'+s+'"] a').evaluateAll(els=>els.map(e=>e.textContent)),c.claim_ids_by_status[s]);
+    }
+    assert.equal(await page.locator('[data-case]').count(),snapshot.case_studies.length);
+    assert.equal(await page.locator('[data-overlap]').count(),snapshot.overlap_examples.length);
+    for(const [i,e] of snapshot.overlap_examples.entries()){
+      assert.deepEqual(await page.locator('[data-overlap="'+(i+1)+'"] .overlap-branches>li').evaluateAll(els=>els.map(e=>({label:e.querySelector('strong').textContent,claim_ids:[...e.querySelectorAll('a')].map(a=>a.textContent)}))),e.groups);
+    }
+    await page.locator('#criterion-table summary').press('Enter');
+    assert.equal(await page.locator('#criterion-table tbody tr:visible').count(),9);
+    await page.locator('[data-criterion="F1"] .criterion-drilldown summary').press('Enter');
+    const drill=page.locator('[data-criterion="F1"] [data-membership="satisfied"] a').first();
+    const href=await drill.getAttribute('href');
+    await drill.press('Enter');
+    await page.waitForURL(url=>url.pathname+url.hash===new URL(href,base).pathname+new URL(href,base).hash);
+    assert.ok(await page.locator('#criterion-F1').isVisible());
+    await page.goBack();
+    await page.waitForURL('**/research/messianic-interim-096/');
+    await page.goForward();
+    await page.waitForURL(url=>url.hash==='#criterion-F1');
+    await page.goBack();
+    await page.locator('.case-study .source-links a').first().click();
+    await page.waitForURL(url=>url.hash.startsWith('#source-'));
+    assert.ok(await page.locator(new URL(page.url()).hash).isVisible());
+    await page.locator('#theme-toggle').focus();await page.locator('#theme-toggle').press('Enter');
+    assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+    await noOverflow(page);
+    await page.locator('#theme-toggle').press('Enter');
+    await page.goto(base+'research/last-days-synthesis/');
+    assert.ok(await page.locator('#outcomes').isVisible());
+    await noOverflow(page);
+    console.log('Verified frozen messianic synthesis drilldowns and preserved Last Days route at '+viewport.width+'px.');
+    await page.goto(base);
     const standardLink=page.locator('.home-standard a[href*="methodology/#evaluation-standard"]');
     assert.equal(await standardLink.count(),1,'Homepage evaluation standard link missing');
     await standardLink.click();
@@ -388,6 +445,12 @@ try{
   assert.deepEqual(errors,[],'Browser page errors');
   const nojs=await browser.newContext({viewport:{width:390,height:844},javaScriptEnabled:false,colorScheme:'dark',reducedMotion:'reduce'});
   const staticPage=await nojs.newPage();
+  await staticPage.goto(base+'research/messianic-interim-096/');
+  await staticPage.locator('[data-criterion="E3"] .criterion-drilldown summary').press('Enter');
+  assert.equal(await staticPage.locator('[data-criterion="E3"] [data-membership="not_satisfied"] a:visible').count(),96);
+  await staticPage.locator('#criterion-table summary').press('Enter');
+  assert.equal(await staticPage.locator('#criterion-table tbody tr:visible').count(),9);
+  await noOverflow(staticPage);
   await staticPage.goto(base);
   await staticPage.locator('#home-search-query').fill('MP-001');
   await staticPage.getByRole('button',{name:'Search claims',exact:true}).click();

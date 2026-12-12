@@ -130,3 +130,42 @@ for(const key of new Set(claims.map(c=>c.source_group))){
 assert.ok(homeHtml.includes('id="home-search-query" name="q"'),'Missing native homepage search');
 assert.ok(homeHtml.indexOf('id="collections-heading"')<homeHtml.indexOf('id="home-standard-title"'),'Discovery must precede methodology detail');
 console.log('Verified homepage discovery links, data-derived progress and featured assessments.');
+
+const interim=JSON.parse(await Deno.readTextFile(new URL('../data/research/messianic-interim-096.json',import.meta.url)));
+const interimHtml=await Deno.readTextFile(new URL('../dist/research/messianic-interim-096/index.html',import.meta.url));
+const snapshotIds=new Set(interim.scope.claim_ids),allIds=new Set(claims.map(c=>c.id));
+const sourceRegistry=JSON.parse(await Deno.readTextFile(new URL('../data/sources.json',import.meta.url)));
+const statusOrder=['satisfied','uncertain','not_satisfied'];
+const denominator=interim.statistics.denominator;
+assert.equal(interim.scope.assessed,96);assert.equal(interim.scope.total,356);assert.equal(interim.scope.unreviewed,260);
+assert.equal((100*interim.scope.assessed/interim.scope.total).toFixed(1),'27.0');
+assert.equal(snapshotIds.size,denominator);assert.equal(interim.scope.claim_ids.length,denominator);
+for(const id of snapshotIds)assert.ok(allIds.has(id),'Unknown snapshot claim '+id);
+for(const values of Object.values(interim.statistics.verdicts))assert.equal(Object.values(values).reduce((a,b)=>a+b,0),denominator);
+assert.deepEqual(interim.statistics.criteria.map(c=>c.id),['P1','P2','P3','P4','F1','F2','E1','E2','E3']);
+for(const c of interim.statistics.criteria){
+  const ids=statusOrder.flatMap(s=>{assert.equal(c.claim_ids_by_status[s].length,c.counts[s]);return c.claim_ids_by_status[s];});
+  assert.equal(ids.length,denominator);assert.equal(new Set(ids).size,denominator);
+  assert.ok(ids.every(id=>snapshotIds.has(id)));
+  assert.ok(interimHtml.includes('data-criterion="'+c.id+'"'));
+}
+for(const [id,expected] of Object.entries({F1:[2,38,56],F2:[1,19,76],E2:[0,48,48],E3:[0,0,96]}))assert.deepEqual(statusOrder.map(s=>interim.statistics.criteria.find(c=>c.id===id).counts[s]),expected);
+assert.deepEqual([...interim.statistics.issues].sort((a,b)=>b.count-a.count).slice(0,3).map(i=>i.count),[94,81,72]);
+for(const issue of interim.statistics.issues){
+  assert.ok(issueRegistry.issues[issue.id]);assert.equal(issue.count,issue.claim_ids.length);
+  assert.equal(new Set(issue.claim_ids).size,issue.count);assert.ok(issue.claim_ids.every(id=>snapshotIds.has(id)));
+  assert.ok(interimHtml.includes('data-issue-row="'+issue.id+'"'));
+}
+assert.equal(interim.scope.book_counts.reduce((a,b)=>a+b.count,0),denominator);
+for(const row of [...interim.findings,...interim.case_studies,...interim.counterarguments,...interim.overlap_examples.flatMap(e=>e.groups)]){
+  assert.ok((row.claim_ids??row.ids).every(id=>snapshotIds.has(id)));
+}
+for(const id of new Set([...interim.case_studies,...interim.overlap_examples].flatMap(r=>r.source_ids))){
+  assert.ok(sourceRegistry[id],'Missing source '+id);
+  assert.ok(interimHtml.includes('id="source-'+id+'"'),'Missing synthesis source entry '+id);
+  assert.ok(interimHtml.includes('href="#source-'+id+'"'),'Missing source drilldown '+id);
+}
+for(const id of ['summary','issues','criteria','coverage','findings','case-studies','overlap','counterarguments','limitations','conclusion','sources'])assert.ok(interimHtml.includes('id="'+id+'"'),'Missing synthesis section '+id);
+assert.ok(interimHtml.includes(interim.basis_commit));assert.ok(interimHtml.includes('data-quality-status="proposed_not_performed"'));
+assert.ok(researchIndex.includes('research/messianic-interim-096/'));
+console.log('Verified frozen messianic synthesis counts, partitions, issue mappings, sources and routes.');

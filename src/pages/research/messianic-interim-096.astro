@@ -1,0 +1,202 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {sitePath} from '../../lib/paths';
+import {getIssue} from '../../lib/issues';
+import data from '../../lib/claim-data';
+import report from '../../../data/research/messianic-interim-096.json';
+
+const {scope,statistics}=report;
+const n=statistics.denominator;
+const pct=(count:number,total=n)=>(100*count/total).toFixed(1);
+const statuses=['satisfied','uncertain','not_satisfied'] as const;
+const statusLabels={satisfied:'Satisfied',uncertain:'Uncertain',not_satisfied:'Not satisfied'};
+const stages=[{id:'prediction',title:'Prediction'},{id:'fulfilment',title:'Fulfilment'},{id:'evidence',title:'Evidential significance'}];
+const issues=[...statistics.issues].sort((a,b)=>b.count-a.count);
+const p2=statistics.criteria.find(c=>c.id==='P2')!;
+const cards=[
+  {label:'Interpretive extension',count:statistics.verdicts.textual_support.interpretive_extension,key:'textual'},
+  {label:'Demonstrated fulfilment',count:(statistics.verdicts.fulfilment as Record<string,number>).fulfilled??0,key:'fulfilment'},
+  {label:'Evidential value established',count:(statistics.verdicts.evidential_value as Record<string,number>).established??0,key:'evidence'},
+  {label:'Temporal priority satisfied (P2)',count:p2.counts.satisfied,key:'temporal'}
+];
+const claimLink=(id:string)=>sitePath('claims/'+id+'/');
+const sourceIds=[...new Set([...report.case_studies,...report.overlap_examples].flatMap(c=>c.source_ids))];
+const sections=[['summary','Executive summary'],['issues','Methodological issues'],['criteria','Nine criteria'],['coverage','Coverage context'],['findings','Findings'],['case-studies','Case studies'],['overlap','Evidence overlap'],['counterarguments','Counterarguments'],['limitations','Limitations and proposed audit'],['conclusion','Conclusion'],['sources','Source references']];
+---
+<BaseLayout title={report.title}>
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={sitePath('research/')}>Research</a><span aria-hidden="true">/</span><span aria-current="page">Messianic interim synthesis</span></nav>
+  <header class="page-heading snapshot-heading">
+    <p class="eyebrow">Collection report · <time datetime={report.date}>{report.date}</time></p>
+    <h1>{report.title}</h1>
+    <p class="snapshot-meta"><span class="status-tag" data-status={report.status}>Draft synthesis</span><span>{scope.first_claim}–{scope.last_claim}</span><span>Evaluation standard v{report.evaluation_version}</span></p>
+    <p class="fineprint">Frozen research snapshot · <a href={'https://github.com/jmmeijer/Prophecy-under-Scrutiny/commit/'+report.basis_commit}>Basis commit <code>{report.basis_commit.slice(0,8)}</code></a>. Claim links lead to current records; the counts and claim memberships below are historical.</p>
+  </header>
+  <details class="report-contents"><summary>On this page</summary><nav aria-label="Synthesis sections"><ul>{sections.map(([id,title])=><li><a href={'#'+id}>{title}</a></li>)}</ul></nav></details>
+  <article class="research-article snapshot-report">
+    <section id="summary" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Executive summary</h2>
+      <p>{report.summary}</p>
+      <figure class="report-figure" aria-labelledby="coverage-title">
+        <figcaption id="coverage-title">Snapshot coverage · {scope.assessed} of {scope.total} assessed ({pct(scope.assessed,scope.total)}%)</figcaption>
+        <div class="report-track" aria-hidden="true"><span class="bar-coverage" style={{width:pct(scope.assessed,scope.total)+'%'}}></span></div>
+        <dl class="coverage-counts"><div><dt>Assessed (draft)</dt><dd data-coverage="assessed">{scope.assessed}</dd></div><div><dt>Unreviewed at snapshot</dt><dd data-coverage="unreviewed">{scope.unreviewed}</dd></div><div><dt>Total collection</dt><dd data-coverage="total">{scope.total}</dd></div></dl>
+        <p class="fineprint">{scope.selection}</p>
+      </figure>
+      <div class="verdict-grid" aria-label="Recorded verdicts and temporal priority">
+        {cards.map(card=><div class="verdict-card" data-verdict={card.key} data-count={card.count}><strong>{card.count}<span> / {n}</span></strong><p>{card.label}</p></div>)}
+      </div>
+      <p class="fineprint">Three recorded verdict dimensions and one individual criterion, not a combined score or a count of successful predictions.</p>
+      <details class="report-details"><summary>Recorded verdict distributions</summary><dl class="verdict-distributions">{Object.entries(statistics.verdicts).map(([dimension,values])=><div><dt>{dimension.replaceAll('_',' ')}</dt><dd><ul>{Object.entries(values).map(([status,count])=><li>{status.replaceAll('_',' ')}: {count} / {n}</li>)}</ul></dd></div>)}</dl></details>
+    </section>
+    <section id="issues" aria-labelledby="issues-heading">
+      <h2 id="issues-heading">Methodological issues</h2>
+      <p>{statistics.issue_count_rule}</p>
+      <figure class="report-figure" aria-labelledby="issue-chart-title">
+        <figcaption id="issue-chart-title">Issue frequency · percentage of {n} assessed claims</figcaption>
+        <div class="scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+        { [issues.slice(0,10),issues.slice(10)].map((rows,i)=><div class="issue-list-part">
+          {i===0?<ol class="issue-rows">{rows.map(issue=><li data-issue-row={issue.id} data-count={issue.count}>
+            <details class="issue-drilldown"><summary><span class="row-label">{getIssue(issue.id).label}</span><strong>{issue.count} · {pct(issue.count)}%</strong><span class="report-track" aria-hidden="true"><span class="bar-issue" style={{width:(issue.count/n*100)+'%'}}></span></span></summary>
+              <p class="fineprint">Snapshot membership ({issue.claim_ids.length}); links open current claim records.</p><ul class="claim-links">{issue.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul>
+            </details></li>)}</ol>:
+          <details id="all-issues" class="report-details more-issues"><summary>Show remaining {rows.length} issues</summary><ol class="issue-rows" start="11">{rows.map(issue=><li data-issue-row={issue.id} data-count={issue.count}>
+            <details class="issue-drilldown"><summary><span class="row-label">{getIssue(issue.id).label}</span><strong>{issue.count} · {pct(issue.count)}%</strong><span class="report-track" aria-hidden="true"><span class="bar-issue" style={{width:(issue.count/n*100)+'%'}}></span></span></summary>
+              <p class="fineprint">Snapshot membership ({issue.claim_ids.length}); links open current claim records.</p><ul class="claim-links">{issue.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul>
+            </details></li>)}</ol></details>}
+        </div>)}
+      </figure>
+    </section>
+    <section id="criteria" aria-labelledby="criteria-heading">
+      <h2 id="criteria-heading">Nine-criterion review</h2>
+      <p>{statistics.status_count_rule} Each row describes {n} draft assessments. <a href={sitePath('methodology/#evaluation-standard')}>Read the current evaluation standard.</a></p>
+      <figure class="report-figure" aria-labelledby="criterion-chart-title">
+        <figcaption id="criterion-chart-title">Recorded criterion statuses · {n} claims per row (100%)</figcaption>
+        <ul class="criterion-legend">{statuses.map(status=><li><span class:list={['legend-swatch','segment-'+status]} aria-hidden="true"></span>{statusLabels[status]}</li>)}</ul>
+        <div class="scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+        {stages.map(stage=><div class="criterion-stage"><h3>{stage.title}</h3>
+          {statistics.criteria.filter(c=>c.stage===stage.id).map(c=><div class="criterion-row" data-criterion={c.id}>
+            <h4><a href={sitePath('methodology/#criterion-'+c.id)}>{c.id} · {c.title}</a></h4>
+            <div class="criterion-track" aria-hidden="true">{statuses.filter(s=>c.counts[s]>0).map(s=><span class:list={['segment-'+s]} data-segment={s} style={{width:(c.counts[s]/n*100)+'%'}}></span>)}</div>
+            <dl class="criterion-counts">{statuses.map(s=><div><dt>{statusLabels[s]}</dt><dd data-status-count={s}>{c.counts[s]}</dd></div>)}</dl>
+            <details class="report-details criterion-drilldown"><summary>View snapshot claims by status</summary>
+              {statuses.map(s=><div class="status-membership" data-membership={s}><h5>{statusLabels[s]} ({c.counts[s]})</h5>{c.claim_ids_by_status[s].length?<ul class="claim-links">{c.claim_ids_by_status[s].map(id=><li><a href={claimLink(id)+'#criterion-'+c.id}>{id}</a></li>)}</ul>:<p class="fineprint">No claims.</p>}</div>)}
+            </details>
+          </div>)}
+        </div>)}
+        <details class="report-details" id="criterion-table"><summary>View criterion count table</summary>
+          <table class="report-table"><caption>Recorded counts (denominator: {n} per criterion)</caption><thead><tr><th scope="col">Criterion</th>{statuses.map(s=><th scope="col">{statusLabels[s]}</th>)}</tr></thead><tbody>{statistics.criteria.map(c=><tr><th scope="row">{c.id}</th>{statuses.map(s=><td>{c.counts[s]}</td>)}</tr>)}</tbody></table>
+        </details>
+      </figure>
+    </section>
+    <section id="coverage" aria-labelledby="book-heading">
+      <h2 id="book-heading">Coverage context</h2>
+      <p class="research-note">{scope.selection} {scope.book_count_rule}</p>
+      <figure class="report-figure" aria-labelledby="book-chart-title">
+        <figcaption id="book-chart-title">First-cited prophecy books · {n} claims</figcaption>
+        <table class="report-table book-table"><thead><tr><th scope="col">Book</th><th scope="col">Count</th><th scope="col">Share</th></tr></thead><tbody>{scope.book_counts.map(b=><tr><th scope="row">{b.book}</th><td>{b.count}</td><td>{pct(b.count)}%</td></tr>)}</tbody></table>
+      </figure>
+      <p>No extrapolation to the remaining {scope.unreviewed} claims or to all biblical prophecy is justified by this sequential subset.</p>
+      <details class="report-details"><summary>All {scope.assessed} snapshot claim IDs</summary><ul class="claim-links">{scope.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul></details>
+    </section>
+    <section id="findings"><h2>Key findings</h2>{report.findings.map(f=><div class="report-block"><h3>{f.title}</h3><p>{f.text}</p><ul class="claim-links" aria-label="Related claim records">{f.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul></div>)}</section>
+    <section id="case-studies"><h2>Case studies</h2>{report.case_studies.map((c,i)=><article class="report-block case-study" data-case={i+1}><h3>{c.title}</h3><ul class="claim-links" aria-label="Claim records">{c.ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul><dl class="case-fields"><div><dt>Supported</dt><dd>{c.supported}</dd></div><div><dt>Missing or not established</dt><dd>{c.missing}</dd></div></dl><p class="fineprint">Cited sources</p><ul class="source-links">{c.source_ids.map(id=><li><a href={'#source-'+id}>{data.sources[id].title}</a></li>)}</ul></article>)}</section>
+    <section id="overlap"><h2>Evidence overlap</h2><p>Groupings identify shared literary sources or alleged outcomes only. They do not establish causal dependence, statistical independence or a deduplicated prediction count.</p>
+      {report.overlap_examples.map((e,i)=><figure class="report-figure overlap-figure" data-overlap={i+1} aria-labelledby={'overlap-title-'+i}>
+        <figcaption id={'overlap-title-'+i}>{e.title}</figcaption>
+        <ul class="overlap-tree" aria-label="Shared passage and grouped claim records"><li><div class="overlap-root">{e.passage}</div><ul class="overlap-branches">{e.groups.map(g=><li><strong>{g.label}</strong><ul class="claim-links">{g.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul></li>)}</ul></li></ul>
+        <p>{e.note}</p><p class="fineprint">Cited sources</p><ul class="source-links">{e.source_ids.map(id=><li><a href={'#source-'+id}>{data.sources[id].title}</a></li>)}</ul>
+      </figure>)}
+    </section>
+    <section id="counterarguments"><h2>Counterarguments</h2>{report.counterarguments.map(c=><div class="report-block"><h3>{c.title}</h3><p>{c.text}</p><ul class="claim-links" aria-label="Related claim records">{c.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul></div>)}</section>
+    <section id="limitations"><h2>Limitations and quality review</h2><ul class="report-prose-list">{report.limitations.map(text=><li>{text}</li>)}</ul><h3>Proposed internal audit</h3><p class="research-note" data-quality-status={report.quality_review.status}>Proposed — not performed.</p><ul class="report-prose-list">{report.quality_review.checks.map(text=><li>{text}</li>)}</ul></section>
+    <section id="conclusion"><h2>Conclusion</h2><p>{report.conclusion}</p></section>
+    <section id="sources"><h2>Source references</h2><p class="fineprint">Source entries resolve the IDs recorded in this snapshot using the current source registry. See each claim assessment for context and access limitations. This presentation does not independently reverify the sources.</p><ol class="report-sources">{sourceIds.map(id=><li id={'source-'+id}><a href={data.sources[id].url}>{data.sources[id].title}</a><p class="fineprint"><code>{id}</code>{(data.sources[id] as {access_note?:string}).access_note?' · '+(data.sources[id] as {access_note?:string}).access_note:''}</p></li>)}</ol><p><a href={sitePath('sources/')}>Complete source registry →</a></p></section>
+  </article>
+</BaseLayout>
+<style>
+.snapshot-heading,.snapshot-report,.report-contents{max-width:var(--width-prose);margin-inline:auto}
+.snapshot-meta{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2) var(--space-3);font-size:var(--font-size-meta);color:var(--muted)}
+.report-contents{margin-bottom:var(--space-6);border-block:var(--border-default)}
+.report-contents summary,.report-details summary,.issue-drilldown summary{min-height:var(--control-min-height);cursor:pointer;padding:var(--space-2) var(--space-1);font:600 var(--font-size-small)/1.5 var(--sans);color:var(--link)}
+.report-contents ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:var(--space-1);margin-block:var(--space-2)}
+.report-contents li{margin:0}
+.report-contents a{display:flex;align-items:center;min-height:var(--control-min-height);font-size:var(--font-size-meta)}
+.snapshot-report{--sat:#356080;--unc:#95651d;--not:#626975}
+:global(:root[data-theme=dark]) .snapshot-report{--sat:#91b9d1;--unc:#d5b16a;--not:#a1a7b3}
+@media(prefers-color-scheme:dark){:global(:root:not([data-theme])) .snapshot-report{--sat:#91b9d1;--unc:#d5b16a;--not:#a1a7b3}}
+.report-figure{margin:var(--space-4) 0 var(--space-6);padding:var(--space-3);background:var(--surface);border:var(--border-default);min-width:0;font:var(--font-size-small)/1.6 var(--sans)}
+.report-figure figcaption{font-weight:650;font-size:1rem;margin-bottom:var(--space-3);color:var(--text)}
+.report-track,.criterion-track{display:flex;min-width:0;width:100%;height:.85rem;background:var(--soft);border:1px solid var(--line);overflow:hidden}
+.report-track>span,.criterion-track>span{display:block;height:100%;flex-shrink:0}
+.bar-coverage,.bar-issue{background:var(--sat)}
+.coverage-counts,.criterion-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-2);margin:var(--space-2) 0}
+.coverage-counts div,.criterion-counts div{min-width:0}
+.coverage-counts dt,.criterion-counts dt{font-size:var(--font-size-meta);color:var(--muted);overflow-wrap:anywhere}
+.coverage-counts dd,.criterion-counts dd{margin:0;font-weight:650;font-variant-numeric:tabular-nums}
+.verdict-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-2);margin-block:var(--space-4)}
+.verdict-card{border:var(--border-default);border-top:2px solid var(--brass);background:var(--surface);padding:var(--space-3);min-width:0}
+.verdict-card strong{font:2rem/1.3 var(--serif);font-variant-numeric:tabular-nums}
+.verdict-card strong span{font-size:.9rem;color:var(--muted)}
+.verdict-card p{font:var(--font-size-meta)/1.5 var(--sans);margin:var(--space-1) 0 0}
+.report-details{border-top:var(--border-default);margin-block:var(--space-2)}
+.verdict-distributions dt{text-transform:capitalize;font-weight:600}
+.verdict-distributions dd{margin-left:0}
+.scale{display:flex;justify-content:space-between;font-size:var(--font-size-caption);color:var(--muted);margin-bottom:var(--space-1)}
+.issue-rows{list-style:none;padding:0;margin:0}
+.issue-rows li[data-issue-row]{border-bottom:var(--border-default);margin:0;padding:var(--space-1) 0}
+.issue-drilldown summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--space-1) var(--space-2);align-items:baseline;color:var(--text)}
+.issue-drilldown summary::marker{content:''}
+.issue-drilldown .row-label::before{content:'▸ ';color:var(--link)}
+.issue-drilldown[open] .row-label::before{content:'▾ '}
+.issue-drilldown .row-label{overflow-wrap:anywhere}
+.issue-drilldown summary strong{white-space:nowrap;font-size:var(--font-size-meta);font-variant-numeric:tabular-nums}
+.issue-drilldown .report-track{grid-column:1/-1}
+.claim-links{list-style:none;padding:0;margin:var(--space-2) 0;display:flex;flex-wrap:wrap;gap:var(--space-1) var(--space-2);font:var(--font-size-meta)/1.45 var(--sans)}
+.claim-links li{margin:0;min-width:0}
+.claim-links a{display:inline-flex;align-items:center;min-height:var(--control-min-height);padding:var(--space-1) var(--space-2);border:var(--border-default);border-radius:var(--radius-small);background:var(--bg);font-variant-numeric:tabular-nums}
+.criterion-legend{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-4);list-style:none;margin:0 0 var(--space-3);padding:0}
+.criterion-legend li{display:flex;align-items:center;gap:var(--space-2);margin:0}
+.legend-swatch{display:inline-block;width:1rem;height:1rem;flex-shrink:0}
+.segment-satisfied{background:var(--sat)}
+.segment-uncertain{background:var(--unc);background-image:repeating-linear-gradient(135deg,transparent 0 4px,var(--surface) 4px 5px)}
+.segment-not_satisfied{background:var(--not)}
+.criterion-stage h3{margin-top:var(--space-4);font-size:1.15rem}
+.criterion-row{border-bottom:var(--border-default);padding-block:var(--space-3)}
+.criterion-row h4{margin:0 0 var(--space-2);font-size:1rem;line-height:1.4}
+.criterion-track{height:1.1rem}
+.criterion-counts{margin-bottom:0}
+.criterion-counts dt{font-size:var(--font-size-caption)}
+.criterion-counts dd{font-size:1rem}
+.status-membership h5{font-size:var(--font-size-small);margin:var(--space-2) 0}
+.report-table{border-collapse:collapse;width:100%;table-layout:fixed;font:var(--font-size-meta)/1.5 var(--sans)}
+.report-table caption{text-align:left;padding-block:var(--space-2);color:var(--muted)}
+.report-table th,.report-table td{padding:var(--space-2) var(--space-1);border-bottom:var(--border-default);text-align:left;overflow-wrap:anywhere}
+.report-table th:not(:first-child),.report-table td{text-align:right;font-variant-numeric:tabular-nums}
+.book-table th:first-child{width:50%}
+.report-block{padding-block:var(--space-3);border-bottom:var(--border-default)}
+.report-block:last-child{border-bottom:0}
+.case-fields{display:grid;gap:var(--space-3);margin-block:var(--space-3)}
+.case-fields>div{border-left:2px solid var(--brass);padding-left:var(--space-3)}
+.case-fields dt{font:650 var(--font-size-small)/1.5 var(--sans);color:var(--text);margin-bottom:var(--space-1)}
+.case-fields dd{margin:0}
+.source-links{padding-left:1.25rem;font:var(--font-size-meta)/1.5 var(--sans)}
+.source-links a,.report-sources a{display:inline-block;min-height:var(--control-min-height);padding-block:var(--space-1);overflow-wrap:anywhere}
+.overlap-tree,.overlap-branches{list-style:none;margin:0;padding:0}
+.overlap-root{padding:var(--space-3);background:var(--soft);border:var(--border-default);text-align:center;font-weight:650}
+.overlap-branches{display:grid;gap:var(--space-3);border-left:2px solid var(--line);margin:0 0 var(--space-3) var(--space-3);padding:var(--space-3) 0 0 var(--space-3)}
+.overlap-branches>li{position:relative;border:var(--border-default);padding:var(--space-2);margin:0;min-width:0}
+.overlap-branches>li::before{content:'';position:absolute;left:calc(-1 * var(--space-3));top:1.2rem;width:var(--space-3);border-top:2px solid var(--line)}
+.report-prose-list li{margin-bottom:var(--space-3)}
+.report-sources{padding-left:1.5rem;font:var(--font-size-small)/1.6 var(--sans)}
+.report-sources li{border-bottom:var(--border-default);margin-bottom:var(--space-3)}
+.report-sources p{margin-block:var(--space-1) var(--space-2)}
+@media(min-width:42em){
+ .verdict-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .case-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .overlap-branches{grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));border-left:0;border-top:2px solid var(--line);padding:var(--space-4) 0 0;margin:var(--space-4) 0}
+ .overlap-branches>li::before{left:50%;top:calc(-1 * var(--space-4));height:var(--space-4);width:0;border-top:0;border-left:2px solid var(--line)}
+ .overlap-root{position:relative}
+ .overlap-root::after{content:'';position:absolute;left:50%;top:100%;height:var(--space-4);border-left:2px solid var(--line)}
+}
+@media(max-width:24em){.report-figure{padding:var(--space-2)}.verdict-card{padding:var(--space-2)}.verdict-card strong{font-size:1.7rem}.criterion-counts{gap:var(--space-1)}}
+</style>

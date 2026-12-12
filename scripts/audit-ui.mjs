@@ -18,7 +18,8 @@ const cases = [
   ['unreviewed','claims/'+pending.id+'/'],
   ['methodology','methodology/'],
   ['glossary','methodology/issues/'],
-  ['research','research/'], ['sources','sources/']
+  ['research','research/'], ['sources','sources/'],
+  ['messianic-synthesis','research/messianic-interim-096/'], ['last-days-synthesis','research/last-days-synthesis/']
 ];
 const sizes = [{width:1440,height:900},{width:1280,height:800},{width:768,height:1024},{width:390,height:844},{width:320,height:800}];
 const server = Deno.serve({hostname:'127.0.0.1',port:0,onListen:()=>{}},async req=>{
@@ -213,6 +214,32 @@ try {
             });
             assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Claim contents introduced horizontal overflow');
             if(name!=='unreviewed')entry.detailScreens.push(await save(page,key+'-findings'));
+          }
+          if(name==='messianic-synthesis'){
+            assert.equal(await page.locator('[data-issue-row]:visible').count(),10);
+            assert.equal(await page.locator('[data-criterion]').count(),9);
+            const measurements=await page.evaluate(()=>{
+              const rgb=s=>s.match(/[\d.]+/g).slice(0,3).map(Number);
+              const lum=c=>c.map(x=>x/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);
+              const ratio=(a,b)=>{const x=lum(rgb(a)),y=lum(rgb(b));return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);};
+              return [...document.querySelectorAll('.criterion-track [data-segment],.legend-swatch')].map(el=>{
+                const figure=el.closest('.report-figure'),r=el.getBoundingClientRect();
+                return {ratio:ratio(getComputedStyle(el).backgroundColor,getComputedStyle(figure).backgroundColor),width:r.width};
+              });
+            });
+            assert.ok(measurements.every(m=>m.ratio>=3&&m.width>0),'Criterion color contrast or segment width');
+            for(const section of ['issues','criteria','coverage','overlap']){
+              await page.locator('#'+section).scrollIntoViewIfNeeded();
+              entry.detailScreens.push(await save(page,key+'-'+section));
+            }
+            await page.locator('#all-issues summary').first().press('Enter');
+            await page.locator('[data-criterion="F1"] .criterion-drilldown summary').press('Enter');
+            await page.locator('#criterion-table summary').press('Enter');
+            assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Expanded synthesis overflow');
+            const sizes=await page.locator('.criterion-drilldown summary,.issue-drilldown summary,.claim-links a:visible').evaluateAll(els=>els.filter(e=>e.getBoundingClientRect().height>0).map(e=>e.getBoundingClientRect().height));
+            assert.ok(sizes.every(h=>h>=43),'Synthesis target smaller than 44px design target');
+            assert.ok(!entry.overflow,'Synthesis page overflow');
+            assert.equal(entry.contrast.distinctFlags,0,'Synthesis sampled contrast warning');
           }
           if(name==='figures'){
             await page.locator('#ld003-connectivity').scrollIntoViewIfNeeded();
