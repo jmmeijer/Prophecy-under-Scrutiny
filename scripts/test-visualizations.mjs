@@ -23,6 +23,11 @@ async function verifyResults(page,expectedIds,number=1,size=25){
       JSON.stringify(actual)===JSON.stringify(ids.slice((number-1)*size,number*size));
   },{ids:expectedIds,number,size});
 }
+async function openFilters(page){
+  const panel=page.locator('#claim-filter-panel');
+  if(await panel.getAttribute('open')===null)await panel.locator('summary').click();
+  assert.notEqual(await panel.getAttribute('open'),null);
+}
 async function noOverflow(page){const over=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);assert.equal(over,false,'Page exceeds viewport width');}
 async function ready(page,id,kind){
   const fig=page.locator('#'+id);await fig.scrollIntoViewIfNeeded();
@@ -68,13 +73,22 @@ try{
     const expected=claims.filter(c=>c.assessment.issues.includes('circular_reasoning')).map(c=>c.id);
     assert.ok(expected.length>0);
     await verifyResults(page,expected);
+    assert.equal(await page.locator('#claim-filter-panel').getAttribute('open')!==null,viewport.width>=1024);
+    assert.equal(await page.locator('.active-filter[data-filter="issue"]').count(),1);
+    await openFilters(page);
     await page.locator('#claim-issue-category').selectOption('measurement');
     await page.waitForFunction(()=>document.querySelector('#claim-issue')?.value==='all');
     const categoryIds=claims.filter(c=>c.assessment.issues.some(id=>registry.issues[id].category==='measurement')).map(c=>c.id);
     await verifyResults(page,categoryIds);
     assert.equal(new URL(page.url()).searchParams.get('category'),'measurement');
     assert.equal(new URL(page.url()).searchParams.has('issue'),false);
-    await page.locator('.explorer-controls button.text-button').click();
+    await page.locator('.active-filter[data-filter="category"]').click();
+    await verifyResults(page,claims.map(c=>c.id));
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'claim-filter-summary','Chip removal loses focus');
+    assert.equal(new URL(page.url()).searchParams.has('category'),false);
+    await page.goBack();await verifyResults(page,categoryIds);
+    assert.equal(await page.locator('.active-filter[data-filter="category"]').count(),1);
+    await page.locator('.clear-active-filters').click();
     await verifyResults(page,claims.map(c=>c.id));
     assert.equal(new URL(page.url()).search,'');
     await noOverflow(page);
@@ -87,10 +101,12 @@ try{
     await page.goBack();await verifyResults(page,messianicIds);
     await page.goForward();await verifyResults(page,messianicIds,2);
     await page.reload();await verifyResults(page,messianicIds,2);
+    await openFilters(page);
     await page.locator('#claim-page-size').selectOption('50');
     await verifyResults(page,messianicIds,1,50);
     assert.equal(new URL(page.url()).searchParams.get('size'),'50');
     assert.equal(new URL(page.url()).searchParams.has('page'),false);
+    await openFilters(page);
     await page.locator('#claim-status').selectOption('draft');
     const draftIds=claims.filter(c=>c.source_group==='messianic'&&c.research_status==='draft').map(c=>c.id);
     await verifyResults(page,draftIds,1,50);
@@ -134,6 +150,7 @@ try{
     await page.getByRole('button',{name:'Load 25 more claims'}).click();
     await loaded(125);
     assert.equal(await page.evaluate(()=>document.activeElement?.closest('tr')?.dataset.claimId),messianicIds[100]);
+    await openFilters(page);
     await page.locator('#claim-auto-loading').uncheck();
     await approachEnd();
     await loaded(125);
@@ -152,11 +169,17 @@ try{
       return row&&Math.abs(row.getBoundingClientRect().top-offset)<8;
     },{id:messianicIds[110],offset:rowOffset});
     await page.reload();await loaded(125);
+    await openFilters(page);
     await page.locator('#claim-browsing-mode').selectOption('pages');
     await verifyResults(page,messianicIds);
     assert.equal(new URL(page.url()).searchParams.get('mode'),'pages');
     await page.locator('#claim-browsing-mode').selectOption('continuous');
     await loaded(25);
+    await page.locator('#claim-filter-panel').getByRole('button',{name:'Done',exact:true}).click();
+    assert.equal(await page.locator('#claim-filter-panel').getAttribute('open'),null);
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'claim-filter-summary');
+    await page.locator('#claim-filter-summary').press('Enter');
+    assert.notEqual(await page.locator('#claim-filter-panel').getAttribute('open'),null);
     await noOverflow(page);
     console.log('Verified continuous batches, stopping point, manual loading, return position and browsing-mode switch at '+viewport.width+'px.');
     await page.goto(base+'claims/MP-001/');
