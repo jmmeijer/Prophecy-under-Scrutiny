@@ -222,7 +222,7 @@ try {
               const rgb=s=>s.match(/[\d.]+/g).slice(0,3).map(Number);
               const lum=c=>c.map(x=>x/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);
               const ratio=(a,b)=>{const x=lum(rgb(a)),y=lum(rgb(b));return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);};
-              return [...document.querySelectorAll('.criterion-track [data-segment],.legend-swatch')].map(el=>{
+              return [...document.querySelectorAll('#criteria .criterion-track [data-segment],#criteria .legend-swatch')].map(el=>{
                 const figure=el.closest('.report-figure'),r=el.getBoundingClientRect();
                 return {ratio:ratio(getComputedStyle(el).backgroundColor,getComputedStyle(figure).backgroundColor),width:r.width};
               });
@@ -233,7 +233,7 @@ try {
             const encodings=await page.evaluate(()=>{
               const names=['satisfied','uncertain','not_satisfied'];
               return names.map(name=>{
-                const swatch=document.querySelector('.legend-swatch.segment-'+name);
+                const swatch=document.querySelector('#criteria .legend-swatch.segment-'+name);
                 const style=el=>{const s=getComputedStyle(el);return [s.backgroundColor,s.backgroundImage,s.backgroundSize];};
                 return {name,legend:style(swatch),segments:[...document.querySelectorAll('.criterion-track [data-segment="'+name+'"]')].map(style)};
               });
