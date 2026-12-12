@@ -47,6 +47,10 @@ for(const c of claims.filter(c=>c.assessment.issues.length)){
 assert.ok(explorer.includes('id="claim-issue-category"')&&explorer.includes('id="claim-issue"'),'Missing issue filters');
 assert.ok(methodology.includes('methodology/issues/'),'Missing glossary navigation');
 console.log('Verified static issue glossary, filters and all tagged claim pages.');
+const staticIndex=explorer.match(/<noscript>[\s\S]*?<\/noscript>/);
+assert.ok(staticIndex,'Missing static inventory fallback');
+for(const c of claims)assert.ok(staticIndex[0].includes('claims/'+c.id+'/'),'No-JS inventory missing '+c.id);
+console.log('Verified complete static inventory fallback.');
 
 for(const c of claims.filter(c=>c.fulfilment_scripture_as_cited?.length)){
   const html=await Deno.readTextFile(new URL('../dist/claims/'+c.id+'/index.html',import.meta.url));
