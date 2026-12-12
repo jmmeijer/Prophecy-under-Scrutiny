@@ -45,6 +45,32 @@ try{
     const context=await browser.newContext({viewport,colorScheme:'light'});
     const page=await context.newPage();page.on('pageerror',e=>errors.push(e.message));
     await page.goto(base);
+    const homeClaims=(await readClaims()).claims;
+    assert.equal(await page.locator('.home-collections .collection-entry').count(),3);
+    for(const entry of await page.locator('.collection-entry').all()){
+      const key=await entry.getAttribute('data-collection');
+      const count=homeClaims.filter(c=>c.source_group===key).length;
+      assert.equal(Number(await entry.locator('[data-collection-count]').getAttribute('data-collection-count')),count);
+      assert.equal(new URL(await entry.getAttribute('href'),base).searchParams.get('group'),key);
+    }
+    for(const key of ['all','not_reviewed','draft','reviewed']){
+      const count=key==='all'?homeClaims.length:homeClaims.filter(c=>c.research_status===key).length;
+      assert.equal(Number(await page.locator('[data-progress-status="'+key+'"]').getAttribute('data-progress-count')),count);
+    }
+    const featuredIds=[...new Set(homeClaims.map(c=>c.source_group))].map(group=>homeClaims.find(c=>c.source_group===group&&c.analysis)?.id).filter(Boolean);
+    assert.deepEqual(await page.locator('[data-featured-claim]').evaluateAll(els=>els.map(e=>e.dataset.featuredClaim)),featuredIds);
+    assert.ok(await page.locator('.hero-credit a').isVisible());
+    await noOverflow(page);
+    await page.locator('#home-search-query').fill('MP-001');
+    await page.getByRole('button',{name:'Search claims',exact:true}).click();
+    await page.waitForURL(url=>url.pathname.endsWith('/claims/')&&url.searchParams.get('q')==='MP-001');
+    await verifyResults(page,['MP-001']);
+    await page.goto(base);
+    await page.locator('[data-collection="messianic"]').click();
+    await page.waitForURL('**/claims/?group=messianic');
+    await verifyResults(page,homeClaims.filter(c=>c.source_group==='messianic').map(c=>c.id));
+    await page.goto(base);
+    console.log('Verified homepage discovery, counts, featured selection and search at '+viewport.width+'px.');
     const standardLink=page.locator('.home-standard a[href*="methodology/#evaluation-standard"]');
     assert.equal(await standardLink.count(),1,'Homepage evaluation standard link missing');
     await standardLink.click();
@@ -362,6 +388,11 @@ try{
   assert.deepEqual(errors,[],'Browser page errors');
   const nojs=await browser.newContext({viewport:{width:390,height:844},javaScriptEnabled:false,colorScheme:'dark',reducedMotion:'reduce'});
   const staticPage=await nojs.newPage();
+  await staticPage.goto(base);
+  await staticPage.locator('#home-search-query').fill('MP-001');
+  await staticPage.getByRole('button',{name:'Search claims',exact:true}).click();
+  await staticPage.waitForURL(url=>url.pathname.endsWith('/claims/')&&url.searchParams.get('q')==='MP-001');
+  assert.ok(await staticPage.locator('.static-claim-index').isVisible());
   await staticPage.goto(base+'claims/');
   const allClaims=(await readClaims()).claims;
   assert.equal(await staticPage.locator('.static-claim-index li a').count(),allClaims.length,'Complete no-JS inventory missing');

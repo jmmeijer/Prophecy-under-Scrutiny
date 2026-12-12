@@ -114,3 +114,19 @@ for(const [i,c] of claims.entries()){
 }
 assert.ok(!explorer.includes('exclusive maternity'),'Full analysis text embedded in explorer HTML');
 console.log('Verified public research search index: '+researchTextIndex.records.length+' claims, '+new TextEncoder().encode(researchIndexText).length+' uncompressed bytes.');
+
+// Homepage counts are derived from canonical research statuses, not a success rate.
+const homeHtml=await Deno.readTextFile(new URL('../dist/index.html',import.meta.url));
+for(const key of ['all','not_reviewed','draft','reviewed']){
+  const count=key==='all'?claims.length:claims.filter(c=>c.research_status===key).length;
+  assert.ok(homeHtml.includes('data-progress-status="'+key+'" data-progress-count="'+count+'"'),'Homepage progress mismatch: '+key);
+}
+for(const key of new Set(claims.map(c=>c.source_group))){
+  assert.ok(homeHtml.includes('data-collection="'+key+'"'),'Missing homepage collection '+key);
+  assert.ok(homeHtml.includes('claims/?group='+key),'Missing homepage collection link '+key);
+  const c=claims.find(c=>c.source_group===key&&c.analysis);
+  if(c)assert.ok(homeHtml.includes('data-featured-claim="'+c.id+'"'),'Missing representative assessment '+c.id);
+}
+assert.ok(homeHtml.includes('id="home-search-query" name="q"'),'Missing native homepage search');
+assert.ok(homeHtml.indexOf('id="collections-heading"')<homeHtml.indexOf('id="home-standard-title"'),'Discovery must precede methodology detail');
+console.log('Verified homepage discovery links, data-derived progress and featured assessments.');

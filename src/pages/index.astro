@@ -10,38 +10,121 @@ import standard from '../../data/evaluation-standard.json';
 const draftCount = data.claims.filter(c => c.research_status === 'draft').length;
 const unreviewedCount = data.claims.filter(c => c.research_status === 'not_reviewed').length;
 const reviewedCount = data.claims.filter(c => c.research_status === 'reviewed').length;
-const featured = data.claims.filter(c=>c.analysis).slice(0,3);
-const groups=data.collections.map(g=>({...g,count:data.claims.filter(c=>c.source_group===g.key).length}));
+const groups=data.collections.map(g=>({
+  ...g,
+  count:data.claims.filter(c=>c.source_group===g.key).length,
+  draft:data.claims.filter(c=>c.source_group===g.key&&c.research_status==='draft').length,
+  reviewed:data.claims.filter(c=>c.source_group===g.key&&c.research_status==='reviewed').length
+}));
+// A representative selection, not an asserted publication chronology.
+const featured=groups.flatMap(g=>{
+  const c=data.claims.find(c=>c.source_group===g.key&&c.analysis);
+  return c?[c]:[];
+});
+const assessed=draftCount+reviewedCount;
+const percent=(value:number,total:number)=>total?Math.round(value/total*1000)/10:0;
 ---
 <BaseLayout title="Home" wide>
-  <section class="hero">
+  <section class="hero discovery-hero">
     <div class="hero-photo" aria-hidden="true">
       <Picture src={heroImage} formats={['avif','webp']} fallbackFormat="jpeg" widths={[480,768,1024,1440,1920]} sizes="100vw" alt="" loading="eager" fetchpriority="high" decoding="async" class="hero-image" />
     </div>
     <div class="hero-inner">
       <p class="eyebrow hero-kicker">An independent biblical prophecy evidence audit</p>
-      <div class="hero-bracket"><h1>Biblical prophecy,<br />under scrutiny.</h1></div>
+      <div class="hero-bracket"><h1>Biblical prophecy, under scrutiny.</h1></div>
       <p class="hero-lead">What does the text predict, what has actually happened, and what does the evidence establish?</p>
-      <div class="actions"><a class="button button--primary" href={sitePath('claims/')}>Explore the claims <span aria-hidden="true">→</span></a><a class="button button--outline-light" href={sitePath('methodology/#evaluation-standard')}>Evaluation standard</a></div>
+      <form class="home-search" action={sitePath('claims/')} method="get" role="search" aria-label="Search the claim inventory">
+        <label for="home-search-query">Find a claim or scripture reference</label>
+        <div class="home-search-row">
+          <input id="home-search-query" name="q" type="search" placeholder="e.g. Psalm 22 or MP-001" />
+          <button type="submit" class="button button--primary">Search claims</button>
+        </div>
+      </form>
+      <div class="actions discovery-actions"><a href={sitePath('claims/')}>Browse all {data.claims.length} claims →</a><a href={sitePath('methodology/#evaluation-standard')}>Evaluation standard →</a></div>
     </div>
     <p class="hero-credit"><span>{asset.subject}, {asset.location}</span><span class="credit-separator" aria-hidden="true"> · </span><a href={asset.sourceUrl}>Photo: {asset.photographer} / {asset.provider}</a></p>
   </section>
+  <section class="home-section home-collections" aria-labelledby="collections-heading">
+    <div class="section-heading"><div><p class="eyebrow">The inventory</p><h2 id="collections-heading">Explore by collection</h2></div></div>
+    <div class="collection-list">{groups.map(g=><a class="collection-entry" data-collection={g.key} href={sitePath('claims/?group='+g.key)}>
+      <div><h3>{g.name}</h3><p>{g.description}</p></div>
+      <div class="collection-meta"><strong data-collection-count={g.count}>{g.count} claims</strong><span>{g.draft} draft · {g.reviewed} reviewed</span><span aria-hidden="true">→</span></div>
+    </a>)}</div>
+    <p class="fineprint">Inclusion in the inventory does not imply either fulfilment or failure.</p>
+  </section>
+  <section class="home-section home-progress" aria-labelledby="progress-heading">
+    <div class="section-heading"><div><p class="eyebrow">Research progress</p><h2 id="progress-heading">An open investigation</h2></div><a href={sitePath('research/')}>Research index →</a></div>
+    <p class="progress-overview"><strong>{assessed} of {data.claims.length}</strong> claims have draft or reviewed research ({percent(assessed,data.claims.length)}%).</p>
+    <div class="progress-track" aria-hidden="true">
+      <span class="progress-reviewed" style={{width:(data.claims.length?reviewedCount/data.claims.length*100:0)+'%'}}></span>
+      <span class="progress-draft" style={{width:(data.claims.length?draftCount/data.claims.length*100:0)+'%'}}></span>
+    </div>
+    <div class="stats-grid" aria-label="Research status totals">
+      {[['Inventoried claims',data.claims.length,'all'],['Awaiting review',unreviewedCount,'not_reviewed'],['Draft analyses',draftCount,'draft'],['Reviewed',reviewedCount,'reviewed']].map(([name,value,key])=><div data-progress-status={key} data-progress-count={value}><strong>{value}</strong><span>{name}</span></div>)}
+    </div>
+    <p class="fineprint">Progress measures claim records, not independent predictions or successful fulfilments. Draft analysis is not the same as completed review.</p>
+  </section>
+  {featured.length>0 && <section class="home-section home-featured">
+    <div class="section-heading"><div><p class="eyebrow">From the research desk</p><h2>Featured assessments</h2></div><a href={sitePath('research/')}>Research index →</a></div>
+    <p class="fineprint">One example from each collection with published analysis, selected in source order. This is not a latest-updates list.</p>
+    <div class="featured-list">{featured.map(c=><article class="featured-entry" data-featured-claim={c.id}>
+      <div class="featured-meta"><span class="eyebrow">{c.id} · {c.scripture_as_cited[0]?.reference}</span><span class="status-tag" data-status={c.research_status}>{label(c.research_status)}</span></div>
+      <h3><a href={sitePath('claims/'+c.id+'/')}>{c.title}</a></h3>
+      <p>{c.analysis?.text_summary}</p>
+      <a class="read-more" href={sitePath('claims/'+c.id+'/#key-findings')}>Read findings →</a>
+    </article>)}</div>
+  </section>}
+  <section class="home-section home-standard" aria-labelledby="home-standard-title"><div class="section-heading"><div><p class="eyebrow">Public evaluation standard · v{standard.version}</p><h2 id="home-standard-title">What counts as fulfilled prophecy?</h2></div><a href={sitePath('methodology/#evaluation-standard')}>Read our nine criteria →</a></div><p>We distinguish a genuine prior prediction, its demonstrated fulfilment and the evidential significance of that fulfilment. The same standard applies to every claim.</p><div class="standard-flow">{standard.stages.map(s=><a href={sitePath('methodology/#'+s.id)}><span>{s.number}</span><strong>{s.title}</strong></a>)}</div></section>
   <section class="home-section method-strip" aria-label="Research principles">
     <div><span class="method-number">01 / TEXT</span><h2>Read in context</h2><p>Distinguish what the passage says from what an interpreter proposes.</p></div>
     <div><span class="method-number">02 / CONTEXT</span><h2>Establish the history</h2><p>Examine language, genre, dating and the original audience.</p></div>
     <div><span class="method-number">03 / EVIDENCE</span><h2>Test the claim</h2><p>Verify fulfilment independently and consider alternative explanations.</p></div>
   </section>
-  <section class="home-section home-standard" aria-labelledby="home-standard-title"><div class="section-heading"><div><p class="eyebrow">Public evaluation standard · v{standard.version}</p><h2 id="home-standard-title">What counts as fulfilled prophecy?</h2></div><a href={sitePath('methodology/#evaluation-standard')}>Read our nine criteria →</a></div><p>We distinguish a genuine prior prediction, its demonstrated fulfilment and the evidential significance of that fulfilment. The same standard applies to every claim.</p><div class="standard-flow">{standard.stages.map(s=><a href={sitePath('methodology/#'+s.id)}><span>{s.number}</span><strong>{s.title}</strong></a>)}</div></section>
-  <section class="home-section">
-    <div class="section-heading"><div><p class="eyebrow">The inventory</p><h2>Explore the evidence</h2></div><a href={sitePath('claims/')}>All claims →</a></div>
-    <div class="stats-grid" aria-label="Research progress">
-      {[['Inventoried claims',data.claims.length],['Awaiting review',unreviewedCount],['Draft analyses',draftCount],['Reviewed',reviewedCount]].map(([name,value])=><div><strong>{value}</strong><span>{name}</span></div>)}
-    </div>
-    <div class="group-grid">{groups.map(g=><a class="editorial-card" href={sitePath('claims/?group='+g.key)}><span class="eyebrow">{g.count} entries</span><h3>{g.name} <span aria-hidden="true">→</span></h3><p>{g.description}</p></a>)}</div>
-    <p class="fineprint">The inventory combines three claim collections. Inclusion does not imply either fulfilment or failure.</p>
-  </section>
-  {featured.length>0 && <section class="home-section">
-    <div class="section-heading"><div><p class="eyebrow">From the research desk</p><h2>Research in progress</h2></div><a href={sitePath('research/')}>Research index →</a></div>
-    <div class="group-grid">{featured.map(c=><a class="editorial-card research-card" href={sitePath('claims/'+c.id+'/')}><span class="status-tag" data-status={c.research_status}>{label(c.research_status)}</span><p class="eyebrow">{c.id} · {c.scripture_as_cited[0]?.reference}</p><h3>{c.title}</h3><p>{c.analysis?.text_summary}</p><span class="read-more">Read analysis →</span></a>)}</div>
-  </section>}
 </BaseLayout>
+<style>
+  .discovery-hero .hero-inner { padding-block:clamp(1.5rem,3.8vw,3.25rem); }
+  .discovery-hero h1 { font-size:clamp(2rem,4.7vw,3.65rem); line-height:1.13; margin:0; max-width:42rem; }
+  .discovery-hero .hero-bracket { margin-block:var(--space-3); }
+  .discovery-hero .hero-lead { font-size:clamp(1rem,1.5vw,1.2rem); margin-block:var(--space-3) var(--space-4); }
+  .home-search { max-width:35rem; margin-block:var(--space-4); }
+  .home-search label { display:block; font-size:var(--font-size-meta); color:var(--ivory); font-weight:650; margin-bottom:var(--space-2); }
+  .home-search-row { display:flex; flex-wrap:wrap; gap:var(--space-2); align-items:stretch; }
+  .home-search input { flex:1 1 12rem; min-width:0; max-width:100%; min-height:var(--control-min-height); background:var(--bg); color:var(--text); border:var(--border-default); border-radius:var(--radius-control); padding:var(--space-2) var(--space-3); font:inherit; }
+  .home-search button { min-height:var(--control-min-height); }
+  .discovery-actions { gap:var(--space-2) var(--space-6); }
+  .discovery-actions a { display:inline-flex; align-items:center; min-height:var(--control-min-height); color:var(--ivory); font-size:var(--font-size-meta); text-decoration:underline; text-underline-offset:.2em; }
+  .home-collections,.home-progress,.home-featured { padding-block:var(--space-6); }
+  .collection-list { border-block:var(--border-default); }
+  .collection-entry { display:grid; grid-template-columns:minmax(0,1fr) minmax(9rem,auto); gap:var(--space-3); align-items:center; padding:var(--space-4) var(--space-2); border-bottom:var(--border-default); color:var(--text); text-decoration:none; }
+  .collection-entry:last-child { border-bottom:0; }
+  .collection-entry:hover h3 { text-decoration:underline; }
+  .collection-entry h3 { font-size:1.2rem; margin:0 0 var(--space-1); color:var(--link); }
+  .collection-entry p { margin:0; color:var(--muted); font-size:var(--font-size-small); }
+  .collection-meta { display:flex; flex-direction:column; gap:var(--space-1); text-align:right; font-size:var(--font-size-meta); color:var(--muted); font-variant-numeric:tabular-nums; }
+  .collection-meta strong { color:var(--text); }
+  .collection-meta span:last-child { color:var(--link); }
+  .progress-overview { margin-bottom:var(--space-3); }
+  .progress-track { display:flex; height:.65rem; background:var(--surface); border:var(--border-default); overflow:hidden; }
+  .progress-reviewed { background:var(--link); }
+  .progress-draft { background:var(--brass); }
+  .home-progress .stats-grid { margin-block:var(--space-3); }
+  .featured-list { border-block:var(--border-default); }
+  .featured-entry { padding:var(--space-4) 0; border-bottom:var(--border-default); }
+  .featured-entry:last-child { border-bottom:0; }
+  .featured-entry h3 { margin-block:var(--space-2); }
+  .featured-entry p { margin-block:var(--space-2); max-width:var(--width-prose); }
+  .featured-meta { display:flex; align-items:center; flex-wrap:wrap; gap:var(--space-2) var(--space-4); }
+  .featured-meta .eyebrow { margin:0; }
+  .featured-entry .read-more { display:inline-flex; align-items:center; min-height:var(--control-min-height); }
+  @media(max-width:40em){
+    .discovery-hero .hero-inner { padding-block:var(--space-4); }
+    .discovery-hero .hero-kicker { font-size:var(--font-size-caption); }
+    .home-search-row input { flex:1 1 100%; }
+    .home-search-row button { width:100%; }
+    .discovery-actions { gap:0 var(--space-3); }
+    .collection-entry { grid-template-columns:minmax(0,1fr); gap:var(--space-2); padding-inline:0; }
+    .collection-meta { flex-direction:row; flex-wrap:wrap; align-items:center; text-align:left; gap:var(--space-2); }
+    .collection-meta span:last-child { margin-left:auto; }
+    .home-collections,.home-progress,.home-featured { padding-block:var(--space-4); }
+  }
+</style>
