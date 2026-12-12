@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'src/styles/**'
+      - 'src/layouts/**'
+      - 'src/components/Brand.astro'
       - 'scripts/audit-ui.mjs'
       - '.github/workflows/ui-audit.yml'
   workflow_dispatch:

@@ -1,4 +1,5 @@
 import { chromium } from 'playwright';
+import assert from 'node:assert/strict';
 import { readClaims } from './read-claims.mjs';
 
 const root = new URL('../dist/', import.meta.url);
@@ -35,6 +36,31 @@ let browser;
 async function save(page,name) {
   await page.screenshot({path:new URL(name+'.png',output).pathname,animations:'disabled',caret:'hide',timeout:30000});
   return name+'.png';
+}
+async function inspectNavigation(page) {
+  return page.evaluate(()=>{
+    const header=document.querySelector('.site-header');
+    const nav=header.querySelector('nav[aria-label="Main navigation"]');
+    const bounds=nav.getBoundingClientRect();
+    const links=[...nav.querySelectorAll('a')].map(a=>{
+      const r=a.getBoundingClientRect();
+      return {text:a.textContent.trim(),href:a.getAttribute('href'),active:a.dataset.active==='true',current:a.getAttribute('aria-current'),width:r.width,height:r.height,fullyVisible:r.left>=bounds.left-1&&r.right<=bounds.right+1&&r.left>=0&&r.right<=innerWidth+1&&r.top>=0&&r.bottom<=innerHeight+1};
+    });
+    return {links,scrollWidth:nav.scrollWidth,clientWidth:nav.clientWidth,headerHeight:header.getBoundingClientRect().height,rootFontSize:parseFloat(getComputedStyle(document.documentElement).fontSize)};
+  });
+}
+function verifyNavigation(navigation,path) {
+  assert.deepEqual(navigation.links.map(x=>x.text),['Claims','Research','Methodology','Sources']);
+  assert.ok(navigation.scrollWidth<=navigation.clientWidth+1,'Primary navigation scrolls horizontally');
+  const route=path.split('?')[0];
+  const routes=['claims/','research/','methodology/','sources/'];
+  for(const [i,link] of navigation.links.entries()){
+    assert.equal(link.href,prefix+routes[i]);
+    assert.ok(link.fullyVisible,'Primary navigation clipped: '+link.text);
+    assert.ok(link.height>=2.75*navigation.rootFontSize-1,'Primary navigation target too short: '+link.text);
+    assert.equal(link.active,route.startsWith(routes[i]),'Incorrect section highlight');
+    assert.equal(link.current,route===routes[i]?'page':null,'Incorrect current-page semantics');
+  }
 }
 async function inspect(page) {
   return page.evaluate(()=>{
@@ -94,7 +120,9 @@ try {
             await page.waitForFunction(n=>document.querySelectorAll('.claim-table tbody tr').length===n,expected,{timeout:30000});
           }
           const screen=await save(page,key);
-          const entry={name,path,viewport,colorScheme,screen,...await inspect(page),keyboard:[],detailScreens:[],pageErrors:errors};
+          const navigation=await inspectNavigation(page);
+          const entry={name,path,viewport,colorScheme,screen,...await inspect(page),navigation,keyboard:[],detailScreens:[],pageErrors:errors};
+          verifyNavigation(navigation,path);
           for(let i=0;i<8;i++){
             await page.keyboard.press('Tab');
             entry.keyboard.push(await page.evaluate(()=>{
@@ -103,6 +131,8 @@ try {
             }));
             if(i===0&&(viewport.width===1280||viewport.width===390)) entry.detailScreens.push(await save(page,key+'-first-focus'));
           }
+          assert.deepEqual(entry.keyboard.slice(0,7).map(x=>x.label),['Skip to content','Prophecy Under Scrutiny home',colorScheme==='dark'?'Switch to light theme':'Switch to dark theme','Claims','Research','Methodology','Sources'],'Header keyboard order');
+          assert.ok(entry.keyboard.slice(0,7).every(x=>x.inViewport&&x.outline==='solid 2px'),'Header keyboard focus missing or obscured');
           if(name==='assessment'||name==='figures'){
             await page.locator('#key-findings').scrollIntoViewIfNeeded();
             entry.detailScreens.push(await save(page,key+'-findings'));
@@ -122,6 +152,32 @@ try {
         finally {await page.close();}
       }
     } finally {await context.close();}
+  }
+  // Exercise actual navigation and skip-link activation, not only screenshots.
+  for(const viewport of [{width:320,height:800},{width:1280,height:800}]){
+    const context=await browser.newContext({viewport,colorScheme:'light',reducedMotion:'reduce'});
+    try{
+      const page=await context.newPage();
+      await page.goto(origin+prefix);
+      await page.keyboard.press('Tab');
+      await page.keyboard.press('Enter');
+      await page.waitForFunction(()=>document.activeElement?.id==='main-content');
+      await page.locator('#theme-toggle').click();
+      await page.getByRole('navigation',{name:'Main navigation'}).getByRole('link',{name:'Sources',exact:true}).click();
+      await page.waitForURL('**/sources/');
+      assert.equal(await page.locator('html').getAttribute('data-theme'),'dark','Theme preference lost after navigation');
+      assert.equal(await page.locator('.site-header nav a[aria-current=page]').innerText(),'Sources');
+      console.log('NAVIGATION INTERACTION '+viewport.width+'px passed');
+    }finally{await context.close();}
+    const nojs=await browser.newContext({viewport,javaScriptEnabled:false,colorScheme:'dark'});
+    try{
+      const page=await nojs.newPage();await page.goto(origin+prefix);
+      verifyNavigation(await inspectNavigation(page),'');
+      await page.getByRole('navigation',{name:'Main navigation'}).getByRole('link',{name:'Methodology',exact:true}).click();
+      await page.waitForURL('**/methodology/');
+      verifyNavigation(await inspectNavigation(page),'methodology/');
+      console.log('NAVIGATION WITHOUT JAVASCRIPT '+viewport.width+'px passed');
+    }finally{await nojs.close();}
   }
 } finally {
   await browser?.close();
