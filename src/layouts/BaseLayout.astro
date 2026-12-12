@@ -47,6 +47,7 @@ const current = (path:string) => Astro.url.pathname === sitePath(path);
     <p class="footer-note">Independent research in progress. Scripture references use the NRSVUE via BibleGateway. No conclusion is implied by inclusion in the inventory.</p>
   </div></footer>
   <script>
+    import { initStickyHeader } from '../lib/sticky-header';
     const button=document.querySelector<HTMLButtonElement>('#theme-toggle');
     const root=document.documentElement;
     // Keep a single control, in the same order as the visible header.
@@ -69,6 +70,8 @@ const current = (path:string) => Astro.url.pathname === sitePath(path);
     button?.addEventListener('click',()=>{root.dataset.theme=isDark()?'light':'dark';try{localStorage.setItem('pus-theme',root.dataset.theme);}catch{}sync();});
     media.addEventListener('change',sync);sync();
     if(button)button.hidden=false;
+    const header=document.querySelector<HTMLElement>('.site-header');
+    if(header)initStickyHeader(header);
   </script>
 </body>
 </html>

@@ -40,10 +40,10 @@ try{
     await page.locator('a[href="#criteria"]').first().click();
     await page.waitForURL('**/methodology/#criteria');
     assert.ok(await page.locator('#criterion-P1').isVisible());
-    await page.locator('#theme-toggle').click();
+    await page.locator('#theme-toggle').focus();await page.locator('#theme-toggle').click();
     assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
     await noOverflow(page);
-    await page.locator('#theme-toggle').click();
+    await page.locator('#theme-toggle').focus();await page.locator('#theme-toggle').click();
     console.log('Verified evaluation standard navigation and layout at '+viewport.width+'px.');
     await page.goto(base+'methodology/issues/');
     assert.ok(await page.locator('#issue-circular_reasoning').isVisible(),'Glossary issue missing');
@@ -98,11 +98,11 @@ try{
     assert.ok((await icon.getAttribute('href')).endsWith('#refresh-cw'));
     assert.ok(await issue.locator('.issue-icon').evaluate(el=>{const b=el.getBBox();return b.width>0&&b.height>0;}),'Icon did not render');
     const light=await issue.locator('summary .issue-icon').evaluate(el=>getComputedStyle(el).color);
-    await page.locator('#theme-toggle').click();
+    await page.locator('#theme-toggle').focus();await page.locator('#theme-toggle').click();
     const dark=await issue.locator('summary .issue-icon').evaluate(el=>getComputedStyle(el).color);
     assert.notEqual(light,dark,'Issue color should adapt to dark mode');
     await noOverflow(page);
-    await page.locator('#theme-toggle').click();
+    await page.locator('#theme-toggle').focus();await page.locator('#theme-toggle').click();
     await issue.locator('.issue-detail-body a').click();
     await page.waitForURL('**/methodology/issues/#issue-circular_reasoning');
     assert.ok(await page.locator('#issue-circular_reasoning').isVisible());
@@ -113,7 +113,7 @@ try{
     await ready(page,'ld003-connectivity','chart');
     await ready(page,'ld003-possibility','argument');
     await page.locator('#ld003-connectivity summary').click();assert.ok(await page.locator('#ld003-connectivity table').isVisible());
-    await page.locator('#theme-toggle').click();
+    await page.locator('#theme-toggle').focus();await page.locator('#theme-toggle').click();
     assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
     await ready(page,'ld003-possibility','argument');
     await page.goto(base+'claims/LD-004/');

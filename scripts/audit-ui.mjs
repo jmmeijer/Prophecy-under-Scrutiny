@@ -187,6 +187,7 @@ try {
       await page.keyboard.press('Tab');
       await page.keyboard.press('Enter');
       await page.waitForFunction(()=>document.activeElement?.id==='main-content');
+      await page.locator('#theme-toggle').focus();
       await page.locator('#theme-toggle').click();
       await page.getByRole('navigation',{name:'Main navigation'}).getByRole('link',{name:'Sources',exact:true}).click();
       await page.waitForURL('**/sources/');
@@ -197,12 +198,51 @@ try {
     const nojs=await browser.newContext({viewport,javaScriptEnabled:false,colorScheme:'dark'});
     try{
       const page=await nojs.newPage();await page.goto(origin+prefix);
+      assert.equal(await page.locator('.site-header').evaluate(el=>getComputedStyle(el).position),'static');
       verifyNavigation(await inspectNavigation(page),'',{themeAvailable:false});
       await page.getByRole('navigation',{name:'Main navigation'}).getByRole('link',{name:'Methodology',exact:true}).click();
       await page.waitForURL('**/methodology/');
       verifyNavigation(await inspectNavigation(page),'methodology/',{themeAvailable:false});
       console.log('NAVIGATION WITHOUT JAVASCRIPT '+viewport.width+'px passed');
     }finally{await nojs.close();}
+  }
+  // Partially persistent header: directional thresholds, focus and fragment safety.
+  for(const viewport of [{width:320,height:800},{width:390,height:844},{width:1280,height:800}]){
+    const context=await browser.newContext({viewport,colorScheme:'light',reducedMotion:'reduce'});
+    try{
+      const page=await context.newPage();await page.goto(origin+prefix+'claims/MP-001/');
+      const header=page.locator('.site-header');
+      await page.waitForFunction(()=>document.documentElement.hasAttribute('data-sticky-header'));
+      const visible=()=>page.waitForFunction(()=>{const h=document.querySelector('.site-header');return !h.hasAttribute('data-scroll-hidden')&&Math.abs(h.getBoundingClientRect().top)<2;});
+      const hidden=()=>page.waitForFunction(()=>{const h=document.querySelector('.site-header');return h.hasAttribute('data-scroll-hidden')&&h.getBoundingClientRect().bottom<=1;});
+      const move=async top=>{await page.evaluate(top=>window.scrollTo({top,behavior:'instant'}),top);await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve(null)))));};
+      await visible();
+      await move(700);await hidden();
+      await save(page,viewport.width+'-light-header-scrolling-down');
+      await move(696);await hidden(); // 4px upward: no flicker
+      await move(680);await visible(); // cumulative 20px upward: reveal
+      await save(page,viewport.width+'-light-header-scrolling-up');
+      await move(740);await hidden();
+      // Hidden header stays in the tab order and immediately reveals on focus.
+      await page.locator('#theme-toggle').evaluate(el=>el.focus({preventScroll:true}));
+      await visible();
+      assert.equal(await page.evaluate(()=>document.activeElement?.id),'theme-toggle');
+      await page.locator('#theme-toggle').press('Enter');
+      assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+      await page.locator('#theme-toggle').evaluate(el=>el.blur());
+      await move(0);await visible();
+      assert.equal(await header.evaluate(el=>getComputedStyle(el).transitionDuration),'0s','Reduced motion must disable header animation');
+      await page.goto(origin+prefix+'claims/MP-001/#key-findings');
+      await page.waitForFunction(()=>{
+        const h=document.querySelector('.site-header').getBoundingClientRect(), t=document.querySelector('#key-findings').getBoundingClientRect();
+        return scrollY>0 && t.top>=Math.max(0,h.bottom)-1 && t.top<innerHeight;
+      });
+      // Short viewports should retain a static, non-obscuring header.
+      await page.setViewportSize({width:viewport.width,height:320});
+      await page.waitForFunction(()=>!document.documentElement.hasAttribute('data-sticky-header'));
+      assert.equal(await header.evaluate(el=>getComputedStyle(el).position),'static');
+      console.log('STICKY HEADER '+viewport.width+'px passed');
+    }finally{await context.close();}
   }
   // Focus must survive responsive relocation of the same theme control.
   const responsive=await browser.newContext({viewport:{width:1280,height:900},colorScheme:'light',reducedMotion:'reduce'});
