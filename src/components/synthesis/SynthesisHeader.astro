@@ -1,5 +1,6 @@
 ---
 import CitationTools from '../CitationTools.astro';
+import ResearchPrint from '../ResearchPrint.astro';
 interface Props {title:string;date:string;status:string;version:string;basis:string;range?:string;historical:boolean}
 const {title,date,status,version,basis,range,historical}=Astro.props;
 ---
@@ -8,5 +9,7 @@ const {title,date,status,version,basis,range,historical}=Astro.props;
     <h1>{title}</h1>
     <p class="snapshot-meta"><span class="status-tag" data-status={status}>Draft synthesis</span>{range&&<span>{range}</span>}<span>Evaluation standard v{version}</span></p>
     <p class="fineprint">{historical?'Frozen research snapshot':'Dated report · live numerical summary'} · <a href={'https://github.com/jmmeijer/Prophecy-under-Scrutiny/commit/'+basis}>Basis commit <code>{basis.slice(0,8)}</code></a>. {historical?'Claim links lead to current records; the counts and claim memberships below are historical.':'Counts and claim memberships reflect current collection records; narrative examples reflect the report date.'}</p>
+    <ResearchPrint />
+    <p class="print-only fineprint">Printed summary includes all recorded issue and criterion counts. Detailed claim-membership lists remain available in the online report.</p>
     <CitationTools label="Cite this synthesis" record={{id:'pus-report-'+Astro.url.pathname.split('/').filter(Boolean).at(-1),title,url:new URL(Astro.url.pathname,Astro.site).href,publisher:'Prophecy Under Scrutiny',note:['Draft synthesis','Report date: '+date,'Evaluation standard v'+version,'Basis commit: '+basis,historical?'Frozen research snapshot.':'Dated report; numerical summary reflects current records.'].join('. ')}} />
   </header>

@@ -215,3 +215,9 @@ for(const path of ['claims/MP-001/index.html','research/messianic-interim-096/in
   assert.ok(html.includes('data-citation=')&&html.includes('data-citation-reference'),'Missing static citation '+path);
 }
 console.log('Verified descriptive citation serialization and static references.');
+
+for(const path of ['claims/MP-001/index.html','claims/LD-003/index.html','research/messianic-interim-096/index.html','research/last-days-synthesis/index.html']){
+  const html=await Deno.readTextFile(new URL('../dist/'+path,import.meta.url));
+  assert.ok(html.includes('data-print-research')&&html.includes('print-publication')&&html.includes('print-url'),'Missing print controls or document attribution '+path);
+}
+console.log('Verified print controls and static publication attribution.');

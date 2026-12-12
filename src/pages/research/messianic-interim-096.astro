@@ -38,7 +38,7 @@ const sections=[['summary','Executive summary'],['issues','Methodological issues
       <p>{report.summary}</p>
       <ResearchCoverage scope={scope} historical={true} />
       <HeadlineCounts cards={cards} n={n} />
-      <details class="report-details"><summary>Recorded verdict distributions</summary><VerdictDistribution n={n} dimensions={[{name:"Textual support",values:statistics.verdicts.textual_support},{name:"Fulfilment",values:statistics.verdicts.fulfilment},{name:"Evidential value",values:statistics.verdicts.evidential_value}]} /></details>
+      <details class="report-details print-expand"><summary>Recorded verdict distributions</summary><VerdictDistribution n={n} dimensions={[{name:"Textual support",values:statistics.verdicts.textual_support},{name:"Fulfilment",values:statistics.verdicts.fulfilment},{name:"Evidential value",values:statistics.verdicts.evidential_value}]} /></details>
     </section>
     <section id="issues" aria-labelledby="issues-heading">
       <h2 id="issues-heading">Methodological issues</h2>
@@ -55,7 +55,7 @@ const sections=[['summary','Executive summary'],['issues','Methodological issues
       <p class="research-note">{scope.selection} {scope.book_count_rule}</p>
       <BookDistribution rows={scope.book_counts} n={n} />
       <p>No extrapolation to the remaining {scope.unreviewed} claims or to all biblical prophecy is justified by this sequential subset.</p>
-      <details class="report-details"><summary>All {scope.assessed} snapshot claim IDs</summary><ul class="claim-links">{scope.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul></details>
+      <details class="report-details print-online-only"><summary>All {scope.assessed} snapshot claim IDs</summary><ul class="claim-links">{scope.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul></details>
     </section>
     <section id="findings"><h2>Key findings</h2>{report.findings.map(f=><div class="report-block"><h3>{f.title}</h3><p>{f.text}</p><ul class="claim-links" aria-label="Related claim records">{f.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul></div>)}</section>
     <section id="case-studies"><h2>Case studies</h2>{report.case_studies.map((c,i)=><CaseStudy entry={c} number={i+1} />)}</section>

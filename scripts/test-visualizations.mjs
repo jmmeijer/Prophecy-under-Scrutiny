@@ -668,5 +668,53 @@ try{
   ]);
   assert.ok(await staticPage.locator('#issue-circular_reasoning').isVisible(),'Static glossary unavailable');
   await noOverflow(staticPage);await nojs.close();
+  // Print commands must preserve disclosure state, including on cancellation.
+  const printContext=await browser.newContext({viewport:{width:1280,height:800},colorScheme:'dark'});
+  try{
+    const printPage=await printContext.newPage();
+    await printPage.goto(base+'claims/LD-003/');
+    await printPage.locator('[data-print-research]').waitFor({state:'visible'});
+    const review=printPage.locator('#criterion-review');
+    assert.equal(await review.getAttribute('open'),null);
+    const before=await printPage.locator('details').evaluateAll(els=>els.map(e=>e.open));
+    await printPage.evaluate(()=>{window.print=()=>{window.__printInvoked=true;window.dispatchEvent(new Event('beforeprint'));};});
+    await printPage.locator('[data-print-research]').click();
+    assert.equal(await printPage.evaluate(()=>window.__printInvoked),true);
+    assert.ok(await review.locator('#criterion-P1').isVisible());
+    await printPage.emulateMedia({media:'print'});
+    assert.equal(await printPage.locator('.site-header').isVisible(),false);
+    assert.equal(await printPage.locator('.claim-contents').isVisible(),false);
+    assert.equal(await printPage.locator('.claim-detail-grid').evaluate(el=>getComputedStyle(el).display),'block');
+    assert.equal(await printPage.locator('body').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(255, 255, 255)');
+    assert.ok(await printPage.locator('#ld003-connectivity .chart-light svg').isVisible());
+    assert.equal(await printPage.locator('#ld003-connectivity .chart-dark').isVisible(),false);
+    assert.ok(await printPage.locator('#ld003-connectivity table').isVisible());
+    assert.ok(await printPage.locator('#ld003-possibility .argument-static').isVisible());
+    assert.ok(await printPage.locator('#context-references').isVisible());
+    assert.ok(await printPage.locator('[data-citation-reference]').isVisible());
+    await printPage.emulateMedia({media:'screen'});
+    await printPage.evaluate(()=>window.dispatchEvent(new Event('afterprint')));
+    assert.deepEqual(await printPage.locator('details').evaluateAll(els=>els.map(e=>e.open)),before);
+    for(const slug of ['messianic-interim-096','last-days-synthesis']){
+      await printPage.goto(base+'research/'+slug+'/');
+      await printPage.locator('[data-print-research]').waitFor({state:'visible'});
+      const initial=await printPage.locator('details').evaluateAll(els=>els.map(e=>e.open));
+      await printPage.evaluate(()=>window.dispatchEvent(new Event('beforeprint')));
+      await printPage.emulateMedia({media:'print'});
+      assert.equal(await printPage.locator('[data-criterion]:visible').count(),9);
+      assert.equal(await printPage.locator('[data-issue-row]:visible').count(),await printPage.locator('[data-issue-row]').count());
+      assert.equal(await printPage.locator('#criterion-table tbody tr:visible').count(),9);
+      assert.equal(await printPage.locator('.criterion-drilldown:visible').count(),0);
+      assert.ok(await printPage.locator('.verdict-distribution').first().isVisible());
+      assert.ok(await printPage.locator('[data-citation-reference]').isVisible());
+      assert.equal(await printPage.locator('.overlap-figure').first().isVisible(),true);
+      assert.ok(await printPage.locator('.case-study').first().isVisible());
+      await printPage.emulateMedia({media:'screen'});
+      await printPage.evaluate(()=>window.dispatchEvent(new Event('afterprint')));
+      assert.deepEqual(await printPage.locator('details').evaluateAll(els=>els.map(e=>e.open)),initial);
+    }
+    console.log('Verified print media, light static figures, full issue/criterion counts and disclosure restoration.');
+  }finally{await printContext.close();}
+
   console.log('Verified native keyboard expansion, collapse and glossary navigation without JavaScript.');
 }finally{await browser?.close();await server.shutdown();}

@@ -1,0 +1,13 @@
+---
+import '../styles/research-print.css';
+---
+<div class="research-print-tools">
+  <button type="button" class="button button--secondary" data-print-research hidden>Print / save as PDF</button>
+  <p class="print-only print-publication">Prophecy Under Scrutiny · Research document</p>
+  <p class="print-only print-url">{new URL(Astro.url.pathname,Astro.site).href}</p>
+  <noscript><p class="fineprint">Use your browser’s Print command. Expand any research disclosures you want included first.</p></noscript>
+</div>
+<script>
+  import {initResearchPrint} from '../lib/research-print';
+  initResearchPrint();
+</script>
