@@ -171,6 +171,11 @@ try {
             assert.equal(await page.locator('main a[href*="/claims/MP-"],main a[href*="/claims/LD-"],main a[href*="/claims/FT-"]').count(),0);
             assert.ok(await page.evaluate(()=>document.querySelector('#collection-reports').getBoundingClientRect().top<document.querySelector('#research-coverage').getBoundingClientRect().top),'Reports must precede coverage');
           }
+          if(name==='sources'){
+            await page.waitForSelector('#source-directory[data-ready="true"]');
+            assert.equal(await page.locator('[data-source-id]:visible').count(),25);
+            assert.ok(await page.locator('#source-query').isVisible());
+          }
           const screen=await save(page,key);
           const navigation=await inspectNavigation(page);
           const entry={name,path,viewport,colorScheme,screen,...await inspect(page),navigation,keyboard:[],detailScreens:[],pageErrors:errors};
@@ -188,6 +193,17 @@ try {
           const expectedOrder=['Skip to content','Prophecy Under Scrutiny home',...(navigation.compact?[themeLabel,...destinations]:[...destinations,themeLabel])];
           assert.deepEqual(entry.keyboard.slice(0,7).map(x=>x.label),expectedOrder,'Header keyboard order');
           assert.ok(entry.keyboard.slice(0,7).every(x=>x.inViewport&&x.outline==='solid 2px'),'Header keyboard focus missing or obscured');
+          if(name==='sources'){
+            assert.ok(!entry.overflow,'Source directory overflow');
+            assert.equal(entry.contrast.distinctFlags,0,'Source directory sampled contrast warning');
+            if([320,390,1280].includes(viewport.width)){
+              await page.locator('#source-query').fill('science_growth');
+              await page.locator('#source-science_growth summary').press('Enter');
+              await page.locator('#source-science_growth').scrollIntoViewIfNeeded();
+              entry.detailScreens.push(await save(page,key+'-backlinks'));
+              assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Expanded source references overflow');
+            }
+          }
           if(name==='research'){
             assert.ok(!entry.overflow,'Research index overflow');
             assert.equal(entry.contrast.distinctFlags,0,'Research index contrast warning');

@@ -186,3 +186,15 @@ for(const id of ['collection-reports','research-coverage','research-patterns','i
 assert.ok(!researchIndex.includes('Individual claim analyses</h2>'),'Duplicated inventory heading');
 assert.ok(!researchIndex.includes('href="/Prophecy-under-Scrutiny/claims/MP-001/"'),'Research index duplicates individual records');
 console.log('Verified synthesis-oriented research index and live coverage counts.');
+
+const directoryHtml=await Deno.readTextFile(new URL('../dist/sources/index.html',import.meta.url));
+for(const [id,source] of Object.entries(sourceRegistry)){
+  assert.ok(directoryHtml.includes('id="source-'+id+'"'),'Missing stable source anchor '+id);
+  assert.ok(directoryHtml.includes('data-source-id="'+id+'"'),'Missing registry entry '+id);
+}
+for(const id of ['original-lists','translation','foundations','photography'])assert.ok(directoryHtml.includes('id="'+id+'"'),'Missing source context '+id);
+for(const c of claims.filter(c=>c.analysis)){
+  const html=await Deno.readTextFile(new URL('../dist/claims/'+c.id+'/index.html',import.meta.url));
+  for(const id of c.analysis.source_ids)assert.ok(html.includes('sources/#source-'+id),'Missing claim registry link '+c.id+' '+id);
+}
+console.log('Verified complete source directory and claim registry links.');
