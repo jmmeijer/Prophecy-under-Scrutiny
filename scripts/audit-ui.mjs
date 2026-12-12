@@ -46,10 +46,32 @@ async function inspectNavigation(page) {
       const r=a.getBoundingClientRect();
       return {text:a.textContent.trim(),href:a.getAttribute('href'),active:a.dataset.active==='true',current:a.getAttribute('aria-current'),width:r.width,height:r.height,fullyVisible:r.left>=bounds.left-1&&r.right<=bounds.right+1&&r.left>=0&&r.right<=innerWidth+1&&r.top>=0&&r.bottom<=innerHeight+1};
     });
-    return {links,scrollWidth:nav.scrollWidth,clientWidth:nav.clientWidth,headerHeight:header.getBoundingClientRect().height,rootFontSize:parseFloat(getComputedStyle(document.documentElement).fontSize)};
+    const brand=header.querySelector('.brand').getBoundingClientRect();
+    const button=header.querySelector('#theme-toggle');
+    const theme=button.getBoundingClientRect();
+    const rect=r=>({left:r.left,right:r.right,top:r.top,bottom:r.bottom,width:r.width,height:r.height});
+    return {links,scrollWidth:nav.scrollWidth,clientWidth:nav.clientWidth,headerHeight:header.getBoundingClientRect().height,rootFontSize:parseFloat(getComputedStyle(document.documentElement).fontSize),compact:matchMedia('(max-width: 53.125em)').matches,viewportWidth:innerWidth,viewportHeight:innerHeight,brand:rect(brand),nav:rect(bounds),theme:button.hidden?null:rect(theme),themeBeforeNav:button.nextElementSibling===nav};
   });
 }
-function verifyNavigation(navigation,path) {
+function verifyNavigation(navigation,path,{themeAvailable=true}={}) {
+  const {brand,nav,theme,compact,rootFontSize,viewportWidth,viewportHeight,themeBeforeNav}=navigation;
+  assert.ok(brand.left>=-1&&brand.right<=viewportWidth+1,'Brand clipped');
+  if(themeAvailable){
+    assert.ok(theme,'Theme button unavailable');
+    assert.ok(theme.width>=2.75*rootFontSize-1&&theme.height>=2.75*rootFontSize-1,'Theme target too small');
+    assert.ok(theme.left>=0&&theme.right<=viewportWidth+1&&theme.top>=0&&theme.bottom<=viewportHeight+1,'Theme button clipped');
+    assert.ok(brand.right<=theme.left+1,'Theme overlaps brand');
+    assert.equal(themeBeforeNav,compact,'Theme DOM order does not match breakpoint');
+    if(compact){
+      assert.ok(nav.top>=Math.max(brand.bottom,theme.bottom)-1,'Mobile navigation must be below brand and theme');
+      assert.ok(theme.right>=nav.right-1,'Mobile utility must be at the right edge');
+    }else{
+      assert.ok(brand.right<=nav.left+1&&nav.right<=theme.left+1,'Desktop order must be brand, navigation, utility');
+      assert.ok(theme.top<nav.bottom&&theme.bottom>nav.top,'Desktop utility must share navigation row');
+    }
+  }else{
+    assert.equal(theme,null,'Inert theme control must be hidden without JavaScript');
+  }
   assert.deepEqual(navigation.links.map(x=>x.text),['Claims','Research','Methodology','Sources']);
   assert.ok(navigation.scrollWidth<=navigation.clientWidth+1,'Primary navigation scrolls horizontally');
   const route=path.split('?')[0];
@@ -131,7 +153,10 @@ try {
             }));
             if(i===0&&(viewport.width===1280||viewport.width===390)) entry.detailScreens.push(await save(page,key+'-first-focus'));
           }
-          assert.deepEqual(entry.keyboard.slice(0,7).map(x=>x.label),['Skip to content','Prophecy Under Scrutiny home',colorScheme==='dark'?'Switch to light theme':'Switch to dark theme','Claims','Research','Methodology','Sources'],'Header keyboard order');
+          const themeLabel=colorScheme==='dark'?'Switch to light theme':'Switch to dark theme';
+          const destinations=['Claims','Research','Methodology','Sources'];
+          const expectedOrder=['Skip to content','Prophecy Under Scrutiny home',...(navigation.compact?[themeLabel,...destinations]:[...destinations,themeLabel])];
+          assert.deepEqual(entry.keyboard.slice(0,7).map(x=>x.label),expectedOrder,'Header keyboard order');
           assert.ok(entry.keyboard.slice(0,7).every(x=>x.inViewport&&x.outline==='solid 2px'),'Header keyboard focus missing or obscured');
           if(name==='assessment'||name==='figures'){
             await page.locator('#key-findings').scrollIntoViewIfNeeded();
@@ -172,12 +197,44 @@ try {
     const nojs=await browser.newContext({viewport,javaScriptEnabled:false,colorScheme:'dark'});
     try{
       const page=await nojs.newPage();await page.goto(origin+prefix);
-      verifyNavigation(await inspectNavigation(page),'');
+      verifyNavigation(await inspectNavigation(page),'',{themeAvailable:false});
       await page.getByRole('navigation',{name:'Main navigation'}).getByRole('link',{name:'Methodology',exact:true}).click();
       await page.waitForURL('**/methodology/');
-      verifyNavigation(await inspectNavigation(page),'methodology/');
+      verifyNavigation(await inspectNavigation(page),'methodology/',{themeAvailable:false});
       console.log('NAVIGATION WITHOUT JAVASCRIPT '+viewport.width+'px passed');
     }finally{await nojs.close();}
+  }
+  // Focus must survive responsive relocation of the same theme control.
+  const responsive=await browser.newContext({viewport:{width:1280,height:900},colorScheme:'light',reducedMotion:'reduce'});
+  try{
+    const page=await responsive.newPage();await page.goto(origin+prefix);
+    await page.locator('#theme-toggle').focus();
+    for(const width of [850,851,390,1280]){
+      await page.setViewportSize({width,height:900});
+      await page.waitForFunction(()=>{const b=document.querySelector('#theme-toggle'),n=document.querySelector('.header-inner > nav');return (b.nextElementSibling===n)===matchMedia('(max-width: 53.125em)').matches;});
+      verifyNavigation(await inspectNavigation(page),'');
+      assert.equal(await page.evaluate(()=>document.activeElement?.id),'theme-toggle','Focus lost during responsive relocation');
+      assert.equal(await page.locator('#theme-toggle').count(),1);
+    }
+    await page.locator('#theme-toggle').press('Enter');
+    assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+    await page.locator('#theme-toggle').press('Enter');
+    assert.equal(await page.locator('html').getAttribute('data-theme'),'light');
+    console.log('NAVIGATION RESIZE AND FOCUS passed');
+  }finally{await responsive.close();}
+  // CSS root-font enlargement is a targeted header stress test, not a
+  // substitute for manual browser zoom or complete text-only resize testing.
+  for(const viewport of [{width:320,height:900},{width:390,height:900},{width:1280,height:900}]){
+    const context=await browser.newContext({viewport,colorScheme:'light',reducedMotion:'reduce'});
+    try{
+      const page=await context.newPage();await page.goto(origin+prefix);
+      await page.addStyleTag({content:'html {font-size:200%}'});
+      await page.evaluate(()=>document.fonts.ready);
+      const navigation=await inspectNavigation(page);
+      verifyNavigation(navigation,'');
+      await save(page,viewport.width+'-light-header-enlarged-text');
+      console.log('NAVIGATION ENLARGED TEXT '+viewport.width+'px passed');
+    }finally{await context.close();}
   }
 } finally {
   await browser?.close();

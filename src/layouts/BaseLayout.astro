@@ -31,13 +31,13 @@ const current = (path:string) => Astro.url.pathname === sitePath(path);
   <header class="site-header">
     <div class="header-inner">
       <Brand />
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 15.2A8.6 8.6 0 0 1 8.8 4 8.7 8.7 0 1 0 20 15.2Z"/></svg>
-        <span class="sr-only">Switch colour theme</span>
-      </button>
       <nav aria-label="Main navigation">
         {nav.map(item=><a href={sitePath(item.path)} aria-current={current(item.path)?'page':undefined} data-active={active(item.path)?'true':undefined}>{item.text}</a>)}
       </nav>
+      <button hidden id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 15.2A8.6 8.6 0 0 1 8.8 4 8.7 8.7 0 1 0 20 15.2Z"/></svg>
+        <span class="sr-only">Switch colour theme</span>
+      </button>
     </div>
   </header>
   <main id="main-content" tabindex="-1" class:list={['main',wide && 'main--wide']}><slot /></main>
@@ -49,11 +49,26 @@ const current = (path:string) => Astro.url.pathname === sitePath(path);
   <script>
     const button=document.querySelector<HTMLButtonElement>('#theme-toggle');
     const root=document.documentElement;
+    // Keep a single control, in the same order as the visible header.
+    // The breakpoint matches the header-only CSS media query.
+    const compact=matchMedia('(max-width: 53.125em)');
+    const nav=document.querySelector<HTMLElement>('.header-inner > nav');
+    const syncHeaderOrder=()=>{
+      if(!button||!nav||button.parentElement!==nav.parentElement)return;
+      const before=compact.matches;
+      if((before&&button.nextElementSibling===nav)||(!before&&nav.nextElementSibling===button))return;
+      const focused=document.activeElement===button;
+      nav.parentElement?.insertBefore(button,before?nav:nav.nextElementSibling);
+      if(focused)button.focus({preventScroll:true});
+    };
+    syncHeaderOrder();
+    compact.addEventListener('change',syncHeaderOrder);
     const media=matchMedia('(prefers-color-scheme: dark)');
     const isDark=()=>root.dataset.theme==='dark'||(!root.dataset.theme&&media.matches);
     const sync=()=>{const text=isDark()?'Switch to light theme':'Switch to dark theme';button?.setAttribute('aria-label',text);button?.setAttribute('title',text);button?.setAttribute('aria-pressed',String(isDark()));};
     button?.addEventListener('click',()=>{root.dataset.theme=isDark()?'light':'dark';try{localStorage.setItem('pus-theme',root.dataset.theme);}catch{}sync();});
     media.addEventListener('change',sync);sync();
+    if(button)button.hidden=false;
   </script>
 </body>
 </html>
