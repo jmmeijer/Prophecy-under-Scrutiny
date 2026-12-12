@@ -4319,5 +4319,40 @@
     "title": "Justin Martyr, Dialogue with Trypho, chapter 36 (New Advent English translation)",
     "url": "https://www.newadvent.org/fathers/01283.htm",
     "access_note": "Chapter 36 consulted; second-century Christian reception and argument against a Solomonic interpretation, not a pre-event witness."
+  },
+  "ps30_text": {
+    "title": "Psalm 30 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm%2030&version=NRSVUE",
+    "access_note": "Full chapter and footnotes accessed 2026-12-12, including alternate reading of verse 3."
+  },
+  "ps30_net": {
+    "title": "NET Bible — Psalm 30:3 translation notes",
+    "url": "https://classic.net.bible.org/passage.php?passage=Psa+30%3A3",
+    "access_note": "Indexed translation note consulted, including Ketiv/Qere distinction; chapter text separately retrieved. Direct retrieval of full chapter notes failed."
+  },
+  "ps30_hebrew": {
+    "title": "OpenBible.info — Psalm 30 ASV Hebrew interlinear",
+    "url": "https://openbible.info/labs/asv-interlinear/Ps.30",
+    "access_note": "Hebrew forms and alignment in verses 2–3 inspected; online interlinear, not critical manuscript collation."
+  },
+  "ps30_lemon": {
+    "title": "Joel LeMon — Commentary on Psalm 30, Working Preacher (Luther Seminary)",
+    "url": "https://www.workingpreacher.org/?print-all=29937%2C29933%2C29936%2C29938%2C29934",
+    "access_note": "Indexed commentary excerpt consulted; distinguishes original deathlike distress from resurrection interpretation."
+  },
+  "ps30_mathis": {
+    "title": "Eric Mathis — Commentary on Psalm 30, Working Preacher (Luther Seminary)",
+    "url": "https://www.workingpreacher.org/?print-all=29629%2C29633%2C29630%2C29631",
+    "access_note": "Indexed commentary excerpt consulted; uncertain original occasion, individual and communal uses, Easter application."
+  },
+  "ps30_augustine": {
+    "title": "Augustine — Exposition on Psalm 30 (New Advent English translation)",
+    "url": "https://www.newadvent.org/fathers/1801030.htm",
+    "access_note": "Opening exposition accessed; resurrection of Christ and Church, later Christian reception."
+  },
+  "ps30_cor": {
+    "title": "1 Corinthians 15:3–8 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A3-8&version=NRSVUE",
+    "access_note": "Passage and footnote accessed; Paul's received tradition and appearance claims, not independently accessible testimony of every named witness."
   }
 }
