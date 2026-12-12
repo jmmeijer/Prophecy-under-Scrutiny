@@ -58,7 +58,7 @@ const dimensions = [
       </nav>
     </details>
     <article class="research-article">
-      <section id="overview"><h2>Overview</h2><h3>Original source</h3><p><a href={source.url}>{source.title}</a> — entry {claim.source_number}</p><p>{claim.source_claim_summary ?? 'Detailed source argument not yet reviewed.'}</p>
+      <section id="overview"><h2>Overview</h2><h3>Original source</h3><p><a href={source.url}>{source.title}</a> — entry {claim.source_number} · <a href={sitePath('sources/#source-'+collection.source_id)}>Registry entry</a></p><p>{claim.source_claim_summary ?? 'Detailed source argument not yet reviewed.'}</p>
         {claim.poster_claim_summary && <><h3>Poster’s additions or framing</h3><p>{claim.poster_claim_summary}</p></>}
       </section>
       <section id="scripture"><h2>Scripture</h2><div class="scripture-comparison"><div class="scripture-panel" data-scripture-role="prediction"><p class="eyebrow">{collection.requires_fulfilment_scripture ? "Passages presented as prophecy" : "Passages cited by the claimant"}</p><ul>{claim.scripture_as_cited.map(s=><li><a href={s.url}>{s.reference} <span aria-hidden="true">↗</span></a></li>)}</ul><p class="fineprint">NRSVUE · BibleGateway</p></div>
@@ -81,13 +81,13 @@ const dimensions = [
         <section id="counterarguments"><h2>Counterarguments</h2><AnalysisSection section="counterargument" value={analysis.counterargument} record={figureRecord} sources={registry}/></section>
       </>}
       {(criterionReview || claim.assessment.issues.length>0 || (hasKeyFindings && analysis?.conclusion)) && <section id="methodological-review"><h2>Methodological review</h2>
-        {criterionReview && <details id="criterion-review" class="criterion-review"><summary>Criterion-by-criterion review · v{criterionReview.version}</summary><dl class="standard-definitions">{criteria.map(c=>{const r=criterionReview.criteria[c.id];return r&&<div id={'criterion-'+c.id}><dt><a href={sitePath('methodology/#criterion-'+c.id)}>{c.id} · {c.title}</a> <a class="criterion-permalink" href={'#criterion-'+c.id} aria-label={'Link to this claim’s '+c.id+' evaluation'}>¶</a></dt><dd><strong>{label(r.status)}</strong><p>{r.reason}</p>{r.source_ids.length>0&&<p class="fineprint">Sources: {r.source_ids.map((id,i)=><>{i>0&&'; '}<a href={registry[id].url}>{registry[id].title}</a></>)}</p>}</dd></div>})}</dl></details>}
+        {criterionReview && <details id="criterion-review" class="criterion-review"><summary>Criterion-by-criterion review · v{criterionReview.version}</summary><dl class="standard-definitions">{criteria.map(c=>{const r=criterionReview.criteria[c.id];return r&&<div id={'criterion-'+c.id}><dt><a href={sitePath('methodology/#criterion-'+c.id)}>{c.id} · {c.title}</a> <a class="criterion-permalink" href={'#criterion-'+c.id} aria-label={'Link to this claim’s '+c.id+' evaluation'}>¶</a></dt><dd><strong>{label(r.status)}</strong><p>{r.reason}</p>{r.source_ids.length>0&&<p class="fineprint">Sources: {r.source_ids.map((id,i)=><>{i>0&&'; '}<a href={registry[id].url}>{registry[id].title}</a> (<a href={sitePath('sources/#source-'+id)} aria-label={'Registry entry for '+registry[id].title}>registry</a>)</>)}</p>}</dd></div>})}</dl></details>}
         {claim.assessment.issues.length>0 && <><h3 id="identified-issues">Identified issues</h3><IssueList ids={claim.assessment.issues}/></>}
         {hasKeyFindings && analysis?.conclusion && <div id="conclusion" class="conclusion"><h3>Conclusion</h3><AnalysisSection section="conclusion" value={analysis.conclusion} record={figureRecord} sources={registry}/></div>}
       </section>}
 
       {analysis && <>
-        <section id="sources"><h2>Research sources</h2><ol class="reference-list">{analysis.source_ids.filter(id=>registry[id]).map(id=><li><a href={registry[id].url}>{registry[id].title}</a></li>)}</ol></section>
+        <section id="sources"><h2>Research sources</h2><ol class="reference-list">{analysis.source_ids.filter(id=>registry[id]).map(id=><li><a href={registry[id].url}>{registry[id].title}</a> · <a href={sitePath('sources/#source-'+id)} aria-label={'Registry entry for '+registry[id].title}>Registry entry</a></li>)}</ol></section>
         <section id="questions"><h2>Open research questions</h2><ul>{analysis.open_questions.map(q=><li>{q}</li>)}</ul></section>
       </>}
     </article>
