@@ -1,0 +1,11 @@
+---
+interface Props {scope:{assessed:number;total:number;unreviewed:number;selection:string};historical:boolean}
+const {scope,historical}=Astro.props;
+const pct=(count:number,total:number)=>total?(100*count/total).toFixed(1):'0.0';
+---
+<figure class="report-figure" aria-labelledby="coverage-title">
+        <figcaption id="coverage-title">{historical?'Snapshot coverage':'Live collection coverage'} · {scope.assessed} of {scope.total} assessed ({pct(scope.assessed,scope.total)}%)</figcaption>
+        <div class="report-track" aria-hidden="true"><span class="bar-coverage" style={{width:pct(scope.assessed,scope.total)+'%'}}></span></div>
+        <dl class="coverage-counts"><div><dt>Assessed (draft or reviewed)</dt><dd data-coverage="assessed">{scope.assessed}</dd></div><div><dt>{historical?'Unreviewed at snapshot':'Awaiting review'}</dt><dd data-coverage="unreviewed">{scope.unreviewed}</dd></div><div><dt>Total collection</dt><dd data-coverage="total">{scope.total}</dd></div></dl>
+        <p class="fineprint">{scope.selection}</p>
+      </figure>

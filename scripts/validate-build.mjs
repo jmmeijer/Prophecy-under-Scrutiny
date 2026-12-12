@@ -169,3 +169,12 @@ for(const id of ['summary','issues','criteria','coverage','findings','case-studi
 assert.ok(interimHtml.includes(interim.basis_commit));assert.ok(interimHtml.includes('data-quality-status="proposed_not_performed"'));
 assert.ok(researchIndex.includes('research/messianic-interim-096/'));
 console.log('Verified frozen messianic synthesis counts, partitions, issue mappings, sources and routes.');
+
+const ldRecords=claims.filter(c=>c.source_group==='last_days');
+const ldReport=JSON.parse(await Deno.readTextFile(new URL('../data/research/last-days-synthesis.json',import.meta.url)));
+for(const id of ['summary','counting','outcomes','components','criteria','coverage','overlap','issues','conclusion'])assert.ok(synthesis.includes('id="'+id+'"'),'Missing harmonized synthesis section '+id);
+for(const row of [...ldReport.partial_cases,...ldReport.overlap_examples])for(const id of row.ids)assert.ok(ldRecords.some(c=>c.id===id),'Invalid Last Days report claim '+id);
+for(const c of standard.stages.flatMap(s=>s.criteria))assert.ok(synthesis.includes('data-criterion="'+c.id+'"'),'Missing Last Days criterion '+c.id);
+for(const id of new Set(ldRecords.flatMap(c=>c.assessment.issues)))assert.ok(synthesis.includes('data-issue-row="'+id+'"'),'Missing Last Days issue '+id);
+assert.ok(synthesis.includes('Live collection coverage'));
+console.log('Verified harmonized Last Days report anchors and memberships.');

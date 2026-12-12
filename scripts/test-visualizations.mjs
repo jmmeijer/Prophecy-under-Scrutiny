@@ -125,6 +125,38 @@ try{
     await page.locator('#theme-toggle').press('Enter');
     await page.goto(base+'research/last-days-synthesis/');
     assert.ok(await page.locator('#outcomes').isVisible());
+    const ldClaims=(await readClaims()).claims.filter(c=>c.source_group==='last_days');
+    const ldReport=JSON.parse(await Deno.readTextFile(new URL('../data/research/last-days-synthesis.json',import.meta.url)));
+    assert.equal(Number(await page.locator('[data-coverage="total"]').innerText()),ldClaims.length);
+    for(const [name,key] of [['Textual support','textual_support'],['Fulfilment','fulfilment'],['Evidential value','evidential_value']]){
+      const dimension=page.locator('[data-dimension="'+name+'"]');
+      const values=await dimension.locator('[data-verdict-status]').evaluateAll(els=>Object.fromEntries(els.map(e=>[e.dataset.verdictStatus,Number(e.dataset.count)])));
+      const expected=Object.fromEntries([...new Set(ldClaims.map(c=>c.assessment[key]))].map(s=>[s,ldClaims.filter(c=>c.assessment[key]===s).length]));
+      assert.deepEqual(values,expected);
+    }
+    for(const row of await page.locator('[data-criterion]').all()){
+      const id=await row.getAttribute('data-criterion');
+      for(const s of statusOrder){
+        const ids=ldClaims.filter(c=>c.assessment.standard_review?.criteria[id]?.status===s).map(c=>c.id);
+        assert.equal(Number(await row.locator('[data-status-count="'+s+'"]').innerText()),ids.length);
+        assert.deepEqual(await row.locator('[data-membership="'+s+'"] a').evaluateAll(els=>els.map(e=>e.textContent)),ids);
+      }
+    }
+    const ldIssues=[...new Set(ldClaims.flatMap(c=>c.assessment.issues))];
+    assert.equal(await page.locator('[data-issue-row]:visible').count(),Math.min(10,ldIssues.length));
+    if(ldIssues.length>10)await page.locator('#all-issues summary').first().press('Enter');
+    assert.equal(await page.locator('[data-issue-row]:visible').count(),ldIssues.length);
+    for(const id of ldIssues)assert.deepEqual(await page.locator('[data-issue-row="'+id+'"] .claim-links a').evaluateAll(els=>els.map(e=>e.textContent)),ldClaims.filter(c=>c.assessment.issues.includes(id)).map(c=>c.id));
+    assert.equal(await page.locator('[data-case]').count(),ldReport.partial_cases.length);
+    for(const [i,e] of ldReport.overlap_examples.entries())assert.deepEqual(await page.locator('[data-overlap="'+(i+1)+'"] .claim-links a').evaluateAll(els=>els.map(e=>e.textContent)),e.ids);
+    assert.equal(await page.locator('#coverage tbody td:first-of-type').evaluateAll(els=>els.reduce((sum,e)=>sum+Number(e.textContent),0)),ldClaims.length);
+    await page.locator('#criterion-table summary').press('Enter');
+    assert.equal(await page.locator('#criterion-table tbody tr:visible').count(),9);
+    await page.locator('[data-criterion="F1"] .criterion-drilldown summary').press('Enter');
+    const ldDrill=page.locator('[data-criterion="F1"] [data-membership="satisfied"] a').first();
+    await ldDrill.press('Enter');await page.waitForURL(url=>url.hash==='#criterion-F1');
+    assert.ok(await page.locator('#criterion-F1').isVisible());
+    await page.goBack();await page.waitForURL('**/research/last-days-synthesis/');
     await noOverflow(page);
     console.log('Verified frozen messianic synthesis drilldowns and preserved Last Days route at '+viewport.width+'px.');
     await page.goto(base);

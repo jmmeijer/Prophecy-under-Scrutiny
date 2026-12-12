@@ -1,0 +1,8 @@
+---
+import {sitePath} from '../../lib/paths';
+import data from '../../lib/claim-data';
+interface Props {entry:{title:string;ids:string[];supported:string;missing:string;source_ids?:string[]};number:number}
+const {entry:c,number}=Astro.props;
+const claimLink=(id:string)=>sitePath('claims/'+id+'/');
+---
+<article class="report-block case-study" data-case={number}><h3>{c.title}</h3><ul class="claim-links" aria-label="Claim records">{c.ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul><dl class="case-fields"><div><dt>Supported</dt><dd>{c.supported}</dd></div><div><dt>Missing or not established</dt><dd>{c.missing}</dd></div></dl>{!!c.source_ids?.length&&<><p class="fineprint">Cited sources</p><ul class="source-links">{c.source_ids.map(id=><li><a href={'#source-'+id}>{data.sources[id].title}</a></li>)}</ul></>}</article>

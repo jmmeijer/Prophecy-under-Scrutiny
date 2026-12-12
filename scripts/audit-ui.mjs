@@ -215,8 +215,8 @@ try {
             assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Claim contents introduced horizontal overflow');
             if(name!=='unreviewed')entry.detailScreens.push(await save(page,key+'-findings'));
           }
-          if(name==='messianic-synthesis'){
-            assert.equal(await page.locator('[data-issue-row]:visible').count(),10);
+          if(name==='messianic-synthesis'||name==='last-days-synthesis'){
+            assert.equal(await page.locator('[data-issue-row]:visible').count(),Math.min(10,await page.locator('[data-issue-row]').count()));
             assert.equal(await page.locator('[data-criterion]').count(),9);
             const measurements=await page.evaluate(()=>{
               const rgb=s=>s.match(/[\d.]+/g).slice(0,3).map(Number);
@@ -247,7 +247,7 @@ try {
               await page.locator('#'+section).scrollIntoViewIfNeeded();
               entry.detailScreens.push(await save(page,key+'-'+section));
             }
-            await page.locator('#all-issues summary').first().press('Enter');
+            if(await page.locator('#all-issues').count())await page.locator('#all-issues summary').first().press('Enter');
             await page.locator('[data-criterion="F1"] .criterion-drilldown summary').press('Enter');
             await page.locator('#criterion-table summary').press('Enter');
             assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Expanded synthesis overflow');

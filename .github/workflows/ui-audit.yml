@@ -10,6 +10,7 @@ on:
       - 'src/pages/research/**'
       - 'src/components/Brand.astro'
       - 'src/components/ClaimExplorer.vue'
+      - 'src/components/synthesis/**'
       - 'src/lib/scripture-search.ts'
       - 'src/lib/research-search-index.ts'
       - 'scripts/audit-ui.mjs'

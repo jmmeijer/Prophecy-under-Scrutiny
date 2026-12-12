@@ -1,0 +1,23 @@
+---
+import {sitePath} from '../../lib/paths';
+import {getIssue} from '../../lib/issues';
+interface Props {rows:{id:string;count:number;claim_ids:string[]}[];n:number;historical:boolean}
+const {rows,n,historical}=Astro.props;
+const issues=[...rows].sort((a,b)=>b.count-a.count);
+const pct=(count:number)=>n?(count/n*100).toFixed(1):'0.0';
+const claimLink=(id:string)=>sitePath('claims/'+id+'/');
+---
+<figure class="report-figure" aria-labelledby="issue-chart-title">
+        <figcaption id="issue-chart-title">Issue frequency · percentage of {n} assessed claims</figcaption>
+        <div class="scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+        { [issues.slice(0,10),issues.slice(10)].map((rows,i)=><div class="issue-list-part">
+          {i===0?<ol class="issue-rows">{rows.map(issue=><li data-issue-row={issue.id} data-count={issue.count}>
+            <details class="issue-drilldown"><summary><span class="row-label">{getIssue(issue.id).label}</span><strong>{issue.count} · {pct(issue.count)}%</strong><span class="report-track" aria-hidden="true"><span class="bar-issue" style={{width:(issue.count/n*100)+'%'}}></span></span></summary>
+              <p class="fineprint">{historical?'Snapshot membership':'Live membership'} ({issue.claim_ids.length}); links open current claim records.</p><ul class="claim-links">{issue.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul>
+            </details></li>)}</ol>:
+          rows.length>0&&<details id="all-issues" class="report-details more-issues"><summary>Show remaining {rows.length} issues</summary><ol class="issue-rows" start="11">{rows.map(issue=><li data-issue-row={issue.id} data-count={issue.count}>
+            <details class="issue-drilldown"><summary><span class="row-label">{getIssue(issue.id).label}</span><strong>{issue.count} · {pct(issue.count)}%</strong><span class="report-track" aria-hidden="true"><span class="bar-issue" style={{width:(issue.count/n*100)+'%'}}></span></span></summary>
+              <p class="fineprint">{historical?'Snapshot membership':'Live membership'} ({issue.claim_ids.length}); links open current claim records.</p><ul class="claim-links">{issue.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul>
+            </details></li>)}</ol></details>}
+        </div>)}
+      </figure>
