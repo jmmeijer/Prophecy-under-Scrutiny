@@ -158,9 +158,25 @@ try {
           const expectedOrder=['Skip to content','Prophecy Under Scrutiny home',...(navigation.compact?[themeLabel,...destinations]:[...destinations,themeLabel])];
           assert.deepEqual(entry.keyboard.slice(0,7).map(x=>x.label),expectedOrder,'Header keyboard order');
           assert.ok(entry.keyboard.slice(0,7).every(x=>x.inViewport&&x.outline==='solid 2px'),'Header keyboard focus missing or obscured');
-          if(name==='assessment'||name==='figures'){
-            await page.locator('#key-findings').scrollIntoViewIfNeeded();
-            entry.detailScreens.push(await save(page,key+'-findings'));
+          if(['assessment','figures','unreviewed'].includes(name)){
+            const contents=page.locator('#claim-contents');
+            const spacious=await page.evaluate(()=>matchMedia('(min-width: 70em) and (min-height: 32em)').matches);
+            if(spacious)await page.waitForFunction(()=>document.querySelector('#claim-contents').open);
+            else assert.equal(await contents.getAttribute('open'),null,'Compact claim contents unexpectedly expanded');
+            if(!spacious)await contents.locator('summary').click();
+            if([320,390,1280].includes(viewport.width)&&name==='assessment'){
+              await contents.scrollIntoViewIfNeeded();
+              entry.detailScreens.push(await save(page,key+'-contents'));
+            }
+            await contents.locator('a[href="#key-findings"]').click();
+            await page.waitForURL('**/#key-findings');
+            await page.waitForFunction(()=>{
+              const t=document.querySelector('#key-findings').getBoundingClientRect();
+              const h=document.querySelector('.site-header').getBoundingClientRect();
+              return t.top>=Math.max(0,h.bottom)-1&&t.top<innerHeight;
+            });
+            assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Claim contents introduced horizontal overflow');
+            if(name!=='unreviewed')entry.detailScreens.push(await save(page,key+'-findings'));
           }
           if(name==='figures'){
             await page.locator('#ld003-connectivity').scrollIntoViewIfNeeded();

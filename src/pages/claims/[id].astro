@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import IssueList from '../../components/IssueList.astro';
-import IssueBadge from '../../components/IssueBadge.astro';
 import AnalysisSection from '../../components/visualizations/AnalysisSection.astro';
 import { figuresFor } from '../../lib/visualizations';
 import data from '../../lib/claim-data';
@@ -19,6 +18,22 @@ const keyFindings = analysis?.key_findings ?? [];
 const hasKeyFindings = keyFindings.length > 0;
 const criterionReview = (claim.assessment as typeof claim.assessment & {standard_review?:{version:string;criteria:Record<string,{status:string;reason:string;source_ids:string[]}>}}).standard_review;
 const criteria=standard.stages.flatMap(stage=>stage.criteria);
+const hasContext=(analysis?.biblical_context.length ?? 0)>0;
+const hasSupportingReferences=hasContext || claim.related_claims.length>0;
+const hasConclusion=hasKeyFindings && !!analysis?.conclusion;
+const sections=[
+  {id:'overview',label:'Overview'},
+  {id:'scripture',label:'Scripture'},
+  {id:'key-findings',label:'Key findings'},
+  {id:'assessment',label:'Evidence assessment'},
+  ...(analysis?[{id:'analysis',label:'Detailed analysis'},{id:'counterarguments',label:'Counterarguments'}]:[]),
+  ...(criterionReview?[{id:'criterion-review',label:'Evaluation criteria'}]:[]),
+  ...(claim.assessment.issues.length?[{id:'identified-issues',label:'Identified issues'}]:[]),
+  ...(hasConclusion?[{id:'conclusion',label:'Conclusion'}]:[]),
+  ...(analysis?[{id:'sources',label:'Research sources'},{id:'questions',label:'Open questions'}]:[]),
+  ...(hasContext?[{id:'context-references',label:'Context references'}]:[]),
+  ...(claim.related_claims.length?[{id:'related-claims',label:'Related claims'}]:[])
+];
 const figureRecord=figuresFor(claim.id);
 const registry = data.sources as Record<string, {title:string;url:string}>;
 const contextSections = [
@@ -30,19 +45,25 @@ const dimensions = [
 ];
 ---
 <BaseLayout title={claim.title} description={claim.title + ' — research status: ' + claim.research_status}>
-  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={sitePath()}>Home</a><span aria-hidden="true">/</span><a href={sitePath('claims/')}>Claims</a><span aria-hidden="true">/</span><span aria-current="page">{claim.id}</span></nav>
+  <nav class="breadcrumbs claim-breadcrumbs" aria-label="Breadcrumb"><a href={sitePath()}>Home</a><span aria-hidden="true">/</span><a href={sitePath('claims/')}>Claims</a><span aria-hidden="true">/</span><span aria-current="page">{claim.id}</span></nav>
   <header class="page-heading claim-heading"><p class="eyebrow">{claim.id} · {groupLabel(claim.source_group)}</p><h1>{claim.title}</h1>
     <div class="claim-meta"><span class="status-tag" data-status={claim.research_status}>{label(claim.research_status)}</span><span>{claim.scripture_as_cited[0]?.reference}</span>{claim.reviewed_on && <span>Research recorded {claim.reviewed_on}</span>}</div>
     <p class="fineprint">Claim under investigation, not an assertion of fact.</p>
   </header>
-  <nav class="section-nav" aria-label="Claim sections"><a href="#overview">Overview</a><a href="#scripture">Scripture</a><a href="#key-findings">Key findings</a><a href="#assessment">Assessment</a>{analysis&&<a href="#analysis">Analysis</a>}{analysis&&<a href="#counterarguments">Counterarguments</a>}{criterionReview&&<a href="#criterion-review">Criteria</a>}{claim.assessment.issues.length>0&&<a href="#identified-issues">Issues</a>}{analysis&&<a href="#sources">Sources</a>}{analysis&&<a href="#questions">Open questions</a>}{(analysis?.biblical_context.length ?? 0)>0&&<a href="#context-references">Context references</a>}</nav>
-  <div class="detail-grid">
+  <div class:list={['detail-grid','claim-detail-grid',hasSupportingReferences && 'has-supporting-references']}>
+    <details id="claim-contents" class="claim-contents">
+      <summary>On this page</summary>
+      <nav aria-label="Claim sections">
+        <ul>{sections.map(item=><li><a href={'#'+item.id}>{item.label}</a></li>)}</ul>
+      </nav>
+    </details>
     <article class="research-article">
       <section id="overview"><h2>Overview</h2><h3>Original source</h3><p><a href={source.url}>{source.title}</a> — entry {claim.source_number}</p><p>{claim.source_claim_summary ?? 'Detailed source argument not yet reviewed.'}</p>
         {claim.poster_claim_summary && <><h3>Poster’s additions or framing</h3><p>{claim.poster_claim_summary}</p></>}
       </section>
-      <section id="scripture"><h2>Scripture</h2><div class="scripture-panel" data-scripture-role="prediction"><p class="eyebrow">{collection.requires_fulfilment_scripture ? "Passages presented as prophecy" : "Passages cited by the claimant"}</p><ul>{claim.scripture_as_cited.map(s=><li><a href={s.url}>{s.reference} <span aria-hidden="true">↗</span></a></li>)}</ul><p class="fineprint">NRSVUE · BibleGateway</p></div>
+      <section id="scripture"><h2>Scripture</h2><div class="scripture-comparison"><div class="scripture-panel" data-scripture-role="prediction"><p class="eyebrow">{collection.requires_fulfilment_scripture ? "Passages presented as prophecy" : "Passages cited by the claimant"}</p><ul>{claim.scripture_as_cited.map(s=><li><a href={s.url}>{s.reference} <span aria-hidden="true">↗</span></a></li>)}</ul><p class="fineprint">NRSVUE · BibleGateway</p></div>
       {claim.fulfilment_scripture_as_cited?.length && <div class="scripture-panel" data-scripture-role="claimed-fulfilment"><p class="eyebrow">Passages presented as fulfilment</p><ul>{claim.fulfilment_scripture_as_cited.map(s=><li><a href={s.url}>{s.reference} <span aria-hidden="true">↗</span></a></li>)}</ul><p class="fineprint">NRSVUE · BibleGateway. These are the claimant's proposed fulfilment references, not independently verified evidence.</p></div>}
+      </div>
       {'citation_note' in claim && claim.citation_note && <p class="research-note">{claim.citation_note}</p>}
       </section>
       <section id="key-findings" class="claim-key-findings" data-summary-mode={hasKeyFindings?'curated':analysis?.conclusion?'conclusion':'pending'} aria-labelledby="key-findings-heading">
@@ -60,9 +81,9 @@ const dimensions = [
         <section id="counterarguments"><h2>Counterarguments</h2><AnalysisSection section="counterargument" value={analysis.counterargument} record={figureRecord} sources={registry}/></section>
       </>}
       {(criterionReview || claim.assessment.issues.length>0 || (hasKeyFindings && analysis?.conclusion)) && <section id="methodological-review"><h2>Methodological review</h2>
-        {criterionReview && <details id="criterion-review" class="criterion-review"><summary>Criterion-by-criterion review · v{criterionReview.version}</summary><dl class="standard-definitions">{criteria.map(c=>{const r=criterionReview.criteria[c.id];return r&&<div><dt><a href={sitePath('methodology/#criterion-'+c.id)}>{c.id} · {c.title}</a></dt><dd><strong>{label(r.status)}</strong><p>{r.reason}</p>{r.source_ids.length>0&&<p class="fineprint">Sources: {r.source_ids.map((id,i)=><>{i>0&&'; '}<a href={registry[id].url}>{registry[id].title}</a></>)}</p>}</dd></div>})}</dl></details>}
+        {criterionReview && <details id="criterion-review" class="criterion-review"><summary>Criterion-by-criterion review · v{criterionReview.version}</summary><dl class="standard-definitions">{criteria.map(c=>{const r=criterionReview.criteria[c.id];return r&&<div id={'criterion-'+c.id}><dt><a href={sitePath('methodology/#criterion-'+c.id)}>{c.id} · {c.title}</a> <a class="criterion-permalink" href={'#criterion-'+c.id} aria-label={'Link to this claim’s '+c.id+' evaluation'}>¶</a></dt><dd><strong>{label(r.status)}</strong><p>{r.reason}</p>{r.source_ids.length>0&&<p class="fineprint">Sources: {r.source_ids.map((id,i)=><>{i>0&&'; '}<a href={registry[id].url}>{registry[id].title}</a></>)}</p>}</dd></div>})}</dl></details>}
         {claim.assessment.issues.length>0 && <><h3 id="identified-issues">Identified issues</h3><IssueList ids={claim.assessment.issues}/></>}
-        {hasKeyFindings && analysis?.conclusion && <div class="conclusion"><h3>Conclusion</h3><AnalysisSection section="conclusion" value={analysis.conclusion} record={figureRecord} sources={registry}/></div>}
+        {hasKeyFindings && analysis?.conclusion && <div id="conclusion" class="conclusion"><h3>Conclusion</h3><AnalysisSection section="conclusion" value={analysis.conclusion} record={figureRecord} sources={registry}/></div>}
       </section>}
 
       {analysis && <>
@@ -70,14 +91,126 @@ const dimensions = [
         <section id="questions"><h2>Open research questions</h2><ul>{analysis.open_questions.map(q=><li>{q}</li>)}</ul></section>
       </>}
     </article>
-    <aside class="detail-sidebar" aria-label="Supporting references and related claims">
-      {(analysis?.biblical_context.length ?? 0)>0 && <section id="context-references" class="summary-panel context-reference-panel"><h2>Read in wider context</h2><ul class="related-list">{analysis.biblical_context.map(s=><li><a href={bibleGateway(s.reference)}>{s.reference} <span class="context-link-arrow" aria-hidden="true">↗</span></a></li>)}</ul><p class="fineprint">NRSVUE · BibleGateway. Context references are distinct from the claimant’s citations.</p></section>}
-      {claim.assessment.issues.length>0&&<div class="summary-panel"><h2>Identified issues</h2><div class="issue-badge-list">{claim.assessment.issues.slice(0,4).map(id=><IssueBadge id={id}/>)}</div><p class="fineprint"><a href="#identified-issues">See all {claim.assessment.issues.length} identified issues →</a></p></div>}
-      {claim.related_claims.length>0 && <div class="summary-panel"><h2>Related claims</h2><ul class="related-list">{claim.related_claims.map(id=><li><a href={sitePath('claims/'+id+'/')}><span>{id}</span>{data.claims.find(c=>c.id===id)?.title}</a></li>)}</ul></div>}
-    </aside>
+    {hasSupportingReferences && <aside class="detail-sidebar" aria-label="Supporting references and related claims">
+      {hasContext && analysis && <section id="context-references" class="summary-panel context-reference-panel"><h2>Read in wider context</h2><ul class="related-list">{analysis.biblical_context.map(s=><li><a href={bibleGateway(s.reference)}>{s.reference} <span class="context-link-arrow" aria-hidden="true">↗</span></a></li>)}</ul><p class="fineprint">NRSVUE · BibleGateway. Context references are distinct from the claimant’s citations.</p></section>}
+      {claim.related_claims.length>0 && <section id="related-claims" class="summary-panel"><h2>Related claims</h2><ul class="related-list">{claim.related_claims.map(id=><li><a href={sitePath('claims/'+id+'/')}><span>{id}</span>{data.claims.find(c=>c.id===id)?.title}</a></li>)}</ul></section>}
+    </aside>}
   </div>
 </BaseLayout>
+<script>
+  const contents=document.querySelector<HTMLDetailsElement>('#claim-contents');
+  const spacious=matchMedia('(min-width: 70em) and (min-height: 32em)');
+  const syncContents=()=>{
+    if(!contents)return;
+    // Do not collapse a disclosure while its links have keyboard focus.
+    if(!spacious.matches && contents.contains(document.activeElement) &&
+       !document.activeElement?.matches('summary'))return;
+    contents.open=spacious.matches;
+  };
+  syncContents();
+  spacious.addEventListener('change',syncContents);
+
+  const review=document.querySelector<HTMLDetailsElement>('#criterion-review');
+  function revealCriterion(hash:string){
+    if(!review||!hash)return null;
+    let id:string;
+    try{id=decodeURIComponent(hash.slice(1));}catch{return null;}
+    const target=document.getElementById(id);
+    if(!target||!(target===review||review.contains(target)))return null;
+    if(review.open)return null;
+    review.open=true;
+    return target;
+  }
+  function revealFragment(){
+    const target=revealCriterion(location.hash);
+    if(target)requestAnimationFrame(()=>target.scrollIntoView({block:'start',behavior:'instant'}));
+  }
+  // Open the disclosure before native anchor navigation, including a repeated hash.
+  contents?.addEventListener('click',event=>{
+    if(event.target instanceof Element){
+      const link=event.target.closest<HTMLAnchorElement>('a[href^="#"]');
+      if(link)revealCriterion(link.hash);
+    }
+  });
+  window.addEventListener('hashchange',revealFragment);
+  revealFragment();
+</script>
 <style>
+  .claim-heading { margin-bottom: var(--space-6); }
+  .claim-detail-grid { gap: var(--space-6); }
+  .claim-detail-grid:not(.has-supporting-references) { grid-template-columns: minmax(0,1fr); }
+  .claim-contents {
+    grid-column: 1/-1;
+    min-width: 0;
+    background: var(--surface);
+    border-block: var(--border-default);
+    padding: var(--space-1) var(--space-3);
+    font-family: var(--sans);
+  }
+  .claim-contents summary {
+    cursor: pointer;
+    min-height: var(--control-min-height);
+    padding-block: var(--space-2);
+    font-weight: 650;
+    color: var(--text);
+  }
+  .claim-contents nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 var(--space-2);
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(min(100%,11rem),1fr));
+    gap: var(--space-1) var(--space-3);
+  }
+  .claim-contents nav li { margin: 0; min-width: 0; }
+  .claim-contents nav a {
+    display: flex;
+    align-items: center;
+    min-height: var(--control-min-height);
+    padding: var(--space-1) var(--space-2);
+    font-size: var(--font-size-meta);
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+  }
+  .claim-contents nav a:hover, .claim-contents nav a:focus-visible { text-decoration: underline; }
+  .scripture-comparison {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(min(100%,15rem),1fr));
+    gap: var(--space-3);
+    margin-block: var(--space-3);
+  }
+  .scripture-comparison .scripture-panel { margin: 0; min-width: 0; padding: var(--space-3); }
+  .criterion-permalink { font-family: var(--sans); font-size: var(--font-size-meta); padding-inline: var(--space-1); }
+  .detail-sidebar { min-width: 0; }
+  @media (max-width: 640px) {
+    .claim-breadcrumbs { margin-bottom: var(--space-3); }
+    .claim-heading { margin-bottom: var(--space-4); }
+    .claim-detail-grid { gap: var(--space-4); }
+  }
+  @media (min-width: 70em) and (min-height: 32em) {
+    .claim-detail-grid.has-supporting-references {
+      grid-template-columns: minmax(9rem,11rem) minmax(0,1fr) minmax(13rem,15rem);
+    }
+    .claim-detail-grid:not(.has-supporting-references) {
+      grid-template-columns: minmax(9rem,11rem) minmax(0,var(--width-prose));
+    }
+    .claim-contents {
+      grid-column: auto;
+      position: sticky;
+      top: calc(var(--sticky-header-height,0px) + var(--space-4));
+      max-height: calc(100dvh - var(--sticky-header-height,0px) - var(--space-8));
+      overflow-y: auto;
+      align-self: start;
+      border-block: 0;
+      border-left: var(--border-default);
+      background: transparent;
+      padding: var(--space-1) var(--space-3);
+    }
+    .claim-contents nav ul { grid-template-columns: minmax(0,1fr); gap: 0; }
+    .claim-contents nav a { min-height: 2rem; }
+  }
+
   .research-article .claim-key-findings {
     border: 1px solid var(--line);
     border-left: 3px solid var(--brass);
