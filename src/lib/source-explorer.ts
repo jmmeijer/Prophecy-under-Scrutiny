@@ -1,3 +1,5 @@
+import {downloadCitations,readCitation} from './citation-tools';
+import type {CitationFormat} from './citations';
 // Progressive enhancement: the complete static directory is present without JS.
 export function initSourceExplorer(){
  const form=document.querySelector<HTMLFormElement>('#source-search');
@@ -13,6 +15,10 @@ export function initSourceExplorer(){
  const prev=document.querySelector<HTMLButtonElement>('#source-prev')!;
  const next=document.querySelector<HTMLButtonElement>('#source-next')!;
  const pageNumber=document.querySelector<HTMLElement>('#source-page-number')!;
+ const exportPanel=document.querySelector<HTMLElement>('#source-export')!;
+ const exportButton=document.querySelector<HTMLButtonElement>('#source-export-button')!;
+ const exportFormat=document.querySelector<HTMLSelectElement>('#source-export-format')!;
+ const exportStatus=document.querySelector<HTMLElement>('#source-export-status')!;
  const normalize=(s:string)=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();
  const entries=[...list.querySelectorAll<HTMLElement>(':scope > li')].map(el=>{
    // Only source metadata, not the associated claim titles.
@@ -39,6 +45,9 @@ export function initSourceExplorer(){
    results.dataset.matching=String(matching.length);
    results.dataset.page=String(page);
    empty.hidden=matching.length!==0;
+   exportButton.disabled=matching.length===0;
+   exportButton.textContent='Export '+matching.length+' matching '+(matching.length===1?'source':'sources');
+   exportStatus.textContent='';
    nav.hidden=pages<=1;prev.disabled=page<=1;next.disabled=page>=pages;
    pageNumber.textContent='Page '+page+' of '+pages;
  }
@@ -61,7 +70,14 @@ export function initSourceExplorer(){
    editing=false;render();write('replace',location.hash);
    if(target&&!target.hidden)requestAnimationFrame(()=>target?.scrollIntoView({block:'start',behavior:'instant'}));
  }
- form.hidden=false;
+ form.hidden=false;exportPanel.hidden=false;
+ exportButton.addEventListener('click',()=>{
+   try{
+     const records=matches().map(({el})=>readCitation(el.querySelector('[data-citation]')!));
+     downloadCitations(records,exportFormat.value as CitationFormat,'pus-matching-sources');
+     exportStatus.textContent='Download requested for '+records.length+' sources.';
+   }catch{exportStatus.textContent='Export unavailable. Individual references can still be copied.';}
+ });
  form.addEventListener('submit',e=>{e.preventDefault();editing=false;page=1;render();write('push');focusResults();});
  q.addEventListener('input',()=>{page=1;render();write(editing?'replace':'push');editing=true;});
  q.addEventListener('blur',()=>{editing=false;});

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import CitationTools from '../../components/CitationTools.astro';
 import IssueList from '../../components/IssueList.astro';
 import AnalysisSection from '../../components/visualizations/AnalysisSection.astro';
 import { figuresFor } from '../../lib/visualizations';
@@ -49,6 +50,7 @@ const dimensions = [
   <header class="page-heading claim-heading"><p class="eyebrow">{claim.id} · {groupLabel(claim.source_group)}</p><h1>{claim.title}</h1>
     <div class="claim-meta"><span class="status-tag" data-status={claim.research_status}>{label(claim.research_status)}</span><span>{claim.scripture_as_cited[0]?.reference}</span>{claim.reviewed_on && <span>Research recorded {claim.reviewed_on}</span>}</div>
     <p class="fineprint">Claim under investigation, not an assertion of fact.</p>
+    <CitationTools label="Cite this assessment" record={{id:'pus-claim-'+claim.id,title:claim.id+' — '+claim.title,url:new URL(sitePath('claims/'+claim.id+'/'),Astro.site).href,publisher:'Prophecy Under Scrutiny',note:['Research status: '+label(claim.research_status),claim.reviewed_on&&'Research recorded: '+claim.reviewed_on,criterionReview&&'Evaluation standard v'+criterionReview.version,'Live claim record; content may be revised.'].filter(Boolean).join('. ')}} />
   </header>
   <div class:list={['detail-grid','claim-detail-grid',hasSupportingReferences && 'has-supporting-references']}>
     <details id="claim-contents" class="claim-contents">

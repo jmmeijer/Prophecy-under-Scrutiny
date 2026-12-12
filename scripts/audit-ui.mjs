@@ -198,9 +198,12 @@ try {
             assert.equal(entry.contrast.distinctFlags,0,'Source directory sampled contrast warning');
             if([320,390,1280].includes(viewport.width)){
               await page.locator('#source-query').fill('science_growth');
-              await page.locator('#source-science_growth summary').press('Enter');
+              await page.locator('#source-science_growth .source-backlinks summary').press('Enter');
               await page.locator('#source-science_growth').scrollIntoViewIfNeeded();
               entry.detailScreens.push(await save(page,key+'-backlinks'));
+              await page.locator('#source-science_growth .citation-tools summary').press('Enter');
+              await page.locator('#source-science_growth .citation-tools').scrollIntoViewIfNeeded();
+              entry.detailScreens.push(await save(page,key+'-citation'));
               assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Expanded source references overflow');
             }
           }

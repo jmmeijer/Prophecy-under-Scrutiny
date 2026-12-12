@@ -1,0 +1,25 @@
+---
+import {plainCitation,type CitationRecord} from '../lib/citations';
+import '../styles/citations.css';
+interface Props {record:CitationRecord;label?:string}
+const {record,label='Cite source'}=Astro.props;
+---
+<details class="citation-tools" data-citation={JSON.stringify(record)}>
+  <summary>{label}</summary>
+  <div class="citation-body">
+    <p class="citation-reference" data-citation-reference>{plainCitation(record)}</p>
+    <p class="fineprint">Descriptive reference using recorded metadata only. Unrecorded authors and publication dates are omitted; verify bibliographic details before formal publication.</p>
+    <div data-citation-controls hidden>
+      <div class="citation-actions">
+        <button type="button" class="button button--secondary" data-citation-action="copy">Copy reference</button>
+        <label class="citation-format-label">Export format <select data-citation-format><option value="csl">CSL JSON</option><option value="ris">RIS</option><option value="text">Plain text</option></select></label>
+        <button type="button" class="button button--secondary" data-citation-action="download">Download citation</button>
+      </div>
+      <p class="citation-status" role="status" data-citation-status></p>
+    </div>
+  </div>
+</details>
+<script>
+  import {initCitationTools} from '../lib/citation-tools';
+  initCitationTools();
+</script>

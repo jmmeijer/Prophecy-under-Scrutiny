@@ -1,0 +1,13 @@
+.citation-tools{margin-block:var(--space-2);border-top:var(--border-default);font-family:var(--sans)}
+.citation-tools summary{cursor:pointer;min-height:var(--control-min-height);padding-block:var(--space-2);color:var(--link);font-size:var(--font-size-meta);font-weight:600}
+.citation-body{padding:var(--space-2);background:var(--surface);border:var(--border-default);min-width:0}
+.citation-reference{white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;font-size:var(--font-size-small);margin:0 0 var(--space-2)}
+.citation-actions,.citation-export-actions{display:flex;flex-wrap:wrap;align-items:end;gap:var(--space-2)}
+.citation-actions button,.citation-export-actions button{min-height:var(--control-min-height)}
+.citation-format-label{display:flex;flex-direction:column;gap:var(--space-1);font-size:var(--font-size-meta);color:var(--muted)}
+.citation-format-label select{min-height:var(--control-min-height);max-width:100%;padding:var(--space-2);background:var(--bg);color:var(--text);border:var(--border-default);border-radius:var(--radius-control);font:inherit}
+.citation-status{font-size:var(--font-size-meta);color:var(--muted);margin:var(--space-2) 0 0}
+.citation-status:empty{margin:0}
+.citation-export{margin-block:var(--space-3);padding:var(--space-2);border:var(--border-default);background:var(--surface)}
+.citation-export p{margin-block:var(--space-1) var(--space-2)}
+@media(max-width:24em){.citation-actions,.citation-export-actions{align-items:stretch;flex-direction:column}.citation-format-label select{width:100%}}
