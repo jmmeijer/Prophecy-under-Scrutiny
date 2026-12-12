@@ -228,6 +228,21 @@ try {
               });
             });
             assert.ok(measurements.every(m=>m.ratio>=3&&m.width>0),'Criterion color contrast or segment width');
+            // A distinct hue alone is insufficient: use solid, striped and dotted
+            // fills consistently in the legend and each nonzero chart segment.
+            const encodings=await page.evaluate(()=>{
+              const names=['satisfied','uncertain','not_satisfied'];
+              return names.map(name=>{
+                const swatch=document.querySelector('.legend-swatch.segment-'+name);
+                const style=el=>{const s=getComputedStyle(el);return [s.backgroundColor,s.backgroundImage,s.backgroundSize];};
+                return {name,legend:style(swatch),segments:[...document.querySelectorAll('.criterion-track [data-segment="'+name+'"]')].map(style)};
+              });
+            });
+            assert.equal(new Set(encodings.map(e=>e.legend[0])).size,3,'Criterion hues must differ');
+            assert.equal(encodings[0].legend[1],'none','Satisfied must use solid fill');
+            assert.ok(encodings[1].legend[1].startsWith('repeating-linear-gradient('),'Uncertain must use diagonal stripes');
+            assert.ok(encodings[2].legend[1].startsWith('radial-gradient('),'Not satisfied must use dots');
+            for(const encoding of encodings)for(const segment of encoding.segments)assert.deepEqual(segment,encoding.legend,'Legend/segment encoding mismatch: '+encoding.name);
             for(const section of ['issues','criteria','coverage','overlap']){
               await page.locator('#'+section).scrollIntoViewIfNeeded();
               entry.detailScreens.push(await save(page,key+'-'+section));

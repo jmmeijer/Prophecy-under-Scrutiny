@@ -121,9 +121,9 @@ const sections=[['summary','Executive summary'],['issues','Methodological issues
 .report-contents ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:var(--space-1);margin-block:var(--space-2)}
 .report-contents li{margin:0}
 .report-contents a{display:flex;align-items:center;min-height:var(--control-min-height);font-size:var(--font-size-meta)}
-.snapshot-report{--sat:#356080;--unc:#95651d;--not:#626975}
-:global(:root[data-theme=dark]) .snapshot-report{--sat:#91b9d1;--unc:#d5b16a;--not:#a1a7b3}
-@media(prefers-color-scheme:dark){:global(:root:not([data-theme])) .snapshot-report{--sat:#91b9d1;--unc:#d5b16a;--not:#a1a7b3}}
+.snapshot-report{--sat:#356080;--unc:#95651d;--not:#8a365b}
+:global(:root[data-theme=dark]) .snapshot-report{--sat:#78c6f2;--unc:#d5b16a;--not:#e5a0be}
+@media(prefers-color-scheme:dark){:global(:root:not([data-theme])) .snapshot-report{--sat:#78c6f2;--unc:#d5b16a;--not:#e5a0be}}
 .report-figure{margin:var(--space-4) 0 var(--space-6);padding:var(--space-3);background:var(--surface);border:var(--border-default);min-width:0;font:var(--font-size-small)/1.6 var(--sans)}
 .report-figure figcaption{font-weight:650;font-size:1rem;margin-bottom:var(--space-3);color:var(--text)}
 .report-track,.criterion-track{display:flex;min-width:0;width:100%;height:.85rem;background:var(--soft);border:1px solid var(--line);overflow:hidden}
@@ -159,7 +159,7 @@ const sections=[['summary','Executive summary'],['issues','Methodological issues
 .legend-swatch{display:inline-block;width:1rem;height:1rem;flex-shrink:0}
 .segment-satisfied{background:var(--sat)}
 .segment-uncertain{background:var(--unc);background-image:repeating-linear-gradient(135deg,transparent 0 4px,var(--surface) 4px 5px)}
-.segment-not_satisfied{background:var(--not)}
+.segment-not_satisfied{background:var(--not);background-image:radial-gradient(circle,var(--surface) 1px,transparent 1.5px);background-size:6px 6px}
 .criterion-stage h3{margin-top:var(--space-4);font-size:1.15rem}
 .criterion-row{border-bottom:var(--border-default);padding-block:var(--space-3)}
 .criterion-row h4{margin:0 0 var(--space-2);font-size:1rem;line-height:1.4}
