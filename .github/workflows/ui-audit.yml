@@ -1,0 +1,34 @@
+name: UI baseline audit
+on:
+  pull_request:
+    paths:
+      - 'scripts/audit-ui.mjs'
+      - '.github/workflows/ui-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.8.x
+      - run: deno ci
+      - run: deno task build
+      - name: Capture baseline in Chromium
+        run: deno run -A scripts/audit-ui.mjs
+        env:
+          PUS_BROWSER_CHANNEL: chrome
+          AUDIT_REVISION: ${{ github.sha }}
+          AUDIT_PR_HEAD: ${{ github.event.pull_request.head.sha }}
+      - name: Upload screenshots and audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-baseline-${{ github.run_id }}
+          path: artifacts/ui-audit/
+          if-no-files-found: warn
+          retention-days: 30
