@@ -64,6 +64,20 @@ for(const c of claims){
   const html=await Deno.readTextFile(new URL('../dist/claims/'+c.id+'/index.html',import.meta.url));
   const pos=id=>html.indexOf('id="'+id+'"');
   assert.ok(pos('overview')>=0&&pos('overview')<pos('scripture')&&pos('scripture')<pos('key-findings')&&pos('key-findings')<pos('assessment'),'Invalid top-level reading order: '+c.id);
+  const contents=html.match(/<nav\b[^>]*aria-label="Claim sections"[^>]*>([\s\S]*?)<\/nav>/);
+  assert.ok(contents,'Missing claim contents: '+c.id);
+  const links=[...contents[1].matchAll(/href="#([^"]+)"/g)].map(m=>m[1]);
+  assert.ok(links.includes('key-findings')&&links.includes('assessment'),'Missing essential contents links: '+c.id);
+  assert.equal(new Set(links).size,links.length,'Duplicate contents link: '+c.id);
+  for(const id of links)assert.ok(pos(id)>=0,'Broken contents fragment '+id+' in '+c.id);
+  if(c.assessment.standard_review){
+    for(const criterion of standard.stages.flatMap(s=>s.criteria)){
+      if(c.assessment.standard_review.criteria[criterion.id]){
+        const id='criterion-'+criterion.id;
+        assert.ok(pos(id)>=0&&html.includes('href="#'+id+'"'),'Missing criterion permalink: '+c.id+' '+id);
+      }
+    }
+  }
   const mode=c.analysis?.key_findings?.length?'curated':c.analysis?.conclusion?'conclusion':'pending';
   assert.ok(html.includes('data-summary-mode="'+mode+'"'),'Incorrect summary fallback: '+c.id);
   if(c.analysis){

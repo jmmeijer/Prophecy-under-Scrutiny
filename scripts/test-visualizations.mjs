@@ -81,6 +81,51 @@ try{
     assert.ok(await page.locator('[data-scripture-role="prediction"]').getByText('Genesis 3:15').isVisible());
     assert.ok(await page.locator('[data-scripture-role="claimed-fulfilment"]').getByText('Galatians 4:4-5').isVisible());
     await noOverflow(page);
+    // The section navigation is compact on mobile, persistent on spacious desktop.
+    const contents=page.locator('#claim-contents');
+    const spacious=viewport.width>=1120&&viewport.height>=512;
+    if(spacious)await page.waitForFunction(()=>document.querySelector('#claim-contents').open);
+    else{
+      assert.equal(await contents.getAttribute('open'),null,'Mobile contents should start collapsed');
+      await contents.locator('summary').click();
+    }
+    await contents.locator('a[href="#key-findings"]').click();
+    await page.waitForURL('**/#key-findings');
+    await page.waitForFunction(()=>{
+      const target=document.querySelector('#key-findings').getBoundingClientRect();
+      const header=document.querySelector('.site-header').getBoundingClientRect();
+      return target.top>=Math.max(0,header.bottom)-1&&target.top<innerHeight;
+    });
+    if(spacious){
+      await contents.locator('a[href="#analysis"]').click();
+      await page.waitForURL('**/#analysis');
+      await page.waitForFunction(()=>{
+        const toc=document.querySelector('#claim-contents');
+        const b=toc.getBoundingClientRect(),h=document.querySelector('.site-header').getBoundingClientRect();
+        return getComputedStyle(toc).position==='sticky'&&b.top>=Math.max(0,h.bottom)-1&&b.top<innerHeight&&b.bottom<=innerHeight+1;
+      });
+    }
+    assert.equal(await page.locator('.detail-sidebar .issue-badge-list').count(),0,'Duplicate issue preview remains');
+    await noOverflow(page);
+    const criterionClaim=claims.find(c=>c.assessment.standard_review&&Object.keys(c.assessment.standard_review.criteria).length);
+    assert.ok(criterionClaim,'Criterion review fixture missing');
+    const criterion=Object.keys(criterionClaim.assessment.standard_review.criteria)[0];
+    await page.goto(base+'claims/'+criterionClaim.id+'/#criterion-'+criterion);
+    await page.locator('#criterion-'+criterion).waitFor({state:'visible'});
+    assert.notEqual(await page.locator('#criterion-review').getAttribute('open'),null,'Deep link did not open criterion review');
+    await page.waitForFunction(id=>{
+      const target=document.getElementById(id).getBoundingClientRect();
+      const header=document.querySelector('.site-header').getBoundingClientRect();
+      return target.top>=Math.max(0,header.bottom)-1&&target.top<innerHeight;
+    },'criterion-'+criterion);
+    await noOverflow(page);
+    const pending=claims.find(c=>c.research_status==='not_reviewed');
+    assert.ok(pending,'Pending claim fixture missing');
+    await page.goto(base+'claims/'+pending.id+'/');
+    assert.equal(await page.locator('#key-findings').getAttribute('data-summary-mode'),'pending');
+    assert.equal(await page.locator('#claim-contents a[href="#analysis"]').count(),0);
+    await noOverflow(page);
+    console.log('Verified claim contents, criterion deep links and pending state at '+viewport.width+'px.');
     // Regression: summaries are not capped at three findings.
     const extendedSummary=claims.find(c=>c.id==='MP-049');
     assert.ok(extendedSummary.analysis.key_findings.length>3,'Regression fixture must exceed the former limit');
@@ -133,6 +178,15 @@ try{
   await staticPage.locator('#ld003-connectivity summary').click();assert.ok(await staticPage.locator('#ld003-connectivity table').isVisible());
   await noOverflow(staticPage);
   console.log('Verified static chart, argument and data table without JavaScript.');
+  await staticPage.goto(base+'claims/MP-001/');
+  const staticContents=staticPage.locator('#claim-contents');
+  assert.equal(await staticContents.getAttribute('open'),null);
+  await staticContents.locator('summary').press('Enter');
+  assert.notEqual(await staticContents.getAttribute('open'),null);
+  await staticContents.locator('a[href="#key-findings"]').press('Enter');
+  await staticPage.waitForURL('**/#key-findings');
+  await noOverflow(staticPage);
+  console.log('Verified native claim contents without JavaScript.');
   // The normal-motion desktop/mobile tests above exercise real pointer clicks.
   // This no-script test also checks the native keyboard interaction without
   // depending on pointer stability during long-page fragment scrolling.
