@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {sitePath,bibleGateway} from '../../lib/paths';
+import {bookLabel} from '../../lib/scripture-search';
+import {passageDirectory,passageRoles} from '../../lib/passage-directory';
+const rows=passageDirectory();
+const books=[...new Set(rows.flatMap(r=>r.books))].sort((a,b)=>bookLabel(a).localeCompare(bookLabel(b)));
+const roleLabel=(role:string)=>passageRoles.find(r=>r.key===role)?.label??role;
+---
+<BaseLayout title="Passage Explorer">
+  <header class="page-heading passage-heading"><p class="eyebrow">Advanced evidence exploration</p><h1>Passage Explorer</h1><p class="lead">Discover where the same biblical passage appears in claimant citations, proposed fulfilments and wider research context.</p><p><a href={sitePath('claims/')}>← Claim Explorer</a></p></header>
+  <div class="passage-page">
+    <p class="research-note">References are reproduced as recorded, not corrected or validated against a biblical text. Range matching uses explicit chapter and verse notation, including comma-separated verses and named passages separated by semicolons. Unrecognized or ambiguous citations remain searchable as text. A shared passage does not establish fulfilment, literary dependence or independent evidence.</p>
+    <form id="passage-controls" role="search" aria-label="Search passages" hidden>
+      <label for="passage-query">Passage or reference text</label>
+      <div class="passage-search"><input type="search" id="passage-query" placeholder="e.g. Psalm 22:16" name="q"/><button class="button button--primary" type="submit">Search</button></div>
+      <div class="passage-filters">
+        <label for="passage-book">Biblical book<select id="passage-book"><option value="all">All books</option>{books.map(book=><option value={book}>{book==='unrecognized'?'Unrecognized reference':bookLabel(book)}</option>)}</select></label>
+        <label for="passage-role">Reference role<select id="passage-role"><option value="all">All roles</option>{passageRoles.map(role=><option value={role.key}>{role.label}</option>)}</select></label>
+        <label for="passage-size">Results per page<select id="passage-size"><option value="25">25</option><option value="50">50</option></select></label>
+      </div>
+      <button id="passage-clear" type="button" class="text-button">Clear search and filters</button>
+    </form>
+    <p id="passage-results" tabindex="-1" aria-live="polite">{rows.length} distinct recorded reference strings</p>
+    <noscript><p class="fineprint">The complete directory remains available. Use browser Find to search references; role filtering and range matching require JavaScript.</p></noscript>
+    <p id="passage-empty" hidden>No matching recorded passages. Try another reference or clear the filters.</p>
+    <ol id="passage-directory" class="passage-directory">
+      {rows.map(row=><li data-passage={row.reference} data-books={JSON.stringify(row.books)} data-parsed={String(row.parsed)}>
+        <h2>{row.reference}</h2><p class="fineprint">{!row.parsed&&'Irregular or incomplete notation · '}<a href={bibleGateway(row.reference)}>Read on BibleGateway (NRSVUE)</a></p>
+        <p class="passage-count">{new Set(row.links.map(l=>l.id)).size} distinct claim record(s)</p>
+        {passageRoles.map(role=><section class="passage-role" data-role={role.key} hidden={!row.links.some(l=>l.role===role.key)}>
+          <h3>{role.label}</h3>
+          <ul>{row.links.filter(l=>l.role===role.key).map(l=><li data-passage-claim={l.id}><a href={sitePath('claims/'+l.id+'/#'+l.fragment)}>{l.id} · {l.title}</a></li>)}</ul>
+        </section>)}
+      </li>)}
+    </ol>
+    <nav id="passage-pages" aria-label="Passage result pages" hidden><button type="button" id="passage-prev" class="button button--secondary">Previous</button><span id="passage-page-number"></span><button type="button" id="passage-next" class="button button--secondary">Next</button></nav>
+  </div>
+</BaseLayout>
+<script>
+  import {initPassageExplorer} from '../../lib/passage-explorer';
+  initPassageExplorer();
+</script>
+<style>
+.passage-heading,.passage-page{max-width:var(--width-prose);margin-inline:auto}
+#passage-controls{background:var(--surface);border:var(--border-default);padding:var(--space-3);margin-block:var(--space-4)}
+#passage-controls label{font-size:var(--font-size-meta);font-weight:600;color:var(--muted);display:block}
+.passage-search{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-block:var(--space-2)}
+.passage-search input{flex:1 1 12rem;min-width:0;max-width:100%;min-height:var(--control-min-height);background:var(--bg);color:var(--text);border:var(--border-default);border-radius:var(--radius-control);padding:var(--space-2)}
+.passage-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:var(--space-2)}
+.passage-filters select{display:block;width:100%;min-width:0;min-height:var(--control-min-height);background:var(--bg);color:var(--text);border:var(--border-default);border-radius:var(--radius-control);padding:var(--space-2);margin-top:var(--space-1)}
+#passage-clear{min-height:var(--control-min-height)}
+#passage-results,.passage-count{font-size:var(--font-size-meta);color:var(--muted)}
+.passage-directory{list-style:none;padding:0;margin:0;border-top:var(--border-default)}
+.passage-directory>li{padding-block:var(--space-4);margin:0;border-bottom:var(--border-default);overflow-wrap:anywhere}
+.passage-directory h2{font-size:1.35rem;margin:0 0 var(--space-1)}
+.passage-directory h3{font:650 var(--font-size-meta)/1.4 var(--sans);margin:var(--space-3) 0 var(--space-1)}
+.passage-directory p{margin-block:var(--space-1)}
+.passage-role ul{margin:0;padding-left:var(--space-4);font-size:var(--font-size-small)}
+.passage-role li{margin:0}
+.passage-role a{display:inline-flex;align-items:center;min-height:var(--control-min-height);padding-block:var(--space-1)}
+#passage-pages:not([hidden]){display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:var(--space-3);margin-block:var(--space-4)}
+#passage-pages button:disabled{opacity:.65;cursor:default}
+@media(max-width:40em){.passage-search input{flex-basis:100%}.passage-search button{width:100%}}
+</style>
