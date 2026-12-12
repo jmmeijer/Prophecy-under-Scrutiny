@@ -166,6 +166,45 @@ try{
     for(const key of ['book','textual','fulfilment','evidence'])assert.equal(new URL(page.url()).searchParams.has(key),false);
     await noOverflow(page);
     console.log('Verified contextual counts, cited book roles, assessment facets and URL restoration at '+viewport.width+'px.');
+    // Research text loads only on demand; keep exact inventory search semantics.
+    let indexRequests=0;
+    const trackIndex=req=>{if(new URL(req.url()).pathname.endsWith('/claims/search-index.json'))indexRequests++;};
+    page.on('request',trackIndex);
+    await page.goto(base+'claims/?q=exclusive%20maternity');
+    await verifyResults(page,[]);
+    assert.equal(indexRequests,0,'Inventory search fetched research text');
+    await page.locator('#claim-research-scope').check();
+    const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/[\u2010-\u2015\u2212]/g,'-').replace(/\s*([:-])\s*/g,'$1').replace(/\s+/g,' ').trim();
+    const researchIds=claims.filter(c=>{
+      const a=c.analysis??{};
+      const fields=[c.source_claim_summary,c.poster_claim_summary,a.text_summary,a.literary_historical_context,a.original_language,a.interpretation,a.empirical_verification,a.logical_analysis,a.counterargument,a.conclusion,...(a.key_findings??[]),...(a.open_questions??[]),...Object.values(c.assessment.standard_review?.criteria??{}).map(r=>r.reason)];
+      return fields.some(s=>typeof s==='string'&&normalize(s).includes('exclusive maternity'));
+    }).map(c=>c.id);
+    assert.ok(researchIds.includes('MP-001'));
+    await verifyResults(page,researchIds);
+    assert.equal(indexRequests,1);
+    assert.equal(new URL(page.url()).searchParams.get('scope'),'research');
+    const counterargumentLink=page.locator('tr[data-claim-id="MP-001"] .research-match a[href$="#counterarguments"]');
+    assert.ok(await counterargumentLink.isVisible(),'Research match must link to the matching section');
+    await page.reload();await verifyResults(page,researchIds);
+    await page.locator('#claim-research-scope').uncheck();
+    await verifyResults(page,[]);
+    await page.goBack();await verifyResults(page,researchIds);
+    // Reference-shaped searches deliberately preserve citation-only results.
+    await page.goto(base+'claims/?scope=research&q=Gal%204:4-5');
+    await page.waitForFunction(()=>document.querySelector('.explorer')?.dataset.ready==='true'&&[...document.querySelectorAll('.claim-table tbody tr')].some(r=>r.dataset.claimId==='MP-001'));
+    assert.equal(await page.locator('#claim-results').getAttribute('data-research-index'),'idle');
+    // Simulate an unavailable index: do not claim zero results, and provide retry.
+    await page.route('**/claims/search-index.json',route=>route.fulfill({status:503,body:'Unavailable'}));
+    await page.goto(base+'claims/?scope=research&q=exclusive%20maternity');
+    await page.getByRole('heading',{name:'Research search could not load'}).waitFor();
+    assert.equal(await page.locator('#claim-results').getAttribute('data-matching-count'),null);
+    await page.unroute('**/claims/search-index.json');
+    await page.getByRole('button',{name:'Retry research search'}).click();
+    await verifyResults(page,researchIds);
+    await noOverflow(page);
+    page.off('request',trackIndex);
+    console.log('Verified lazy research search, match links, history, failure and retry at '+viewport.width+'px.');
     // Continuous browsing is default; auto batches never skip or duplicate rows.
     await page.goto(base+'claims/?group=messianic');
     await verifyResults(page,messianicIds);

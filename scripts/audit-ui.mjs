@@ -151,6 +151,7 @@ try {
             const wide=await page.evaluate(()=>matchMedia('(min-width: 64em)').matches);
             assert.equal(await panel.getAttribute('open')!==null,wide,'Filter initial layout incorrect');
             if(name==='filtered')assert.equal(await page.locator('.active-filter[data-filter="group"]').count(),1);
+            assert.equal(await page.locator('#claim-results').getAttribute('data-research-index'),'idle','Ordinary inventory unexpectedly loaded research index');
             const matching=Number(await page.locator('#claim-results').getAttribute('data-matching-count'));
             for(const id of ['claim-status','claim-book','claim-textual','claim-fulfilment','claim-evidence']){
               const selected=page.locator('#'+id+' option[value="all"]');

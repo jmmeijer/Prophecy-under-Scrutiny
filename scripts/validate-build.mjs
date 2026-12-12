@@ -90,3 +90,27 @@ for(const c of claims){
   }else assert.equal(pos('analysis'),-1,'Unassessed claim unexpectedly has analysis: '+c.id);
 }
 console.log('Verified reading order, summary fallback and contextual reference placement for all '+claims.length+' claims.');
+
+// The separately generated public index must cover the current canonical inventory.
+const researchIndexPath=new URL('../dist/claims/search-index.json',import.meta.url);
+const researchIndexText=await Deno.readTextFile(researchIndexPath);
+const researchIndex=JSON.parse(researchIndexText);
+assert.equal(researchIndex.version,1);
+assert.deepEqual(researchIndex.records.map(r=>r.id),claims.map(c=>c.id),'Research index inventory mismatch');
+for(const [i,c] of claims.entries()){
+  const sections=researchIndex.records[i].sections;
+  const page=await Deno.readTextFile(new URL('../dist/claims/'+c.id+'/index.html',import.meta.url));
+  for(const section of sections){
+    assert.ok(typeof section.text==='string'&&section.text.trim(),'Empty research text '+c.id);
+    assert.ok(page.includes('id="'+section.fragment+'"'),'Invalid research index section target '+c.id+' '+section.fragment);
+  }
+  const a=c.analysis??{};
+  for(const field of ['text_summary','literary_historical_context','original_language','interpretation','empirical_verification','logical_analysis','counterargument','conclusion','key_findings','open_questions']){
+    for(const value of Array.isArray(a[field])?a[field]:[a[field]])if(typeof value==='string'&&value.trim())assert.ok(sections.some(s=>s.text===value),'Missing research text '+c.id+' '+field);
+  }
+  for(const [id,criterion] of Object.entries(c.assessment.standard_review?.criteria??{})){
+    assert.ok(sections.some(s=>s.fragment==='criterion-'+id&&s.text===criterion.reason),'Missing criterion reasoning '+c.id+' '+id);
+  }
+}
+assert.ok(!explorer.includes('exclusive maternity'),'Full analysis text embedded in explorer HTML');
+console.log('Verified public research search index: '+researchIndex.records.length+' claims, '+new TextEncoder().encode(researchIndexText).length+' uncompressed bytes.');
