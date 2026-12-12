@@ -1,15 +1,16 @@
 <script setup lang="ts">
-import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue';
 import { categories, issues, getIssue, categoryStyle } from '../lib/issues';
 import { groupLabel, label } from '../lib/presentation';
 import { normalizeSearch, referenceQuery, matchesReference, citedBook, bookLabel } from '../lib/scripture-search';
 import manifest from '../../data/collections.json';
+import type { ResearchIndex, ResearchSection } from '../lib/research-search-index';
 
 type AssessmentFacet='textual'|'fulfilment'|'evidence';
 type Claim={assessment:Record<AssessmentFacet,string>;id:string;title:string;source_group:string;research_status:string;scripture_as_cited:{reference:string}[];fulfilment_scripture_as_cited:{reference:string}[];issues:string[]};
-type ExplorerState={q:string;group:string;status:string;sort:string;category:string;issue:string;book:string;textual:string;fulfilment:string;evidence:string;page:number;size:number;mode:'continuous'|'pages';loaded:number;auto:boolean};
+type ExplorerState={q:string;scope:'inventory'|'research';group:string;status:string;sort:string;category:string;issue:string;book:string;textual:string;fulfilment:string;evidence:string;page:number;size:number;mode:'continuous'|'pages';loaded:number;auto:boolean};
 const props=defineProps<{claims:Claim[];base:string}>();
-const defaults=():ExplorerState=>({q:'',group:'all',status:'all',sort:'source',category:'all',issue:'all',book:'all',textual:'all',fulfilment:'all',evidence:'all',page:1,size:25,mode:'continuous',loaded:25,auto:true});
+const defaults=():ExplorerState=>({q:'',scope:'inventory',group:'all',status:'all',sort:'source',category:'all',issue:'all',book:'all',textual:'all',fulfilment:'all',evidence:'all',page:1,size:25,mode:'continuous',loaded:25,auto:true});
 const state=ref(defaults());
 const ready=ref(false);
 const restoringPosition=ref(false);
@@ -24,6 +25,63 @@ let lastScrollY=0;
 let lastAutoY=0;
 let scrollFrame=0;
 let restoreGeneration=0;
+let stateRestoreGeneration=0;
+const researchStatus=ref<'idle'|'loading'|'ready'|'error'>('idle');
+type IndexedSection=ResearchSection&{normalized:string};
+const researchIndex=shallowRef(new Map<string,IndexedSection[]>());
+let indexRequest:Promise<void>|undefined;
+const needsResearch=computed(()=>state.value.scope==='research'&&!!normalizeSearch(state.value.q)&&!referenceQuery(normalizeSearch(state.value.q)));
+const searchUnavailable=computed(()=>needsResearch.value&&researchStatus.value!=='ready');
+function ensureResearchIndex(){
+  if(researchStatus.value==='ready')return Promise.resolve();
+  if(indexRequest)return indexRequest;
+  researchStatus.value='loading';
+  indexRequest=(async()=>{
+    try{
+      const response=await fetch(props.base+'claims/search-index.json');
+      if(!response.ok)throw new Error('Research search index unavailable');
+      const data:ResearchIndex=await response.json();
+      const ids=new Set(props.claims.map(c=>c.id));
+      if(data.version!==1||!Array.isArray(data.records)||data.records.length!==ids.size)throw new Error('Research search index mismatch');
+      const map=new Map<string,IndexedSection[]>();
+      for(const record of data.records){
+        if(!ids.has(record.id)||map.has(record.id)||!Array.isArray(record.sections))throw new Error('Invalid research record');
+        for(const section of record.sections){
+          if(typeof section.text!=='string'||typeof section.label!=='string'||typeof section.fragment!=='string'||!/^[a-zA-Z0-9-]+$/.test(section.fragment))throw new Error('Invalid research section');
+        }
+        map.set(record.id,record.sections.map(section=>({...section,normalized:normalizeSearch(section.text)})));
+      }
+      researchIndex.value=map;
+      researchStatus.value='ready';
+    }catch{
+      researchStatus.value='error';
+    }finally{
+      indexRequest=undefined;
+    }
+  })();
+  return indexRequest;
+}
+watch(needsResearch,needed=>{if(needed&&researchStatus.value==='idle')void ensureResearchIndex();});
+function cancelPendingRestore(){
+  ++stateRestoreGeneration;
+  ++restoreGeneration;
+  restoring=false;
+  restoringPosition.value=false;
+}
+const researchMatches=computed(()=>{
+  const matches=new Map<string,IndexedSection[]>();
+  if(!needsResearch.value||researchStatus.value!=='ready')return matches;
+  const q=normalizeSearch(state.value.q);
+  for(const [id,sections] of researchIndex.value){
+    const hits=sections.filter(section=>section.normalized.includes(q));
+    if(hits.length)matches.set(id,hits);
+  }
+  return matches;
+});
+function matchedSections(id:string){
+  const sections=researchMatches.value.get(id)??[];
+  return [...new Map(sections.map(s=>[s.fragment+'|'+s.label,s])).values()];
+}
 const originalScrollRestoration=ref<ScrollRestoration>('auto');
 const continuous=computed(()=>state.value.mode==='continuous');
 const browsingMode=computed({get:()=>state.value.mode,set:(mode:ExplorerState['mode'])=>{
@@ -83,7 +141,8 @@ const bookOptions=computed(()=>[...new Set(searchIndex.value.flatMap(entry=>entr
 const assessmentOptions=computed(()=>Object.fromEntries(assessmentDimensions.map(d=>[d.key,[...new Set(props.claims.map(c=>c.assessment[d.key]))].sort((a,b)=>label(a).localeCompare(label(b)))])) as Record<AssessmentFacet,string[]>);
 const queryMatches=computed(()=>{
   const q=normalizeSearch(state.value.q),scripture=referenceQuery(q);
-  return searchIndex.value.filter(({references,haystack})=>!q||(scripture?references.some(r=>matchesReference(r,scripture)):haystack.includes(q)));
+  if(searchUnavailable.value)return [];
+  return searchIndex.value.filter(({claim,references,haystack})=>!q||(scripture?references.some(r=>matchesReference(r,scripture)):haystack.includes(q)||researchMatches.value.has(claim.id)));
 });
 type Entry=(typeof searchIndex.value)[number];
 function matchesFacets(entry:Entry,s:ExplorerState){
@@ -227,6 +286,7 @@ function writeUrl(mode:'push'|'replace'){
   }
 }
 function apply(patch:Partial<ExplorerState>,mode:'push'|'replace'='push'){
+  cancelPendingRestore();
   const next={...state.value,...patch};
   if(!('page' in patch))next.page=1;
   if(!('loaded' in patch))next.loaded=batch;
@@ -234,7 +294,7 @@ function apply(patch:Partial<ExplorerState>,mode:'push'|'replace'='push'){
   lastAutoY=window.scrollY;
   if(next.issue!=='all'&&next.category!=='all'&&getIssue(next.issue).category!==next.category)next.issue='all';
   state.value=next;
-  if(state.value.page!==currentPage.value)state.value={...state.value,page:currentPage.value};
+  if(!searchUnavailable.value&&state.value.page!==currentPage.value)state.value={...state.value,page:currentPage.value};
   writeUrl(mode);
 }
 function binding<K extends keyof ExplorerState>(key:K){
@@ -243,13 +303,15 @@ function binding<K extends keyof ExplorerState>(key:K){
     apply({[key]:value} as Partial<ExplorerState>);
   }});
 }
-const group=binding('group'),status=binding('status'),sort=binding('sort'),category=binding('category'),issue=binding('issue'),size=binding('size'),book=binding('book'),textual=binding('textual'),fulfilment=binding('fulfilment'),evidence=binding('evidence');
+const scope=binding('scope'),group=binding('group'),status=binding('status'),sort=binding('sort'),category=binding('category'),issue=binding('issue'),size=binding('size'),book=binding('book'),textual=binding('textual'),fulfilment=binding('fulfilment'),evidence=binding('evidence');
 const query=computed({get:()=>state.value.q,set:(value:string)=>{
   apply({q:value},searchEditing?'replace':'push');
   searchEditing=true;
 }});
 function endSearchEdit(){searchEditing=false;}
-function restore(){
+async function restore(){
+  const generation=++stateRestoreGeneration;
+  searchEditing=false;
   const p=new URLSearchParams(location.search),next=defaults();
   const g=p.get('group'),s=p.get('status'),o=p.get('sort'),cat=p.get('category'),i=p.get('issue'),page=p.get('page'),pageSize=p.get('size');
   // Explicit mode wins. Preserve old page/size links as conventional pagination.
@@ -258,6 +320,7 @@ function restore(){
   if(loaded&&/^[1-9]\d*$/.test(loaded)&&Number.isSafeInteger(Number(loaded)))next.loaded=Math.max(batch,Math.ceil(Number(loaded)/batch)*batch);
   next.auto=p.get('auto')!=='0';
   next.q=p.get('q')??'';
+  next.scope=p.get('scope')==='research'?'research':'inventory';
   if(g&&manifest.collections.some(c=>c.key===g))next.group=g;
   if(s&&['not_reviewed','draft','reviewed'].includes(s))next.status=s;
   if(o&&['title','status'].includes(o))next.sort=o;
@@ -272,7 +335,13 @@ function restore(){
   if(page&&/^[1-9]\d*$/.test(page)&&Number.isSafeInteger(Number(page)))next.page=Number(page);
   if(pageSize==='50')next.size=50;
   state.value=next;
-  state.value={...state.value,page:currentPage.value,loaded:Math.min(state.value.loaded,Math.max(batch,Math.ceil(filtered.value.length/batch)*batch))};
+  if(needsResearch.value&&researchStatus.value!=='ready'){
+    restoring=true;
+    restoringPosition.value=true;
+    await ensureResearchIndex();
+    if(generation!==stateRestoreGeneration)return;
+  }
+  if(!searchUnavailable.value)state.value={...state.value,page:currentPage.value,loaded:Math.min(state.value.loaded,Math.max(batch,Math.ceil(filtered.value.length/batch)*batch))};
   searchEditing=false;
   userScrolled=false;
   writeUrl('replace');
@@ -300,8 +369,9 @@ onBeforeUnmount(()=>{
   history.scrollRestoration=originalScrollRestoration.value;
 });
 function clear(){
+  cancelPendingRestore();
   searchEditing=false;
-  state.value={...defaults(),mode:state.value.mode,auto:state.value.auto};
+  state.value={...defaults(),mode:state.value.mode,auto:state.value.auto,scope:state.value.scope};
   userScrolled=false;
   lastAutoY=window.scrollY;
   writeUrl('push');
@@ -319,16 +389,18 @@ async function goToPage(page:number){
   <section class="explorer" aria-label="Claim search and results" :data-ready="ready&&!restoringPosition">
     <div class="explorer-controls">
       <label for="claim-search" class="field-label">Search the inventory</label>
-      <div class="search-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="claim-search" v-model="query" @blur="endSearchEdit" @keydown.enter="endSearchEdit" type="search" placeholder="Search title, scripture, ID or issue…" /></div>
+      <div class="search-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="claim-search" v-model="query" @blur="endSearchEdit" @keydown.enter="endSearchEdit" type="search" :placeholder="scope==='research'?'Search claims and research text…':'Search title, scripture, ID or issue…'" /></div>
+      <label class="research-search-scope"><input id="claim-research-scope" type="checkbox" :checked="scope==='research'" @change="scope=($event.target as HTMLInputElement).checked?'research':'inventory'" /> Include research text</label>
+      <p v-if="scope==='research'" class="facet-note">Search includes published claim summaries, analysis, findings, counterarguments and criterion reasons. Scripture-reference searches still match the claimant’s cited passages.</p>
       <details ref="filterDetails" id="claim-filter-panel" class="claim-filter-panel">
         <summary ref="filterSummary" id="claim-filter-summary"><span>Filters &amp; sorting<span v-if="activeFacets.length"> ({{ activeFacets.length }})</span></span></summary>
         <div class="filter-panel-body">
           <div class="filter-grid">
-            <label for="claim-group">Collection<select id="claim-group" v-model="group"><option v-for="o in facetOptions.group" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
-            <label for="claim-status">Research status<select id="claim-status" v-model="status"><option v-for="o in facetOptions.status" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
-            <label for="claim-book">Cited biblical book<select id="claim-book" v-model="book"><option v-for="o in facetOptions.book" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
-            <label for="claim-issue-category">Issue category<select id="claim-issue-category" v-model="category"><option v-for="o in facetOptions.category" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
-            <label for="claim-issue">Specific issue<select id="claim-issue" v-model="issue"><option v-for="o in facetOptions.issue" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
+            <label for="claim-group">Collection<select id="claim-group" v-model="group"><option v-for="o in facetOptions.group" :key="o.value" :value="o.value" :data-count="searchUnavailable?undefined:o.count">{{ o.name }} ({{ searchUnavailable ? '—' : o.count }})</option></select></label>
+            <label for="claim-status">Research status<select id="claim-status" v-model="status"><option v-for="o in facetOptions.status" :key="o.value" :value="o.value" :data-count="searchUnavailable?undefined:o.count">{{ o.name }} ({{ searchUnavailable ? '—' : o.count }})</option></select></label>
+            <label for="claim-book">Cited biblical book<select id="claim-book" v-model="book"><option v-for="o in facetOptions.book" :key="o.value" :value="o.value" :data-count="searchUnavailable?undefined:o.count">{{ o.name }} ({{ searchUnavailable ? '—' : o.count }})</option></select></label>
+            <label for="claim-issue-category">Issue category<select id="claim-issue-category" v-model="category"><option v-for="o in facetOptions.category" :key="o.value" :value="o.value" :data-count="searchUnavailable?undefined:o.count">{{ o.name }} ({{ searchUnavailable ? '—' : o.count }})</option></select></label>
+            <label for="claim-issue">Specific issue<select id="claim-issue" v-model="issue"><option v-for="o in facetOptions.issue" :key="o.value" :value="o.value" :data-count="searchUnavailable?undefined:o.count">{{ o.name }} ({{ searchUnavailable ? '—' : o.count }})</option></select></label>
             <label for="claim-sort">Sort by<select id="claim-sort" v-model="sort"><option value="source">Source order</option><option value="title">Title A–Z</option><option value="status">Research status</option></select></label>
             <label for="claim-browsing-mode">Browse<select id="claim-browsing-mode" v-model="browsingMode"><option value="continuous">Continuous</option><option value="pages">Pages</option></select></label>
             <label v-if="!continuous" for="claim-page-size">Per page<select id="claim-page-size" v-model.number="size"><option :value="25">25</option><option :value="50">50</option></select></label>
@@ -338,9 +410,9 @@ async function goToPage(page:number){
             <legend>Evidence assessment</legend>
             <p class="facet-note">Three separate dimensions, not a combined score. Not assessed means research is pending for that dimension.</p>
             <div class="filter-grid">
-            <label for="claim-textual">Textual support<select id="claim-textual" v-model="textual"><option v-for="o in facetOptions.textual" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
-            <label for="claim-fulfilment">Fulfilment<select id="claim-fulfilment" v-model="fulfilment"><option v-for="o in facetOptions.fulfilment" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
-            <label for="claim-evidence">Evidential value<select id="claim-evidence" v-model="evidence"><option v-for="o in facetOptions.evidence" :key="o.value" :value="o.value" :data-count="o.count">{{ o.name }} ({{ o.count }})</option></select></label>
+            <label for="claim-textual">Textual support<select id="claim-textual" v-model="textual"><option v-for="o in facetOptions.textual" :key="o.value" :value="o.value" :data-count="searchUnavailable?undefined:o.count">{{ o.name }} ({{ searchUnavailable ? '—' : o.count }})</option></select></label>
+            <label for="claim-fulfilment">Fulfilment<select id="claim-fulfilment" v-model="fulfilment"><option v-for="o in facetOptions.fulfilment" :key="o.value" :value="o.value" :data-count="searchUnavailable?undefined:o.count">{{ o.name }} ({{ searchUnavailable ? '—' : o.count }})</option></select></label>
+            <label for="claim-evidence">Evidential value<select id="claim-evidence" v-model="evidence"><option v-for="o in facetOptions.evidence" :key="o.value" :value="o.value" :data-count="searchUnavailable?undefined:o.count">{{ o.name }} ({{ searchUnavailable ? '—' : o.count }})</option></select></label>
             </div>
           </fieldset>
           <p class="facet-note">Counts reflect the current search and other filters. Zero-count choices remain available. Cited books include both the claimant’s original and proposed fulfilment passages.</p>
@@ -360,19 +432,27 @@ async function goToPage(page:number){
       </div>
     </div>
     <div class="explorer-result-bar">
-      <p ref="resultSummary" id="claim-results" class="result-count" tabindex="-1" aria-live="polite" :data-matching-count="filtered.length" :data-page="currentPage" :data-page-size="size" :data-browsing-mode="state.mode" :data-visible-count="visibleClaims.length">
-        <template v-if="filtered.length">Showing {{ firstResult }}–{{ lastResult }} of {{ filtered.length }} matching claims</template>
+      <p ref="resultSummary" id="claim-results" class="result-count" tabindex="-1" aria-live="polite" :data-matching-count="searchUnavailable?undefined:filtered.length" :data-research-index="researchStatus" :data-page="currentPage" :data-page-size="size" :data-browsing-mode="state.mode" :data-visible-count="visibleClaims.length">
+        <template v-if="searchUnavailable">{{ researchStatus==='error'?'Research search unavailable':'Loading research search…' }}</template>
+        <template v-else-if="filtered.length">Showing {{ firstResult }}–{{ lastResult }} of {{ filtered.length }} matching claims</template>
         <template v-else>No matching claims</template>
         <span class="inventory-count"> · {{ claims.length }} total</span>
       </p>
     </div>
-    <div v-if="filtered.length" class="table-wrap">
+    <div v-if="searchUnavailable" class="empty-state" :aria-busy="researchStatus!=='error'">
+      <template v-if="researchStatus==='error'">
+        <h2>Research search could not load</h2><p>No research-text results can be reported. Retry, or switch off Include research text to search the inventory.</p>
+        <button class="button button--secondary" type="button" @click="restore()">Retry research search</button>
+      </template>
+      <p v-else>Loading the research index. Your search and filters will be applied when it is available.</p>
+    </div>
+    <div v-else-if="filtered.length" class="table-wrap">
       <table class="claim-table">
         <thead><tr><th scope="col">ID</th><th scope="col">Claim</th><th scope="col">Scripture</th><th scope="col">Category</th><th scope="col">Research status</th></tr></thead>
         <tbody>
           <tr v-for="claim in visibleClaims" :key="claim.id" :data-claim-id="claim.id">
             <td class="claim-id">{{ claim.id }}</td>
-            <td class="claim-title"><a :href="base+'claims/'+claim.id+'/'">{{ claim.title }} <span aria-hidden="true" class="row-arrow">→</span></a><div v-if="claim.issues.length" class="claim-issue-indicators"><a v-for="id in claimCategories(claim)" :key="id" class="claim-category-icon" :style="categoryStyle(id)" :href="base+'claims/'+claim.id+'/#identified-issues'" :aria-label="categories[id].label+' — view identified issues'" :title="categories[id].label"><svg class="issue-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use :href="base+'assets/issue-icons.svg#'+categories[id].icon"/></svg></a><span class="claim-issue-count">{{ claim.issues.length }} issues</span></div></td>
+            <td class="claim-title"><a :href="base+'claims/'+claim.id+'/'">{{ claim.title }} <span aria-hidden="true" class="row-arrow">→</span></a><div v-if="matchedSections(claim.id).length" class="research-match"><span>Research matches:</span><ul><li v-for="section in matchedSections(claim.id)" :key="section.fragment+'|'+section.label"><a :href="base+'claims/'+claim.id+'/#'+section.fragment">{{ section.label }}</a></li></ul></div><div v-if="claim.issues.length" class="claim-issue-indicators"><a v-for="id in claimCategories(claim)" :key="id" class="claim-category-icon" :style="categoryStyle(id)" :href="base+'claims/'+claim.id+'/#identified-issues'" :aria-label="categories[id].label+' — view identified issues'" :title="categories[id].label"><svg class="issue-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use :href="base+'assets/issue-icons.svg#'+categories[id].icon"/></svg></a><span class="claim-issue-count">{{ claim.issues.length }} issues</span></div></td>
             <td class="claim-scripture">{{ claim.scripture_as_cited.map(s=>s.reference).join('; ') }}<small v-if="claim.fulfilment_scripture_as_cited.length" class="fineprint" style="display:block;margin-top:.35rem">Claimed fulfilment: {{ claim.fulfilment_scripture_as_cited.map(s=>s.reference).join('; ') }}</small></td>
             <td class="claim-group">{{ groupLabel(claim.source_group) }}</td>
             <td class="claim-status"><span class="status-tag" :data-status="claim.research_status">{{ label(claim.research_status) }}</span></td>
@@ -399,6 +479,12 @@ async function goToPage(page:number){
 </template>
 
 <style scoped>
+.research-search-scope { display:flex; align-items:center; gap:var(--space-2); min-height:var(--control-min-height); font-size:var(--font-size-meta); color:var(--text); }
+.research-search-scope input { width:1.2rem; height:1.2rem; flex-shrink:0; accent-color:var(--link); }
+.research-match { font-size:var(--font-size-meta); color:var(--muted); margin-top:var(--space-2); }
+.research-match ul { display:flex; flex-wrap:wrap; gap:var(--space-1) var(--space-3); list-style:none; margin:var(--space-1) 0; padding:0; }
+.research-match li { margin:0; }
+.research-match a { font-size:inherit; font-weight:400; text-decoration:underline; }
 .explorer-controls { padding:var(--space-3); }
 .search-field { margin-bottom:var(--space-2); }
 .search-field input { min-height:var(--control-min-height); }

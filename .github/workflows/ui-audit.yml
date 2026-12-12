@@ -8,6 +8,7 @@ on:
       - 'src/components/Brand.astro'
       - 'src/components/ClaimExplorer.vue'
       - 'src/lib/scripture-search.ts'
+      - 'src/lib/research-search-index.ts'
       - 'scripts/audit-ui.mjs'
       - '.github/workflows/ui-audit.yml'
   workflow_dispatch:
