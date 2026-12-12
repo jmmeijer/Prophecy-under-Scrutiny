@@ -1,18 +1,40 @@
 <script setup lang="ts">
-import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue';
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { categories, issues, getIssue, categoryStyle } from '../lib/issues';
 import { groupLabel, label } from '../lib/presentation';
 import { normalizeSearch, referenceQuery, matchesReference } from '../lib/scripture-search';
 import manifest from '../../data/collections.json';
 
 type Claim={id:string;title:string;source_group:string;research_status:string;scripture_as_cited:{reference:string}[];fulfilment_scripture_as_cited:{reference:string}[];issues:string[]};
-type ExplorerState={q:string;group:string;status:string;sort:string;category:string;issue:string;page:number;size:number};
+type ExplorerState={q:string;group:string;status:string;sort:string;category:string;issue:string;page:number;size:number;mode:'continuous'|'pages';loaded:number;auto:boolean};
 const props=defineProps<{claims:Claim[];base:string}>();
-const defaults=():ExplorerState=>({q:'',group:'all',status:'all',sort:'source',category:'all',issue:'all',page:1,size:25});
+const defaults=():ExplorerState=>({q:'',group:'all',status:'all',sort:'source',category:'all',issue:'all',page:1,size:25,mode:'continuous',loaded:25,auto:true});
 const state=ref(defaults());
 const ready=ref(false);
+const restoringPosition=ref(false);
 const resultSummary=ref<HTMLElement|null>(null);
 let searchEditing=false;
+const batch=25, stoppingInterval=100;
+const sentinel=ref<HTMLElement|null>(null);
+let observer:IntersectionObserver|undefined;
+let restoring=false;
+let userScrolled=false;
+let lastScrollY=0;
+let lastAutoY=0;
+let scrollFrame=0;
+let restoreGeneration=0;
+const originalScrollRestoration=ref<ScrollRestoration>('auto');
+const continuous=computed(()=>state.value.mode==='continuous');
+const browsingMode=computed({get:()=>state.value.mode,set:(mode:ExplorerState['mode'])=>{
+  searchEditing=false;
+  apply({mode,page:1,loaded:batch});
+}});
+const autoLoading=computed({get:()=>state.value.auto,set:(auto:boolean)=>{
+  searchEditing=false;
+  state.value={...state.value,auto};
+  userScrolled=false;
+  writeUrl('push');
+}});
 
 const categoryOptions=Object.entries(categories);
 const issueOptions=computed(()=>Object.entries(issues).filter(([,i])=>state.value.category==='all'||i.category===state.value.category).sort(([,a],[,b])=>a.label.localeCompare(b.label)));
@@ -39,26 +61,110 @@ const filtered=computed(()=>{
 });
 const pageCount=computed(()=>Math.max(1,Math.ceil(filtered.value.length/state.value.size)));
 const currentPage=computed(()=>Math.min(Math.max(1,state.value.page),pageCount.value));
-const visibleClaims=computed(()=>filtered.value.slice((currentPage.value-1)*state.value.size,currentPage.value*state.value.size));
-const firstResult=computed(()=>filtered.value.length?(currentPage.value-1)*state.value.size+1:0);
-const lastResult=computed(()=>Math.min(currentPage.value*state.value.size,filtered.value.length));
+const visibleCount=computed(()=>Math.min(state.value.loaded,filtered.value.length));
+const canLoadMore=computed(()=>continuous.value&&visibleCount.value<filtered.value.length);
+const atStop=computed(()=>visibleCount.value>0&&visibleCount.value%stoppingInterval===0);
+const canAutoLoad=computed(()=>canLoadMore.value&&state.value.auto&&!atStop.value);
+const visibleClaims=computed(()=>continuous.value?filtered.value.slice(0,visibleCount.value):filtered.value.slice((currentPage.value-1)*state.value.size,currentPage.value*state.value.size));
+const firstResult=computed(()=>filtered.value.length?(continuous.value?1:(currentPage.value-1)*state.value.size+1):0);
+const lastResult=computed(()=>continuous.value?visibleCount.value:Math.min(currentPage.value*state.value.size,filtered.value.length));
+
+function loadMore(automatic=false){
+  if(!canLoadMore.value||restoring)return;
+  if(automatic&&(!canAutoLoad.value||!userScrolled||window.scrollY<=lastAutoY))return;
+  const before=visibleCount.value;
+  state.value={...state.value,loaded:Math.min(state.value.loaded+batch,Math.ceil(filtered.value.length/batch)*batch)};
+  lastAutoY=window.scrollY;
+  userScrolled=false;
+  writeUrl('replace');
+  if(!automatic){
+    nextTick(()=>{
+      // Move only deliberate Load More activation to the newly appended results.
+      const link=document.querySelector<HTMLAnchorElement>('.claim-table tbody tr:nth-child('+(before+1)+') .claim-title a');
+      link?.focus({preventScroll:true});
+      link?.scrollIntoView({block:'nearest',behavior:'instant'});
+    });
+  }
+}
+function connectObserver(){
+  observer?.disconnect();
+  if(!sentinel.value||!canAutoLoad.value||!('IntersectionObserver' in window))return;
+  observer=new IntersectionObserver(entries=>{
+    if(entries.some(entry=>entry.isIntersecting))loadMore(true);
+  },{rootMargin:'0px 0px 240px 0px'});
+  observer.observe(sentinel.value);
+}
+function onScroll(){
+  if(restoring)return;
+  const current=window.scrollY;
+  if(current>lastScrollY)userScrolled=true;
+  lastScrollY=current;
+  if(scrollFrame)return;
+  scrollFrame=requestAnimationFrame(()=>{
+    scrollFrame=0;
+    // The observer may have fired before the user's first downward movement.
+    // Recheck the sentinel on scroll so that intersection alone never starts a cascade.
+    if(sentinel.value&&canAutoLoad.value&&userScrolled&&sentinel.value.getBoundingClientRect().top<=innerHeight+240&&sentinel.value.getBoundingClientRect().bottom>=0)loadMore(true);
+    savePosition();
+  });
+}
+function positionKey(){return location.pathname+location.search+location.hash;}
+function savePosition(){
+  if(!ready.value||restoring)return;
+  const row=[...document.querySelectorAll<HTMLElement>('.claim-table tbody tr')].find(el=>el.getBoundingClientRect().bottom>0&&el.getBoundingClientRect().top<innerHeight);
+  try{
+    history.replaceState({...history.state,pusExplorer:{url:positionKey(),y:window.scrollY,id:row?.dataset.claimId??null,offset:row?.getBoundingClientRect().top??0}},'',location.href);
+  }catch{}
+}
+async function restorePosition(){
+  const generation=++restoreGeneration;
+  const saved=history.state?.pusExplorer;
+  restoring=true;
+  restoringPosition.value=true;
+  await nextTick();
+  // Wait for hydration and font layout before measuring an anchor row.
+  await document.fonts.ready;
+  await new Promise<void>(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve())));
+  if(generation!==restoreGeneration)return;
+  if(saved?.url===positionKey()&&Number.isFinite(saved.y)){
+    const row=saved.id?[...document.querySelectorAll<HTMLElement>('.claim-table tbody tr')].find(el=>el.dataset.claimId===saved.id):null;
+    const target=row&&Number.isFinite(saved.offset)?window.scrollY+row.getBoundingClientRect().top-saved.offset:saved.y;
+    window.scrollTo({top:Math.max(0,target),behavior:'instant'});
+  }
+  lastScrollY=window.scrollY;
+  lastAutoY=window.scrollY;
+  userScrolled=false;
+  restoring=false;
+  restoringPosition.value=false;
+  connectObserver();
+}
+watch([sentinel,canAutoLoad],()=>{if(ready.value&&!restoring)connectObserver();},{flush:'post'});
 
 function writeUrl(mode:'push'|'replace'){
   if(!ready.value)return;
   const url=new URL(location.href),initial=defaults();
   for(const key of Object.keys(initial) as (keyof ExplorerState)[]){
     const value=state.value[key];
-    if(value===initial[key])url.searchParams.delete(key);
-    else url.searchParams.set(key,String(value));
+    if(key==='page'&&continuous.value||key==='size'&&continuous.value||key==='loaded'&&!continuous.value||key==='auto'&&!continuous.value||value===initial[key])url.searchParams.delete(key);
+    else url.searchParams.set(key,key==='auto'?'0':String(value));
   }
   if(url.href!==location.href){
-    if(mode==='push')history.pushState(history.state,'',url);
-    else history.replaceState(history.state,'',url);
+    if(mode==='push'){
+      const old=history.state;
+      // Preserve the prior entry's own scroll state; new filter entries start fresh.
+      history.pushState({...old,pusExplorer:null},'',url);
+    }else{
+      const previous=history.state?.pusExplorer;
+      history.replaceState({...history.state,pusExplorer:previous?{...previous,url:url.pathname+url.search+url.hash}:null},'',url);
+    }
   }
 }
 function apply(patch:Partial<ExplorerState>,mode:'push'|'replace'='push'){
   const next={...state.value,...patch};
   if(!('page' in patch))next.page=1;
+  if(!('loaded' in patch))next.loaded=batch;
+  userScrolled=false;
+  lastAutoY=window.scrollY;
   if(next.issue!=='all'&&next.category!=='all'&&getIssue(next.issue).category!==next.category)next.issue='all';
   state.value=next;
   if(state.value.page!==currentPage.value)state.value={...state.value,page:currentPage.value};
@@ -79,6 +185,11 @@ function endSearchEdit(){searchEditing=false;}
 function restore(){
   const p=new URLSearchParams(location.search),next=defaults();
   const g=p.get('group'),s=p.get('status'),o=p.get('sort'),cat=p.get('category'),i=p.get('issue'),page=p.get('page'),pageSize=p.get('size');
+  // Explicit mode wins. Preserve old page/size links as conventional pagination.
+  next.mode=p.get('mode')==='pages'||(p.get('mode')!=='continuous'&&(p.has('page')||p.has('size')))?'pages':'continuous';
+  const loaded=p.get('loaded');
+  if(loaded&&/^[1-9]\d*$/.test(loaded)&&Number.isSafeInteger(Number(loaded)))next.loaded=Math.max(batch,Math.ceil(Number(loaded)/batch)*batch);
+  next.auto=p.get('auto')!=='0';
   next.q=p.get('q')??'';
   if(g&&manifest.collections.some(c=>c.key===g))next.group=g;
   if(s&&['not_reviewed','draft','reviewed'].includes(s))next.status=s;
@@ -91,19 +202,34 @@ function restore(){
   if(page&&/^[1-9]\d*$/.test(page)&&Number.isSafeInteger(Number(page)))next.page=Number(page);
   if(pageSize==='50')next.size=50;
   state.value=next;
-  state.value={...state.value,page:currentPage.value};
+  state.value={...state.value,page:currentPage.value,loaded:Math.min(state.value.loaded,Math.max(batch,Math.ceil(filtered.value.length/batch)*batch))};
   searchEditing=false;
+  userScrolled=false;
   writeUrl('replace');
+  void restorePosition();
 }
 onMounted(()=>{
+  originalScrollRestoration.value=history.scrollRestoration;
+  history.scrollRestoration='manual';
   ready.value=true;
   restore();
   window.addEventListener('popstate',restore);
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('pagehide',savePosition);
 });
-onBeforeUnmount(()=>window.removeEventListener('popstate',restore));
+onBeforeUnmount(()=>{
+  window.removeEventListener('popstate',restore);
+  window.removeEventListener('scroll',onScroll);
+  window.removeEventListener('pagehide',savePosition);
+  observer?.disconnect();
+  if(scrollFrame)cancelAnimationFrame(scrollFrame);
+  history.scrollRestoration=originalScrollRestoration.value;
+});
 function clear(){
   searchEditing=false;
-  state.value=defaults();
+  state.value={...defaults(),mode:state.value.mode,auto:state.value.auto};
+  userScrolled=false;
+  lastAutoY=window.scrollY;
   writeUrl('push');
 }
 async function goToPage(page:number){
@@ -116,7 +242,7 @@ async function goToPage(page:number){
 }
 </script>
 <template>
-  <section class="explorer" aria-label="Claim search and results" :data-ready="ready">
+  <section class="explorer" aria-label="Claim search and results" :data-ready="ready&&!restoringPosition">
     <div class="explorer-controls">
       <label for="claim-search" class="field-label">Search the inventory</label>
       <div class="search-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="claim-search" v-model="query" @blur="endSearchEdit" @keydown.enter="endSearchEdit" type="search" placeholder="Search title, scripture, ID or issue…" /></div>
@@ -136,13 +262,17 @@ async function goToPage(page:number){
         <a class="text-button" :href="base+'methodology/issues/'">Issue glossary →</a>
       </div>
     </div>
+    <div class="explorer-browsing-controls">
+      <label for="claim-browsing-mode">Browse <select id="claim-browsing-mode" v-model="browsingMode"><option value="continuous">Continuous</option><option value="pages">Pages</option></select></label>
+      <label v-if="continuous" class="auto-loading-control"><input id="claim-auto-loading" v-model="autoLoading" type="checkbox" /> Automatic loading</label>
+    </div>
     <div class="explorer-result-bar">
-      <p ref="resultSummary" id="claim-results" class="result-count" tabindex="-1" aria-live="polite" :data-matching-count="filtered.length" :data-page="currentPage" :data-page-size="size">
+      <p ref="resultSummary" id="claim-results" class="result-count" tabindex="-1" aria-live="polite" :data-matching-count="filtered.length" :data-page="currentPage" :data-page-size="size" :data-browsing-mode="state.mode" :data-visible-count="visibleClaims.length">
         <template v-if="filtered.length">Showing {{ firstResult }}–{{ lastResult }} of {{ filtered.length }} matching claims</template>
         <template v-else>No matching claims</template>
         <span class="inventory-count"> · {{ claims.length }} total</span>
       </p>
-      <label class="page-size-label" for="claim-page-size">Per page <select id="claim-page-size" v-model.number="size"><option :value="25">25</option><option :value="50">50</option></select></label>
+      <label v-if="!continuous" class="page-size-label" for="claim-page-size">Per page <select id="claim-page-size" v-model.number="size"><option :value="25">25</option><option :value="50">50</option></select></label>
     </div>
     <div v-if="filtered.length" class="table-wrap">
       <table class="claim-table">
@@ -159,7 +289,16 @@ async function goToPage(page:number){
       </table>
     </div>
     <div v-else class="empty-state"><h2>No matching claims</h2><p>Try a different search term or clear your filters.</p><button class="button button--secondary" type="button" @click="clear">Clear filters</button></div>
-    <nav v-if="pageCount>1" class="claim-pagination" aria-label="Claim result pages">
+    <div v-if="continuous&&filtered.length" class="continuous-results-end" :data-auto-stop="atStop">
+      <div v-if="canLoadMore" ref="sentinel" class="claim-load-sentinel" aria-hidden="true"></div>
+      <p v-if="!canLoadMore">All {{ filtered.length }} matching claims displayed.</p>
+      <template v-else>
+        <p v-if="atStop">Automatic loading pauses every {{ stoppingInterval }} results. Continue when you're ready.</p>
+        <p v-else-if="autoLoading">More claims load as you scroll.</p>
+        <button class="button button--secondary" type="button" @click="loadMore()">Load {{ Math.min(batch,filtered.length-visibleCount) }} more claims</button>
+      </template>
+    </div>
+    <nav v-if="!continuous&&pageCount>1" class="claim-pagination" aria-label="Claim result pages">
       <button class="button button--secondary" type="button" :disabled="currentPage===1" @click="goToPage(currentPage-1)">Previous</button>
       <span>Page {{ currentPage }} of {{ pageCount }}</span>
       <button class="button button--secondary" type="button" :disabled="currentPage===pageCount" @click="goToPage(currentPage+1)">Next</button>
@@ -168,6 +307,13 @@ async function goToPage(page:number){
 </template>
 
 <style scoped>
+.explorer-browsing-controls { display:flex; flex-wrap:wrap; align-items:center; gap:var(--space-2) var(--space-6); margin-top:var(--space-4); font-size:var(--font-size-meta); color:var(--muted); }
+.explorer-browsing-controls label { display:flex; align-items:center; gap:var(--space-2); }
+.explorer-browsing-controls select { min-height:var(--control-min-height); max-width:100%; padding:var(--space-1) var(--space-2); border:var(--border-default); border-radius:var(--radius-control); color:var(--text); background:var(--bg); }
+.auto-loading-control { min-height:var(--control-min-height); }
+.auto-loading-control input { width:1.2rem; height:1.2rem; accent-color:var(--link); }
+.continuous-results-end { text-align:center; padding:var(--space-6) var(--space-2); color:var(--muted); font-size:var(--font-size-meta); }
+.claim-load-sentinel { height:1px; }
 .explorer-result-bar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:var(--space-2) var(--space-4); margin-block:var(--space-4) var(--space-2); }
 .explorer-result-bar .result-count { margin:0; flex:1 1 13rem; }
 .inventory-count { white-space:nowrap; }

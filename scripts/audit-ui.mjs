@@ -139,7 +139,7 @@ try {
           await page.evaluate(()=>document.fonts.ready);
           if(name==='filtered'||name==='claims'){
             const expected=name==='filtered'?claims.filter(c=>c.source_group==='messianic').length:claims.length;
-            await page.waitForFunction(n=>document.querySelector('.explorer')?.dataset.ready==='true'&&Number(document.querySelector('#claim-results')?.dataset.matchingCount)===n&&document.querySelectorAll('.claim-table tbody tr').length===Math.min(n,25),expected,{timeout:30000});
+            await page.waitForFunction(n=>document.querySelector('.explorer')?.dataset.ready==='true'&&document.querySelector('#claim-results')?.dataset.browsingMode==='continuous'&&Number(document.querySelector('#claim-results')?.dataset.matchingCount)===n&&document.querySelectorAll('.claim-table tbody tr').length===Math.min(n,25),expected,{timeout:30000});
           }
           const screen=await save(page,key);
           const navigation=await inspectNavigation(page);
