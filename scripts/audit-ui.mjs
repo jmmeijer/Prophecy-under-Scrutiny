@@ -158,6 +158,12 @@ try {
               assert.equal(Number(await selected.getAttribute('data-count')),matching,'Incorrect all-facet count: '+id);
             }
           }
+          if(name==='home'){
+            const search=await page.locator('#home-search-query').boundingBox();
+            assert.ok(search&&search.x>=0&&search.x+search.width<=viewport.width+1,'Homepage search clipped');
+            assert.ok(search.y+search.height<=viewport.height+1,'Homepage search must be in the first viewport');
+            assert.equal(await page.locator('.collection-entry').count(),3);
+          }
           const screen=await save(page,key);
           const navigation=await inspectNavigation(page);
           const entry={name,path,viewport,colorScheme,screen,...await inspect(page),navigation,keyboard:[],detailScreens:[],pageErrors:errors};
@@ -175,6 +181,12 @@ try {
           const expectedOrder=['Skip to content','Prophecy Under Scrutiny home',...(navigation.compact?[themeLabel,...destinations]:[...destinations,themeLabel])];
           assert.deepEqual(entry.keyboard.slice(0,7).map(x=>x.label),expectedOrder,'Header keyboard order');
           assert.ok(entry.keyboard.slice(0,7).every(x=>x.inViewport&&x.outline==='solid 2px'),'Header keyboard focus missing or obscured');
+          if(name==='home'&&[320,390,1280].includes(viewport.width)){
+            await page.locator('#collections-heading').scrollIntoViewIfNeeded();
+            entry.detailScreens.push(await save(page,key+'-collections'));
+            await page.locator('#progress-heading').scrollIntoViewIfNeeded();
+            entry.detailScreens.push(await save(page,key+'-progress'));
+          }
           if((name==='claims'||name==='filtered')&&[320,390,1280].includes(viewport.width)){
             const panel=page.locator('#claim-filter-panel');
             if(await panel.getAttribute('open')===null)await panel.locator('summary').click();

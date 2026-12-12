@@ -5,6 +5,7 @@ on:
       - 'src/styles/**'
       - 'src/layouts/**'
       - 'src/pages/claims/**'
+      - 'src/pages/index.astro'
       - 'src/components/Brand.astro'
       - 'src/components/ClaimExplorer.vue'
       - 'src/lib/scripture-search.ts'
