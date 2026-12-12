@@ -2,6 +2,7 @@ name: UI baseline audit
 on:
   pull_request:
     paths:
+      - 'src/styles/**'
       - 'scripts/audit-ui.mjs'
       - '.github/workflows/ui-audit.yml'
   workflow_dispatch:
