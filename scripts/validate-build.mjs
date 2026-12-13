@@ -254,3 +254,23 @@ for(const c of claims){
   assert.equal(comparison.poster,c.poster_claim_summary??null);
 }
 console.log('Verified exact comparison projections for '+claims.length+' claim records.');
+
+const relationshipsHtml=await Deno.readTextFile(new URL('../dist/claims/relationships/index.html',import.meta.url));
+assert.ok(relationshipsHtml.includes('id="relationship-claim"'));
+const relRefs=c=>[...c.scripture_as_cited,...(c.fulfilment_scripture_as_cited??[]),...(c.analysis?.biblical_context??[])].map(r=>r.reference);
+const relById=new Map(claims.map(c=>[c.id,c]));
+for(const c of claims){
+ const record=JSON.parse(await Deno.readTextFile(new URL('../dist/claims/relationships/data/'+c.id+'.json',import.meta.url)));
+ assert.equal(record.id,c.id);assert.equal(record.title,c.title);
+ const related=claims.filter(o=>o.id!==c.id&&(c.related_claims.includes(o.id)||o.related_claims.includes(c.id))).map(o=>o.id);
+ assert.deepEqual(record.relationships.find(r=>r.kind==='related')?.claims.map(l=>l.id)??[],related);
+ const expected=[...new Set(relRefs(c))].filter(ref=>claims.some(o=>o.id!==c.id&&relRefs(o).includes(ref))).sort();
+ assert.deepEqual(record.relationships.filter(r=>r.kind==='passage').map(r=>r.title).sort(),expected);
+ for(const r of record.relationships){
+   assert.equal(new Set(r.claims.map(l=>l.id)).size,r.claims.length);
+   for(const l of r.claims)assert.ok(relById.has(l.id)&&l.id!==c.id);
+   if(r.kind==='passage')assert.deepEqual(r.claims.map(l=>l.id).sort(),claims.filter(o=>o.id!==c.id&&relRefs(o).includes(r.title)).map(o=>o.id).sort());
+   if(r.kind==='source')assert.ok(sourceRegistry[r.key.slice(7)]);
+ }
+}
+console.log('Verified recorded claim links, exact shared passage membership and registered source IDs.');

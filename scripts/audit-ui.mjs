@@ -18,7 +18,7 @@ const cases = [
   ['unreviewed','claims/'+pending.id+'/'],
   ['methodology','methodology/'],
   ['glossary','methodology/issues/'],
-  ['research','research/'], ['sources','sources/'], ['passages','claims/passages/?q=Psalm+22%3A16'], ['comparison','claims/compare/?left=MP-001&right=LD-001'],
+  ['research','research/'], ['sources','sources/'], ['passages','claims/passages/?q=Psalm+22%3A16'], ['comparison','claims/compare/?left=MP-001&right=LD-001'], ['relationships','claims/relationships/?claim=LD-001&kind=passage&edge=passage%3ADaniel+12%3A4'],
   ['messianic-synthesis','research/messianic-interim-096/'], ['last-days-synthesis','research/last-days-synthesis/']
 ];
 const sizes = [{width:1440,height:900},{width:1280,height:800},{width:768,height:1024},{width:390,height:844},{width:320,height:800}];
@@ -186,6 +186,10 @@ try {
             assert.equal(await page.locator('[data-compared-claim]').count(),2);
             assert.equal(await page.locator('[data-compare-criterion]').count(),9);
           }
+          if(name==='relationships'){
+            await page.waitForSelector('[data-selected-edge="passage:Daniel 12:4"]');
+            assert.ok(await page.locator('[data-connected-claim="LD-002"]').isVisible());
+          }
           const screen=await save(page,key);
           const navigation=await inspectNavigation(page);
           const entry={name,path,viewport,colorScheme,screen,...await inspect(page),navigation,keyboard:[],detailScreens:[],pageErrors:errors};
@@ -203,6 +207,16 @@ try {
           const expectedOrder=['Skip to content','Prophecy Under Scrutiny home',...(navigation.compact?[themeLabel,...destinations]:[...destinations,themeLabel])];
           assert.deepEqual(entry.keyboard.slice(0,7).map(x=>x.label),expectedOrder,'Header keyboard order');
           assert.ok(entry.keyboard.slice(0,7).every(x=>x.inViewport&&x.outline==='solid 2px'),'Header keyboard focus missing or obscured');
+          if(name==='relationships'){
+            assert.ok(!entry.overflow,'Relationship explorer overflow');
+            assert.equal(entry.contrast.distinctFlags,0,'Relationship explorer contrast warning');
+            if([320,390,1280].includes(viewport.width)){
+              await page.locator('.relationship-figure').scrollIntoViewIfNeeded();
+              entry.detailScreens.push(await save(page,key+'-graph'));
+              await page.locator('.relationship-directory summary').press('Enter');
+              assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Relationship list overflow');
+            }
+          }
           if(name==='comparison'){
             assert.ok(!entry.overflow,'Comparison overflow');
             assert.equal(entry.contrast.distinctFlags,0,'Comparison contrast warning');

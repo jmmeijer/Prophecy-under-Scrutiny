@@ -361,6 +361,29 @@ try{
     await page.getByRole('button',{name:'Retry comparison'}).click();await page.waitForSelector('[data-comparison-results]');
     await noOverflow(page);
     console.log('Verified claim comparison, exact roles/statuses, pending records, history and retry at '+viewport.width+'px.');
+    await page.goto(base+'claims/LD-001/');
+    await page.locator('a[href*="claims/relationships/?claim=LD-001"]').click();
+    await page.waitForSelector('[data-relationship-results][data-root="LD-001"]');
+    await page.locator('#relationship-kind').selectOption('passage');
+    await page.locator('#relationship-edge').selectOption('passage:Daniel 12:4');
+    assert.equal(await page.locator('[data-selected-edge]').getAttribute('data-selected-edge'),'passage:Daniel 12:4');
+    assert.ok(await page.locator('[data-connected-claim="LD-002"]').isVisible());
+    assert.ok(await page.locator('[data-graph-claim]').count()<=6);
+    await page.locator('.relationship-directory summary').press('Enter');
+    assert.equal(await page.locator('[data-relationship-key]:visible').count(),Number(await page.locator('#relationship-count').getAttribute('data-count')));
+    await noOverflow(page);
+    await page.reload();await page.waitForSelector('[data-selected-edge="passage:Daniel 12:4"]');
+    await page.locator('[data-connected-claim="LD-002"] button').click();
+    await page.waitForSelector('[data-relationship-results][data-root="LD-002"]');
+    await page.goBack();await page.waitForSelector('[data-selected-edge="passage:Daniel 12:4"]');
+    await page.locator('[data-connected-claim="LD-002"] a[href*="claims/compare/"]').click();
+    await page.waitForSelector('[data-comparison-results]');
+    assert.deepEqual(await page.locator('[data-compared-claim]').evaluateAll(els=>els.map(e=>e.dataset.comparedClaim)),['LD-001','LD-002']);
+    await page.goto(base+'claims/relationships/?claim=LD-001&kind=source');
+    await page.waitForSelector('[data-relationship-results]');
+    assert.ok(Number(await page.locator('#relationship-count').getAttribute('data-count'))>0);
+    await noOverflow(page);
+    console.log('Verified relationship roles, focused graph, full list, recenter/history and comparison link at '+viewport.width+'px.');
 
     await page.goto(base);
     const standardLink=page.locator('.home-standard a[href*="methodology/#evaluation-standard"]');
@@ -751,6 +774,10 @@ try{
   await staticPage.goto(base+'claims/compare/');
   assert.equal(await staticPage.locator('.comparison-app').isVisible(),false);
   assert.ok(await staticPage.getByRole('link',{name:'complete claim inventory'}).isVisible());
+  await noOverflow(staticPage);
+  await staticPage.goto(base+'claims/relationships/');
+  assert.equal(await staticPage.locator('.relationships-app').isVisible(),false);
+  assert.ok(await staticPage.getByRole('link',{name:'source directory',exact:true}).isVisible());
   await noOverflow(staticPage);await nojs.close();
   // Print commands must preserve disclosure state, including on cancellation.
   const printContext=await browser.newContext({viewport:{width:1280,height:800},colorScheme:'dark'});

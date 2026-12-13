@@ -52,6 +52,7 @@ const dimensions = [
     <div class="claim-meta"><span class="status-tag" data-status={claim.research_status}>{label(claim.research_status)}</span><span>{claim.scripture_as_cited[0]?.reference}</span>{claim.reviewed_on && <span>Research recorded {claim.reviewed_on}</span>}</div>
     <p class="fineprint">Claim under investigation, not an assertion of fact.</p>
     <p class="fineprint"><a href={sitePath('claims/compare/?'+new URLSearchParams({left:claim.id}).toString())}>Compare with another claim →</a></p>
+    <p class="fineprint"><a href={sitePath('claims/relationships/?'+new URLSearchParams({claim:claim.id}).toString())}>Explore evidence relationships →</a></p>
     <ResearchPrint />
     <CitationTools label="Cite this assessment" record={{id:'pus-claim-'+claim.id,title:claim.id+' — '+claim.title,url:new URL(sitePath('claims/'+claim.id+'/'),Astro.site).href,publisher:'Prophecy Under Scrutiny',note:['Research status: '+label(claim.research_status),claim.reviewed_on&&'Research recorded: '+claim.reviewed_on,criterionReview&&'Evaluation standard v'+criterionReview.version,'Live claim record; content may be revised.'].filter(Boolean).join('. ')}} />
   </header>

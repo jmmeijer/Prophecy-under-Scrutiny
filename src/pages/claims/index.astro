@@ -9,6 +9,7 @@ const summaries=data.claims.map(({id,title,source_group,research_status,scriptur
   <header class="page-heading explorer-heading"><p class="eyebrow">Research inventory</p><h1>Claim Explorer</h1><p class="lead">Browse prophetic claims, their cited passages and the current state of our investigation.</p></header>
   <p class="fineprint"><a href={sitePath('claims/passages/')}>Explore passages and their research relationships →</a></p>
   <p class="fineprint"><a href={sitePath('claims/compare/')}>Compare two claim assessments →</a></p>
+  <p class="fineprint"><a href={sitePath('claims/relationships/')}>Explore evidence relationships →</a></p>
   <ClaimExplorer client:load claims={summaries} base={sitePath()} />
   <noscript>
     <style is:inline>.explorer{display:none}</style>
