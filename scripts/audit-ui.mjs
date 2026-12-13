@@ -238,6 +238,7 @@ try {
             if([320,390,1280].includes(viewport.width)){
               await page.locator('#source-query').fill('science_growth');
               await page.locator('#source-science_growth .source-backlinks summary').press('Enter');
+              await page.locator('#source-science_growth .source-backlinks[data-backlinks-state="ready"]').waitFor();
               await page.locator('#source-science_growth').scrollIntoViewIfNeeded();
               entry.detailScreens.push(await save(page,key+'-backlinks'));
               await page.locator('#source-science_growth .citation-tools summary').press('Enter');

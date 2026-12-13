@@ -189,10 +189,25 @@ assert.ok(!researchIndex.includes('href="/Prophecy-under-Scrutiny/claims/MP-001/
 console.log('Verified synthesis-oriented research index and live coverage counts.');
 
 const directoryHtml=await Deno.readTextFile(new URL('../dist/sources/index.html',import.meta.url));
-for(const [id,source] of Object.entries(sourceRegistry)){
-  assert.ok(directoryHtml.includes('id="source-'+id+'"'),'Missing stable source anchor '+id);
-  assert.ok(directoryHtml.includes('data-source-id="'+id+'"'),'Missing registry entry '+id);
+const sourceCatalogData=JSON.parse(await Deno.readTextFile(new URL('../dist/sources/data/index.json',import.meta.url)));
+assert.equal(sourceCatalogData.schemaVersion,1);
+assert.deepEqual(sourceCatalogData.entries.map(s=>s.id).sort(),Object.keys(sourceRegistry).sort());
+const staticSourcePages=new Map();
+for(const entry of sourceCatalogData.entries){
+  const id=entry.id,source=sourceRegistry[id];
+  assert.ok(directoryHtml.includes('id="source-'+id+'"'),'Missing no-JS legacy source anchor '+id);
+  for(const key of ['title','url','publisher','role','translation','access_note'])assert.equal(entry[key],source[key],'Registry field mismatch '+id+' '+key);
+  assert.ok(!('claims' in entry),'Backlink payload in source index');
+  assert.equal(entry.directoryPage,Math.floor(sourceCatalogData.entries.indexOf(entry)/25)+1);
+  if(!staticSourcePages.has(entry.directoryPage))staticSourcePages.set(entry.directoryPage,await Deno.readTextFile(new URL('../dist/sources/directory/'+entry.directoryPage+'/index.html',import.meta.url)));
+  assert.ok(staticSourcePages.get(entry.directoryPage).includes('data-source-id="'+id+'"'),'Missing static registry entry '+id);
+  const detail=JSON.parse(await Deno.readTextFile(new URL('../dist/sources/data/backlinks/'+id+'.json',import.meta.url)));
+  assert.equal(detail.id,id);assert.equal(detail.claims.length,entry.claimCount);
+  assert.equal(new Set(detail.claims.map(c=>c.id)).size,entry.claimCount);
+  for(const c of claims.filter(c=>c.analysis?.source_ids?.includes(id)||Object.values(c.assessment.standard_review?.criteria??{}).some(r=>r.source_ids?.includes(id))))assert.ok(detail.claims.some(l=>l.id===c.id),'Missing explicit claim backlink '+id+' '+c.id);
 }
+assert.ok(!directoryHtml.includes('data-backlink-claim='),'Initial source HTML contains backlink DOM');
+assert.ok(new TextEncoder().encode(directoryHtml).length<500000,'Source initial HTML budget exceeded');
 for(const id of ['original-lists','translation','foundations','photography'])assert.ok(directoryHtml.includes('id="'+id+'"'),'Missing source context '+id);
 for(const c of claims.filter(c=>c.analysis)){
   const html=await Deno.readTextFile(new URL('../dist/claims/'+c.id+'/index.html',import.meta.url));
@@ -209,7 +224,7 @@ assert.ok(cslFixture[0].note.includes('Access note. Second line.'));
 const risFixture=serializeCitations([citationFixture],'ris');
 assert.ok(risFixture.includes('TY  - GEN\r\n')&&risFixture.includes('UR  - '+citationFixture.url+'\r\n'));
 assert.ok(!risFixture.includes('AU  - ')&&!risFixture.includes('PY  - '));
-assert.ok(directoryHtml.includes('data-citation=')&&directoryHtml.includes('id="source-export"'));
+assert.ok(staticSourcePages.get(1).includes('data-citation=')&&directoryHtml.includes('id="source-export"'));
 for(const path of ['claims/MP-001/index.html','research/messianic-interim-096/index.html','research/last-days-synthesis/index.html']){
   const html=await Deno.readTextFile(new URL('../dist/'+path,import.meta.url));
   assert.ok(html.includes('data-citation=')&&html.includes('data-citation-reference'),'Missing static citation '+path);
@@ -284,17 +299,18 @@ for(const [path,entry] of Object.entries(cacheManifest.assets)){
   assert.equal(bytes.length,entry.size);assert.equal(await cacheHash(bytes),entry.sha256);
 }
 assert.ok(Object.keys(cacheManifest.assets).length>0);
-const cachePaths=['claims/search-index.json',...claims.flatMap(c=>['claims/compare/data/'+c.id+'.json','claims/relationships/data/'+c.id+'.json'])];
+const cachePaths=['claims/search-index.json','sources/data/index.json',...claims.flatMap(c=>['claims/compare/data/'+c.id+'.json','claims/relationships/data/'+c.id+'.json']),...sourceCatalogData.entries.map(s=>'sources/data/backlinks/'+s.id+'.json')];
 assert.equal(cacheManifest.versionedJsonCount,cachePaths.length);
 let cacheAliasBytes=0;
-const cachedPages=new Map(await Promise.all(['claims','claims/compare','claims/relationships'].map(async path=>[path,await Deno.readTextFile(new URL('../dist/'+path+'/index.html',import.meta.url))])));
+const cachedPages=new Map(await Promise.all(['claims','claims/compare','claims/relationships','sources'].map(async path=>[path,await Deno.readTextFile(new URL('../dist/'+path+'/index.html',import.meta.url))])));
 for(const path of cachePaths){
  const bytes=await Deno.readFile(new URL('../dist/'+path,import.meta.url)),hash=await cacheHash(bytes);
  const alias=await Deno.readFile(new URL('../dist/'+path.slice(0,-5)+'.'+hash+'.json',import.meta.url));
  assert.equal(await cacheHash(alias),hash,'Versioned JSON differs from canonical projection: '+path);
  cacheAliasBytes+=alias.length;
- const page=path.includes('/compare/')?'claims/compare':path.includes('/relationships/')?'claims/relationships':'claims';
- assert.ok(cachedPages.get(page).includes(hash),'Rendered page lacks matching data version: '+path);
+ const page=path.startsWith('sources/')?'sources':path.includes('/compare/')?'claims/compare':path.includes('/relationships/')?'claims/relationships':'claims';
+ if(path.startsWith('sources/data/backlinks/'))assert.equal(sourceCatalogData.entries.find(s=>s.id===path.split('/').at(-1).slice(0,-5)).detailVersion,hash);
+ else assert.ok(cachedPages.get(page).includes(hash),'Rendered page lacks matching data version: '+path);
 }
 assert.equal(cacheAliasBytes,cacheManifest.versionedJsonBytes);
 const builtWorker=await Deno.readTextFile(new URL('../dist/research-sw.js',import.meta.url));

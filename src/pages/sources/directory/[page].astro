@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import StaticSourceEntry from '../../../components/StaticSourceEntry.astro';
+import {sourceDirectory} from '../../../lib/source-directory';
+import {DIRECTORY_SIZE,type SourceRow} from '../../../lib/source-catalog';
+import {sitePath} from '../../../lib/paths';
+import '../../../styles/source-directory.css';
+export function getStaticPaths(){
+ const rows=sourceDirectory(),pages=Math.ceil(rows.length/DIRECTORY_SIZE);
+ return Array.from({length:pages},(_,i)=>({params:{page:String(i+1)},props:{rows:rows.slice(i*DIRECTORY_SIZE,(i+1)*DIRECTORY_SIZE),page:i+1,pages,total:rows.length}}));
+}
+interface Props {rows:SourceRow[];page:number;pages:number;total:number}
+const {rows,page,pages,total}=Astro.props;
+const directory=(n:number)=>sitePath('sources/directory/'+n+'/');
+---
+<BaseLayout title={'Source directory — page '+page}>
+ <header class="page-heading source-heading"><p class="eyebrow">Transparency</p><h1>Source directory</h1><p class="lead">Static alphabetical bibliography. All recorded metadata and claim references are available without JavaScript.</p><p><a href={sitePath('sources/')}>← Search registered sources</a></p></header>
+ <div class="source-page">
+  <p class="fineprint">Showing {(page-1)*DIRECTORY_SIZE+1}–{Math.min(page*DIRECTORY_SIZE,total)} of {total} registered sources. Registration does not imply endorsement. Claim counts reflect explicit recorded references, not independent evidence.</p>
+  <nav class="source-static-pages" aria-label="Source directory pages">{page>1&&<a href={directory(page-1)}>Previous page</a>}<span>Page {page} of {pages}</span>{page<pages&&<a href={directory(page+1)}>Next page</a>}</nav>
+  <ol class="source-directory" id="static-source-directory">{rows.map(s=><StaticSourceEntry s={s}/>)}</ol>
+  <nav class="source-static-pages" aria-label="More source directory pages">{page>1&&<a href={directory(page-1)}>Previous page</a>}{page<pages&&<a href={directory(page+1)}>Next page</a>}<a href={directory(1)}>First page</a><a href={directory(pages)}>Last page</a></nav>
+ </div>
+</BaseLayout>
