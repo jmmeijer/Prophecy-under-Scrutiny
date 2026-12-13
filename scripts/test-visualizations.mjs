@@ -42,7 +42,7 @@ try{
   browser=await chromium.launch({headless:true,...(channel?{channel}:{})});
   const errors=[];
   for(const viewport of [{width:1280,height:800},{width:390,height:844}]){
-    const context=await browser.newContext({viewport,colorScheme:'light'});
+    const context=await browser.newContext({serviceWorkers:'block',viewport,colorScheme:'light'});
     const page=await context.newPage();page.on('pageerror',e=>errors.push(e.message));
     await page.goto(base);
     const homeClaims=(await readClaims()).claims;
@@ -354,10 +354,10 @@ try{
     assert.equal(await page.locator('[data-compare-criterion] [data-claim="'+pendingCompare.id+'"] .criterion-status[data-status="missing"]').count(),9);
     await page.locator('#compare-right').selectOption('MP-001');
     assert.ok(await page.getByRole('button',{name:'Compare claims',exact:true}).isDisabled());
-    await page.route('**/claims/compare/data/LD-001.json',route=>route.fulfill({status:503,body:'Unavailable'}));
+    await page.route('**/claims/compare/data/LD-001.*.json',route=>route.fulfill({status:503,body:'Unavailable'}));
     await page.goto(base+'claims/compare/?left=MP-001&right=LD-001');
     await page.locator('.comparison-app [role="alert"]').waitFor({state:'visible'});
-    await page.unroute('**/claims/compare/data/LD-001.json');
+    await page.unroute('**/claims/compare/data/LD-001.*.json');
     await page.getByRole('button',{name:'Retry comparison'}).click();await page.waitForSelector('[data-comparison-results]');
     await noOverflow(page);
     console.log('Verified claim comparison, exact roles/statuses, pending records, history and retry at '+viewport.width+'px.');
@@ -509,7 +509,7 @@ try{
     console.log('Verified contextual counts, cited book roles, assessment facets and URL restoration at '+viewport.width+'px.');
     // Research text loads only on demand; keep exact inventory search semantics.
     let indexRequests=0;
-    const trackIndex=req=>{if(new URL(req.url()).pathname.endsWith('/claims/search-index.json'))indexRequests++;};
+    const trackIndex=req=>{if(/\/claims\/search-index\.[a-f0-9]{64}\.json$/.test(new URL(req.url()).pathname))indexRequests++;};
     page.on('request',trackIndex);
     await page.goto(base+'claims/?q=exclusive%20maternity');
     await verifyResults(page,[]);
@@ -536,11 +536,11 @@ try{
     await page.waitForFunction(()=>document.querySelector('.explorer')?.dataset.ready==='true'&&[...document.querySelectorAll('.claim-table tbody tr')].some(r=>r.dataset.claimId==='MP-001'));
     assert.equal(await page.locator('#claim-results').getAttribute('data-research-index'),'idle');
     // Simulate an unavailable index: do not claim zero results, and provide retry.
-    await page.route('**/claims/search-index.json',route=>route.fulfill({status:503,body:'Unavailable'}));
+    await page.route('**/claims/search-index.*.json',route=>route.fulfill({status:503,body:'Unavailable'}));
     await page.goto(base+'claims/?scope=research&q=exclusive%20maternity');
     await page.getByRole('heading',{name:'Research search could not load'}).waitFor();
     assert.equal(await page.locator('#claim-results').getAttribute('data-matching-count'),null);
-    await page.unroute('**/claims/search-index.json');
+    await page.unroute('**/claims/search-index.*.json');
     await page.getByRole('button',{name:'Retry research search'}).click();
     await verifyResults(page,researchIds);
     await noOverflow(page);
@@ -701,7 +701,7 @@ try{
     console.log('Verified interactive figures at '+viewport.width+'px in light and dark themes.');
   }
   assert.deepEqual(errors,[],'Browser page errors');
-  const nojs=await browser.newContext({viewport:{width:390,height:844},javaScriptEnabled:false,colorScheme:'dark',reducedMotion:'reduce'});
+  const nojs=await browser.newContext({serviceWorkers:'block',viewport:{width:390,height:844},javaScriptEnabled:false,colorScheme:'dark',reducedMotion:'reduce'});
   const staticPage=await nojs.newPage();
   await staticPage.goto(base+'sources/#source-science_growth');
   await staticPage.locator('#source-science_growth .citation-tools summary').press('Enter');
@@ -780,7 +780,7 @@ try{
   assert.ok(await staticPage.getByRole('link',{name:'source directory',exact:true}).isVisible());
   await noOverflow(staticPage);await nojs.close();
   // Print commands must preserve disclosure state, including on cancellation.
-  const printContext=await browser.newContext({viewport:{width:1280,height:800},colorScheme:'dark'});
+  const printContext=await browser.newContext({serviceWorkers:'block',viewport:{width:1280,height:800},colorScheme:'dark'});
   try{
     const printPage=await printContext.newPage();
     await printPage.goto(base+'claims/LD-003/');

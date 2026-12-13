@@ -274,3 +274,29 @@ for(const c of claims){
  }
 }
 console.log('Verified recorded claim links, exact shared passage membership and registered source IDs.');
+
+const cacheManifest=JSON.parse(await Deno.readTextFile(new URL('../dist/research-cache-manifest.json',import.meta.url)));
+assert.equal(cacheManifest.scope,'/Prophecy-under-Scrutiny/');
+const cacheHash=async bytes=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(x=>x.toString(16).padStart(2,'0')).join('');
+for(const [path,entry] of Object.entries(cacheManifest.assets)){
+  assert.ok(path.startsWith(cacheManifest.scope+'_astro/'),'Non-build cache asset');
+  const bytes=await Deno.readFile(new URL('../dist/'+path.slice(cacheManifest.scope.length),import.meta.url));
+  assert.equal(bytes.length,entry.size);assert.equal(await cacheHash(bytes),entry.sha256);
+}
+assert.ok(Object.keys(cacheManifest.assets).length>0);
+const cachePaths=['claims/search-index.json',...claims.flatMap(c=>['claims/compare/data/'+c.id+'.json','claims/relationships/data/'+c.id+'.json'])];
+assert.equal(cacheManifest.versionedJsonCount,cachePaths.length);
+let cacheAliasBytes=0;
+const cachedPages=new Map(await Promise.all(['claims','claims/compare','claims/relationships'].map(async path=>[path,await Deno.readTextFile(new URL('../dist/'+path+'/index.html',import.meta.url))])));
+for(const path of cachePaths){
+ const bytes=await Deno.readFile(new URL('../dist/'+path,import.meta.url)),hash=await cacheHash(bytes);
+ const alias=await Deno.readFile(new URL('../dist/'+path.slice(0,-5)+'.'+hash+'.json',import.meta.url));
+ assert.equal(await cacheHash(alias),hash,'Versioned JSON differs from canonical projection: '+path);
+ cacheAliasBytes+=alias.length;
+ const page=path.includes('/compare/')?'claims/compare':path.includes('/relationships/')?'claims/relationships':'claims';
+ assert.ok(cachedPages.get(page).includes(hash),'Rendered page lacks matching data version: '+path);
+}
+assert.equal(cacheAliasBytes,cacheManifest.versionedJsonBytes);
+const builtWorker=await Deno.readTextFile(new URL('../dist/research-sw.js',import.meta.url));
+assert.ok(builtWorker.includes('const SCOPE="/Prophecy-under-Scrutiny/";'));
+console.log('Verified '+cachePaths.length+' exact content-addressed research aliases and '+Object.keys(cacheManifest.assets).length+' fingerprinted assets.');

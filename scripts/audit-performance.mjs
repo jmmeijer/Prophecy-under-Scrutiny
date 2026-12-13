@@ -25,7 +25,7 @@ const profiles=[
  {name:'mobile-constrained',viewport:{width:390,height:844},latency:150,download:500000,upload:125000,cpu:4}
 ];
 const repeats=3;
-const report={schemaVersion:1,revision:Deno.env.get('AUDIT_REVISION')??null,head:Deno.env.get('AUDIT_PR_HEAD')??null,run:Deno.env.get('GITHUB_RUN_ID')??null,generatedAt:new Date().toISOString(),browser:null,profiles,repeats,settleMs:750,notes:['Fresh Chromium context and disabled cache for every sample. Local uncompressed static HTTP server; network/CPU emulation is synthetic. Readiness is route-specific, not equivalent to LCP or user task completion. Paint and layout-shift values cover the observation window only, not a final field Core Web Vitals assessment. Long-task time is not INP. No third-party requests.'],samples:[],summary:[],staticOutputs:{},errors:[]};
+const report={schemaVersion:1,revision:Deno.env.get('AUDIT_REVISION')??null,head:Deno.env.get('AUDIT_PR_HEAD')??null,run:Deno.env.get('GITHUB_RUN_ID')??null,generatedAt:new Date().toISOString(),browser:null,profiles,repeats,settleMs:750,notes:['Fresh Chromium context, service workers blocked, and disabled HTTP cache for every cold sample. Local uncompressed static HTTP server; network/CPU emulation is synthetic. Readiness is route-specific, not equivalent to LCP or user task completion. Paint and layout-shift values cover the observation window only, not a final field Core Web Vitals assessment. Long-task time is not INP. No third-party requests.'],samples:[],summary:[],staticOutputs:{},errors:[]};
 const server=Deno.serve({hostname:'127.0.0.1',port:0,onListen:()=>{}},async req=>{
  const path=new URL(req.url).pathname;
  if(!path.startsWith(prefix))return new Response('Not found',{status:404});
@@ -49,7 +49,7 @@ try{
  browser=await chromium.launch({headless:true,...(channel?{channel}:{})});
  report.browser=browser.version();
  for(const profile of profiles)for(const [name,path,selector] of routes)for(let attempt=1;attempt<=repeats;attempt++){
-   const context=await browser.newContext({viewport:profile.viewport,deviceScaleFactor:1,colorScheme:'light',reducedMotion:'reduce'});
+   const context=await browser.newContext({serviceWorkers:'block',viewport:profile.viewport,deviceScaleFactor:1,colorScheme:'light',reducedMotion:'reduce'});
    const blocked=[],httpErrors=[],pageErrors=[];
    try{
      await context.route('**/*',route=>{

@@ -2,8 +2,11 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import EvidenceRelationships from '../../components/EvidenceRelationships.vue';
 import data from '../../lib/claim-data';
+import {buildNeighborhoods} from '../../lib/evidence-relationships';
+import {dataVersion} from '../../lib/data-version';
 import {sitePath} from '../../lib/paths';
-const choices=data.claims.map(c=>({id:c.id,title:c.title}));
+const versions=new Map(import.meta.env.PROD?buildNeighborhoods().map(record=>[record.id,dataVersion(record)] as const):[]);
+const choices=data.claims.map(c=>({id:c.id,title:c.title,version:versions.get(c.id)??''}));
 ---
 <BaseLayout title="Evidence relationships">
   <header class="page-heading"><p class="eyebrow">Advanced evidence exploration</p><h1>Evidence relationships</h1><p class="lead">Trace recorded claim links, shared citation strings and shared source identifiers.</p><p><a href={sitePath('claims/')}>← Claim Explorer</a> · <a href={sitePath('claims/passages/')}>Passage Explorer</a> · <a href={sitePath('sources/')}>Sources</a></p></header>

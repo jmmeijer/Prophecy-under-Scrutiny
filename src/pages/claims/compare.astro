@@ -2,9 +2,11 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ClaimComparison from '../../components/ClaimComparison.vue';
 import data from '../../lib/claim-data';
+import {comparisonRecord} from '../../lib/claim-comparison';
+import {dataVersion} from '../../lib/data-version';
 import standard from '../../../data/evaluation-standard.json';
 import {sitePath} from '../../lib/paths';
-const choices=data.claims.map(c=>({id:c.id,title:c.title}));
+const choices=data.claims.map(c=>({id:c.id,title:c.title,version:import.meta.env.PROD?dataVersion(comparisonRecord(c)):''}));
 const criteria=standard.stages.flatMap(s=>s.criteria.map(c=>({id:c.id,title:c.title,stage:s.title})));
 ---
 <BaseLayout title="Compare claims">

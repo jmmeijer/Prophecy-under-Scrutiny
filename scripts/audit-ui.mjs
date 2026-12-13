@@ -126,7 +126,7 @@ try {
   browser=await chromium.launch({headless:true,...(channel?{channel}:{})});
   report.browser=browser.version();
   for(const viewport of sizes) for(const colorScheme of ['light','dark']){
-    const context=await browser.newContext({viewport,colorScheme,reducedMotion:'reduce',deviceScaleFactor:1});
+    const context=await browser.newContext({serviceWorkers:'block',viewport,colorScheme,reducedMotion:'reduce',deviceScaleFactor:1});
     await context.route('**/*',route=>route.request().url().startsWith(origin+'/')?route.continue():route.abort());
     try {
       for(const [name,path] of cases){
@@ -348,7 +348,7 @@ try {
   }
   // Exercise actual navigation and skip-link activation, not only screenshots.
   for(const viewport of [{width:320,height:800},{width:1280,height:800}]){
-    const context=await browser.newContext({viewport,colorScheme:'light',reducedMotion:'reduce'});
+    const context=await browser.newContext({serviceWorkers:'block',viewport,colorScheme:'light',reducedMotion:'reduce'});
     try{
       const page=await context.newPage();
       await page.goto(origin+prefix);
@@ -369,7 +369,7 @@ try {
       assert.equal(await page.locator('.site-header nav a[aria-current=page]').innerText(),'Sources');
       console.log('NAVIGATION INTERACTION '+viewport.width+'px passed');
     }finally{await context.close();}
-    const nojs=await browser.newContext({viewport,javaScriptEnabled:false,colorScheme:'dark'});
+    const nojs=await browser.newContext({serviceWorkers:'block',viewport,javaScriptEnabled:false,colorScheme:'dark'});
     try{
       const page=await nojs.newPage();await page.goto(origin+prefix);
       assert.equal(await page.locator('.site-header').evaluate(el=>getComputedStyle(el).position),'static');
@@ -382,7 +382,7 @@ try {
   }
   // Partially persistent header: directional thresholds, focus and fragment safety.
   for(const viewport of [{width:320,height:800},{width:390,height:844},{width:1280,height:800}]){
-    const context=await browser.newContext({viewport,colorScheme:'light',reducedMotion:'reduce'});
+    const context=await browser.newContext({serviceWorkers:'block',viewport,colorScheme:'light',reducedMotion:'reduce'});
     try{
       const page=await context.newPage();await page.goto(origin+prefix+'claims/MP-001/');
       const header=page.locator('.site-header');
@@ -419,7 +419,7 @@ try {
     }finally{await context.close();}
   }
   // Focus must survive responsive relocation of the same theme control.
-  const responsive=await browser.newContext({viewport:{width:1280,height:900},colorScheme:'light',reducedMotion:'reduce'});
+  const responsive=await browser.newContext({serviceWorkers:'block',viewport:{width:1280,height:900},colorScheme:'light',reducedMotion:'reduce'});
   try{
     const page=await responsive.newPage();await page.goto(origin+prefix);
     await page.locator('#theme-toggle').focus();
@@ -439,7 +439,7 @@ try {
   // CSS root-font enlargement is a targeted header stress test, not a
   // substitute for manual browser zoom or complete text-only resize testing.
   for(const viewport of [{width:320,height:900},{width:390,height:900},{width:1280,height:900}]){
-    const context=await browser.newContext({viewport,colorScheme:'light',reducedMotion:'reduce'});
+    const context=await browser.newContext({serviceWorkers:'block',viewport,colorScheme:'light',reducedMotion:'reduce'});
     try{
       const page=await context.newPage();await page.goto(origin+prefix);
       await page.addStyleTag({content:'html {font-size:200%}'});
@@ -453,7 +453,7 @@ try {
 
   // Actual paginated PDFs are separate from the 120 screen configurations.
   report.printDocuments=[];
-  const printContext=await browser.newContext({viewport:{width:1280,height:900},colorScheme:'dark'});
+  const printContext=await browser.newContext({serviceWorkers:'block',viewport:{width:1280,height:900},colorScheme:'dark'});
   try{
     const page=await printContext.newPage();
     for(const [name,path] of [['claim','claims/MP-001/'],['figures','claims/LD-003/'],['messianic','research/messianic-interim-096/'],['last-days','research/last-days-synthesis/']]){
