@@ -38,6 +38,9 @@ on:
       - 'scripts/test-research-cache.mjs'
       - 'astro.config.mjs'
       - 'integrations/research-cache/**'
+      - 'integrations/critical-css/**'
+      - 'src/lib/critical-css.ts'
+      - 'scripts/test-critical-css.mjs'
       - 'src/lib/data-version.ts'
       - 'src/lib/versioned-json-path.ts'
       - '.github/workflows/ui-audit.yml'
@@ -55,6 +58,10 @@ jobs:
           deno-version: v2.8.x
       - run: deno ci
       - run: deno task build
+      - name: Validate critical CSS budget and shared shell
+        run: deno run -A scripts/test-critical-css.mjs
+        env:
+          PUS_BROWSER_CHANNEL: chrome
       - name: Capture baseline in Chromium
         run: deno run -A scripts/audit-ui.mjs
         env:

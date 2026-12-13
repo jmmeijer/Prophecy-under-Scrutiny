@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import vue from '@astrojs/vue';
+import criticalCss from './integrations/critical-css/index.mjs';
 import researchCache from './integrations/research-cache/index.mjs';
 
 export default defineConfig({
@@ -7,5 +8,5 @@ export default defineConfig({
   base: '/Prophecy-under-Scrutiny',
   output: 'static',
   trailingSlash: 'always',
-  integrations: [vue(), researchCache()],
+  integrations: [vue(), criticalCss(), researchCache()],
 });

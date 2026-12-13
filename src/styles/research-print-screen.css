@@ -1,0 +1,3 @@
+/* Only loaded on individual assessments and collection synthesis pages. */
+.print-only{display:none}
+.research-print-tools{margin-block:var(--space-2)}
