@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EvidenceRelationships from '../../components/EvidenceRelationships.vue';
+import data from '../../lib/claim-data';
+import {sitePath} from '../../lib/paths';
+const choices=data.claims.map(c=>({id:c.id,title:c.title}));
+---
+<BaseLayout title="Evidence relationships">
+  <header class="page-heading"><p class="eyebrow">Advanced evidence exploration</p><h1>Evidence relationships</h1><p class="lead">Trace recorded claim links, shared citation strings and shared source identifiers.</p><p><a href={sitePath('claims/')}>← Claim Explorer</a> · <a href={sitePath('claims/passages/')}>Passage Explorer</a> · <a href={sitePath('sources/')}>Sources</a></p></header>
+  <EvidenceRelationships client:load choices={choices} base={sitePath()} />
+  <noscript><style is:inline>.relationships-app{display:none}</style><section class="prose"><h2>Explore the recorded relationships</h2><p>The interactive graph requires JavaScript. Related claim links remain on <a href={sitePath('claims/')}>individual claim records</a>. Shared references and source backlinks remain available in the <a href={sitePath('claims/passages/')}>Passage Explorer</a> and <a href={sitePath('sources/')}>source directory</a>.</p></section></noscript>
+</BaseLayout>
