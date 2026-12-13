@@ -2,8 +2,12 @@
 import { sitePath } from '../lib/paths';
 import Brand from '../components/Brand.astro';
 import '../styles/global.css';
+import criticalBase from '../styles/critical/base.css?raw';
+import criticalHome from '../styles/critical/home.css?raw';
+import { compactCriticalCss } from '../lib/critical-css';
 import '../styles/issues.css';
-const { title, description = 'An evidence-based investigation of biblical prophecy.', wide = false } = Astro.props;
+const { title, description = 'An evidence-based investigation of biblical prophecy.', wide = false, critical = 'base' } = Astro.props;
+const criticalCss = compactCriticalCss(criticalBase + (critical === 'home' ? criticalHome : ''));
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const nav = [{text:'Claims',path:'claims/'},{text:'Research',path:'research/'},{text:'Methodology',path:'methodology/'},{text:'Sources',path:'sources/'}];
 const active = (path:string) => Astro.url.pathname.startsWith(sitePath(path));
@@ -25,6 +29,7 @@ const current = (path:string) => Astro.url.pathname === sitePath(path);
   <script is:inline>
     try { const t = localStorage.getItem('pus-theme'); if(t==='light'||t==='dark') document.documentElement.dataset.theme=t; } catch {}
   </script>
+  <style is:inline data-pus-critical={critical} set:html={criticalCss}></style>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
