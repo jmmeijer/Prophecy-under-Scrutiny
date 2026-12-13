@@ -6,9 +6,14 @@ import {buildClaimCatalog, CLAIM_PREVIEW_SIZE} from '../../lib/claim-catalog';
 import {buildResearchIndex} from '../../lib/research-search-index';
 import {dataVersion} from '../../lib/data-version';
 import { sitePath } from '../../lib/paths';
+import { groupLabel, label } from '../../lib/presentation';
+import { categories, getIssue, categoryStyle } from '../../lib/issues';
 const researchVersion=import.meta.env.PROD?dataVersion(buildResearchIndex(data.claims)):'';
 const catalog=buildClaimCatalog(data.claims);
 const summaries=catalog.records;
+const preview=summaries.slice(0,CLAIM_PREVIEW_SIZE);
+const previewIds=preview.map(c=>c.id);
+const claimCategories=(c:typeof preview[number])=>[...new Set(c.issues.map(id=>getIssue(id).category))];
 const inventoryVersion=import.meta.env.PROD?dataVersion(catalog):'';
 ---
 <BaseLayout title="Claim Explorer">
@@ -17,17 +22,35 @@ const inventoryVersion=import.meta.env.PROD?dataVersion(catalog):'';
   <p class="fineprint"><a href={sitePath('claims/compare/')}>Compare two claim assessments →</a></p>
   <p class="fineprint"><a href={sitePath('claims/relationships/')}>Explore evidence relationships →</a></p>
   <p class="fineprint"><a href={sitePath('claims/directory/')}>Browse the complete static inventory</a></p>
-  <ClaimExplorer client:load initialClaims={summaries.slice(0,CLAIM_PREVIEW_SIZE)} total={summaries.length} inventoryVersion={inventoryVersion} base={sitePath()} researchVersion={researchVersion} />
-  <noscript>
-    <style is:inline>.explorer{display:none}</style>
-    <section class="static-claim-index" aria-label="Complete claim inventory">
-      <h2>Complete claim inventory</h2>
-      <p>Search and pagination require JavaScript. All claim records remain available below in source order.</p>
-      <ul>{summaries.map(claim=><li><a href={sitePath('claims/'+claim.id+'/')}>{claim.id} — {claim.title}</a></li>)}</ul>
-    </section>
-  </noscript>
+  <div class="claim-explorer-shell">
+    <ClaimExplorer client:load previewIds={previewIds} total={summaries.length} inventoryVersion={inventoryVersion} base={sitePath()} researchVersion={researchVersion} />
+    <noscript>
+      <style is:inline>.claim-explorer-shell .explorer{display:none}</style>
+      <section class="static-claim-index" aria-label="Complete claim inventory">
+        <p>Interactive search requires JavaScript. The preview below is available without it. <a href={sitePath('claims/directory/')}>Open all {summaries.length} claims in the static directory</a>.</p>
+      </section>
+    </noscript>
+    <div class="claim-preview table-wrap" aria-label="First 25 claims — static preview">
+      <table class="claim-table">
+        <thead><tr><th scope="col">ID</th><th scope="col">Claim</th><th scope="col">Scripture</th><th scope="col">Category</th><th scope="col">Research status</th></tr></thead>
+        <tbody>
+          {preview.map(claim=><tr data-claim-id={claim.id}>
+            <td class="claim-id">{claim.id}</td>
+            <td class="claim-title"><a href={sitePath('claims/'+claim.id+'/')}>{claim.title} <span aria-hidden="true" class="row-arrow">→</span></a>{claim.issues.length>0&&<div class="claim-issue-indicators">{claimCategories(claim).map(id=><a class="claim-category-icon" style={categoryStyle(id)} href={sitePath('claims/'+claim.id+'/#identified-issues')} aria-label={categories[id].label+' — view identified issues'} title={categories[id].label}><svg class="issue-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href={sitePath('assets/issue-icons.svg#'+categories[id].icon)}/></svg></a>)}<span class="claim-issue-count">{claim.issues.length} issues</span></div>}</td>
+            <td class="claim-scripture">{claim.scripture_as_cited.map(s=>s.reference).join('; ')}{claim.fulfilment_scripture_as_cited.length>0&&<small class="fineprint" style="display:block;margin-top:.35rem">Claimed fulfilment: {claim.fulfilment_scripture_as_cited.map(s=>s.reference).join('; ')}</small>}</td>
+            <td class="claim-group">{groupLabel(claim.source_group)}</td>
+            <td class="claim-status"><span class="status-tag" data-status={claim.research_status}>{label(claim.research_status)}</span></td>
+          </tr>)}
+        </tbody>
+      </table>
+    </div>
+  </div>
   <details class="scope-note"><summary>Scope and limitations of the inventory</summary><p>{data.scope_note}</p></details>
 </BaseLayout>
+<style is:global>
+  /* The static rows remain available during loading, failure and no-JS visits. */
+  .claim-explorer-shell:has(.explorer[data-inventory-state="ready"]) > .claim-preview { display:none; }
+</style>
 <style>
   @media(max-width:40em){
     .explorer-heading { margin-bottom:var(--space-4); }

@@ -748,8 +748,12 @@ try{
   assert.ok(await staticPage.locator('.static-claim-index').isVisible());
   await staticPage.goto(base+'claims/');
   const allClaims=(await readClaims()).claims;
-  assert.equal(await staticPage.locator('.static-claim-index li a').count(),allClaims.length,'Complete no-JS inventory missing');
   assert.equal(await staticPage.locator('.explorer').isVisible(),false,'Inert explorer visible without JavaScript');
+  assert.equal(await staticPage.locator('.claim-preview tbody tr:visible').count(),25,'Static preview missing without JavaScript');
+  await staticPage.locator('.static-claim-index a').click();
+  await staticPage.waitForURL('**/claims/directory/');
+  assert.equal(await staticPage.locator('.static-claim-index li a').count(),allClaims.length,'Complete no-JS inventory missing');
+  assert.ok(await staticPage.locator('.static-claim-index li a').first().isVisible());
   await staticPage.goto(base+'claims/LD-003/');
   assert.ok(await staticPage.locator('#ld003-connectivity .chart-dark svg').isVisible(),'Static dark chart unavailable');
   assert.ok(await staticPage.locator('#ld003-possibility .argument-static').isVisible(),'Static argument unavailable');

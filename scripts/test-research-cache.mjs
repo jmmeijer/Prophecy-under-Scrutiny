@@ -105,7 +105,8 @@ try{
    await failed.route('**/claims/inventory.*.json',r=>r.fulfill({status:503,body:'Unavailable'}));
    await failed.goto(invUrl);
    await failed.waitForSelector('.explorer[data-inventory-state="error"]');
-   assert.equal(await failed.locator('.claim-table tbody tr').count(),25);
+   assert.equal(await failed.locator('.claim-preview .claim-table tbody tr:visible').count(),25);
+   assert.equal(await failed.locator('.explorer .claim-table tbody tr').count(),0,'Duplicate interactive rows before inventory readiness');
    assert.equal(await failed.locator('#claim-results').getAttribute('data-matching-count'),null);
    assert.equal(await failed.locator('.explorer-controls').getAttribute('inert')!==null,true);
    const staticLink=failed.getByRole('link',{name:'Complete static inventory',exact:true});
@@ -117,6 +118,7 @@ try{
    await failed.getByRole('button',{name:'Retry inventory'}).click();
    await failed.waitForSelector('.explorer[data-ready="true"]');
    assert.equal(await failed.locator('#claim-search').inputValue(),'MP-001');
+   assert.equal(await failed.locator('.claim-preview').count(),0,'Static preview remains after inventory readiness');
  }finally{await failureContext.close();}
  report.checks.push('Failed inventory preserves SSR preview, static directory and retry/deep link');
  await page.goto(comparison);await page.waitForSelector('[data-comparison-results]');
