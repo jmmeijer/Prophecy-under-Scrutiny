@@ -2,18 +2,22 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ClaimExplorer from '../../components/ClaimExplorer.vue';
 import data from '../../lib/claim-data';
+import {buildClaimCatalog, CLAIM_PREVIEW_SIZE} from '../../lib/claim-catalog';
 import {buildResearchIndex} from '../../lib/research-search-index';
 import {dataVersion} from '../../lib/data-version';
 import { sitePath } from '../../lib/paths';
 const researchVersion=import.meta.env.PROD?dataVersion(buildResearchIndex(data.claims)):'';
-const summaries=data.claims.map(({id,title,source_group,research_status,scripture_as_cited,fulfilment_scripture_as_cited,assessment})=>({id,title,source_group,research_status,issues:assessment.issues,assessment:{textual:assessment.textual_support,fulfilment:assessment.fulfilment,evidence:assessment.evidential_value},scripture_as_cited:scripture_as_cited.map(({reference})=>({reference})),fulfilment_scripture_as_cited:(fulfilment_scripture_as_cited??[]).map(({reference})=>({reference}))}));
+const catalog=buildClaimCatalog(data.claims);
+const summaries=catalog.records;
+const inventoryVersion=import.meta.env.PROD?dataVersion(catalog):'';
 ---
 <BaseLayout title="Claim Explorer">
   <header class="page-heading explorer-heading"><p class="eyebrow">Research inventory</p><h1>Claim Explorer</h1><p class="lead">Browse prophetic claims, their cited passages and the current state of our investigation.</p></header>
   <p class="fineprint"><a href={sitePath('claims/passages/')}>Explore passages and their research relationships →</a></p>
   <p class="fineprint"><a href={sitePath('claims/compare/')}>Compare two claim assessments →</a></p>
   <p class="fineprint"><a href={sitePath('claims/relationships/')}>Explore evidence relationships →</a></p>
-  <ClaimExplorer client:load claims={summaries} base={sitePath()} researchVersion={researchVersion} />
+  <p class="fineprint"><a href={sitePath('claims/directory/')}>Browse the complete static inventory</a></p>
+  <ClaimExplorer client:load initialClaims={summaries.slice(0,CLAIM_PREVIEW_SIZE)} total={summaries.length} inventoryVersion={inventoryVersion} base={sitePath()} researchVersion={researchVersion} />
   <noscript>
     <style is:inline>.explorer{display:none}</style>
     <section class="static-claim-index" aria-label="Complete claim inventory">

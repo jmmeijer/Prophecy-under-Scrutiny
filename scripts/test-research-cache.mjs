@@ -87,6 +87,39 @@ try{
  report.sourceNavigation={profile:'local Chromium, 390 CSS px',coldReadinessMs:coldSourceReady,warmReadinessMs:warmSourceReady,sourceIndexBytes:sizes.get(sourceIndex),openedBacklinkBytes:sizes.get(sourceDetail),coldNetworkRequests:sourceFirst.map((n,i)=>n-sourceBefore[i]),warmNetworkRequests:[number(sourceIndex)-sourceFirst[0],number(sourceDetail)-sourceFirst[1]],avoidedBodyBytes:sizes.get(sourceIndex)+sizes.get(sourceDetail)};
  report.checks.push('Vue source catalog and on-demand backlinks reuse content-addressed cache');
  await page.goto(comparison);await page.waitForSelector('[data-comparison-results]');
+ // Exercise the real claim explorer with the content-addressed lightweight inventory.
+ const inventory=await versioned('claims/inventory.json');
+ const invBefore=number(inventory), invUrl=base+'claims/?q=MP-001';
+ await page.goto(invUrl);await page.waitForSelector('.explorer[data-ready="true"]');
+ assert.equal(await page.locator('#claim-search').inputValue(),'MP-001');
+ assert.equal(number(inventory)-invBefore,1);
+ assert.ok((await keys()).includes(inventory));
+ const invFirst=number(inventory);
+ await page.goto(base+'research/');await page.goto(invUrl);await page.waitForSelector('.explorer[data-ready="true"]');
+ assert.equal(number(inventory),invFirst,'Claim inventory downloaded twice');
+ report.checks.push('Claim explorer uses and reuses pinned inventory JSON');
+ // A separate uncached context proves that a failed inventory retains its SSR preview and static links.
+ const failureContext=await browser.newContext({serviceWorkers:'block',viewport:{width:390,height:844}});
+ try{
+   const failed=await failureContext.newPage();
+   await failed.route('**/claims/inventory.*.json',r=>r.fulfill({status:503,body:'Unavailable'}));
+   await failed.goto(invUrl);
+   await failed.waitForSelector('.explorer[data-inventory-state="error"]');
+   assert.equal(await failed.locator('.claim-table tbody tr').count(),25);
+   assert.equal(await failed.locator('#claim-results').getAttribute('data-matching-count'),null);
+   assert.equal(await failed.locator('.explorer-controls').getAttribute('inert')!==null,true);
+   const staticLink=failed.getByRole('link',{name:'Complete static inventory',exact:true});
+   await staticLink.click();
+   assert.ok(await failed.locator('.static-claim-index li a').count()>25);
+   await failed.goBack();
+   await failed.waitForSelector('.explorer[data-inventory-state="error"]');
+   await failed.unroute('**/claims/inventory.*.json');
+   await failed.getByRole('button',{name:'Retry inventory'}).click();
+   await failed.waitForSelector('.explorer[data-ready="true"]');
+   assert.equal(await failed.locator('#claim-search').inputValue(),'MP-001');
+ }finally{await failureContext.close();}
+ report.checks.push('Failed inventory preserves SSR preview, static directory and retry/deep link');
+ await page.goto(comparison);await page.waitForSelector('[data-comparison-results]');
  const mutable=prefix+'claims/compare/data/MP-001.json';
  const n=number(mutable);await fetchMeasure(mutable);await fetchMeasure(mutable);
  assert.equal(number(mutable)-n,2,'Mutable JSON was intercepted');

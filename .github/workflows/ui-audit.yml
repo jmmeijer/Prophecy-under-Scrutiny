@@ -33,6 +33,8 @@ on:
       - 'src/lib/passage-directory.ts'
       - 'src/lib/passage-explorer.ts'
       - 'src/lib/research-search-index.ts'
+      - 'src/lib/claim-catalog.ts'
+      - 'scripts/validate-build.mjs'
       - 'scripts/audit-ui.mjs'
       - 'scripts/audit-performance.mjs'
       - 'scripts/test-research-cache.mjs'
