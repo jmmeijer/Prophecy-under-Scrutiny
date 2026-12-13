@@ -18,7 +18,7 @@ const cases = [
   ['unreviewed','claims/'+pending.id+'/'],
   ['methodology','methodology/'],
   ['glossary','methodology/issues/'],
-  ['research','research/'], ['sources','sources/'], ['passages','claims/passages/?q=Psalm+22%3A16'], ['comparison','claims/compare/?left=MP-001&right=LD-001'], ['relationships','claims/relationships/?claim=LD-001&kind=passage&edge=passage%3ADaniel+12%3A4'],
+  ['research','research/'], ['sources','sources/'], ['static-sources','sources/directory/1/'], ['passages','claims/passages/?q=Psalm+22%3A16'], ['comparison','claims/compare/?left=MP-001&right=LD-001'], ['relationships','claims/relationships/?claim=LD-001&kind=passage&edge=passage%3ADaniel+12%3A4'],
   ['messianic-synthesis','research/messianic-interim-096/'], ['last-days-synthesis','research/last-days-synthesis/']
 ];
 const sizes = [{width:1440,height:900},{width:1280,height:800},{width:768,height:1024},{width:390,height:844},{width:320,height:800}];
@@ -171,8 +171,14 @@ try {
             assert.equal(await page.locator('main a[href*="/claims/MP-"],main a[href*="/claims/LD-"],main a[href*="/claims/FT-"]').count(),0);
             assert.ok(await page.evaluate(()=>document.querySelector('#collection-reports').getBoundingClientRect().top<document.querySelector('#research-coverage').getBoundingClientRect().top),'Reports must precede coverage');
           }
+          if(name==='static-sources'){
+            assert.equal(await page.locator('#static-source-directory [data-source-id]').count(),25);
+            assert.ok(await page.locator('a[href$="sources/directory/2/"]').first().isVisible());
+          }
           if(name==='sources'){
             await page.waitForSelector('#source-directory[data-ready="true"]');
+            assert.equal(await page.locator('[data-source-id]').count(),25);
+            assert.equal(await page.locator('[data-backlink-claim]').count(),0);
             assert.equal(await page.locator('[data-source-id]:visible').count(),25);
             assert.ok(await page.locator('#source-query').isVisible());
           }
@@ -232,12 +238,17 @@ try {
             assert.ok(!entry.overflow,'Passage directory overflow');
             assert.equal(entry.contrast.distinctFlags,0,'Passage directory sampled contrast warning');
           }
+          if(name==='static-sources'){
+            assert.ok(!entry.overflow,'Static source directory overflow');
+            assert.equal(entry.contrast.distinctFlags,0,'Static source directory contrast warning');
+          }
           if(name==='sources'){
             assert.ok(!entry.overflow,'Source directory overflow');
             assert.equal(entry.contrast.distinctFlags,0,'Source directory sampled contrast warning');
             if([320,390,1280].includes(viewport.width)){
               await page.locator('#source-query').fill('science_growth');
               await page.locator('#source-science_growth .source-backlinks summary').press('Enter');
+              await page.locator('#source-science_growth .source-backlinks[data-backlinks-state="ready"]').waitFor();
               await page.locator('#source-science_growth').scrollIntoViewIfNeeded();
               entry.detailScreens.push(await save(page,key+'-backlinks'));
               await page.locator('#source-science_growth .citation-tools summary').press('Enter');

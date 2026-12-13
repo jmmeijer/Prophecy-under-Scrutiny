@@ -5,10 +5,15 @@ import asset from '../../data/assets.json';
 import standard from '../../data/evaluation-standard.json';
 import {sitePath} from '../lib/paths';
 import {sourceDirectory} from '../lib/source-directory';
-import CitationTools from '../components/CitationTools.astro';
+import SourceExplorer from '../components/SourceExplorer.vue';
+import {sourceCatalog} from '../lib/source-catalog';
+import {staticSourcePath} from '../lib/source-presentation';
+import {dataVersion} from '../lib/data-version';
+import '../styles/source-directory.css';
+import '../styles/citations.css';
 const sources=sourceDirectory();
-const roleName=(value:string)=>value.replaceAll('_',' ').replace(/^./,c=>c.toUpperCase());
-const roles=[...new Set(sources.map(s=>s.role).filter((r):r is string=>!!r))].sort((a,b)=>roleName(a).localeCompare(roleName(b)));
+const catalog=sourceCatalog(sources);
+const version=import.meta.env.PROD?dataVersion(catalog):'';
 ---
 <BaseLayout title="Sources">
   <header class="page-heading source-heading"><p class="eyebrow">Transparency</p><h1>Sources and references</h1><p class="lead">Search the registered bibliography and trace sources to the research that cites them.</p></header>
@@ -17,41 +22,13 @@ const roles=[...new Set(sources.map(s=>s.role).filter((r):r is string=>!!r))].so
     <section id="registered-sources" aria-labelledby="registry-title">
       <h2 id="registry-title">Registered sources</h2>
       <p class="fineprint">Source registration does not imply endorsement. Individual analyses describe the relevance and limitations of each source. Counts below are unique claim records with explicit research, criterion, figure or quotation references to that source ID; inventory attribution and synthesis references are identified separately. Identical URLs are not automatically merged.</p>
-      <form id="source-search" role="search" aria-label="Search registered sources" hidden>
-        <label for="source-query">Search title, publisher, URL, source ID or access note</label>
-        <div class="source-search-input"><input id="source-query" type="search" name="q" placeholder="Search registered sources…" /><button type="submit" class="button button--primary">Search</button></div>
-        <details id="source-filters"><summary>Filters</summary><div class="source-filter-grid">
-          <label for="source-role">Recorded role<select id="source-role" name="role"><option value="all">Any role</option><option value="unrecorded">No role recorded</option>{roles.map(role=><option value={role}>{roleName(role)}</option>)}</select></label>
-          <label for="source-usage">Research references<select id="source-usage" name="usage"><option value="all">All sources</option><option value="cited">Referenced by claims</option><option value="uncited">No explicit claim references</option></select></label>
-          <label for="source-size">Results per page<select id="source-size" name="size"><option value="25">25</option><option value="50">50</option></select></label>
-        </div></details>
-        <button id="source-clear" type="button" class="text-button">Clear search and filters</button>
-      </form>
-      <p id="source-results" tabindex="-1" aria-live="polite" data-total={sources.length}>{sources.length} registered sources</p>
-      <noscript><p class="fineprint">The complete directory and all reference details remain available below. Use your browser's Find feature to search this page.</p></noscript>
-      <section id="source-export" class="citation-export" aria-label="Export matching sources" hidden>
-        <p class="fineprint">Export all matching sources across pages, using recorded metadata only.</p>
-        <div class="citation-export-actions"><label class="citation-format-label">Export format<select id="source-export-format"><option value="csl">CSL JSON</option><option value="ris">RIS</option><option value="text">Plain text</option></select></label><button type="button" class="button button--secondary" id="source-export-button">Export matching sources</button></div>
-        <p id="source-export-status" class="citation-status" role="status"></p>
-      </section>
-      <p id="source-empty" hidden>No matching sources. Try different search terms or clear the filters.</p>
-      <ol class="source-directory" id="source-directory">
-        {sources.map(s=><li id={'source-'+s.id} data-source-id={s.id} data-role={s.role??'unrecorded'} data-cited={s.claims.length?'cited':'uncited'} data-claim-count={s.claims.length}>
-          <div class="source-record">
-            <h3><a href={s.url}>{s.title}</a></h3>
-            <p class="source-meta"><code>{s.id}</code>{s.publisher&&<span>{s.publisher}</span>}{s.role&&<span>{roleName(s.role)}</span>}{s.translation&&<span>{s.translation}</span>}</p>
-            {s.access_note&&<p class="source-access"><strong>Recorded access note:</strong> {s.access_note}</p>}
-            {s.collection&&<p class="fineprint">Original inventory source · <a href={sitePath('claims/?group='+s.collection.key)}>Browse {s.collection.name}</a> (inventory attribution, not evidence of fulfilment).</p>}
-            {s.synthesis&&<p class="fineprint"><a href={sitePath('research/messianic-interim-096/#source-'+s.id)}>Referenced in the frozen Messianic synthesis</a></p>}
-            <details class="source-backlinks"><summary>{s.claims.length} {s.claims.length===1?'claim record':'claim records'} with explicit references</summary>
-              {s.claims.length?<ul>{s.claims.map(c=><li data-backlink-claim={c.id}><a href={sitePath('claims/'+c.id+'/')}>{c.id} · {c.title}</a><ul>{c.locations.map(l=><li><a href={sitePath('claims/'+c.id+'/#'+l.fragment)}>{l.label}</a></li>)}</ul></li>)}</ul>:<p class="fineprint">No explicit source-ID references from claim research are recorded. The source may have another role in the project.</p>}
-            </details>
-            <CitationTools record={{id:'pus-source-'+s.id,title:s.title,url:s.url,publisher:s.publisher,note:[s.translation&&'Recorded translation: '+s.translation,s.role&&'Recorded role: '+s.role,s.access_note&&'Recorded access note: '+s.access_note].filter(Boolean).join(' '),registryUrl:new URL(sitePath('sources/#source-'+s.id),Astro.site).href}} />
-            <a class="source-permalink" href={'#source-'+s.id}>Permanent source reference <span aria-hidden="true">¶</span></a>
-          </div>
-        </li>)}
-      </ol>
-      <nav id="source-pages" aria-label="Source result pages" hidden><button type="button" id="source-prev" class="button button--secondary">Previous</button><span id="source-page-number"></span><button type="button" id="source-next" class="button button--secondary">Next</button></nav>
+      <p class="source-fallback fineprint"><a href={sitePath('sources/directory/1/')}>Browse static directory</a> · Search results and references match this page's deployment; reload to check for updated research.</p>
+      <SourceExplorer client:load base={sitePath()} site={Astro.site!.href} version={version} total={sources.length}/>
+      <noscript>
+        <style is:inline>.source-explorer-app{display:none}</style>
+        <p>JavaScript is not required for the static bibliography. Find a source below and open its complete entry, including backlinks and reference text.</p>
+        <ul class="source-static-index">{catalog.entries.map(s=><li id={'source-'+s.id}><a href={staticSourcePath(s,sitePath())}>{s.title}</a> <span class="fineprint">({s.id})</span></li>)}</ul>
+      </noscript>
     </section>
     <article class="research-article prose source-context">
       <section id="original-lists"><h2>Original claim lists</h2><ul class="reference-list">{data.collections.map(g=><li><a href={data.sources[g.source_id].url}>{data.sources[g.source_id].title}</a> · <a href={'#source-'+g.source_id}>Registry entry</a></li>)}</ul><p>{data.scope_note}</p></section>
@@ -61,36 +38,3 @@ const roles=[...new Set(sources.map(s=>s.role).filter((r):r is string=>!!r))].so
     </article>
   </div>
 </BaseLayout>
-<script>
-  import {initSourceExplorer} from '../lib/source-explorer';
-  initSourceExplorer();
-</script>
-<style>
-.source-heading,.source-page{max-width:var(--width-prose);margin-inline:auto}
-.source-section-links{display:flex;flex-wrap:wrap;gap:0 var(--space-3);border-block:var(--border-default);margin-bottom:var(--space-5)}
-.source-section-links a{display:inline-flex;align-items:center;min-height:var(--control-min-height);font-size:var(--font-size-meta)}
-#source-search{background:var(--surface);border:var(--border-default);padding:var(--space-3);margin-block:var(--space-4)}
-#source-search label{display:block;color:var(--muted);font-size:var(--font-size-meta);font-weight:600}
-.source-search-input{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-block:var(--space-2)}
-.source-search-input input{flex:1 1 12rem;min-width:0;max-width:100%;font:inherit;color:var(--text);background:var(--bg);border:var(--border-default);border-radius:var(--radius-control);padding:var(--space-2);min-height:var(--control-min-height)}
-#source-filters summary,.source-backlinks summary{cursor:pointer;min-height:var(--control-min-height);padding-block:var(--space-2);color:var(--link);font-size:var(--font-size-meta);font-weight:600}
-.source-filter-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:var(--space-2)}
-.source-filter-grid select{display:block;width:100%;min-width:0;max-width:100%;min-height:var(--control-min-height);margin-top:var(--space-1);background:var(--bg);color:var(--text);border:var(--border-default);border-radius:var(--radius-control);padding:var(--space-2);font:inherit}
-#source-clear{min-height:var(--control-min-height)}
-#source-results{font-size:var(--font-size-meta);color:var(--muted);margin-block:var(--space-3)}
-.source-directory{list-style:none;padding:0;margin:0;border-top:var(--border-default)}
-.source-directory>li{padding-block:var(--space-3);margin:0;border-bottom:var(--border-default)}
-.source-directory>li:target{outline:2px solid var(--link);outline-offset:3px}
-.source-record h3{margin:0 0 var(--space-2);font-size:1.15rem;overflow-wrap:anywhere}
-.source-meta{display:flex;flex-wrap:wrap;gap:var(--space-1) var(--space-3);font-size:var(--font-size-meta);color:var(--muted);margin:var(--space-1) 0}
-.source-meta code,.source-record a{overflow-wrap:anywhere}
-.source-access{font-size:var(--font-size-small);border-left:2px solid var(--brass);padding-left:var(--space-2)}
-.source-backlinks ul{padding-left:var(--space-4);font-size:var(--font-size-small)}
-.source-backlinks li{margin-block:var(--space-1)}
-.source-backlinks a{display:inline-block;padding-block:var(--space-1)}
-.source-permalink{display:inline-flex;align-items:center;min-height:var(--control-min-height);font-size:var(--font-size-meta)}
-#source-pages:not([hidden]){display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:var(--space-3);margin-block:var(--space-4);font-size:var(--font-size-meta)}
-#source-pages button:disabled{opacity:.65;cursor:default}
-.source-context{margin-top:var(--space-6)}
-@media(max-width:40em){.source-search-input input{flex-basis:100%}.source-search-input button{width:100%}}
-</style>
