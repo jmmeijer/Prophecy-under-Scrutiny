@@ -105,15 +105,14 @@ onBeforeUnmount(()=>{cancel();window.removeEventListener('popstate',restore);});
 .relationship-controls button:disabled{opacity:.65;cursor:default}
 .relationship-figure{background:var(--surface);border:var(--border-default);padding:var(--space-3);margin:var(--space-4) 0;overflow-wrap:anywhere;min-width:0}
 .relationship-figure figcaption{font-weight:650;margin-bottom:var(--space-3)}
-.relationship-graph{display:flex;flex-direction:column;align-items:center}
+.relationship-graph{display:flex;flex-direction:column;align-items:flex-start}
 .graph-node{min-width:0;max-width:100%;padding:var(--space-2);border:var(--border-default);background:var(--bg);font-weight:650;text-align:center;overflow-wrap:anywhere}
 .graph-root,.graph-evidence{width:min(100%,25rem);border-top:2px solid var(--brass)}
 .graph-node span{display:block;font-size:var(--font-size-meta);font-weight:400;color:var(--muted)}
-.graph-connector{height:var(--space-4);border-left:2px solid var(--link)}
-.graph-branches{width:100%;list-style:none;padding:var(--space-3) 0 0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-2);border-top:2px solid var(--link)}
+.graph-connector{height:var(--space-4);border-left:2px solid var(--link);margin-left:var(--space-3)}
+.graph-branches{width:calc(100% - var(--space-3));list-style:none;padding:0 0 0 var(--space-4);margin:0 0 0 var(--space-3);display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-2);border-left:2px solid var(--link)}
 .graph-branches li{margin:0;position:relative}
-.graph-branches li:before{content:'';position:absolute;top:calc(-1 * var(--space-3));left:50%;height:var(--space-3);border-left:1px solid var(--link)}
-.graph-branches li:nth-child(n+3):before{content:none}
+.graph-branches li:before{content:'';position:absolute;top:50%;left:calc(-1 * var(--space-4));width:var(--space-4);border-top:2px solid var(--link)}
 .relationship-selected{border-top:var(--border-default);padding-top:var(--space-3)}
 .relationship-links{padding-left:0;list-style:none}
 .relationship-links li{border-top:var(--border-default);padding-block:var(--space-2)}
@@ -122,5 +121,5 @@ onBeforeUnmount(()=>{cancel();window.removeEventListener('popstate',restore);});
 .relationship-actions a,.relationship-actions button,.relationship-directory button{min-height:var(--control-min-height);display:inline-flex;align-items:center}
 .relationship-directory summary{min-height:var(--control-min-height);cursor:pointer;color:var(--link);font-weight:650;padding-block:var(--space-2)}
 .relationship-directory ul{overflow-wrap:anywhere;padding-left:var(--space-4)}
-@media(min-width:42em){.graph-branches{grid-template-columns:repeat(auto-fit,minmax(0,1fr))}.graph-branches li:nth-child(n+3):before{content:''}}
+
 </style>
