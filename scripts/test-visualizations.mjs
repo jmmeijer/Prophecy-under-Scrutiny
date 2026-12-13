@@ -316,6 +316,52 @@ try{
     assert.ok(await page.locator('[data-passage]:visible [data-passage-claim="MP-001"]').count()>0);
     await noOverflow(page);
     console.log('Verified passage directory, role filtering, history and claim navigation at '+viewport.width+'px.');
+    // Comparison uses exact canonical records and does not score missing criteria.
+    await page.goto(base+'claims/MP-001/');
+    await page.locator('a[href*="claims/compare/?left=MP-001"]').click();
+    await page.waitForSelector('.comparison-app[data-ready="true"]');
+    assert.equal(await page.locator('#compare-left').inputValue(),'MP-001');
+    await page.locator('#compare-right-filter').fill('LD-001');
+    await page.locator('#compare-right').selectOption('LD-001');
+    await page.getByRole('button',{name:'Compare claims',exact:true}).click();
+    await page.waitForSelector('[data-comparison-results]');
+    const compareRecords=(await readClaims()).claims;
+    const pairIds=['MP-001','LD-001'];
+    assert.deepEqual(await page.locator('[data-compared-claim]').evaluateAll(els=>els.map(e=>e.dataset.comparedClaim)),pairIds);
+    for(const id of pairIds){
+      const c=compareRecords.find(c=>c.id===id);
+      for(const [key,field] of [['textual','textual_support'],['fulfilment','fulfilment'],['evidence','evidential_value']]){
+        assert.equal(await page.locator('[data-dimension="'+key+'"] [data-claim="'+id+'"] [data-value]').getAttribute('data-value'),c.assessment[field]);
+      }
+      for(const [role,refs] of [['prediction',c.scripture_as_cited],['fulfilment',c.fulfilment_scripture_as_cited??[]],['context',c.analysis?.biblical_context??[]]]){
+        assert.deepEqual(await page.locator('[data-reference-role="'+role+'"] [data-claim="'+id+'"] [data-reference]').evaluateAll(els=>els.map(e=>e.textContent)),refs.map(r=>r.reference));
+      }
+      for(const criterion of ['P1','P2','P3','P4','F1','F2','E1','E2','E3'])assert.equal(await page.locator('[data-compare-criterion="'+criterion+'"] [data-claim="'+id+'"] .criterion-status').getAttribute('data-status'),c.assessment.standard_review?.criteria[criterion]?.status??'missing');
+      assert.deepEqual(await page.locator('#compare-issues [data-claim="'+id+'"] [data-issue-id]').evaluateAll(els=>els.map(e=>e.dataset.issueId)),c.assessment.issues);
+      assert.deepEqual(await page.locator('#compare-sources [data-claim="'+id+'"] [data-source-id]').evaluateAll(els=>els.map(e=>e.dataset.sourceId)),c.analysis?.source_ids??[]);
+    }
+    await page.locator('[data-compare-criterion="F1"] [data-claim="LD-001"] summary').press('Enter');
+    assert.ok(await page.locator('[data-compare-criterion="F1"] [data-claim="LD-001"] a[href$="LD-001/#criterion-F1"]').isVisible());
+    await noOverflow(page);
+    await page.getByRole('button',{name:'Swap claims',exact:true}).click();
+    await page.waitForFunction(()=>document.querySelector('[data-compared-claim]')?.dataset.comparedClaim==='LD-001');
+    await page.goBack();await page.waitForFunction(()=>document.querySelector('[data-compared-claim]')?.dataset.comparedClaim==='MP-001');
+    await page.reload();await page.waitForSelector('[data-comparison-results]');
+    assert.equal(await page.locator('#compare-right').inputValue(),'LD-001');
+    const pendingCompare=compareRecords.find(c=>c.research_status==='not_reviewed'&&!c.assessment.standard_review);
+    await page.goto(base+'claims/compare/?left=MP-001&right='+pendingCompare.id);
+    await page.waitForSelector('[data-comparison-results]');
+    assert.equal(await page.locator('[data-compare-criterion] [data-claim="'+pendingCompare.id+'"] .criterion-status[data-status="missing"]').count(),9);
+    await page.locator('#compare-right').selectOption('MP-001');
+    assert.ok(await page.getByRole('button',{name:'Compare claims',exact:true}).isDisabled());
+    await page.route('**/claims/compare/data/LD-001.json',route=>route.fulfill({status:503,body:'Unavailable'}));
+    await page.goto(base+'claims/compare/?left=MP-001&right=LD-001');
+    await page.locator('.comparison-app [role="alert"]').waitFor({state:'visible'});
+    await page.unroute('**/claims/compare/data/LD-001.json');
+    await page.getByRole('button',{name:'Retry comparison'}).click();await page.waitForSelector('[data-comparison-results]');
+    await noOverflow(page);
+    console.log('Verified claim comparison, exact roles/statuses, pending records, history and retry at '+viewport.width+'px.');
+
     await page.goto(base);
     const standardLink=page.locator('.home-standard a[href*="methodology/#evaluation-standard"]');
     assert.equal(await standardLink.count(),1,'Homepage evaluation standard link missing');
@@ -701,6 +747,10 @@ try{
   await staticPage.goto(base+'claims/passages/');
   assert.ok(await staticPage.locator('[data-passage]:visible').count()>25);
   assert.equal(await staticPage.locator('#passage-controls').isVisible(),false);
+  await noOverflow(staticPage);
+  await staticPage.goto(base+'claims/compare/');
+  assert.equal(await staticPage.locator('.comparison-app').isVisible(),false);
+  assert.ok(await staticPage.getByRole('link',{name:'complete claim inventory'}).isVisible());
   await noOverflow(staticPage);await nojs.close();
   // Print commands must preserve disclosure state, including on cancellation.
   const printContext=await browser.newContext({viewport:{width:1280,height:800},colorScheme:'dark'});

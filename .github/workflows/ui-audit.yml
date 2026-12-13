@@ -18,6 +18,8 @@ on:
       - 'src/pages/research/**'
       - 'src/components/Brand.astro'
       - 'src/components/ClaimExplorer.vue'
+      - 'src/components/ClaimComparison.vue'
+      - 'src/lib/claim-comparison.ts'
       - 'src/components/synthesis/**'
       - 'src/lib/scripture-search.ts'
       - 'src/lib/passage-search.ts'
