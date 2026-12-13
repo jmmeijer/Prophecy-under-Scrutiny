@@ -208,6 +208,9 @@ for(const entry of sourceCatalogData.entries){
 }
 assert.ok(!directoryHtml.includes('data-backlink-claim='),'Initial source HTML contains backlink DOM');
 assert.ok(new TextEncoder().encode(directoryHtml).length<500000,'Source initial HTML budget exceeded');
+const sourceIndexBytes=(await Deno.stat(new URL('../dist/sources/data/index.json',import.meta.url))).size;
+assert.ok(sourceIndexBytes<2*1024*1024,'Source catalog exceeds immutable-cache object budget');
+console.log('Source catalog: '+sourceCatalogData.entries.length+' entries, '+sourceIndexBytes+' raw JSON bytes, '+new TextEncoder().encode(directoryHtml).length+' raw initial HTML bytes, '+staticSourcePages.size+' static pages.');
 for(const id of ['original-lists','translation','foundations','photography'])assert.ok(directoryHtml.includes('id="'+id+'"'),'Missing source context '+id);
 for(const c of claims.filter(c=>c.analysis)){
   const html=await Deno.readTextFile(new URL('../dist/claims/'+c.id+'/index.html',import.meta.url));

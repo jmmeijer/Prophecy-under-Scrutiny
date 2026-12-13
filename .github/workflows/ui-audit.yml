@@ -15,7 +15,6 @@ on:
       - 'src/lib/source-catalog.ts'
       - 'src/lib/source-presentation.ts'
       - 'src/lib/source-directory.ts'
-      - 'src/lib/source-explorer.ts'
       - 'src/components/CitationTools.astro'
       - 'src/lib/citations.ts'
       - 'src/lib/citation-tools.ts'

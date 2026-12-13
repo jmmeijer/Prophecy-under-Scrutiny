@@ -73,15 +73,18 @@ try{
  const sourcePath=base+'sources/#source-science_growth';
  const sourceBefore=[number(sourceIndex),number(sourceDetail)];
  await page.goto(sourcePath);await page.waitForSelector('#source-directory[data-ready="true"]');
+ const coldSourceReady=await page.evaluate(()=>performance.now());
  assert.equal(number(sourceIndex)-sourceBefore[0],1);assert.equal(number(sourceDetail)-sourceBefore[1],0,'Backlink fetched before disclosure');
  await page.locator('#source-science_growth .source-backlinks summary').press('Enter');
  await page.locator('#source-science_growth .source-backlinks[data-backlinks-state="ready"]').waitFor();
  const sourceFirst=[number(sourceIndex),number(sourceDetail)];
  assert.deepEqual(sourceFirst.map((n,i)=>n-sourceBefore[i]),[1,1]);
  await page.goto(base+'research/');await page.goto(sourcePath);await page.waitForSelector('#source-directory[data-ready="true"]');
+ const warmSourceReady=await page.evaluate(()=>performance.now());
  await page.locator('#source-science_growth .source-backlinks summary').press('Enter');
  await page.locator('#source-science_growth .source-backlinks[data-backlinks-state="ready"]').waitFor();
  assert.deepEqual([number(sourceIndex),number(sourceDetail)],sourceFirst,'Source catalog or opened backlink downloaded twice');
+ report.sourceNavigation={profile:'local Chromium, 390 CSS px',coldReadinessMs:coldSourceReady,warmReadinessMs:warmSourceReady,sourceIndexBytes:sizes.get(sourceIndex),openedBacklinkBytes:sizes.get(sourceDetail),coldNetworkRequests:sourceFirst.map((n,i)=>n-sourceBefore[i]),warmNetworkRequests:[number(sourceIndex)-sourceFirst[0],number(sourceDetail)-sourceFirst[1]],avoidedBodyBytes:sizes.get(sourceIndex)+sizes.get(sourceDetail)};
  report.checks.push('Vue source catalog and on-demand backlinks reuse content-addressed cache');
  await page.goto(comparison);await page.waitForSelector('[data-comparison-results]');
  const mutable=prefix+'claims/compare/data/MP-001.json';
