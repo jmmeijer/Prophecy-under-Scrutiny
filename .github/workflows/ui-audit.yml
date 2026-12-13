@@ -29,6 +29,7 @@ on:
       - 'src/lib/passage-explorer.ts'
       - 'src/lib/research-search-index.ts'
       - 'scripts/audit-ui.mjs'
+      - 'scripts/audit-performance.mjs'
       - '.github/workflows/ui-audit.yml'
   workflow_dispatch:
 permissions:
@@ -46,6 +47,13 @@ jobs:
       - run: deno task build
       - name: Capture baseline in Chromium
         run: deno run -A scripts/audit-ui.mjs
+        env:
+          PUS_BROWSER_CHANNEL: chrome
+          AUDIT_REVISION: ${{ github.sha }}
+          AUDIT_PR_HEAD: ${{ github.event.pull_request.head.sha }}
+      - name: Measure cold-load performance
+        timeout-minutes: 10
+        run: deno run -A scripts/audit-performance.mjs
         env:
           PUS_BROWSER_CHANNEL: chrome
           AUDIT_REVISION: ${{ github.sha }}
