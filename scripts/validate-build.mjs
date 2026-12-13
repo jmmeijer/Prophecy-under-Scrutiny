@@ -237,3 +237,20 @@ for(const [citation,query,expected] of [
 ])assert.equal(matchesPassage(citation,query),expected,citation+' vs '+query);
 assert.equal(parsePassages('Zechariah 13:'),null);
 console.log('Verified all recorded passage strings and conservative range matching.');
+
+const comparisonHtml=await Deno.readTextFile(new URL('../dist/claims/compare/index.html',import.meta.url));
+assert.ok(comparisonHtml.includes('id="compare-left"')&&comparisonHtml.includes('id="compare-right"'));
+for(const c of claims){
+  const comparison=JSON.parse(await Deno.readTextFile(new URL('../dist/claims/compare/data/'+c.id+'.json',import.meta.url)));
+  assert.equal(comparison.id,c.id);assert.equal(comparison.title,c.title);assert.equal(comparison.status,c.research_status);
+  assert.deepEqual(comparison.prediction,c.scripture_as_cited);assert.deepEqual(comparison.fulfilment,c.fulfilment_scripture_as_cited??[]);
+  assert.deepEqual(comparison.context,c.analysis?.biblical_context??[]);
+  assert.deepEqual(comparison.findings,c.analysis?.key_findings??[]);assert.equal(comparison.conclusion,c.analysis?.conclusion??null);
+  assert.deepEqual(comparison.assessment,{textual:c.assessment.textual_support,fulfilment:c.assessment.fulfilment,evidence:c.assessment.evidential_value});
+  assert.deepEqual(comparison.review,c.assessment.standard_review??null);
+  assert.deepEqual(comparison.issues,c.assessment.issues);assert.deepEqual(comparison.sources,c.analysis?.source_ids??[]);
+  assert.equal(comparison.counterargument,c.analysis?.counterargument??null);
+  assert.equal(comparison.original,c.source_claim_summary??null);
+  assert.equal(comparison.poster,c.poster_claim_summary??null);
+}
+console.log('Verified exact comparison projections for '+claims.length+' claim records.');

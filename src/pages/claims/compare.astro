@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ClaimComparison from '../../components/ClaimComparison.vue';
+import data from '../../lib/claim-data';
+import standard from '../../../data/evaluation-standard.json';
+import {sitePath} from '../../lib/paths';
+const choices=data.claims.map(c=>({id:c.id,title:c.title}));
+const criteria=standard.stages.flatMap(s=>s.criteria.map(c=>({id:c.id,title:c.title,stage:s.title})));
+---
+<BaseLayout title="Compare claims">
+  <header class="page-heading comparison-heading"><p class="eyebrow">Advanced evidence exploration</p><h1>Compare claims</h1><p class="lead">Read two claim records alongside one another, with their recorded findings, scripture references and criterion reviews aligned by topic.</p><p><a href={sitePath('claims/')}>← Claim Explorer</a> · <a href={sitePath('claims/passages/')}>Passage Explorer</a></p></header>
+  <ClaimComparison client:load choices={choices} criteria={criteria} base={sitePath()} />
+  <noscript><style is:inline>.comparison-app{display:none}</style><section class="prose"><h2>Individual claim records</h2><p>The interactive comparison requires JavaScript. All individual assessments remain available through the <a href={sitePath('claims/')}>complete claim inventory</a>.</p></section></noscript>
+</BaseLayout>
+<style>.comparison-heading{max-width:var(--width-prose)}</style>

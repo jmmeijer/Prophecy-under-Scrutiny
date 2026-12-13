@@ -18,7 +18,7 @@ const cases = [
   ['unreviewed','claims/'+pending.id+'/'],
   ['methodology','methodology/'],
   ['glossary','methodology/issues/'],
-  ['research','research/'], ['sources','sources/'], ['passages','claims/passages/?q=Psalm+22%3A16'],
+  ['research','research/'], ['sources','sources/'], ['passages','claims/passages/?q=Psalm+22%3A16'], ['comparison','claims/compare/?left=MP-001&right=LD-001'],
   ['messianic-synthesis','research/messianic-interim-096/'], ['last-days-synthesis','research/last-days-synthesis/']
 ];
 const sizes = [{width:1440,height:900},{width:1280,height:800},{width:768,height:1024},{width:390,height:844},{width:320,height:800}];
@@ -181,6 +181,11 @@ try {
             assert.ok(await page.locator('#passage-query').isVisible());
             assert.ok(await page.locator('[data-passage]:visible').count()>0);
           }
+          if(name==='comparison'){
+            await page.waitForSelector('[data-comparison-results]');
+            assert.equal(await page.locator('[data-compared-claim]').count(),2);
+            assert.equal(await page.locator('[data-compare-criterion]').count(),9);
+          }
           const screen=await save(page,key);
           const navigation=await inspectNavigation(page);
           const entry={name,path,viewport,colorScheme,screen,...await inspect(page),navigation,keyboard:[],detailScreens:[],pageErrors:errors};
@@ -198,6 +203,17 @@ try {
           const expectedOrder=['Skip to content','Prophecy Under Scrutiny home',...(navigation.compact?[themeLabel,...destinations]:[...destinations,themeLabel])];
           assert.deepEqual(entry.keyboard.slice(0,7).map(x=>x.label),expectedOrder,'Header keyboard order');
           assert.ok(entry.keyboard.slice(0,7).every(x=>x.inViewport&&x.outline==='solid 2px'),'Header keyboard focus missing or obscured');
+          if(name==='comparison'){
+            assert.ok(!entry.overflow,'Comparison overflow');
+            assert.equal(entry.contrast.distinctFlags,0,'Comparison contrast warning');
+            if([320,390,1280].includes(viewport.width)){
+              await page.locator('#compare-assessment').scrollIntoViewIfNeeded();
+              entry.detailScreens.push(await save(page,key+'-assessment'));
+              await page.locator('[data-compare-criterion="F1"] [data-claim="LD-001"] summary').press('Enter');
+              entry.detailScreens.push(await save(page,key+'-criterion'));
+              assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Expanded comparison overflow');
+            }
+          }
           if(name==='passages'){
             assert.ok(!entry.overflow,'Passage directory overflow');
             assert.equal(entry.contrast.distinctFlags,0,'Passage directory sampled contrast warning');
