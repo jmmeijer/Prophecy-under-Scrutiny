@@ -5,11 +5,12 @@ import { groupLabel, label } from '../lib/presentation';
 import { normalizeSearch, referenceQuery, matchesReference, citedBook, bookLabel } from '../lib/scripture-search';
 import manifest from '../../data/collections.json';
 import type { ResearchIndex, ResearchSection } from '../lib/research-search-index';
+import {versionedJsonPath} from '../lib/versioned-json-path';
 
 type AssessmentFacet='textual'|'fulfilment'|'evidence';
 type Claim={assessment:Record<AssessmentFacet,string>;id:string;title:string;source_group:string;research_status:string;scripture_as_cited:{reference:string}[];fulfilment_scripture_as_cited:{reference:string}[];issues:string[]};
 type ExplorerState={q:string;scope:'inventory'|'research';group:string;status:string;sort:string;category:string;issue:string;book:string;textual:string;fulfilment:string;evidence:string;page:number;size:number;mode:'continuous'|'pages';loaded:number;auto:boolean};
-const props=defineProps<{claims:Claim[];base:string}>();
+const props=defineProps<{claims:Claim[];base:string;researchVersion:string}>();
 const defaults=():ExplorerState=>({q:'',scope:'inventory',group:'all',status:'all',sort:'source',category:'all',issue:'all',book:'all',textual:'all',fulfilment:'all',evidence:'all',page:1,size:25,mode:'continuous',loaded:25,auto:true});
 const state=ref(defaults());
 const ready=ref(false);
@@ -38,7 +39,7 @@ function ensureResearchIndex(){
   researchStatus.value='loading';
   indexRequest=(async()=>{
     try{
-      const response=await fetch(props.base+'claims/search-index.json');
+      const response=await fetch(props.base+versionedJsonPath('claims/search-index.json',props.researchVersion));
       if(!response.ok)throw new Error('Research search index unavailable');
       const data:ResearchIndex=await response.json();
       const ids=new Set(props.claims.map(c=>c.id));

@@ -2,7 +2,8 @@
 import {computed,ref,shallowRef,onMounted,onBeforeUnmount} from 'vue';
 import type {Neighborhood,Relationship} from '../lib/evidence-relationships';
 import {normalizeSearch} from '../lib/scripture-search';
-const props=defineProps<{choices:{id:string;title:string}[];base:string}>();
+import {versionedJsonPath} from '../lib/versioned-json-path';
+const props=defineProps<{choices:{id:string;title:string;version:string}[];base:string}>();
 const known=new Set(props.choices.map(c=>c.id));
 const selected=ref(''),filter=ref(''),kind=ref('all'),activeKey=ref('');
 const ready=ref(false),loading=ref(false),error=ref(''),notice=ref('');
@@ -30,14 +31,14 @@ async function load(){
  if(!known.has(selected.value))return;
  const id=selected.value,g=++generation;controller=new AbortController();const signal=controller.signal;loading.value=true;
  try{
-   const response=await fetch(props.base+'claims/relationships/data/'+encodeURIComponent(id)+'.json',{signal});
+   const response=await fetch(props.base+versionedJsonPath('claims/relationships/data/'+encodeURIComponent(id)+'.json',props.choices.find(c=>c.id===id)!.version),{signal});
    if(!response.ok)throw Error('Unavailable');
    const value=await response.json() as Neighborhood;
    if(value.id!==id||!Array.isArray(value.relationships))throw Error('Invalid data');
    if(g!==generation)return;
    record.value=value;
    if(!visible.value.some(r=>r.key===activeKey.value))activeKey.value=visible.value[0]?.key??'';
- }catch{if(g===generation&&!signal.aborted)error.value='Relationship data could not be loaded. Retry or open the individual claim.';}
+ }catch{if(g===generation&&!signal.aborted)error.value='Relationship data could not be loaded. Retry, reload for the current deployment, or open the individual claim.';}
  finally{if(g===generation)loading.value=false;}
 }
 function restore(){
@@ -57,7 +58,7 @@ onBeforeUnmount(()=>{cancel();window.removeEventListener('popstate',restore);});
 </script>
 <template>
  <div class="relationships-app" :data-ready="ready">
-  <p class="research-note">A connection records a relationship in the inventory, not proof of fulfilment, literary dependence, causation or independent evidence. Shared passages mean identical recorded reference strings, not all overlapping verse ranges. Shared sources mean identical registry IDs, not independent publications. Original inventory attribution is excluded from shared research-source edges.</p>
+  <p class="research-note">A connection records a relationship in the inventory, not proof of fulfilment, literary dependence, causation or independent evidence. Shared passages mean identical recorded reference strings, not all overlapping verse ranges. Shared sources mean identical registry IDs, not independent publications. Original inventory attribution is excluded from shared research-source edges. Records match this page's deployment; reload to check for updates.</p>
   <form class="relationship-controls" @submit.prevent="submit">
    <label for="relationship-search">Find a claim</label><input id="relationship-search" type="search" v-model="filter" placeholder="Claim ID or title"/>
    <label for="relationship-claim">Selected claim</label><select id="relationship-claim" v-model="selected" @change="changed"><option value="">Select a claim</option><option v-for="c in options" :key="c.id" :value="c.id">{{c.id}} — {{c.title}}</option></select>

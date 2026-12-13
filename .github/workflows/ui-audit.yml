@@ -30,6 +30,11 @@ on:
       - 'src/lib/research-search-index.ts'
       - 'scripts/audit-ui.mjs'
       - 'scripts/audit-performance.mjs'
+      - 'scripts/test-research-cache.mjs'
+      - 'astro.config.mjs'
+      - 'integrations/research-cache/**'
+      - 'src/lib/data-version.ts'
+      - 'src/lib/versioned-json-path.ts'
       - '.github/workflows/ui-audit.yml'
   workflow_dispatch:
 permissions:
@@ -54,6 +59,12 @@ jobs:
       - name: Measure cold-load performance
         timeout-minutes: 10
         run: deno run -A scripts/audit-performance.mjs
+        env:
+          PUS_BROWSER_CHANNEL: chrome
+          AUDIT_REVISION: ${{ github.sha }}
+          AUDIT_PR_HEAD: ${{ github.event.pull_request.head.sha }}
+      - name: Measure warm service-worker cache
+        run: deno run -A scripts/test-research-cache.mjs
         env:
           PUS_BROWSER_CHANNEL: chrome
           AUDIT_REVISION: ${{ github.sha }}

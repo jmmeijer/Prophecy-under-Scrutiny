@@ -4,7 +4,8 @@ import type {ComparisonRecord} from '../lib/claim-comparison';
 import {label,groupLabel} from '../lib/presentation';
 import {getIssue} from '../lib/issues';
 import {normalizeSearch} from '../lib/scripture-search';
-const props=defineProps<{choices:{id:string;title:string}[];criteria:{id:string;title:string;stage:string}[];base:string}>();
+import {versionedJsonPath} from '../lib/versioned-json-path';
+const props=defineProps<{choices:{id:string;title:string;version:string}[];criteria:{id:string;title:string;stage:string}[];base:string}>();
 const left=ref(''),right=ref(''),leftFilter=ref(''),rightFilter=ref('');
 const ready=ref(false),loading=ref(false),error=ref(''),notice=ref('');
 const pair=shallowRef<ComparisonRecord[]>([]);
@@ -34,7 +35,7 @@ async function load(focus=false){
  const current=++generation;controller=new AbortController();const signal=controller.signal;loading.value=true;
  try{
    const records=await Promise.all([left.value,right.value].map(async id=>{
-     const response=await fetch(props.base+'claims/compare/data/'+encodeURIComponent(id)+'.json',{signal});
+     const response=await fetch(props.base+versionedJsonPath('claims/compare/data/'+encodeURIComponent(id)+'.json',props.choices.find(c=>c.id===id)!.version),{signal});
      if(!response.ok)throw Error('Claim data unavailable');
      const record=await response.json() as ComparisonRecord;
      if(record.id!==id||!record.assessment||!Array.isArray(record.findings))throw Error('Invalid comparison record');
@@ -43,7 +44,7 @@ async function load(focus=false){
    if(current!==generation)return;
    pair.value=records;
    if(focus){await nextTick();resultHeading.value?.focus({preventScroll:true});resultHeading.value?.scrollIntoView({block:'start',behavior:'instant'});}
- }catch(e){if(current===generation&&!signal.aborted)error.value='Comparison data could not be loaded. Retry, or open the individual claim records.';}
+ }catch(e){if(current===generation&&!signal.aborted)error.value='Comparison data could not be loaded. Retry, reload for the current deployment, or open the individual claim records.';}
  finally{if(current===generation)loading.value=false;}
 }
 function restore(){
@@ -63,7 +64,7 @@ onBeforeUnmount(()=>{cancel();window.removeEventListener('popstate',restore);});
 </script>
 <template>
  <div class="comparison-app" :data-ready="ready">
-  <p class="research-note">Compare recorded research, not a combined score or a ranking of predictions. Shared scripture or issue tags do not establish causal dependence or independent evidence. These are live claim records and may be revised.</p>
+  <p class="research-note">Compare recorded research, not a combined score or a ranking of predictions. Shared scripture or issue tags do not establish causal dependence or independent evidence. These records match the deployment that served this page; reload the page to check for updated research.</p>
   <form class="comparison-controls" @submit.prevent="submit">
    <fieldset><legend>Select two claims</legend>
     <div class="comparison-pair">
