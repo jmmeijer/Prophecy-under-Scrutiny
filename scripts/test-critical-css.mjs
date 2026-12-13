@@ -1,6 +1,7 @@
 // Validate the built HTML and isolated critical CSS, not a fully styled page.
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
+import { Buffer } from 'node:buffer';
 const root = new URL('../dist/', import.meta.url);
 const routes = ['', 'claims/', 'claims/MP-001/', 'research/', 'methodology/', 'sources/'];
 const channel = Deno.env.get('PUS_BROWSER_CHANNEL');
@@ -102,7 +103,7 @@ try {
     if(url.pathname===printHref){printStarted=true;await printGate;}
     let bytes;
     try{bytes=await Deno.readFile(file);}catch{await route.fulfill({status:404,body:'Not found'});return;}
-    await route.fulfill({status:200,contentType:types[file.pathname.split('.').pop()]??'application/octet-stream',body:bytes});
+    await route.fulfill({status:200,contentType:types[file.pathname.split('.').pop()]??'application/octet-stream',body:Buffer.from(bytes)});
     if(url.pathname===printHref)printCompleted=true;
   });
   const page=await context.newPage();
