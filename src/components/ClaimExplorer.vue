@@ -370,12 +370,14 @@ async function loadInventory(){
     if(controller.signal.aborted)return;
     claims.value=data.records;
     inventoryStatus.value='ready';
+    restoringPosition.value=true;
     ready.value=true;
+    const restoration=restore();
     await nextTick();
     // The static preview is not part of this Vue island; remove it only once
     // the replacement has rendered, so table queries never see duplicate rows.
     document.querySelector('.claim-explorer-shell > .claim-preview')?.remove();
-    await restore();
+    await restoration;
   }catch{
     if(!controller.signal.aborted){inventoryStatus.value='error';ready.value=false;}
   }
