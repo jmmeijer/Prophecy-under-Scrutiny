@@ -24,7 +24,7 @@ export default function researchCache(){
        assetDir=config.build.assets;
        // No additional Vue island, eager network prefetch or development worker.
        // Defer installation until the current document has finished loading.
-       injectScript('page','if("serviceWorker" in navigator && window.isSecureContext){const register=()=>{navigator.serviceWorker.register('+JSON.stringify(scope+'research-sw.js')+',{scope:'+JSON.stringify(scope)+',updateViaCache:"none"}).catch(()=>{});};if(document.readyState==="complete")register();else window.addEventListener("load",register,{once:true});}');
+       injectScript('page','if("serviceWorker" in navigator && window.isSecureContext){const scope='+JSON.stringify(scope)+';const register=async()=>{try{const current=await navigator.serviceWorker.getRegistration(scope);if(current?.scope===new URL(scope,location.origin).href)return;await navigator.serviceWorker.register('+JSON.stringify(scope+'research-sw.js')+',{scope,updateViaCache:"none"});}catch{}};if(document.readyState==="complete")register();else window.addEventListener("load",register,{once:true});}');
      },
      'astro:build:done':async({dir,logger})=>{
        const out=fileURLToPath(dir),assets={};

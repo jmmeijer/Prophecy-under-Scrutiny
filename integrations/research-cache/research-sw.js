@@ -13,6 +13,23 @@ function eligibility(request){
  const m=path.match(/^claims\/(?:search-index|(?:compare|relationships)\/data\/[A-Z]{2}-\d+)\.([a-f0-9]{64})\.json$/);
  return m?{sha256:m[1],kind:'data'}:null;
 }
+// Internal cache keys also include the exact asset digest, so an accidental
+// reuse of an asset filename in a later build cannot return old asset bytes.
+function storageKey(request,expected){
+ if(expected.kind==='data')return request;
+ const u=new URL(request.url);u.searchParams.set('__pus_asset_sha256',expected.sha256);
+ return new Request(u.href);
+}
+function retained(request){
+ const u=new URL(request.url),hash=u.searchParams.get('__pus_asset_sha256');
+ if(hash){
+   if([...u.searchParams.keys()].length!==1)return false;
+   u.search='';
+   const expected=eligibility(new Request(u.href));
+   return expected?.kind==='asset'&&expected.sha256===hash;
+ }
+ return eligibility(request)?.kind==='data';
+}
 const hex=bytes=>[...new Uint8Array(bytes)].map(b=>b.toString(16).padStart(2,'0')).join('');
 async function trim(cache,limit){
  const keys=await cache.keys();
@@ -34,14 +51,15 @@ self.addEventListener('activate',event=>{
  event.waitUntil((async()=>{
    try{
      const cache=await caches.open(CACHE);
-     for(const request of await cache.keys())if(!eligibility(request))await cache.delete(request);
+     for(const request of await cache.keys())if(!retained(request))await cache.delete(request);
      await trim(cache,MAX_ENTRIES);
    }catch{}
  })());
 });
 async function respond(request,expected){
  let cache;
- try{cache=await caches.open(CACHE);const hit=await cache.match(request);if(hit)return hit;}catch{}
+ const key=storageKey(request,expected);
+ try{cache=await caches.open(CACHE);const hit=await cache.match(key);if(hit)return hit;}catch{}
  const response=await fetch(request);
  if(response.status!==200||response.redirected||response.type!=='basic'||response.url!==request.url)return response;
  // Cache only small, public, complete responses. No stale HTML or mutable JSON.
@@ -57,7 +75,7 @@ async function respond(request,expected){
      if(expected.kind==='data')return new Response('Research data version mismatch. Reload the page.',{status:502,headers:{'content-type':'text/plain;charset=utf-8','cache-control':'no-store'}});
      return response;
    }
-   if(cache)try{await store(cache,request,response.clone());}catch{}
+   if(cache)try{await store(cache,key,response.clone());}catch{}
  }catch{} // unavailable storage or verification: normal network response
  return response;
 }

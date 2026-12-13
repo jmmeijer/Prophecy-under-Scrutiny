@@ -4,12 +4,14 @@ const root=new URL('../dist/',import.meta.url),out=new URL('../artifacts/ui-audi
 const manifest=JSON.parse(await Deno.readTextFile(new URL('research-cache-manifest.json',root)));
 const prefix=manifest.scope,counts=new Map(),sizes=new Map();
 let update=false;
+const fixtures=new Map();
 const mime={html:'text/html; charset=utf-8',js:'text/javascript; charset=utf-8',mjs:'text/javascript',css:'text/css',json:'application/json',svg:'image/svg+xml',avif:'image/avif',webp:'image/webp',jpg:'image/jpeg',jpeg:'image/jpeg',png:'image/png',woff:'font/woff',woff2:'font/woff2'};
 const server=Deno.serve({hostname:'127.0.0.1',port:0,onListen:()=>{}},async req=>{
  const u=new URL(req.url),path=u.pathname;
  counts.set(path,(counts.get(path)??0)+1);
  if(path==='/outside.txt')return new Response('unrelated origin path',{headers:{'cache-control':'no-store'}});
  if(req.method!=='GET')return new Response('Method not allowed',{status:405});
+ if(fixtures.has(path))return new Response(fixtures.get(path),{headers:{'content-type':'application/json','cache-control':'no-cache, max-age=0'}});
  if(!path.startsWith(prefix))return new Response('Not found',{status:404});
  // Synthetic mismatch fixture: a valid hash-shaped URL with the wrong body.
  if(path===prefix+'claims/search-index.'+'0'.repeat(64)+'.json')return new Response('{"invalid":true}',{headers:{'content-type':'application/json','cache-control':'no-cache'}});
@@ -80,6 +82,18 @@ try{
  assert.ok(!(await keys()).some(p=>[mutable,html,'/outside.txt',bad,missing].includes(p)));
  assert.ok((await keys()).length<=32);
  report.checks.push('Mutable HTML/JSON, unrelated URLs, mismatched data and errors are not cached');
+ // Fill past the real cache bound with synthetic, digest-correct test responses.
+ // This does not alter any canonical research file or use the deployment network.
+ for(let i=0;i<35;i++){
+   const body=JSON.stringify({cacheTestFixture:i}),sha=await hash(new TextEncoder().encode(body));
+   const path=prefix+'claims/search-index.'+sha+'.json';fixtures.set(path,body);
+   assert.equal((await fetchMeasure(path)).status,200);
+ }
+ const bounded=await keys();
+ assert.equal(bounded.length,32,'Entry bound failed under repeated insertions');
+ assert.ok(!bounded.includes(asset),'FIFO should evict the earlier asset');
+ report.checks.push('Verified the 32-entry FIFO bound with synthetic digest-correct responses');
+
  // A changed worker must wait while the current reader's controlled page exists.
  update=true;
  await page.evaluate(async()=>{const registration=await navigator.serviceWorker.getRegistration();await registration.update();});
