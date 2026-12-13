@@ -1,7 +1,9 @@
 ---
-import '../styles/research-print.css';
+import '../styles/research-print-screen.css';
+import printCss from '../styles/research-print.css?raw';
 ---
-<div class="research-print-tools">
+{import.meta.env.DEV && <style is:inline set:html={printCss}></style>}
+<div class="research-print-tools" data-pus-print>
   <button type="button" class="button button--secondary" data-print-research hidden>Print / save as PDF</button>
   <p class="print-only print-publication">Prophecy Under Scrutiny · Research document</p>
   <p class="print-only print-url">{new URL(Astro.url.pathname,Astro.site).href}</p>

@@ -1,6 +1,4 @@
-/* Only loaded on individual assessments and collection synthesis pages. */
-.print-only{display:none}
-.research-print-tools{margin-block:var(--space-2)}
+/* Media-specific stylesheet; emitted by critical-css integration. */
 @page{size:auto;margin:17mm 16mm 18mm}
 @media print{
   :root,:root[data-theme=dark],:root:not([data-theme]){

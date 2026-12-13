@@ -1,5 +1,5 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteShell from '../layouts/SiteShell.astro';
 import { Picture } from 'astro:assets';
 import heroImage from '../assets/images/celsus-1920.jpg';
 import asset from '../../data/assets.json';
@@ -24,7 +24,7 @@ const featured=groups.flatMap(g=>{
 const assessed=draftCount+reviewedCount;
 const percent=(value:number,total:number)=>total?Math.round(value/total*1000)/10:0;
 ---
-<BaseLayout title="Home" wide critical="home">
+<SiteShell title="Home" wide critical="home">
   <section class="hero discovery-hero">
     <div class="hero-photo" aria-hidden="true">
       <Picture src={heroImage} formats={['avif','webp']} fallbackFormat="jpeg" widths={[480,768,1024,1440,1920]} sizes="100vw" alt="" loading="eager" fetchpriority="high" decoding="async" class="hero-image" />
@@ -80,7 +80,7 @@ const percent=(value:number,total:number)=>total?Math.round(value/total*1000)/10
     <div><span class="method-number">02 / CONTEXT</span><h2>Establish the history</h2><p>Examine language, genre, dating and the original audience.</p></div>
     <div><span class="method-number">03 / EVIDENCE</span><h2>Test the claim</h2><p>Verify fulfilment independently and consider alternative explanations.</p></div>
   </section>
-</BaseLayout>
+</SiteShell>
 <style>
   
   
