@@ -10,7 +10,7 @@ function eligibility(request){
  const asset=ASSETS[u.pathname];
  if(asset)return {sha256:asset.sha256,kind:'asset',size:asset.size};
  const path=u.pathname.slice(SCOPE.length);
- const m=path.match(/^(?:claims\/(?:search-index|(?:compare|relationships)\/data\/[A-Z]{2}-\d+)|sources\/data\/(?:index|backlinks\/[A-Za-z0-9_-]+))\.([a-f0-9]{64})\.json$/);
+ const m=path.match(/^(?:claims\/(?:search-index|inventory|(?:compare|relationships)\/data\/[A-Z]{2}-\d+)|sources\/data\/(?:index|backlinks\/[A-Za-z0-9_-]+))\.([a-f0-9]{64})\.json$/);
  return m?{sha256:m[1],kind:'data'}:null;
 }
 // Internal cache keys also include the exact asset digest, so an accidental

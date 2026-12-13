@@ -50,8 +50,24 @@ assert.ok(methodology.includes('methodology/issues/'),'Missing glossary navigati
 console.log('Verified static issue glossary, filters and all tagged claim pages.');
 const staticIndex=explorer.match(/<noscript>[\s\S]*?<\/noscript>/);
 assert.ok(staticIndex,'Missing static inventory fallback');
-for(const c of claims)assert.ok(staticIndex[0].includes('claims/'+c.id+'/'),'No-JS inventory missing '+c.id);
-console.log('Verified complete static inventory fallback.');
+assert.ok(staticIndex[0].includes('claims/directory/'),'No-JS static directory link missing');
+assert.ok(!staticIndex[0].includes('claims/'+claims[0].id+'/'),'Duplicate inventory embedded in no-JS markup');
+const inventory=JSON.parse(await Deno.readTextFile(new URL('../dist/claims/inventory.json',import.meta.url)));
+assert.equal(inventory.version,1);
+assert.deepEqual(inventory.records,claims.map(c=>({id:c.id,title:c.title,source_group:c.source_group,research_status:c.research_status,issues:c.assessment.issues,assessment:{textual:c.assessment.textual_support,fulfilment:c.assessment.fulfilment,evidence:c.assessment.evidential_value},scripture_as_cited:c.scripture_as_cited.map(({reference})=>({reference})),fulfilment_scripture_as_cited:(c.fulfilment_scripture_as_cited??[]).map(({reference})=>({reference}))})));
+const directory=await Deno.readTextFile(new URL('../dist/claims/directory/index.html',import.meta.url));
+for(const c of claims)assert.ok(directory.includes('claims/'+c.id+'/'),'Static directory missing '+c.id);
+assert.ok(explorer.includes('class="claim-preview table-wrap"')||explorer.includes('claim-preview table-wrap'),'Missing static preview');
+const byteLength=s=>new TextEncoder().encode(s??'').length;
+const explorerBytes=byteLength(explorer);
+const island=explorer.match(/<astro-island\b[^>]*>/);
+const previewProps=island?.[0].match(/\bprops="([^"]*)"/)?.[1];
+console.log('Claim explorer HTML: '+explorerBytes+' bytes; island props: '+byteLength(previewProps)+' bytes; no-JS fallback: '+byteLength(staticIndex[0])+' bytes; budget: 180000 bytes.');
+assert.ok(island&&previewProps,'Missing hydration properties');
+assert.ok(byteLength(previewProps)<8192,'Claim explorer hydration properties exceed 8 KiB');
+assert.ok(explorerBytes<180000,'Claim explorer HTML budget exceeded: '+explorerBytes+' bytes (limit 180000)');
+assert.equal([...explorer.matchAll(/<tr\b[^>]*data-claim-id=/g)].length,Math.min(25,claims.length),'SSR preview row count');
+console.log('Verified complete static inventory fallback and compact versioned claim catalog.');
 
 for(const c of claims.filter(c=>c.fulfilment_scripture_as_cited?.length)){
   const html=await Deno.readTextFile(new URL('../dist/claims/'+c.id+'/index.html',import.meta.url));
@@ -302,7 +318,7 @@ for(const [path,entry] of Object.entries(cacheManifest.assets)){
   assert.equal(bytes.length,entry.size);assert.equal(await cacheHash(bytes),entry.sha256);
 }
 assert.ok(Object.keys(cacheManifest.assets).length>0);
-const cachePaths=['claims/search-index.json','sources/data/index.json',...claims.flatMap(c=>['claims/compare/data/'+c.id+'.json','claims/relationships/data/'+c.id+'.json']),...sourceCatalogData.entries.map(s=>'sources/data/backlinks/'+s.id+'.json')];
+const cachePaths=['claims/search-index.json','claims/inventory.json','sources/data/index.json',...claims.flatMap(c=>['claims/compare/data/'+c.id+'.json','claims/relationships/data/'+c.id+'.json']),...sourceCatalogData.entries.map(s=>'sources/data/backlinks/'+s.id+'.json')];
 assert.equal(cacheManifest.versionedJsonCount,cachePaths.length);
 let cacheAliasBytes=0;
 const cachedPages=new Map(await Promise.all(['claims','claims/compare','claims/relationships','sources'].map(async path=>[path,await Deno.readTextFile(new URL('../dist/'+path+'/index.html',import.meta.url))])));

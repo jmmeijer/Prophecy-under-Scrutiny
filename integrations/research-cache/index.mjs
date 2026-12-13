@@ -36,7 +36,7 @@ export default function researchCache(){
          if(bytes.length<=maxBytes)assets[scope+path]={sha256:digest(bytes),size:bytes.length};
        }
        if(!Object.keys(assets).length)throw Error('No eligible fingerprinted build assets');
-       const jsonFiles=[join(out,'claims/search-index.json'),join(out,'sources/data/index.json')];
+       const jsonFiles=[join(out,'claims/search-index.json'),join(out,'claims/inventory.json'),join(out,'sources/data/index.json')];
        for(const file of await walk(join(out,'sources','data','backlinks'))){
          if(/[\\/][A-Za-z0-9_-]+\.json$/.test(file))jsonFiles.push(file);
        }

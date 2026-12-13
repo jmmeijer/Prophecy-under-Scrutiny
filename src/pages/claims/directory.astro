@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import data from '../../lib/claim-data';
+import {sitePath} from '../../lib/paths';
+---
+<BaseLayout title="Complete claim inventory">
+  <header class="page-heading"><p class="eyebrow">Research inventory</p><h1>Complete claim inventory</h1><p class="lead">All {data.claims.length} claim records, in source order. No JavaScript required.</p></header>
+  <p><a href={sitePath('claims/')}>Return to the interactive claim explorer →</a></p>
+  <section class="static-claim-index" aria-label="Complete claim inventory">
+    <ul>{data.claims.map(claim=><li><a href={sitePath('claims/'+claim.id+'/')}>{claim.id} — {claim.title}</a></li>)}</ul>
+  </section>
+</BaseLayout>
