@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-097",
+  "figures": [
+    {
+      "id": "mp-097-quotation-evidence",
+      "section": "logical_analysis",
+      "title": "One textual match, several possible explanations",
+      "caption": "The quotation is established at the textual level; the historical mechanism and supernatural explanation are separate questions.",
+      "description": "Three possible accounts of the correspondence between Psalm 31 and Luke are compared. The first two do not require a prediction. A predictive account needs additional evidence of intent and independence. The figure does not assert which historical account is true.",
+      "source_ids": [
+        "ps31_text",
+        "ps31_luke",
+        "ps31_lxx",
+        "ps31_luke_greek",
+        "ps31_dochhorn",
+        "ps31_doble"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Explanation",
+        "What the textual match establishes",
+        "What remains unresolved"
+      ],
+      "rows": [
+        [
+          "Jesus recited a familiar prayer",
+          "The report fits known scriptural language.",
+          "Whether the exact words were spoken and independently attested."
+        ],
+        [
+          "Scripturally shaped transmission or narration",
+          "The Gospel can echo scripture through tradition or composition.",
+          "Whether this mechanism accounts for the historical report."
+        ],
+        [
+          "Prior messianic prediction",
+          "Compatible with the observed quotation if predictive intent is established separately.",
+          "Evidence of a prior distinctive prediction and independent fulfillment."
+        ]
+      ]
+    }
+  ]
+}
