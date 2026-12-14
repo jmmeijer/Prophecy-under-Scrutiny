@@ -17530,7 +17530,7 @@
     "source_group": "messianic",
     "source_number": 98,
     "title": "Jesus abandoned by associates",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus abandoned by associates.",
+    "source_claim_summary": "Entry 98 presents Psalm 31:11 as predicting that Jesus' acquaintances would flee from him, with Mark 14:50 as fulfilment. The row contains no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -17544,23 +17544,165 @@
         "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A50&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The verse complains of existing social rejection and avoidance, within a first-person lament; it is not framed as a forecast of another person's arrest.",
+            "source_ids": [
+              "ps31_text",
+              "ps31_walford",
+              "ps31_interlinear"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The ancient Psalter precedes Christianity. The exact date and occasion of this individual lament are uncertain; temporal priority does not establish a prior Jesus-specific interpretation.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps31_text"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Acquaintances and people encountering the speaker are not specified as a future Messiah's disciples. No arrest, location, time or distinctive trigger is forecast.",
+            "source_ids": [
+              "ps31_text",
+              "ps31_arrest"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Flight is observable, but the psalm does not establish a future referent or a prospective event and failure condition.",
+            "source_ids": [
+              "ps31_text",
+              "ps31_interlinear"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Mark and Matthew report the disciples' flight; the literary parallel does not automatically provide independent witnesses. The event is plausible but the exact occurrence and scope are not independently established in this review.",
+            "source_ids": [
+              "ps31_arrest",
+              "ps31_arrest_mt",
+              "ps31_sil"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The shared theme of flight is real, but the psalm depicts avoidance of a distressed individual by people seeing him in public, while Mark depicts abandonment during arrest. No original future messianic conditions are established.",
+            "source_ids": [
+              "ps31_text",
+              "ps31_arrest"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Avoidance of a stigmatized person or flight from danger are ordinary reactions; the passage does not specify a risky or distinctive future outcome.",
+            "source_ids": [
+              "ps31_walford",
+              "ps31_sil"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Mark explicitly invokes Zechariah 13:7 and scriptural fulfilment. The narrative may be shaped by scripture, but direct dependence on Psalm 31:11 or actual deliberate enactment is not demonstrated.",
+            "source_ids": [
+              "ps31_arrest",
+              "ps31_zech",
+              "ps31_sil"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The identification selects a reusable lament motif after the event. The explicit alternative scriptural reference, surrounding verses and shared Passion evidence must be counted; no exclusive prediction is established.",
+            "source_ids": [
+              "messianic",
+              "ps31_text",
+              "ps31_arrest",
+              "ps31_zech"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 31 describes present or experienced social isolation and avoidance, not a future arrest.",
+        "Mark reports the disciples' flight, giving genuine thematic correspondence but not a specific prospective match.",
+        "Mark 14:27 explicitly invokes Zechariah 13:7, and 14:49 invokes scriptural fulfilment. Psalm 31:11 is not identified there.",
+        "Fear of arrest provides an ordinary reason for flight; possible scriptural shaping does not establish invention."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 31",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+31&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14:26–52",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A26-52&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26:31–56",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A31-56&version=NRSVUE"
+        },
+        {
+          "reference": "Zechariah 13:7–9",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah+13%3A7-9&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 31:11 describes a distressed speaker who has become an object of disdain or fear and is avoided by people encountering him. Mark 14:50 describes Jesus' disciples leaving him when he is arrested. The scenes share an abandonment motif, but the psalm is not presented as a prediction of that scene.",
+      "literary_historical_context": "The psalm moves from bodily distress in verses 9–10 to social rejection in verses 11–13, then to trust and prayer for rescue. DeClaissé-Walford classifies it as an individual lament and emphasizes its reusable depiction of unnamed oppressors. The original crisis and precise date are uncertain. Mark locates the flight within the arrest narrative, after Jesus has predicted the disciples' falling away and invoked the shepherd oracle.",
+      "original_language": "The Hebrew expression limyudda'ai refers to those who know the speaker; the following clause refers to people seeing the speaker outside. Nadedu (נָדְדוּ) is a Qal perfect third-person plural, expressing flight or avoidance in the complaint. This does not in itself announce a future event. Mark's Greek uses aphentes (leaving) and ephygon (fled), with pantes (all). The actions overlap semantically but do not establish direct verbal dependence. Hebrew verse numbering is 31:12 for English 31:11.",
+      "interpretation": "A historical or liturgical lament about social isolation and a Christian typological application to the abandoned Jesus are both intelligible. For the latter to constitute predictive evidence, the passage must independently constrain a future messianic subject and circumstances. Mark instead explicitly cites Zechariah 13:7 in 14:27; a separate evaluation of that oracle is needed, including its wider context.",
+      "empirical_verification": "Mark reports the flight and Matthew gives a close parallel. Literary relationships between the Synoptic accounts limit automatic multiplication of attestations; this review does not independently reconstruct the event or the exact scope of all. SIL's explanation of fear of arrest is a plausible ordinary motivation, not an independently verified account of each disciple's state of mind.",
+      "logical_analysis": "A recurring social response to danger is not an unusually distinctive forecast. Similarity is compatible with historical recollection, typological application or literary shaping. Mark's explicit shepherd citation supplies evidence of scriptural framing, but it does not prove that the flight was invented or that Psalm 31:11 directly shaped the scene. The psalm's public avoidance and the Gospel's arrest-related departure are not identical descriptions. Distinct catalogue entries cannot multiply the independence of shared texts and events.",
+      "counterargument": "A Christian reader may interpret the righteous sufferer of Psalm 31 as a pattern fulfilled in Christ. DeClaissé-Walford regards the psalm as fitting Passion Sunday; SIL explicitly treats the flight as scriptural fulfilment, identifying Zechariah 13:7. This supports the legitimacy of canonical association and the coherence of the Gospel narrative. It does not show that the lament's original speaker was a future Messiah, or that the common flight motif discriminates supernatural foreknowledge from ordinary conduct and retrospective reading.",
+      "conclusion": "The flight motif corresponds thematically, but Psalm 31:11 does not establish a distinctive future messianic prediction. Predictive fulfilment and supernatural evidential value are not demonstrated. This does not deny the historical plausibility of the disciples fleeing.",
+      "open_questions": [
+        "Claimant entry 98 and contextual NRSVUE passages accessed; no linked expanded note.",
+        "Hebrew morphology and indexed Greek text examined; no manuscript collation or exhaustive source-critical study.",
+        "The historical scope of the disciples' flight remains uncertain; direct Psalm 31 dependence is not established."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps31_text",
+        "ps31_walford",
+        "ps31_interlinear",
+        "ps31_arrest",
+        "ps31_arrest_mt",
+        "ps31_zech",
+        "ps31_mkgreek",
+        "ps31_sil"
+      ]
+    },
+    "related_claims": [
+      "MP-097",
+      "MP-099",
+      "MP-100"
+    ],
+    "reviewed_on": "2026-12-14"
   },
   {
     "id": "MP-099",
     "source_group": "messianic",
     "source_number": 99,
     "title": "Plot to execute Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Plot to execute Jesus.",
+    "source_claim_summary": "Entry 99 treats the conspiracy described in Psalm 31:13 as a prediction of the decision to kill Jesus, citing Matthew 27:1 and John 11:53. The row contains no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -17578,23 +17720,171 @@
         "url": "https://www.biblegateway.com/passage/?search=John+11%3A53&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The speaker reports hearing slander and describes enemies plotting against his life; the passage is a complaint within a plea for protection, not an announced future messianic conspiracy.",
+            "source_ids": [
+              "ps31_text",
+              "ps31_interlinear",
+              "ps31_walford"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The ancient Psalter precedes Christianity. The exact date and occasion of this individual lament are uncertain; temporal priority does not establish a prior Jesus-specific interpretation.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps31_text"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "A plot to take the speaker's life is clear at a general level, but no future individual, council, political context or date is specified.",
+            "source_ids": [
+              "ps31_text",
+              "ps31_plot_jn",
+              "ps22_matt"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A specified future conspiracy could be tested by historical evidence, but the psalm supplies no independently identified future event or prospective failure conditions.",
+            "source_ids": [
+              "ps31_text",
+              "ps31_walford"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew and John report decisions to kill Jesus and Mark describes a plan. The broad hostility is historically plausible, but independent verification of the particular meetings, wording, timing and relationship of the traditions is not established here.",
+            "source_ids": [
+              "ps22_matt",
+              "ps31_plot_jn",
+              "ps31_plot_mk",
+              "ps31_grundmann"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The intention to kill is a genuine thematic match. The psalm describes an already experienced threat; the Gospels report particular political and religious conflicts rather than a previously specified future messianic event.",
+            "source_ids": [
+              "ps31_text",
+              "ps22_matt",
+              "ps31_plot_jn"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A threatened person's enemies conspiring against him is a recurring human situation. The political motives narrated in the Gospels provide ordinary explanatory possibilities without a uniquely constrained prediction.",
+            "source_ids": [
+              "ps31_walford",
+              "ps31_plot_jn",
+              "ps31_plot_mk"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The passages do not explicitly cite Psalm 31:13. General scriptural and theological shaping is possible, but direct literary dependence or deliberate enactment is not established; separate Gospel accounts do not automatically establish independent evidence.",
+            "source_ids": [
+              "ps22_matt",
+              "ps31_plot_jn",
+              "ps31_grundmann"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue retrospectively associates a common conspiracy motif with a single death narrative. Earlier and later plot claims overlap; distinct passages and council scenes must not be conflated into independent predictions or independent verification.",
+            "source_ids": [
+              "messianic",
+              "ps31_text",
+              "ps22_matt",
+              "ps31_plot_jn",
+              "ps31_plot_mk"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 31:13 genuinely describes a conspiracy to take the speaker's life, not merely an unspecified misfortune.",
+        "The psalm reports an experienced threat, without identifying a future Messiah or council.",
+        "Matthew and John describe concrete decisions against Jesus; their narrative settings differ and the passages do not explicitly cite Psalm 31:13.",
+        "The historical question of opposition to Jesus is distinct from verification of particular deliberations and from the predictive claim."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 31",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+31&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "John 11:45–57",
+          "url": "https://www.biblegateway.com/passage/?search=John+11%3A45-57&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14:1–2",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A1-2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 31:13 reports slander, fear and a conspiracy against the speaker's life. Matthew 27:1 reports a decision by chief priests and elders to bring about Jesus' death before handing him to Pilate. John 11:45–57 reports a council deliberation, Caiaphas's intervention and a decision against Jesus. Mark 14:1–2 likewise describes a plan. The intention to kill is a real correspondence, not evidence by itself that the earlier text predicted the later events.",
+      "literary_historical_context": "Verse 13 closes a complaint about bodily distress, rejection and threats, before the speaker renews trust and asks for rescue. DeClaissé-Walford's analysis places it in individual lament. In John, the debate follows the Lazarus episode and concerns fear of Roman intervention; John adds a theological interpretation of Caiaphas's words. Mark sets the plan near Passover and cites concern about unrest. Matthew 27:1 concerns the subsequent decision before Pilate. Grundmann's chapter summary situates Synoptic hostility in the temple conflict; the full analysis has not been consulted.",
+      "original_language": "Hebrew shamati is a first-person Qal perfect of hearing. The phrase laqahat nafshi zamamu describes plotting to take the speaker's life, with zamamu marked as a third-person plural Qal perfect. This is a report of a threat in the speaker's situation, not grammatical identification of a future Messiah. The English verse is Hebrew 31:14. No detailed Greek lexical comparison of the Gospel deliberation verbs or critical manuscript collation is claimed.",
+      "interpretation": "A Christian typological reading can regard persecution of a righteous psalmist as prefiguring Christ's suffering. A distinct predictive interpretation would require reasons independent of the later narratives to identify the psalmist's enemies with a future council and the speaker with Jesus. No such identification is established here. John's explicit theological interpretation concerns Caiaphas's statement, not an explicit quotation of Psalm 31.",
+      "empirical_verification": "The narratives are historical evidence of traditions concerning hostility and decisions against Jesus; their religious character does not disqualify them. Their reports of deliberations vary in narrative setting and rationale. These may represent different stages, rather than a contradiction; the relationship and precise chronology are not independently established in this batch. The broad fact of execution does not by itself establish the specific private discussions, wording or motives. No independent minutes or direct testimony from each participant were located.",
+      "logical_analysis": "A common conspiracy motif has many possible historical matches. Even if every reported decision were historical, that would not establish a specific prediction in a complaint about an earlier speaker's enemies. No direct Psalm 31 dependency is asserted. The Gospel reports may support a general historical picture without being independent confirmations of each detail. The catalogue's multiple death and plot entries reuse related events and evidence, including MP-082 and MP-292; no separate statistical evidential weights are assigned.",
+      "counterargument": "Christian interpretation can regard the earlier righteous sufferer as a pattern of Jesus' experience and the several Gospel accounts as mutually reinforcing. The IVP commentary distinguishes Caiaphas's political calculation from John's theological reading of Jesus' death, which provides a serious account of Christian narrative coherence. The historical plausibility of opposition is credited. But a recurring pattern and retrospective theological coherence do not establish an independently identifiable prior prediction or supernatural explanation.",
+      "conclusion": "The alleged plot has meaningful thematic correspondence with the psalmist's distress. A future messianic conspiracy and independent predictive fulfilment are not demonstrated. This conclusion neither denies opposition to Jesus nor asserts that the Gospel reports are fictitious.",
+      "open_questions": [
+        "Claimant entry 99 and NRSVUE contexts accessed; no linked expanded note.",
+        "Grundmann chapter summary and IVP indexed excerpt consulted, not full historical studies.",
+        "No exhaustive historical assessment of council authority, source relationships or the specific deliberations undertaken."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps31_text",
+        "ps31_walford",
+        "ps31_interlinear",
+        "ps22_matt",
+        "ps31_plot_jn",
+        "ps31_plot_mk",
+        "ps31_grundmann",
+        "ps31_ivp"
+      ]
+    },
+    "related_claims": [
+      "MP-097",
+      "MP-098",
+      "MP-100",
+      "MP-082",
+      "MP-292"
+    ],
+    "reviewed_on": "2026-12-14"
   },
   {
     "id": "MP-100",
     "source_group": "messianic",
     "source_number": 100,
     "title": "Taunts about divine deliverance",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Taunts about divine deliverance.",
+    "source_claim_summary": "Entry 100 attributes to Psalm 31:14–15 the taunt about trusting God and being delivered, citing Matthew 27:43. The row contains no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -17608,16 +17898,163 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A43&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "conflation_of_passages",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The psalmist declares trust and petitions God for rescue in first person. It is not a forecast of other people mocking a future sufferer.",
+            "source_ids": [
+              "ps31_text",
+              "ps31_interlinear",
+              "ps31_walford"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The ancient Psalter precedes Christianity. The exact date and occasion of this individual lament are uncertain; temporal priority does not establish a prior Jesus-specific interpretation.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps31_text"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The text identifies neither a future Messiah nor any mockers uttering a specified taunt. Its clear content is the speaker's own trust and request for protection.",
+            "source_ids": [
+              "ps31_text",
+              "ps31_interlinear"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A specified future hostile utterance would be testable with adequate evidence, but Psalm 31 does not supply that prospective condition.",
+            "source_ids": [
+              "ps31_text",
+              "ps22_matt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew reports the specific taunt; Mark's parallel reports mockery but lacks this precise trust-and-deliverance utterance. Historical wording and independence are not established.",
+            "source_ids": [
+              "ps22_matt",
+              "ps31_taunt_mk",
+              "ps31_taunt_comment"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The two passages share trust and rescue motifs, but their speakers, addressees and speech acts differ. Psalm 22:8, already cited for MP-080, contains the much closer hostile third-person taunt.",
+            "source_ids": [
+              "ps31_text",
+              "ps22_text",
+              "ps22_matt",
+              "ps31_taunt_comment"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Trust in God and pleas for rescue are recurrent lament motifs; the alleged taunt is not a distinctive prior prediction in Psalm 31.",
+            "source_ids": [
+              "ps31_text",
+              "ps31_walford"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew's wording closely resembles Psalm 22:8, with comparable Greek wording. Whether the taunt was historical, transmitted or composed through scriptural reception is uncertain. Direct Psalm 31 dependence is not demonstrated.",
+            "source_ids": [
+              "ps22_text",
+              "ps22_matt",
+              "ps31_taunt_greek",
+              "ps31_taunt_comment"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The proposed correspondence shifts speaker and speech act, overlooks a closer textual source and reuses the same Matthew 27:43 evidence as MP-080. It cannot count as an independent confirmation.",
+            "source_ids": [
+              "messianic",
+              "ps31_text",
+              "ps22_text",
+              "ps22_matt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 31:14–15 contains the distressed speaker's own statement of trust and petition for deliverance, not the words of mockers.",
+        "Matthew 27:43 places a third-person taunt in the mouths of hostile people.",
+        "Psalm 22:8, already assessed as MP-080, supplies a closer parallel in both speech act and wording.",
+        "The actual historical utterance remains uncertain; identifying a scriptural echo is not evidence that the scene was invented."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 31",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+31&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15:29–32",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A29-32&version=NRSVUE"
+        }
+      ],
+      "text_summary": "In Psalm 31:14–15 the speaker turns from complaints about enemies to direct confidence in God and a plea for protection. Matthew 27:43 reports opponents taunting Jesus about whether God will rescue him. Both mention trust and deliverance, but the speaker and communicative function differ. Psalm 22:8 contains the closer mocking challenge.",
+      "literary_historical_context": "In Psalm 31, verses 9–13 describe distress, and verses 14–16 express trust and requests for rescue. DeClaissé-Walford identifies this transition and reads the psalm as a lament appropriate to Passion liturgy. Verses 17–20 continue prayer and confidence, including reference to hostile speech, but do not turn verses 14–15 into an opponent's quotation. In Psalm 22, verses 7–8 explicitly describe mockery and present a challenge to divine rescue. Matthew 27:39–44 describes mockery by various parties, including religious leaders; Mark's corresponding account lacks the exact statement of trust in Matthew 27:43.",
+      "original_language": "The Hebrew batachti (בָטַחְתִּי) is first-person Qal perfect, expressing the speaker's trust, and hatsileni (הַצִּילֵנִי) is a Hiphil imperative with first-person object, asking God to deliver the speaker. English 31:14–15 corresponds to Hebrew 31:15–16. Matthew's Greek pepoithen is third-person perfect and rhysastho a third-person imperative. In the Septuagint of Psalm 22:8 (Greek 21:9), the third-person rescue imperative and phrase concerning God's delight closely parallel Matthew. The opening Greek verbs differ, so this is not an exact verbatim quotation of the whole verse. The comparison uses the indexed SBL text and Greek quotations in the collected commentaries; no manuscript collation is claimed.",
+      "interpretation": "The psalmist's trust can be applied to Jesus as a righteous sufferer, particularly in light of Luke 23:46. That is distinct from claiming the psalm predicts what hostile people will say. Matthew's taunt fits Psalm 22:8 much more closely, a correspondence already assessed in MP-080. The possibility that several psalms jointly shape the Passion tradition does not show that each is an independent predictive statement.",
+      "empirical_verification": "Matthew reports the precise taunt. Mark 15:29–32 also narrates mockery about Jesus saving himself and coming down from the cross, but lacks the exact statement about trusting God. This is evidence of related narrative traditions, not independent verification of the precise wording. The Expositor's Greek Testament commentary explicitly considers the likelihood of a literary echo rather than the historical speech of the council members. Neither this observation nor the text alone establishes that the utterance did not occur.",
+      "logical_analysis": "Shared vocabulary must not erase the difference between prayer and mockery. Psalm 31:14–15 has the sufferer addressing God; Psalm 22:8 represents others challenging divine rescue; Matthew 27:43 reports others mocking Jesus' trust. The claimant's specific match therefore fits the other psalm substantially better. Entries MP-080 and MP-100 cite the identical fulfilment verse and cannot be counted as independent event verification. A possible literary relationship with Psalm 22 is not proof of invention, nor is direct dependence on Psalm 31 established.",
+      "counterargument": "A Christian reader may understand the Passion as embodying a network of lament psalms rather than requiring identical speakers in every allusion. DeClaissé-Walford discusses Psalm 31 as a fitting Passion reading and recognizes the meaning of its trust language in Jesus' life. Meyer and other Christian commentators connect Matthew's mockery to Psalm 22. Such canonical associations are meaningful. Even on that reading, the narrower catalogue assertion that Psalm 31:14–15 predicts hostile taunts needs independent support, and the same Gospel verse cannot supply two independent confirmations.",
+      "conclusion": "The trust-and-rescue theme is shared, but Psalm 31:14–15 does not describe the claimed taunt and supplies no prospective messianic prediction. Psalm 22:8 is the closer parallel. Predictive fulfilment and supernatural evidential value are not demonstrated; this does not deny that mockery occurred.",
+      "open_questions": [
+        "Claimant entry 100 and NRSVUE contexts accessed; no linked expanded note.",
+        "Hebrew morphology, indexed SBL Greek text and historical Greek commentary consulted; no full Septuagint manuscript collation.",
+        "Historical authenticity of the exact utterance and direct influence of Psalm 31 remain unresolved."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps31_text",
+        "ps31_walford",
+        "ps31_interlinear",
+        "ps22_text",
+        "ps22_matt",
+        "ps31_taunt_greek",
+        "ps31_taunt_mk",
+        "ps31_taunt_comment"
+      ]
+    },
+    "related_claims": [
+      "MP-079",
+      "MP-080",
+      "MP-097",
+      "MP-098",
+      "MP-099"
+    ],
+    "reviewed_on": "2026-12-14"
   },
   {
     "id": "MP-101",
