@@ -17345,7 +17345,7 @@
     "source_group": "messianic",
     "source_number": 97,
     "title": "Jesus entrusts his spirit to the Father",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus entrusts his spirit to the Father.",
+    "source_claim_summary": "Entry 97 treats the first clause of Psalm 31:5, the speaker entrusting his spirit to God, as a prophecy fulfilled by Luke 23:46. The row contains no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -17359,16 +17359,171 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+23%3A46&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "potential_self_fulfilment",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Psalm 31 is a first-person lament and affirmation of trust addressed to God, grounded in experienced deliverance. The prayer is not presented as a prediction of a future person's dying words.",
+            "source_ids": [
+              "ps31_text",
+              "ps31_limburg"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Psalter and its Greek translation belong to pre-Christian scriptural tradition. The exact date and original occasion of Psalm 31 are uncertain; temporal priority does not establish a prior Jesus-specific interpretation.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps31_lxx"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The prayer supplies particular words of trust but specifies no future Messiah, death, execution or time. The speaker addresses YHWH in personal distress and deliverance.",
+            "source_ids": [
+              "ps31_text",
+              "ps31_hebrew",
+              "ps31_luke"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A prior forecast that an identified future person would say these words could be tested against a reliable report of that person's death. The psalm instead supplies a reusable prayer, without independent prospective success or failure conditions.",
+            "source_ids": [
+              "ps31_text",
+              "ps31_limburg"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke reports the precise utterance. Mark and Matthew report another scriptural cry and a further unspecified cry; these do not independently establish Luke's exact wording. Historical occurrence remains uncertain, distinct from textual correspondence.",
+            "source_ids": [
+              "ps31_luke",
+              "ps31_mark",
+              "ps31_matthew",
+              "ps31_doble"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The core wording closely corresponds, including the Greek phrase, but the psalm does not specify a future dying Messiah. Luke adds the address Father and omits the psalm's accompanying acknowledgement of redemption. A quotation can be accurate without fulfilling a prediction.",
+            "source_ids": [
+              "ps31_text",
+              "ps31_lxx",
+              "ps31_luke_greek",
+              "ps31_luke"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Recitation of an available scriptural prayer is not an unusually risky forecast of a distinctive event; righteous-death reception offers a broader interpretive context.",
+            "source_ids": [
+              "ps31_limburg",
+              "ps31_dochhorn",
+              "ps31_luke"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The reported wording closely echoes an existing prayer. If Jesus spoke it, conscious recitation is a plausible ordinary explanation; if the wording entered the narrative through tradition or literary shaping, reporting independence is also limited. Neither historical mechanism is proved, but the match alone does not establish independence.",
+            "source_ids": [
+              "ps31_lxx",
+              "ps31_luke_greek",
+              "ps31_doble"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue retrospectively selects the first clause and assigns it a future messianic speaker; the wider lament and non-exclusive reception support alternatives. Other final-cry claims MP-077 and MP-093 concern the same death, not independent events.",
+            "source_ids": [
+              "messianic",
+              "ps31_text",
+              "ps31_limburg",
+              "ps31_dochhorn",
+              "ps31_mark",
+              "ps31_matthew"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Luke 23:46 closely echoes Psalm 31:5; the textual correspondence is genuine.",
+        "Psalm 31 is an individual lament containing a prayer for protection, recollections of rescue and declarations of trust, not an explicit forecast of a future Messiah's final words.",
+        "The Septuagint's future form is reproduced in one Greek New Testament reading, while the SBL text uses a present form. Luke adds an address to the Father.",
+        "Dochhorn argues that early Jewish reception associated the verse with persecuted righteous people at death; this strengthens the contextual appropriateness of Luke's use without establishing Jesus-specific prediction.",
+        "Historical utterance, its scriptural source and evidential significance are separate questions. Conscious prayer or scripturally shaped transmission are plausible alternatives."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 31",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+31&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 23:44–49",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+23%3A44-49&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15:33–39",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A33-39&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27:45–54",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A45-54&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalmist addresses YHWH in distress, commits his life or spirit to divine care, recalls deliverance and asks for further protection. Luke represents Jesus as praying the first clause with an added paternal address immediately before death. There is substantial textual correspondence; whether this is prediction rather than reuse is the disputed inference.",
+      "literary_historical_context": "Psalm 31 is an individual lament with both distress and trust. Its opening verses request protection and guidance; the speaker recalls rescue, describes suffering and hostility, renews trust and eventually encourages the faithful. Limburg observes that the confidence of verse 5 is grounded in prior deliverance and that the prayer's themes recur across the psalm. The Davidic superscription does not establish a precise occasion. The ancient Psalter and its Greek translation predate Christian Gospel narratives, but that chronology alone does not identify a future messianic referent.",
+      "original_language": "English Psalm 31:5 corresponds to Hebrew Psalm 31:6 and Greek Psalm 30:6. The Hebrew בְּיָדְךָ אַפְקִיד רוּחִי (beyadkha afqid ruḥi) is a first-person expression of trust; afqid is a Hiphil imperfect of p-q-d, and the second clause uses the completed-action form padita for redemption. The Greek Septuagint uses the plural 'hands' and the future verb παραθήσομαι. Luke's SBL Greek text uses the same phrase with the present verb παρατίθεμαι and adds Πάτερ (Father); its variant note records a future reading matching the Septuagint verb. A first-person future commitment can express resolve within a prayer rather than a prediction about another person's future words. No independent manuscript collation is claimed.",
+      "interpretation": "Three propositions require separate support: the psalm is a prayer of trust; the Gospel relates Jesus' death to the language of that prayer; and the psalm was intended to predict this future utterance. The first two have direct contextual and textual support. The third is not established by them. Dochhorn argues that early Jewish interpretation contemporary with Luke linked the verse with righteous persons surrendering their souls to God at death, especially amid persecution. This gives a meaningful historical setting and cautions against reducing it to an ordinary bedtime prayer. It does not show that the verse was understood before Jesus as a unique messianic prediction; the full article and individual witnesses have not been independently reviewed.",
+      "empirical_verification": "Luke 23:46 is evidence for an early Christian account of Jesus' final utterance. Mark 15:34–37 and Matthew 27:46–50 report a different scriptural cry followed by a further cry whose words they do not supply. They neither corroborate Luke's exact words nor logically exclude harmonization with additional speech. A report of a person's words is not independently verified merely because the same words occur in an earlier text available to the speaker or narrator. Doble recognizes uncertainty over whether Luke reworked an earlier narrative or inherited the wording. We do not decide whether Jesus actually uttered the prayer or whether Luke or earlier tradition supplied it. The death itself is not the disputed proposition.",
+      "logical_analysis": "A prior text can explain a later textual match without supernatural foreknowledge. If Jesus consciously recited the psalm, the quotation may be historically authentic while requiring no advance prediction. If the account acquired the wording through tradition or literary composition, the narrative can match the psalm without independent verification of the exact utterance. Neither possibility proves fabrication, and the existence of alternatives does not disprove divine inspiration. It means the observed quotation is not a discriminating test of the claimant's predictive explanation. MP-077 and MP-093 concern the same death and must not be counted as independent event corroborations. MP-098–100 share the same psalm and are not assessed here.",
+      "counterargument": "A Christian reading may see Jesus as the paradigmatic righteous sufferer who takes the psalm into his own prayer and fulfills its deeper divine intention. Spurgeon's verse 5 notes quote Lange's prophetic-anticipation reading and Wordsworth's distinction between the psalmist seeking preservation and Christ entrusting himself to God through death. This is a coherent theological application, and Dochhorn's early Jewish reception argument makes the choice of prayer historically intelligible. Limburg also relates it to Stephen's death in Acts. A proponent could argue that authentic recitation itself manifests fulfillment. For predictive evidence, however, an additional case must establish that the earlier text anticipated this distinct future utterance and that the correspondence discriminates between divine foreknowledge and ordinary scriptural reception.",
+      "conclusion": "The Gospel's quotation of Psalm 31:5 is a positive textual correspondence and a meaningful Christian application of the ancient prayer. Predictive intent and independently verified fulfillment are not demonstrated; supernatural evidential value is not established. This assessment does not deny the historical possibility that Jesus spoke the words or the legitimacy of their religious use.",
+      "open_questions": [
+        "Claimant row 97 and contextual NRSVUE passages retrieved 2026-12-14; no linked expanded note.",
+        "Dochhorn publisher abstract and Doble chapter summary accessed, not the full works. Individual early Jewish witnesses and the history of the exact interpretation before Jesus require further research.",
+        "Greek and Hebrew text aids and an indexed variant note consulted; no independent manuscript collation or full critical apparatus review.",
+        "No exhaustive historical assessment of Jesus' last words or source relationship of all Passion traditions undertaken."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps31_text",
+        "ps31_luke",
+        "ps31_hebrew",
+        "ps31_lxx",
+        "ps31_luke_greek",
+        "ps31_limburg",
+        "ps31_dochhorn",
+        "ps31_doble",
+        "ps31_spurgeon",
+        "ps31_mark",
+        "ps31_matthew"
+      ]
+    },
+    "related_claims": [
+      "MP-077",
+      "MP-093",
+      "MP-098",
+      "MP-099",
+      "MP-100"
+    ],
+    "reviewed_on": "2026-12-14"
   },
   {
     "id": "MP-098",
