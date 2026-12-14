@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-100",
+  "figures": [
+    {
+      "id": "mp-100-speaker-and-taunt-comparison",
+      "section": "logical_analysis",
+      "title": "Same themes, different speakers: prayer versus mockery",
+      "caption": "The comparison identifies a closer textual parallel in Psalm 22:8, not independent historical proof of Matthew's reported utterance.",
+      "description": "Three passages are compared by speaker, addressee and speech act. Psalm 31 is the sufferer's prayer; Psalm 22 and Matthew contain hostile challenges to divine rescue.",
+      "source_ids": [
+        "ps31_text",
+        "ps31_interlinear",
+        "ps22_text",
+        "ps22_matt",
+        "ps31_taunt_greek",
+        "ps31_taunt_comment"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Passage",
+        "Speaker and addressee",
+        "Speech act and correspondence"
+      ],
+      "rows": [
+        [
+          "Psalm 31:14–15 (MP-100)",
+          "Distressed speaker addressing God",
+          "First-person trust and plea for protection; not a taunt."
+        ],
+        [
+          "Psalm 22:7–8 (MP-080)",
+          "Mockers speaking about the distressed person",
+          "Hostile third-person challenge to God's deliverance; closer parallel."
+        ],
+        [
+          "Matthew 27:43 (both entries)",
+          "Opponents mocking Jesus",
+          "Third-person challenge to God's rescue; the same reported utterance is cited twice."
+        ]
+      ]
+    }
+  ]
+}
