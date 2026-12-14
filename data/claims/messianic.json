@@ -18061,7 +18061,7 @@
     "source_group": "messianic",
     "source_number": 101,
     "title": "Preservation of Jesus' bones",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Preservation of Jesus' bones.",
+    "source_claim_summary": "Entry 101 presents Psalm 34:20 as predicting the preservation of Jesus' bones and cites John 19:31–36. The row contains no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -18075,16 +18075,184 @@
         "url": "https://www.biblegateway.com/passage/?search=John+19%3A31-36&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment",
+        "scope_expansion",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The psalm praises deliverance and instructs its audience in righteous living. Verse 20 is a general assurance of divine protection, not an independently established prediction of a future Messiah's execution or postmortem treatment.",
+            "source_ids": [
+              "pass_ps34",
+              "ps34_net",
+              "ps34_langknecht"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The ancient Psalter precedes Christianity; its Greek translation belongs to the pre-Christian scriptural tradition. The exact date of the poem and of individual witnesses is not established here. Temporal priority does not show a prior Jesus-specific interpretation.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps34_lxx"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The preservation of bones is concrete, but the referent in context is the righteous generally, not a particular future Messiah. No death, execution, intervention by soldiers, or timing is specified.",
+            "source_ids": [
+              "pass_ps34",
+              "ps34_hebrew",
+              "ps34_lxx",
+              "ps34_john"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The physical claim is testable in principle, and a literal general guarantee of no broken bones would be vulnerable to counterexamples if righteousness were defined independently. But the catalogue's narrower future messianic reading is not independently constrained by the text. A spiritual reading requires distinct tests and cannot count mere non-breakage as proof of rescue.",
+            "source_ids": [
+              "pass_ps34",
+              "ps34_net",
+              "ps34_langknecht",
+              "ps34_john"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John reports that the soldiers did not break Jesus' legs and asserts testimony from someone who saw the events. Independent evidence of execution does not corroborate this detail, establish the witness identity or verify the state of all bones. The report is historically possible.",
+            "source_ids": [
+              "ps34_john",
+              "pass_tac"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The reported omission of leg-breaking is a genuine limited physical correspondence. Psalm 34 promises rescue from afflictions, whereas John reports death; the full contextual assurance is not established by this detail. Ultimate vindication is a further theological interpretation requiring separate evidence.",
+            "source_ids": [
+              "pass_ps34",
+              "ps34_john",
+              "ps34_net",
+              "ps30_cor"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The exact detail is more concrete than general persecution motifs, but no distinctive prior prediction of a particular person's death is specified. John supplies an ordinary reason for the reported omission: Jesus was already dead. No justified historical baseline permits a numerical probability.",
+            "source_ids": [
+              "ps34_john",
+              "ps34_net",
+              "ps34_keener"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John explicitly presents the episode as fulfilling scripture, and the Greek verb corresponds to Psalm 34 in the Septuagint. Passover texts are also plausible sources. Jesus is not said to have directed the soldiers after death, but the degree of historical and reporting independence cannot be established; scriptural framing is not proof of invention.",
+            "source_ids": [
+              "ps34_john",
+              "ps34_lxx",
+              "ps34_john_greek",
+              "ps34_ubs",
+              "ps34_keener"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-027, MP-039 and MP-101 cite the identical Johannine passage; the first two repeat a ritual prohibition. Multiple intertexts may enrich an interpretation but cannot independently corroborate one report. Selecting preservation of bones without the surrounding rescue language also narrows the contextual claim after the event.",
+            "source_ids": [
+              "messianic",
+              "pass_ex",
+              "pass_num9",
+              "pass_ps34",
+              "ps34_john",
+              "ps34_net",
+              "ps34_wls"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 34:20 makes a concrete assurance concerning the righteous generally; it does not identify a future Messiah.",
+        "John explicitly frames the reported unbroken legs as scriptural fulfilment. Its Greek passive future verb matches Psalm 34 in the Septuagint, while Passover laws supply another plausible source.",
+        "The psalm's surrounding promises concern rescue from affliction; Jesus' death creates a contextual tension that Christian commentators themselves acknowledge.",
+        "John gives an ordinary reason for the soldiers' decision: Jesus was already dead. The asserted eyewitness testimony is positive narrative evidence, but independent attestation of this detail and the state of all bones are not established.",
+        "Three entries, MP-027, MP-039 and MP-101, cite the same passage and reported physical circumstance. They are not three independent historical confirmations."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 34",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+34&version=NRSVUE"
+        },
+        {
+          "reference": "John 19:31–37",
+          "url": "https://www.biblegateway.com/passage/?search=John+19%3A31-37&version=NRSVUE"
+        },
+        {
+          "reference": "Exodus 12",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+12&version=NRSVUE"
+        },
+        {
+          "reference": "Numbers 9",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+9&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 34 celebrates divine rescue and teaches its audience the fear of YHWH. Verses 19–20 affirm protection of the righteous despite their afflictions, including preservation of their bones. John 19:31–36 reports that soldiers did not break Jesus' legs because he was already dead and presents this detail as fulfilment of scripture. A physical and verbal correspondence is real; its predictive significance is the question.",
+      "literary_historical_context": "Psalm 34 is an alphabetic psalm combining thanksgiving, instruction and assurances of divine protection. Its superscription associates it with David's escape, but does not establish a precise date or author. Verses 4–7 recount or generalize deliverance; verses 11–14 teach an audience how to live; verses 15–22 contrast righteous people and evildoers. The surrounding statements concern God's care for the righteous, rather than a single future messianic sufferer. Langknecht recognizes the concrete bone promise and the tension between general retribution language and actual suffering. The NRSVUE text and later Jewish commentary likewise situate the assurance within divine care for the righteous. The later commentary is not evidence of pre-Christian interpretation.",
+      "original_language": "English Psalm 34:20 is Hebrew 34:21 and Greek Psalm 33:21. Hebrew shomer (שֹׁמֵר) is a Qal participle, expressing guarding or characteristic protection; nishbarah (נִשְׁבָּרָה) is a Niphal perfect feminine singular referring to a bone being broken. The singular possessor is connected with the righteous person in the preceding verse. The Greek psalm uses plural possessors in its statement about the righteous and concludes with οὐ συντριβήσεται (will not be broken). John 19:36 uses the same negative passive future verb but has a singular bone and possessor. Keener notes that Greek Exodus 12:46 and Numbers 9:12 have the singular bone but active verbs directed to observers. The two sets of parallels make a composite or convergent scriptural reference plausible, without establishing exactly which text John used or how the wording developed. No critical manuscript collation is claimed.",
+      "interpretation": "Three readings must be distinguished. The original psalm expresses divine protection of righteous people, with a concrete physical image. A literal universal guarantee of unbroken bones would be empirically vulnerable if its scope and the definition of righteousness were independently specified; a poetic or wisdom-like assurance does not entail that every righteous person is exempt from injury. Christian typology can identify Jesus as the paradigmatic righteous sufferer and link his preservation to the psalm. John also presents him in a Passover setting, making the ritual texts plausible intertexts. UBS translation commentary favors the Passover reference in context, while the shared passive verb supports the relevance of the psalm. Neither a single source nor a composite quotation establishes a prior Jesus-specific prediction. Modern editorial cross-references are not three separate quotations by John.",
+      "empirical_verification": "John 19:35 explicitly claims testimony from someone who saw the events; that is relevant evidence and should not be dismissed because it is religious. The witness's identity, independence and reliability for this specific observation are not established here. Independent historical evidence for Jesus' execution under Pilate does not independently attest the soldiers' decision or all of Jesus' bones. The narrative specifically reports that the legs were not broken; its fulfilment formula generalizes the result to bones. The text gives the ordinary explanation that the soldiers found him already dead. No numerical estimate of the frequency of comparable omissions is justified by this batch. The report is not disproved; independent confirmation of the narrower physical detail and the broader promise of deliverance remains incomplete.",
+      "logical_analysis": "A single reported event can be interpreted through several earlier texts, but that does not make the evidence independent. MP-027 and MP-039 are versions of the same recurring Passover prohibition; MP-101 uses a distinct psalmic assurance, yet all three cite John 19:31–36. The earlier texts differ in genre and referent. The exact Greek verb is relevant to identifying John's literary source but does not independently attest the event. In addition, the psalm's protection language is broader than an intact skeleton. A claim of comprehensive divine rescue cannot be inferred merely from one preserved bodily feature when the narrative describes the person's death. If the promise is understood as spiritual or eschatological rescue, that interpretation needs separate grounds and cannot simultaneously use the isolated physical detail as a complete test.",
+      "counterargument": "A strong Christian argument is that the physical detail is unusually concrete, Jesus could not control the soldiers' conduct after his death, and John explicitly asserts eyewitness testimony. The psalm's Greek verb matches John closely, while the Passover context allows a rich dual reading. The NET notes acknowledge the tension with the original physical protection promise and propose that the unbroken bones symbolize ultimate divine vindication through resurrection. That is a serious canonical interpretation and should not be caricatured as simple error. But the alleged resurrection and its theological meaning require independent assessment (MP-073 and MP-096); the preservation of bones does not establish them. The ordinary reason for the soldiers' action is given in the Gospel itself, and the original psalm does not constrain a future messianic execution. Typological coherence, authentic historical detail and predictive evidence remain distinct.",
+      "conclusion": "Psalm 34:20 and John 19:36 have a meaningful literary and limited physical correspondence. The psalm's general assurance of divine protection is not independently established as a specific forecast of Jesus' death, and the reported unbroken legs do not independently verify every bone or the wider rescue claim. Predictive fulfilment and supernatural evidential value are not demonstrated. This does not deny the possible historicity of the detail or the legitimacy of Christian typology.",
+      "open_questions": [
+        "Claimant entry 101 and full NRSVUE Psalm 34, John 19:31–37, Exodus 12 and Numbers 9 retrieved 2026-12-14; no linked expanded note in entry 101.",
+        "Greek Psalm and John text and variant note accessed; Hebrew morphology and Keener's Greek comparison consulted through indexed excerpts. No manuscript collation or exhaustive source-critical study.",
+        "UBS, Keener, Wisconsin Lutheran Seminary and later Jewish commentary consulted through indexed excerpts; underlying full scholarly works and original referenced commentaries not independently reviewed.",
+        "No independent evidence of the exact leg-breaking decision or quantified historical baseline established. The exact source combination of John 19:36 remains uncertain."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "pass_ps34",
+        "pass_ex",
+        "pass_num9",
+        "pass_j19",
+        "pass_tac",
+        "pass_bonesnet",
+        "ps16_acts2",
+        "ps30_cor",
+        "ps34_john",
+        "ps34_hebrew",
+        "ps34_lxx",
+        "ps34_john_greek",
+        "ps34_net",
+        "ps34_langknecht",
+        "ps34_ubs",
+        "ps34_keener",
+        "ps34_wls",
+        "ps34_rashi"
+      ]
+    },
+    "related_claims": [
+      "MP-027",
+      "MP-039",
+      "MP-026",
+      "MP-073",
+      "MP-096"
+    ],
+    "reviewed_on": "2026-12-14"
   },
   {
     "id": "MP-102",
