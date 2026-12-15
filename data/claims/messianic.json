@@ -18259,7 +18259,7 @@
     "source_group": "messianic",
     "source_number": 102,
     "title": "False testimony against Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: False testimony against Jesus.",
+    "source_claim_summary": "Entry 102 associates Psalm 35:11 with false witnesses against Jesus, citing Matthew 26:59. The row contains no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -18273,23 +18273,164 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A59&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The verse describes hostile witnesses confronting the speaker in a lament requesting divine vindication. It is not framed as a forecast of another person's future trial.",
+            "source_ids": [
+              "ps35_text",
+              "ps35_ubs"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 35 belongs to the pre-Christian Psalter. The exact date and occasion of the poem are uncertain; temporal priority does not establish a prior Jesus-specific interpretation.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps35_text"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Hostile testimony is a concrete type of wrong, but no future Messiah, charge, council, location or date is specified.",
+            "source_ids": [
+              "ps35_text",
+              "ps35_ubs",
+              "ps35_mt"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "False testimony can be assessed if the allegations and evidence are available, but this passage provides no independently identified future defendant or prospective test.",
+            "source_ids": [
+              "ps35_text",
+              "ps35_mt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew reports that false witnesses came forward; Mark supplies a closely related account. The shared literary tradition does not independently establish the proceedings or falsity of each allegation.",
+            "source_ids": [
+              "ps35_mt",
+              "ps35_mk",
+              "ps35_trial"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The shared judicial hostility motif is genuine. The older passage describes an existing dispute, and its surrounding details of earlier beneficence and requests for rescue are not demonstrated by the trial report. No original future messianic conditions are established.",
+            "source_ids": [
+              "ps35_text",
+              "ps35_mt",
+              "ps35_mk"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "False accusations in disputes are a recurring human phenomenon. No unusual predictive constraints or justified historical frequency estimate are supplied.",
+            "source_ids": [
+              "ps35_ubs",
+              "ps35_trial"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew's trial account closely follows Mark. Neither explicitly cites Psalm 35:11; scriptural shaping is possible but direct dependence on this psalm or deliberate fabrication is not established.",
+            "source_ids": [
+              "ps35_mt",
+              "ps35_mk",
+              "ps35_trial"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue selects a fitting fragment of a lament after the event. The surrounding relationship with former beneficiaries is not verified, and several catalogue entries reuse the same trial narrative. Thematic resemblance is not independent prediction.",
+            "source_ids": [
+              "messianic",
+              "ps35_text",
+              "ps35_mt",
+              "ps35_christadelphian"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 35:11 genuinely concerns hostile or false witnesses, according to the Hebrew expression and its judicial context.",
+        "Matthew 26:59 describes a search for false testimony; verse 60 supplies the more direct narrative correspondence of witnesses actually appearing.",
+        "Mark's earlier parallel reports inconsistent testimony. Matthew and Mark are not automatically independent attestations.",
+        "The psalm describes the speaker's own dispute and asks for vindication; no future messianic trial is specified."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 35",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+35&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26:57–68",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A57-68&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14:53–65",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A53-65&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 35:11 describes hostile witnesses who confront the speaker with accusations he does not recognize. Matthew 26:59 describes the council seeking false evidence against Jesus; verse 60 says witnesses came forward, followed by a temple accusation and questioning about Jesus' identity. Mark reports a parallel scene. There is a genuine judicial persecution motif in both.",
+      "literary_historical_context": "Psalm 35 is a first-person lament seeking God's intervention in a dispute. It combines images of pursuit, judicial hostility, prior kindness to the accusers, pleas for vindication and anticipated thanksgiving. The Davidic superscription is not an independent date or identification of the original crisis. Verses 11–16 are especially concerned with betrayal by people for whom the speaker previously cared. The Matthew narrative depicts a proceeding directed toward a death sentence. The St Andrews Encyclopaedia distinguishes the Gospel's literary portrait of injustice from reconstruction of the actual historical proceedings; it also notes the scholarly consensus that Matthew used Mark.",
+      "original_language": "The Hebrew edei ḥamas (עֵדֵי חָמָס) is literally a construct phrase linking witnesses with violence or wrongdoing. The UBS handbook treats it as hostile or false witnesses in a courtroom context. The questioning verb is imperfect and the speaker's denial of knowledge uses a perfect form; verbal aspect alone cannot turn the first-person complaint into a prediction of a different future defendant. The Hebrew text can describe malicious questioning, not only formally proven perjury. No detailed Greek trial-text collation was performed; the combined Greek passage request failed and the contextual NRSVUE accounts were retrieved individually.",
+      "interpretation": "The original reading is a sufferer seeking vindication from false or hostile accusations. Christian typology can identify a similar pattern in Jesus' trial. The actual catalogue claim cites Matthew 26:59, which reports a search for false evidence; verse 60 explicitly reports witnesses appearing and is a closer narrative match. Neither verse presents Psalm 35:11 as a direct quotation. The passage supplies no prospective grounds to identify the psalmist as Jesus rather than another distressed person.",
+      "empirical_verification": "Mark 14 and Matthew 26 present testimony as false and depict difficulties establishing a charge. This is relevant evidence about early Christian traditions, but Matthew's dependence on Mark restricts independent corroboration. The report of hostile testimony and the historicity or accuracy of each specific allegation are distinct questions. The trial narratives also differ in details of the temple accusation. No independent witness testimony or record of the proceedings was established in this review. A historical judicial dispute remains plausible; uncertainty about details is not proof of fiction.",
+      "logical_analysis": "A match between a complaint about false witnesses and a later account of false testimony can arise without prediction because this is a recognizable pattern in legal conflicts. The claim requires a separate argument that the earlier text anticipated the specific later defendant. The related literary evidence should not be multiplied as independent reports. The earlier lament also says the speaker treated the accusers kindly during illness; the Gospel trial account does not independently identify these witnesses as previous recipients of Jesus' healings. This is a contextual check on a proposed whole-psalm reading, not an arbitrary additional condition on a narrow quotation.",
+      "counterargument": "A Christian reading may see Jesus as the fullest realization of the righteous sufferer. Spurgeon recognizes both a Davidic situation and a Christological application. The Christadelphian commentary explicitly compares verse 11 with Mark 14:57 and suggests that later details in the psalm disclose previous kindness to Jesus' accusers. Such a coherent pattern is a serious interpretive alternative. But the trial narrative does not independently document that those witnesses had been healed, and using the psalm to infer the missing detail would not verify its fulfilment. Literary or theological coherence does not establish prospective specificity or reporting independence.",
+      "conclusion": "The hostile-witness motif corresponds meaningfully, but the original lament is not independently established as a future messianic prediction. Predictive fulfilment and supernatural evidential value are not demonstrated. This does not deny the possibility of actual false testimony against Jesus.",
+      "open_questions": [
+        "Claimant entry 102 inspected 2026-12-15; no linked expanded note.",
+        "Contextual NRSVUE texts and UBS commentary retrieved; Hebrew morphology consulted through indexed sources. Combined Greek passage retrieval failed; no critical collation.",
+        "Historical details of the proceedings and falsity of each allegation remain unverified. No exhaustive study of the trial historiography undertaken.",
+        "Direct literary dependence on Psalm 35:11 is not established."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps35_text",
+        "ps35_heb",
+        "ps35_grohmann",
+        "ps35_spurgeon",
+        "ps35_heb11",
+        "ps35_mt",
+        "ps35_mk",
+        "ps35_ubs",
+        "ps35_trial",
+        "ps35_christadelphian"
+      ]
+    },
+    "related_claims": [
+      "MP-103",
+      "MP-099",
+      "MP-106"
+    ],
+    "reviewed_on": "2026-12-15"
   },
   {
     "id": "MP-103",
     "source_group": "messianic",
     "source_number": 103,
     "title": "Unjustified hostility to Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Unjustified hostility to Jesus.",
+    "source_claim_summary": "Entry 103 presents Psalm 35:19 as predicting hatred of Jesus without cause, citing John 15:25. The row contains no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -18303,16 +18444,167 @@
         "url": "https://www.biblegateway.com/passage/?search=John+15%3A25&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The psalmist petitions God against people already described as unjustly hostile. John later applies the language to Jesus; that does not make the original petition a future prediction.",
+            "source_ids": [
+              "ps35_text",
+              "ps35_grohmann",
+              "ps35_jn"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 35 belongs to the pre-Christian Psalter. The exact date and occasion of the poem are uncertain; temporal priority does not establish a prior Jesus-specific interpretation.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps35_text"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The phrase denotes unjustified hostility but specifies no future Messiah or concrete episode, and the same expression occurs in Psalm 69:4.",
+            "source_ids": [
+              "ps35_text",
+              "ps35_ps69",
+              "ps35_lxx",
+              "ps35_lxx69"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Hostile acts can be investigated historically, but the absence of a justified cause requires independently specified moral and factual criteria. The psalm sets no prospective messianic test.",
+            "source_ids": [
+              "ps35_text",
+              "ps35_jn",
+              "ps35_jncomment"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Hostility toward Jesus is plausible and compatible with the trial traditions. John presents it as morally unjustified, but the universal absence of justifying reasons and the specific historical speech are not independently established.",
+            "source_ids": [
+              "ps35_jn",
+              "ps35_trial",
+              "ps35_jncomment"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "John closely reproduces the psalmic expression with a grammatical change. This is genuine textual correspondence, but the original prayer against enemies does not establish a future messianic outcome; moral innocence is not independently verified by the quotation.",
+            "source_ids": [
+              "ps35_text",
+              "ps35_jn",
+              "ps35_grohmann"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Unjust hostility is a recurring lament motif. The shared language and absence of distinct prospective constraints do not establish unusual predictive risk.",
+            "source_ids": [
+              "ps35_text",
+              "ps35_ps69",
+              "ps35_grohmann"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "John explicitly presents the language as scriptural fulfilment. Both Greek psalms supply the phrase; the exact source is disputed. This establishes textual reuse, not fabrication of the underlying hostility, and the quotation alone cannot independently verify its moral characterization.",
+            "source_ids": [
+              "ps35_jn",
+              "ps35_lxx",
+              "ps35_lxx69",
+              "ps35_jngreek",
+              "ps35_grohmann"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-103 and MP-122 invoke the same Gospel verse and parallel psalmic wording. The alternative quotation source and omitted context must be considered; these are not two independent confirmations. Inferring Jesus' complete innocence from the fulfilment assertion would assume a disputed premise.",
+            "source_ids": [
+              "messianic",
+              "ps35_text",
+              "ps35_ps69",
+              "ps35_jn",
+              "ps35_grohmann"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "John 15:25 explicitly applies scriptural language about hatred without cause to Jesus. The intertext is genuine.",
+        "Psalm 35:19 and Psalm 69:4 contain the same relevant Greek participial phrase; John changes it into a finite past-tense clause.",
+        "The original Psalm 35 passage is a petition against existing enemies, not a forecast of future hatred.",
+        "MP-122 cites Psalm 69:4 with exactly the same fulfilment verse. The source of John's expression is not uniquely determined, and the evidence is shared.",
+        "Historical hostility is distinct from the moral claim that it lacked justification. The latter cannot be established simply by quoting a text asserting it."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 35",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+35&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 69",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+69&version=NRSVUE"
+        },
+        {
+          "reference": "John 15:18–27",
+          "url": "https://www.biblegateway.com/passage/?search=John+15%3A18-27&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 35:19 asks God to prevent unjust enemies from gloating over the speaker. Psalm 69:4 contains the same hatred motif. John 15:25 places a modified scriptural quotation in Jesus' farewell discourse to interpret hostility against him and warn his disciples about persecution. The citation is explicitly meaningful, but the psalmic source and predictive significance remain distinct questions.",
+      "literary_historical_context": "Psalm 35 is an individual lament in which the speaker complains of betrayal and false accusations and appeals to God for justice. Verse 19 returns to the unjust hostility motif of verse 7. It is a petition against already described adversaries, not an oracle. John 15:18–27 connects Jesus' rejection to that of the disciples and interprets it within the Gospel's theological framework. Grohmann observes that the citation helps make the community's experience of hostility intelligible within God's plan. This is a literary and theological function, not independent documentation of every opponent's conduct or motive. The narrative should not be generalized into collective blame of Jewish people.",
+      "original_language": "Hebrew Psalm 35:19 uses sone'ai ḥinnam, referring to those who hate the first-person speaker without cause. Psalm 69:4 (Hebrew 69:5) contains the same expression. Greek Psalm 34:19 and Psalm 68:5 both use οἱ μισοῦντές με δωρεάν, a participial expression. John 15:25 uses ἐμίσησάν με δωρεάν, replacing the participle with an aorist finite verb. Grohmann highlights the shift from a petition about enemies to a statement about hatred; the original main request in Psalm 35 is omitted. Grohmann reports that Menken and Beasley-Murray favor Psalm 69 to varying degrees; these authors' original works were not independently consulted. The lexical echo is strong, but the identical shared phrase does not establish exclusive dependence on Psalm 35. No manuscript collation claimed.",
+      "interpretation": "The original psalm is a protest of innocence in a particular conflict, applicable to later sufferers. John explicitly identifies Jesus with this scriptural pattern; on a Christian reading, he embodies it in a uniquely complete way. The distinct historical claim that Jesus was hated and the moral claim that this hatred was without justification need separate assessment. John 15:19–24 supplies reasons for opposition within its own narrative (alienation, rejection of Jesus' words and works) while treating those reasons as morally inadequate. A cause in the explanatory sense is not the same as a justifying cause. Psalm 69:5 also acknowledges the speaker's wrongdoing; being unjustly accused in one dispute need not imply absolute sinlessness. The broader psalmic contexts do not independently establish Jesus' identity or moral perfection.",
+      "empirical_verification": "Early Christian narratives describe opposition to Jesus and his execution. Those accounts provide evidence of conflict, while the particular portrayal of the opponents' conduct and intentions requires source criticism. John 15 is a narrated discourse containing an explicit theological interpretation, not a collection of independently documented motives from each opponent. The absence of justified grounds cannot be verified solely from a party's assertion of innocence. This assessment does not imply that persecuting or executing Jesus was morally justified; it limits what the specific text establishes.",
+      "logical_analysis": "A genuine textual quotation does not itself constitute evidence of foreknowledge. The shared expression is readily available in two older laments. John makes a direct scriptural association, while MP-103 and MP-122 each treat it as a separate success. A single citation can evoke multiple texts but is not independent event confirmation. Further, if the claim that hatred was unjustified is inferred only from the premise that Jesus was the sinless Messiah, and then used to prove he was the Messiah, that inference would be circular. This is a conditional critique of the argument, not an assertion that the catalogue explicitly argues for sinlessness in that manner.",
+      "counterargument": "Ellicott recognizes that earlier sufferers experienced the same pattern while arguing that it reaches its fullest expression in Jesus as the sinless sufferer; Meyer likewise interprets the psalms typologically. Spurgeon and Bonar apply Psalm 35 to Christ while allowing a Davidic context. A Christian advocate can therefore accept nonexclusive original meaning and still affirm a divinely intended canonical fulfilment. John explicitly supports this theological reading. Its evidential limit is that the later attribution cannot by itself establish the prior predictive intention or the universal moral innocence required for an exclusive match. The unresolved choice between Psalm 35 and 69 strengthens the need to distinguish multiple intertexts from independent predictions.",
+      "conclusion": "John 15:25 presents a genuine modified scriptural quotation about unjust hostility; Psalm 35:19 and Psalm 69:4 are plausible backgrounds. The prior specific messianic prediction, independent verification of the full moral claim and supernatural evidential value are not established. The verdict does not deny actual hostility or dismiss Christian canonical interpretation.",
+      "open_questions": [
+        "Claimant entry 103 inspected 2026-12-15; no linked expanded note.",
+        "NRSVUE contexts retrieved; Psalm 35 Greek and John Greek accessed through indexed text, Psalm 69 Greek chapter retrieved. No independent manuscript collation.",
+        "Grohmann's relevant extracted PDF pages consulted, but screenshot retrieval failed. Menken and Beasley-Murray known here only through Grohmann's discussion.",
+        "Exact source of the Johannine quotation, historicity of the speech and independent evaluation of particular opponents' motives remain uncertain."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps35_text",
+        "ps35_heb",
+        "ps35_grohmann",
+        "ps35_spurgeon",
+        "ps35_ps69",
+        "ps35_jn",
+        "ps35_lxx",
+        "ps35_lxx69",
+        "ps35_jngreek",
+        "ps35_jncomment",
+        "ps35_trial"
+      ]
+    },
+    "related_claims": [
+      "MP-102",
+      "MP-122",
+      "MP-099"
+    ],
+    "reviewed_on": "2026-12-15"
   },
   {
     "id": "MP-104",
