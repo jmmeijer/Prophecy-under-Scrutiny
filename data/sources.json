@@ -4529,5 +4529,85 @@
     "title": "Chabad — Tehillim (Psalms), chapter 34, with Rashi",
     "url": "https://www.chabad.org/torah-texts/16255/Tanakh-The-Hebrew-Bible/Ketuvim-Scriptures/Tehillim-Psalms/Chapter-34",
     "access_note": "Indexed text and commentary consulted; the Holy One guards the bones, in context of the righteous. Later Jewish reception, not a pre-Christian witness."
+  },
+  "ps35_text": {
+    "title": "Psalm 35 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+35&version=NRSVUE",
+    "access_note": "Full chapter and surrounding context retrieved 2026-12-15."
+  },
+  "ps35_mt": {
+    "title": "Matthew 26:57–68 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A57-68&version=NRSVUE",
+    "access_note": "Passage and footnotes retrieved; search for testimony, temple accusation and subsequent verdict."
+  },
+  "ps35_mk": {
+    "title": "Mark 14:53–65 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A53-65&version=NRSVUE",
+    "access_note": "Passage retrieved; false testimony, disagreements and high priest's questioning."
+  },
+  "ps35_jn": {
+    "title": "John 15:18–27 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+15%3A18-27&version=NRSVUE",
+    "access_note": "Passage, footnote and editorial cross-references retrieved; farewell discourse, reasons for hostility and explicit fulfilment formula."
+  },
+  "ps35_ps69": {
+    "title": "Psalm 69 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+69&version=NRSVUE",
+    "access_note": "Full chapter retrieved; parallel hatred language, speaker's admission of wrongdoing, and appeal for rescue."
+  },
+  "ps35_heb": {
+    "title": "OpenBible.info — Psalm 35 ASV Hebrew interlinear",
+    "url": "https://openbible.info/labs/asv-interlinear/Ps.35",
+    "access_note": "Indexed Hebrew alignment consulted; not a critical apparatus."
+  },
+  "ps35_heb11": {
+    "title": "Knowing Jesus — Psalm 35:11 Hebrew interlinear",
+    "url": "https://www.knowing-jesus.com/interlinear/psalms/35/11",
+    "access_note": "Indexed morphology consulted; construct witnesses of violence, imperfect questioning, perfect knowing."
+  },
+  "ps35_lxx": {
+    "title": "German Bible Society — Septuaginta Psalm 34 (English Psalm 35)",
+    "url": "https://www.die-bibel.de/en/bible/LXX/PSA.34",
+    "access_note": "Indexed Greek verse 19 consulted; no independent manuscript collation."
+  },
+  "ps35_lxx69": {
+    "title": "German Bible Society — Septuaginta Psalm 68 (English Psalm 69)",
+    "url": "https://www.die-bibel.de/en/bible/LXX/PSA.68",
+    "access_note": "Full Greek text retrieved; verse 5 phrase and surrounding confession in verse 6."
+  },
+  "ps35_jngreek": {
+    "title": "Bible Hub — John 15:25 Greek Text Analysis",
+    "url": "https://www.biblehub.com/text/john/15-25.htm",
+    "access_note": "Indexed Greek text consulted; no independent collation."
+  },
+  "ps35_ubs": {
+    "title": "Robert G. Bratcher and William D. Reyburn — A Handbook on the Book of Psalms (UBS, 1991), Psalm 35:11–12",
+    "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-3511-3512/",
+    "access_note": "Full relevant translation commentary retrieved; Hebrew hostile witnesses and judicial questioning."
+  },
+  "ps35_grohmann": {
+    "title": "Marianne Grohmann — Jewish and Christian Approaches to Psalm 35, especially pp. 26–27",
+    "url": "https://ub01.uni-tuebingen.de/xmlui/bitstream/handle/10900/148268/Grohmann_058.pdf",
+    "access_note": "Relevant extracted text consulted, including comparison with Psalm 69 and John; page-image retrieval failed, so no independent visual verification of Greek typography. Menken and Beasley-Murray positions accessed only as reported by Grohmann."
+  },
+  "ps35_trial": {
+    "title": "St Andrews Encyclopaedia of Theology — The Trial and Death of Jesus",
+    "url": "https://www.saet.ac.uk/Christianity/TrialandDeathofJesus",
+    "access_note": "Relevant full-text paragraphs retrieved; Synoptic relationships, literary representation of unjust proceedings, and historical source limitations."
+  },
+  "ps35_spurgeon": {
+    "title": "Charles H. Spurgeon — Treasury of David, Psalm 35",
+    "url": "https://archive.spurgeon.org/treasury/ps035.php",
+    "access_note": "Relevant exposition and notes retrieved; Davidic context and Christian spiritual reading, including Andrew Bonar."
+  },
+  "ps35_christadelphian": {
+    "title": "Christadelphian Books — Bible Commentary, Psalm 35",
+    "url": "https://christadelphianbooks.org/agora/comm/19_psa/psaa36.html",
+    "access_note": "Verse 11–14 comments retrieved; explicitly connects hostile witnesses to Mark and proposes additional Christological correspondences."
+  },
+  "ps35_jncomment": {
+    "title": "John 15:25 — Ellicott, Meyer and other historical Christian commentators, Bible Hub",
+    "url": "https://biblehub.com/commentaries/john/15-25.htm",
+    "access_note": "Relevant full entries retrieved; alternatives Psalm 35 and 69, typological interpretation, and moral innocence argument."
   }
 }
