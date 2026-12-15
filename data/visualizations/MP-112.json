@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-112",
+  "figures": [
+    {
+      "id": "mp-112-psalm41-quotation-context",
+      "section": "original_language",
+      "title": "What John retains and omits from Psalm 41",
+      "caption": "The comparison identifies a genuine textual reuse, not a verified historical sequence. Advance knowledge does not logically exclude every form of trust.",
+      "description": "Compare the source lament and John's selected quotation with the Gospel's narrative characterization.",
+      "source_ids": [
+        "ps41_text",
+        "ps41_john",
+        "ps41_j6",
+        "ps41_hebrew",
+        "ps41_lxx",
+        "ps41_greekjohn",
+        "ps41_guzik"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Feature",
+        "Psalm 41:9",
+        "John 13 and 6"
+      ],
+      "rows": [
+        [
+          "Relationship",
+          "Close associate, explicitly trusted",
+          "Judas is an insider; trust clause not quoted"
+        ],
+        [
+          "Meal",
+          "Shared bread",
+          "Bread imagery retained; Judas receives a piece"
+        ],
+        [
+          "Betrayal",
+          "Heel metaphor, experienced hostility",
+          "Heel metaphor retained and applied to impending betrayal"
+        ],
+        [
+          "Prior knowledge",
+          "Speaker describes previous trust",
+          "Jesus portrayed as knowing betrayal beforehand"
+        ],
+        [
+          "Wider context",
+          "Prayer for healing and confession of sin",
+          "Not part of the selected quotation"
+        ]
+      ]
+    }
+  ]
+}
