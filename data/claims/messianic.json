@@ -24892,7 +24892,7 @@
     "source_group": "messianic",
     "source_number": 186,
     "title": "Succession to David's throne",
-    "source_claim_summary": "The catalogue claims inheritance of david's throne; cites Luke 1:32. Catalogue rows 177–188 contain no linked expanded notes.",
+    "source_claim_summary": "Catalogue entry 186 claims inheritance of David's throne, citing Luke 1:32. The row contains no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -24924,19 +24924,16 @@
         "criteria": {
           "P1": {
             "status": "satisfied",
-            "reason": "The oracle explicitly anticipates Davidic rule and establishment of the kingdom, although the specific king is disputed.",
+            "reason": "A Davidic royal office and kingdom are genuinely anticipated; the original king and horizon remain uncertain.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx"
+              "is186_wlc",
+              "is179_samuel"
             ]
           },
           "P2": {
             "status": "satisfied",
-            "reason": "The complete Isaiah scroll is pre-Christian (approximately 125 BCE), and the passage belongs to an ancient royal oracle. No exact composition date or pre-Christian Jesus-specific identification is established.",
+            "reason": "The pre-Christian Isaiah textual tradition establishes priority to the alleged Jesus event, not the exact composition date or a Jesus-specific interpretation.",
             "source_ids": [
               "is9_scroll",
               "is9_scroll_date",
@@ -24945,116 +24942,69 @@
           },
           "P3": {
             "status": "satisfied",
-            "reason": "David's throne is an institutional and dynastic referent, even if a future restoration or heavenly application is debated.",
+            "reason": "The throne is a defined dynastic institution and authority over a kingdom, not just descent or a generic royal title.",
             "source_ids": [
+              "is186_wlc",
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_lk1",
-              "is9_j18",
-              "is9_crossley",
-              "dc_exile",
-              "dc_psalm89"
+              "is179_samuel"
             ]
           },
           "P4": {
             "status": "uncertain",
-            "reason": "Actual occupation of the historical throne is observable. Heavenly rule and indefinite future restoration lack the same public failure conditions.",
+            "reason": "Public office is testable; heavenly enthronement and future restoration require different evidence and no fixed future deadline is supplied.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_lk1",
-              "is9_j18",
-              "is9_crossley",
-              "dc_exile",
-              "dc_psalm89"
+              "is186_oliver",
+              "is186_howe",
+              "is186_acts1"
             ]
           },
           "F1": {
             "status": "not_satisfied",
-            "reason": "Luke announces a future throne; Jesus' historical occupation of the Davidic royal office is not established. Historical reconstruction places his death under Roman government.",
+            "reason": "Luke reports a promise, and public accession is absent from the historical evidence; Acts proclaims rather than independently verifies heavenly enthronement.",
             "source_ids": [
               "is9_lk1",
-              "is9_j18",
               "is9_crossley",
-              "dc_exile",
-              "dc_psalm89"
+              "ps16_acts2",
+              "is186_sweeney"
             ]
           },
           "F2": {
             "status": "not_satisfied",
-            "reason": "An announcement or descent claim is not accession. John distinguishes Jesus' kingdom from worldly origins; it does not report a Judean coronation.",
+            "reason": "Neither an heir designation nor the later heavenly interpretation demonstrates the public Davidic kingdom envisaged by Isaiah.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
               "is9_lk1",
-              "is9_j18",
-              "is9_crossley",
-              "dc_exile",
-              "dc_psalm89"
+              "is186_oliver",
+              "is186_howe"
             ]
           },
           "E1": {
             "status": "not_satisfied",
-            "reason": "Actual restoration of the Davidic monarchy would be substantive; naming a person king or promising a future throne is not the event.",
+            "reason": "Actual restoration with specified governance would be substantive; a repeated promise or interpretive attribution is not that outcome.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
               "is9_lk1",
-              "is9_j18",
-              "is9_crossley",
-              "dc_exile",
-              "dc_psalm89"
+              "dc_exile"
             ]
           },
           "E2": {
             "status": "not_satisfied",
-            "reason": "Luke's annunciation closely echoes existing royal expectations; it is not independent documentation of accession.",
+            "reason": "Acts openly interprets earlier royal texts; it is not independent confirmation of the metaphysical enthronement it proclaims.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_lk1",
-              "is9_j18",
-              "is9_crossley",
-              "dc_exile",
-              "dc_psalm89"
+              "ps16_acts2",
+              "is186_oliver",
+              "is186_howe"
             ]
           },
           "E3": {
             "status": "not_satisfied",
-            "reason": "The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113. An announcement or descent claim is not accession. John distinguishes Jesus' kingdom from worldly origins; it does not report a Judean coronation.",
+            "reason": "Related claims divide one royal expectation and reuse Luke's annunciation. Competing throne readings must remain separate from observed outcomes.",
             "source_ids": [
               "messianic",
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
               "is9_lk1",
-              "is9_j18",
-              "is9_crossley",
-              "dc_exile",
-              "dc_psalm89"
+              "is9_text",
+              "is186_oliver",
+              "is186_howe"
             ]
           }
         }
@@ -25065,7 +25015,10 @@
         "Luke 1:32 predicts that God will give Jesus David's throne.",
         "The oracle explicitly anticipates Davidic rule and establishment of the kingdom, although the specific king is disputed.",
         "An announcement or descent claim is not accession. John distinguishes Jesus' kingdom from worldly origins; it does not report a Judean coronation.",
-        "Actual restoration of the Davidic monarchy would be substantive; naming a person king or promising a future throne is not the event."
+        "Actual restoration of the Davidic monarchy would be substantive; naming a person king or promising a future throne is not the event.",
+        "Luke 1:32 is a future promise (dōsei), not an accession report.",
+        "Acts 2:30–36 presents a substantive resurrection-and-exaltation interpretation of the Davidic promise, while Christian interpreters differ on whether it means present Davidic enthronement.",
+        "Genealogical eligibility, actual enthronement and the exercise of royal government are separate conditions."
       ],
       "biblical_context": [
         {
@@ -25083,20 +25036,41 @@
         {
           "reference": "John 18:33–38",
           "url": "https://www.biblegateway.com/passage/?search=John+18%3A33-38&version=NRSVUE"
+        },
+        {
+          "reference": "2 Samuel 7:8–16",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+7%3A8-16&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 2:22–36",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A22-36&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1:6–11",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+1%3A6-11&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 19:11–27",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+19%3A11-27&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 3:21",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+3%3A21&version=NRSVUE"
         }
       ],
       "text_summary": "Luke 1:32 predicts that God will give Jesus David's throne. An announcement or descent claim is not accession. John distinguishes Jesus' kingdom from worldly origins; it does not report a Judean coronation.",
-      "literary_historical_context": "Isaiah 9:1–7 (Hebrew 8:23–9:6) moves from the humiliation of northern territories to relief from oppression, destruction of military equipment and a Davidic ruler maintaining justice and peace. The Assyrian setting is historically grounded: 2 Kings 15:29 describes the capture of Galilee and Naphtali; the Sennacherib Prism independently attests Hezekiah's encounter with Assyria in 701 BCE, not the oracle's exact date. Hays discusses Hezekiah and Josiah as plausible historical royal referents, without identifying either conclusively, and accepts a later Christian horizon. The USCCB notes that the child language may reflect accession rather than literal birth. Rashi identifies Hezekiah and takes several titles as descriptions of the God who names him; that is medieval reception, not proof of the original syntax. The oracle contains genuine prospective royal expectations alongside completed-action language. The pre-Christian Great Isaiah Scroll establishes textual priority of Isaiah, not Jesus-specific intent; individual letters were not collated here.",
-      "original_language": "Kisse David is David's throne, paired with kingdom and government. A throne can symbolize authority, but the explicit Davidic setting cannot simply be replaced by an unspecified heavenly domain without argument.",
-      "interpretation": "The oracle explicitly anticipates Davidic rule and establishment of the kingdom, although the specific king is disputed. David's throne is an institutional and dynastic referent, even if a future restoration or heavenly application is debated. An announcement or descent claim is not accession. John distinguishes Jesus' kingdom from worldly origins; it does not report a Judean coronation.",
-      "empirical_verification": "Luke announces a future throne; Jesus' historical occupation of the Davidic royal office is not established. Historical reconstruction places his death under Roman government.",
-      "logical_analysis": "Luke's annunciation closely echoes existing royal expectations; it is not independent documentation of accession. Actual restoration of the Davidic monarchy would be substantive; naming a person king or promising a future throne is not the event. The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113.",
-      "counterargument": "The Christian reading treats Jesus as the Davidic heir enthroned in heaven or destined to reign at his return. Such a distinction between earthly accession and heavenly authority is theologically meaningful; the latter needs independent evidence and the future outcome is not complete. Prior analyses of Davidic genealogy distinguish claimed descent from demonstrated dynastic eligibility.",
-      "conclusion": "The association is acknowledged, with genuine prospective elements distinguished from later interpretations. Complete Jesus-specific predictive fulfillment and supernatural evidential value are not established. An announcement or descent claim is not accession. John distinguishes Jesus' kingdom from worldly origins; it does not report a Judean coronation. This is not a claim that the underlying ordinary event or religious reading is impossible.",
+      "literary_historical_context": "Isaiah 9:1–7 (Hebrew 8:23–9:6) moves from the humiliation of northern territories to relief from oppression, destruction of military equipment and a Davidic ruler maintaining justice and peace. The Assyrian setting is historically grounded: 2 Kings 15:29 describes the capture of Galilee and Naphtali; the Sennacherib Prism independently attests Hezekiah's encounter with Assyria in 701 BCE, not the oracle's exact date. Hays discusses Hezekiah and Josiah as plausible historical royal referents, without identifying either conclusively, and accepts a later Christian horizon. The USCCB notes that the child language may reflect accession rather than literal birth. Rashi identifies Hezekiah and takes several titles as descriptions of the God who names him; that is medieval reception, not proof of the original syntax. The oracle contains genuine prospective royal expectations alongside completed-action language. The pre-Christian Great Isaiah Scroll establishes textual priority of Isaiah, not Jesus-specific intent; individual letters were not collated here.\n\nSecond-pass analysis: The older Davidic covenant in 2 Samuel 7:8–16 promises a successor, dynasty, temple and security of Israel. Isaiah 9:7 ties the throne to the kingdom it upholds in justice and peace; it does not merely describe the status of an heir. Zedekiah's removal at the destruction of Jerusalem in 587/586 BCE ended the historical Judahite monarchy (2 Kings 25; Sweeney). Psalm 89 itself voices the tension between perpetual promise and ruined throne. The history permits a later restoration hope, but does not support uninterrupted occupation. The original royal referent (Hezekiah, Josiah or an ideal ruler) remains uncertain; see MP-178 for the chronological difficulties. The Oxford Handbook's introduction recognizes transformation of royal ideals in later Isaiah; transformation of reception should not be equated automatically with the original prediction.",
+      "original_language": "Kisse David is David's throne, paired with kingdom and government. A throne can symbolize authority, but the explicit Davidic setting cannot simply be replaced by an unspecified heavenly domain without argument.\n\nSecond-pass analysis: The WLC has ʿal-kissēʾ Dāwid and wəʿal-mamlaktô (over David's throne and over his kingdom); ləhākîn and ûləsāʿădāh refer to establishing and sustaining the kingdom. A throne is a metonym for royal office, so the test need not be locating an ancient physical chair. The institutional, Davidic and public dimensions nevertheless remain material. The initial ləmarbēh reading is difficult (NRSVUE footnote; NET indexed note), but the reference to David and his kingdom is clear. Luke 1:32 uses dōsei, future active indicative of didōmi, with thronon Daueid as object: God will give the throne. Luke's father/ancestor designation expresses the narrative's Davidic claim, not independent genealogical verification.",
+      "interpretation": "The oracle explicitly anticipates Davidic rule and establishment of the kingdom, although the specific king is disputed. David's throne is an institutional and dynastic referent, even if a future restoration or heavenly application is debated. An announcement or descent claim is not accession. John distinguishes Jesus' kingdom from worldly origins; it does not report a Judean coronation.\n\nSecond-pass analysis: The claimant's exact evidence is Gabriel's announcement in Luke 1:32. The event narrated is an announcement; its content is future accession. Acts 2:29–36 gives a more substantive canonical argument: David's oath about his descendant is read alongside Psalm 16 and Psalm 110 as pointing to Jesus' resurrection and exaltation at God's right hand. Isaac Oliver argues that Luke presents an initial Davidic reign in heaven followed by earthly establishment at Jesus' return. This is stronger than treating Luke's infancy promise alone as fulfillment. Howe, in contrast, distinguishes classical dispensationalism (present heavenly session on the Father's throne; Davidic reign future) from progressive dispensationalism (already inaugurated Davidic rule). His accessible excerpt cites the future throne in Matthew 19:28; Luke 19:11–27 likewise responds to expectations of immediate kingdom and Acts 1:6–11 leaves Israel's restoration timing with the Father. Revelation 3:21 speaks of the Father's throne and Jesus' throne; it does not by itself settle whether the royal offices coincide. These are interpretive alternatives, not independent observations of enthronement.",
+      "empirical_verification": "Luke announces a future throne; Jesus' historical occupation of the Davidic royal office is not established. Historical reconstruction places his death under Roman government.\n\nSecond-pass analysis: The public accession claim has an observable condition: actual assumption of the Davidic governing office. Jesus' execution under Roman authority and the absence of an attested restoration during his lifetime do not document that condition. His putative lineage is separately evaluated in MP-051, MP-054, MP-056–057 and MP-064; even granting descent would not establish accession. Acts is evidence that early Christians proclaimed resurrection and exaltation, not independent verification of a heavenly enthronement. A heavenly reign cannot simply be presumed false because it is not publicly measurable; its occurrence is unestablished by these sources.",
+      "logical_analysis": "Luke's annunciation closely echoes existing royal expectations; it is not independent documentation of accession. Actual restoration of the Davidic monarchy would be substantive; naming a person king or promising a future throne is not the event. The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113.\n\nSecond-pass analysis: Keep four propositions separate: (1) a Davidic promise is repeated; (2) a particular heir qualifies; (3) the heir takes office; (4) the resulting kingdom operates as specified. Neither (1) nor (2) entails (3) or (4). The catalogue cites Luke 1:32 for this claim and the next verse for MP-188, which are one speech and closely linked royal conditions. MP-180 and MP-185 likewise address authority and peace. Acts' explicit reuse of earlier royal scripture demonstrates theological interpretation; it does not establish fabrication or direct dependence of every line of Luke on Isaiah specifically. No earthly accession is documented, while a future public restoration is not excluded by an invented deadline.",
+      "counterargument": "The Christian reading treats Jesus as the Davidic heir enthroned in heaven or destined to reign at his return. Such a distinction between earthly accession and heavenly authority is theologically meaningful; the latter needs independent evidence and the future outcome is not complete. Prior analyses of Davidic genealogy distinguish claimed descent from demonstrated dynastic eligibility.\n\nSecond-pass analysis: A strong Christian case is that the Davidic throne signifies real authority rather than a literal chair; resurrection and enthronement at God's right hand inaugurate the promised kingship, with public restoration at the return. Oliver's analysis of Luke-Acts supports that reading. Alternatively, Howe's classical dispensationalist account regards Davidic occupancy as future and distinguishes it from current heavenly rule. Both readings can make coherent sense of elements of the NT, but they produce different present fulfillment conditions. Even if one grants the theological premises, future public restoration cannot be counted as a past occurrence. Neither reading independently verifies the resurrection-to-enthronement inference.",
+      "conclusion": "The association is acknowledged, with genuine prospective elements distinguished from later interpretations. Complete Jesus-specific predictive fulfillment and supernatural evidential value are not established. An announcement or descent claim is not accession. John distinguishes Jesus' kingdom from worldly origins; it does not report a Judean coronation. This is not a claim that the underlying ordinary event or religious reading is impossible.\n\nSecond-pass analysis: Retain interpretive extension / not demonstrated / not established. Credit the genuine predictive royal expectation and substantial canonical enthronement argument, without confusing a later announcement or theological status with documented exercise of Davidic rule.",
       "open_questions": [
         "Exact royal referent and composition history remain uncertain; Hebrew and Greek edition-level comparison only. Great Isaiah Scroll dating was checked through descriptions, not an independent collation.",
         "Catalogue rows 177–188 checked 2026-12-15, no linked expanded notes. NRSVUE individual passages retrieved; some supplementary sources were available only as indexed extracts or abstracts, as stated in source metadata.",
-        "A pre-Christian specifically Jesus-identifying reading and independently verified completion of all royal conditions were not located. Later Jewish and Christian interpretations are not treated as original intent by default."
+        "A pre-Christian specifically Jesus-identifying reading and independently verified completion of all royal conditions were not located. Later Jewish and Christian interpretations are not treated as original intent by default.",
+        "Second pass (2026-12-15): claimant rows and NRSVUE context rechecked. WLC/Nestle editions only, no original manuscript collation. NET and Oxford Handbook indexed extracts; Oliver and Liebermann abstracts; Howe partial article. No independent verification of heavenly enthronement, final judgment or endless duration."
       ],
       "source_ids": [
         "messianic",
@@ -25114,7 +25088,19 @@
         "is9_j18",
         "is9_crossley",
         "dc_exile",
-        "dc_psalm89"
+        "dc_psalm89",
+        "is186_wlc",
+        "is186_net7",
+        "is186_lkgreek",
+        "is186_acts1",
+        "is186_oliver",
+        "is186_howe",
+        "is186_lk19",
+        "is186_rev3",
+        "is186_sweeney",
+        "is187_oxisa",
+        "is179_samuel",
+        "ps16_acts2"
       ]
     },
     "related_claims": [
@@ -25142,7 +25128,7 @@
     "source_group": "messianic",
     "source_number": 187,
     "title": "Jesus exercises justice",
-    "source_claim_summary": "The catalogue claims just character and judgment; cites John 5:30. Catalogue rows 177–188 contain no linked expanded notes.",
+    "source_claim_summary": "Catalogue entry 187 describes Jesus' character as just, citing John 5:30. The row contains no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -25174,19 +25160,16 @@
         "criteria": {
           "P1": {
             "status": "satisfied",
-            "reason": "Justice and righteousness sustaining Davidic government are explicit prospective royal ideals.",
+            "reason": "The source anticipates just administration as a means of sustaining the Davidic kingdom.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx"
+              "is186_wlc",
+              "is187_oxisa"
             ]
           },
           "P2": {
             "status": "satisfied",
-            "reason": "The complete Isaiah scroll is pre-Christian (approximately 125 BCE), and the passage belongs to an ancient royal oracle. No exact composition date or pre-Christian Jesus-specific identification is established.",
+            "reason": "Pre-Christian Isaiah witnesses establish priority to the alleged event, not a pre-Christian identification with Jesus.",
             "source_ids": [
               "is9_scroll",
               "is9_scroll_date",
@@ -25195,87 +25178,63 @@
           },
           "P3": {
             "status": "uncertain",
-            "reason": "Just administration is a recognizable royal function, but standards and events for the proposed individual are not specified.",
+            "reason": "Royal justice has recognizable concrete manifestations, but the individual decisions and standards of the catalogue's character claim are unspecified.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
+              "is187_jer22",
+              "is187_liebermann",
               "is9_j5"
             ]
           },
           "P4": {
             "status": "uncertain",
-            "reason": "Actual decisions under a defined kingdom could be evaluated; divine justice claimed by the judge himself is not an independent test.",
+            "reason": "Public royal decisions could be tested against contextual standards; theological self-assessment and future divine judgment lack the same independent test.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_j5"
+              "is187_jer22",
+              "is9_j5",
+              "is187_jgreek"
             ]
           },
           "F1": {
             "status": "uncertain",
-            "reason": "John reports Jesus asserting that his judgment is just because he follows the sender's will. That does not independently demonstrate the justice of a reign.",
+            "reason": "John attests a claim to just judgment, not independently documented just administration; no comprehensive moral evaluation is attempted.",
             "source_ids": [
-              "is9_j5"
+              "is9_j5",
+              "is187_jgreek"
             ]
           },
           "F2": {
             "status": "not_satisfied",
-            "reason": "Personal or eschatological judgment is not identical to sustained just administration of David's kingdom.",
+            "reason": "The judgment attributed to Jesus is conceptually related but does not establish the public royal function specified in Isaiah.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
+              "is187_jer22",
               "is9_j5"
             ]
           },
           "E1": {
             "status": "not_satisfied",
-            "reason": "Just rule is a conventional ideal; a self-ascribed just character does not distinguish a predicted king from other claimants.",
+            "reason": "Royal justice is a widespread ideal; a generic favorable moral attribution is not a distinctive prospective event.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
+              "is187_liebermann",
+              "is187_sam8",
               "is9_j5"
             ]
           },
           "E2": {
             "status": "not_satisfied",
-            "reason": "A theological self-description is not independent corroboration of its own moral truth.",
+            "reason": "The claim's theological rationale depends on the sender's justice and delegated authority; self-attestation does not independently verify them.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_j5"
+              "is9_j5",
+              "is187_jgreek"
             ]
           },
           "E3": {
             "status": "not_satisfied",
-            "reason": "The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113. Personal or eschatological judgment is not identical to sustained just administration of David's kingdom.",
+            "reason": "The catalogue selects a broad personal trait from the common royal program; related justice claims cannot be counted as independent outcomes.",
             "source_ids": [
               "messianic",
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
+              "is187_liebermann",
               "is9_j5"
             ]
           }
@@ -25287,7 +25246,10 @@
         "John 5:30 asserts justice in Jesus' judgment and grounds it in the Father's will.",
         "Justice and righteousness sustaining Davidic government are explicit prospective royal ideals.",
         "Personal or eschatological judgment is not identical to sustained just administration of David's kingdom.",
-        "Just rule is a conventional ideal; a self-ascribed just character does not distinguish a predicted king from other claimants."
+        "Just rule is a conventional ideal; a self-ascribed just character does not distinguish a predicted king from other claimants.",
+        "The source describes justice and righteousness as the means of maintaining a kingdom, not merely a personal trait.",
+        "Jeremiah 22 concretizes the royal ideal through fair wages, defense of vulnerable people and avoidance of oppression.",
+        "John 5:30 predicates justice of Jesus' judgment and gives a theological justification; the broader discourse concerns delegated authority and resurrection."
       ],
       "biblical_context": [
         {
@@ -25301,20 +25263,29 @@
         {
           "reference": "John 5:19–30",
           "url": "https://www.biblegateway.com/passage/?search=John+5%3A19-30&version=NRSVUE"
+        },
+        {
+          "reference": "Jeremiah 22:13–17",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+22%3A13-17&version=NRSVUE"
+        },
+        {
+          "reference": "2 Samuel 8:15",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+8%3A15&version=NRSVUE"
         }
       ],
       "text_summary": "John 5:30 asserts justice in Jesus' judgment and grounds it in the Father's will. Personal or eschatological judgment is not identical to sustained just administration of David's kingdom.",
-      "literary_historical_context": "Isaiah 9:1–7 (Hebrew 8:23–9:6) moves from the humiliation of northern territories to relief from oppression, destruction of military equipment and a Davidic ruler maintaining justice and peace. The Assyrian setting is historically grounded: 2 Kings 15:29 describes the capture of Galilee and Naphtali; the Sennacherib Prism independently attests Hezekiah's encounter with Assyria in 701 BCE, not the oracle's exact date. Hays discusses Hezekiah and Josiah as plausible historical royal referents, without identifying either conclusively, and accepts a later Christian horizon. The USCCB notes that the child language may reflect accession rather than literal birth. Rashi identifies Hezekiah and takes several titles as descriptions of the God who names him; that is medieval reception, not proof of the original syntax. The oracle contains genuine prospective royal expectations alongside completed-action language. The pre-Christian Great Isaiah Scroll establishes textual priority of Isaiah, not Jesus-specific intent; individual letters were not collated here.",
-      "original_language": "Mishpat and tsedaqah in Isaiah concern judgment/justice and righteousness as the basis of royal administration. John uses judgment language but in a discourse of the Son's delegated authority and future resurrection.",
-      "interpretation": "Justice and righteousness sustaining Davidic government are explicit prospective royal ideals. Just administration is a recognizable royal function, but standards and events for the proposed individual are not specified. Personal or eschatological judgment is not identical to sustained just administration of David's kingdom.",
-      "empirical_verification": "John reports Jesus asserting that his judgment is just because he follows the sender's will. That does not independently demonstrate the justice of a reign.",
-      "logical_analysis": "A theological self-description is not independent corroboration of its own moral truth. Just rule is a conventional ideal; a self-ascribed just character does not distinguish a predicted king from other claimants. The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113.",
-      "counterargument": "A Christian can see Jesus exercising divine judgment already and at the final resurrection. That may express the ultimate royal ideal but future judgment and an actual just kingdom must be distinguished from an assertion of authority.",
-      "conclusion": "The association is acknowledged, with genuine prospective elements distinguished from later interpretations. Complete Jesus-specific predictive fulfillment and supernatural evidential value are not established. Personal or eschatological judgment is not identical to sustained just administration of David's kingdom. This is not a claim that the underlying ordinary event or religious reading is impossible.",
+      "literary_historical_context": "Isaiah 9:1–7 (Hebrew 8:23–9:6) moves from the humiliation of northern territories to relief from oppression, destruction of military equipment and a Davidic ruler maintaining justice and peace. The Assyrian setting is historically grounded: 2 Kings 15:29 describes the capture of Galilee and Naphtali; the Sennacherib Prism independently attests Hezekiah's encounter with Assyria in 701 BCE, not the oracle's exact date. Hays discusses Hezekiah and Josiah as plausible historical royal referents, without identifying either conclusively, and accepts a later Christian horizon. The USCCB notes that the child language may reflect accession rather than literal birth. Rashi identifies Hezekiah and takes several titles as descriptions of the God who names him; that is medieval reception, not proof of the original syntax. The oracle contains genuine prospective royal expectations alongside completed-action language. The pre-Christian Great Isaiah Scroll establishes textual priority of Isaiah, not Jesus-specific intent; individual letters were not collated here.\n\nSecond-pass analysis: The pairing of justice and righteousness in Isaiah 9:7 is a familiar royal ideal. 2 Samuel 8:15 applies the pair to David's administration; Jeremiah 22:13–17 contrasts oppressive royal building practices and unpaid labor with defending vulnerable people. These passages establish contextual meaning, not independent proof that David or another ruler always acted justly. Liebermann's peer-reviewed study, available here through its abstract, notes both widespread ancient Near Eastern parallels and contested interpretations of Davidic justice in Jeremiah and Ezekiel. The Oxford Handbook introduction specifically relates Isaiah 9 and 11 to just social and judicial administration for the poor. Accordingly, a moral evaluation is possible in principle through public decisions, distribution, protection and treatment of subjects; it need not assume a single modern political framework or invent a numerical score.",
+      "original_language": "Mishpat and tsedaqah in Isaiah concern judgment/justice and righteousness as the basis of royal administration. John uses judgment language but in a discourse of the Son's delegated authority and future resurrection.\n\nSecond-pass analysis: The WLC bəmishpāṭ ûviṣdāqāh uses the preposition b- with both nouns: by/with justice and righteousness. These modify the establishing and sustaining of the kingdom. The Greek of John 5:30, hē krisis hē emē dikaia estin, predicates just (dikaia, feminine singular adjective) of my judgment (krisis). The clause introduced by hoti supplies the claimed reason: the speaker seeks the will of the one who sent him. The lexical justice correspondence is meaningful. But a statement about one's judgment, even a genuine one, is not the same grammatical proposition as the exercise of sustained just government. No direct quotation of Isaiah 9 is stated.",
+      "interpretation": "Justice and righteousness sustaining Davidic government are explicit prospective royal ideals. Just administration is a recognizable royal function, but standards and events for the proposed individual are not specified. Personal or eschatological judgment is not identical to sustained just administration of David's kingdom.\n\nSecond-pass analysis: John 5:19–30 describes the Son's dependence on the Father, life-giving, entrusted judgment and future resurrection. The judgment may include present spiritual discrimination (v. 24) and future judgment (vv. 28–29); it is not merely a claim of being a kind person, nor is it a report of administering the Davidic kingdom. The original catalogue narrows the source to just character. A broad canonical reading may see divine judgment as the ultimate exercise of the royal ideal. That proposal requires distinguishing the personal moral claim, the activity of judging, the final eschatological event and the institutional royal function. A just ruler could exhibit a just character, but the reverse inference is not sufficient.",
+      "empirical_verification": "John reports Jesus asserting that his judgment is just because he follows the sender's will. That does not independently demonstrate the justice of a reign.\n\nSecond-pass analysis: John provides a report of Jesus' self-assessment and its theological rationale. This is evidence for the claim made in the narrative, not independent confirmation of the moral evaluation or a just reign. A historical assessment of Jesus' teaching and conduct would require explicit standards and specific evidence, including counterexamples; no such comprehensive assessment is attempted here. The future resurrection and judgment are not documented public outcomes. No inference is made that Jesus was unjust simply because fulfillment is not demonstrated.",
+      "logical_analysis": "A theological self-description is not independent corroboration of its own moral truth. Just rule is a conventional ideal; a self-ascribed just character does not distinguish a predicted king from other claimants. The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113.\n\nSecond-pass analysis: Following a sender's will entails just judgment only if the sender's will is just and the follower correctly implements it. Christian theology supplies these premises; the cited statement alone does not establish them independently. This is an evidential dependency, not an accusation that the speaker necessarily reasons in a formal circle. Royal justice was a widespread ideal before Christianity; generic moral praise is a low-specificity match unless particular actions are specified and evidenced. This claim also overlaps MP-009, MP-071, MP-194 and the throne/peace/duration conditions of Isaiah 9. Avoid demanding that a single verse name every action, but do not replace the original public function with an unbounded favorable character judgment.",
+      "counterargument": "A Christian can see Jesus exercising divine judgment already and at the final resurrection. That may express the ultimate royal ideal but future judgment and an actual just kingdom must be distinguished from an assertion of authority.\n\nSecond-pass analysis: The Christian interpretation can regard the Father-authorized judgment in John 5 as the deepest expression of just messianic rule and appeal to the larger Gospel portrayal of Jesus' deeds. If the proposed divine authority is granted, his judgment is theologically meaningful; the future final judgment could be part of a consummated royal kingdom. But the historical/evidential question is separate: the self-attestation neither verifies the moral premises nor documents the promised governing function. Deferring final judgment does not demonstrate its occurrence now.",
+      "conclusion": "The association is acknowledged, with genuine prospective elements distinguished from later interpretations. Complete Jesus-specific predictive fulfillment and supernatural evidential value are not established. Personal or eschatological judgment is not identical to sustained just administration of David's kingdom. This is not a claim that the underlying ordinary event or religious reading is impossible.\n\nSecond-pass analysis: Retain interpretive extension / not demonstrated / not established. Genuine lexical and thematic correspondence is granted. The shift from just royal administration to asserted just character/judgment is material; no blanket claim about Jesus' moral character is warranted.",
       "open_questions": [
         "Exact royal referent and composition history remain uncertain; Hebrew and Greek edition-level comparison only. Great Isaiah Scroll dating was checked through descriptions, not an independent collation.",
         "Catalogue rows 177–188 checked 2026-12-15, no linked expanded notes. NRSVUE individual passages retrieved; some supplementary sources were available only as indexed extracts or abstracts, as stated in source metadata.",
-        "A pre-Christian specifically Jesus-identifying reading and independently verified completion of all royal conditions were not located. Later Jewish and Christian interpretations are not treated as original intent by default."
+        "A pre-Christian specifically Jesus-identifying reading and independently verified completion of all royal conditions were not located. Later Jewish and Christian interpretations are not treated as original intent by default.",
+        "Second pass (2026-12-15): claimant rows and NRSVUE context rechecked. WLC/Nestle editions only, no original manuscript collation. NET and Oxford Handbook indexed extracts; Oliver and Liebermann abstracts; Howe partial article. No independent verification of heavenly enthronement, final judgment or endless duration."
       ],
       "source_ids": [
         "messianic",
@@ -25328,7 +25299,13 @@
         "is9_scroll_date",
         "is9_prism",
         "is9_kings",
-        "is9_j5"
+        "is9_j5",
+        "is186_wlc",
+        "is187_jer22",
+        "is187_sam8",
+        "is187_liebermann",
+        "is187_oxisa",
+        "is187_jgreek"
       ]
     },
     "related_claims": [
@@ -25344,7 +25321,8 @@
       "MP-186",
       "MP-188",
       "MP-071",
-      "MP-194"
+      "MP-194",
+      "MP-009"
     ],
     "reviewed_on": "2026-12-15"
   },
@@ -25353,7 +25331,7 @@
     "source_group": "messianic",
     "source_number": 188,
     "title": "Unending government of Jesus",
-    "source_claim_summary": "The catalogue claims government, throne and kingdom without end; cites Luke 1:33. Catalogue rows 177–188 contain no linked expanded notes.",
+    "source_claim_summary": "Catalogue entry 188 claims no end to Jesus' government, throne and kingdom, citing Luke 1:33. The row contains no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -25385,19 +25363,16 @@
         "criteria": {
           "P1": {
             "status": "satisfied",
-            "reason": "The text explicitly anticipates enduring Davidic authority and peace. Whether royal perpetuity is literal, idealizing or eschatological is disputed.",
+            "reason": "Enduring Davidic government and peace are genuinely anticipated, although the precise original horizon and royal referent are debated.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx"
+              "is186_wlc",
+              "is179_samuel"
             ]
           },
           "P2": {
             "status": "satisfied",
-            "reason": "The complete Isaiah scroll is pre-Christian (approximately 125 BCE), and the passage belongs to an ancient royal oracle. No exact composition date or pre-Christian Jesus-specific identification is established.",
+            "reason": "Isaiah's pre-Christian textual witnesses establish priority to Luke's alleged fulfillment, without establishing Jesus-specific intent.",
             "source_ids": [
               "is9_scroll",
               "is9_scroll_date",
@@ -25406,116 +25381,70 @@
           },
           "P3": {
             "status": "satisfied",
-            "reason": "The text specifies a continuing peaceful Davidic kingdom maintained by justice. The identity and precise scope of forever remain debated.",
+            "reason": "The royal domain, peace, justice and durability are material conditions; the exact sense of forever and commencement remains debated.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_lk1",
-              "is9_j18",
-              "is9_crossley",
-              "dc_exile",
-              "dc_psalm89"
+              "is186_wlc",
+              "is186_net7"
             ]
           },
           "P4": {
             "status": "uncertain",
-            "reason": "Historical interruption is observable; no finite period can establish endless duration, and a heavenly or still-future reign has different test conditions.",
+            "reason": "An end after a fixed commencement can disconfirm continuous rule; finite observation cannot establish infinity, and the deferred reading lacks a specified deadline.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_lk1",
-              "is9_j18",
-              "is9_crossley",
-              "dc_exile",
-              "dc_psalm89"
+              "is186_acts1",
+              "is188_cor15"
             ]
           },
           "F1": {
             "status": "not_satisfied",
-            "reason": "Luke announces a reign without end, not a completed or independently documented reign. The historical monarchy was interrupted centuries before Jesus.",
+            "reason": "The earthly dynasty was interrupted and no public reign of Jesus is independently documented; Luke's future promise and heavenly claims do not establish occurrence.",
             "source_ids": [
-              "is9_lk1",
-              "is9_j18",
-              "is9_crossley",
               "dc_exile",
-              "dc_psalm89"
+              "is186_sweeney",
+              "is9_lk1",
+              "is186_oliver"
             ]
           },
           "F2": {
             "status": "not_satisfied",
-            "reason": "The exact language is a strong literary correspondence but does not establish that the stipulated enduring government is in operation.",
+            "reason": "The repeated no-end language is strong textual correspondence but not proof of actual just and peaceful unending rule; Paul's transfer language also needs interpretation.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_lk1",
-              "is9_j18",
-              "is9_crossley",
-              "dc_exile",
-              "dc_psalm89"
+              "is188_lkgreek",
+              "is188_cor15",
+              "is188_jamieson"
             ]
           },
           "E1": {
             "status": "not_satisfied",
-            "reason": "A demonstrable restored, enduring just kingdom would be distinct; repeating its promise after the fact does not increase evidence of its occurrence.",
+            "reason": "A distinctive public restoration would be significant if documented, but promises and unverified future duration do not demonstrate that result.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
               "is9_lk1",
-              "is9_j18",
-              "is9_crossley",
-              "dc_exile",
-              "dc_psalm89"
+              "is186_oliver"
             ]
           },
           "E2": {
             "status": "not_satisfied",
-            "reason": "Luke's reuse of royal promise language is not independent occurrence evidence. A divine or future reign is a theological claim.",
+            "reason": "Luke and Acts articulate existing royal hopes; neither is independent observation of an endless heavenly reign.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
               "is9_lk1",
-              "is9_j18",
-              "is9_crossley",
-              "dc_exile",
-              "dc_psalm89"
+              "ps16_acts2",
+              "is186_oliver"
             ]
           },
           "E3": {
             "status": "not_satisfied",
-            "reason": "The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113. The exact language is a strong literary correspondence but does not establish that the stipulated enduring government is in operation.",
+            "reason": "Competing continuous, inaugurated and deferred readings must retain separate tests; repeated royal promises and shared conditions are not independent completed predictions.",
             "source_ids": [
               "messianic",
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
               "is9_lk1",
-              "is9_j18",
-              "is9_crossley",
-              "dc_exile",
-              "dc_psalm89"
+              "is186_howe",
+              "is188_cor15",
+              "is188_jamieson"
             ]
           }
         }
@@ -25526,7 +25455,10 @@
         "Luke 1:33 announces an unending reign over Jacob's house.",
         "The text explicitly anticipates enduring Davidic authority and peace. Whether royal perpetuity is literal, idealizing or eschatological is disputed.",
         "The exact language is a strong literary correspondence but does not establish that the stipulated enduring government is in operation.",
-        "A demonstrable restored, enduring just kingdom would be distinct; repeating its promise after the fact does not increase evidence of its occurrence."
+        "A demonstrable restored, enduring just kingdom would be distinct; repeating its promise after the fact does not increase evidence of its occurrence.",
+        "Isaiah links enduring government to endless peace and just rule, while Luke 1:33 repeats the expectation in future tense.",
+        "An unending duration cannot be established by any finite observation; a continuous earthly dynasty is contradicted by the historical interruption, but future restoration is a different claim.",
+        "Paul describes Christ handing over the kingdom to the Father; a Christian distinction between the mediatorial reign and enduring divine sovereignty deserves consideration."
       ],
       "biblical_context": [
         {
@@ -25544,20 +25476,33 @@
         {
           "reference": "John 18:33–38",
           "url": "https://www.biblegateway.com/passage/?search=John+18%3A33-38&version=NRSVUE"
+        },
+        {
+          "reference": "2 Samuel 7:8–16",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+7%3A8-16&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 2:22–36",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A22-36&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15:20–28",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A20-28&version=NRSVUE"
         }
       ],
       "text_summary": "Luke 1:33 announces an unending reign over Jacob's house. The exact language is a strong literary correspondence but does not establish that the stipulated enduring government is in operation.",
-      "literary_historical_context": "Isaiah 9:1–7 (Hebrew 8:23–9:6) moves from the humiliation of northern territories to relief from oppression, destruction of military equipment and a Davidic ruler maintaining justice and peace. The Assyrian setting is historically grounded: 2 Kings 15:29 describes the capture of Galilee and Naphtali; the Sennacherib Prism independently attests Hezekiah's encounter with Assyria in 701 BCE, not the oracle's exact date. Hays discusses Hezekiah and Josiah as plausible historical royal referents, without identifying either conclusively, and accepts a later Christian horizon. The USCCB notes that the child language may reflect accession rather than literal birth. Rashi identifies Hezekiah and takes several titles as descriptions of the God who names him; that is medieval reception, not proof of the original syntax. The oracle contains genuine prospective royal expectations alongside completed-action language. The pre-Christian Great Isaiah Scroll establishes textual priority of Isaiah, not Jesus-specific intent; individual letters were not collated here.",
-      "original_language": "The Hebrew emphasizes lasting peace and Davidic government from now onward, with le'olam expressing enduring duration. Royal hyperbole or restored dynastic legitimacy may differ from uninterrupted political rule.",
-      "interpretation": "The text explicitly anticipates enduring Davidic authority and peace. Whether royal perpetuity is literal, idealizing or eschatological is disputed. The text specifies a continuing peaceful Davidic kingdom maintained by justice. The identity and precise scope of forever remain debated. The exact language is a strong literary correspondence but does not establish that the stipulated enduring government is in operation.",
-      "empirical_verification": "Luke announces a reign without end, not a completed or independently documented reign. The historical monarchy was interrupted centuries before Jesus.",
-      "logical_analysis": "Luke's reuse of royal promise language is not independent occurrence evidence. A divine or future reign is a theological claim. A demonstrable restored, enduring just kingdom would be distinct; repeating its promise after the fact does not increase evidence of its occurrence. The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113.",
-      "counterargument": "Christians can hold that Jesus has inaugurated eternal heavenly rule and will manifest it at a future return, or that dynastic promise allows restoration after interruption. This avoids conflating the historical dynasty with heavenly rule; it also leaves the future manifestation unverified. No arbitrary deadline is imposed, and the judgment is not a categorical denial of a future outcome.",
-      "conclusion": "The association is acknowledged, with genuine prospective elements distinguished from later interpretations. Complete Jesus-specific predictive fulfillment and supernatural evidential value are not established. The exact language is a strong literary correspondence but does not establish that the stipulated enduring government is in operation. This is not a claim that the underlying ordinary event or religious reading is impossible.",
+      "literary_historical_context": "Isaiah 9:1–7 (Hebrew 8:23–9:6) moves from the humiliation of northern territories to relief from oppression, destruction of military equipment and a Davidic ruler maintaining justice and peace. The Assyrian setting is historically grounded: 2 Kings 15:29 describes the capture of Galilee and Naphtali; the Sennacherib Prism independently attests Hezekiah's encounter with Assyria in 701 BCE, not the oracle's exact date. Hays discusses Hezekiah and Josiah as plausible historical royal referents, without identifying either conclusively, and accepts a later Christian horizon. The USCCB notes that the child language may reflect accession rather than literal birth. Rashi identifies Hezekiah and takes several titles as descriptions of the God who names him; that is medieval reception, not proof of the original syntax. The oracle contains genuine prospective royal expectations alongside completed-action language. The pre-Christian Great Isaiah Scroll establishes textual priority of Isaiah, not Jesus-specific intent; individual letters were not collated here.\n\nSecond-pass analysis: Isaiah 9:7 is a single connected royal promise of authority, peace and a kingdom maintained in justice. Davidic dynastic perpetuity already appears in 2 Samuel 7:12–16. Psalm 89 juxtaposes this promise with the lament over a dishonored throne, and Judah's monarchy fell in 587/586 BCE. A continuous political dynasty from the historical oracle onward is not the observed history. Dynastic legitimacy, idealizing royal language, a restored monarchy and eschatological unending rule are distinct readings. The original text's present-oriented expression makes an indefinite shift of beginning date an interpretive question, not a textual given; the exact original horizon is disputed.",
+      "original_language": "The Hebrew emphasizes lasting peace and Davidic government from now onward, with le'olam expressing enduring duration. Royal hyperbole or restored dynastic legitimacy may differ from uninterrupted political rule.\n\nSecond-pass analysis: The WLC has ʾên-qēṣ (no end), over David's throne and kingdom, and mēʿattāh wəʿad-ʿôlām (from now and onward forever). The first word of the verse is textually difficult: the NET proposes a correction and NRSVUE flags uncertain Hebrew. This affects the precise rendering of growth/greatness, not the clear duration, Davidic and justice language. ʿÔlām can denote enduring or indefinite time depending on context; the additional no-end expression strengthens the durability claim, particularly for peace. Luke 1:33 uses future basileusei (he will reign) and ouk estai telos (there will be no end), with the house of Jacob as the object of rule. The strong conceptual correspondence is explicit; future grammar remains an announcement rather than a retrospective report of endless rule.",
+      "interpretation": "The text explicitly anticipates enduring Davidic authority and peace. Whether royal perpetuity is literal, idealizing or eschatological is disputed. The text specifies a continuing peaceful Davidic kingdom maintained by justice. The identity and precise scope of forever remain debated. The exact language is a strong literary correspondence but does not establish that the stipulated enduring government is in operation.\n\nSecond-pass analysis: Three readings need separate evaluation. (1) Continuous earthly rule from the historical oracle: the Babylonian interruption weighs against it. (2) Restoration after interruption or heavenly inauguration: Luke's wording and Acts' resurrection/exaltation argument support Christian reception, but inauguration is not equivalent to demonstrated unending reign and the public dimension remains unverified. (3) Future eschatological reign: no fixed calendar deadline is supplied, so absence of completion today is not a categorical disproof of that reading. Paul in 1 Corinthians 15:20–28 speaks of Christ reigning until enemies are subdued, handing over the kingdom to the Father and himself being subjected at the consummation. This raises a genuine interpretive tension with a claim of unchanging personal kingship forever. The word until does not necessarily mean cessation after the boundary, and a kingdom's continuity does not logically require unchanged administration. Jamieson's Christian scholarly reading distinguishes the Son's representative human, mediatorial role culminating in obedience from his divine identity. This supplies a defensible reconciliation without proving it is the only reading or that the royal outcome has occurred.",
+      "empirical_verification": "Luke announces a reign without end, not a completed or independently documented reign. The historical monarchy was interrupted centuries before Jesus.\n\nSecond-pass analysis: The text of Luke confirms that the promise was asserted about Jesus, not that it began to operate historically. There is no documented public Davidic government of Jesus continuing since his lifetime. A finite record, even if a public restoration occurred, could establish ongoing rule only up to the observation date, not literally endless future duration. Historical interruption before Jesus is evidence against an uninterrupted historical-dynasty reading, not a refutation of a separately justified future restoration. Paul's future destruction of death and final submission are not established as completed public events.",
+      "logical_analysis": "Luke's reuse of royal promise language is not independent occurrence evidence. A divine or future reign is a theological claim. A demonstrable restored, enduring just kingdom would be distinct; repeating its promise after the fact does not increase evidence of its occurrence. The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113.\n\nSecond-pass analysis: For an unending condition, a genuine end after the agreed starting point can disconfirm the claim, whereas finite continuation cannot prove infinity. If a promise is reinterpreted as indefinitely deferred or invisible regardless of what occurs, it loses discriminating evidential force. If it is instead defined as a particular future public restoration, onset and associated conditions can be tested, even while perpetual duration remains open. This distinction prevents treating either continuation or interruption as automatic success. The catalogue's MP-186 and MP-188 use consecutive verses in the same annunciation; Isaiah's throne, justice and peace constitute one connected royal expectation. The echo in Luke is literary/theological correspondence, not independent outcome data. No specific direct literary dependency beyond shared royal tradition is claimed.",
+      "counterargument": "Christians can hold that Jesus has inaugurated eternal heavenly rule and will manifest it at a future return, or that dynastic promise allows restoration after interruption. This avoids conflating the historical dynasty with heavenly rule; it also leaves the future manifestation unverified. No arbitrary deadline is imposed, and the judgment is not a categorical denial of a future outcome.\n\nSecond-pass analysis: An already/not-yet reading treats Jesus' resurrection and exaltation as inauguration, final public victory as future, and everlasting kingdom as divine rule in which the Son participates. Oliver supports this reading of Luke's Davidic profile. Jamieson offers a Trinitarian interpretation of Paul's final subjection as the completion of a representative human mission, not a denial of divine status. Alternatively, the classical dispensationalist position places Davidic rule in the future. These approaches show that 1 Corinthians 15 does not by itself prove a formal contradiction with Luke. Their evidential limitation is the absence of independent verification of the heavenly phase and of the final public outcome. A claim of eventual eternal government cannot be counted as already fulfilled merely because its promise is repeated.",
+      "conclusion": "The association is acknowledged, with genuine prospective elements distinguished from later interpretations. Complete Jesus-specific predictive fulfillment and supernatural evidential value are not established. The exact language is a strong literary correspondence but does not establish that the stipulated enduring government is in operation. This is not a claim that the underlying ordinary event or religious reading is impossible.\n\nSecond-pass analysis: Retain interpretive extension / not demonstrated / not established. Recognize strong literary correspondence and real prospective content. Distinguish historically interrupted monarchy, proposed heavenly inauguration, not-yet public restoration and literally unending duration. The historical mismatch is reading-specific; no arbitrary deadline or categorical metaphysical denial is imposed.",
       "open_questions": [
         "Exact royal referent and composition history remain uncertain; Hebrew and Greek edition-level comparison only. Great Isaiah Scroll dating was checked through descriptions, not an independent collation.",
         "Catalogue rows 177–188 checked 2026-12-15, no linked expanded notes. NRSVUE individual passages retrieved; some supplementary sources were available only as indexed extracts or abstracts, as stated in source metadata.",
-        "A pre-Christian specifically Jesus-identifying reading and independently verified completion of all royal conditions were not located. Later Jewish and Christian interpretations are not treated as original intent by default."
+        "A pre-Christian specifically Jesus-identifying reading and independently verified completion of all royal conditions were not located. Later Jewish and Christian interpretations are not treated as original intent by default.",
+        "Second pass (2026-12-15): claimant rows and NRSVUE context rechecked. WLC/Nestle editions only, no original manuscript collation. NET and Oxford Handbook indexed extracts; Oliver and Liebermann abstracts; Howe partial article. No independent verification of heavenly enthronement, final judgment or endless duration."
       ],
       "source_ids": [
         "messianic",
@@ -25575,7 +25520,18 @@
         "is9_j18",
         "is9_crossley",
         "dc_exile",
-        "dc_psalm89"
+        "dc_psalm89",
+        "is186_wlc",
+        "is186_net7",
+        "is186_oliver",
+        "is186_howe",
+        "is186_sweeney",
+        "is186_acts1",
+        "is179_samuel",
+        "ps16_acts2",
+        "is188_lkgreek",
+        "is188_cor15",
+        "is188_jamieson"
       ]
     },
     "related_claims": [
