@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-101",
+  "figures": [
+    {
+      "id": "mp-101-shared-bone-evidence",
+      "section": "logical_analysis",
+      "title": "Three catalogue entries, one reported physical detail",
+      "caption": "The diagram represents shared evidence, not three independent confirmations. The psalm and Passover laws are distinct potential intertexts; the exact quotation source remains disputed.",
+      "description": "Three earlier passages with different or repeated original contexts are compared with the same Johannine report. The diagram distinguishes the repeated ritual rule, the psalmic promise and the single later event report.",
+      "source_ids": [
+        "pass_ex",
+        "pass_num9",
+        "pass_ps34",
+        "ps34_john",
+        "ps34_lxx",
+        "ps34_john_greek",
+        "ps34_ubs",
+        "ps34_net"
+      ],
+      "type": "argument",
+      "nodes": [
+        {
+          "id": "exodus",
+          "type": "premise",
+          "text": "MP-027 — Exodus 12:46: Passover animal bone prohibition."
+        },
+        {
+          "id": "numbers",
+          "type": "premise",
+          "text": "MP-039 — Numbers 9:12: repeated Passover bone prohibition."
+        },
+        {
+          "id": "psalm",
+          "type": "premise",
+          "text": "MP-101 — Psalm 34:20: divine protection of the righteous."
+        },
+        {
+          "id": "john",
+          "type": "premise",
+          "text": "John 19:31–36: one report of soldiers not breaking Jesus' legs; explicit scriptural framing."
+        },
+        {
+          "id": "match",
+          "type": "conclusion",
+          "text": "Multiple plausible scriptural associations with one reported physical detail."
+        },
+        {
+          "id": "independence",
+          "type": "invalid_conclusion",
+          "text": "Three independent historical confirmations of the detail."
+        }
+      ],
+      "edges": [
+        {
+          "from": "exodus",
+          "to": "match",
+          "type": "supports",
+          "label": "Ritual parallel"
+        },
+        {
+          "from": "numbers",
+          "to": "match",
+          "type": "supports",
+          "label": "Same ritual rule"
+        },
+        {
+          "from": "psalm",
+          "to": "match",
+          "type": "supports",
+          "label": "Protection motif and Greek verb"
+        },
+        {
+          "from": "john",
+          "to": "match",
+          "type": "supports",
+          "label": "Shared report"
+        },
+        {
+          "from": "match",
+          "to": "independence",
+          "type": "invalid",
+          "label": "Shared evidence cannot be multiplied"
+        }
+      ]
+    }
+  ]
+}

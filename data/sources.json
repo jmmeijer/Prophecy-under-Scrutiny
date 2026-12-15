@@ -4479,5 +4479,55 @@
     "title": "Matthew 27:43 — Meyer, Expositor's Greek Testament and Bengel, collected at Bible Hub",
     "url": "https://biblehub.com/commentaries/matthew/27-43.htm",
     "access_note": "Relevant commentary entries accessed; Psalm 22 Greek parallel, possible literary echo and uncertainty about speakers. Historical Christian commentaries, not independent testimony."
+  },
+  "ps34_john": {
+    "title": "John 19:31–37 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+19%3A31-37&version=NRSVUE",
+    "access_note": "Passage and footnotes retrieved 2026-12-14; reported unbroken legs, witness claim, and editorial cross-references to all three candidate passages."
+  },
+  "ps34_hebrew": {
+    "title": "Tanakh.info — Psalm 34:21 (English 34:20), Hebrew text and morphology",
+    "url": "https://tanakh.info/ps34-21",
+    "access_note": "Indexed Hebrew forms and morphology consulted; no independent manuscript collation."
+  },
+  "ps34_lxx": {
+    "title": "German Bible Society — Septuaginta, Psalm 33:21 (English 34:20)",
+    "url": "https://www.die-bibel.de/en/bible/LXX/PSA.33",
+    "access_note": "Rahlfs-Hanhart Greek chapter retrieved; plural referents and passive future verb compared with John."
+  },
+  "ps34_john_greek": {
+    "title": "John 19:24,28,36 — NIV and SBL Greek New Testament, BibleGateway",
+    "url": "https://www.biblegateway.com/passage/?search=John+19%3A24%2C28%2C36&version=NIV%3BSBLGNT",
+    "access_note": "Greek verse 36 and variant note retrieved; NIV editorial footnote lists three sources. NRSVUE separately consulted for English context."
+  },
+  "ps34_net": {
+    "title": "NET Bible — Psalm 34:20 translation and study notes",
+    "url": "https://classic.net.bible.org/verse.php?book=Psa&chapter=34&tab=commentaries&theme=false&verse=20",
+    "access_note": "Full verse notes retrieved; original physical-protection context, tension with Jesus' execution, and proposed ultimate vindication reading."
+  },
+  "ps34_langknecht": {
+    "title": "Henry Langknecht — Commentary on Psalm 34:15–22, Working Preacher (Luther Seminary)",
+    "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-21-2/commentary-on-psalm-3415-22",
+    "access_note": "Relevant full commentary retrieved; righteous suffer, material protection and tensions in unconditional retribution theology."
+  },
+  "ps34_ubs": {
+    "title": "UBS translation commentary on John 19:36 (TIPs)",
+    "url": "https://tips.translation.bible/tip_verse/john-1936/",
+    "access_note": "Indexed commentary excerpt consulted; alternative psalmic and Passover sources, preference for Passover in Johannine context."
+  },
+  "ps34_keener": {
+    "title": "Craig S. Keener — The Gospel of John, commentary on John 18:1–19:42",
+    "url": "https://azbyka.ru/otechnik/world/the-gospel-of-john/33_65",
+    "access_note": "Indexed excerpt of online reproduction consulted; preference for Passover context, Greek verbal comparison with Exodus and Numbers. Full commentary not reviewed."
+  },
+  "ps34_wls": {
+    "title": "Wisconsin Lutheran Seminary — Four Branches, July 2026",
+    "url": "https://www.wls.edu/four-branches-july-26/",
+    "access_note": "Indexed excerpt consulted; cites Carson and Beale for shared Psalm 34 Greek verb and Passover context. Original cited commentary not independently consulted."
+  },
+  "ps34_rashi": {
+    "title": "Chabad — Tehillim (Psalms), chapter 34, with Rashi",
+    "url": "https://www.chabad.org/torah-texts/16255/Tanakh-The-Hebrew-Bible/Ketuvim-Scriptures/Tehillim-Psalms/Chapter-34",
+    "access_note": "Indexed text and commentary consulted; the Holy One guards the bones, in context of the righteous. Later Jewish reception, not a pre-Christian witness."
   }
 }
