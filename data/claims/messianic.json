@@ -20968,7 +20968,7 @@
     "source_group": "messianic",
     "source_number": 117,
     "title": "Enduring fame of Jesus' name",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Enduring fame of Jesus' name.",
+    "source_claim_summary": "Catalogue entry 117 claims enduring remembrance of his name, citing Psalm 45:17, Ephesians 1:20–21 and Hebrews 1:8. The original catalogue row was inspected 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -20986,16 +20986,172 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+1%3A8&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "overlapping_claims",
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "potential_self_fulfilment",
+        "undefined_measurement"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The poet expresses a first-person commitment to preserve a contemporary royal addressee's reputation, followed by an expectation of praise. The latter is forward-looking, but a prior prediction specifically identifying Jesus is not established.",
+            "source_ids": [
+              "ps45_text",
+              "ps117_net",
+              "ps117_ubs",
+              "ps117_waltke"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The royal psalm belongs to the pre-Christian Psalter. Exact occasion, composition date and earliest witness to this individual verse are not established here; prior Jewish reception of other verses does not establish a Jesus-specific reading.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps45_text",
+              "ps45_steyn"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The king is identifiable to the poem's original audience by context, but no independently constrained future Jesus-specific referent, measure of fame or number of generations is supplied. The associated royal marriage and dynasty cannot simply be ignored.",
+            "source_ids": [
+              "ps45_text",
+              "ps117_net",
+              "ps117_ubs"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Historical remembrance is observable and an actual end of praise could count against a literal unending reading after a defined onset. No finite observation proves forever; an open-ended reputation claim lacks a defined threshold or independent prospective identification of Jesus.",
+            "source_ids": [
+              "ps45_text",
+              "ps117_ubs",
+              "ps117_pew"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Jesus' enduring historical prominence across many centuries is well established by historical scholarship and contemporary evidence of Christianity's worldwide presence. This credits the finite observable fact, not literal perpetual praise, divine supremacy or every individual's recognition.",
+            "source_ids": [
+              "ps117_sivan",
+              "ps117_derricourt",
+              "ps117_pew"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The continued remembrance is real but does not establish the original royal referent or endless duration. Ephesians asserts exaltation above other names and Hebrews quotes Psalm 45:6 rather than verse 17; neither verifies the complete claimed outcome.",
+            "source_ids": [
+              "ps45_text",
+              "ps117_eph",
+              "ps45_heb1",
+              "ps117_pew"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Long-lasting fame of a first-century provincial preacher is historically notable, but the original text supplies no distinctive prior identification of that individual or quantified duration. Royal commemorative poetry is an ordinary mechanism of preserving reputation.",
+            "source_ids": [
+              "ps117_ubs",
+              "ps117_net",
+              "ps117_sivan"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The verse itself identifies the poet's activity as a means of preserving the name; later evangelization and religious transmission are documented ordinary causal mechanisms. Hebrews explicitly reuses other verses of the same psalm. No direct dependence of Ephesians on verse 17 or deliberate campaign to fulfill this precise verse is established.",
+            "source_ids": [
+              "ps117_ubs",
+              "ps117_sivan",
+              "ps117_derricourt",
+              "ps45_heb1",
+              "ps117_eph"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Retrospective selection of a famously remembered figure from a royal wedding song, reuse of Hebrews 1:8 in MP-114 and correlation with the other four Psalm 45 claims limit independence. No defensible prospective probability or comparison denominator is supplied.",
+            "source_ids": [
+              "messianic",
+              "ps45_text",
+              "ps45_heb1",
+              "ps117_waltke",
+              "ps117_pew"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 45:17 is both a commitment by the poet to perpetuate the king's reputation and an expectation that peoples will praise him.",
+        "Jesus' continuing historical fame is a genuine observable correspondence; F1 is satisfied for that finite, ordinary historical fact.",
+        "The cited Ephesians passage concerns exaltation above powers and names; Hebrews 1:8 quotes Psalm 45:6, not verse 17.",
+        "A commemorative poem, religious teaching and historical transmission can produce enduring remembrance without requiring supernatural foreknowledge. No direct dependence of Ephesians on this verse is established."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 45",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+45&version=NRSVUE"
+        },
+        {
+          "reference": "Ephesians 1:15–23",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians+1%3A15-23&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 1",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "A royal wedding singer resolves to preserve the king's reputation across generations and expects the peoples to praise him. The catalogue associates this with Jesus' fame and cites statements of divine exaltation. Enduring historical remembrance is real, but does not establish a prior prediction identifying Jesus or literal endless praise.",
+      "literary_historical_context": "Psalm 45 is explicitly a royal wedding song: the poet addresses a king, praises his beauty, military prowess and justice, describes the bride and palace procession, and in v.16 anticipates sons succeeding the king's ancestors. NET notes that the final verses again address the masculine royal addressee and that v.16 may also be read as a prayer. The precise historical couple and date remain uncertain. The wedding genre and surrounding dynastic wishes provide positive evidence for the original courtly setting, not a proof against all later messianic readings. The pre-Christian origin of the Psalter is established at a general level; no individual pre-Christian manuscript of this particular verse has been collated here. Steyn's earlier consulted study of Psalm 45:6–7 documents ancient royal context and Jewish and Christian reception of those verses; it is not evidence that v.17 was already interpreted as a prediction of Jesus. Verse numbering differs by one in Hebrew because the superscription is counted.",
+      "original_language": "The Hebrew printed by the UBS translation resource (English v.17, Hebrew v.18) begins ʾazkîrāh šimkā, a first-person singular Hiphil cohortative of z-k-r with a second-person masculine singular possessive suffix on name. NET explains the form as expressing the poet's resolve to cause remembrance, not merely predicting that another agent will preserve the name. Bəkol-dōr wā-dōr conveys every generation; ʿal-kēn introduces the consequence (therefore); ʿammîm denotes peoples, and ləʿôlām wāʿed expresses enduring or perpetual duration. The second clause is forward-looking praise, so it would be too strong to say the verse contains no expectation of the future. The question is whether the royal addressee and expectation independently designate Jesus. A name here means reputation, not necessarily a proper name or its precise spelling. Edition and translation commentary comparison only; no manuscript collation.",
+      "interpretation": "The poet's first-person commitment can be understood as the song's stated purpose; UBS explicitly interprets the song as a means of preserving royal fame. The causal connective then associates the poet's action with the expectation of continuing praise. An ordinary courtly reading understands this as a commemorative promise and an idealizing expectation about the king, not a forecast of the worldwide fame of an unidentified future preacher. A canonical messianic reading can treat the king as an ideal ultimately realized in Christ; this is a substantial theological interpretation but does not establish the narrower predictive claim. Ephesians 1:15–23 is a prayer grounded in divine power, resurrection and heavenly exaltation above authorities and names in this and the coming age. It concerns theological rank, not historical measurement of name recognition. Hebrews 1:8–9 expressly uses Psalm 45:6–7 in a series of scriptural quotations concerning the Son's superiority to angels; v.4's superior name is also relevant to the author's theology. But the cited v.8 is not a quotation of Psalm 45:17 and does not report an observed future history of remembrance. No direct dependence of Ephesians on Psalm 45:17 is demonstrated. Do not equate name recognition, favorable praise, worship, supremacy and everlasting reign.",
+      "empirical_verification": "The historical fame of Jesus is not in serious doubt. Sivan and Derricourt describe the development of Christianity through evangelization, transmitted traditions and the Roman context. Pew estimates that approximately 2.3 billion people identified as Christian in 2020 (about 29% of the world's population). This is concrete modern evidence of a globally present tradition centered on Jesus, not a direct survey of his name recognition, individual worship or assent to every Christian doctrine. Non-Christians also may know his name; this estimate is not a ceiling or a total recognition count. The evidence supports continued prominence over a substantial finite period, so F1 is satisfied for the ordinary claim of enduring remembrance. It does not show uninterrupted praise by all peoples in all generations or an infinite future. The historical significance of Jesus is not diminished by distinguishing it from the theological assertion of supreme authority.",
+      "logical_analysis": "A prediction that a person will be remembered is evidentially different from a pledge to keep that person's reputation alive. Writing, reciting and transmitting the song is an ordinary means by which the poet can contribute to the desired outcome. Likewise, Christian evangelization and intergenerational transmission can preserve Jesus' name. This is a causal alternative, not a claim that the original poet was speaking of Jesus, that Christians intentionally fulfilled this specific verse, or that religious influence disproves divine involvement. The historical magnitude of Jesus' fame is notable but the earlier royal text does not specify that a particular obscure Galilean preacher would attain it, or supply a measurement threshold. No probability is assigned without a defensible comparison class. The broader catalogue extracts five claims from Psalm 45 (MP-113–117); Hebrews 1:8 is also cited in MP-114 and the adjacent verse in MP-115. These share a literary setting and later christological application, not five independently established predictions. A finite observation cannot prove endless duration, although a suitably defined cessation of remembrance could count against a literal continuous claim. No arbitrary deadline is imposed.",
+      "counterargument": "Waltke and Zaspel explicitly acknowledge the royal marriage setting of Psalm 45 while reading the royal orientation and final arrangement of the Psalter as anticipating the greater Davidic son realized in Jesus. Hebrews' direct christological application of verses 6–7 provides important canonical support. A Christian may argue that the scale and persistence of Jesus' recognition, despite his execution and the humble beginnings of his movement, are striking and consistent with the ideal king of the psalm. This deserves credit as a genuine historical correspondence, not dismissal as impossible or trivial. However, the proposed referent is established through the later theological framework, and the verse itself presents an ordinary mechanism of remembrance. Neither the canonical reading nor the actual fame independently establishes supernatural foreknowledge. The original historical and later theological readings can coexist without becoming equivalent evidential claims.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The finite historical fact of Jesus' enduring fame is positively credited. The text's original royal address, the poet's commemorative commitment, the absence of a demonstrated prospective Jesus-specific referent and the difference between fame and the cited assertions of exaltation prevent a finding of complete predictive fulfilment. This does not deny Jesus' influence or disprove every messianic interpretation.",
+      "open_questions": [
+        "Original catalogue row 117 checked on 2026-12-16; no linked expanded note.",
+        "NRSVUE contexts and NET/UBS commentary retrieved; Hebrew edition-level comparison only. Exact original royal occasion and a pre-Christian witness specifically to v.17 were not independently determined.",
+        "Waltke/Zaspel accessible book excerpt consulted; Sivan and Derricourt publisher abstracts/summaries only. Earlier registered Steyn source retained with its reproduced-text limitation. No direct manuscript collation.",
+        "Pew affiliation estimates are not direct recognition or praise measurements. Neither a defensible prospective probability nor evidence of literally endless future remembrance is available."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps45_text",
+        "ps45_heb",
+        "ps45_steyn",
+        "ps45_heb1",
+        "ps117_ubs",
+        "ps117_net",
+        "ps117_eph",
+        "ps117_waltke",
+        "ps117_sivan",
+        "ps117_derricourt",
+        "ps117_pew"
+      ]
+    },
+    "related_claims": [
+      "MP-113",
+      "MP-114",
+      "MP-115",
+      "MP-116",
+      "MP-188"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-118",
