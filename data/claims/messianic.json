@@ -22813,7 +22813,7 @@
     "source_group": "messianic",
     "source_number": 177,
     "title": "Beginning of Jesus' ministry in Galilee",
-    "source_claim_summary": "The catalogue claims beginning of the messiah's ministry in galilee; cites Matthew 4:12-17. Catalogue rows 177–188 contain no linked expanded notes.",
+    "source_claim_summary": "Catalogue row 177: “His ministry to begin in Galilee” (Isaiah 9:1–2; Matthew 4:12–17). The original row was rechecked; no linked expanded note. Distinguish the start of the entire ministry from the start of the later Galilean phase.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -22837,137 +22837,171 @@
         "overlapping_claims",
         "contextual_misinterpretation",
         "literary_shaping_of_fulfilment",
-        "selective_correspondence"
+        "selective_correspondence",
+        "semantic_equivocation",
+        "selective_scripture_use",
+        "non_distinctive_prediction",
+        "internal_counterexample"
       ],
       "standard_review": {
         "version": "1.2.0",
         "criteria": {
           "P1": {
             "status": "uncertain",
-            "reason": "The oracle anticipates relief and honor for the northern region; a future teacher starting a ministry there is not its stated outcome.",
+            "reason": "Isaiah 8:19–9:7 is a prophetic reversal of regional humiliation, with relief, military victory and royal government as its content. A prospective reading is well justified for the broader oracle; the specific prediction of a future preacher beginning his ministry there is not expressed. The Hebrew completed-action verbs alone neither prove past occurrence nor rule out anticipation.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx"
+              "is177_isa8",
+              "is177_usccb8",
+              "is177_net8",
+              "is177_hebrew",
+              "is177_vanrooy",
+              "is177_iida",
+              "is177_shin"
             ]
           },
           "P2": {
             "status": "satisfied",
-            "reason": "The complete Isaiah scroll is pre-Christian (approximately 125 BCE), and the passage belongs to an ancient royal oracle. No exact composition date or pre-Christian Jesus-specific identification is established.",
+            "reason": "The pre-Christian Isaiah textual tradition predates Jesus. The Assyrian annexation is independently supported by ancient inscriptions summarized by ORACC, but neither establishes the exact composition date of this oracle nor an earlier interpretation predicting the start of Jesus' ministry.",
             "source_ids": [
               "is9_scroll",
               "is9_scroll_date",
-              "is9_hays"
+              "is9_hays",
+              "is177_assyria",
+              "is177_israel",
+              "is177_usccb8",
+              "is9_kings"
             ]
           },
           "P3": {
             "status": "not_satisfied",
-            "reason": "Geography is concrete, but no named future preacher, first preaching event or ministry is specified.",
+            "reason": "The geographic terms constrain the region, which is a genuine specificity. Yet the text does not specify a preacher, a first public act, Capernaum, the Baptist's arrest, or an identifiable ministry. A ministry beginning in the region is a materially narrower and different event than relief of its people. Matthew's sea and tribal language adapts the geography.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
+              "is177_isa8",
+              "is177_usccb8",
+              "is177_net8",
+              "is177_assyria",
+              "is177_israel",
+              "is9_kings",
               "is9_mt4",
               "is9_mt_note",
-              "is9_mark",
-              "is9_crossley"
+              "is177_iida"
             ]
           },
           "P4": {
             "status": "uncertain",
-            "reason": "Regional political relief is observable; translating light into the beginning of a ministry requires independent justification.",
+            "reason": "Ending occupation or military oppression and restoring royal rule are observable in principle. A defined first public ministry is also testable in principle, but the catalogue supplies no independently justified definition of ministry or textual reason why light should denote this particular beginning. A narrower Galilean phase, spiritual illumination and a first public act cannot be used interchangeably.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
+              "is177_isa8",
+              "is177_usccb8",
+              "is177_net8",
               "is9_mt4",
-              "is9_mt_note",
               "is9_mark",
-              "is9_crossley"
+              "is9_mt_note",
+              "is177_john2",
+              "is177_john3",
+              "is177_john4",
+              "is177_cranfield",
+              "is177_cambridge",
+              "is177_guzik"
             ]
           },
           "F1": {
-            "status": "satisfied",
-            "reason": "A Galilean preaching ministry is historically well supported at the broad level by the Gospel tradition and historical synthesis; the exact first event and Capernaum detail are less certain.",
+            "status": "uncertain",
+            "reason": "The broad historical proposition that Jesus preached in Galilee is well supported, and the original assessment correctly acknowledged that. The catalogue's stronger proposition about where the entire ministry began remains uncertain: Matthew and Mark describe a post-arrest Galilean phase; John depicts Cana and Judean activity before imprisonment. John may allow Galilee as the location of an earlier public sign, but does not independently establish a first preaching event there. No contemporary independent record of the precise inaugural event was retrieved.",
             "source_ids": [
               "is9_mt4",
-              "is9_mt_note",
               "is9_mark",
-              "is9_crossley"
+              "is9_mt_note",
+              "is177_john2",
+              "is177_john3",
+              "is177_john4",
+              "is177_cranfield",
+              "is177_cambridge",
+              "is177_guzik",
+              "is9_crossley",
+              "is177_nazareth"
             ]
           },
           "F2": {
             "status": "not_satisfied",
-            "reason": "Matthew applies the light imagery to Jesus' preaching; the oracle's ending of oppression and royal peace are not thereby demonstrated.",
+            "reason": "There is genuine geographic and literary correspondence, including an explicit quotation in Matthew. The political restoration described by Isaiah is not demonstrated by preaching alone, and the precise beginning of the ministry is not established by Matthew's narrative sequence when compared with John. The quoted place names do not prove that the two historical geographies are identical.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
+              "is177_isa8",
+              "is177_usccb8",
+              "is177_net8",
               "is9_mt4",
-              "is9_mt_note",
               "is9_mark",
-              "is9_crossley"
+              "is9_mt_note",
+              "is177_john2",
+              "is177_john3",
+              "is177_john4",
+              "is177_cranfield",
+              "is177_cambridge",
+              "is177_guzik",
+              "is177_hebrew",
+              "is177_vanrooy",
+              "is177_iida",
+              "is177_shin"
             ]
           },
           "E1": {
             "status": "not_satisfied",
-            "reason": "A named region is more constrained than generic praise, but a Galilean from Nazareth preaching in Galilee is unsurprising and does not specifically realize the promised political deliverance.",
+            "reason": "A regional location is more discriminating than a generic virtue, but it does not identify a unique person or imply a ministry. Preaching in one's home region is an ordinary plausible course. The original, more distinctive collective deliverance and enduring just rule are not established by this alleged event.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_mt4",
-              "is9_mt_note",
-              "is9_mark",
-              "is9_crossley"
+              "is177_isa8",
+              "is177_usccb8",
+              "is177_net8",
+              "is9_crossley",
+              "is177_nazareth",
+              "is9_mt4"
             ]
           },
           "E2": {
             "status": "not_satisfied",
-            "reason": "Matthew explicitly cites Isaiah. Mark also situates preaching in Galilee but the Synoptic accounts are not automatically independent. The USCCB note discusses the geographical accommodation of Capernaum and the sea.",
+            "reason": "Matthew explicitly reuses Isaiah and his account adds a scriptural framing to the Galilean ministry known from Mark. Textual dependence of the quotation is certain; Markan priority is a standard historical model, not an independently proven compositional history here. The exact quotation form is neither identical to MT nor to the standard LXX text, and does not establish whether Matthew composed all changes himself. Literary adaptation does not prove that the actual location was invented or intentionally selected by Jesus to fulfill prophecy.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
+              "is177_hebrew",
+              "is177_vanrooy",
+              "is177_iida",
+              "is177_shin",
               "is9_mt4",
-              "is9_mt_note",
               "is9_mark",
-              "is9_crossley"
+              "is9_mt_note",
+              "is177_john2",
+              "is177_john3",
+              "is177_john4",
+              "is177_cranfield",
+              "is177_cambridge",
+              "is177_guzik"
             ]
           },
           "E3": {
             "status": "not_satisfied",
-            "reason": "The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113. Matthew applies the light imagery to Jesus' preaching; the oracle's ending of oppression and royal peace are not thereby demonstrated.",
+            "reason": "The source selects two verses from a connected royal oracle and substitutes a ministry for the collective relief explained by the surrounding verses. It also risks narrowing the beginning to one Galilean phase only after the Johannine chronology is considered. Matthew's explicit theological framing and selective quotation supply a non-supernatural explanation of correspondence, without requiring the actual Galilean activity to be fictional. The same oracle supports eleven other catalogue entries; their shared source and correlated outcomes preclude an assumption of independence.",
             "source_ids": [
               "messianic",
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
+              "is177_isa8",
+              "is177_usccb8",
+              "is177_net8",
+              "is177_hebrew",
+              "is177_vanrooy",
+              "is177_iida",
+              "is177_shin",
               "is9_mt4",
-              "is9_mt_note",
               "is9_mark",
-              "is9_crossley"
+              "is9_mt_note",
+              "is177_john2",
+              "is177_john3",
+              "is177_john4",
+              "is177_cranfield",
+              "is177_cambridge",
+              "is177_guzik"
             ]
           }
         }
@@ -22975,19 +23009,25 @@
     },
     "analysis": {
       "key_findings": [
-        "Matthew depicts Jesus relocating to Capernaum and preaching after John's arrest, quoting Isaiah explicitly.",
-        "The oracle anticipates relief and honor for the northern region; a future teacher starting a ministry there is not its stated outcome.",
-        "Matthew applies the light imagery to Jesus' preaching; the oracle's ending of oppression and royal peace are not thereby demonstrated.",
-        "A named region is more constrained than generic praise, but a Galilean from Nazareth preaching in Galilee is unsurprising and does not specifically realize the promised political deliverance."
+        "Catalogue entry 177 makes a claim about the beginning of a ministry, not merely the fact of preaching in Galilee. Those propositions have different evidential requirements.",
+        "Isaiah's northern territories are linked to Tiglath-pileser III's annexation in the 730s BCE; its darkness-to-light reversal describes collective relief and royal restoration.",
+        "The Hebrew and standard Greek witnesses differ from Matthew's quotation in introductory wording, verb forms and the light imagery. Matthew preserves the place names but reshapes their application.",
+        "Matthew describes a Galilean phase after the Baptist's arrest; John places Judean activity before that arrest. A narrower Galilean itinerant phase can reconcile them, but cannot independently establish the first ministry's location.",
+        "Jesus' historical Galilean activity remains well supported. The specific first event is uncertain; the explicit fulfillment formula is evidence for Matthew's interpretation, not independently for Isaiah's Jesus-specific intent.",
+        "The revised F1 judgment is uncertain instead of satisfied because it now addresses the catalogue's stronger temporal claim; the ordinary historical fact of Galilean preaching is retained."
       ],
       "biblical_context": [
+        {
+          "reference": "Isaiah 8:19–22",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+8%3A19-22&version=NRSVUE"
+        },
         {
           "reference": "Isaiah 9:1–7",
           "url": "https://www.biblegateway.com/passage/?search=Isaiah+9%3A1-7&version=NRSVUE"
         },
         {
-          "reference": "Matthew 4:12-17",
-          "url": "https://www.biblegateway.com/passage/?search=Matthew+4%3A12-17&version=NRSVUE"
+          "reference": "2 Kings 15",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+15&version=NRSVUE%3BNKJV%3BKJV%3BESV"
         },
         {
           "reference": "Matthew 4:12–25",
@@ -22996,20 +23036,33 @@
         {
           "reference": "Mark 1:14–20",
           "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A14-20&version=NRSVUE"
+        },
+        {
+          "reference": "John 2:1–12",
+          "url": "https://www.biblegateway.com/passage/?search=John+2%3A1-12&version=NRSVUE"
+        },
+        {
+          "reference": "John 3:22–24",
+          "url": "https://www.biblegateway.com/passage/?search=John+3%3A22-24&version=NRSVUE"
+        },
+        {
+          "reference": "John 4:1–3",
+          "url": "https://www.biblegateway.com/passage/?search=John+4%3A1-3&version=NRSVUE"
         }
       ],
-      "text_summary": "Matthew depicts Jesus relocating to Capernaum and preaching after John's arrest, quoting Isaiah explicitly. Matthew applies the light imagery to Jesus' preaching; the oracle's ending of oppression and royal peace are not thereby demonstrated.",
-      "literary_historical_context": "Isaiah 9:1–7 (Hebrew 8:23–9:6) moves from the humiliation of northern territories to relief from oppression, destruction of military equipment and a Davidic ruler maintaining justice and peace. The Assyrian setting is historically grounded: 2 Kings 15:29 describes the capture of Galilee and Naphtali; the Sennacherib Prism independently attests Hezekiah's encounter with Assyria in 701 BCE, not the oracle's exact date. Hays discusses Hezekiah and Josiah as plausible historical royal referents, without identifying either conclusively, and accepts a later Christian horizon. The USCCB notes that the child language may reflect accession rather than literal birth. Rashi identifies Hezekiah and takes several titles as descriptions of the God who names him; that is medieval reception, not proof of the original syntax. The oracle contains genuine prospective royal expectations alongside completed-action language. The pre-Christian Great Isaiah Scroll establishes textual priority of Isaiah, not Jesus-specific intent; individual letters were not collated here.",
-      "original_language": "Zebulun, Naphtali, the way of the sea and Galilee of the nations are territorial expressions. Light is contrasted with military and national distress; it does not lexically mean ministry. Matthew uses a selected Greek rendering. USCCB notes Capernaum was in Naphtali and Matthew's understanding of the sea differs from the original Mediterranean setting.",
-      "interpretation": "The oracle anticipates relief and honor for the northern region; a future teacher starting a ministry there is not its stated outcome. Geography is concrete, but no named future preacher, first preaching event or ministry is specified. Matthew applies the light imagery to Jesus' preaching; the oracle's ending of oppression and royal peace are not thereby demonstrated.",
-      "empirical_verification": "A Galilean preaching ministry is historically well supported at the broad level by the Gospel tradition and historical synthesis; the exact first event and Capernaum detail are less certain.",
-      "logical_analysis": "Matthew explicitly cites Isaiah. Mark also situates preaching in Galilee but the Synoptic accounts are not automatically independent. The USCCB note discusses the geographical accommodation of Capernaum and the sea. A named region is more constrained than generic praise, but a Galilean from Nazareth preaching in Galilee is unsurprising and does not specifically realize the promised political deliverance. The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113.",
-      "counterargument": "A Christian reading may see Jesus bringing spiritual liberation to formerly oppressed territory; Matthew's explicit application makes that interpretation clear. Hays allows successive historical and Christian horizons. A second horizon does not independently establish a predictive intent to identify Jesus or an observable end to the original oppression.",
-      "conclusion": "The association is acknowledged, with genuine prospective elements distinguished from later interpretations. Complete Jesus-specific predictive fulfillment and supernatural evidential value are not established. Matthew applies the light imagery to Jesus' preaching; the oracle's ending of oppression and royal peace are not thereby demonstrated. This is not a claim that the underlying ordinary event or religious reading is impossible.",
+      "text_summary": "Isaiah 8:19–22 associates darkness with distress, hunger and failed guidance; the next unit promises reversal of the northern regions' humiliation. Isaiah 9:3–7 explains the joy through liberation from oppression, military relief and royal rule. Matthew 4:12–17 places Jesus' move to Capernaum and preaching after the Baptist's arrest and quotes the first portion of that oracle. The textual link is explicit. The claim that a ministry would begin there is a later inference, not the source oracle's wording. Mark locates the beginning of a Galilean phase after the arrest without quoting Isaiah. John records activity in Judea before it, and an even earlier sign in Cana. This does not disprove Galilean origins but prevents conflating a particular phase with a verified first public act.",
+      "literary_historical_context": "The relevant unit is English Isaiah 8:19–9:7 (Hebrew 8:19–9:6); English 9:1–2 corresponds to MT 8:23–9:1. The crisis of Judah under Ahaz in Isaiah 7–8, the northern losses and the hoped-for reversal are the primary literary setting. USCCB's note situates the territorial terms in the Syro-Ephraimite conflict of approximately 735–732 BCE. ORACC's scholarly historical summary places the northern annexation in the campaigns culminating in 732 BCE and describes surviving royal inscriptions. 2 Kings 15:29 also associates Tiglath-pileser with Galilee, Naphtali and deportation. Distinguish this earlier northern crisis from Sennacherib's 701 BCE campaign in Judah. The two events are relevant but not identical. Isaiah's way of the sea is often interpreted as the Mediterranean coastal region around Dor; beyond the Jordan as Gilead and Galilee of the nations as the northern territory associated with Megiddo. The precise administrative boundaries and labels are debated: ORACC's summary includes Dor within Megiddo, whereas NET and USCCB distinguish the territorial descriptions more sharply. They should not be treated as an exact map of three contemporaneous provinces without qualification. The USCCB also flags ambiguity in the verbs and time expressions of 8:23. Hezekiah's potential restoration policy is one plausible setting, not a proven fulfillment or date. The wider oracle connects renewed joy to oppression relieved, military equipment destroyed and righteous Davidic rule. Matthew's Capernaum near the Sea of Galilee belongs to a later geographical and political setting; USCCB notes it lay in Naphtali rather than both named territories and understands the quotation as adapting the earlier sea reference. The use of a historic tribal label does not demonstrate that all the areas in Isaiah were the site of Jesus' first preaching. Nor does the label Galilee of the nations establish the ethnic proportions of first-century inhabitants; no demographic percentage is assumed. The Great Isaiah Scroll's antiquity establishes textual priority in broad terms; its exact letter forms were not independently collated in this review.",
+      "original_language": "The opening MT 8:23 contrasts humiliation and subsequent honor (Hebrew forms commonly understood through the roots q-l-l and k-b-d); the USCCB note flags alternative readings of the time markers and verbs. Matthew drops this introductory contrast and retains the territorial list. Van Rooy's edition-level comparison shows the Old Greek has introductory imperatives and additional coastal and Judean language not reproduced in Matthew. MT 9:1 describes ha-holekhim (walking), ra'u (they saw/have seen), yoshevei (sitting/dwelling), and nagah (shone/has shone). Hebrew perfects express completed action in their literary presentation; prophetic anticipation is possible, and tense alone does not date the event. In the Greek text reported by van Rooy the corresponding forms are πορευόμενος (walking), ἴδετε (plural imperative, see), κατοικοῦντες (dwelling), and λάμψει (will shine), with a second-person recipient. Matthew 4:16 has καθήμενος (sitting), εἶδεν (saw, singular agreeing with people), καθημένοις (sitting), and ἀνέτειλεν (rose/dawned), with a third-person recipient. Thus Matthew resembles the Hebrew in reporting seeing and in the recipient, but shares Greek rendering features such as region and shadow of death. The shifts are visible without assuming a single textual source or a deliberate falsification. Van Rooy finds a mixed quotation form; Iida's English abstract argues that the geography and four verbal expressions are reinterpreted for Matthew's theology. Shin reads the movement-to-sitting shift as intensification of distress, while cautioning that the terms overlap semantically; the aorist places restoration within Matthew's narrated event. This supports a literary interpretation, not proof of the exact author's motives. The imagery of light has semantic flexibility; neither Hebrew nor Greek lexically specifies a preacher's inaugural ministry. Comparison is between reported editions, not a manuscript-level reconstruction of Matthew's Vorlage.",
+      "interpretation": "Three distinct readings should not be collapsed. (1) Historical royal hope: relief for the northern region and a righteous Davidic ruler within an Assyrian crisis or subsequent restoration horizon. The concrete political imagery supports it, although exact timing and royal referent are debated. (2) Christian canonical reading: Jesus inaugurates divine restoration and brings light through preaching and healing. Matthew's quotation and subsequent narrative give clear evidence that this is the evangelist's interpretation. Hays and Keener offer broader literary/theological readings rather than an isolated verbal match; Shin develops a narrative restoration interpretation, not merely a proof text. (3) Strict predictive claim: a future identifiable Messiah will first undertake public ministry in Galilee. The passage lacks this specific action and temporal criterion. A future reading of Isaiah does not by itself establish reading (3). Matthew 4:13–16 attaches the fulfillment formula to relocation and quotation before v.17 summarizes preaching; the catalogue effectively makes this sequence a forecast. A spiritually inaugurated kingdom may be a coherent theological application, but a completed restoration cannot be inferred merely from the announcement of that application.",
+      "empirical_verification": "The existence of northern Israel's Assyrian crisis is historically grounded independently of Matthew; it does not demonstrate a future Jesus-specific forecast. Jesus' Galilean ministry is a credible ordinary historical proposition, supported by Gospel traditions and the historical synthesis already registered as is9_crossley. Archaeology of Nazareth supplies a plausible setting, not independent documentation of Jesus' precise itinerary. Mark 1:14–15 places the start of its Galilean preaching account after the Baptist's arrest, and Matthew follows a similar sequence while adding the Capernaum relocation and Isaiah quotation. The Synoptic narratives cannot automatically be counted as independent eyewitness records. John 2:1–12 places a first sign at Cana, then John 3:22–24 describes Jesus and disciples in Judea before John was imprisoned; John 4:1–3 clarifies that disciples performed the baptisms and describes a return toward Galilee. Cranfield's commentary notes that the Synoptic chronology need not exclude prior activity alongside the Baptist. Guzik explicitly accepts the prior Judean phase and construes Matthew as starting a particular Galilean itinerant phase. These comparisons do not establish that the Gospels contradict every possible definition of beginning: Cana may count as earlier public activity in Galilee, or teaching and baptism may be distinguished. They show that the stronger claim cannot simply be verified from Matthew alone. No independent contemporary testimony to the first sermon or a documented end to collective oppression as a result of that ministry was retrieved. F1 is therefore revised from satisfied to uncertain for the actual catalogue proposition; the narrower ordinary historical occurrence of Galilean preaching remains accepted.",
+      "logical_analysis": "Separate four evidential levels: independently supported Assyrian historical background; genuine pre-Christian literary wording; plausible Galilean ministry; and the later assertion that this ministry fulfills the oracle. The first three do not entail the fourth. The quotation's word choices and geographic application are positive evidence of literary reuse, but not proof that Jesus' itinerary is invented. Even if Matthew used a pre-existing revised Greek or Hebrew-related form, the explicit quotation still prevents treating its wording as independent evidence of fulfillment. The ordinary alternative of a local teacher working in his region, with a later author interpreting the event through familiar scripture, fits the observed facts. A deliberate self-fulfillment claim would require evidence about Jesus' own intentions and is not asserted. A predictive claim should specify what counts as beginning (first sign, first public proclamation, first baptismal work, or sustained itinerant preaching), and why that condition is present in Isaiah before examining the Gospels. Changing to the post-arrest Galilean phase can be a legitimate harmonization of chronology, but is not independent justification that the older text predicted that phase. The named region is a real degree of specificity; it should not be dismissed as meaningless. However, the source describes restoration there, not the first act of a preacher. MP-177–188 divide one connected oracle into twelve rows; distinct conditions may be examined separately but cannot be treated as independent probabilistic successes.",
+      "counterargument": "A serious Christian reading need not deny the Assyrian setting. Hays accepts the historical royal background and subsequent Christian horizon. Keener's indexed hermeneutics discussion argues Matthew draws on the broader context of Isaiah 7–9. Iida examines theological reinterpretation in his abstract, and Shin understands Galilee as reconstituted covenantal space through Jesus' ministry. This explains why Matthew could regard the earlier regional hope as being realized spiritually and narratively, rather than merely matching an address. The strong case is that a real Galilean ministry, in the region the oracle specifically singles out, participates in the Davidic kingdom expectation; this is more substantive than a chance verbal resemblance. Guzik and Cranfield offer a plausible reconciliation of earlier Judean activity with the Synoptic beginning of the Galilean itinerant phase. Accepting these arguments does not independently establish that Isaiah intended the start of a specific future ministry, or that the later event completed the promised political and royal outcomes. A future manifestation of the kingdom is a further theological expectation rather than demonstrated completion of the oracle. The evaluation does not disqualify typology as religious interpretation; it limits what it can establish as predictive evidence.",
+      "conclusion": "The Assyrian-era setting is historically grounded, and the earlier oracle and later geographical/literary correspondence are genuine. Jesus' preaching in Galilee is historically plausible to well supported; the precise location and definition of the first ministry remain uncertain. Matthew's selective quotation and adaptation establish his theological application, not independent evidence that Isaiah predicted that inaugural event. The more concrete restoration and royal conditions are not verified by the cited ministry account. The three headline verdicts remain interpretive extension, fulfillment not demonstrated and evidential value not established. F1 changes from satisfied to uncertain because the original draft answered the narrower proposition of Galilean activity rather than the stronger catalogue claim.",
       "open_questions": [
-        "Exact royal referent and composition history remain uncertain; Hebrew and Greek edition-level comparison only. Great Isaiah Scroll dating was checked through descriptions, not an independent collation.",
-        "Catalogue rows 177–188 checked 2026-12-15, no linked expanded notes. NRSVUE individual passages retrieved; some supplementary sources were available only as indexed extracts or abstracts, as stated in source metadata.",
-        "A pre-Christian specifically Jesus-identifying reading and independently verified completion of all royal conditions were not located. Later Jewish and Christian interpretations are not treated as original intent by default."
+        "Full 2025 Iida article not consulted; English abstract only. Keener and ORACC references were retrieved through indexed extracts; no direct royal-inscription or Qumran manuscript collation.",
+        "Exact 8:23 syntax, date and royal referent, ancient administrative geography, and the exact textual source of Matthew's quotation remain debated. No definitive map or chronology of Jesus' first ministry is asserted.",
+        "Cana as first public sign, Judean baptismal activity and beginning of itinerant preaching are different candidate definitions; their historical ordering beyond the narratives remains uncertain.",
+        "Catalogue row 177 and NRSVUE source and Gospel passages rechecked 2026-12-15; combined BibleGateway requests sometimes failed but individual context passages were retrieved. Existing source access notes are preserved."
       ],
       "source_ids": [
         "messianic",
@@ -23026,7 +23079,24 @@
         "is9_mt4",
         "is9_mt_note",
         "is9_mark",
-        "is9_crossley"
+        "is9_crossley",
+        "is177_usccb8",
+        "is177_assyria",
+        "is177_israel",
+        "is177_isa8",
+        "is177_hebrew",
+        "is177_vanrooy",
+        "is177_iida",
+        "is177_shin",
+        "is177_john3",
+        "is177_john4",
+        "is177_john2",
+        "is177_cranfield",
+        "is177_guzik",
+        "is177_nazareth",
+        "is177_cambridge",
+        "is177_keener",
+        "is177_net8"
       ]
     },
     "related_claims": [
@@ -23040,7 +23110,9 @@
       "MP-185",
       "MP-186",
       "MP-187",
-      "MP-188"
+      "MP-188",
+      "MP-174",
+      "MP-176"
     ],
     "reviewed_on": "2026-12-15"
   },
