@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-183",
+  "figures": [
+    {
+      "id": "mp-183-divine-title-and-referent",
+      "section": "interpretation",
+      "title": "Mighty God: lexical meaning versus identity",
+      "caption": "A divine meaning in Isaiah 10 does not by itself resolve who Isaiah 9 describes. A later divine title is a theological attribution, not an independent observation of deity.",
+      "description": "Compare the identical Hebrew expression, name syntax and New Testament claims.",
+      "source_ids": [
+        "is9_text",
+        "is183_isa10",
+        "is183_isa7",
+        "is182_goldingay",
+        "is182_jfj",
+        "is9_cor",
+        "is9_titus",
+        "is183_edwards",
+        "is183_titgreek"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Text or reading",
+        "What it supports",
+        "What remains unresolved"
+      ],
+      "rows": [
+        [
+          "Isaiah 10:21",
+          "Strong divine meaning of el gibbor",
+          "Not the syntax of Isaiah 9"
+        ],
+        [
+          "Isaiah 7 and Goldingay's reading",
+          "A name may describe God rather than its bearer",
+          "Not proof that this is the only reading"
+        ],
+        [
+          "Direct-title Christian reading",
+          "The child may bear the divine epithet",
+          "Original referent and historical verification"
+        ],
+        [
+          "1 Corinthians 1:24",
+          "Christ as God's power and wisdom",
+          "Not an explicit Isaiah 9 quotation"
+        ],
+        [
+          "Titus 2:13",
+          "Strong one-person God-and-Savior reading",
+          "Alternative apposition; independent deity verification absent"
+        ]
+      ]
+    }
+  ]
+}

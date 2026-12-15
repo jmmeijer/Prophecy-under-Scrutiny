@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-185",
+  "figures": [
+    {
+      "id": "mp-185-peace-scope",
+      "section": "interpretation",
+      "title": "Public royal peace versus Christian reconciliation",
+      "caption": "A future consummation is pending rather than an already documented fulfillment. Personal or communal peace can be real without establishing all royal conditions.",
+      "description": "Compare the scope of the oracle and later theological readings.",
+      "source_ids": [
+        "is9_text",
+        "is182_goldingay",
+        "is182_ubs",
+        "is9_j16",
+        "is185_j14",
+        "is185_eph2",
+        "is9_j18",
+        "is182_jfj"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Text or reading",
+        "Peace or outcome",
+        "Assessment limit"
+      ],
+      "rows": [
+        [
+          "Isaiah 9:1–7",
+          "Public deliverance, justice and Davidic rule",
+          "Genuine prospective royal expectation"
+        ],
+        [
+          "John 16:33",
+          "Peace amid ongoing affliction",
+          "Different scope; public outcome not shown"
+        ],
+        [
+          "John 14:27",
+          "Peace given to disciples",
+          "Not an account of national government"
+        ],
+        [
+          "Ephesians 2:11–22",
+          "Reconciliation across communities",
+          "Supplementary Christian reading; partial correspondence"
+        ],
+        [
+          "Future consummation",
+          "Full royal peace still anticipated",
+          "Not verified to date; no invented deadline"
+        ]
+      ]
+    }
+  ]
+}

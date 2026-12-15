@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-184",
+  "figures": [
+    {
+      "id": "mp-184-fatherhood-and-unity",
+      "section": "interpretation",
+      "title": "Four distinct predicates",
+      "caption": "Neither preexistence nor unity logically entails paternal office. The Trinitarian reading need not equate Father and Son as persons.",
+      "description": "Compare the title and the two cited sayings with a contextual analogy.",
+      "source_ids": [
+        "is9_text",
+        "is180_isa22",
+        "is184_ps89",
+        "is9_j8",
+        "is9_j10",
+        "is184_j10greek",
+        "is184_j17",
+        "is9_father"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Predicate",
+        "Textual example",
+        "Limit"
+      ],
+      "rows": [
+        [
+          "Father-like authority",
+          "Isaiah 22:21",
+          "Human official; not personal deity"
+        ],
+        [
+          "Enduring fatherhood",
+          "Isaiah 9:6; Psalm 89",
+          "Royal protection or divine/dynastic relationship"
+        ],
+        [
+          "Preexistence",
+          "John 8:58",
+          "Does not logically establish fatherhood or eternity"
+        ],
+        [
+          "Unity",
+          "John 10:30",
+          "Neuter one, plural are; not personal identity"
+        ],
+        [
+          "Analogous unity",
+          "John 17:20–23",
+          "Does not require that believers are the same person"
+        ]
+      ]
+    }
+  ]
+}
