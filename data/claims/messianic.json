@@ -19317,7 +19317,7 @@
     "source_group": "messianic",
     "source_number": 108,
     "title": "Joy associated with Jesus' resurrection",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Joy associated with Jesus' resurrection.",
+    "source_claim_summary": "The catalogue claims Psalm 40:2–5 predicts joy at Jesus' resurrection, citing John 20:20. The catalogue row has no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -19331,23 +19331,156 @@
         "url": "https://www.biblegateway.com/passage/?search=John+20%3A20&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The psalm opens with remembered rescue from danger and renewed stability. Its future-looking statement in verse 3 concerns observers coming to trust God, not a forecast of resurrection. The disciples' joy in John is not the same as the rescued speaker's new song.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_j20"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The underlying Hebrew psalm is pre-Christian; exact composition date is uncertain. This establishes priority of the psalm, not of its later messianic reading.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps40_text"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No death, bodily resurrection, third day, disciples or particular appearance is specified.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No sufficiently bounded prospective conditions for the catalogue's proposed Jesus-specific outcome are established. No death, bodily resurrection, third day, disciples or particular appearance is specified.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John records a resurrection appearance and the disciples' reaction. The precise reaction and physical resurrection are not independently demonstrated by the cited verse; the existence of early resurrection belief and the event itself are distinct questions.",
+            "source_ids": [
+              "ps40_j20"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "John depicts the disciples rejoicing on seeing Jesus alive; the psalm describes the speaker's own deliverance and praise. The psalm opens with remembered rescue from danger and renewed stability. Its future-looking statement in verse 3 concerns observers coming to trust God, not a forecast of resurrection. The disciples' joy in John is not the same as the rescued speaker's new song.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_j20"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Relief and praise after rescue are familiar motifs. A specific forecast of bodily resurrection would be extraordinary, but the original text does not specify that outcome.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_j20"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The resurrection reading can arise through retrospective analogy with rescue imagery; direct literary dependence of John 20:20 on Psalm 40 is not established.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_j20"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Four catalogue entries select features from one poem. Their distinct claimed events do not establish independent prior predictions. The psalm opens with remembered rescue from danger and renewed stability. Its future-looking statement in verse 3 concerns observers coming to trust God, not a forecast of resurrection. The disciples' joy in John is not the same as the rescued speaker's new song.",
+            "source_ids": [
+              "messianic",
+              "ps40_text",
+              "ps40_crowe",
+              "ps40_j20"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "John depicts the disciples rejoicing on seeing Jesus alive; the psalm describes the speaker's own deliverance and praise.",
+        "The psalm opens with remembered rescue from danger and renewed stability. Its future-looking statement in verse 3 concerns observers coming to trust God, not a forecast of resurrection. The disciples' joy in John is not the same as the rescued speaker's new song.",
+        "No death, bodily resurrection, third day, disciples or particular appearance is specified."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 40",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+40&version=NRSVUE"
+        },
+        {
+          "reference": "John 20:19–29",
+          "url": "https://www.biblegateway.com/passage/?search=John+20%3A19-29&version=NRSVUE"
+        }
+      ],
+      "text_summary": "John depicts the disciples rejoicing on seeing Jesus alive; the psalm describes the speaker's own deliverance and praise. The psalm opens with remembered rescue from danger and renewed stability. Its future-looking statement in verse 3 concerns observers coming to trust God, not a forecast of resurrection. The disciples' joy in John is not the same as the rescued speaker's new song.",
+      "literary_historical_context": "Psalm 40 combines thanksgiving for past deliverance with renewed pleas for help. DeClaissé-Walford discusses possible composite origin but reads the thanksgiving as integral to the lament's expression of trust. The Davidic superscription is not proof of precise authorship or date. Psalm 40:12 refers to the speaker's iniquities; an exhaustive identification with a sinless Jesus needs further explanation, although representative typology need not identify every detail. Hebrew verses are numbered one higher because of the superscription.",
+      "original_language": "The Hebrew pit and muddy ground imagery expresses danger and rescue (see NET notes and NRSVUE footnote on the pit); it need not denote a literal grave. The Hebrew text does not explicitly say the speaker died and returned to life.",
+      "interpretation": "The psalm opens with remembered rescue from danger and renewed stability. Its future-looking statement in verse 3 concerns observers coming to trust God, not a forecast of resurrection. The disciples' joy in John is not the same as the rescued speaker's new song. Psalm 40 combines thanksgiving for past deliverance with renewed pleas for help. DeClaissé-Walford discusses possible composite origin but reads the thanksgiving as integral to the lament's expression of trust. The Davidic superscription is not proof of precise authorship or date. Psalm 40:12 refers to the speaker's iniquities; an exhaustive identification with a sinless Jesus needs further explanation, although representative typology need not identify every detail. Hebrew verses are numbered one higher because of the superscription.",
+      "empirical_verification": "John records a resurrection appearance and the disciples' reaction. The precise reaction and physical resurrection are not independently demonstrated by the cited verse; the existence of early resurrection belief and the event itself are distinct questions.",
+      "logical_analysis": "Relief and praise after rescue are familiar motifs. A specific forecast of bodily resurrection would be extraordinary, but the original text does not specify that outcome. The resurrection reading can arise through retrospective analogy with rescue imagery; direct literary dependence of John 20:20 on Psalm 40 is not established. The four catalogue entries share the same poem and retrospective interpretive framework; do not multiply them as independent predictions.",
+      "counterargument": "Spurgeon's collection reads the rescue as Christ's resurrection and the deliverance of his people. Such a canonical reading has theological coherence but does not independently show that the pit originally meant death or that the later appearance occurred.",
+      "conclusion": "The textual or narrative resemblance is acknowledged, but a specific prior messianic prediction, complete documented fulfilment and distinctive supernatural evidential value are not established. This does not deny the possible historical events or exclude a theological reading.",
+      "open_questions": [
+        "Claimant row checked 2026-12-15; no linked expanded note. NRSVUE contexts consulted.",
+        "Exact date and original occasion remain uncertain; no independent manuscript collation or contemporary corroboration of the particular episode."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps40_text",
+        "ps40_context",
+        "ps40_net",
+        "ps40_hebrew",
+        "ps40_crowe",
+        "ps40_spurgeon",
+        "ps22_sots_dating",
+        "ps40_j20"
+      ]
+    },
+    "related_claims": [
+      "MP-109",
+      "MP-110",
+      "MP-111",
+      "MP-073",
+      "MP-074"
+    ],
+    "reviewed_on": "2026-12-15"
   },
   {
     "id": "MP-109",
     "source_group": "messianic",
     "source_number": 109,
     "title": "Jesus willingly carries out God's purpose",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus willingly carries out God's purpose.",
+    "source_claim_summary": "The catalogue identifies Psalm 40:6–8 with Jesus' delight in doing the Father's will, citing John 4:34 and Hebrews 10:5–10. The catalogue row has no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -19365,23 +19498,192 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+10%3A5-10&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence",
+        "textual_variant",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The psalm contrasts sacrifices with receptivity and commitment to God's law. Verse 7's scroll is uncertain in meaning; the passage does not identify a future Messiah. Verse 12 acknowledges the speaker's own iniquities. Hebrews emphasizes the effective offering of Jesus' body and does not quote the confession.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_j4",
+              "ps40_heb10",
+              "ps40_karrer",
+              "ps40_ribbens",
+              "ps38_heb4"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The underlying Hebrew psalm is pre-Christian; exact composition date is uncertain. This establishes priority of the psalm, not of its later messianic reading. The pre-Christian status of the precise Greek body reading remains disputed.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps40_text",
+              "ps40_karrer"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Commitment to God's will is generic; the Hebrew wording does not specify incarnation, a future death, timing or the replacement of the sacrificial system.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No sufficiently bounded prospective conditions for the catalogue's proposed Jesus-specific outcome are established. Commitment to God's will is generic; the Hebrew wording does not specify incarnation, a future death, timing or the replacement of the sacrificial system.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The cited texts attest Christian claims about Jesus' motivation and salvific sacrifice. A person's inner commitment and divine acceptance of an offering are not independently verified by a later attribution of scriptural words. Jesus' execution and its theological efficacy are distinct.",
+            "source_ids": [
+              "ps40_j4",
+              "ps40_heb10",
+              "ps40_karrer",
+              "ps40_ribbens",
+              "ps38_heb4"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "John portrays Jesus as committed to God's mission, and Hebrews explicitly places the psalm's words in Christ's mouth to interpret his sacrifice. The psalm contrasts sacrifices with receptivity and commitment to God's law. Verse 7's scroll is uncertain in meaning; the passage does not identify a future Messiah. Verse 12 acknowledges the speaker's own iniquities. Hebrews emphasizes the effective offering of Jesus' body and does not quote the confession.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_j4",
+              "ps40_heb10",
+              "ps40_karrer",
+              "ps40_ribbens",
+              "ps38_heb4"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Devotion to divine will is a widespread religious ideal. The later bodily-sacrifice interpretation adds a distinctive theological claim, but it is not independently specified by the Hebrew passage.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_j4",
+              "ps40_heb10",
+              "ps40_karrer",
+              "ps40_ribbens",
+              "ps38_heb4"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Hebrews explicitly reuses the psalm, so this textual agreement is not independent confirmation of the original speaker's identity. John 4 is thematically similar but not established as direct quotation.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_j4",
+              "ps40_heb10",
+              "ps40_karrer",
+              "ps40_ribbens",
+              "ps38_heb4"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Four catalogue entries select features from one poem. Their distinct claimed events do not establish independent prior predictions. The psalm contrasts sacrifices with receptivity and commitment to God's law. Verse 7's scroll is uncertain in meaning; the passage does not identify a future Messiah. Verse 12 acknowledges the speaker's own iniquities. Hebrews emphasizes the effective offering of Jesus' body and does not quote the confession.",
+            "source_ids": [
+              "messianic",
+              "ps40_text",
+              "ps40_crowe",
+              "ps40_j4",
+              "ps40_heb10",
+              "ps40_karrer",
+              "ps40_ribbens",
+              "ps38_heb4"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "John portrays Jesus as committed to God's mission, and Hebrews explicitly places the psalm's words in Christ's mouth to interpret his sacrifice.",
+        "The psalm contrasts sacrifices with receptivity and commitment to God's law. Verse 7's scroll is uncertain in meaning; the passage does not identify a future Messiah. Verse 12 acknowledges the speaker's own iniquities. Hebrews emphasizes the effective offering of Jesus' body and does not quote the confession.",
+        "Commitment to God's will is generic; the Hebrew wording does not specify incarnation, a future death, timing or the replacement of the sacrificial system."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 40",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+40&version=NRSVUE"
+        },
+        {
+          "reference": "John 4:27–38",
+          "url": "https://www.biblegateway.com/passage/?search=John+4%3A27-38&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 10:1–18",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+10%3A1-18&version=NRSVUE"
+        }
+      ],
+      "text_summary": "John portrays Jesus as committed to God's mission, and Hebrews explicitly places the psalm's words in Christ's mouth to interpret his sacrifice. The psalm contrasts sacrifices with receptivity and commitment to God's law. Verse 7's scroll is uncertain in meaning; the passage does not identify a future Messiah. Verse 12 acknowledges the speaker's own iniquities. Hebrews emphasizes the effective offering of Jesus' body and does not quote the confession.",
+      "literary_historical_context": "Psalm 40 combines thanksgiving for past deliverance with renewed pleas for help. DeClaissé-Walford discusses possible composite origin but reads the thanksgiving as integral to the lament's expression of trust. The Davidic superscription is not proof of precise authorship or date. Psalm 40:12 refers to the speaker's iniquities; an exhaustive identification with a sinless Jesus needs further explanation, although representative typology need not identify every detail. Hebrew verses are numbered one higher because of the superscription.",
+      "original_language": "Hebrew Ps 40:7 (English 40:6) has אזנים כרית לי, ears dug for me. Greek Ps 39:7 has competing readings: ὠτία (ears) in Rahlfs' critical edition, σῶμα (body) in major manuscripts including Bodmer 24, as in Heb 10:5. Karrer (pp. 348–349) argues body could be the original Greek rendering and ears a later alignment with proto-MT; Jobes and Silva favor original ears, as reported by Karrer. Possible Christian assimilation of Greek witnesses remains disputed. Crowe defends body as synecdoche. Neither the exact pre-Christian Greek reading nor intentional alteration by Hebrews is established here; no independent manuscript collation.",
+      "interpretation": "The psalm contrasts sacrifices with receptivity and commitment to God's law. Verse 7's scroll is uncertain in meaning; the passage does not identify a future Messiah. Verse 12 acknowledges the speaker's own iniquities. Hebrews emphasizes the effective offering of Jesus' body and does not quote the confession. Psalm 40 combines thanksgiving for past deliverance with renewed pleas for help. DeClaissé-Walford discusses possible composite origin but reads the thanksgiving as integral to the lament's expression of trust. The Davidic superscription is not proof of precise authorship or date. Psalm 40:12 refers to the speaker's iniquities; an exhaustive identification with a sinless Jesus needs further explanation, although representative typology need not identify every detail. Hebrew verses are numbered one higher because of the superscription.",
+      "empirical_verification": "The cited texts attest Christian claims about Jesus' motivation and salvific sacrifice. A person's inner commitment and divine acceptance of an offering are not independently verified by a later attribution of scriptural words. Jesus' execution and its theological efficacy are distinct.",
+      "logical_analysis": "Devotion to divine will is a widespread religious ideal. The later bodily-sacrifice interpretation adds a distinctive theological claim, but it is not independently specified by the Hebrew passage. Hebrews explicitly reuses the psalm, so this textual agreement is not independent confirmation of the original speaker's identity. John 4 is thematically similar but not established as direct quotation. The four catalogue entries share the same poem and retrospective interpretive framework; do not multiply them as independent predictions.",
+      "counterargument": "Crowe reads the psalm through Davidic kingship and an eschatological royal-priestly fulfillment. He accepts the ears/body difficulty and defends semantic continuity through synecdoche. Ribbens' published abstract argues the main function in Hebrews is identifying the effective offering rather than merely stressing obedience. Both readings deserve credit as interpretations of Hebrews; neither independently dates a Jesus-specific prediction before Jesus. Psalm 40:12 creates a tension with Hebrews 4:15 on sinlessness if the same speaker is identified exhaustively with Christ; a representative or typological reading can avoid that tension, at the cost of requiring additional theological premises.",
+      "conclusion": "The textual or narrative resemblance is acknowledged, but a specific prior messianic prediction, complete documented fulfilment and distinctive supernatural evidential value are not established. This does not deny the possible historical events or exclude a theological reading.",
+      "open_questions": [
+        "Claimant row checked 2026-12-15; no linked expanded note. NRSVUE contexts consulted.",
+        "Exact date and original occasion remain uncertain; no independent manuscript collation or contemporary corroboration of the particular episode.",
+        "Karrer's printed comparison checked visually; competing Jobes and Silva position consulted only via Karrer, Ribbens via publisher abstract. No determination of the precise pre-Christian Greek reading."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps40_text",
+        "ps40_context",
+        "ps40_net",
+        "ps40_hebrew",
+        "ps40_crowe",
+        "ps40_spurgeon",
+        "ps22_sots_dating",
+        "ps40_j4",
+        "ps40_heb10",
+        "ps40_karrer",
+        "ps40_ribbens",
+        "ps38_heb4"
+      ]
+    },
+    "related_claims": [
+      "MP-108",
+      "MP-110",
+      "MP-111",
+      "MP-034",
+      "MP-048"
+    ],
+    "reviewed_on": "2026-12-15"
   },
   {
     "id": "MP-110",
     "source_group": "messianic",
     "source_number": 110,
     "title": "Jesus preaches righteousness to Israel",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus preaches righteousness to Israel.",
+    "source_claim_summary": "The catalogue interprets Psalm 40:9 as predicting Jesus preaching righteousness in Israel, citing Matthew 4:17. The catalogue row has no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -19395,23 +19697,165 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+4%3A17&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Psalm 40:9–10 recounts the speaker's proclamation of divine deliverance, faithfulness and saving help to the congregation. Matthew 4:17 reports an appeal to repent; it does not present this as quotation or fulfillment of Psalm 40. Matthew's adjacent explicit fulfillment citation is Isaiah, not this psalm.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_mt4",
+              "ps40_baptist"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The underlying Hebrew psalm is pre-Christian; exact composition date is uncertain. This establishes priority of the psalm, not of its later messianic reading.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps40_text"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future individual, distinctive message, date or place beyond a congregation is stated.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No sufficiently bounded prospective conditions for the catalogue's proposed Jesus-specific outcome are established. No future individual, distinctive message, date or place beyond a congregation is stated.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Jesus' activity as a Jewish preacher is historically plausible, but the precise wording of this proclamation is not independently established here. Matthew also attributes the same message to John the Baptist (3:2), making the description nonexclusive even within the narrative.",
+            "source_ids": [
+              "ps40_mt4",
+              "ps40_baptist"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Matthew depicts Jesus publicly proclaiming repentance and the nearness of the kingdom. This is broadly analogous to public religious proclamation. Psalm 40:9–10 recounts the speaker's proclamation of divine deliverance, faithfulness and saving help to the congregation. Matthew 4:17 reports an appeal to repent; it does not present this as quotation or fulfillment of Psalm 40. Matthew's adjacent explicit fulfillment citation is Isaiah, not this psalm.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_mt4",
+              "ps40_baptist"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Public proclamation of God's righteousness or saving deeds is common religious conduct; the comparison with John the Baptist supplies a concrete alternative fit.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_mt4",
+              "ps40_baptist"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "A shared religious vocabulary and retrospective analogy can explain the match without assuming that Matthew copied Psalm 40. Literary dependence of this particular sentence is not established.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_mt4",
+              "ps40_baptist"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Four catalogue entries select features from one poem. Their distinct claimed events do not establish independent prior predictions. Psalm 40:9–10 recounts the speaker's proclamation of divine deliverance, faithfulness and saving help to the congregation. Matthew 4:17 reports an appeal to repent; it does not present this as quotation or fulfillment of Psalm 40. Matthew's adjacent explicit fulfillment citation is Isaiah, not this psalm.",
+            "source_ids": [
+              "messianic",
+              "ps40_text",
+              "ps40_crowe",
+              "ps40_mt4",
+              "ps40_baptist"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Matthew depicts Jesus publicly proclaiming repentance and the nearness of the kingdom. This is broadly analogous to public religious proclamation.",
+        "Psalm 40:9–10 recounts the speaker's proclamation of divine deliverance, faithfulness and saving help to the congregation. Matthew 4:17 reports an appeal to repent; it does not present this as quotation or fulfillment of Psalm 40. Matthew's adjacent explicit fulfillment citation is Isaiah, not this psalm.",
+        "No future individual, distinctive message, date or place beyond a congregation is stated."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 40",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+40&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 4:12–25",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+4%3A12-25&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 3:1–4:17",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+3%3A1-4%3A17&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew depicts Jesus publicly proclaiming repentance and the nearness of the kingdom. This is broadly analogous to public religious proclamation. Psalm 40:9–10 recounts the speaker's proclamation of divine deliverance, faithfulness and saving help to the congregation. Matthew 4:17 reports an appeal to repent; it does not present this as quotation or fulfillment of Psalm 40. Matthew's adjacent explicit fulfillment citation is Isaiah, not this psalm.",
+      "literary_historical_context": "Psalm 40 combines thanksgiving for past deliverance with renewed pleas for help. DeClaissé-Walford discusses possible composite origin but reads the thanksgiving as integral to the lament's expression of trust. The Davidic superscription is not proof of precise authorship or date. Psalm 40:12 refers to the speaker's iniquities; an exhaustive identification with a sinless Jesus needs further explanation, although representative typology need not identify every detail. Hebrew verses are numbered one higher because of the superscription.",
+      "original_language": "The Hebrew term for righteousness (tsedeq) is rendered in context as deliverance in NRSVUE 40:9; the psalm's content is clarified by the saving help and faithfulness in verse 10. Matthew's proclamation is not a verbatim rendering.",
+      "interpretation": "Psalm 40:9–10 recounts the speaker's proclamation of divine deliverance, faithfulness and saving help to the congregation. Matthew 4:17 reports an appeal to repent; it does not present this as quotation or fulfillment of Psalm 40. Matthew's adjacent explicit fulfillment citation is Isaiah, not this psalm. Psalm 40 combines thanksgiving for past deliverance with renewed pleas for help. DeClaissé-Walford discusses possible composite origin but reads the thanksgiving as integral to the lament's expression of trust. The Davidic superscription is not proof of precise authorship or date. Psalm 40:12 refers to the speaker's iniquities; an exhaustive identification with a sinless Jesus needs further explanation, although representative typology need not identify every detail. Hebrew verses are numbered one higher because of the superscription.",
+      "empirical_verification": "Jesus' activity as a Jewish preacher is historically plausible, but the precise wording of this proclamation is not independently established here. Matthew also attributes the same message to John the Baptist (3:2), making the description nonexclusive even within the narrative.",
+      "logical_analysis": "Public proclamation of God's righteousness or saving deeds is common religious conduct; the comparison with John the Baptist supplies a concrete alternative fit. A shared religious vocabulary and retrospective analogy can explain the match without assuming that Matthew copied Psalm 40. Literary dependence of this particular sentence is not established. The four catalogue entries share the same poem and retrospective interpretive framework; do not multiply them as independent predictions.",
+      "counterargument": "The royal reading in Crowe and the Christian tradition represented in Spurgeon's commentary regard public praise as a role fulfilled ultimately by Jesus. This permits theological continuity while leaving the lack of unique prospective conditions unchanged.",
+      "conclusion": "The textual or narrative resemblance is acknowledged, but a specific prior messianic prediction, complete documented fulfilment and distinctive supernatural evidential value are not established. This does not deny the possible historical events or exclude a theological reading.",
+      "open_questions": [
+        "Claimant row checked 2026-12-15; no linked expanded note. NRSVUE contexts consulted.",
+        "Exact date and original occasion remain uncertain; no independent manuscript collation or contemporary corroboration of the particular episode."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps40_text",
+        "ps40_context",
+        "ps40_net",
+        "ps40_hebrew",
+        "ps40_crowe",
+        "ps40_spurgeon",
+        "ps22_sots_dating",
+        "ps40_mt4",
+        "ps40_baptist"
+      ]
+    },
+    "related_claims": [
+      "MP-108",
+      "MP-109",
+      "MP-111"
+    ],
+    "reviewed_on": "2026-12-15"
   },
   {
     "id": "MP-111",
     "source_group": "messianic",
     "source_number": 111,
     "title": "Jesus faces adversaries at his arrest",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus faces adversaries at his arrest.",
+    "source_claim_summary": "The catalogue interprets Psalm 40:14 as predicting confrontation by adversaries in the garden, citing John 18:4–6. The catalogue row has no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -19425,16 +19869,149 @@
         "url": "https://www.biblegateway.com/passage/?search=John+18%3A4-6&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The psalmist petitions God to shame and repel people already seeking his life. No garden or arrest is described. John's narrative continues with Jesus being bound and arrested (18:12); the momentary retreat is not evidence that the prayer for lasting protection was fulfilled. The psalm does not explicitly require lasting escape, so arrest is a limitation of the analogy rather than a decisive contradiction of every reading.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_j18"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The underlying Hebrew psalm is pre-Christian; exact composition date is uncertain. This establishes priority of the psalm, not of its later messianic reading.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps40_text"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The prayer does not name a future subject, place, arresting group, words spoken, falling or date.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No sufficiently bounded prospective conditions for the catalogue's proposed Jesus-specific outcome are established. The prayer does not name a future subject, place, arresting group, words spoken, falling or date.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The arrest is historically plausible, but no independent corroboration for the group's stepping back and falling was retrieved. John's narration is evidence for its own portrayal; the precise event and its cause remain uncertain.",
+            "source_ids": [
+              "ps40_j18"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "John portrays the arrest party stepping back and falling when Jesus identifies himself. This is a more concrete resemblance to the psalm's request that enemies be turned back. The psalmist petitions God to shame and repel people already seeking his life. No garden or arrest is described. John's narrative continues with Jesus being bound and arrested (18:12); the momentary retreat is not evidence that the prayer for lasting protection was fulfilled. The psalm does not explicitly require lasting escape, so arrest is a limitation of the analogy rather than a decisive contradiction of every reading.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_j18"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Opposition and requests for enemies to retreat recur in laments; the garden and falling are not specified by the earlier text.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_j18"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "A real response, a narrative device emphasizing Jesus' authority, or retrospective analogy are possible; direct Psalm 40 dependence is not shown. John's explicit fulfillment statement in 18:9 refers to Jesus' own earlier words.",
+            "source_ids": [
+              "ps40_text",
+              "ps40_context",
+              "ps40_j18"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Four catalogue entries select features from one poem. Their distinct claimed events do not establish independent prior predictions. The psalmist petitions God to shame and repel people already seeking his life. No garden or arrest is described. John's narrative continues with Jesus being bound and arrested (18:12); the momentary retreat is not evidence that the prayer for lasting protection was fulfilled. The psalm does not explicitly require lasting escape, so arrest is a limitation of the analogy rather than a decisive contradiction of every reading.",
+            "source_ids": [
+              "messianic",
+              "ps40_text",
+              "ps40_crowe",
+              "ps40_j18"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "John portrays the arrest party stepping back and falling when Jesus identifies himself. This is a more concrete resemblance to the psalm's request that enemies be turned back.",
+        "The psalmist petitions God to shame and repel people already seeking his life. No garden or arrest is described. John's narrative continues with Jesus being bound and arrested (18:12); the momentary retreat is not evidence that the prayer for lasting protection was fulfilled. The psalm does not explicitly require lasting escape, so arrest is a limitation of the analogy rather than a decisive contradiction of every reading.",
+        "The prayer does not name a future subject, place, arresting group, words spoken, falling or date."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 40",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+40&version=NRSVUE"
+        },
+        {
+          "reference": "John 18:1–12",
+          "url": "https://www.biblegateway.com/passage/?search=John+18%3A1-12&version=NRSVUE"
+        }
+      ],
+      "text_summary": "John portrays the arrest party stepping back and falling when Jesus identifies himself. This is a more concrete resemblance to the psalm's request that enemies be turned back. The psalmist petitions God to shame and repel people already seeking his life. No garden or arrest is described. John's narrative continues with Jesus being bound and arrested (18:12); the momentary retreat is not evidence that the prayer for lasting protection was fulfilled. The psalm does not explicitly require lasting escape, so arrest is a limitation of the analogy rather than a decisive contradiction of every reading.",
+      "literary_historical_context": "Psalm 40 combines thanksgiving for past deliverance with renewed pleas for help. DeClaissé-Walford discusses possible composite origin but reads the thanksgiving as integral to the lament's expression of trust. The Davidic superscription is not proof of precise authorship or date. Psalm 40:12 refers to the speaker's iniquities; an exhaustive identification with a sinless Jesus needs further explanation, although representative typology need not identify every detail. Hebrew verses are numbered one higher because of the superscription.",
+      "original_language": "Psalm 40:14 uses petitionary language in Hebrew (MT 40:15), not a dated declarative forecast; NRSVUE renders the requests as wishes. John 18:6 reports backward movement and falling, not necessarily dishonor or defeat.",
+      "interpretation": "The psalmist petitions God to shame and repel people already seeking his life. No garden or arrest is described. John's narrative continues with Jesus being bound and arrested (18:12); the momentary retreat is not evidence that the prayer for lasting protection was fulfilled. The psalm does not explicitly require lasting escape, so arrest is a limitation of the analogy rather than a decisive contradiction of every reading. Psalm 40 combines thanksgiving for past deliverance with renewed pleas for help. DeClaissé-Walford discusses possible composite origin but reads the thanksgiving as integral to the lament's expression of trust. The Davidic superscription is not proof of precise authorship or date. Psalm 40:12 refers to the speaker's iniquities; an exhaustive identification with a sinless Jesus needs further explanation, although representative typology need not identify every detail. Hebrew verses are numbered one higher because of the superscription.",
+      "empirical_verification": "The arrest is historically plausible, but no independent corroboration for the group's stepping back and falling was retrieved. John's narration is evidence for its own portrayal; the precise event and its cause remain uncertain.",
+      "logical_analysis": "Opposition and requests for enemies to retreat recur in laments; the garden and falling are not specified by the earlier text. A real response, a narrative device emphasizing Jesus' authority, or retrospective analogy are possible; direct Psalm 40 dependence is not shown. John's explicit fulfillment statement in 18:9 refers to Jesus' own earlier words. The four catalogue entries share the same poem and retrospective interpretive framework; do not multiply them as independent predictions.",
+      "counterargument": "Spurgeon's collection reads the enemies' confusion as part of Christ's victory. A Christian may also see the arrest as voluntary and the retreat as a sign of authority; John depicts Jesus knowingly approaching the group. That interpretation is meaningful but the psalm is not an independently established prior garden prediction.",
+      "conclusion": "The textual or narrative resemblance is acknowledged, but a specific prior messianic prediction, complete documented fulfilment and distinctive supernatural evidential value are not established. This does not deny the possible historical events or exclude a theological reading.",
+      "open_questions": [
+        "Claimant row checked 2026-12-15; no linked expanded note. NRSVUE contexts consulted.",
+        "Exact date and original occasion remain uncertain; no independent manuscript collation or contemporary corroboration of the particular episode."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps40_text",
+        "ps40_context",
+        "ps40_net",
+        "ps40_hebrew",
+        "ps40_crowe",
+        "ps40_spurgeon",
+        "ps22_sots_dating",
+        "ps40_j18"
+      ]
+    },
+    "related_claims": [
+      "MP-108",
+      "MP-109",
+      "MP-110",
+      "MP-102",
+      "MP-105"
+    ],
+    "reviewed_on": "2026-12-15"
   },
   {
     "id": "MP-112",
