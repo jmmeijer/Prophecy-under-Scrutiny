@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-103",
+  "figures": [
+    {
+      "id": "mp-103-shared-hatred-language",
+      "section": "original_language",
+      "title": "Two possible psalm sources for one Johannine quotation",
+      "caption": "Both Greek psalms contain the same expression. John changes the grammar, so the exact source cannot be determined from those words alone. MP-103 and MP-122 cite the same fulfilment verse.",
+      "description": "Compare the Greek phrase, grammatical function and source context of Psalm 35, Psalm 69 and John 15. The comparison documents textual correspondence, not historical verification.",
+      "source_ids": [
+        "ps35_text",
+        "ps35_ps69",
+        "ps35_lxx",
+        "ps35_lxx69",
+        "ps35_jngreek",
+        "ps35_grohmann"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Passage",
+        "Greek wording",
+        "Context"
+      ],
+      "rows": [
+        [
+          "Psalm 35:19 (LXX 34:19; MP-103)",
+          "οἱ μισοῦντές με δωρεάν — those hating me without cause",
+          "Petition against enemies rejoicing."
+        ],
+        [
+          "Psalm 69:4 (LXX 68:5; MP-122)",
+          "οἱ μισοῦντές με δωρεάν — those hating me without cause",
+          "Complaint about numerous enemies."
+        ],
+        [
+          "John 15:25 (both claims)",
+          "ἐμίσησάν με δωρεάν — they hated me without cause",
+          "Finite aorist verb in a scriptural fulfilment statement."
+        ]
+      ]
+    }
+  ]
+}
