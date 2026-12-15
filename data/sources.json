@@ -4744,5 +4744,70 @@
     "title": "Psalm 40, Lexham Hebrew Bible",
     "url": "https://biblia.com/bible/lhb/psalm/40?culture=en",
     "access_note": "Indexed Hebrew text located; Karrer's printed Hebrew comparison and NET notes used for lexical detail. No independent manuscript collation."
+  },
+  "ps41_text": {
+    "title": "Psalm 41 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+41&version=NRSVUE",
+    "access_note": "Full chapter, footnotes and cross-references retrieved 2026-12-15."
+  },
+  "ps41_john": {
+    "title": "John 13 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+13&version=NRSVUE",
+    "access_note": "Chapter retrieved; footwashing, foreknowledge, scriptural quotation and identification of Judas."
+  },
+  "ps41_j6": {
+    "title": "John 6:60–71 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+6%3A60-71&version=NRSVUE",
+    "access_note": "Passage retrieved; Jesus' prior knowledge of the betrayer."
+  },
+  "ps41_mark": {
+    "title": "Mark 14 (NRSVUE)",
+    "url": "https://search.biblegateway.com/passage/?search=Mark+14&version=NRSVUE",
+    "access_note": "Indexed chapter consulted, particularly verses 10 and 18; alternate full-passage request failed."
+  },
+  "ps41_paul": {
+    "title": "1 Corinthians 11:23–26 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+11%3A23-26&version=NRSVUE",
+    "access_note": "Passage retrieved; ambiguity of the Greek verb discussed in SAET."
+  },
+  "ps41_hebrew": {
+    "title": "Psalm 41:9 Hebrew text analysis, Bible Hub",
+    "url": "https://biblehub.com/text/psalms/41-9.htm",
+    "access_note": "Hebrew text and morphology retrieved; no critical apparatus consulted."
+  },
+  "ps41_lxx": {
+    "title": "Septuaginta, Psalm 40, German Bible Society",
+    "url": "https://www.die-bibel.de/en/bible/LXX/PSA.40",
+    "access_note": "Indexed Greek chapter consulted; comparison with indexed Rahlfs text, not a manuscript collation."
+  },
+  "ps41_greekjohn": {
+    "title": "John 13:18 Greek, Nestle 1904, OpenBible",
+    "url": "https://openbible.com/text/john/13-18.htm",
+    "access_note": "Indexed Greek text consulted; comparison is edition-level."
+  },
+  "ps41_menken": {
+    "title": "M. J. J. Menken, The Translation of Psalm 41.10 in John 13.18 (1990), JSNT",
+    "url": "https://journals.sagepub.com/doi/10.1177/0142064X9001304005",
+    "access_note": "Publisher's accessible notes and bibliographic record consulted, including variant readings and Hebrew/Greek comparison. Full article argument not claimed."
+  },
+  "ps41_saet": {
+    "title": "The Trial and Death of Jesus, St Andrews Encyclopaedia of Theology",
+    "url": "https://www.saet.ac.uk/Christianity/TrialandDeathofJesus",
+    "access_note": "Article retrieved, especially discussion of Judas, ambiguous Pauline terminology, and limitations of embarrassment argument."
+  },
+  "ps41_keener": {
+    "title": "Craig S. Keener, The Historical Jesus of the Gospels, The Betrayers",
+    "url": "https://www.uecf.net/books/the-historical-jesus-of-the-gospels/chapter271.html",
+    "access_note": "Relevant reproduced section consulted, including multiple attestation and embarrassment arguments; not independently checked against printed edition."
+  },
+  "ps41_wiersbe": {
+    "title": "Warren Wiersbe, BE Bible Study Series: Psalm 41",
+    "url": "https://www.biblegateway.com/resources/wiersbe-be-bible-study/psalm-41",
+    "access_note": "Commentary consulted; proposed Ahithophel setting and explanation for omitted trust clause."
+  },
+  "ps41_guzik": {
+    "title": "David Guzik, Enduring Word: Psalm 41",
+    "url": "https://enduringword.com/bible-commentary/psalm-41/",
+    "access_note": "Commentary consulted; Davidic and Christological readings, omission of trust clause and treasurer counterargument."
   }
 }
