@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-187",
+  "figures": [
+    {
+      "id": "mp-187-justice-scope",
+      "section": "interpretation",
+      "title": "Royal administration versus asserted just character",
+      "caption": "Personal character, individual decisions and sustained public justice are different propositions. The passages do not independently establish a comprehensive moral judgment about Jesus or David.",
+      "description": "Compare the social and political meaning of justice in royal texts with the Johannine assertion.",
+      "source_ids": [
+        "is9_text",
+        "is186_wlc",
+        "is187_sam8",
+        "is187_jer22",
+        "is187_liebermann",
+        "is187_oxisa",
+        "is9_j5",
+        "is187_jgreek"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Text",
+        "Justice in context",
+        "Evidence distinction"
+      ],
+      "rows": [
+        [
+          "Isaiah 9:7",
+          "Sustaining Davidic kingdom with justice and righteousness",
+          "Prospective royal function"
+        ],
+        [
+          "2 Samuel 8:15",
+          "David's administration portrayed as just",
+          "Narrative attribution, not an independent audit"
+        ],
+        [
+          "Jeremiah 22:13–17",
+          "Wages and protection of the vulnerable; opposition to oppression",
+          "Concrete contextual examples of royal responsibility"
+        ],
+        [
+          "John 5:19–30",
+          "Son's delegated judgment and resurrection",
+          "Theological assertion and future judgment"
+        ],
+        [
+          "Catalogue entry 187",
+          "Jesus' character is just",
+          "Personal trait is narrower than just public government"
+        ]
+      ]
+    }
+  ]
+}

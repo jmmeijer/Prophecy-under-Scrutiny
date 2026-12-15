@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-188",
+  "figures": [
+    {
+      "id": "mp-188-duration-and-testability",
+      "section": "interpretation",
+      "title": "An unending reign: distinct readings and tests",
+      "caption": "A finite period cannot establish endless duration. An observed end can count against a continuous reign after a defined onset. A future restoration without a stated deadline is not disconfirmed simply by its present absence, but is not yet demonstrated.",
+      "description": "Separate historical continuity, proposed inauguration, future restoration and the Pauline kingdom transfer.",
+      "source_ids": [
+        "is9_text",
+        "is186_wlc",
+        "is186_net7",
+        "dc_exile",
+        "is186_sweeney",
+        "dc_psalm89",
+        "is9_lk1",
+        "is188_lkgreek",
+        "is186_oliver",
+        "is186_howe",
+        "is188_cor15",
+        "is188_jamieson"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Reading or text",
+        "Relevant condition",
+        "Current evidential result"
+      ],
+      "rows": [
+        [
+          "Continuous earthly dynasty from oracle",
+          "No interruption in political rule",
+          "Historical fall of monarchy weighs against this reading"
+        ],
+        [
+          "Luke 1:33",
+          "Future reign over house of Jacob without end",
+          "A repeated promise, not observed duration"
+        ],
+        [
+          "Heavenly inauguration",
+          "Actual enthronement followed by continuing reign",
+          "Theological claim; independently unverified"
+        ],
+        [
+          "Future public restoration",
+          "Observable beginning and just, peaceful government",
+          "Not documented; no invented deadline"
+        ],
+        [
+          "1 Corinthians 15:24–28",
+          "Kingdom transfer to Father after defeat of enemies",
+          "Tension with unchanged personal administration; mediatorial reading possible"
+        ],
+        [
+          "Literally endless duration",
+          "No end after specified onset",
+          "Finite observation can show continuation, not prove infinity"
+        ]
+      ]
+    }
+  ]
+}

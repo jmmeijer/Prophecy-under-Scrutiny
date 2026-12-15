@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-186",
+  "figures": [
+    {
+      "id": "mp-186-throne-interpretations",
+      "section": "interpretation",
+      "title": "David's throne: promise, accession or future restoration?",
+      "caption": "The NT passages express royal hopes and theological interpretations. They are not independent historical records of a public Davidic accession. The competing Christian readings are not exhaustive.",
+      "description": "Distinguish the narrated announcement, the historical monarchy and competing readings of the resurrection and future reign.",
+      "source_ids": [
+        "is9_text",
+        "is9_lk1",
+        "is186_lkgreek",
+        "is179_samuel",
+        "dc_exile",
+        "is186_sweeney",
+        "ps16_acts2",
+        "is186_oliver",
+        "is186_howe",
+        "is186_acts1",
+        "is186_rev3"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Reading or event",
+        "What is asserted or evidenced",
+        "Fulfillment limitation"
+      ],
+      "rows": [
+        [
+          "Historical Davidic monarchy",
+          "Public royal institution; ended 587/586 BCE",
+          "Later restoration is a different historical event"
+        ],
+        [
+          "Isaiah 9:7",
+          "Davidic throne and just, peaceful government",
+          "Original royal referent uncertain"
+        ],
+        [
+          "Luke 1:32",
+          "God will give Jesus David's throne",
+          "Future announcement, not accession"
+        ],
+        [
+          "Acts 2:30–36",
+          "Resurrection and exaltation linked to Davidic promise",
+          "Christian proclamation, not independently verified heavenly accession"
+        ],
+        [
+          "Inaugurated reading (Oliver)",
+          "Heavenly Davidic reign now; earthly establishment later",
+          "Public phase remains future"
+        ],
+        [
+          "Classical dispensationalist reading (Howe)",
+          "Present heavenly session; Davidic throne future",
+          "No present Davidic occupancy claimed"
+        ]
+      ]
+    }
+  ]
+}
