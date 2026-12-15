@@ -4874,5 +4874,150 @@
     "title": "Psalms 45 with Steinsaltz, Sefaria",
     "url": "https://www.sefaria.org/Psalms.45?with=Steinsaltz",
     "access_note": "Indexed commentary describes advice and good wishes to bride and groom."
+  },
+  "is9_text": {
+    "title": "Isaiah 9:1–7 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Isaiah+9%3A1-7&version=NRSVUE",
+    "access_note": "Passage and footnotes retrieved 2026-12-15."
+  },
+  "is9_hays": {
+    "title": "Christopher B. Hays, Commentary on Isaiah 9:1–7, Working Preacher (Fuller Theological Seminary)",
+    "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/isaiah-a-child-is-born/commentary-on-isaiah-91-7",
+    "access_note": "Full commentary consulted: historical royal context, possible Hezekiah/Josiah settings, Egyptian title analogy and Christian multiple-horizon interpretation."
+  },
+  "is9_usccb": {
+    "title": "Isaiah 9, USCCB, New American Bible Revised Edition",
+    "url": "https://bible.usccb.org/bible/isaiah/9",
+    "access_note": "Chapter and notes retrieved, including possible coronation rather than birth. Hebrew-style numbering differs from NRSVUE."
+  },
+  "is9_net": {
+    "title": "Isaiah 9:6–7, NET Bible with translator notes",
+    "url": "https://www.biblegateway.com/passage/?search=Isaiah+9%3A6-7&version=NET",
+    "access_note": "Indexed detailed translation notes retrieved; direct classic NET page failed. Includes competing title syntax, perfects, royal hyperbole and Christian ultimate fulfillment. No full critical apparatus."
+  },
+  "is9_rashi": {
+    "title": "Isaiah 9:5–6 with Rashi, Sefaria",
+    "url": "https://www.sefaria.org/Isaiah.9.5-6?lang=bi&with=Rashi",
+    "access_note": "Indexed Hebrew, Rashi's interpretation and Revised JPS 2023 translation consulted; direct reader returned interface only. Rashi is medieval Jewish reception, not a pre-Christian witness."
+  },
+  "is9_lxx": {
+    "title": "Isaiah 9:6 and LXX Isaiah 9:5, intertextual.bible comparison",
+    "url": "https://intertextual.bible/read/isaiah-9.6/lxx-isaiah-9.5",
+    "access_note": "Parallel passage and Greek phrase in cited Winchester dissertation excerpt consulted; full dissertation and manuscript apparatus not consulted. No claim all Greek recensions agree."
+  },
+  "is9_scroll": {
+    "title": "Israel Museum, Digital Dead Sea Scrolls",
+    "url": "https://dss.collections.imj.org.il/",
+    "access_note": "Indexed museum description of Great Isaiah Scroll; individual digital scroll page failed. No direct manuscript collation."
+  },
+  "is9_scroll_date": {
+    "title": "Digital Bible Society, Isaiah (Dead Sea Scrolls)",
+    "url": "https://scripture.dbs.org/books/Hebrew-0300-BC-Isaiah-Dead-Sea-Scrolls/",
+    "access_note": "Indexed description dates complete 1QIsaa to around 125 BCE."
+  },
+  "is9_prism": {
+    "title": "Israel Museum, Special Display: The Assyrian Campaign in Judah as told in the Sennacherib Prism",
+    "url": "https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism",
+    "access_note": "Museum search extract consulted: 701 BCE campaign in Judah under Hezekiah. Not evidence of precise composition date or identification of Isaiah's child."
+  },
+  "is9_kings": {
+    "title": "2 Kings 15, NRSVUE parallel text",
+    "url": "https://www.biblegateway.com/passage/?search=2+Kings+15&version=NRSVUE%3BNKJV%3BKJV%3BESV",
+    "access_note": "Indexed text of v. 29 records Assyrian seizure of Galilee and Naphtali."
+  },
+  "is9_mt4": {
+    "title": "Matthew 4:12–25 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+4%3A12-25&version=NRSVUE",
+    "access_note": "Context and fulfillment formula retrieved."
+  },
+  "is9_mt_note": {
+    "title": "Matthew 4, USCCB, NABRE commentary",
+    "url": "https://bible.usccb.org/bible/matthew/4",
+    "access_note": "Indexed footnote on 4:12–17 retrieved; direct open failed. Notes geographic accommodation and interpretation of the sea."
+  },
+  "is9_mark": {
+    "title": "Mark 1:14–20 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A14-20&version=NRSVUE",
+    "access_note": "Passage retrieved; Galilean preaching after John's arrest."
+  },
+  "is9_crossley": {
+    "title": "James Crossley, Jesus of Nazareth, Oxford Classical Dictionary (2026)",
+    "url": "https://academic.oup.com/edited-volume/61673/chapter-abstract/583638691",
+    "access_note": "Publisher abstract consulted; historical reconstruction of Galilean context, preaching, crucifixion and subsequent visionary claims. Full article not accessed."
+  },
+  "is9_lk1": {
+    "title": "Luke 1:26–38 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A26-38&version=NRSVUE",
+    "access_note": "Annunciation passage retrieved; future promises distinguishable from reports of occurrence."
+  },
+  "is9_lk2": {
+    "title": "Luke 2:1–7 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A1-7&version=NRSVUE",
+    "access_note": "Birth narrative retrieved; not independent verification of its census details."
+  },
+  "is9_j1": {
+    "title": "John 1:1–18 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+1%3A1-18&version=NRSVUE",
+    "access_note": "Prologue retrieved; incarnation and divine identity assertions."
+  },
+  "is9_tim": {
+    "title": "1 Timothy 3:14–16 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=1+Timothy+3%3A14-16&version=NRSVUE",
+    "access_note": "Text and variant footnote retrieved: who, God, or which."
+  },
+  "is9_rom": {
+    "title": "Romans 1:1–7 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+1%3A1-7&version=NRSVUE",
+    "access_note": "Text retrieved; Davidic descent and designation through resurrection."
+  },
+  "is9_lk4": {
+    "title": "Luke 4:16–30 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+4%3A16-30&version=NRSVUE",
+    "access_note": "Context retrieved; amazement and subsequent rejection."
+  },
+  "is9_mt13": {
+    "title": "Matthew 13:53–58 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+13%3A53-58&version=NRSVUE",
+    "access_note": "Context retrieved; wisdom and deeds, followed by rejection."
+  },
+  "is9_cor": {
+    "title": "1 Corinthians 1:18–31 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+1%3A18-31&version=NRSVUE",
+    "access_note": "Context retrieved; theology of the cross."
+  },
+  "is9_titus": {
+    "title": "Titus 2:11–14 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Titus+2%3A11-14&version=NRSVUE",
+    "access_note": "Passage and alternative translation footnote retrieved."
+  },
+  "is9_j8": {
+    "title": "John 8:48–59 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+8%3A48-59&version=NRSVUE",
+    "access_note": "Passage retrieved; preexistence assertion and distinct Father language."
+  },
+  "is9_j10": {
+    "title": "John 10:22–39 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+10%3A22-39&version=NRSVUE",
+    "access_note": "Passage retrieved; unity, Son and Father, Psalm 82 citation."
+  },
+  "is9_j16": {
+    "title": "John 16:25–33 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+16%3A25-33&version=NRSVUE",
+    "access_note": "Context retrieved; peace in Jesus alongside persecution."
+  },
+  "is9_j5": {
+    "title": "John 5:19–30 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+5%3A19-30&version=NRSVUE",
+    "access_note": "Context retrieved; delegated judgment and self-description of justice."
+  },
+  "is9_j18": {
+    "title": "John 18:33–38 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+18%3A33-38&version=NRSVUE",
+    "access_note": "Trial dialogue retrieved; kingdom not from this world, distinction from military rule."
+  },
+  "is9_father": {
+    "title": "GotQuestions, What is the meaning of Everlasting Father in Isaiah 9:6?",
+    "url": "https://www.gotquestions.org/Everlasting-Father.html",
+    "access_note": "Indexed apologetic discussion consulted; eternal care and distinction of Son from Father. Not historical proof."
   }
 }
