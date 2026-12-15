@@ -20018,7 +20018,7 @@
     "source_group": "messianic",
     "source_number": 112,
     "title": "Jesus is betrayed by a close companion",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus is betrayed by a close companion.",
+    "source_claim_summary": "Catalogue entry 112 reads Psalm 41:9 as predicting Jesus' betrayal by a familiar friend, citing John 13:18. No linked expanded note in the row.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -20032,16 +20032,190 @@
         "url": "https://www.biblegateway.com/passage/?search=John+13%3A18&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Psalm 41 is a prayer for healing amid present hostility. Verse 9 complains of a betrayal already experienced by the first-person speaker. John's later fulfillment formula is evidence for its Christian interpretation, not independent evidence for prior predictive intent.",
+            "source_ids": [
+              "ps41_text",
+              "ps41_hebrew",
+              "ps41_john",
+              "ps41_wiersbe"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to the pre-Christian Psalter. Precise date, author and historical occasion remain uncertain; this does not establish a pre-Christian prediction specifically concerning Jesus and Judas.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps41_text"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The pattern of an intimate table companion turning against the speaker is reasonably concrete but names no future Messiah, Judas, time, place, motive or act of handing someone over. The original speaker explicitly describes previous trust, omitted in John.",
+            "source_ids": [
+              "ps41_text",
+              "ps41_hebrew",
+              "ps41_john",
+              "ps41_j6"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A betrayal by a specified future trusted companion could in principle be tested. The psalm provides no such prospective referent or failure conditions; selecting a later analogue cannot establish them retrospectively.",
+            "source_ids": [
+              "ps41_text",
+              "ps41_john"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Judas' betrayal is historically plausible, with support in Mark and John. Keener makes the case from multiple attestation and embarrassment; SAET cautions that their independence and the force of embarrassment are contestable and Paul names no betrayer. Precise meal detail and personal trust are not independently established.",
+            "source_ids": [
+              "ps41_mark",
+              "ps41_john",
+              "ps41_paul",
+              "ps41_saet",
+              "ps41_keener"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "John explicitly quotes the bread and heel imagery, and presents Judas as an insider. The psalm's trust clause is omitted, while John portrays Jesus as knowing the betrayal from early on. Foreknowledge need not logically exclude every form of trust, but full correspondence is not established; original predictive intent is also lacking.",
+            "source_ids": [
+              "ps41_text",
+              "ps41_john",
+              "ps41_j6",
+              "ps41_wiersbe",
+              "ps41_guzik"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Betrayal by a close associate is a recognized human experience, illustrated by the traditional David–Ahithophel interpretation. Shared food makes the betrayal poignant, but absent distinct prospective constraints it is not unusually risky.",
+            "source_ids": [
+              "ps41_text",
+              "ps41_wiersbe",
+              "ps41_guzik"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "John explicitly reuses Psalm 41, so the wording of his account cannot be treated as independent confirmation. A historical betrayal could underlie the narrative. Direct dependence of Mark's meal account on this psalm, or of John on Mark, is not established here.",
+            "source_ids": [
+              "ps41_john",
+              "ps41_mark",
+              "ps41_greekjohn",
+              "ps41_menken",
+              "ps41_saet",
+              "ps41_keener"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The quotation selects part of the verse and omits the trust clause. Wider context includes the psalmist's confession of sin. Other catalogue betrayal claims share the Judas tradition, not independent historical events. A typological reading can account for selectivity but cannot by itself establish supernatural predictive intent.",
+            "source_ids": [
+              "messianic",
+              "ps41_text",
+              "ps41_john",
+              "ps41_guzik",
+              "ps38_heb4"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "John 13:18 explicitly reuses Psalm 41:9. The bread-sharing and heel imagery are genuine textual correspondence.",
+        "The psalm describes existing betrayal, not a named future messianic event.",
+        "The original speaker says he trusted the betrayer; John omits that clause and depicts Jesus as knowing Judas' intentions.",
+        "Historical betrayal is plausible but its occurrence is distinct from predictive intent and independent verification of the literary details."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 41",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+41&version=NRSVUE"
+        },
+        {
+          "reference": "John 13",
+          "url": "https://www.biblegateway.com/passage/?search=John+13&version=NRSVUE"
+        },
+        {
+          "reference": "John 6:60–71",
+          "url": "https://www.biblegateway.com/passage/?search=John+6%3A60-71&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 11:23–26",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+11%3A23-26&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 4:14–16",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+4%3A14-16&version=NRSVUE"
+        }
+      ],
+      "text_summary": "A sick or distressed psalmist asks God for mercy and healing as enemies wish for his death. A trusted meal companion has turned against him. John places a selected quotation in Jesus' farewell meal, identifying Judas as the betrayer. The resemblance is real, but the original lament and the later application differ in genre and speaker.",
+      "literary_historical_context": "Psalm 41 concludes Book I of the Psalter. It contains a blessing concerning the poor, a prayer for recovery, a confession of sin (verse 4), complaints of hostility and betrayal, and an appeal for restoration. Traditional interpreters propose David's adviser Ahithophel during Absalom's revolt; the psalm does not name him or establish its precise occasion. The superscription alone cannot fix authorship or date. The confession of personal sin complicates an exhaustive identification with a sinless Jesus (Hebrews 4:15); typology does not require that every detail transfer.",
+      "original_language": "Hebrew Psalm 41:10 (English 41:9) calls the betrayer ish shelomi, a person of my peace, and explicitly uses batahti, I trusted, and higdil, a perfect describing the heel imagery as an experienced act. Greek Psalm 40:10 likewise includes the trust clause and uses pternismos (a heel-related act of treachery). John 13:18 uses the noun pterna (heel) and eperen (raised), retaining bread and heel imagery but not the trust clause. John's wording is not identical to the standard Greek psalm text; it is closer to the Hebrew in certain respects. Menken's accessible notes discuss variant readings and caution against assuming agreement with Hebrew decides the Johannine text. The exact translation pathway is unresolved; no manuscript collation claimed.",
+      "interpretation": "The ordinary reading is a complaint by a person whose trusted associate has turned hostile. John explicitly applies the passage to Jesus and Judas. John 6:64 and 13:11 depict advance knowledge; John 13:19 presents the announcement as grounds for later belief. These are assertions in a narrative written after the alleged event, not independently dated records of Jesus' announcement. Knowing another's disloyal intentions does not necessarily rule out entrusting responsibilities to that person. The point is the omission and difference of characterization, not an unavoidable logical contradiction.",
+      "empirical_verification": "Mark names Judas as one of the Twelve and reports that Jesus announces betrayal by a meal companion. John depicts the same broad betrayal and adds explicit Psalm 41 citation. Keener argues historical plausibility from apparent multiple attestation and the embarrassment of a chosen disciple's disloyalty. The SAET article cautions that narrators may have literary and theological reasons to retain such a story, and that Paul's paradidomi in 1 Corinthians 11:23 can mean handing over without specifying Judas. Neither the possibility of narrative shaping nor its absence proves invention. The historical core is plausible, but independent verification of precise dialogue, motives and previous trust remains limited.",
+      "logical_analysis": "A genuine scriptural quotation demonstrates literary use, not independently a prior forecast or the occurrence of every narrative detail. Historical betrayal and later scriptural interpretation are compatible. Distinct catalogue entries on Judas (MP-118, MP-119, MP-339–341) draw on related traditions; they must not automatically be counted as independent evidential events. A prior prediction would require independent justification of the future referent and conditions. The source verse itself gives no such identification. The quotation's omission of the trust clause and wider confession of sin make the selection visible without presuming a deceptive motive.",
+      "counterargument": "Wiersbe and Guzik explicitly allow a Davidic setting while interpreting Judas as a fuller Christological fulfillment. Wiersbe explains the omission of the trust clause by Jesus' knowledge of Judas' lack of faith; Guzik also notes that Judas was given responsibility for the common purse. These are substantive responses: trust in a role need not mean ignorance of future betrayal. The Christian reading can coherently distinguish the original historical sufferer from a later representative fulfillment, and John explicitly authorizes that association within his theology. The remaining evidential gap is independent justification that the earlier poem intended a future specific betrayal. Even if the event is historical, divine foreknowledge does not follow solely from the later correspondence.",
+      "conclusion": "The betrayal motif and explicit Johannine quotation are well supported as textual facts. The historical core is plausible, but the alleged prior predictive intention and complete independently verified correspondence are not established. The verdict does not deny Judas' existence or betrayal, nor dismiss Christian typological interpretation.",
+      "open_questions": [
+        "Catalogue entry 112 checked 2026-12-15; no linked expanded note.",
+        "Full Psalm 41 and John 13 NRSVUE retrieved. Mark 14 indexed chapter used after alternate passage request failed.",
+        "Hebrew and Greek edition-level comparison; no critical manuscript collation. Menken consulted through accessible publisher notes, not full article.",
+        "Independence of Gospel traditions, exact historical trust and the precise meal dialogue remain uncertain."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps38_heb4",
+        "ps41_text",
+        "ps41_john",
+        "ps41_j6",
+        "ps41_mark",
+        "ps41_paul",
+        "ps41_hebrew",
+        "ps41_lxx",
+        "ps41_greekjohn",
+        "ps41_menken",
+        "ps41_saet",
+        "ps41_keener",
+        "ps41_wiersbe",
+        "ps41_guzik"
+      ]
+    },
+    "related_claims": [
+      "MP-118",
+      "MP-119",
+      "MP-339",
+      "MP-340",
+      "MP-341",
+      "MP-104"
+    ],
+    "reviewed_on": "2026-12-15"
   },
   {
     "id": "MP-113",
