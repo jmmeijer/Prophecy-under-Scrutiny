@@ -83,6 +83,96 @@
           "Theological identification; not independent verification of rule or deity"
         ]
       ]
+    },
+    {
+      "id": "mp-178-birth-and-accession-chronology",
+      "section": "literary_historical_context",
+      "title": "Hezekiah's birth: conditional chronology, not a known date",
+      "caption": "The birth years are calculated only if the reported age of 25 applies to the selected accession. Kings' synchronisms and coregency models are difficult; these are not independently attested dates of birth.",
+      "description": "Compare the Assyrian anchors and two conditional models. BCE ages are approximate differences between calendar years; no precise composition date is assigned.",
+      "source_ids": [
+        "is178_kings18",
+        "is178_kings16",
+        "is178_esv_dates",
+        "is178_je",
+        "is9_prism",
+        "is9_kings"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Anchor or model",
+        "Approximate date (BCE)",
+        "Implication"
+      ],
+      "rows": [
+        [
+          "Northern annexation",
+          "732",
+          "Assyrian crisis underlying the northern geographic context"
+        ],
+        [
+          "Coregency model (ESV)",
+          "728",
+          "Age 25 here would imply birth around 753; conditional only"
+        ],
+        [
+          "Sole accession from 701 synchronism",
+          "715",
+          "Age 25 here implies birth around 740; about 8 in 732"
+        ],
+        [
+          "Sennacherib campaign",
+          "701",
+          "Independent Assyrian anchor, not date of oracle"
+        ],
+        [
+          "Ahaz age and reign versus Hezekiah age",
+          "No exact date inferred",
+          "Naive subtraction gives about 11 at fatherhood; regnal figures require caution"
+        ]
+      ]
+    },
+    {
+      "id": "mp-178-parallel-birth-clauses",
+      "section": "original_language",
+      "title": "One royal child, two parallel clauses",
+      "caption": "The parallel clauses have distinct verbs but the same beneficiary and naturally the same referent. A two-natures interpretation is theological, not required by morphology.",
+      "description": "Compare the Hebrew grammar and the catalogue's two separate claims. Both literal birth and an accession reading remain possible.",
+      "source_ids": [
+        "is178_wlc",
+        "is178_netnotes",
+        "is178_gill",
+        "is9_text",
+        "messianic"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Component",
+        "Hebrew and morphology",
+        "Catalogue interpretation"
+      ],
+      "rows": [
+        [
+          "First clause",
+          "yeled yullad lanu — child, Pual perfect, to us",
+          "MP-178 humanity"
+        ],
+        [
+          "Second clause",
+          "ben nittan lanu — son, Niphal perfect, to us",
+          "MP-179 deity"
+        ],
+        [
+          "Shared feature",
+          "Same masculine royal referent and beneficiary",
+          "Neither verb itself establishes divine preexistence"
+        ],
+        [
+          "Temporal reading",
+          "Completed action or future rhetorical viewpoint",
+          "Future reading alone cannot identify Jesus"
+        ]
+      ]
     }
   ]
 }

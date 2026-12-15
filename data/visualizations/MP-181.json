@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-181",
+  "figures": [
+    {
+      "id": "mp-181-wonder-counsel-grouping",
+      "section": "original_language",
+      "title": "Wonderful and Counselor: one title or two?",
+      "caption": "The accents represent a transmitted reading; they are not original prophetic punctuation. Distinct epithets may still be correlated and do not imply two independent fulfillments.",
+      "description": "Compare the compound and separated title interpretations with what Luke actually reports.",
+      "source_ids": [
+        "is178_wlc",
+        "is178_netnotes",
+        "is181_tbs",
+        "is181_isa28",
+        "is9_lxx",
+        "is9_lk4",
+        "is181_lkgreek",
+        "messianic"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Evidence",
+        "Reading",
+        "Limit"
+      ],
+      "rows": [
+        [
+          "WLC accents and TBS argument",
+          "Separate Wonderful and Counselor is plausible",
+          "A disjunctive accent does not by itself establish two forecasts"
+        ],
+        [
+          "NET and Isaiah 28:29",
+          "Compound or appositional extraordinary counselor",
+          "Related roots, not identical grammar"
+        ],
+        [
+          "Greek version consulted",
+          "Great-counsel messenger",
+          "Different ancient grouping"
+        ],
+        [
+          "Luke 4:22",
+          "They marvel at gracious words",
+          "No bestowal of the royal title; actual Isaiah quotation is elsewhere"
+        ],
+        [
+          "Catalogue",
+          "MP-181 and MP-182 separated",
+          "Do not count correlated descriptors as independent events"
+        ]
+      ]
+    }
+  ]
+}

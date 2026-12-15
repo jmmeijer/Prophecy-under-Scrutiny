@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-180",
+  "figures": [
+    {
+      "id": "mp-180-authority-and-resurrection",
+      "section": "interpretation",
+      "title": "Royal authority and resurrection-related sonship",
+      "caption": "The views are interpretations of different texts, not independent historical observations. Isaiah does not state resurrection as the mechanism of appointment.",
+      "description": "Compare the source oracle, its administrative analogue, and two readings of Paul's status language.",
+      "source_ids": [
+        "is9_text",
+        "is180_isa22",
+        "is9_rom",
+        "is180_bates",
+        "is180_glover"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Text or reading",
+        "Authority or status",
+        "Evidential distinction"
+      ],
+      "rows": [
+        [
+          "Isaiah 9:6–7",
+          "Royal government, justice and peace",
+          "No explicit resurrection"
+        ],
+        [
+          "Isaiah 22:22",
+          "Key of David's house on shoulder",
+          "Delegated administrative authority"
+        ],
+        [
+          "Romans 1:3–4",
+          "Son of God in power through resurrection",
+          "Confessional assertion, not a public coronation"
+        ],
+        [
+          "Bates (2015)",
+          "Preexistent Son installed in new office",
+          "Nonadoptionist reading"
+        ],
+        [
+          "Glover (2026)",
+          "Divine-hero status in Mediterranean reception",
+          "Proposed cultural framework, not proof of borrowing"
+        ]
+      ]
+    }
+  ]
+}
