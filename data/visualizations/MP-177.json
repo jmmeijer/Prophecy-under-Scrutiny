@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-177",
+  "figures": [
+    {
+      "id": "mp-177-geographic-context",
+      "section": "literary_historical_context",
+      "title": "Isaiah's northern territories and Matthew's geographic application",
+      "caption": "Territorial identifications are scholarly approximations, not exact historical boundary maps. ORACC includes Dor in the Megiddo provincial region; USCCB and NET distinguish the coastal description.",
+      "description": "The earlier Assyrian setting and the later Galilean setting are related geographically but not identical in historical referent.",
+      "source_ids": [
+        "is177_usccb8",
+        "is177_net8",
+        "is177_israel",
+        "is177_assyria",
+        "is9_mt_note",
+        "is9_mt4"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Expression",
+        "Assyrian-era context",
+        "Matthew's application"
+      ],
+      "rows": [
+        [
+          "Zebulun and Naphtali",
+          "Northern Israel, affected by annexation",
+          "Capernaum associated with both; historically in Naphtali per USCCB"
+        ],
+        [
+          "Way of the sea",
+          "Mediterranean coastal area, Dor",
+          "Sea of Galilee in the narrative context"
+        ],
+        [
+          "Beyond the Jordan",
+          "Transjordan, Gilead",
+          "Retained place-name; not a claim that first preaching occurred there"
+        ],
+        [
+          "Galilee of the nations",
+          "Northern region associated with Megiddo",
+          "Region of Jesus' ministry; no inferred first-century ethnic percentage"
+        ]
+      ]
+    },
+    {
+      "id": "mp-177-mt-lxx-matthew-forms",
+      "section": "original_language",
+      "title": "Isaiah in Hebrew, Greek and Matthew",
+      "caption": "Selected edition-level forms, not a reconstruction of Matthew's exact manuscript. Hebrew numbering is 8:23–9:1; English Isaiah 9:1–2. Translation glosses are abbreviated.",
+      "description": "Five differences show why the quotation is a meaningful literary adaptation rather than an identical reproduction.",
+      "source_ids": [
+        "is177_vanrooy",
+        "is177_hebrew",
+        "is177_iida",
+        "is177_shin",
+        "is9_text",
+        "is9_mt4"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Feature",
+        "Masoretic Hebrew",
+        "Old Greek (as reported by van Rooy)",
+        "Matthew 4:15–16"
+      ],
+      "rows": [
+        [
+          "Introductory contrast",
+          "Humiliation and honor",
+          "Imperatives; extra coastal/Judean language",
+          "Omitted; place names retained"
+        ],
+        [
+          "People",
+          "ha-holekhim — walking",
+          "πορευόμενος — walking",
+          "καθήμενος — sitting"
+        ],
+        [
+          "Seeing",
+          "ra'u — they saw",
+          "ἴδετε — see (imperative)",
+          "εἶδεν — saw"
+        ],
+        [
+          "In darkness",
+          "yoshevei — dwelling/sitting",
+          "κατοικοῦντες — dwelling",
+          "καθημένοις — sitting"
+        ],
+        [
+          "Light",
+          "nagah — shone upon them",
+          "λάμψει — will shine upon you",
+          "ἀνέτειλεν — dawned upon them"
+        ]
+      ]
+    },
+    {
+      "id": "mp-177-beginning-ministry-comparison",
+      "section": "empirical_verification",
+      "title": "What does the beginning of Jesus' ministry mean?",
+      "caption": "Compare narrative sequences, not a harmonized historical timeline. John explicitly places Judean activity before the Baptist's arrest; an earlier Cana sign is also in Galilee.",
+      "description": "The broad occurrence of Galilean preaching and the exact first event require different evidence. A narrower phase is possible but is not explicitly predicted by Isaiah.",
+      "source_ids": [
+        "is9_mt4",
+        "is9_mark",
+        "is177_john2",
+        "is177_john3",
+        "is177_john4",
+        "is177_cranfield",
+        "is177_guzik"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Narrative or interpretation",
+        "Sequence or proposition",
+        "Evidential limit"
+      ],
+      "rows": [
+        [
+          "Mark 1:14–15",
+          "Arrest, then Galilean preaching",
+          "No assertion excluding every prior activity"
+        ],
+        [
+          "Matthew 4:12–17",
+          "Arrest, Capernaum relocation, quotation, preaching",
+          "Explicit scriptural interpretation; precise beginning not independent"
+        ],
+        [
+          "John 2–4",
+          "Cana sign; Judean activity before arrest; return toward Galilee",
+          "Earlier activity in both regions; no verified first sermon location"
+        ],
+        [
+          "Christian harmonization",
+          "Start of sustained Galilean itinerant phase",
+          "Coherent narrower reading; not the source oracle's stated condition"
+        ]
+      ]
+    }
+  ]
+}
