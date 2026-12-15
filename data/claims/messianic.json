@@ -18611,7 +18611,7 @@
     "source_group": "messianic",
     "source_number": 104,
     "title": "Jesus' companions watch at a distance",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' companions watch at a distance.",
+    "source_claim_summary": "The catalogue interprets the distant friends in Psalm 38:11 as Jesus' companions watching from afar, citing Luke 23:49. The row has no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -18625,23 +18625,169 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+23%3A49&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The passage describes existing distress in an individual prayer, not a future messianic event. The psalm describes people keeping away from a sufferer afflicted by illness and guilt; it does not describe spectators at an execution. Luke's women subsequently follow the burial and prepare spices, so their distance does not necessarily mean abandonment.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 38 belongs to the pre-Christian Psalter; exact composition date and original occasion are uncertain. Priority of the text is distinct from priority of the Christian interpretation.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The psalm gives neither a future subject, execution, identifiable companions nor a measurable distance.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No prospective messianic subject or bounded success and failure conditions are established. The psalm gives neither a future subject, execution, identifiable companions nor a measurable distance.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke reports the scene; no independent contemporary testimony for the precise positions of acquaintances was retrieved. The broader Synoptic relationship makes treating parallel Gospel scenes as independent without further source criticism inappropriate.",
+            "source_ids": [
+              "ps38_luke",
+              "ps38_lukegreek",
+              "ps38_synoptic"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Luke depicts acquaintances and Galilean women observing the crucifixion from a distance. This is a genuine narrative resemblance. The psalm describes people keeping away from a sufferer afflicted by illness and guilt; it does not describe spectators at an execution. Luke's women subsequently follow the burial and prepare spices, so their distance does not necessarily mean abandonment.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human",
+              "ps38_luke",
+              "ps38_lukegreek",
+              "ps38_synoptic"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Friends distancing themselves from a distressed person is not an unusually constrained outcome.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Possible scriptural echo and ordinary behavior both explain the resemblance; Luke does not label verse 49 a fulfilment quotation. Direct dependence is not established.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human",
+              "ps38_luke",
+              "ps38_lukegreek",
+              "ps38_synoptic"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "All four catalogue entries select motifs from one lament while leaving its first-person guilt outside the proposed match. The passages may have distinct narrative parallels, but cannot be treated as four independent prior predictions. The psalm describes people keeping away from a sufferer afflicted by illness and guilt; it does not describe spectators at an execution. Luke's women subsequently follow the burial and prepare spices, so their distance does not necessarily mean abandonment.",
+            "source_ids": [
+              "messianic",
+              "ps38_text",
+              "ps38_jfb",
+              "ps38_luke",
+              "ps38_lukegreek",
+              "ps38_synoptic"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Luke depicts acquaintances and Galilean women observing the crucifixion from a distance. This is a genuine narrative resemblance.",
+        "The psalm describes people keeping away from a sufferer afflicted by illness and guilt; it does not describe spectators at an execution. Luke's women subsequently follow the burial and prepare spices, so their distance does not necessarily mean abandonment.",
+        "Psalm 38 is a penitential lament, not an established prediction of a future Messiah.",
+        "The psalmist's confession of personal guilt limits direct identification with a sinless Jesus; Christian typology can distinguish the sufferer from the guilt, but requires additional theological premises."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 38",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+38&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 23:44–56",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+23%3A44-56&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 4:14–16",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+4%3A14-16&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Luke depicts acquaintances and Galilean women observing the crucifixion from a distance. This is a genuine narrative resemblance. The psalm describes people keeping away from a sufferer afflicted by illness and guilt; it does not describe spectators at an execution. Luke's women subsequently follow the burial and prepare spices, so their distance does not necessarily mean abandonment.",
+      "literary_historical_context": "Psalm 38 is an individual prayer of distress, traditionally penitential, with appeals for relief and confession of wrongdoing. Human (2022) discusses illness, social isolation, enemies and guilt; the exact historical occasion and date remain uncertain. Hebrew numbering includes the superscription, so the cited English verses are one lower. Verses 3–5 and 18 attribute distress to the speaker's own sin and confess guilt; Hebrews 4:15 portrays Jesus as sinless. This is a tension for a direct, exhaustive identification, not a contradiction of every possible typological reading.",
+      "original_language": "Hebrew 38:12 (English 38:11) uses me-raḥoq for distance and amad for standing; negaʿ refers to the affliction. Greek Psalm 37 uses makrothen and a form of histēmi; Luke likewise uses distance and standing language. Common vocabulary is compatible with an echo but does not demonstrate exclusive direct dependence. No original manuscript collation is claimed.",
+      "interpretation": "The psalm describes people keeping away from a sufferer afflicted by illness and guilt; it does not describe spectators at an execution. Luke's women subsequently follow the burial and prepare spices, so their distance does not necessarily mean abandonment. Psalm 38 is an individual prayer of distress, traditionally penitential, with appeals for relief and confession of wrongdoing. Human (2022) discusses illness, social isolation, enemies and guilt; the exact historical occasion and date remain uncertain. Hebrew numbering includes the superscription, so the cited English verses are one lower. Verses 3–5 and 18 attribute distress to the speaker's own sin and confess guilt; Hebrews 4:15 portrays Jesus as sinless. This is a tension for a direct, exhaustive identification, not a contradiction of every possible typological reading.",
+      "empirical_verification": "Luke reports the scene; no independent contemporary testimony for the precise positions of acquaintances was retrieved. The broader Synoptic relationship makes treating parallel Gospel scenes as independent without further source criticism inappropriate.",
+      "logical_analysis": "Friends distancing themselves from a distressed person is not an unusually constrained outcome. Possible scriptural echo and ordinary behavior both explain the resemblance; Luke does not label verse 49 a fulfilment quotation. Direct dependence is not established. The four catalogue entries share the same source poem and interpretive method; distinct alleged episodes are not equivalent to independent predictive units.",
+      "counterargument": "A Christian reader may see the isolation of the righteous sufferer recapitulated in Jesus, and the verbal resemblance is real. Yet that typological reading does not specify the original speaker as Jesus before the event. JFB explicitly treats David's suffering as a type of Christ, but excludes the confessions of sin and applies the suffering to Christ's bearing penalties for others. That is a coherent theological distinction within substitutionary atonement. The psalm itself does not independently identify a sinless future substitute or state a rule for transferring the suffering while excluding the personal guilt. A typological reading is therefore not refuted merely by the guilt, but its selective application cannot establish predictive foreknowledge.",
+      "conclusion": "The narrative resemblance is acknowledged. A prior specific messianic prediction, full independently documented fulfilment and distinctive supernatural evidential value are not established. This does not deny the possible historical events or the legitimacy of a Christian theological application.",
+      "open_questions": [
+        "Claimant row inspected 2026-12-15; no linked expanded note.",
+        "NRSVUE contexts and Hebrew text retrieved; Greek psalm consulted through indexed text. No critical manuscript collation or independent contemporary verification of the particular episodes.",
+        "Exact date, historical setting, and any pre-Christian Jesus-specific interpretation remain unestablished. Direct literary dependence is not assumed."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps38_text",
+        "ps38_heb",
+        "ps38_lxx",
+        "ps38_human",
+        "ps38_jfb",
+        "ps38_heb4",
+        "ps22_sots_dating",
+        "ps38_luke",
+        "ps38_lukegreek",
+        "ps38_synoptic"
+      ]
+    },
+    "related_claims": [
+      "MP-105",
+      "MP-106",
+      "MP-107"
+    ],
+    "reviewed_on": "2026-12-15"
   },
   {
     "id": "MP-105",
     "source_group": "messianic",
     "source_number": 105,
     "title": "Opponents attempt to trap Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Opponents attempt to trap Jesus.",
+    "source_claim_summary": "The catalogue links the snares of Psalm 38:12 to plots against Jesus, citing Mark 14:1 and Matthew 22:15. The row has no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -18659,23 +18805,173 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+22%3A15&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The passage describes existing distress in an individual prayer, not a future messianic event. The psalm complains about hostile people already threatening the speaker. Mark's lethal plan and Matthew's unsuccessful verbal test are distinct narrative episodes, not one independently corroborated event.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 38 belongs to the pre-Christian Psalter; exact composition date and original occasion are uncertain. Priority of the text is distinct from priority of the Christian interpretation.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future Messiah, particular opponent, arrest strategy, tax question or timing is specified.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No prospective messianic subject or bounded success and failure conditions are established. No future Messiah, particular opponent, arrest strategy, tax question or timing is specified.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The narratives make opposition plausible, but private deliberations, motives and exact words are not independently verified here. Mark and Matthew are not automatically independent witnesses.",
+            "source_ids": [
+              "ps38_mark",
+              "ps38_tax",
+              "ps38_synoptic"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Mark reports a covert arrest-and-kill plan, and Matthew describes a politically charged tax question intended as a verbal trap. The psalm complains about hostile people already threatening the speaker. Mark's lethal plan and Matthew's unsuccessful verbal test are distinct narrative episodes, not one independently corroborated event.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human",
+              "ps38_mark",
+              "ps38_tax",
+              "ps38_synoptic"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Attempts to undermine or harm a controversial figure are ordinary possibilities, without a distinctive predicted mechanism.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The generic resemblance does not establish direct literary borrowing; actual opposition and retrospective selection are compatible explanations.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human",
+              "ps38_mark",
+              "ps38_tax",
+              "ps38_synoptic"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "All four catalogue entries select motifs from one lament while leaving its first-person guilt outside the proposed match. The passages may have distinct narrative parallels, but cannot be treated as four independent prior predictions. The psalm complains about hostile people already threatening the speaker. Mark's lethal plan and Matthew's unsuccessful verbal test are distinct narrative episodes, not one independently corroborated event.",
+            "source_ids": [
+              "messianic",
+              "ps38_text",
+              "ps38_jfb",
+              "ps38_mark",
+              "ps38_tax",
+              "ps38_synoptic"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Mark reports a covert arrest-and-kill plan, and Matthew describes a politically charged tax question intended as a verbal trap.",
+        "The psalm complains about hostile people already threatening the speaker. Mark's lethal plan and Matthew's unsuccessful verbal test are distinct narrative episodes, not one independently corroborated event.",
+        "Psalm 38 is a penitential lament, not an established prediction of a future Messiah.",
+        "The psalmist's confession of personal guilt limits direct identification with a sinless Jesus; Christian typology can distinguish the sufferer from the guilt, but requires additional theological premises."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 38",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+38&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14:1–2",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A1-2&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 22:15–22",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+22%3A15-22&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 4:14–16",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+4%3A14-16&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Mark reports a covert arrest-and-kill plan, and Matthew describes a politically charged tax question intended as a verbal trap. The psalm complains about hostile people already threatening the speaker. Mark's lethal plan and Matthew's unsuccessful verbal test are distinct narrative episodes, not one independently corroborated event.",
+      "literary_historical_context": "Psalm 38 is an individual prayer of distress, traditionally penitential, with appeals for relief and confession of wrongdoing. Human (2022) discusses illness, social isolation, enemies and guilt; the exact historical occasion and date remain uncertain. Hebrew numbering includes the superscription, so the cited English verses are one lower. Verses 3–5 and 18 attribute distress to the speaker's own sin and confess guilt; Hebrews 4:15 portrays Jesus as sinless. This is a tension for a direct, exhaustive identification, not a contradiction of every possible typological reading.",
+      "original_language": "Hebrew 38:13 (English 38:12) uses a verb of laying snares (waynaqqeshu) and language of deceit; the Greek psalm also depicts life-threatening pressure and treachery. The image is figurative and broadly applicable. No original manuscript collation is claimed.",
+      "interpretation": "The psalm complains about hostile people already threatening the speaker. Mark's lethal plan and Matthew's unsuccessful verbal test are distinct narrative episodes, not one independently corroborated event. Psalm 38 is an individual prayer of distress, traditionally penitential, with appeals for relief and confession of wrongdoing. Human (2022) discusses illness, social isolation, enemies and guilt; the exact historical occasion and date remain uncertain. Hebrew numbering includes the superscription, so the cited English verses are one lower. Verses 3–5 and 18 attribute distress to the speaker's own sin and confess guilt; Hebrews 4:15 portrays Jesus as sinless. This is a tension for a direct, exhaustive identification, not a contradiction of every possible typological reading.",
+      "empirical_verification": "The narratives make opposition plausible, but private deliberations, motives and exact words are not independently verified here. Mark and Matthew are not automatically independent witnesses.",
+      "logical_analysis": "Attempts to undermine or harm a controversial figure are ordinary possibilities, without a distinctive predicted mechanism. The generic resemblance does not establish direct literary borrowing; actual opposition and retrospective selection are compatible explanations. The four catalogue entries share the same source poem and interpretive method; distinct alleged episodes are not equivalent to independent predictive units.",
+      "counterargument": "The two Gospel scenes fit different aspects of the hostile-sufferer pattern, especially Mark's lethal intent. That gives the Christian typology textual substance but does not turn the complaint into a prediction. JFB explicitly treats David's suffering as a type of Christ, but excludes the confessions of sin and applies the suffering to Christ's bearing penalties for others. That is a coherent theological distinction within substitutionary atonement. The psalm itself does not independently identify a sinless future substitute or state a rule for transferring the suffering while excluding the personal guilt. A typological reading is therefore not refuted merely by the guilt, but its selective application cannot establish predictive foreknowledge.",
+      "conclusion": "The narrative resemblance is acknowledged. A prior specific messianic prediction, full independently documented fulfilment and distinctive supernatural evidential value are not established. This does not deny the possible historical events or the legitimacy of a Christian theological application.",
+      "open_questions": [
+        "Claimant row inspected 2026-12-15; no linked expanded note.",
+        "NRSVUE contexts and Hebrew text retrieved; Greek psalm consulted through indexed text. No critical manuscript collation or independent contemporary verification of the particular episodes.",
+        "Exact date, historical setting, and any pre-Christian Jesus-specific interpretation remain unestablished. Direct literary dependence is not assumed."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps38_text",
+        "ps38_heb",
+        "ps38_lxx",
+        "ps38_human",
+        "ps38_jfb",
+        "ps38_heb4",
+        "ps22_sots_dating",
+        "ps38_mark",
+        "ps38_tax",
+        "ps38_synoptic"
+      ]
+    },
+    "related_claims": [
+      "MP-104",
+      "MP-106",
+      "MP-107"
+    ],
+    "reviewed_on": "2026-12-15"
   },
   {
     "id": "MP-106",
     "source_group": "messianic",
     "source_number": 106,
     "title": "Jesus does not answer his accusers",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus does not answer his accusers.",
+    "source_claim_summary": "The catalogue reads Psalm 38:12–13 as predicting Jesus' silence before accusers, citing Matthew 27:12–14. The row has no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -18689,23 +18985,173 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A12-14&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The passage describes existing distress in an individual prayer, not a future messianic event. The psalmist likens himself to someone unable to hear or speak; verse 14 continues the comparison and verse 15 looks to God for an answer. The psalm does not identify a trial. Matthew 27:11 records Jesus answering Pilate immediately before his silence; Matthew 22 also depicts a response to hostile questioning. These do not negate the narrower claim of silence before specific charges.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 38 belongs to the pre-Christian Psalter; exact composition date and original occasion are uncertain. Priority of the text is distinct from priority of the Christian interpretation.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The psalm does not specify a Roman governor, formal accusations, duration or whether the silence is voluntary.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No prospective messianic subject or bounded success and failure conditions are established. The psalm does not specify a Roman governor, formal accusations, duration or whether the silence is voluntary.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew's account documents the literary portrayal, not independent confirmation of the exact dialogue. Silence could be voluntary or shaped in its narration; neither is established as the sole explanation.",
+            "source_ids": [
+              "ps38_trial",
+              "ps38_tax",
+              "ps38_synoptic"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Matthew depicts Jesus declining to respond to accusations at a specific point in Pilate's proceedings. The psalmist likens himself to someone unable to hear or speak; verse 14 continues the comparison and verse 15 looks to God for an answer. The psalm does not identify a trial. Matthew 27:11 records Jesus answering Pilate immediately before his silence; Matthew 22 also depicts a response to hostile questioning. These do not negate the narrower claim of silence before specific charges.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human",
+              "ps38_trial",
+              "ps38_tax",
+              "ps38_synoptic"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Silence under hostile pressure is a possible human response; no distinctive prior conditions are stated.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "A suffering-righteous-person motif or a real decision not to answer could explain the parallel; direct Psalm 38 dependence and deliberate enactment are not demonstrated.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human",
+              "ps38_trial",
+              "ps38_tax",
+              "ps38_synoptic"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "All four catalogue entries select motifs from one lament while leaving its first-person guilt outside the proposed match. The passages may have distinct narrative parallels, but cannot be treated as four independent prior predictions. The psalmist likens himself to someone unable to hear or speak; verse 14 continues the comparison and verse 15 looks to God for an answer. The psalm does not identify a trial. Matthew 27:11 records Jesus answering Pilate immediately before his silence; Matthew 22 also depicts a response to hostile questioning. These do not negate the narrower claim of silence before specific charges.",
+            "source_ids": [
+              "messianic",
+              "ps38_text",
+              "ps38_jfb",
+              "ps38_trial",
+              "ps38_tax",
+              "ps38_synoptic"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Matthew depicts Jesus declining to respond to accusations at a specific point in Pilate's proceedings.",
+        "The psalmist likens himself to someone unable to hear or speak; verse 14 continues the comparison and verse 15 looks to God for an answer. The psalm does not identify a trial. Matthew 27:11 records Jesus answering Pilate immediately before his silence; Matthew 22 also depicts a response to hostile questioning. These do not negate the narrower claim of silence before specific charges.",
+        "Psalm 38 is a penitential lament, not an established prediction of a future Messiah.",
+        "The psalmist's confession of personal guilt limits direct identification with a sinless Jesus; Christian typology can distinguish the sufferer from the guilt, but requires additional theological premises."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 38",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+38&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27:11–26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A11-26&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 22:15–22",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+22%3A15-22&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 4:14–16",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+4%3A14-16&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew depicts Jesus declining to respond to accusations at a specific point in Pilate's proceedings. The psalmist likens himself to someone unable to hear or speak; verse 14 continues the comparison and verse 15 looks to God for an answer. The psalm does not identify a trial. Matthew 27:11 records Jesus answering Pilate immediately before his silence; Matthew 22 also depicts a response to hostile questioning. These do not negate the narrower claim of silence before specific charges.",
+      "literary_historical_context": "Psalm 38 is an individual prayer of distress, traditionally penitential, with appeals for relief and confession of wrongdoing. Human (2022) discusses illness, social isolation, enemies and guilt; the exact historical occasion and date remain uncertain. Hebrew numbering includes the superscription, so the cited English verses are one lower. Verses 3–5 and 18 attribute distress to the speaker's own sin and confess guilt; Hebrews 4:15 portrays Jesus as sinless. This is a tension for a direct, exhaustive identification, not a contradiction of every possible typological reading.",
+      "original_language": "Hebrew 38:14–15 (English 38:13–14) uses similes keḥeresh (like a deaf person) and ke'illem (like a mute person). Greek uses corresponding similes. Human discusses physical or emotional inability versus deliberate silence; the text does not settle a courtroom motive. No original manuscript collation is claimed.",
+      "interpretation": "The psalmist likens himself to someone unable to hear or speak; verse 14 continues the comparison and verse 15 looks to God for an answer. The psalm does not identify a trial. Matthew 27:11 records Jesus answering Pilate immediately before his silence; Matthew 22 also depicts a response to hostile questioning. These do not negate the narrower claim of silence before specific charges. Psalm 38 is an individual prayer of distress, traditionally penitential, with appeals for relief and confession of wrongdoing. Human (2022) discusses illness, social isolation, enemies and guilt; the exact historical occasion and date remain uncertain. Hebrew numbering includes the superscription, so the cited English verses are one lower. Verses 3–5 and 18 attribute distress to the speaker's own sin and confess guilt; Hebrews 4:15 portrays Jesus as sinless. This is a tension for a direct, exhaustive identification, not a contradiction of every possible typological reading.",
+      "empirical_verification": "Matthew's account documents the literary portrayal, not independent confirmation of the exact dialogue. Silence could be voluntary or shaped in its narration; neither is established as the sole explanation.",
+      "logical_analysis": "Silence under hostile pressure is a possible human response; no distinctive prior conditions are stated. A suffering-righteous-person motif or a real decision not to answer could explain the parallel; direct Psalm 38 dependence and deliberate enactment are not demonstrated. The four catalogue entries share the same source poem and interpretive method; distinct alleged episodes are not equivalent to independent predictive units.",
+      "counterargument": "JFB interprets the silence as patience and compares John 19:9; Christians can plausibly view Jesus' restraint as embodying the pattern. A restricted silence claim fits Matthew's narrative, but a universal silence claim would not. JFB explicitly treats David's suffering as a type of Christ, but excludes the confessions of sin and applies the suffering to Christ's bearing penalties for others. That is a coherent theological distinction within substitutionary atonement. The psalm itself does not independently identify a sinless future substitute or state a rule for transferring the suffering while excluding the personal guilt. A typological reading is therefore not refuted merely by the guilt, but its selective application cannot establish predictive foreknowledge.",
+      "conclusion": "The narrative resemblance is acknowledged. A prior specific messianic prediction, full independently documented fulfilment and distinctive supernatural evidential value are not established. This does not deny the possible historical events or the legitimacy of a Christian theological application.",
+      "open_questions": [
+        "Claimant row inspected 2026-12-15; no linked expanded note.",
+        "NRSVUE contexts and Hebrew text retrieved; Greek psalm consulted through indexed text. No critical manuscript collation or independent contemporary verification of the particular episodes.",
+        "Exact date, historical setting, and any pre-Christian Jesus-specific interpretation remain unestablished. Direct literary dependence is not assumed."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps38_text",
+        "ps38_heb",
+        "ps38_lxx",
+        "ps38_human",
+        "ps38_jfb",
+        "ps38_heb4",
+        "ps22_sots_dating",
+        "ps38_trial",
+        "ps38_tax",
+        "ps38_synoptic"
+      ]
+    },
+    "related_claims": [
+      "MP-104",
+      "MP-105",
+      "MP-107"
+    ],
+    "reviewed_on": "2026-12-15"
   },
   {
     "id": "MP-107",
     "source_group": "messianic",
     "source_number": 107,
     "title": "Jesus performs beneficial deeds",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus performs beneficial deeds.",
+    "source_claim_summary": "The catalogue reads Psalm 38:20 as anticipating Jesus' beneficial conduct, citing Acts 10:38. The row has no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -18719,16 +19165,152 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+10%3A38&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The passage describes existing distress in an individual prayer, not a future messianic event. Psalm 38:20 concerns hostility in return for good. Acts 10:38 emphasizes benevolent activity and divine empowerment; verses 39–43 describe death and proclaimed resurrection. The specific causal claim of hostility because of goodness is not independently established by verse 38.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Psalm 38 belongs to the pre-Christian Psalter; exact composition date and original occasion are uncertain. Priority of the text is distinct from priority of the Christian interpretation.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The moral description has no operational definition, unique future subject, place, time or specified deeds.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No prospective messianic subject or bounded success and failure conditions are established. The moral description has no operational definition, unique future subject, place, time or specified deeds.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Acts supplies a narrated speech attributed to Peter, not an independently audited record of all good works or supernatural healings. Ordinary beneficial activity is plausible; miraculous causation is a separate assertion.",
+            "source_ids": [
+              "ps38_acts"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Acts portrays Jesus as doing good and healing, which corresponds broadly to the psalmist's pursuit of good. Psalm 38:20 concerns hostility in return for good. Acts 10:38 emphasizes benevolent activity and divine empowerment; verses 39–43 describe death and proclaimed resurrection. The specific causal claim of hostility because of goodness is not independently established by verse 38.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human",
+              "ps38_acts"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Pursuing good is a very broad moral characterization applicable to many people.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "A favorable characterization of Jesus and selection of analogous psalmic language can explain the match without assuming a direct quotation or fabricated deeds.",
+            "source_ids": [
+              "ps38_text",
+              "ps38_human",
+              "ps38_acts"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "All four catalogue entries select motifs from one lament while leaving its first-person guilt outside the proposed match. The passages may have distinct narrative parallels, but cannot be treated as four independent prior predictions. Psalm 38:20 concerns hostility in return for good. Acts 10:38 emphasizes benevolent activity and divine empowerment; verses 39–43 describe death and proclaimed resurrection. The specific causal claim of hostility because of goodness is not independently established by verse 38.",
+            "source_ids": [
+              "messianic",
+              "ps38_text",
+              "ps38_jfb",
+              "ps38_acts"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Acts portrays Jesus as doing good and healing, which corresponds broadly to the psalmist's pursuit of good.",
+        "Psalm 38:20 concerns hostility in return for good. Acts 10:38 emphasizes benevolent activity and divine empowerment; verses 39–43 describe death and proclaimed resurrection. The specific causal claim of hostility because of goodness is not independently established by verse 38.",
+        "Psalm 38 is a penitential lament, not an established prediction of a future Messiah.",
+        "The psalmist's confession of personal guilt limits direct identification with a sinless Jesus; Christian typology can distinguish the sufferer from the guilt, but requires additional theological premises."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 38",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+38&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 10:34–43",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+10%3A34-43&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 4:14–16",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+4%3A14-16&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Acts portrays Jesus as doing good and healing, which corresponds broadly to the psalmist's pursuit of good. Psalm 38:20 concerns hostility in return for good. Acts 10:38 emphasizes benevolent activity and divine empowerment; verses 39–43 describe death and proclaimed resurrection. The specific causal claim of hostility because of goodness is not independently established by verse 38.",
+      "literary_historical_context": "Psalm 38 is an individual prayer of distress, traditionally penitential, with appeals for relief and confession of wrongdoing. Human (2022) discusses illness, social isolation, enemies and guilt; the exact historical occasion and date remain uncertain. Hebrew numbering includes the superscription, so the cited English verses are one lower. Verses 3–5 and 18 attribute distress to the speaker's own sin and confess guilt; Hebrews 4:15 portrays Jesus as sinless. This is a tension for a direct, exhaustive identification, not a contradiction of every possible typological reading.",
+      "original_language": "Hebrew 38:21 (English 38:20) uses tov (good) and radaph (pursue); the Greek rendering refers to pursuing righteousness. The psalm does not specify healings, ministry or a future anointed person. No original manuscript collation is claimed.",
+      "interpretation": "Psalm 38:20 concerns hostility in return for good. Acts 10:38 emphasizes benevolent activity and divine empowerment; verses 39–43 describe death and proclaimed resurrection. The specific causal claim of hostility because of goodness is not independently established by verse 38. Psalm 38 is an individual prayer of distress, traditionally penitential, with appeals for relief and confession of wrongdoing. Human (2022) discusses illness, social isolation, enemies and guilt; the exact historical occasion and date remain uncertain. Hebrew numbering includes the superscription, so the cited English verses are one lower. Verses 3–5 and 18 attribute distress to the speaker's own sin and confess guilt; Hebrews 4:15 portrays Jesus as sinless. This is a tension for a direct, exhaustive identification, not a contradiction of every possible typological reading.",
+      "empirical_verification": "Acts supplies a narrated speech attributed to Peter, not an independently audited record of all good works or supernatural healings. Ordinary beneficial activity is plausible; miraculous causation is a separate assertion.",
+      "logical_analysis": "Pursuing good is a very broad moral characterization applicable to many people. A favorable characterization of Jesus and selection of analogous psalmic language can explain the match without assuming a direct quotation or fabricated deeds. The four catalogue entries share the same source poem and interpretive method; distinct alleged episodes are not equivalent to independent predictive units.",
+      "counterargument": "Christian theology sees Jesus' beneficent ministry and rejection as embodying righteous suffering, and Acts explicitly describes divine anointing. That theological affirmation does not independently establish a predictive intention in Psalm 38. JFB explicitly treats David's suffering as a type of Christ, but excludes the confessions of sin and applies the suffering to Christ's bearing penalties for others. That is a coherent theological distinction within substitutionary atonement. The psalm itself does not independently identify a sinless future substitute or state a rule for transferring the suffering while excluding the personal guilt. A typological reading is therefore not refuted merely by the guilt, but its selective application cannot establish predictive foreknowledge.",
+      "conclusion": "The narrative resemblance is acknowledged. A prior specific messianic prediction, full independently documented fulfilment and distinctive supernatural evidential value are not established. This does not deny the possible historical events or the legitimacy of a Christian theological application.",
+      "open_questions": [
+        "Claimant row inspected 2026-12-15; no linked expanded note.",
+        "NRSVUE contexts and Hebrew text retrieved; Greek psalm consulted through indexed text. No critical manuscript collation or independent contemporary verification of the particular episodes.",
+        "Exact date, historical setting, and any pre-Christian Jesus-specific interpretation remain unestablished. Direct literary dependence is not assumed."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps38_text",
+        "ps38_heb",
+        "ps38_lxx",
+        "ps38_human",
+        "ps38_jfb",
+        "ps38_heb4",
+        "ps22_sots_dating",
+        "ps38_acts"
+      ]
+    },
+    "related_claims": [
+      "MP-104",
+      "MP-105",
+      "MP-106"
+    ],
+    "reviewed_on": "2026-12-15"
   },
   {
     "id": "MP-108",

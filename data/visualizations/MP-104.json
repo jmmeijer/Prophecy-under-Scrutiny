@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-104",
+  "figures": [
+    {
+      "id": "mp-104-psalm38-selection-context",
+      "section": "logical_analysis",
+      "title": "One lament, four proposed fulfilments",
+      "caption": "The catalogue selects four features from one speaker's description of distress. The confession of personal guilt is relevant context, not a fifth prediction. Christian typology can distinguish suffering from guilt; that does not independently establish predictive intent.",
+      "description": "Compare the four selected motifs with the surrounding penitential context. The rows describe textual relationships, not verified historical outcomes.",
+      "source_ids": [
+        "messianic",
+        "ps38_text",
+        "ps38_jfb",
+        "ps38_heb4"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Psalm 38 (English numbering)",
+        "Role in the lament",
+        "Catalogue treatment"
+      ],
+      "rows": [
+        [
+          "3–5, 18",
+          "Personal wrongdoing and confession",
+          "Not included in the four proposed correspondences; Hebrews 4:15 describes Jesus as sinless."
+        ],
+        [
+          "11",
+          "Social isolation during affliction",
+          "MP-104: distant companions"
+        ],
+        [
+          "12",
+          "Threats and deceit by existing enemies",
+          "MP-105: hostile plots"
+        ],
+        [
+          "12–14",
+          "Simile of deafness and silence",
+          "MP-106: silence before accusations"
+        ],
+        [
+          "20",
+          "Hostility despite pursuing good",
+          "MP-107: beneficial activity"
+        ]
+      ]
+    }
+  ]
+}
