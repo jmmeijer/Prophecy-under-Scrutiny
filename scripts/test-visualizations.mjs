@@ -597,7 +597,7 @@ try{
     await loaded(125);
     assert.equal(new URL(page.url()).searchParams.get('auto'),'0');
     // Return to a result below the initial batch, with the same row and viewport offset.
-    const returning=page.locator('.claim-table tr[data-claim-id="'+messianicIds[110]+'"] .claim-title a');
+    const returning=page.locator('.claim-table tr[data-claim-id="'+messianicIds[110]+'"] .claim-title a[href$="/claims/'+messianicIds[110]+'/"]');
     await returning.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
     await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
     const rowOffset=await returning.evaluate(el=>el.closest('tr').getBoundingClientRect().top);

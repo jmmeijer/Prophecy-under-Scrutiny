@@ -4674,5 +4674,75 @@
     "title": "BYU Studies, Essential Tools for Understanding the New Testament — Digging into the Synoptic Gospels",
     "url": "https://byustudies.byu.edu/online-book/essential-tools-for-understanding-the-new-testament/2104",
     "access_note": "Indexed discussion of Markan priority and alternative sources consulted; not a verse-specific demonstration of dependence."
+  },
+  "ps40_text": {
+    "title": "Psalm 40 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+40&version=NRSVUE",
+    "access_note": "Full chapter and translation footnotes consulted 2026-12-15."
+  },
+  "ps40_context": {
+    "title": "Nancy deClaissé-Walford, Commentary on Psalm 40:1–11 (2011), Working Preacher",
+    "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/second-sunday-after-epiphany/commentary-on-psalm-401-11",
+    "access_note": "Full commentary consulted: thanksgiving, lament, possible composite origin and author's integrated reading."
+  },
+  "ps40_net": {
+    "title": "NET Bible, Psalm 40 and translation notes",
+    "url": "https://classic.net.bible.org/bible.php/b/d/verse.php?book=Psa&chapter=40&verse=10",
+    "access_note": "Indexed text and translation notes consulted; not a manuscript edition."
+  },
+  "ps40_karrer": {
+    "title": "Martin Karrer, The Epistle to the Hebrews and the Septuagint, pp. 348–349",
+    "url": "https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/131542/Karrer_078.pdf?isAllowed=y&sequence=1",
+    "access_note": "Extracted text and page images of pp. 348–349 checked. Jobes and Silva's competing reconstruction known through Karrer's footnote 49, not independently consulted."
+  },
+  "ps40_crowe": {
+    "title": "Brandon D. Crowe, Reading Psalm 40 Messianically, Reformed Faith & Practice",
+    "url": "https://journal.rts.edu/article/reading-psalm-40-messianically/",
+    "access_note": "Article consulted, including royal reading, textual variant and synecdoche argument."
+  },
+  "ps40_ribbens": {
+    "title": "Benjamin J. Ribbens, The Sacrifice God Desired: Psalm 40.6–8 in Hebrews 10, NTS 67 (2021), 284–304",
+    "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/sacrifice-god-desired-psalm-4068-in-hebrews-10/A498FF45AB9AEFEC1B32EB84F9DBAB59",
+    "access_note": "Publisher abstract and bibliographic record only; full article not consulted."
+  },
+  "ps40_spurgeon": {
+    "title": "C. H. Spurgeon, Treasury of David, Psalm 40",
+    "url": "https://spurgeonhq.com/treasury/40",
+    "access_note": "Indexed commentary and quoted traditional Christological interpretation consulted; not historical evidence for Gospel events."
+  },
+  "ps40_j20": {
+    "title": "John 20:19–29 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+20%3A19-29&version=NRSVUE",
+    "access_note": "Passage consulted, including the disciples' joy and Thomas' absence."
+  },
+  "ps40_j4": {
+    "title": "John 4:27–38 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+4%3A27-38&version=NRSVUE",
+    "access_note": "Passage and footnotes consulted."
+  },
+  "ps40_heb10": {
+    "title": "Hebrews 10:1–18 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Hebrews+10%3A1-18&version=NRSVUE",
+    "access_note": "Passage and footnotes consulted; explicit scriptural quotation and interpretation."
+  },
+  "ps40_mt4": {
+    "title": "Matthew 4:12–25 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+4%3A12-25&version=NRSVUE",
+    "access_note": "Passage consulted, including Isaiah citation and proclamation."
+  },
+  "ps40_baptist": {
+    "title": "Matthew 3:1–2; 4:17; Mark 1:14–15 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+3%3A1-2%2CMatthew+4%3A17%2CMark+1%3A14-15&version=NRSVUE",
+    "access_note": "Indexed comparison of proclamation by John and Jesus."
+  },
+  "ps40_j18": {
+    "title": "John 18:1–12 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+18%3A1-12&version=NRSVUE",
+    "access_note": "Passage and translation footnotes consulted; retreat and subsequent arrest."
+  },
+  "ps40_hebrew": {
+    "title": "Psalm 40, Lexham Hebrew Bible",
+    "url": "https://biblia.com/bible/lhb/psalm/40?culture=en",
+    "access_note": "Indexed Hebrew text located; Karrer's printed Hebrew comparison and NET notes used for lexical detail. No independent manuscript collation."
   }
 }

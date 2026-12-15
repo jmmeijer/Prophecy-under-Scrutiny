@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-109",
+  "figures": [
+    {
+      "id": "mp-109-ears-body-textual-traditions",
+      "section": "original_language",
+      "title": "Psalm 40: ears or body?",
+      "caption": "The Hebrew and Greek readings differ. Karrer argues that body may be the original Greek rendering; other critics favor ears. The diagram compares textual traditions, not a proven sequence of transmission.",
+      "description": "Four textual forms and two competing explanations for the Greek variant. The wording alone cannot establish messianic predictive intent.",
+      "source_ids": [
+        "ps40_text",
+        "ps40_karrer",
+        "ps40_heb10",
+        "ps40_crowe"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Textual witness or edition",
+        "Key wording",
+        "Interpretive significance"
+      ],
+      "rows": [
+        [
+          "Hebrew Psalm 40:7 (English 40:6)",
+          "אזנים כרית לי — ears dug for me",
+          "Receptivity to God; no explicit bodily offering."
+        ],
+        [
+          "Greek Psalm 39:7, Rahlfs edition",
+          "ὠτία — ears",
+          "Editorial preference supported by minor witnesses and Latin evidence, as discussed by Karrer."
+        ],
+        [
+          "Greek Psalm 39:7, major witnesses",
+          "σῶμα — body",
+          "Karrer favors original Greek body; later assimilation remains a competing explanation."
+        ],
+        [
+          "Hebrews 10:5",
+          "σῶμα — body",
+          "Applied explicitly to Christ's bodily sacrifice."
+        ]
+      ]
+    }
+  ]
+}
