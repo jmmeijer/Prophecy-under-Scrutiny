@@ -24020,7 +24020,7 @@
     "source_group": "messianic",
     "source_number": 182,
     "title": "Jesus bears the title of adviser",
-    "source_claim_summary": "The catalogue claims the title counselor; cites Matthew 13:54. Catalogue rows 177–188 contain no linked expanded notes.",
+    "source_claim_summary": "Catalogue entry 182 identifies Counselor (ya'ats) with Jesus, citing Matthew 13:54. No linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -24052,109 +24052,85 @@
         "criteria": {
           "P1": {
             "status": "uncertain",
-            "reason": "The epithet concerns a royal counselor or strategy; a future synagogue wisdom episode is not stated.",
+            "reason": "Royal counsel or extraordinary planning belongs to a royal oracle; an anticipated teaching episode or a distinct title for the child is not settled.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx"
+              "is182_goldingay",
+              "is182_ubs"
             ]
           },
           "P2": {
             "status": "satisfied",
-            "reason": "The complete Isaiah scroll is pre-Christian (approximately 125 BCE), and the passage belongs to an ancient royal oracle. No exact composition date or pre-Christian Jesus-specific identification is established.",
+            "reason": "Pre-Christian Isaiah witnesses establish textual priority to Matthew's alleged event; they do not establish its interpretation.",
             "source_ids": [
               "is9_scroll",
               "is9_scroll_date",
-              "is9_hays"
+              "is178_safford"
             ]
           },
           "P3": {
             "status": "not_satisfied",
-            "reason": "No concrete teaching, advice, audience or naming ceremony is specified.",
+            "reason": "No concrete advice, audience, naming event or independently constrained distinctive manifestation is specified by the proposed reading.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
+              "is182_ubs",
               "is9_mt13"
             ]
           },
           "P4": {
             "status": "not_satisfied",
-            "reason": "The claim substitutes subjective wisdom for a specified title and leaves no independent success threshold.",
+            "reason": "Any favorable impression of a teacher's wisdom could be counted, absent a predefined threshold for royal counsel.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_mt13"
+              "is9_mt13",
+              "is182_goldingay",
+              "is182_ubs"
             ]
           },
           "F1": {
             "status": "uncertain",
-            "reason": "Matthew reports astonishment at wisdom and deeds; precise audience response lacks independent verification here.",
+            "reason": "The Gospel reports wisdom and astonishment; Mark's parallel does not independently verify the precise response or deeds.",
             "source_ids": [
-              "is9_mt13"
+              "is9_mt13",
+              "is182_mark6",
+              "is9_crossley"
             ]
           },
           "F2": {
             "status": "not_satisfied",
-            "reason": "The audience does not call Jesus Counselor; wisdom is compatible but less specific than royal counsel.",
+            "reason": "Matthew's wisdom and deeds are compatible with excellent counsel but do not confer the title or demonstrate royal planning.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_mt13"
+              "is9_mt13",
+              "is182_mtgreek",
+              "is9_text"
             ]
           },
           "E1": {
             "status": "not_satisfied",
-            "reason": "Wisdom is routinely attributed to religious teachers and kings; paired with wonder it describes a single related quality.",
+            "reason": "Esteemed teachers and rulers commonly receive praise for wisdom; no unusual prospective marker is specified.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_mt13"
+              "is182_ubs",
+              "is9_mt13",
+              "is9_text"
             ]
           },
           "E2": {
             "status": "uncertain",
-            "reason": "The resemblance may arise from common vocabulary and later interpretation; direct textual dependence is not shown.",
+            "reason": "Related Gospel accounts and possible retrospective association limit independence; direct dependence on this Isaiah title is not established.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_mt13"
+              "is182_mark6",
+              "is9_mt13",
+              "is9_lk4"
             ]
           },
           "E3": {
             "status": "not_satisfied",
-            "reason": "The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113. The audience does not call Jesus Counselor; wisdom is compatible but less specific than royal counsel.",
+            "reason": "The neighboring Wonder claim and MP-113 reuse related praise motifs; compound or separate epithets remain correlated.",
             "source_ids": [
               "messianic",
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_mt13"
+              "is181_tbs",
+              "is182_goldingay",
+              "is9_mt13",
+              "is9_lk4"
             ]
           }
         }
@@ -24165,7 +24141,10 @@
         "Matthew 13:54 portrays Jesus' listeners as astonished by wisdom and deeds, before taking offense.",
         "The epithet concerns a royal counselor or strategy; a future synagogue wisdom episode is not stated.",
         "The audience does not call Jesus Counselor; wisdom is compatible but less specific than royal counsel.",
-        "Wisdom is routinely attributed to religious teachers and kings; paired with wonder it describes a single related quality."
+        "Wisdom is routinely attributed to religious teachers and kings; paired with wonder it describes a single related quality.",
+        "The Hebrew participle describes counsel or planning; Matthew describes wisdom and mighty deeds, not a bestowed title.",
+        "Matthew and Mark share a hometown rejection scene, while Luke's comparable scene supplies MP-181 and MP-113. These are not automatically independent attestations.",
+        "Goldingay's compound-name interpretation allows the counsel to describe God rather than the royal child."
       ],
       "biblical_context": [
         {
@@ -24179,20 +24158,29 @@
         {
           "reference": "Matthew 13:53–58",
           "url": "https://www.biblegateway.com/passage/?search=Matthew+13%3A53-58&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 6:1–6",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+6%3A1-6&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 28:23–29",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+28%3A23-29&version=NRSVUE"
         }
       ],
       "text_summary": "Matthew 13:54 portrays Jesus' listeners as astonished by wisdom and deeds, before taking offense. The audience does not call Jesus Counselor; wisdom is compatible but less specific than royal counsel.",
-      "literary_historical_context": "Isaiah 9:1–7 (Hebrew 8:23–9:6) moves from the humiliation of northern territories to relief from oppression, destruction of military equipment and a Davidic ruler maintaining justice and peace. The Assyrian setting is historically grounded: 2 Kings 15:29 describes the capture of Galilee and Naphtali; the Sennacherib Prism independently attests Hezekiah's encounter with Assyria in 701 BCE, not the oracle's exact date. Hays discusses Hezekiah and Josiah as plausible historical royal referents, without identifying either conclusively, and accepts a later Christian horizon. The USCCB notes that the child language may reflect accession rather than literal birth. Rashi identifies Hezekiah and takes several titles as descriptions of the God who names him; that is medieval reception, not proof of the original syntax. The oracle contains genuine prospective royal expectations alongside completed-action language. The pre-Christian Great Isaiah Scroll establishes textual priority of Isaiah, not Jesus-specific intent; individual letters were not collated here.",
-      "original_language": "Yo'ets is the participial form from ya'ats, to advise or counsel; NET notes possible royal strategic sense. Splitting pele yo'ets is possible, not required. Matthew uses wisdom language, not an explicit rendering of this title. The royal birth formula in Hebrew has completed-action verbs (yullad, nittan); NET takes them from a prophetic future viewpoint, while birth/accession celebration is also plausible. Hebrew titles pele yo'ets, el gibbor, avi ad and sar shalom are conventionally grouped in four expressions; Hays recognizes a possible five-name royal pattern. Rashi distributes the divine descriptions to the naming God. The Greek rendering quoted in the parallel comparison has a single great-counsel messenger title rather than the four Hebrew titles; this is evidence of interpretive diversity, not proof of deliberate alteration. No exact textual reconstruction of all Greek witnesses is claimed.",
-      "interpretation": "The epithet concerns a royal counselor or strategy; a future synagogue wisdom episode is not stated. No concrete teaching, advice, audience or naming ceremony is specified. The audience does not call Jesus Counselor; wisdom is compatible but less specific than royal counsel.",
-      "empirical_verification": "Matthew reports astonishment at wisdom and deeds; precise audience response lacks independent verification here.",
-      "logical_analysis": "The resemblance may arise from common vocabulary and later interpretation; direct textual dependence is not shown. Wisdom is routinely attributed to religious teachers and kings; paired with wonder it describes a single related quality. The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113.",
-      "counterargument": "The Christian case that Jesus exemplifies divine counsel draws on his teaching and on the divine character of the royal child. Even that reading must distinguish possessing wisdom from actually receiving the asserted title.",
-      "conclusion": "The association is acknowledged, with genuine prospective elements distinguished from later interpretations. Complete Jesus-specific predictive fulfillment and supernatural evidential value are not established. The audience does not call Jesus Counselor; wisdom is compatible but less specific than royal counsel. This is not a claim that the underlying ordinary event or religious reading is impossible.",
+      "literary_historical_context": "Isaiah 9:1–7 (Hebrew 8:23–9:6) moves from the humiliation of northern territories to relief from oppression, destruction of military equipment and a Davidic ruler maintaining justice and peace. The Assyrian setting is historically grounded: 2 Kings 15:29 describes the capture of Galilee and Naphtali; the Sennacherib Prism independently attests Hezekiah's encounter with Assyria in 701 BCE, not the oracle's exact date. Hays discusses Hezekiah and Josiah as plausible historical royal referents, without identifying either conclusively, and accepts a later Christian horizon. The USCCB notes that the child language may reflect accession rather than literal birth. Rashi identifies Hezekiah and takes several titles as descriptions of the God who names him; that is medieval reception, not proof of the original syntax. The oracle contains genuine prospective royal expectations alongside completed-action language. The pre-Christian Great Isaiah Scroll establishes textual priority of Isaiah, not Jesus-specific intent; individual letters were not collated here.\n\nThe four titles occur within the same oracle, not as isolated predictions. Goldingay's 1999 study challenges the assumption that a name must describe its bearer: Isaiah's sign-names can describe God's activity. He proposes two nominal clauses, one pairing extraordinary counsel with the warrior God, the other eternal fatherhood with the commander who brings well-being. This is a serious grammatical alternative, not a settled reconstruction. UBS translation commentary favors royal epithets while recognizing several senses; Jews for Jesus defends the future divine ruler interpretation and acknowledges God-describing names as a real alternative. Neither the name's exact syntax nor its original royal referent is established merely by a later Christian application.\n\nThe immediate oracle concerns deliverance and a ruler with authority, justice and peace. Counsel in such a setting may refer to plans for statecraft or military strategy, not merely skill in public instruction. The text does not foretell a synagogue visit or identify the child's audience. Isaiah 28:29 supplies a related portrayal of divine counsel, rather than an identical title or syntax.",
+      "original_language": "Yo'ets is the participial form from ya'ats, to advise or counsel; NET notes possible royal strategic sense. Splitting pele yo'ets is possible, not required. Matthew uses wisdom language, not an explicit rendering of this title. The royal birth formula in Hebrew has completed-action verbs (yullad, nittan); NET takes them from a prophetic future viewpoint, while birth/accession celebration is also plausible. Hebrew titles pele yo'ets, el gibbor, avi ad and sar shalom are conventionally grouped in four expressions; Hays recognizes a possible five-name royal pattern. Rashi distributes the divine descriptions to the naming God. The Greek rendering quoted in the parallel comparison has a single great-counsel messenger title rather than the four Hebrew titles; this is evidence of interpretive diversity, not proof of deliberate alteration. No exact textual reconstruction of all Greek witnesses is claimed.\n\nWLC yōʿēṣ (יֹועֵץ) is the masculine singular Qal active participle of y-ʿ-ṣ, to advise or plan. The neighboring peleʾ can qualify it or stand as an epithet, as discussed in MP-181. NET notes that the participle is also a royal title. Matthew 13:54 uses sophia (wisdom) and dynameis (mighty deeds); neither is a direct naming formula for a counselor. The Greek translation of Isaiah consulted in earlier work combines the counsel motif differently; no identical Greek title is being quoted in Matthew. The lexical association of counsel and wisdom is genuine, not lexical identity.",
+      "interpretation": "The epithet concerns a royal counselor or strategy; a future synagogue wisdom episode is not stated. No concrete teaching, advice, audience or naming ceremony is specified. The audience does not call Jesus Counselor; wisdom is compatible but less specific than royal counsel.\n\nMatthew's listeners ask about the origin of Jesus' wisdom and deeds, then take offense at his familiar origins. The scene concludes with few mighty deeds there due to unbelief. The reaction is mixed, not a public recognition of a Davidic royal office. Mark 6:1–6 supplies a closely parallel rejection narrative. A teacher's wisdom can exemplify excellent counsel under a broad descriptive reading, but it does not demonstrate that this is the specific predicted royal counselor or that he exercised the type of counsel envisioned by the source.",
+      "empirical_verification": "Matthew reports astonishment at wisdom and deeds; precise audience response lacks independent verification here.\n\nJesus as a teacher in Galilee is historically plausible and well supported at a general level; the exact dialogue and reaction cannot be independently established from these related Gospel narratives. No cited evidence documents a formal bestowal of the title or specific royal strategy.",
+      "logical_analysis": "The resemblance may arise from common vocabulary and later interpretation; direct textual dependence is not shown. Wisdom is routinely attributed to religious teachers and kings; paired with wonder it describes a single related quality. The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113.\n\nCounting admiration in Luke 4:22 as Wonderful and wisdom in Matthew 13:54 as Counselor risks counting the same quality and similar narrative tradition twice. Luke 4:22 also serves MP-113. No direct literary dependence of Matthew on Isaiah 9 is demonstrated. A descriptive parallel can arise through ordinary praise or retrospective selection. Separating the two epithets in the Hebrew does not make the alleged evidence statistically independent.",
+      "counterargument": "The Christian case that Jesus exemplifies divine counsel draws on his teaching and on the divine character of the royal child. Even that reading must distinguish possessing wisdom from actually receiving the asserted title.\n\nA Christian need not require literal bestowal of a throne name: the king's exceptional wisdom may be the quality intended, and Matthew's scene could manifest it. The compound reading may intensify extraordinary counsel, and the wider teaching tradition supplies more than one example of Jesus as a teacher. These are reasonable theological links. However, the broad criterion of admirable wisdom fits numerous teachers and rulers; it does not independently establish a distinctive prediction.",
+      "conclusion": "The association is acknowledged, with genuine prospective elements distinguished from later interpretations. Complete Jesus-specific predictive fulfillment and supernatural evidential value are not established. The audience does not call Jesus Counselor; wisdom is compatible but less specific than royal counsel. This is not a claim that the underlying ordinary event or religious reading is impossible.\n\nRetain interpretive extension / not demonstrated / not established. The overlap in meaning is acknowledged, but the cited question is neither a unique forecast nor evidence of the promised royal office.",
       "open_questions": [
         "Exact royal referent and composition history remain uncertain; Hebrew and Greek edition-level comparison only. Great Isaiah Scroll dating was checked through descriptions, not an independent collation.",
         "Catalogue rows 177–188 checked 2026-12-15, no linked expanded notes. NRSVUE individual passages retrieved; some supplementary sources were available only as indexed extracts or abstracts, as stated in source metadata.",
-        "A pre-Christian specifically Jesus-identifying reading and independently verified completion of all royal conditions were not located. Later Jewish and Christian interpretations are not treated as original intent by default."
+        "A pre-Christian specifically Jesus-identifying reading and independently verified completion of all royal conditions were not located. Later Jewish and Christian interpretations are not treated as original intent by default.",
+        "Second pass: catalogue entries 182–185 rechecked 2026-12-15; no linked expanded notes. NRSVUE contexts retrieved individually after combined requests failed. Goldingay and Edwards consulted through reproduced HTML with transcription limits; Matthew Greek indexed extract only. No direct manuscript collation or independent verification of metaphysical claims."
       ],
       "source_ids": [
         "messianic",
@@ -24206,7 +24194,19 @@
         "is9_scroll_date",
         "is9_prism",
         "is9_kings",
-        "is9_mt13"
+        "is9_mt13",
+        "is182_goldingay",
+        "is182_ubs",
+        "is182_jfj",
+        "is178_wlc",
+        "is178_netnotes",
+        "is182_mark6",
+        "is182_mtgreek",
+        "is181_isa28",
+        "is181_tbs",
+        "is9_lk4",
+        "is9_crossley",
+        "is178_safford"
       ]
     },
     "related_claims": [
@@ -24220,7 +24220,8 @@
       "MP-185",
       "MP-186",
       "MP-187",
-      "MP-188"
+      "MP-188",
+      "MP-113"
     ],
     "reviewed_on": "2026-12-15"
   },
@@ -24229,7 +24230,7 @@
     "source_group": "messianic",
     "source_number": 183,
     "title": "Jesus identified as the powerful deity",
-    "source_claim_summary": "The catalogue claims mighty god (el gibbor); cites 1 Corinthians 1:24; Titus 2:13. Catalogue rows 177–188 contain no linked expanded notes.",
+    "source_claim_summary": "Catalogue entry 183 identifies the Mighty God title (el gibbor) with Jesus, citing 1 Corinthians 1:24 and Titus 2:13. No linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -24265,115 +24266,85 @@
         "criteria": {
           "P1": {
             "status": "uncertain",
-            "reason": "El gibbor may have a strong divine meaning; the referent and naming syntax within the royal oracle are disputed.",
+            "reason": "The name contains a strong divine expression; whether it predicts a divine child or describes the child's God is unresolved.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx"
+              "is183_isa10",
+              "is182_goldingay",
+              "is182_jfj"
             ]
           },
           "P2": {
             "status": "satisfied",
-            "reason": "The complete Isaiah scroll is pre-Christian (approximately 125 BCE), and the passage belongs to an ancient royal oracle. No exact composition date or pre-Christian Jesus-specific identification is established.",
+            "reason": "Pre-Christian Isaiah witnesses establish priority to the Christian confessions, not a pre-Christian Jesus-specific reading.",
             "source_ids": [
               "is9_scroll",
               "is9_scroll_date",
-              "is9_hays"
+              "is178_safford"
             ]
           },
           "P3": {
             "status": "uncertain",
-            "reason": "The divine epithet is concrete, but royal representation, theophoric naming, divine identity and attribution to the naming God are competing readings.",
+            "reason": "The exact divine epithet is significant, but competing name syntax and royal readings leave the intended bearer uncertain.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_cor",
-              "is9_titus"
+              "is183_isa10",
+              "is183_isa7",
+              "is182_goldingay",
+              "is182_ubs"
             ]
           },
           "P4": {
             "status": "not_satisfied",
-            "reason": "A theological assertion of deity is not an empirically bounded outcome merely because later texts apply divine language.",
+            "reason": "Ontological deity needs an independently constrained observable test; later confession alone supplies none.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
               "is9_cor",
-              "is9_titus"
+              "is9_titus",
+              "is183_edwards"
             ]
           },
           "F1": {
             "status": "uncertain",
-            "reason": "Paul describes Christ as God's power and wisdom; Titus uses a divine title under its standard translation. Neither verifies ontological deity independently.",
+            "reason": "Christian texts attest the attribution; deity itself is not independently documented by them. Titus also looks toward a future manifestation.",
             "source_ids": [
               "is9_cor",
-              "is9_titus"
+              "is9_titus",
+              "is183_titgreek"
             ]
           },
           "F2": {
             "status": "not_satisfied",
-            "reason": "There is genuine conceptual overlap, not a demonstrated identification of the original royal child or proof of the deity claimed.",
+            "reason": "The Titus direct-title reading offers real conceptual correspondence but neither verifies the original referent nor independently establishes deity.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_cor",
-              "is9_titus"
+              "is183_edwards",
+              "is9_titus",
+              "is182_goldingay"
             ]
           },
           "E1": {
             "status": "not_satisfied",
-            "reason": "The divine expression is more notable than generic praise, but royal divine language and name theology are known alternatives. A later confessional title does not discriminate between them.",
+            "reason": "An actually verified divine ruler would be notable, but a confessional title is compatible with ordinary name theology and retrospective application.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_cor",
+              "is182_ubs",
+              "is182_goldingay",
               "is9_titus"
             ]
           },
           "E2": {
             "status": "not_satisfied",
-            "reason": "Christian theological attribution is not independent verification of the identity or metaphysical claim.",
+            "reason": "The NT theological assertions do not independently establish the metaphysical condition; no direct borrowing from Isaiah 9 is proven.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
               "is9_cor",
-              "is9_titus"
+              "is9_titus",
+              "is183_edwards"
             ]
           },
           "E3": {
             "status": "not_satisfied",
-            "reason": "The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113. There is genuine conceptual overlap, not a demonstrated identification of the original royal child or proof of the deity claimed.",
+            "reason": "The competing name interpretations and overlap with other deity claims prevent treating the cited confessions as an independent predictive success.",
             "source_ids": [
               "messianic",
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_cor",
+              "is182_goldingay",
+              "is182_jfj",
               "is9_titus"
             ]
           }
@@ -24385,7 +24356,10 @@
         "1 Corinthians 1:24 associates Christ with divine power and wisdom; Titus 2:13 can address Jesus as God and Savior.",
         "El gibbor may have a strong divine meaning; the referent and naming syntax within the royal oracle are disputed.",
         "There is genuine conceptual overlap, not a demonstrated identification of the original royal child or proof of the deity claimed.",
-        "The divine expression is more notable than generic praise, but royal divine language and name theology are known alternatives. A later confessional title does not discriminate between them."
+        "The divine expression is more notable than generic praise, but royal divine language and name theology are known alternatives. A later confessional title does not discriminate between them.",
+        "Isaiah 10:21 uses the same Hebrew expression of God, a substantial argument for divine meaning.",
+        "Goldingay's name-theology reading accepts the divine force but assigns it to the God described by the name, not necessarily its bearer.",
+        "Titus 2:13 has strong grammatical support for a divine title applied to Jesus, but competing syntactic readings exist; a theological attribution does not independently demonstrate deity."
       ],
       "biblical_context": [
         {
@@ -24407,20 +24381,29 @@
         {
           "reference": "Titus 2:11–14",
           "url": "https://www.biblegateway.com/passage/?search=Titus+2%3A11-14&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 10:20–23",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+10%3A20-23&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 7:10–17",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+7%3A10-17&version=NRSVUE"
         }
       ],
       "text_summary": "1 Corinthians 1:24 associates Christ with divine power and wisdom; Titus 2:13 can address Jesus as God and Savior. There is genuine conceptual overlap, not a demonstrated identification of the original royal child or proof of the deity claimed.",
-      "literary_historical_context": "Isaiah 9:1–7 (Hebrew 8:23–9:6) moves from the humiliation of northern territories to relief from oppression, destruction of military equipment and a Davidic ruler maintaining justice and peace. The Assyrian setting is historically grounded: 2 Kings 15:29 describes the capture of Galilee and Naphtali; the Sennacherib Prism independently attests Hezekiah's encounter with Assyria in 701 BCE, not the oracle's exact date. Hays discusses Hezekiah and Josiah as plausible historical royal referents, without identifying either conclusively, and accepts a later Christian horizon. The USCCB notes that the child language may reflect accession rather than literal birth. Rashi identifies Hezekiah and takes several titles as descriptions of the God who names him; that is medieval reception, not proof of the original syntax. The oracle contains genuine prospective royal expectations alongside completed-action language. The pre-Christian Great Isaiah Scroll establishes textual priority of Isaiah, not Jesus-specific intent; individual letters were not collated here.",
-      "original_language": "El gibbor is used of God in Isaiah 10:21 (NET notes). This supports a serious divine reading. Other options include a royal warrior representing God, a divine name statement, or Rashi's naming-God construction. The NRSVUE Titus footnote also records an alternative parsing. The Greek Isaiah rendering consulted lacks a separate Mighty God epithet. The royal birth formula in Hebrew has completed-action verbs (yullad, nittan); NET takes them from a prophetic future viewpoint, while birth/accession celebration is also plausible. Hebrew titles pele yo'ets, el gibbor, avi ad and sar shalom are conventionally grouped in four expressions; Hays recognizes a possible five-name royal pattern. Rashi distributes the divine descriptions to the naming God. The Greek rendering quoted in the parallel comparison has a single great-counsel messenger title rather than the four Hebrew titles; this is evidence of interpretive diversity, not proof of deliberate alteration. No exact textual reconstruction of all Greek witnesses is claimed.",
-      "interpretation": "El gibbor may have a strong divine meaning; the referent and naming syntax within the royal oracle are disputed. The divine epithet is concrete, but royal representation, theophoric naming, divine identity and attribution to the naming God are competing readings. There is genuine conceptual overlap, not a demonstrated identification of the original royal child or proof of the deity claimed.",
-      "empirical_verification": "Paul describes Christ as God's power and wisdom; Titus uses a divine title under its standard translation. Neither verifies ontological deity independently.",
-      "logical_analysis": "Christian theological attribution is not independent verification of the identity or metaphysical claim. The divine expression is more notable than generic praise, but royal divine language and name theology are known alternatives. A later confessional title does not discriminate between them. The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113.",
-      "counterargument": "A strong Christian case relies on the same epithet in Isaiah 10:21 and the extraordinary accumulation of titles. NET argues that the ultimate messianic reading can realize their fullest meaning. This is stronger than claiming the phrase cannot be divine, but it does not independently settle the original referent or verify incarnation.",
-      "conclusion": "The association is acknowledged, with genuine prospective elements distinguished from later interpretations. Complete Jesus-specific predictive fulfillment and supernatural evidential value are not established. There is genuine conceptual overlap, not a demonstrated identification of the original royal child or proof of the deity claimed. This is not a claim that the underlying ordinary event or religious reading is impossible.",
+      "literary_historical_context": "Isaiah 9:1–7 (Hebrew 8:23–9:6) moves from the humiliation of northern territories to relief from oppression, destruction of military equipment and a Davidic ruler maintaining justice and peace. The Assyrian setting is historically grounded: 2 Kings 15:29 describes the capture of Galilee and Naphtali; the Sennacherib Prism independently attests Hezekiah's encounter with Assyria in 701 BCE, not the oracle's exact date. Hays discusses Hezekiah and Josiah as plausible historical royal referents, without identifying either conclusively, and accepts a later Christian horizon. The USCCB notes that the child language may reflect accession rather than literal birth. Rashi identifies Hezekiah and takes several titles as descriptions of the God who names him; that is medieval reception, not proof of the original syntax. The oracle contains genuine prospective royal expectations alongside completed-action language. The pre-Christian Great Isaiah Scroll establishes textual priority of Isaiah, not Jesus-specific intent; individual letters were not collated here.\n\nThe four titles occur within the same oracle, not as isolated predictions. Goldingay's 1999 study challenges the assumption that a name must describe its bearer: Isaiah's sign-names can describe God's activity. He proposes two nominal clauses, one pairing extraordinary counsel with the warrior God, the other eternal fatherhood with the commander who brings well-being. This is a serious grammatical alternative, not a settled reconstruction. UBS translation commentary favors royal epithets while recognizing several senses; Jews for Jesus defends the future divine ruler interpretation and acknowledges God-describing names as a real alternative. Neither the name's exact syntax nor its original royal referent is established merely by a later Christian application.\n\nThe same expression in Isaiah 10:21 concerns the remnant's return to God. This is much stronger support for the divine sense than a generic analogy to a powerful man. It does not settle the syntactic question of who is being described in Isaiah 9. The name Immanuel in Isaiah 7 is a nearby example of a child bearing a name affirming divine presence, without entailing that the child is identical with the God named. The analogy supports a possibility, not a proof of identical grammar.",
+      "original_language": "El gibbor is used of God in Isaiah 10:21 (NET notes). This supports a serious divine reading. Other options include a royal warrior representing God, a divine name statement, or Rashi's naming-God construction. The NRSVUE Titus footnote also records an alternative parsing. The Greek Isaiah rendering consulted lacks a separate Mighty God epithet. The royal birth formula in Hebrew has completed-action verbs (yullad, nittan); NET takes them from a prophetic future viewpoint, while birth/accession celebration is also plausible. Hebrew titles pele yo'ets, el gibbor, avi ad and sar shalom are conventionally grouped in four expressions; Hays recognizes a possible five-name royal pattern. Rashi distributes the divine descriptions to the naming God. The Greek rendering quoted in the parallel comparison has a single great-counsel messenger title rather than the four Hebrew titles; this is evidence of interpretive diversity, not proof of deliberate alteration. No exact textual reconstruction of all Greek witnesses is claimed.\n\nʾēl gibbōr (אֵל גִּבּוֹר) may be rendered Mighty God or warrior God; some translations and the UBS handbook consider mighty hero. The exact occurrence in 10:21 favors divine reference at least there. Goldingay retains that divine force but reads the name as theological speech about God. The Christian direct-title reading treats the child as the divine referent. In Titus 2:13 the singular genitive nouns theou and sōtēros are connected by kai with one article. Under the Granville Sharp construction, this strongly favors one referent for those two nouns. Edwards reports Wallace's reading applying both to Jesus, a reading identifying Jesus with the manifested glory rather than both titles, and a minority two-person construction. The alternative in the NRSVUE footnote must not be used to dismiss the strong grammatical case. No manuscript collation is claimed.",
+      "interpretation": "El gibbor may have a strong divine meaning; the referent and naming syntax within the royal oracle are disputed. The divine epithet is concrete, but royal representation, theophoric naming, divine identity and attribution to the naming God are competing readings. There is genuine conceptual overlap, not a demonstrated identification of the original royal child or proof of the deity claimed.\n\n1 Corinthians 1:18–31 explains the crucified Christ as God's power and wisdom in contrast with worldly wisdom and expectations of signs. That formulation is not the same proposition as Christ being the mighty deity, although it fits high Christology. Titus 2:11–14 describes grace, moral instruction and expectation of the future manifestation of glory; its usual translation directly calls Jesus God and Savior. This is material textual support for Christian deity attribution, but it is not an explicit quotation of Isaiah 9, nor evidence that a future appearance described by Titus has occurred.",
+      "empirical_verification": "Paul describes Christ as God's power and wisdom; Titus uses a divine title under its standard translation. Neither verifies ontological deity independently.\n\nThe existence of these Christian confessions is established by the texts; the ontological status of Jesus is not independently established by their assertion. The historical fact of crucifixion is distinct from the theological interpretation of its divine power. No independent event is specified in this claim that would distinguish deity from a human royal representative or God-describing name.",
+      "logical_analysis": "Christian theological attribution is not independent verification of the identity or metaphysical claim. The divine expression is more notable than generic praise, but royal divine language and name theology are known alternatives. A later confessional title does not discriminate between them. The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113.\n\nThe decisive ambiguity is the reference of the name, not whether the same phrase can refer to God. Theophoric interpretation and direct divine predication both accommodate the older wording. Choosing the latter because later Christians describe Jesus as divine risks using the alleged fulfillment to choose the prediction's meaning. Neither direct borrowing from Isaiah 9 nor intentional alteration of the NT text is established. MP-179 and MP-114 involve overlapping deity claims rather than wholly independent evidence.",
+      "counterargument": "A strong Christian case relies on the same epithet in Isaiah 10:21 and the extraordinary accumulation of titles. NET argues that the ultimate messianic reading can realize their fullest meaning. This is stronger than claiming the phrase cannot be divine, but it does not independently settle the original referent or verify incarnation.\n\nJews for Jesus argues for a future, uniquely exalted king because the full ideal was never attained by the historical monarchs. The exact parallel in Isaiah 10:21 and the strongest one-person reading of Titus 2:13 make a substantive case for a divine messianic interpretation; it would be misleading to dismiss the phrase as merely human. A Christian may also regard Jesus' crucifixion and exaltation as a surprising realization of divine power. Nonetheless the historical, theophoric and royal-hyperbolic readings remain viable, and the NT confession does not supply independent verification of the metaphysical conclusion.",
+      "conclusion": "The association is acknowledged, with genuine prospective elements distinguished from later interpretations. Complete Jesus-specific predictive fulfillment and supernatural evidential value are not established. There is genuine conceptual overlap, not a demonstrated identification of the original royal child or proof of the deity claimed. This is not a claim that the underlying ordinary event or religious reading is impossible.\n\nRetain interpretive extension / not demonstrated / not established. The divine lexical meaning and strong Titus Christological reading deserve explicit credit; neither establishes which referent Isaiah intended or proves the asserted deity.",
       "open_questions": [
         "Exact royal referent and composition history remain uncertain; Hebrew and Greek edition-level comparison only. Great Isaiah Scroll dating was checked through descriptions, not an independent collation.",
         "Catalogue rows 177–188 checked 2026-12-15, no linked expanded notes. NRSVUE individual passages retrieved; some supplementary sources were available only as indexed extracts or abstracts, as stated in source metadata.",
-        "A pre-Christian specifically Jesus-identifying reading and independently verified completion of all royal conditions were not located. Later Jewish and Christian interpretations are not treated as original intent by default."
+        "A pre-Christian specifically Jesus-identifying reading and independently verified completion of all royal conditions were not located. Later Jewish and Christian interpretations are not treated as original intent by default.",
+        "Second pass: catalogue entries 182–185 rechecked 2026-12-15; no linked expanded notes. NRSVUE contexts retrieved individually after combined requests failed. Goldingay and Edwards consulted through reproduced HTML with transcription limits; Matthew Greek indexed extract only. No direct manuscript collation or independent verification of metaphysical claims."
       ],
       "source_ids": [
         "messianic",
@@ -24435,7 +24418,18 @@
         "is9_prism",
         "is9_kings",
         "is9_cor",
-        "is9_titus"
+        "is9_titus",
+        "is182_goldingay",
+        "is182_ubs",
+        "is182_jfj",
+        "is178_wlc",
+        "is178_netnotes",
+        "is183_isa10",
+        "is183_isa7",
+        "is183_titgreek",
+        "is183_edwards",
+        "is9_crossley",
+        "is178_safford"
       ]
     },
     "related_claims": [
@@ -24459,7 +24453,7 @@
     "source_group": "messianic",
     "source_number": 184,
     "title": "Jesus associated with eternal fatherhood",
-    "source_claim_summary": "The catalogue claims everlasting father (avi ad); cites John 8:58; John 10:30. Catalogue rows 177–188 contain no linked expanded notes.",
+    "source_claim_summary": "Catalogue entry 184 identifies Everlasting Father (avi ad) with Jesus, citing John 8:58 and 10:30. No linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -24495,122 +24489,85 @@
         "criteria": {
           "P1": {
             "status": "uncertain",
-            "reason": "The epithet may concern enduring paternal rule or a divine description; it does not unambiguously predict personal identity with God the Father.",
+            "reason": "The title may express enduring paternal kingship or describe God; a prediction of the child's personal identity with the Father is not established.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx"
+              "is182_goldingay",
+              "is180_isa22"
             ]
           },
           "P2": {
             "status": "satisfied",
-            "reason": "The complete Isaiah scroll is pre-Christian (approximately 125 BCE), and the passage belongs to an ancient royal oracle. No exact composition date or pre-Christian Jesus-specific identification is established.",
+            "reason": "Isaiah's pre-Christian textual witnesses establish priority to the Johannine sayings.",
             "source_ids": [
               "is9_scroll",
               "is9_scroll_date",
-              "is9_hays"
+              "is178_safford"
             ]
           },
           "P3": {
             "status": "uncertain",
-            "reason": "Fatherhood can describe a protective royal relationship or enduring dynasty; exact ontological meaning is disputed.",
+            "reason": "Paternal office, divine fatherhood and perpetual rule differ; the intended meaning and bearer remain disputed.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_j8",
-              "is9_j10",
-              "is9_father"
+              "is184_ps89",
+              "is180_isa22",
+              "is182_goldingay",
+              "is182_ubs"
             ]
           },
           "P4": {
             "status": "not_satisfied",
-            "reason": "Eternal existence or metaphysical unity cannot be independently established by the cited statements alone.",
+            "reason": "The metaphysical or eternal reading has no independently constrained verification condition in the cited sayings.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
               "is9_j8",
               "is9_j10",
-              "is9_father"
+              "is184_j17"
             ]
           },
           "F1": {
             "status": "uncertain",
-            "reason": "John records assertions of preexistence and unity; neither verifies everlasting paternal rule as an observed outcome.",
+            "reason": "John reports preexistence and unity claims, not independently observed everlasting fatherhood.",
             "source_ids": [
               "is9_j8",
               "is9_j10",
-              "is9_father"
+              "is184_j10greek"
             ]
           },
           "F2": {
             "status": "not_satisfied",
-            "reason": "John 8:58 and 10:30 do not explicitly name Jesus Everlasting Father. The latter passage distinguishes Father and Son.",
+            "reason": "Preexistence and unity do not entail paternal role; the Greek and immediate context preserve distinct subjects.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
               "is9_j8",
               "is9_j10",
-              "is9_father"
+              "is184_j10greek",
+              "is184_j17"
             ]
           },
           "E1": {
             "status": "not_satisfied",
-            "reason": "Royal fatherly protection and enduring rule are familiar ideals; eternity is distinctive only if its meaning and occurrence can be established.",
+            "reason": "Paternal protection and enduring rule are familiar royal and theological ideals; a distinctive eternal fulfillment is unverified.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_j8",
-              "is9_j10",
-              "is9_father"
+              "is180_isa22",
+              "is184_ps89",
+              "is182_ubs"
             ]
           },
           "E2": {
             "status": "not_satisfied",
-            "reason": "Johannine theology cannot independently verify the metaphysical interpretation of the older title.",
+            "reason": "The Johannine assertions do not independently verify their metaphysical content or the earlier name's intended referent.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
               "is9_j8",
               "is9_j10",
-              "is9_father"
+              "is182_goldingay"
             ]
           },
           "E3": {
             "status": "not_satisfied",
-            "reason": "The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113. John 8:58 and 10:30 do not explicitly name Jesus Everlasting Father. The latter passage distinguishes Father and Son.",
+            "reason": "The catalogue selects a different predicate from the NT sayings and reuses John 8:58 elsewhere; the orthodox alternative remains compatible but not independently verified.",
             "source_ids": [
               "messianic",
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
               "is9_j8",
-              "is9_j10",
+              "is184_j17",
               "is9_father"
             ]
           }
@@ -24622,7 +24579,10 @@
         "John portrays Jesus as existing before Abraham and as one with the Father.",
         "The epithet may concern enduring paternal rule or a divine description; it does not unambiguously predict personal identity with God the Father.",
         "John 8:58 and 10:30 do not explicitly name Jesus Everlasting Father. The latter passage distinguishes Father and Son.",
-        "Royal fatherly protection and enduring rule are familiar ideals; eternity is distinctive only if its meaning and occurrence can be established."
+        "Royal fatherly protection and enduring rule are familiar ideals; eternity is distinctive only if its meaning and occurrence can be established.",
+        "A paternal royal role is distinct from the personal identity of God the Father.",
+        "John 10:30 uses neuter hen and plural esmen; John 17 applies analogous unity language to believers.",
+        "Preexistence and unity with the Father do not logically entail everlasting fatherhood; a Trinitarian reading can distinguish the Son's paternal care from the Father's person."
       ],
       "biblical_context": [
         {
@@ -24644,20 +24604,33 @@
         {
           "reference": "John 10:22–39",
           "url": "https://www.biblegateway.com/passage/?search=John+10%3A22-39&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 22:15–25",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+22%3A15-25&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 89:19–37",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+89%3A19-37&version=NRSVUE"
+        },
+        {
+          "reference": "John 17:20–23",
+          "url": "https://www.biblegateway.com/passage/?search=John+17%3A20-23&version=NRSVUE"
         }
       ],
       "text_summary": "John portrays Jesus as existing before Abraham and as one with the Father. John 8:58 and 10:30 do not explicitly name Jesus Everlasting Father. The latter passage distinguishes Father and Son.",
-      "literary_historical_context": "Isaiah 9:1–7 (Hebrew 8:23–9:6) moves from the humiliation of northern territories to relief from oppression, destruction of military equipment and a Davidic ruler maintaining justice and peace. The Assyrian setting is historically grounded: 2 Kings 15:29 describes the capture of Galilee and Naphtali; the Sennacherib Prism independently attests Hezekiah's encounter with Assyria in 701 BCE, not the oracle's exact date. Hays discusses Hezekiah and Josiah as plausible historical royal referents, without identifying either conclusively, and accepts a later Christian horizon. The USCCB notes that the child language may reflect accession rather than literal birth. Rashi identifies Hezekiah and takes several titles as descriptions of the God who names him; that is medieval reception, not proof of the original syntax. The oracle contains genuine prospective royal expectations alongside completed-action language. The pre-Christian Great Isaiah Scroll establishes textual priority of Isaiah, not Jesus-specific intent; individual letters were not collated here.",
-      "original_language": "Avi ad is commonly rendered father of perpetuity or everlasting father. NET cautions against reading later Trinitarian personhood into it; royal protection and dynasty are plausible. John 10 speaks of unity but also calls Jesus God's Son (v. 36). The royal birth formula in Hebrew has completed-action verbs (yullad, nittan); NET takes them from a prophetic future viewpoint, while birth/accession celebration is also plausible. Hebrew titles pele yo'ets, el gibbor, avi ad and sar shalom are conventionally grouped in four expressions; Hays recognizes a possible five-name royal pattern. Rashi distributes the divine descriptions to the naming God. The Greek rendering quoted in the parallel comparison has a single great-counsel messenger title rather than the four Hebrew titles; this is evidence of interpretive diversity, not proof of deliberate alteration. No exact textual reconstruction of all Greek witnesses is claimed.",
-      "interpretation": "The epithet may concern enduring paternal rule or a divine description; it does not unambiguously predict personal identity with God the Father. Fatherhood can describe a protective royal relationship or enduring dynasty; exact ontological meaning is disputed. John 8:58 and 10:30 do not explicitly name Jesus Everlasting Father. The latter passage distinguishes Father and Son.",
-      "empirical_verification": "John records assertions of preexistence and unity; neither verifies everlasting paternal rule as an observed outcome.",
-      "logical_analysis": "Johannine theology cannot independently verify the metaphysical interpretation of the older title. Royal fatherly protection and enduring rule are familiar ideals; eternity is distinctive only if its meaning and occurrence can be established. The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113.",
-      "counterargument": "Trinitarian Christians distinguish the person of the Son from the Father and explain the title as enduring fatherly care, not modalism. GotQuestions and NET articulate that response. It avoids a simplistic contradiction but also means that the cited unity and preexistence do not directly establish the intended royal fatherhood.",
-      "conclusion": "The association is acknowledged, with genuine prospective elements distinguished from later interpretations. Complete Jesus-specific predictive fulfillment and supernatural evidential value are not established. John 8:58 and 10:30 do not explicitly name Jesus Everlasting Father. The latter passage distinguishes Father and Son. This is not a claim that the underlying ordinary event or religious reading is impossible.",
+      "literary_historical_context": "Isaiah 9:1–7 (Hebrew 8:23–9:6) moves from the humiliation of northern territories to relief from oppression, destruction of military equipment and a Davidic ruler maintaining justice and peace. The Assyrian setting is historically grounded: 2 Kings 15:29 describes the capture of Galilee and Naphtali; the Sennacherib Prism independently attests Hezekiah's encounter with Assyria in 701 BCE, not the oracle's exact date. Hays discusses Hezekiah and Josiah as plausible historical royal referents, without identifying either conclusively, and accepts a later Christian horizon. The USCCB notes that the child language may reflect accession rather than literal birth. Rashi identifies Hezekiah and takes several titles as descriptions of the God who names him; that is medieval reception, not proof of the original syntax. The oracle contains genuine prospective royal expectations alongside completed-action language. The pre-Christian Great Isaiah Scroll establishes textual priority of Isaiah, not Jesus-specific intent; individual letters were not collated here.\n\nThe four titles occur within the same oracle, not as isolated predictions. Goldingay's 1999 study challenges the assumption that a name must describe its bearer: Isaiah's sign-names can describe God's activity. He proposes two nominal clauses, one pairing extraordinary counsel with the warrior God, the other eternal fatherhood with the commander who brings well-being. This is a serious grammatical alternative, not a settled reconstruction. UBS translation commentary favors royal epithets while recognizing several senses; Jews for Jesus defends the future divine ruler interpretation and acknowledges God-describing names as a real alternative. Neither the name's exact syntax nor its original royal referent is established merely by a later Christian application.\n\nIsaiah 22:21 assigns a father-like role over Jerusalem and Judah to the human official Eliakim. Psalm 89 presents God as David's father and promises the dynasty endurance. These illustrate paternal protection and divine dynastic commitment; neither proves the Isaiah title's exact referent. Goldingay notes that this particular enduring-father title is otherwise unusual for kings and argues that it describes God. NET instead allows royal hyperbole or eternal kingship in its ultimate Christian reading.",
+      "original_language": "Avi ad is commonly rendered father of perpetuity or everlasting father. NET cautions against reading later Trinitarian personhood into it; royal protection and dynasty are plausible. John 10 speaks of unity but also calls Jesus God's Son (v. 36). The royal birth formula in Hebrew has completed-action verbs (yullad, nittan); NET takes them from a prophetic future viewpoint, while birth/accession celebration is also plausible. Hebrew titles pele yo'ets, el gibbor, avi ad and sar shalom are conventionally grouped in four expressions; Hays recognizes a possible five-name royal pattern. Rashi distributes the divine descriptions to the naming God. The Greek rendering quoted in the parallel comparison has a single great-counsel messenger title rather than the four Hebrew titles; this is evidence of interpretive diversity, not proof of deliberate alteration. No exact textual reconstruction of all Greek witnesses is claimed.\n\nʾăbî-ʿad (אֲבִיעַד in the WLC spelling) is conventionally understood as father of perpetuity or everlasting father. The idiom need not denote fatherhood as a personal name in the later Trinity. John 8:58 contrasts Abraham's coming into existence with Jesus' egō eimi; a preexistence assertion and possible divine resonance are distinct from a statement of fatherhood. John 10:30 has neuter hen, one, with first-person plural esmen, we are. This supports a distinction of the subjects while leaving the nature of their unity to context. John 17:20–23 uses analogous unity language for the disciples; that does not prove that the relationship of Father and Son is exhausted by ordinary agreement. Cambridge's Christian commentary reads the unity as potentially substantial while explicitly preserving personal distinction.",
+      "interpretation": "The epithet may concern enduring paternal rule or a divine description; it does not unambiguously predict personal identity with God the Father. Fatherhood can describe a protective royal relationship or enduring dynasty; exact ontological meaning is disputed. John 8:58 and 10:30 do not explicitly name Jesus Everlasting Father. The latter passage distinguishes Father and Son.\n\nJohn 8:48–59 places the statement in a dispute about Jesus' identity and Abraham; Jesus distinguishes himself from the Father who glorifies him. John 10:22–39 addresses protection of the sheep, unity, accusations of blasphemy, and Jesus' declaration of sonship. Both passages can support high Christology or preexistence. Neither reports people calling Jesus Everlasting Father, nor establishes that Jesus is the same person as the Father. An enduring paternal relation to subjects, or the name describing God as Father, is a different proposition from mere temporal preexistence.",
+      "empirical_verification": "John records assertions of preexistence and unity; neither verifies everlasting paternal rule as an observed outcome.\n\nThe Gospel attests theological claims of preexistence and unity; neither claim constitutes independent documentation of eternal existence or fulfilled paternal kingship. Eternity is not confirmed by survival for a finite period. No assertion that the Father and Son are the same person is necessary for the orthodox Christian counterreading.",
+      "logical_analysis": "Johannine theology cannot independently verify the metaphysical interpretation of the older title. Royal fatherly protection and enduring rule are familiar ideals; eternity is distinctive only if its meaning and occurrence can be established. The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113.\n\nDistinguish four predicates: existing before Abraham, existing forever, being one with another subject, and acting as a father. None logically implies all the others. If unity meant numerical personal identity, the distinct subjects in John 10 and the analogous unity of believers in John 17 would require explanation. If unity means a shared divine nature or protective agency, it remains compatible with distinct persons and does not itself verify the father title. MP-022 shares John 8:58 and MP-179/183 address related deity claims; the same theology cannot be counted repeatedly as independent observation.",
+      "counterargument": "Trinitarian Christians distinguish the person of the Son from the Father and explain the title as enduring fatherly care, not modalism. GotQuestions and NET articulate that response. It avoids a simplistic contradiction but also means that the cited unity and preexistence do not directly establish the intended royal fatherhood.\n\nTrinitarian Christians can read the royal title as the Son's enduring father-like care for his people, without collapsing Father and Son into one person. NET and GotQuestions defend versions of this distinction. The sheep-protection context of John 10 is consistent with pastoral care, and John's preexistence language may support an eternal ruler in a broader canonical reading. The proposal is coherent within that theology; however, the cited passages do not independently establish that specific fatherly kingship or everlasting duration.",
+      "conclusion": "The association is acknowledged, with genuine prospective elements distinguished from later interpretations. Complete Jesus-specific predictive fulfillment and supernatural evidential value are not established. John 8:58 and 10:30 do not explicitly name Jesus Everlasting Father. The latter passage distinguishes Father and Son. This is not a claim that the underlying ordinary event or religious reading is impossible.\n\nRetain interpretive extension / not demonstrated / not established. Avoid claiming a necessary Trinitarian contradiction; the central problem is the change from preexistence/unity to a different predicate, eternal fatherhood.",
       "open_questions": [
         "Exact royal referent and composition history remain uncertain; Hebrew and Greek edition-level comparison only. Great Isaiah Scroll dating was checked through descriptions, not an independent collation.",
         "Catalogue rows 177–188 checked 2026-12-15, no linked expanded notes. NRSVUE individual passages retrieved; some supplementary sources were available only as indexed extracts or abstracts, as stated in source metadata.",
-        "A pre-Christian specifically Jesus-identifying reading and independently verified completion of all royal conditions were not located. Later Jewish and Christian interpretations are not treated as original intent by default."
+        "A pre-Christian specifically Jesus-identifying reading and independently verified completion of all royal conditions were not located. Later Jewish and Christian interpretations are not treated as original intent by default.",
+        "Second pass: catalogue entries 182–185 rechecked 2026-12-15; no linked expanded notes. NRSVUE contexts retrieved individually after combined requests failed. Goldingay and Edwards consulted through reproduced HTML with transcription limits; Matthew Greek indexed extract only. No direct manuscript collation or independent verification of metaphysical claims."
       ],
       "source_ids": [
         "messianic",
@@ -24673,7 +24646,18 @@
         "is9_kings",
         "is9_j8",
         "is9_j10",
-        "is9_father"
+        "is9_father",
+        "is182_goldingay",
+        "is182_ubs",
+        "is182_jfj",
+        "is178_wlc",
+        "is178_netnotes",
+        "is180_isa22",
+        "is184_ps89",
+        "is184_j17",
+        "is184_j10greek",
+        "is184_cambridge",
+        "is178_safford"
       ]
     },
     "related_claims": [
@@ -24697,7 +24681,7 @@
     "source_group": "messianic",
     "source_number": 185,
     "title": "Jesus associated with the royal title of peace",
-    "source_claim_summary": "The catalogue claims prince of peace (sar shalom); cites John 16:33. Catalogue rows 177–188 contain no linked expanded notes.",
+    "source_claim_summary": "Catalogue entry 185 identifies Prince of Peace (sar shalom) with Jesus, citing John 16:33. No linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -24729,58 +24713,43 @@
         "criteria": {
           "P1": {
             "status": "satisfied",
-            "reason": "The royal oracle genuinely anticipates peace and the end of oppression, even though its intended ruler and horizon remain disputed.",
+            "reason": "The source genuinely anticipates relief and durable peace in a just royal regime; the exact ruler is disputed.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx"
+              "is182_goldingay",
+              "is182_ubs"
             ]
           },
           "P2": {
             "status": "satisfied",
-            "reason": "The complete Isaiah scroll is pre-Christian (approximately 125 BCE), and the passage belongs to an ancient royal oracle. No exact composition date or pre-Christian Jesus-specific identification is established.",
+            "reason": "The Isaiah textual tradition demonstrably predates Jesus and the Christian texts.",
             "source_ids": [
               "is9_scroll",
               "is9_scroll_date",
-              "is9_hays"
+              "is178_safford"
             ]
           },
           "P3": {
             "status": "satisfied",
-            "reason": "The concrete context is a Davidic kingdom enjoying peace after military oppression. A spiritual-only interpretation changes the outcome.",
+            "reason": "The public royal setting and end of oppression constrain the expected outcome beyond subjective assurance.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_j16",
-              "is9_j18",
-              "is9_crossley"
+              "is182_ubs",
+              "is182_goldingay"
             ]
           },
           "P4": {
             "status": "uncertain",
-            "reason": "Political peace can be observed; indefinite duration and subjective or heavenly peace require separate conditions.",
+            "reason": "Public relief and government are observable; indefinite duration and deferred consummation lack a bounded terminal test.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_j16",
-              "is9_j18",
-              "is9_crossley"
+              "is182_jfj",
+              "is9_j16"
             ]
           },
           "F1": {
             "status": "not_satisfied",
-            "reason": "John promises peace to disciples amid persecution; no enduring peaceful Davidic state under Jesus is documented.",
+            "reason": "The cited promise anticipates continuing affliction; no peaceful Davidic state under Jesus is historically documented.",
             "source_ids": [
               "is9_j16",
               "is9_j18",
@@ -24789,63 +24758,39 @@
           },
           "F2": {
             "status": "not_satisfied",
-            "reason": "Personal spiritual peace differs materially from national relief, military disarmament and enduring royal peace.",
+            "reason": "Spiritual or communal reconciliation is a meaningful but narrower correspondence than public deliverance and enduring royal peace.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
               "is9_j16",
-              "is9_j18",
-              "is9_crossley"
+              "is185_eph2"
             ]
           },
           "E1": {
             "status": "not_satisfied",
-            "reason": "A lasting peaceful kingdom would be meaningful evidence if specified and documented; spiritual reassurance amid continued conflict is not that outcome.",
+            "reason": "A documented durable just kingdom could be meaningful evidence; a general promise of peace amid suffering does not demonstrate that distinctive result.",
             "source_ids": [
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
               "is9_j16",
-              "is9_j18",
-              "is9_crossley"
+              "is185_j14"
             ]
           },
           "E2": {
             "status": "not_satisfied",
-            "reason": "John's theological assurance is not independent evidence of the specified political outcome.",
+            "reason": "The Christian assurance and reconciliation claim are not independent observations of the expected royal outcome.",
             "source_ids": [
-              "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
               "is9_j16",
-              "is9_j18",
-              "is9_crossley"
+              "is185_eph2",
+              "is9_j18"
             ]
           },
           "E3": {
             "status": "not_satisfied",
-            "reason": "The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113. Personal spiritual peace differs materially from national relief, military disarmament and enduring royal peace.",
+            "reason": "Overlapping royal conditions and an open future consummation must not be counted as completed independent successes.",
             "source_ids": [
               "messianic",
               "is9_text",
-              "is9_hays",
-              "is9_net",
-              "is9_usccb",
-              "is9_rashi",
-              "is9_lxx",
-              "is9_j16",
-              "is9_j18",
-              "is9_crossley"
+              "is182_jfj",
+              "is185_eph2"
             ]
           }
         }
@@ -24856,7 +24801,10 @@
         "John 16:33 offers disciples peace while explicitly acknowledging persecution.",
         "The royal oracle genuinely anticipates peace and the end of oppression, even though its intended ruler and horizon remain disputed.",
         "Personal spiritual peace differs materially from national relief, military disarmament and enduring royal peace.",
-        "A lasting peaceful kingdom would be meaningful evidence if specified and documented; spiritual reassurance amid continued conflict is not that outcome."
+        "A lasting peaceful kingdom would be meaningful evidence if specified and documented; spiritual reassurance amid continued conflict is not that outcome.",
+        "Isaiah genuinely anticipates public relief, removal of military oppression, and enduring peace under just Davidic government.",
+        "John 16:33 promises peace to disciples alongside continuing affliction, not removal of war or establishment of Davidic government.",
+        "Christian reconciliation and future consummation readings have theological support, but a future or inward fulfillment is not a documented occurrence of the stated public outcome."
       ],
       "biblical_context": [
         {
@@ -24874,20 +24822,29 @@
         {
           "reference": "John 18:33–38",
           "url": "https://www.biblegateway.com/passage/?search=John+18%3A33-38&version=NRSVUE"
+        },
+        {
+          "reference": "John 14:25–31",
+          "url": "https://www.biblegateway.com/passage/?search=John+14%3A25-31&version=NRSVUE"
+        },
+        {
+          "reference": "Ephesians 2:11–22",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians+2%3A11-22&version=NRSVUE"
         }
       ],
       "text_summary": "John 16:33 offers disciples peace while explicitly acknowledging persecution. Personal spiritual peace differs materially from national relief, military disarmament and enduring royal peace.",
-      "literary_historical_context": "Isaiah 9:1–7 (Hebrew 8:23–9:6) moves from the humiliation of northern territories to relief from oppression, destruction of military equipment and a Davidic ruler maintaining justice and peace. The Assyrian setting is historically grounded: 2 Kings 15:29 describes the capture of Galilee and Naphtali; the Sennacherib Prism independently attests Hezekiah's encounter with Assyria in 701 BCE, not the oracle's exact date. Hays discusses Hezekiah and Josiah as plausible historical royal referents, without identifying either conclusively, and accepts a later Christian horizon. The USCCB notes that the child language may reflect accession rather than literal birth. Rashi identifies Hezekiah and takes several titles as descriptions of the God who names him; that is medieval reception, not proof of the original syntax. The oracle contains genuine prospective royal expectations alongside completed-action language. The pre-Christian Great Isaiah Scroll establishes textual priority of Isaiah, not Jesus-specific intent; individual letters were not collated here.",
-      "original_language": "Sar shalom is a ruler/prince associated with peace or welfare. The preceding images of broken oppression and burned military gear constrain the title. NET stresses military victory leading to peace in context.",
-      "interpretation": "The royal oracle genuinely anticipates peace and the end of oppression, even though its intended ruler and horizon remain disputed. The concrete context is a Davidic kingdom enjoying peace after military oppression. A spiritual-only interpretation changes the outcome. Personal spiritual peace differs materially from national relief, military disarmament and enduring royal peace.",
-      "empirical_verification": "John promises peace to disciples amid persecution; no enduring peaceful Davidic state under Jesus is documented.",
-      "logical_analysis": "John's theological assurance is not independent evidence of the specified political outcome. A lasting peaceful kingdom would be meaningful evidence if specified and documented; spiritual reassurance amid continued conflict is not that outcome. The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113.",
-      "counterargument": "Inaugurated eschatology can regard Jesus' peace as already spiritual and future political peace as not yet manifested. John 18:36 distinguishes his kingdom from earthly origins. That is a coherent theological alternative; its future component must remain pending, not counted as already fulfilled.",
-      "conclusion": "The association is acknowledged, with genuine prospective elements distinguished from later interpretations. Complete Jesus-specific predictive fulfillment and supernatural evidential value are not established. Personal spiritual peace differs materially from national relief, military disarmament and enduring royal peace. This is not a claim that the underlying ordinary event or religious reading is impossible.",
+      "literary_historical_context": "Isaiah 9:1–7 (Hebrew 8:23–9:6) moves from the humiliation of northern territories to relief from oppression, destruction of military equipment and a Davidic ruler maintaining justice and peace. The Assyrian setting is historically grounded: 2 Kings 15:29 describes the capture of Galilee and Naphtali; the Sennacherib Prism independently attests Hezekiah's encounter with Assyria in 701 BCE, not the oracle's exact date. Hays discusses Hezekiah and Josiah as plausible historical royal referents, without identifying either conclusively, and accepts a later Christian horizon. The USCCB notes that the child language may reflect accession rather than literal birth. Rashi identifies Hezekiah and takes several titles as descriptions of the God who names him; that is medieval reception, not proof of the original syntax. The oracle contains genuine prospective royal expectations alongside completed-action language. The pre-Christian Great Isaiah Scroll establishes textual priority of Isaiah, not Jesus-specific intent; individual letters were not collated here.\n\nThe four titles occur within the same oracle, not as isolated predictions. Goldingay's 1999 study challenges the assumption that a name must describe its bearer: Isaiah's sign-names can describe God's activity. He proposes two nominal clauses, one pairing extraordinary counsel with the warrior God, the other eternal fatherhood with the commander who brings well-being. This is a serious grammatical alternative, not a settled reconstruction. UBS translation commentary favors royal epithets while recognizing several senses; Jews for Jesus defends the future divine ruler interpretation and acknowledges God-describing names as a real alternative. Neither the name's exact syntax nor its original royal referent is established merely by a later Christian application.\n\nIsaiah 9:1–7 moves from darkness and oppression to broken burdens and burning military equipment, then a Davidic regime sustained by justice and peace. The title is part of that connected sequence; the expected outcome is not merely an individual's calm disposition. Goldingay treats shalom as the broad well-being brought about through divine action, including an end to war, flourishing and justice. UBS similarly explains a ruler who brings peace. The exact historical horizon and person remain disputed, but the public dimension is clear.",
+      "original_language": "Sar shalom is a ruler/prince associated with peace or welfare. The preceding images of broken oppression and burned military gear constrain the title. NET stresses military victory leading to peace in context.\n\nŚar-šālôm (שַׂר־שָׁלוֹם) joins a ruler or commander with peace or well-being. Shalom need not mean pacifism or universal absence of every conflict; the preceding military imagery concerns relief through victory, while the following verse explicitly extends peace and just rule. John's eirēnē can also mean well-being, but context determines whether inward, communal or public peace is meant. A shared translation term is not proof of identical outcome.",
+      "interpretation": "The royal oracle genuinely anticipates peace and the end of oppression, even though its intended ruler and horizon remain disputed. The concrete context is a Davidic kingdom enjoying peace after military oppression. A spiritual-only interpretation changes the outcome. Personal spiritual peace differs materially from national relief, military disarmament and enduring royal peace.\n\nJohn 16:25–33 ends the farewell discourse with a promise of peace in Jesus despite trouble in the world. John 14:27 likewise distinguishes Jesus' gift from the world's. Ephesians 2:11–22 provides a stronger supplementary Christian claim of reconciliation across Jewish and gentile boundaries through the cross, but it is not the claimant's cited verse and does not describe the establishment of a peaceful Davidic state. These passages describe spiritual assurance or communal reconciliation rather than the full social-political conditions of Isaiah. John 18:36 distinguishes Jesus' kingdom from worldly military defense. The source does not require that peace be imposed by violence or that every individual become conflict-free, but the public royal scope cannot be silently removed.",
+      "empirical_verification": "John promises peace to disciples amid persecution; no enduring peaceful Davidic state under Jesus is documented.\n\nNo historical Davidic government of Jesus bringing the specified public relief and enduring peace is documented. Jesus' execution under Roman authority and the continued political situation are distinct from the theological promise of peace. The cited John verse explicitly anticipates continued affliction. Individual peace and communal reconciliation may be experienced, but the text does not measure them or show the oracle's public conditions occurred. This is not a claim that no Christian has experienced peace.",
+      "logical_analysis": "John's theological assurance is not independent evidence of the specified political outcome. A lasting peaceful kingdom would be meaningful evidence if specified and documented; spiritual reassurance amid continued conflict is not that outcome. The catalogue contains twelve entries from Isaiah 9: one from vv. 1–2, eight from v. 6 and three from v. 7. Child/son are parallel expressions; the two adjacent titles wonder and counselor may form one title. The governing authority, peace and justice belong to a shared royal expectation. These are assessable components, not twelve independent forecasts or independent fulfillments. Luke 1:31–33 is shared by four entries, and the same Gospel verse Luke 4:22 is also cited in MP-113.\n\nA spiritual inauguration and later political consummation can be a coherent theological interpretation, but each stage requires its own fulfillment conditions. Future consummation is pending, not completed predictive evidence. The absence of an explicit calendar deadline means lack of current fulfillment does not disprove every future interpretation. Conversely, counting inward peace now and any future public peace later as separate successes would change the target after comparison. MP-186 and MP-187 share the same government/peace expectation, and MP-009 reuses peace as a royal designation; do not treat these as independent predictions.",
+      "counterargument": "Inaugurated eschatology can regard Jesus' peace as already spiritual and future political peace as not yet manifested. John 18:36 distinguishes his kingdom from earthly origins. That is a coherent theological alternative; its future component must remain pending, not counted as already fulfilled.\n\nJews for Jesus argues that the unrealized ideal of prosperity and peace in Isaiah 7–12 points beyond historical rulers. Christian canonical interpretation can associate the first advent with reconciliation to God and between groups, then anticipate the final reign. Ephesians 2 supplies positive textual support for such a reconciliation interpretation, and NET allows an ultimate eternal fulfillment. The approach is not necessarily ad hoc as theology; the evidential limitation is that it distinguishes an inaugurated or future hope from verified completion, rather than providing proof that the full public prediction has occurred.",
+      "conclusion": "The association is acknowledged, with genuine prospective elements distinguished from later interpretations. Complete Jesus-specific predictive fulfillment and supernatural evidential value are not established. Personal spiritual peace differs materially from national relief, military disarmament and enduring royal peace. This is not a claim that the underlying ordinary event or religious reading is impossible.\n\nRetain interpretive extension / not demonstrated / not established. Credit the genuine predictive royal expectation (P1–P3 as previously), while distinguishing absence of demonstrated fulfillment to date from disproof of every possible future reading.",
       "open_questions": [
         "Exact royal referent and composition history remain uncertain; Hebrew and Greek edition-level comparison only. Great Isaiah Scroll dating was checked through descriptions, not an independent collation.",
         "Catalogue rows 177–188 checked 2026-12-15, no linked expanded notes. NRSVUE individual passages retrieved; some supplementary sources were available only as indexed extracts or abstracts, as stated in source metadata.",
-        "A pre-Christian specifically Jesus-identifying reading and independently verified completion of all royal conditions were not located. Later Jewish and Christian interpretations are not treated as original intent by default."
+        "A pre-Christian specifically Jesus-identifying reading and independently verified completion of all royal conditions were not located. Later Jewish and Christian interpretations are not treated as original intent by default.",
+        "Second pass: catalogue entries 182–185 rechecked 2026-12-15; no linked expanded notes. NRSVUE contexts retrieved individually after combined requests failed. Goldingay and Edwards consulted through reproduced HTML with transcription limits; Matthew Greek indexed extract only. No direct manuscript collation or independent verification of metaphysical claims."
       ],
       "source_ids": [
         "messianic",
@@ -24903,7 +24860,15 @@
         "is9_kings",
         "is9_j16",
         "is9_j18",
-        "is9_crossley"
+        "is9_crossley",
+        "is182_goldingay",
+        "is182_ubs",
+        "is182_jfj",
+        "is178_wlc",
+        "is178_netnotes",
+        "is185_j14",
+        "is185_eph2",
+        "is178_safford"
       ]
     },
     "related_claims": [
