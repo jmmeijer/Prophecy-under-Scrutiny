@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-114",
+  "figures": [
+    {
+      "id": "mp-114-elohim-royal-throne-readings",
+      "section": "original_language",
+      "title": "Three readings of the royal throne address",
+      "caption": "The Hebrew wording permits competing interpretations. Hebrews' Christological use is explicit; it does not independently determine the original referent or establish divine identity.",
+      "description": "Compare the translation options identified in the UBS commentary with the Greek quotation and the royal wedding context.",
+      "source_ids": [
+        "ps45_text",
+        "ps45_heb",
+        "ps45_lxx",
+        "ps45_ubs",
+        "ps45_steyn",
+        "ps45_heb1"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Reading",
+        "Sense of the Hebrew",
+        "Evidential implication"
+      ],
+      "rows": [
+        [
+          "Vocative",
+          "O God / divine king",
+          "Can address the king with a divine title; ontological deity is not established by title alone."
+        ],
+        [
+          "Descriptive",
+          "Your divine or glorious throne",
+          "Describes the throne rather than naming the king God."
+        ],
+        [
+          "Source or genitive",
+          "Your throne given by God",
+          "God is the source of royal authority; favored by the UBS commentary."
+        ],
+        [
+          "Hebrews 1:8–9",
+          "Greek royal address applied to the Son",
+          "Explicit literary reuse in a theological argument; not independent event verification."
+        ]
+      ]
+    }
+  ]
+}

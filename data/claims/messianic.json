@@ -20222,7 +20222,7 @@
     "source_group": "messianic",
     "source_number": 113,
     "title": "Gracious teaching of Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Gracious teaching of Jesus.",
+    "source_claim_summary": "The catalogue claims gracious words from Jesus' lips, citing Psalm 45:2, John 1:17 and Luke 4:22. No linked expanded note in this catalogue row.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -20240,23 +20240,174 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+4%3A22&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The psalm praises a king's beauty and eloquence at a royal occasion. John 1:17 describes grace and truth in a theological contrast with the law, not specific utterances. Luke 4:22 is a closer verbal parallel, but the episode proceeds to hostility and rejection; the cited fulfillment in Luke 4:21 concerns Isaiah, not Psalm 45.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_john",
+              "ps45_luke4"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm is pre-Christian; exact wedding, date and author remain uncertain. Steyn identifies pre-Hebrews Jewish use of other verses in 4Q171; this does not establish a prior Jesus-specific interpretation.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps45_text",
+              "ps45_steyn"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No distinctive message, future subject, time, audience or independently measurable definition of gracious speech is specified.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No independently justified prospective Jesus-specific success or failure conditions. No distinctive message, future subject, time, audience or independently measurable definition of gracious speech is specified.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke documents a narrative portrayal of the reception of Jesus' teaching; the precise response and dialogue are not independently verified here. John 1 is a theological prologue, not an eyewitness transcript of speech.",
+            "source_ids": [
+              "ps45_john",
+              "ps45_luke4"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Luke depicts listeners marveling at Jesus' gracious speech; John presents grace and truth as coming through Jesus. The psalm praises a king's beauty and eloquence at a royal occasion. John 1:17 describes grace and truth in a theological contrast with the law, not specific utterances. Luke 4:22 is a closer verbal parallel, but the episode proceeds to hostility and rejection; the cited fulfillment in Luke 4:21 concerns Isaiah, not Psalm 45.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_john",
+              "ps45_luke4"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Eloquence is a familiar attribute of praised kings and teachers.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Shared religious vocabulary and ordinary rhetorical praise can explain the match. Direct dependence of Luke 4 or John 1 on this verse is not established.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_john",
+              "ps45_luke4"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue extracts five claims (MP-113–117) from one poem. Royal context and shared evidence must be retained. The psalm praises a king's beauty and eloquence at a royal occasion. John 1:17 describes grace and truth in a theological contrast with the law, not specific utterances. Luke 4:22 is a closer verbal parallel, but the episode proceeds to hostility and rejection; the cited fulfillment in Luke 4:21 concerns Isaiah, not Psalm 45.",
+            "source_ids": [
+              "messianic",
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_john",
+              "ps45_luke4"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Luke depicts listeners marveling at Jesus' gracious speech; John presents grace and truth as coming through Jesus.",
+        "The psalm praises a king's beauty and eloquence at a royal occasion. John 1:17 describes grace and truth in a theological contrast with the law, not specific utterances. Luke 4:22 is a closer verbal parallel, but the episode proceeds to hostility and rejection; the cited fulfillment in Luke 4:21 concerns Isaiah, not Psalm 45.",
+        "No distinctive message, future subject, time, audience or independently measurable definition of gracious speech is specified."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 45",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+45&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:1–18",
+          "url": "https://www.biblegateway.com/passage/?search=John+1%3A1-18&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 4:16–30",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+4%3A16-30&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Luke depicts listeners marveling at Jesus' gracious speech; John presents grace and truth as coming through Jesus. The psalm praises a king's beauty and eloquence at a royal occasion. John 1:17 describes grace and truth in a theological contrast with the law, not specific utterances. Luke 4:22 is a closer verbal parallel, but the episode proceeds to hostility and rejection; the cited fulfillment in Luke 4:21 concerns Isaiah, not Psalm 45.",
+      "literary_historical_context": "Psalm 45 is a royal love song addressing a king (v. 1), praising his appearance, speech and rule (vv. 2–8), then describing a queen, bride, palace procession and expected royal descendants (vv. 9–16). The precise couple and date are uncertain. Steyn discusses royal wedding, ideal kingship and ancient Near Eastern parallels; the poem has also received messianic and allegorical interpretations. A courtly setting does not exclude subsequent religious use, but a future Jesus-specific referent needs independent justification. Hebrew verse numbering is one higher than the English numbering because of the superscription.",
+      "original_language": "Hebrew ḥen (favor/grace) on the lips in MT 45:3 corresponds to Greek charis in LXX 44. Luke uses charis-language concerning words and John uses the same broad theological vocabulary. Lexical resemblance is meaningful but not proof of direct borrowing. Edition-level comparison; no critical manuscript collation.",
+      "interpretation": "The psalm praises a king's beauty and eloquence at a royal occasion. John 1:17 describes grace and truth in a theological contrast with the law, not specific utterances. Luke 4:22 is a closer verbal parallel, but the episode proceeds to hostility and rejection; the cited fulfillment in Luke 4:21 concerns Isaiah, not Psalm 45. Psalm 45 is a royal love song addressing a king (v. 1), praising his appearance, speech and rule (vv. 2–8), then describing a queen, bride, palace procession and expected royal descendants (vv. 9–16). The precise couple and date are uncertain. Steyn discusses royal wedding, ideal kingship and ancient Near Eastern parallels; the poem has also received messianic and allegorical interpretations. A courtly setting does not exclude subsequent religious use, but a future Jesus-specific referent needs independent justification. Hebrew verse numbering is one higher than the English numbering because of the superscription.",
+      "empirical_verification": "Luke documents a narrative portrayal of the reception of Jesus' teaching; the precise response and dialogue are not independently verified here. John 1 is a theological prologue, not an eyewitness transcript of speech.",
+      "logical_analysis": "Eloquence is a familiar attribute of praised kings and teachers. Shared religious vocabulary and ordinary rhetorical praise can explain the match. Direct dependence of Luke 4 or John 1 on this verse is not established. Distinguish the different alleged outcomes without treating each selected verse as independent evidence.",
+      "counterargument": "A Christian can understand royal grace as reaching its fullest expression in Jesus, with Luke providing genuine thematic correspondence. Steyn's discussion of royal messianism makes such a canonical reading intelligible, but does not independently establish a predictive intention.",
+      "conclusion": "The textual or thematic association is acknowledged. A prior specific messianic prediction, complete documented predictive fulfilment and distinctive supernatural evidential value are not established. This does not deny the documented Christian use of royal language or rule out its theological interpretation.",
+      "open_questions": [
+        "Claimant rows 113–116 inspected 2026-12-15; no linked expanded notes.",
+        "NRSVUE contexts retrieved; Hebrew and Greek editions consulted through indexed text. No manuscript collation.",
+        "Steyn consulted in reproduced accessible text, and Duff (where applicable) through publisher abstract; precise royal occasion and pre-Christian interpretation remain uncertain."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps45_text",
+        "ps45_heb",
+        "ps45_lxx",
+        "ps45_ubs",
+        "ps45_steyn",
+        "ps45_net",
+        "ps45_jewish",
+        "ps45_john",
+        "ps45_luke4"
+      ]
+    },
+    "related_claims": [
+      "MP-114",
+      "MP-115",
+      "MP-116",
+      "MP-117"
+    ],
+    "reviewed_on": "2026-12-15"
   },
   {
     "id": "MP-114",
     "source_group": "messianic",
     "source_number": 114,
     "title": "Jesus addressed as God",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus addressed as God.",
+    "source_claim_summary": "The catalogue claims Jesus would bear the title God or Elohim, citing Psalm 45:6 and Hebrews 1:8. No linked expanded note in this catalogue row.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -20270,23 +20421,165 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+1%3A8&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Psalm 45 addresses a royal bridegroom, then distinguishes the addressee from his God who anoints him. The underlying Hebrew clause is disputed. Even if the king is addressed as elohim, a royal honorific or divine representation is not identical to an assertion of ontological deity. Hebrews applies the royal language to Christ in a catena establishing superiority to angels.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_heb1"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm is pre-Christian; exact wedding, date and author remain uncertain. Steyn identifies pre-Hebrews Jewish use of other verses in 4Q171; this does not establish a prior Jesus-specific interpretation.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps45_text",
+              "ps45_steyn"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The original poem addresses an existing royal figure; it gives no independently established criterion identifying the addressee as Jesus or distinguishing divine title from delegated royal authority.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No independently justified prospective Jesus-specific success or failure conditions. The original poem addresses an existing royal figure; it gives no independently established criterion identifying the addressee as Jesus or distinguishing divine title from delegated royal authority.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The fact that Hebrews addresses the Son in these terms is directly documented as a textual fact. Whether Jesus is God or occupies an eternal heavenly throne is a separate theological assertion not independently verified by the quotation.",
+            "source_ids": [
+              "ps45_heb1"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Hebrews explicitly applies the royal throne address to the Son; the NRSVUE renders both passages as a vocative addressed to God. Psalm 45 addresses a royal bridegroom, then distinguishes the addressee from his God who anoints him. The underlying Hebrew clause is disputed. Even if the king is addressed as elohim, a royal honorific or divine representation is not identical to an assertion of ontological deity. Hebrews applies the royal language to Christ in a catena establishing superiority to angels.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_heb1"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Royal divine language and promises of enduring kingship have ancient Near Eastern parallels discussed by Steyn. The title alone is not uniquely diagnostic.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Hebrews is explicitly quoting the psalm, so the use of the title is real but not an independent event or independent evidence of the original prediction's referent.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_heb1"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue extracts five claims (MP-113–117) from one poem. Royal context and shared evidence must be retained. Psalm 45 addresses a royal bridegroom, then distinguishes the addressee from his God who anoints him. The underlying Hebrew clause is disputed. Even if the king is addressed as elohim, a royal honorific or divine representation is not identical to an assertion of ontological deity. Hebrews applies the royal language to Christ in a catena establishing superiority to angels.",
+            "source_ids": [
+              "messianic",
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_heb1"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Hebrews explicitly applies the royal throne address to the Son; the NRSVUE renders both passages as a vocative addressed to God.",
+        "Psalm 45 addresses a royal bridegroom, then distinguishes the addressee from his God who anoints him. The underlying Hebrew clause is disputed. Even if the king is addressed as elohim, a royal honorific or divine representation is not identical to an assertion of ontological deity. Hebrews applies the royal language to Christ in a catena establishing superiority to angels.",
+        "The original poem addresses an existing royal figure; it gives no independently established criterion identifying the addressee as Jesus or distinguishing divine title from delegated royal authority."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 45",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+45&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 1",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Hebrews explicitly applies the royal throne address to the Son; the NRSVUE renders both passages as a vocative addressed to God. Psalm 45 addresses a royal bridegroom, then distinguishes the addressee from his God who anoints him. The underlying Hebrew clause is disputed. Even if the king is addressed as elohim, a royal honorific or divine representation is not identical to an assertion of ontological deity. Hebrews applies the royal language to Christ in a catena establishing superiority to angels.",
+      "literary_historical_context": "Psalm 45 is a royal love song addressing a king (v. 1), praising his appearance, speech and rule (vv. 2–8), then describing a queen, bride, palace procession and expected royal descendants (vv. 9–16). The precise couple and date are uncertain. Steyn discusses royal wedding, ideal kingship and ancient Near Eastern parallels; the poem has also received messianic and allegorical interpretations. A courtly setting does not exclude subsequent religious use, but a future Jesus-specific referent needs independent justification. Hebrew verse numbering is one higher than the English numbering because of the superscription.",
+      "original_language": "MT 45:7 kis'akha elohim olam va'ed allows competing renderings. The UBS translation commentary lists vocative ('O God' or divine king), descriptive (divine throne), and source/genitive (throne from God) readings; it favors the latter in context. The LXX ho thronos sou ho theos supports the vocative reading adopted in Hebrews 1:8, though Greek syntax has been discussed. The JPS 1917 translation chooses God-given throne. These are interpretive differences, not evidence that the Hebrew word was absent. Edition-level comparison; no critical manuscript collation.",
+      "interpretation": "Psalm 45 addresses a royal bridegroom, then distinguishes the addressee from his God who anoints him. The underlying Hebrew clause is disputed. Even if the king is addressed as elohim, a royal honorific or divine representation is not identical to an assertion of ontological deity. Hebrews applies the royal language to Christ in a catena establishing superiority to angels. Psalm 45 is a royal love song addressing a king (v. 1), praising his appearance, speech and rule (vv. 2–8), then describing a queen, bride, palace procession and expected royal descendants (vv. 9–16). The precise couple and date are uncertain. Steyn discusses royal wedding, ideal kingship and ancient Near Eastern parallels; the poem has also received messianic and allegorical interpretations. A courtly setting does not exclude subsequent religious use, but a future Jesus-specific referent needs independent justification. Hebrew verse numbering is one higher than the English numbering because of the superscription.",
+      "empirical_verification": "The fact that Hebrews addresses the Son in these terms is directly documented as a textual fact. Whether Jesus is God or occupies an eternal heavenly throne is a separate theological assertion not independently verified by the quotation.",
+      "logical_analysis": "Royal divine language and promises of enduring kingship have ancient Near Eastern parallels discussed by Steyn. The title alone is not uniquely diagnostic. Hebrews is explicitly quoting the psalm, so the use of the title is real but not an independent event or independent evidence of the original prediction's referent. Distinguish the different alleged outcomes without treating each selected verse as independent evidence.",
+      "counterargument": "The strong Christian reading takes the vocative seriously and sees the Davidic ideal reaching its ultimate realization in the divine Son; Hebrews' wider argument supports that reading. The king's relation to his God need not contradict Trinitarian theology. It does not follow that the original court poem unambiguously predicts the incarnation or independently verifies Christ's deity.",
+      "conclusion": "The textual or thematic association is acknowledged. A prior specific messianic prediction, complete documented predictive fulfilment and distinctive supernatural evidential value are not established. This does not deny the documented Christian use of royal language or rule out its theological interpretation.",
+      "open_questions": [
+        "Claimant rows 113–116 inspected 2026-12-15; no linked expanded notes.",
+        "NRSVUE contexts retrieved; Hebrew and Greek editions consulted through indexed text. No manuscript collation.",
+        "Steyn consulted in reproduced accessible text, and Duff (where applicable) through publisher abstract; precise royal occasion and pre-Christian interpretation remain uncertain."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps45_text",
+        "ps45_heb",
+        "ps45_lxx",
+        "ps45_ubs",
+        "ps45_steyn",
+        "ps45_net",
+        "ps45_jewish",
+        "ps45_heb1"
+      ]
+    },
+    "related_claims": [
+      "MP-113",
+      "MP-115",
+      "MP-116",
+      "MP-117"
+    ],
+    "reviewed_on": "2026-12-15"
   },
   {
     "id": "MP-115",
     "source_group": "messianic",
     "source_number": 115,
     "title": "Spirit anoints Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Spirit anoints Jesus.",
+    "source_claim_summary": "The catalogue claims a special anointing of Jesus by the Holy Spirit, citing Psalm 45:7, Matthew 3:16 and Hebrews 1:9. No linked expanded note in this catalogue row.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -20304,23 +20597,191 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+1%3A9&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The psalm describes God anointing the king with oil of gladness on account of righteousness, within a royal celebratory context. It does not explicitly mention the Spirit, a dove, Jordan, baptism or a future messiah. Hebrews' context is exaltation and superiority, not an explicit identification of the oil with the baptism. Luke 4 instead explicitly connects Spirit anointing to Isaiah.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_mt3",
+              "ps45_heb1",
+              "ps45_duff",
+              "ps45_luke4"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm is pre-Christian; exact wedding, date and author remain uncertain. Steyn identifies pre-Hebrews Jewish use of other verses in 4Q171; this does not establish a prior Jesus-specific interpretation.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps45_text",
+              "ps45_steyn"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The text specifies royal anointing with oil and comparative gladness, not a future Spirit descent or baptism.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No independently justified prospective Jesus-specific success or failure conditions. The text specifies royal anointing with oil and comparative gladness, not a future Spirit descent or baptism.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Jesus' baptism is a reported event. The supernatural descent and divine selection are not independently verified by the cited narrative; Hebrews documents theological interpretation rather than another witness to baptism.",
+            "source_ids": [
+              "ps45_mt3",
+              "ps45_heb1",
+              "ps45_duff",
+              "ps45_luke4"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Matthew depicts the Spirit descending at baptism; Hebrews explicitly reuses the psalm's royal anointing language. The psalm describes God anointing the king with oil of gladness on account of righteousness, within a royal celebratory context. It does not explicitly mention the Spirit, a dove, Jordan, baptism or a future messiah. Hebrews' context is exaltation and superiority, not an explicit identification of the oil with the baptism. Luke 4 instead explicitly connects Spirit anointing to Isaiah.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_mt3",
+              "ps45_heb1",
+              "ps45_duff",
+              "ps45_luke4"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Anointing kings was a familiar institution; equating this with Spirit anointing is a later interpretive move, not a distinctive prior condition.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Hebrews explicitly quotes the source; Matthew's baptismal narrative is not an explicit quotation of Psalm 45. Direct dependence is not established. The two texts cannot simply be counted as independent confirmation of the same anointing.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_mt3",
+              "ps45_heb1",
+              "ps45_duff",
+              "ps45_luke4"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue extracts five claims (MP-113–117) from one poem. Royal context and shared evidence must be retained. The psalm describes God anointing the king with oil of gladness on account of righteousness, within a royal celebratory context. It does not explicitly mention the Spirit, a dove, Jordan, baptism or a future messiah. Hebrews' context is exaltation and superiority, not an explicit identification of the oil with the baptism. Luke 4 instead explicitly connects Spirit anointing to Isaiah.",
+            "source_ids": [
+              "messianic",
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_mt3",
+              "ps45_heb1",
+              "ps45_duff",
+              "ps45_luke4"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Matthew depicts the Spirit descending at baptism; Hebrews explicitly reuses the psalm's royal anointing language.",
+        "The psalm describes God anointing the king with oil of gladness on account of righteousness, within a royal celebratory context. It does not explicitly mention the Spirit, a dove, Jordan, baptism or a future messiah. Hebrews' context is exaltation and superiority, not an explicit identification of the oil with the baptism. Luke 4 instead explicitly connects Spirit anointing to Isaiah.",
+        "The text specifies royal anointing with oil and comparative gladness, not a future Spirit descent or baptism."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 45",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+45&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 3:13–17",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+3%3A13-17&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 1",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+1&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 4:16–30",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+4%3A16-30&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew depicts the Spirit descending at baptism; Hebrews explicitly reuses the psalm's royal anointing language. The psalm describes God anointing the king with oil of gladness on account of righteousness, within a royal celebratory context. It does not explicitly mention the Spirit, a dove, Jordan, baptism or a future messiah. Hebrews' context is exaltation and superiority, not an explicit identification of the oil with the baptism. Luke 4 instead explicitly connects Spirit anointing to Isaiah.",
+      "literary_historical_context": "Psalm 45 is a royal love song addressing a king (v. 1), praising his appearance, speech and rule (vv. 2–8), then describing a queen, bride, palace procession and expected royal descendants (vv. 9–16). The precise couple and date are uncertain. Steyn discusses royal wedding, ideal kingship and ancient Near Eastern parallels; the poem has also received messianic and allegorical interpretations. A courtly setting does not exclude subsequent religious use, but a future Jesus-specific referent needs independent justification. Hebrew verse numbering is one higher than the English numbering because of the superscription.",
+      "original_language": "Hebrew mashakh (anoint) and shemen sason (oil of rejoicing) correspond to Greek echrisen and elaion agalliaseos. The verb is cognate with christos but does not itself specify the Holy Spirit. Matthew uses pneuma for the Spirit and describes descent, not oil. Edition-level comparison; no critical manuscript collation.",
+      "interpretation": "The psalm describes God anointing the king with oil of gladness on account of righteousness, within a royal celebratory context. It does not explicitly mention the Spirit, a dove, Jordan, baptism or a future messiah. Hebrews' context is exaltation and superiority, not an explicit identification of the oil with the baptism. Luke 4 instead explicitly connects Spirit anointing to Isaiah. Psalm 45 is a royal love song addressing a king (v. 1), praising his appearance, speech and rule (vv. 2–8), then describing a queen, bride, palace procession and expected royal descendants (vv. 9–16). The precise couple and date are uncertain. Steyn discusses royal wedding, ideal kingship and ancient Near Eastern parallels; the poem has also received messianic and allegorical interpretations. A courtly setting does not exclude subsequent religious use, but a future Jesus-specific referent needs independent justification. Hebrew verse numbering is one higher than the English numbering because of the superscription.",
+      "empirical_verification": "Jesus' baptism is a reported event. The supernatural descent and divine selection are not independently verified by the cited narrative; Hebrews documents theological interpretation rather than another witness to baptism.",
+      "logical_analysis": "Anointing kings was a familiar institution; equating this with Spirit anointing is a later interpretive move, not a distinctive prior condition. Hebrews explicitly quotes the source; Matthew's baptismal narrative is not an explicit quotation of Psalm 45. Direct dependence is not established. The two texts cannot simply be counted as independent confirmation of the same anointing. Distinguish the different alleged outcomes without treating each selected verse as independent evidence.",
+      "counterargument": "Christian theology can read royal anointing as anticipating consecration by the Spirit. However, Duff's abstract describes the usual exaltation interpretation and proposes priestly consecration and bodily immortalization as another function in Hebrews. This illustrates that even Christian readings do not establish an unambiguous identification with baptism.",
+      "conclusion": "The textual or thematic association is acknowledged. A prior specific messianic prediction, complete documented predictive fulfilment and distinctive supernatural evidential value are not established. This does not deny the documented Christian use of royal language or rule out its theological interpretation.",
+      "open_questions": [
+        "Claimant rows 113–116 inspected 2026-12-15; no linked expanded notes.",
+        "NRSVUE contexts retrieved; Hebrew and Greek editions consulted through indexed text. No manuscript collation.",
+        "Steyn consulted in reproduced accessible text, and Duff (where applicable) through publisher abstract; precise royal occasion and pre-Christian interpretation remain uncertain."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps45_text",
+        "ps45_heb",
+        "ps45_lxx",
+        "ps45_ubs",
+        "ps45_steyn",
+        "ps45_net",
+        "ps45_jewish",
+        "ps45_mt3",
+        "ps45_heb1",
+        "ps45_duff",
+        "ps45_luke4"
+      ]
+    },
+    "related_claims": [
+      "MP-113",
+      "MP-114",
+      "MP-116",
+      "MP-117"
+    ],
+    "reviewed_on": "2026-12-15"
   },
   {
     "id": "MP-116",
     "source_group": "messianic",
     "source_number": 116,
     "title": "Jesus identified as the anointed saviour",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus identified as the anointed saviour.",
+    "source_claim_summary": "The catalogue claims Jesus would be called Christ (Messiah or Anointed), citing Psalm 45:7–8 and Luke 2:11. No linked expanded note in this catalogue row.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -20334,16 +20795,173 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A11&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Psalm 45 describes a royal act and perfumed garments, not a forecast that a future person would be called Christ or savior. Luke's title is a theological identification. The same anointing verse is the basis of MP-115; counting the verb and later title as separate predictive successes risks double counting.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_luke2",
+              "ps45_heb1",
+              "ps45_duff"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm is pre-Christian; exact wedding, date and author remain uncertain. Steyn identifies pre-Hebrews Jewish use of other verses in 4Q171; this does not establish a prior Jesus-specific interpretation.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps45_text",
+              "ps45_steyn"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No prospective name, birth, location, savior role or title assignment is predicted; anointed kings form a broad class.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No independently justified prospective Jesus-specific success or failure conditions. No prospective name, birth, location, savior role or title assignment is predicted; anointed kings form a broad class.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Christian texts demonstrably call Jesus Christ. The historical occurrence of the angelic announcement and its theological truth are different matters and are not independently established by the narrative.",
+            "source_ids": [
+              "ps45_luke2",
+              "ps45_heb1",
+              "ps45_duff"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Luke's angelic announcement identifies Jesus as Christ and savior; the psalm depicts a king being anointed. Psalm 45 describes a royal act and perfumed garments, not a forecast that a future person would be called Christ or savior. Luke's title is a theological identification. The same anointing verse is the basis of MP-115; counting the verb and later title as separate predictive successes risks double counting.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_luke2",
+              "ps45_heb1",
+              "ps45_duff"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Calling someone regarded as anointed 'Christ' is linguistically and theologically expected, not a distinctive forecast from an earlier royal anointing.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "A community that reads royal scriptures messianically can apply the corresponding title without supernatural foresight. Direct dependence of Luke's announcement on Psalm 45 is not established; Hebrews' quotation is not independent confirmation.",
+            "source_ids": [
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_luke2",
+              "ps45_heb1",
+              "ps45_duff"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue extracts five claims (MP-113–117) from one poem. Royal context and shared evidence must be retained. Psalm 45 describes a royal act and perfumed garments, not a forecast that a future person would be called Christ or savior. Luke's title is a theological identification. The same anointing verse is the basis of MP-115; counting the verb and later title as separate predictive successes risks double counting.",
+            "source_ids": [
+              "messianic",
+              "ps45_text",
+              "ps45_ubs",
+              "ps45_steyn",
+              "ps45_luke2",
+              "ps45_heb1",
+              "ps45_duff"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Luke's angelic announcement identifies Jesus as Christ and savior; the psalm depicts a king being anointed.",
+        "Psalm 45 describes a royal act and perfumed garments, not a forecast that a future person would be called Christ or savior. Luke's title is a theological identification. The same anointing verse is the basis of MP-115; counting the verb and later title as separate predictive successes risks double counting.",
+        "No prospective name, birth, location, savior role or title assignment is predicted; anointed kings form a broad class."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 45",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+45&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 2:8–20",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A8-20&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 1",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Luke's angelic announcement identifies Jesus as Christ and savior; the psalm depicts a king being anointed. Psalm 45 describes a royal act and perfumed garments, not a forecast that a future person would be called Christ or savior. Luke's title is a theological identification. The same anointing verse is the basis of MP-115; counting the verb and later title as separate predictive successes risks double counting.",
+      "literary_historical_context": "Psalm 45 is a royal love song addressing a king (v. 1), praising his appearance, speech and rule (vv. 2–8), then describing a queen, bride, palace procession and expected royal descendants (vv. 9–16). The precise couple and date are uncertain. Steyn discusses royal wedding, ideal kingship and ancient Near Eastern parallels; the poem has also received messianic and allegorical interpretations. A courtly setting does not exclude subsequent religious use, but a future Jesus-specific referent needs independent justification. Hebrew verse numbering is one higher than the English numbering because of the superscription.",
+      "original_language": "The Hebrew verb mashakh is related to mashiach, and Greek chrio to christos, but Psalm 45:7 uses a verb of anointing, not the noun Messiah as a name or title. Verse 8 describes fragrances and palace music. Luke uses christos and soter; the latter is not specified in these verses. Edition-level comparison; no critical manuscript collation.",
+      "interpretation": "Psalm 45 describes a royal act and perfumed garments, not a forecast that a future person would be called Christ or savior. Luke's title is a theological identification. The same anointing verse is the basis of MP-115; counting the verb and later title as separate predictive successes risks double counting. Psalm 45 is a royal love song addressing a king (v. 1), praising his appearance, speech and rule (vv. 2–8), then describing a queen, bride, palace procession and expected royal descendants (vv. 9–16). The precise couple and date are uncertain. Steyn discusses royal wedding, ideal kingship and ancient Near Eastern parallels; the poem has also received messianic and allegorical interpretations. A courtly setting does not exclude subsequent religious use, but a future Jesus-specific referent needs independent justification. Hebrew verse numbering is one higher than the English numbering because of the superscription.",
+      "empirical_verification": "Christian texts demonstrably call Jesus Christ. The historical occurrence of the angelic announcement and its theological truth are different matters and are not independently established by the narrative.",
+      "logical_analysis": "Calling someone regarded as anointed 'Christ' is linguistically and theologically expected, not a distinctive forecast from an earlier royal anointing. A community that reads royal scriptures messianically can apply the corresponding title without supernatural foresight. Direct dependence of Luke's announcement on Psalm 45 is not established; Hebrews' quotation is not independent confirmation. Distinguish the different alleged outcomes without treating each selected verse as independent evidence.",
+      "counterargument": "Christian readers can see Jesus as the ultimate anointed Davidic king, and the cognate vocabulary genuinely supports the theological association. The lexical association and Luke's confession establish how Jesus is understood, not that Psalm 45 uniquely predicts his title.",
+      "conclusion": "The textual or thematic association is acknowledged. A prior specific messianic prediction, complete documented predictive fulfilment and distinctive supernatural evidential value are not established. This does not deny the documented Christian use of royal language or rule out its theological interpretation.",
+      "open_questions": [
+        "Claimant rows 113–116 inspected 2026-12-15; no linked expanded notes.",
+        "NRSVUE contexts retrieved; Hebrew and Greek editions consulted through indexed text. No manuscript collation.",
+        "Steyn consulted in reproduced accessible text, and Duff (where applicable) through publisher abstract; precise royal occasion and pre-Christian interpretation remain uncertain."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps45_text",
+        "ps45_heb",
+        "ps45_lxx",
+        "ps45_ubs",
+        "ps45_steyn",
+        "ps45_net",
+        "ps45_jewish",
+        "ps45_luke2",
+        "ps45_heb1",
+        "ps45_duff"
+      ]
+    },
+    "related_claims": [
+      "MP-113",
+      "MP-114",
+      "MP-115",
+      "MP-117"
+    ],
+    "reviewed_on": "2026-12-15"
   },
   {
     "id": "MP-117",
