@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-182",
+  "figures": [
+    {
+      "id": "mp-182-counsel-and-wisdom",
+      "section": "original_language",
+      "title": "Counsel, wisdom and the name's referent",
+      "caption": "Related meanings are not identical titles or independent outcomes.",
+      "description": "Compare the source oracle and the cited Gospel wording, including the alternative compound-name interpretation.",
+      "source_ids": [
+        "is178_wlc",
+        "is182_goldingay",
+        "is182_ubs",
+        "is182_mtgreek",
+        "is9_mt13",
+        "is182_mark6",
+        "is9_lk4"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Text or reading",
+        "Meaning",
+        "Evidence limit"
+      ],
+      "rows": [
+        [
+          "Hebrew royal epithet",
+          "Counselor or extraordinary planner",
+          "Royal context; not a specific teaching episode"
+        ],
+        [
+          "Goldingay",
+          "God's planning expressed in the child's name",
+          "The bearer need not be the one described"
+        ],
+        [
+          "Matthew 13:54",
+          "Wisdom and mighty deeds",
+          "A question, not title bestowal"
+        ],
+        [
+          "Mark 6:1–6 and Luke 4:16–30",
+          "Related hometown reaction traditions",
+          "Do not count related narratives as independent title fulfillment"
+        ]
+      ]
+    }
+  ]
+}
