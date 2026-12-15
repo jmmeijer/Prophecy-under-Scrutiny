@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-178",
+  "figures": [
+    {
+      "id": "mp-178-isaiah9-catalogue-overlap",
+      "section": "logical_analysis",
+      "title": "Twelve catalogue entries, one connected royal oracle",
+      "caption": "Counts are catalogue entries, not statistically independent prophecies. Eight entries isolate parts of verse 6; the remaining entries share the same regional and royal expectation.",
+      "description": "Three verse groups show exactly which inventory entries draw on the passage and which elements are shared.",
+      "source_ids": [
+        "messianic",
+        "is9_text",
+        "is9_hays"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Passage",
+        "Catalogue entries",
+        "Shared content"
+      ],
+      "rows": [
+        [
+          "Isaiah 9:1–2",
+          "MP-177 (1)",
+          "Northern region's relief and light"
+        ],
+        [
+          "Isaiah 9:6",
+          "MP-178–185 (8)",
+          "Parallel birth/son clauses, authority, royal names"
+        ],
+        [
+          "Isaiah 9:7",
+          "MP-186–188 (3)",
+          "Davidic throne, just rule and enduring peace"
+        ]
+      ]
+    },
+    {
+      "id": "mp-178-isaiah9-royal-titles",
+      "section": "original_language",
+      "title": "Competing readings of the royal child's names",
+      "caption": "The Hebrew text, a Greek translation tradition, and later Jewish and Christian interpretations organize the names differently. The comparison does not imply that one named historical candidate is conclusively identified.",
+      "description": "Compare the grouping and attribution of titles without assuming a single original interpretation or a proven divine referent.",
+      "source_ids": [
+        "is9_text",
+        "is9_net",
+        "is9_hays",
+        "is9_rashi",
+        "is9_lxx"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Reading",
+        "Treatment of names",
+        "Implication"
+      ],
+      "rows": [
+        [
+          "Conventional Hebrew grouping",
+          "Four paired titles",
+          "Royal counselor, mighty God, enduring father, peaceful ruler"
+        ],
+        [
+          "Alternative five-name grouping",
+          "Wonder and counselor separate",
+          "Possible royal titulary; not two independently observed events"
+        ],
+        [
+          "Rashi (medieval)",
+          "Divine descriptions belong to naming God",
+          "Hezekiah receives the peace title; later Jewish interpretation"
+        ],
+        [
+          "Greek version consulted",
+          "Great-counsel messenger",
+          "Different title grouping; no separate divine and father titles in this rendering"
+        ],
+        [
+          "Christian ultimate fulfillment",
+          "Titles applied to Jesus",
+          "Theological identification; not independent verification of rule or deity"
+        ]
+      ]
+    }
+  ]
+}
