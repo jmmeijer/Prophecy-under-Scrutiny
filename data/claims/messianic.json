@@ -22332,7 +22332,8 @@
         "retrospective_interpretation",
         "literary_shaping_of_fulfilment",
         "non_distinctive_prediction",
-        "selective_correspondence"
+        "selective_correspondence",
+        "textual_variant"
       ],
       "standard_review": {
         "version": "1.2.0",
@@ -22382,11 +22383,12 @@
           },
           "F2": {
             "status": "not_satisfied",
-            "reason": "The thematic link is explicit, but the earlier lament is not a specific future intervention and John modifies the verb to support a further interpretation.",
+            "reason": "Explicit thematic correspondence, but the prior lament does not specify a future intervention. John uses a future verb unlike the usual Hebrew/Greek readings; the origin of the variant is uncertain.",
             "source_ids": [
               "ps69_context",
               "ps69_john2",
-              "ps69_welzen"
+              "ps69_welzen",
+              "ps69_icc"
             ]
           },
           "E1": {
@@ -22400,11 +22402,12 @@
           },
           "E2": {
             "status": "not_satisfied",
-            "reason": "John explicitly invokes and adapts the psalm; reporting of its meaning is not independent. Event causation or deliberate fulfillment is not established.",
+            "reason": "John explicitly quotes the psalm; interpretation is not independent of scripture. A future Greek variant is reported, so the evangelist's authorship of the tense change is uncertain. Event causation or deliberate fulfillment is not established.",
             "source_ids": [
               "ps69_john2",
               "ps69_greek2",
-              "ps69_welzen"
+              "ps69_welzen",
+              "ps69_icc"
             ]
           },
           "E3": {
@@ -22415,7 +22418,9 @@
               "ps69_john2",
               "ps69_mark11",
               "ps69_welzen",
-              "ps69_templehist"
+              "ps69_templehist",
+              "ps69_icc",
+              "ps69_quotations"
             ]
           }
         }
@@ -22426,7 +22431,8 @@
         "Psalm 69:9 describes zeal that has consumed the lamenter; John 2:17 uses future tense and explicitly quotes it.",
         "John's narrative links the temple action to Jesus' death and resurrection through subsequent interpretation; Mark presents the temple incident near the end of the ministry.",
         "A historical temple intervention is widely accepted, but its precise purpose and chronology remain debated.",
-        "The psalm does not specify an act against merchants, a future messiah, or a particular temple event."
+        "The psalm does not specify an act against merchants, a future messiah, or a particular temple event.",
+        "The usual Greek Psalter wording is past tense, but the ICC reports a future reading in Codex Vaticanus. That later witness does not establish a pre-Johannine future reading or prove John originated the variant."
       ],
       "biblical_context": [
         {
@@ -22448,17 +22454,18 @@
       ],
       "text_summary": "Psalm 69:9 describes zeal that has consumed the lamenter; John 2:17 uses future tense and explicitly quotes it. John's narrative links the temple action to Jesus' death and resurrection through subsequent interpretation; Mark presents the temple incident near the end of the ministry.",
       "literary_historical_context": "Psalm 69 is an individual lament associated with David. It depicts distress, false accusations, social isolation, zeal for God's house, ridicule, pleas for rescue and judgment, and finally praise and hope for Zion. Verses 4–12 belong to the speaker's description of experienced suffering, not a separately announced future messianic oracle. Verse 5 acknowledges the speaker's own folly and guilt; this can coexist with unjustified accusations concerning a particular alleged offense in v.4. The superscription does not establish a precise author or historical occasion; the final Zion language and composition history warrant caution about exact dating. The pre-Christian origin of the Psalter is well established, but the earliest witness to each individual verse was not independently examined.",
-      "original_language": "Hebrew qinʾat bêṯəḵā ʾăḵālaṯnî expresses zeal for God's house consuming the speaker in the lament. The Greek Psalter uses an aorist form, katephagen, whereas the critical text of John 2:17 has kataphagetai, a future middle form (will consume). Welzen discusses Menken's observation that this alteration is unnecessary if the quotation only describes the immediate temple action; the future can instead point to the death that follows. The Hebrew verbal form need not mechanically determine all temporal meanings, but the lament's immediate context is experienced suffering. Edition-level comparison, not a claim that every Johannine manuscript reads the same way.",
-      "interpretation": "John 2:13–22 connects the temple intervention to remembered scripture, then interprets the temple as Jesus' body and describes post-resurrection remembrance. The narrative's explicit application is the strongest evidence of Christian reception, not of an earlier Jesus-specific prediction. Mark 11:15–19 invokes Isaiah and Jeremiah in explaining the intervention and places it near the final week, whereas John places it early in the public ministry. A harmonizing two-intervention reading is possible but not independently established. Welzen discusses interpretations in which zeal motivates the intervention and others in which zeal brings Jesus to death; the latter fits the future verb and John's temple-body interpretation. The claimant's broad label need not depend on resolving which Johannine theological sense is primary.",
+      "original_language": "Hebrew qinʾat bêṯəḵā ʾăḵālaṯnî expresses zeal for God's house consuming the speaker in the lament. The Greek Psalter uses an aorist form, katephagen, whereas the critical text of John 2:17 has kataphagetai, a future middle form (will consume). Welzen discusses Menken's observation that this alteration is unnecessary if the quotation only describes the immediate temple action; the future can instead point to the death that follows. The Hebrew verbal form need not mechanically determine all temporal meanings, but the lament's immediate context is experienced suffering. Edition-level comparison, not a claim that every Johannine manuscript reads the same way. The International Critical Commentary reports that Codex Vaticanus (B) reads the future form in the Greek psalm, while preferring the aorist reading. The date of the surviving witness is later than John; the variant's earlier history and direction of influence are not established. Therefore the contrast is with the usual Hebrew and Greek readings, not a demonstration that the evangelist personally originated the future wording.",
+      "interpretation": "John 2:13–22 connects the temple intervention to remembered scripture, then interprets the temple as Jesus' body and describes post-resurrection remembrance. The narrative's explicit application is the strongest evidence of Christian reception, not of an earlier Jesus-specific prediction. Mark 11:15–19 invokes Isaiah and Jeremiah in explaining the intervention and places it near the final week, whereas John places it early in the public ministry. A harmonizing two-intervention reading is possible but not independently established. Welzen discusses interpretations in which zeal motivates the intervention and others in which zeal brings Jesus to death; the latter fits the future verb and John's temple-body interpretation. The claimant's broad label need not depend on resolving which Johannine theological sense is primary. Lappenga's double-entendre proposal, as discussed in the indexed scholarly material, also permits the zeal of Jesus' opponents to contribute to the death that consumes him. The alternative underscores that the quotation is not necessarily a simple prediction of Jesus' own zeal. The chapter itself was not fully accessible.",
       "empirical_verification": "The temple intervention has broad scholarly acceptance in some historical form, as summarized by McGrath's chapter preview and the HTS article's discussion of Sanders and dissenting views. Mark and John attest it in different settings; the degree of independent tradition remains debated. Credit the historical core of a temple-related action as well supported, without inferring that all details, dates, or motivations are established. The exact intention could involve temple reform, prophetic judgment, symbolic destruction or other overlapping concerns. John supplies a theological motive; the psalm quotation itself is not independent evidence of that subjective motive.",
-      "logical_analysis": "Zeal for a sanctuary is a recognizable religious disposition. Psalm 69 does not predict an intervention in commerce or its date, target, or consequences. John's quotation transforms the temporal direction and embeds the action in a death/resurrection interpretation. This demonstrates literary shaping of the report's meaning, not that the historical action was fabricated or consciously staged to fulfill this psalm. A historic action and a later theological explanation may coexist. Treating the future tense as an original prediction without noticing the earlier text reverses the evidential sequence.",
-      "counterargument": "The Gospel Coalition commentary explicitly reads this Davidic lament as typologically prophetic of Jesus and recognizes that the confession of guilt does not fit the Christian doctrine of Jesus' sinlessness. It proposes that the confession typifies Christ's identification with sinners rather than personal wrongdoing. That is a coherent theological distinction within a typological framework, but it does not arise as an independently specified distinction in the first-person lament. A speaker may be innocent of a particular charge while admitting other faults. Consequently the guilt verse neither nullifies the psalmist's complaint nor makes a direct one-to-one identification with a sinless Jesus straightforward. Christian interpretation need not insist that every detail of a type maps literally, but this flexibility reduces the power of the passage as independently constrained predictive evidence. Welzen presents the serious Christian scholarly reading that the zeal points forward to death rather than merely explaining the action. That interpretation makes good sense of John's narrative and the psalmist's life-threatening suffering. The traditional view that Jesus cleansed a desecrated sanctuary also offers thematic continuity. Neither requires claiming that the original lament supplied independent, specific advance knowledge of this action. The historical action is not denied.",
-      "conclusion": "Interpretive extension; fulfillment not demonstrated; evidential value not established. Credit the credible historical temple action and explicit textual correspondence while distinguishing the Gospel's future-tense adaptation and theological interpretation from a demonstrated prior prediction.",
+      "logical_analysis": "Zeal for a sanctuary is a recognizable religious disposition. Psalm 69 does not predict an intervention in commerce or its date, target, or consequences. John's future-tense quotation differs from the usual earlier textual reading and embeds the action in a death/resurrection interpretation; whether John originated the wording is uncertain. This demonstrates literary shaping of the report's meaning, not that the historical action was fabricated or consciously staged to fulfill this psalm. A historic action and a later theological explanation may coexist. Treating the future tense as an original prediction without noticing the earlier text reverses the evidential sequence.",
+      "counterargument": "The Gospel Coalition commentary explicitly reads this Davidic lament as typologically prophetic of Jesus and recognizes that the confession of guilt does not fit the Christian doctrine of Jesus' sinlessness. It proposes that the confession typifies Christ's identification with sinners rather than personal wrongdoing. That is a coherent theological distinction within a typological framework, but it does not arise as an independently specified distinction in the first-person lament. A speaker may be innocent of a particular charge while admitting other faults. Consequently the guilt verse neither nullifies the psalmist's complaint nor makes a direct one-to-one identification with a sinless Jesus straightforward. Christian interpretation need not insist that every detail of a type maps literally, but this flexibility reduces the power of the passage as independently constrained predictive evidence. Welzen presents the serious Christian scholarly reading that the zeal points forward to death rather than merely explaining the action. That interpretation makes good sense of John's narrative and the psalmist's life-threatening suffering. The traditional view that Jesus cleansed a desecrated sanctuary also offers thematic continuity. Neither requires claiming that the original lament supplied independent, specific advance knowledge of this action. The historical action is not denied. The reported Greek future variant further cautions against attributing the grammatical change uniquely to John. Even if that reading were shown to predate John, it would not itself identify Jesus or a particular temple action.",
+      "conclusion": "Interpretive extension; fulfillment not demonstrated; evidential value not established. Credit the credible historical temple action and explicit textual correspondence while distinguishing the Gospel's future-tense quotation and theological interpretation from a demonstrated prior prediction.",
       "open_questions": [
         "Claimant rows 122–124 verified on 2026-12-16; no linked expanded notes on these rows. NRSVUE chapters accessed individually.",
         "Exact original speaker, date and verse-specific pre-Christian manuscript evidence not independently established. Hebrew/Greek edition-level comparison; no manuscript collation.",
         "Typological commentary consulted as a Christian counterargument, not independent evidence that the typology was intended before Jesus.",
-        "Welzen consulted in article HTML; Menken through Welzen's discussion. McGrath through chapter preview; no direct full-text consultation of Sanders. No independent resolution of temple chronology or exact intention."
+        "Welzen consulted in article HTML; Menken through Welzen's discussion. McGrath through chapter preview; no direct full-text consultation of Sanders. No independent resolution of temple chronology or exact intention.",
+        "ICC reports the Vaticanus future reading; no direct manuscript collation or demonstration of its pre-Johannine existence. Lappenga's chapter DOI was inaccessible; chapter opening and secondary discussion only."
       ],
       "source_ids": [
         "messianic",
@@ -22473,7 +22480,10 @@
         "ps69_greek2",
         "ps69_welzen",
         "ps69_mcgrath",
-        "ps69_templehist"
+        "ps69_templehist",
+        "ps69_icc",
+        "ps69_lappenga",
+        "ps69_quotations"
       ]
     },
     "related_claims": [
