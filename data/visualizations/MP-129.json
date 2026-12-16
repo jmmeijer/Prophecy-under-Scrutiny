@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-129",
+  "figures": [
+    {
+      "id": "mp-129-royal-homage",
+      "section": "interpretation",
+      "title": "Royal tribute versus the Magi visit",
+      "caption": "The gift and homage motif is genuinely shared. The named royal donors and universal allegiance in Psalm 72 are not documented by the account of the magi.",
+      "description": "Compare the explicit royal prayer with the Solomonic and Matthean narratives and the alternative scriptural background.",
+      "source_ids": [
+        "ps72_text",
+        "ps72_mt2",
+        "ps72_kings10",
+        "ps72_isa60",
+        "ps72_davage",
+        "ps72_wp",
+        "ps72_williams"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Passage",
+        "Visitors or donors",
+        "Significance"
+      ],
+      "rows": [
+        [
+          "Psalm 72:10–11",
+          "Kings of Tarshish, islands, Sheba and Seba; all kings and nations",
+          "Prayer for tribute and universal service"
+        ],
+        [
+          "1 Kings 10",
+          "Queen of Sheba visits Solomon with gifts",
+          "Closer royal narrative analogue; not independent historical corroboration"
+        ],
+        [
+          "Isaiah 60",
+          "Nations and kings; gold and frankincense",
+          "Possible alternative literary background"
+        ],
+        [
+          "Matthew 2:1–11",
+          "Magi from the east; gifts and homage",
+          "No royal titles, number or specific origin supplied"
+        ],
+        [
+          "Matthew 2:3–16",
+          "Herod, explicitly a king",
+          "Hostile to the child rather than submitting"
+        ],
+        [
+          "Later Christian reception",
+          "Magi interpreted as kings or representative nations",
+          "Theological and literary interpretation, not independent event evidence"
+        ]
+      ]
+    }
+  ]
+}
