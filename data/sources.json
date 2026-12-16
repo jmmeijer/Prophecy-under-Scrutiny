@@ -5669,5 +5669,95 @@
     "title": "Quotations in John: Studies on Jewish Scripture in the Fourth Gospel",
     "url": "https://dokumen.pub/quotations-in-john-studies-on-jewish-scripture-in-the-fourth-gospel-9780567681799-9780567681812-9780567681805.html",
     "access_note": "Indexed reproduced scholarly discussion of Lappenga's opposing-zeal reading and retrospective remembrance; full book not consulted."
+  },
+  "ps69b_mt26": {
+    "title": "Matthew 26 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE",
+    "access_note": "Whole chapter consulted; Gethsemane vv.36–46."
+  },
+  "ps69b_mt27": {
+    "title": "Matthew 27 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE",
+    "access_note": "Whole chapter consulted; distinction between vv.34 and 48."
+  },
+  "ps69b_mk14": {
+    "title": "Mark 14 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+14&version=NRSVUE",
+    "access_note": "Chapter consulted; Gethsemane parallel."
+  },
+  "ps69b_mk15": {
+    "title": "Mark 15 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE",
+    "access_note": "Chapter consulted; myrrhed wine and sour wine."
+  },
+  "ps69b_jn17": {
+    "title": "John 17 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+17&version=NRSVUE",
+    "access_note": "Chapter consulted; work entrusted by Father."
+  },
+  "ps69b_jn18": {
+    "title": "John 18 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+18&version=NRSVUE",
+    "access_note": "Chapter consulted; cup and arrest."
+  },
+  "ps69b_jn19": {
+    "title": "John 19 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE",
+    "access_note": "Chapter consulted; thirst, sour wine, fulfillment formula."
+  },
+  "ps69b_lk23": {
+    "title": "Luke 23 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+23&version=NRSVUE",
+    "access_note": "Chapter retrieved; sour wine offered in mocking context."
+  },
+  "ps69b_ps42": {
+    "title": "Psalm 42 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+42&version=NRSVUE",
+    "access_note": "Chapter retrieved; recurrent refrain."
+  },
+  "ps69b_ps43": {
+    "title": "Psalm 43 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+43&version=NRSVUE",
+    "access_note": "Chapter retrieved; refrain."
+  },
+  "ps69b_greek": {
+    "title": "Matthew 26:38 Greek text",
+    "url": "https://www.openbible.com/text/matthew/26-38.htm",
+    "access_note": "Indexed morphology; perilypos. Edition-level reading."
+  },
+  "ps69b_heb21": {
+    "title": "Psalm 69:21 Hebrew lexicon",
+    "url": "https://biblehub.com/lexicon/psalms/69-21.htm",
+    "access_note": "Indexed Hebrew lexical glosses for rosh and chomets."
+  },
+  "ps69b_heb26": {
+    "title": "Psalm 69:26 Hebrew lexicon",
+    "url": "https://biblehub.com/lexicon/psalms/69-26.htm",
+    "access_note": "Hebrew forms and lexical glosses consulted; no collation."
+  },
+  "ps69b_euler": {
+    "title": "Alida C. Euler — Drinking Gall and Vinegar: Psalm 69:22 (ZNW 112, 2021)",
+    "url": "https://www.degruyterbrill.com/de/document/doi/10.1515/znw-2021-0007/html",
+    "access_note": "Publisher abstract consulted; article not fully accessed. Proposes intertext in Matthew 27:34,48."
+  },
+  "ps69b_nepesh": {
+    "title": "A Nepeš Divided: Trust, Doubt, and Longing in Psalm 42–43 (HTR)",
+    "url": "https://www.cambridge.org/core/journals/harvard-theological-review/article/nepes-divided-trust-doubt-and-longing-in-psalm-4243/E4616ECE066EFCCB01AC880EE8D9B7DF",
+    "access_note": "Indexed article passage consulted; identifies revised quotation in Gethsemane."
+  },
+  "ps69b_murphy": {
+    "title": "Jerome Murphy-O'Connor — What Really Happened at Gethsemane? (2012)",
+    "url": "https://academic.oup.com/book/4835/chapter-abstract/147158832",
+    "access_note": "Publisher abstract only; Markan priority and doublets."
+  },
+  "ps69b_barbour": {
+    "title": "R. S. Barbour — Gethsemane in the Tradition of the Passion (NTS 16, 1970)",
+    "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/gethsemane-in-the-tradition-of-the-passion1/931E49998A7AB9103E2FE91129B5098D",
+    "access_note": "Publisher extract; argues possible later integration into Passion narrative."
+  },
+  "ps69b_nicoll": {
+    "title": "Expositor's Greek Testament — Matthew 27:34",
+    "url": "https://www.bibliaplus.org/en/commentaries/326/expositors-greek-testament-nicoll/matthew/27/34",
+    "access_note": "Indexed commentary; possible merciful purpose of myrrhed wine versus Matthean gall and psalm influence."
   }
 }
