@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-124",
+  "figures": [
+    {
+      "id": "mp-124-zeal-wording",
+      "section": "original_language",
+      "title": "Zeal for the sanctuary: wording and reception",
+      "caption": "The usual Greek reading differs from John's future form. Vaticanus is reported to preserve a future variant; its surviving date does not establish priority to John. Neither form specifies the temple intervention.",
+      "description": "Compare Hebrew wording, Greek variants and the subsequent narrative application.",
+      "source_ids": [
+        "ps69_context",
+        "ps69_hebrew",
+        "ps69_greek2",
+        "ps69_icc",
+        "ps69_john2",
+        "ps69_mark11",
+        "ps69_welzen",
+        "ps69_quotations"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Text or reading",
+        "Meaning or setting",
+        "Evidential limit"
+      ],
+      "rows": [
+        [
+          "Psalm 69:9, Hebrew",
+          "Zeal has consumed the lamenter",
+          "Complaint about experienced suffering"
+        ],
+        [
+          "Greek Psalm 68:10, usual reading",
+          "Aorist form, katephagen",
+          "Past-tense wording"
+        ],
+        [
+          "Greek manuscript B (Vaticanus), reported variant",
+          "Future form, kataphagetai",
+          "Later surviving witness; origin uncertain"
+        ],
+        [
+          "John 2:17",
+          "Future form; disciples remember scripture",
+          "Explicit scriptural reception, not independent prediction"
+        ],
+        [
+          "John 2:19–22",
+          "Temple-body and resurrection interpretation",
+          "Narrative theological framing"
+        ],
+        [
+          "Mark 11:15–19",
+          "Temple intervention near the final week",
+          "Historical core has support; chronology and motive debated"
+        ]
+      ]
+    }
+  ]
+}
