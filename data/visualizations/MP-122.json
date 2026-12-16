@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-122",
+  "figures": [
+    {
+      "id": "mp-122-shared-hatred",
+      "section": "logical_analysis",
+      "title": "Two laments, one alleged fulfillment",
+      "caption": "The shared expression is a genuine intertextual parallel, but it does not produce two independent confirmations. The moral justification of hostility is distinct from its historical occurrence.",
+      "description": "Compare the claimant's two entries and John's shared quotation.",
+      "source_ids": [
+        "messianic",
+        "ps69_context",
+        "ps69_ps35",
+        "ps69_john15",
+        "ps69_john7"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Passage",
+        "What it describes",
+        "Evidential role"
+      ],
+      "rows": [
+        [
+          "Psalm 35:19 (MP-103)",
+          "Prayer against existing hostile enemies",
+          "Possible source for John 15:25"
+        ],
+        [
+          "Psalm 69:4 (MP-122)",
+          "Complaint about unjustified hostility",
+          "Alternative source of the same expression"
+        ],
+        [
+          "Psalm 69:5",
+          "Acknowledgment of the speaker's own faults",
+          "Limits a direct identification with a sinless speaker"
+        ],
+        [
+          "John 15:25",
+          "Scriptural application to hostility against Jesus",
+          "Identical fulfillment citation for both entries"
+        ],
+        [
+          "John 7:7",
+          "Hostility attributed to Jesus' denunciation of evil",
+          "Explanatory motive is not moral justification"
+        ]
+      ]
+    }
+  ]
+}
