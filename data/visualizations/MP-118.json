@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-118",
+  "figures": [
+    {
+      "id": "mp-118-shared-betrayal-evidence",
+      "section": "interpretation",
+      "title": "Two psalms, one alleged fulfillment",
+      "caption": "John explicitly quotes Psalm 41, not Psalm 55. The historically credible insider betrayal is one event, not two independent observations. Direct dependence on Psalm 55 is not established.",
+      "description": "Compare the source motifs and shared fulfillment reference in the claimant's two entries.",
+      "source_ids": [
+        "messianic",
+        "ps55_text",
+        "ps41_text",
+        "ps55_john",
+        "ps55_mark",
+        "ps55_sam15",
+        "ps55_botha",
+        "ps55_historical"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Source or evidence",
+        "What is described",
+        "Relationship to the claim"
+      ],
+      "rows": [
+        [
+          "Psalm 55:12–14 (MP-118)",
+          "Lament over a former intimate companion",
+          "Thematic correspondence; no explicit future messiah"
+        ],
+        [
+          "Psalm 41:9 (MP-112)",
+          "Betrayal by a trusted table companion",
+          "Explicitly reused in John 13:18"
+        ],
+        [
+          "John 13:18",
+          "Scriptural quotation about bread and raised heel",
+          "Same fulfillment verse cited for both claims"
+        ],
+        [
+          "Mark 14:10–21",
+          "Judas, one of the Twelve, hands Jesus over",
+          "Supports the basic insider betrayal"
+        ],
+        [
+          "2 Samuel 15",
+          "David's counselor joins Absalom",
+          "Possible contextual analogue, not a proven original occasion"
+        ]
+      ]
+    }
+  ]
+}
