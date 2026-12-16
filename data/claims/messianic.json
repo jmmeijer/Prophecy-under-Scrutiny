@@ -21911,7 +21911,7 @@
     "source_group": "messianic",
     "source_number": 122,
     "title": "Jesus is hated without justification",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus is hated without justification.",
+    "source_claim_summary": "Catalogue row 122 alleges hatred without cause, citing Psalm 69:4 and John 15:25. Row verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -21925,23 +21925,189 @@
         "url": "https://www.biblegateway.com/passage/?search=John+15%3A25&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "subjective_moral_standard",
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The verse describes the lamenter's existing circumstances in a first-person prayer; a future Jesus-specific oracle is not independently established.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_usccb",
+              "ps69_tgc"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to the pre-Christian Psalter; exact composition date and earliest verse-specific witness are not established in this review.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps69_context"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future individual, group, episode or independent measure of unjustified hatred is specified.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_ps35"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Hostility may be observable, but the text does not define a future subject or how to adjudicate all grounds of hostility.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_john15"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Historical opposition is credible; the claim of entirely unjustified hostility is not independently established.",
+            "source_ids": [
+              "ps69_mark3",
+              "ps69_mark11",
+              "ps69_templehist",
+              "ps69_john15"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The shared motif is real, but the lament's context and composite moral claim are not established as a complete future match.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_john15",
+              "ps69_john7"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The complaint recurs in another lament and supplies no distinctive bounded event.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_ps35"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "John explicitly invokes scripture; the theological characterization is not independent of that motif. This does not establish fabrication of hostility.",
+            "source_ids": [
+              "ps69_john15",
+              "ps69_ps35",
+              "ps69_context"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same Gospel verse is cited for MP-103 and MP-122; selecting the motif while overlooking the speaker's faults is not a robust direct identification.",
+            "source_ids": [
+              "messianic",
+              "ps69_ps35",
+              "ps69_context",
+              "ps69_john15"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 69:4 complains of existing hostility and false accusations; v.5 acknowledges the speaker's own faults.",
+        "John 15:25 explicitly applies a scriptural hatred motif to Jesus; Psalm 35:19 supplies the same motif and is already claimed under MP-103.",
+        "Opposition to Jesus is historically credible, but the absence of every legitimate ground for opposition is an evaluative claim.",
+        "John 7:7 attributes hostility to Jesus' denunciation of evil deeds; a stated motive is distinct from moral justification."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 69",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+69&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 35",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+35&version=NRSVUE"
+        },
+        {
+          "reference": "John 15",
+          "url": "https://www.biblegateway.com/passage/?search=John+15&version=NRSVUE"
+        },
+        {
+          "reference": "John 7",
+          "url": "https://www.biblegateway.com/passage/?search=John+7&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 3",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+3&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 11",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+11&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 4",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+4&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 69:4 complains of existing hostility and false accusations; v.5 acknowledges the speaker's own faults. John 15:25 explicitly applies a scriptural hatred motif to Jesus; Psalm 35:19 supplies the same motif and is already claimed under MP-103.",
+      "literary_historical_context": "Psalm 69 is an individual lament associated with David. It depicts distress, false accusations, social isolation, zeal for God's house, ridicule, pleas for rescue and judgment, and finally praise and hope for Zion. Verses 4–12 belong to the speaker's description of experienced suffering, not a separately announced future messianic oracle. Verse 5 acknowledges the speaker's own folly and guilt; this can coexist with unjustified accusations concerning a particular alleged offense in v.4. The superscription does not establish a precise author or historical occasion; the final Zion language and composition history warrant caution about exact dating. The pre-Christian origin of the Psalter is well established, but the earliest witness to each individual verse was not independently examined.",
+      "original_language": "Hebrew śōnəʾay ḥinnām refers to those hating the speaker gratuitously or without cause; the surrounding accusation and restitution imagery constrains the complaint. Verse 5 acknowledges folly and guilt. John 15:25 reproduces the hatred-without-cause motif and describes it as scriptural fulfillment; the wording also corresponds to Psalm 35:19, so the precise source cannot be isolated merely from this short phrase. 'Without cause' in this context is a claim of unjustified hostility, not an assertion that the enemies had no psychological or social motives at all.",
+      "interpretation": "John 15:18–25 makes the world's hostility to Jesus a model for the disciples' future persecution and grounds the lack of excuse in their rejection of his words and works. This is explicit Johannine theological evaluation. John 7:7 also supplies a causal account: Jesus denounces the world's deeds. Mark narrates opposition to his actions, including Sabbath disputes and the temple intervention. Those texts give intelligible motives without necessarily vindicating the opponents. Psalm 69's complaint about undeserved restitution and numerous enemies is not a pre-event definition of the particular grounds of Jesus' conflicts. Neither the psalm nor John's rhetoric should be turned into collective blame of Jewish people; the narratives include Jewish disciples and varied responses.",
+      "empirical_verification": "Jesus' conflict with some authorities and execution are historically credible; the temple intervention is widely treated as a historical event, though interpretation is contested. This supports hostility, not the moral verdict that every instance of hostility lacked a justifiable basis. John's attribution of sin to opponents is part of the narrator's theological perspective; no independent criterion or complete record of opponents' motives permits universal verification. F1 is uncertain for the composite allegation, not because conflict itself is doubtful.",
+      "logical_analysis": "Hatred without justification is broader than a specified incident and is common in laments, including Psalm 35:19. The catalogue's MP-103 and MP-122 cite exactly the same Gospel verse, so one reported correspondence is used twice. Explicit scriptural reuse establishes dependence of the interpretation, not necessarily invention of the hostility. The claim that all accusations were unjustified requires a defensible normative standard and evidence about each relevant conflict. Describing some opponents' motives is not the same as justifying hostility.",
+      "counterargument": "The Gospel Coalition commentary explicitly reads this Davidic lament as typologically prophetic of Jesus and recognizes that the confession of guilt does not fit the Christian doctrine of Jesus' sinlessness. It proposes that the confession typifies Christ's identification with sinners rather than personal wrongdoing. That is a coherent theological distinction within a typological framework, but it does not arise as an independently specified distinction in the first-person lament. A speaker may be innocent of a particular charge while admitting other faults. Consequently the guilt verse neither nullifies the psalmist's complaint nor makes a direct one-to-one identification with a sinless Jesus straightforward. Christian interpretation need not insist that every detail of a type maps literally, but this flexibility reduces the power of the passage as independently constrained predictive evidence. A Christian can reasonably read the pattern of undeserved persecution as culminating in a sinless Messiah. John explicitly endorses that application. The original complaint and the subsequent theological judgment remain distinct, and the same Johannine quotation cannot function as two independent confirmations.",
+      "conclusion": "Interpretive extension; fulfillment not demonstrated; evidential value not established. Historical opposition is positively credited, but the psalm's predictive intent and the unqualified moral characterization of the opposition are not independently established.",
+      "open_questions": [
+        "Claimant rows 122–124 verified on 2026-12-16; no linked expanded notes on these rows. NRSVUE chapters accessed individually.",
+        "Exact original speaker, date and verse-specific pre-Christian manuscript evidence not independently established. Hebrew/Greek edition-level comparison; no manuscript collation.",
+        "Typological commentary consulted as a Christian counterargument, not independent evidence that the typology was intended before Jesus.",
+        "No independent access to all opponents' motives or a universal moral standard for their justification. The temple-historicity article reports scholarly positions, not direct examination of each scholar's work."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps69_context",
+        "ps69_hebrew",
+        "ps69_usccb",
+        "ps69_tgc",
+        "ps69_heb4",
+        "ps69_john15",
+        "ps69_ps35",
+        "ps69_john7",
+        "ps69_mark3",
+        "ps69_mark11",
+        "ps69_templehist"
+      ]
+    },
+    "related_claims": [
+      "MP-103",
+      "MP-123",
+      "MP-124",
+      "MP-125",
+      "MP-126",
+      "MP-127",
+      "MP-128"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-123",
     "source_group": "messianic",
     "source_number": 123,
     "title": "Alienation from Jesus' own people and family",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Alienation from Jesus' own people and family.",
+    "source_claim_summary": "Catalogue row 123 alleges estrangement from his own brethren, citing Psalm 69:8 and John 1:11; 7:5. Row verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -21959,23 +22125,190 @@
         "url": "https://www.biblegateway.com/passage/?search=John+7%3A5&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "scope_expansion",
+        "non_distinctive_prediction",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The verse describes the lamenter's existing circumstances in a first-person prayer; a future Jesus-specific oracle is not independently established.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_usccb",
+              "ps69_tgc"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to the pre-Christian Psalter; exact composition date and earliest verse-specific witness are not established in this review.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps69_context"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The lament concerns the speaker's siblings, with no identifiable future messiah or defined scope/duration of estrangement.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_hebrew"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No prior success conditions distinguish unbelief, family estrangement, or wider rejection in a specified future individual.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_john1",
+              "ps69_john7"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Family tension is plausible, but its degree and duration are not independently verified; Paul documents later association with James.",
+            "source_ids": [
+              "ps69_mark3",
+              "ps69_john7",
+              "ps69_gal1",
+              "ps69_acts1",
+              "ps69_chilton"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Unbelief and rejection correspond thematically, but are not identical to being treated as a stranger by one's mother's children; broader rejection is not universal.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_john1",
+              "ps69_john7",
+              "ps69_john2"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Disagreement within a family is not distinctive without bounded future conditions.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_mark3"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John does not explicitly cite Psalm 69 in these passages; reporting independence and possible literary influence are not established.",
+            "source_ids": [
+              "ps69_john1",
+              "ps69_john7",
+              "ps69_mark3"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The prologue, family unbelief and later family participation require consistent scope; selecting only negative episodes does not establish a specific predictive success.",
+            "source_ids": [
+              "ps69_john1",
+              "ps69_john7",
+              "ps69_john2",
+              "ps69_acts1",
+              "ps69_gal1"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 69:8 describes estrangement from the speaker's siblings in an existing lament.",
+        "John 1:11 concerns rejection by his own, whereas John 7:5 describes the brothers' unbelief; neither explicitly quotes Psalm 69.",
+        "John 2:12 depicts family association; Acts 1:14 and Paul's reference to James show later participation in the movement.",
+        "Temporary familial disagreement is plausible and need not imply permanent estrangement or rejection by all of Jesus' people."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 69",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+69&version=NRSVUE"
+        },
+        {
+          "reference": "John 1",
+          "url": "https://www.biblegateway.com/passage/?search=John+1&version=NRSVUE"
+        },
+        {
+          "reference": "John 7",
+          "url": "https://www.biblegateway.com/passage/?search=John+7&version=NRSVUE"
+        },
+        {
+          "reference": "John 2",
+          "url": "https://www.biblegateway.com/passage/?search=John+2&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 3",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+3&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+1&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 1",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 69:8 describes estrangement from the speaker's siblings in an existing lament. John 1:11 concerns rejection by his own, whereas John 7:5 describes the brothers' unbelief; neither explicitly quotes Psalm 69.",
+      "literary_historical_context": "Psalm 69 is an individual lament associated with David. It depicts distress, false accusations, social isolation, zeal for God's house, ridicule, pleas for rescue and judgment, and finally praise and hope for Zion. Verses 4–12 belong to the speaker's description of experienced suffering, not a separately announced future messianic oracle. Verse 5 acknowledges the speaker's own folly and guilt; this can coexist with unjustified accusations concerning a particular alleged offense in v.4. The superscription does not establish a precise author or historical occasion; the final Zion language and composition history warrant caution about exact dating. The pre-Christian origin of the Psalter is well established, but the earliest witness to each individual verse was not independently examined.",
+      "original_language": "Hebrew mûzār (stranger) and nokrî (foreigner) describe the speaker's changed social status toward brothers and his mother's sons. Hāyîtî is a first-person completed/state expression in the immediate context. John 1:11 distinguishes neuter ta idia (his own domain/things) from masculine hoi idioi (his own people); this broad prologue expression is not an explicit designation of his mother's children. John 7:5 uses adelphoi (brothers) and the imperfect episteuon, indicating unbelief in the narrated setting, without specifying perpetual estrangement. The Greek wording alone does not settle the precise biological kinship in later Christian traditions.",
+      "interpretation": "The claimant combines a broad reception statement in John's prologue with a concrete description of family unbelief. John 1:12 immediately contrasts rejection with those who receive him, so the passage does not assert universal national rejection. John 7:3–5 presents the brothers urging public activity and the narrator interpreting their stance as unbelief; that is meaningful family tension but does not state that Jesus was treated as a foreigner in every respect. John 2:12 describes Jesus traveling with his mother, brothers and disciples. Mark 3:21,31–35 offers another family-conflict or family-redefinition scene; the identity of the group in v.21 is less explicit than the later family scene. The psalm's mother-specific expression should not be used to settle the disputed sibling relationships in Christian tradition. Later participation in Acts and Paul's early reference to James are consistent with a temporary estrangement, not a disproof of earlier unbelief.",
+      "empirical_verification": "Family tension is plausible on the basis of Mark and John, whose precise relationship is debated. Paul provides comparatively early first-person evidence for meeting James, identified as the Lord's brother, but does not recount his prior unbelief. Acts 1:14 narrates family participation. Chilton's bibliographic introduction corroborates the range of early references; deSilva's abstract identifies the question of conversion chronology as debated. The exact extent, duration, causes and subjective experience of alienation are not independently established. F1 is uncertain for the full claim; family membership and later James participation are more firmly attested than the specific psychological alienation.",
+      "logical_analysis": "The move from unbelief to estrangement and from siblings to an entire people expands the source claim. Unbelief may coincide with strained relationships, but one does not logically entail the other. The positive reception in John 1:12 and later family participation constrain any sweeping interpretation. A temporary form of rejection remains possible; the psalm does not specify a duration, so later reconciliation is not itself a contradiction. Family disagreement is a familiar pattern without a distinctive future individual or event. Neither cited Johannine passage explicitly attributes its account to Psalm 69, so direct literary dependence should not be asserted.",
+      "counterargument": "The Gospel Coalition commentary explicitly reads this Davidic lament as typologically prophetic of Jesus and recognizes that the confession of guilt does not fit the Christian doctrine of Jesus' sinlessness. It proposes that the confession typifies Christ's identification with sinners rather than personal wrongdoing. That is a coherent theological distinction within a typological framework, but it does not arise as an independently specified distinction in the first-person lament. A speaker may be innocent of a particular charge while admitting other faults. Consequently the guilt verse neither nullifies the psalmist's complaint nor makes a direct one-to-one identification with a sinless Jesus straightforward. Christian interpretation need not insist that every detail of a type maps literally, but this flexibility reduces the power of the passage as independently constrained predictive evidence. Christian typology may treat the brothers' unbelief as a fitting parallel and their later participation as conversion rather than contradiction. That narrower reading deserves credit as thematic compatibility. The shift from estrangement to unbelief and the absence of a pre-event future referent limit evidential force.",
+      "conclusion": "Interpretive extension; fulfillment not demonstrated; evidential value not established. Family disagreement is credible and the thematic parallel is meaningful; a complete predictive match and the scope of actual estrangement remain unestablished.",
+      "open_questions": [
+        "Claimant rows 122–124 verified on 2026-12-16; no linked expanded notes on these rows. NRSVUE chapters accessed individually.",
+        "Exact original speaker, date and verse-specific pre-Christian manuscript evidence not independently established. Hebrew/Greek edition-level comparison; no manuscript collation.",
+        "Typological commentary consulted as a Christian counterargument, not independent evidence that the typology was intended before Jesus.",
+        "Chilton and deSilva consulted through publisher introduction/abstract, not complete works. The timing and circumstances of family conversion are not independently established."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps69_context",
+        "ps69_hebrew",
+        "ps69_usccb",
+        "ps69_tgc",
+        "ps69_heb4",
+        "ps69_john1",
+        "ps69_john7",
+        "ps69_john2",
+        "ps69_mark3",
+        "ps69_acts1",
+        "ps69_gal1",
+        "ps69_greek1",
+        "ps69_greek7",
+        "ps69_chilton",
+        "ps69_desilva"
+      ]
+    },
+    "related_claims": [
+      "MP-122",
+      "MP-124"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-124",
     "source_group": "messianic",
     "source_number": 124,
     "title": "Jesus' zeal for the temple",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' zeal for the temple.",
+    "source_claim_summary": "Catalogue row 124 alleges zeal for the Lord's house, citing Psalm 69:9 and John 2:17. Row verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -21989,16 +22322,169 @@
         "url": "https://www.biblegateway.com/passage/?search=John+2%3A17&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "non_distinctive_prediction",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The verse describes the lamenter's existing circumstances in a first-person prayer; a future Jesus-specific oracle is not independently established.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_usccb",
+              "ps69_tgc"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to the pre-Christian Psalter; exact composition date and earliest verse-specific witness are not established in this review.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps69_context"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Zeal is described without a future messianic identity, specific intervention, location detail beyond God's house or temporal boundary.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_hebrew"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A temple action can be observed, but the psalm does not set independent future conditions or an observable measure of zeal.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_john2"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Credit the historically well-supported core temple intervention as the observable behavior; exact intention, chronology and supernatural interpretation remain uncertain.",
+            "source_ids": [
+              "ps69_mark11",
+              "ps69_john2",
+              "ps69_mcgrath",
+              "ps69_templehist"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The thematic link is explicit, but the earlier lament is not a specific future intervention and John modifies the verb to support a further interpretation.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_john2",
+              "ps69_welzen"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Religious zeal and protest are familiar patterns; no distinctive advance specification of this event appears.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_mark11",
+              "ps69_templehist"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "John explicitly invokes and adapts the psalm; reporting of its meaning is not independent. Event causation or deliberate fulfillment is not established.",
+            "source_ids": [
+              "ps69_john2",
+              "ps69_greek2",
+              "ps69_welzen"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The later future-tense quotation and alternative motives or chronology must be distinguished from the original lament; thematic correspondence alone is not robust prediction.",
+            "source_ids": [
+              "ps69_context",
+              "ps69_john2",
+              "ps69_mark11",
+              "ps69_welzen",
+              "ps69_templehist"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 69:9 describes zeal that has consumed the lamenter; John 2:17 uses future tense and explicitly quotes it.",
+        "John's narrative links the temple action to Jesus' death and resurrection through subsequent interpretation; Mark presents the temple incident near the end of the ministry.",
+        "A historical temple intervention is widely accepted, but its precise purpose and chronology remain debated.",
+        "The psalm does not specify an act against merchants, a future messiah, or a particular temple event."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 69",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+69&version=NRSVUE"
+        },
+        {
+          "reference": "John 2",
+          "url": "https://www.biblegateway.com/passage/?search=John+2&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 11",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+11&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 4",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+4&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 69:9 describes zeal that has consumed the lamenter; John 2:17 uses future tense and explicitly quotes it. John's narrative links the temple action to Jesus' death and resurrection through subsequent interpretation; Mark presents the temple incident near the end of the ministry.",
+      "literary_historical_context": "Psalm 69 is an individual lament associated with David. It depicts distress, false accusations, social isolation, zeal for God's house, ridicule, pleas for rescue and judgment, and finally praise and hope for Zion. Verses 4–12 belong to the speaker's description of experienced suffering, not a separately announced future messianic oracle. Verse 5 acknowledges the speaker's own folly and guilt; this can coexist with unjustified accusations concerning a particular alleged offense in v.4. The superscription does not establish a precise author or historical occasion; the final Zion language and composition history warrant caution about exact dating. The pre-Christian origin of the Psalter is well established, but the earliest witness to each individual verse was not independently examined.",
+      "original_language": "Hebrew qinʾat bêṯəḵā ʾăḵālaṯnî expresses zeal for God's house consuming the speaker in the lament. The Greek Psalter uses an aorist form, katephagen, whereas the critical text of John 2:17 has kataphagetai, a future middle form (will consume). Welzen discusses Menken's observation that this alteration is unnecessary if the quotation only describes the immediate temple action; the future can instead point to the death that follows. The Hebrew verbal form need not mechanically determine all temporal meanings, but the lament's immediate context is experienced suffering. Edition-level comparison, not a claim that every Johannine manuscript reads the same way.",
+      "interpretation": "John 2:13–22 connects the temple intervention to remembered scripture, then interprets the temple as Jesus' body and describes post-resurrection remembrance. The narrative's explicit application is the strongest evidence of Christian reception, not of an earlier Jesus-specific prediction. Mark 11:15–19 invokes Isaiah and Jeremiah in explaining the intervention and places it near the final week, whereas John places it early in the public ministry. A harmonizing two-intervention reading is possible but not independently established. Welzen discusses interpretations in which zeal motivates the intervention and others in which zeal brings Jesus to death; the latter fits the future verb and John's temple-body interpretation. The claimant's broad label need not depend on resolving which Johannine theological sense is primary.",
+      "empirical_verification": "The temple intervention has broad scholarly acceptance in some historical form, as summarized by McGrath's chapter preview and the HTS article's discussion of Sanders and dissenting views. Mark and John attest it in different settings; the degree of independent tradition remains debated. Credit the historical core of a temple-related action as well supported, without inferring that all details, dates, or motivations are established. The exact intention could involve temple reform, prophetic judgment, symbolic destruction or other overlapping concerns. John supplies a theological motive; the psalm quotation itself is not independent evidence of that subjective motive.",
+      "logical_analysis": "Zeal for a sanctuary is a recognizable religious disposition. Psalm 69 does not predict an intervention in commerce or its date, target, or consequences. John's quotation transforms the temporal direction and embeds the action in a death/resurrection interpretation. This demonstrates literary shaping of the report's meaning, not that the historical action was fabricated or consciously staged to fulfill this psalm. A historic action and a later theological explanation may coexist. Treating the future tense as an original prediction without noticing the earlier text reverses the evidential sequence.",
+      "counterargument": "The Gospel Coalition commentary explicitly reads this Davidic lament as typologically prophetic of Jesus and recognizes that the confession of guilt does not fit the Christian doctrine of Jesus' sinlessness. It proposes that the confession typifies Christ's identification with sinners rather than personal wrongdoing. That is a coherent theological distinction within a typological framework, but it does not arise as an independently specified distinction in the first-person lament. A speaker may be innocent of a particular charge while admitting other faults. Consequently the guilt verse neither nullifies the psalmist's complaint nor makes a direct one-to-one identification with a sinless Jesus straightforward. Christian interpretation need not insist that every detail of a type maps literally, but this flexibility reduces the power of the passage as independently constrained predictive evidence. Welzen presents the serious Christian scholarly reading that the zeal points forward to death rather than merely explaining the action. That interpretation makes good sense of John's narrative and the psalmist's life-threatening suffering. The traditional view that Jesus cleansed a desecrated sanctuary also offers thematic continuity. Neither requires claiming that the original lament supplied independent, specific advance knowledge of this action. The historical action is not denied.",
+      "conclusion": "Interpretive extension; fulfillment not demonstrated; evidential value not established. Credit the credible historical temple action and explicit textual correspondence while distinguishing the Gospel's future-tense adaptation and theological interpretation from a demonstrated prior prediction.",
+      "open_questions": [
+        "Claimant rows 122–124 verified on 2026-12-16; no linked expanded notes on these rows. NRSVUE chapters accessed individually.",
+        "Exact original speaker, date and verse-specific pre-Christian manuscript evidence not independently established. Hebrew/Greek edition-level comparison; no manuscript collation.",
+        "Typological commentary consulted as a Christian counterargument, not independent evidence that the typology was intended before Jesus.",
+        "Welzen consulted in article HTML; Menken through Welzen's discussion. McGrath through chapter preview; no direct full-text consultation of Sanders. No independent resolution of temple chronology or exact intention."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps69_context",
+        "ps69_hebrew",
+        "ps69_usccb",
+        "ps69_tgc",
+        "ps69_heb4",
+        "ps69_john2",
+        "ps69_mark11",
+        "ps69_greek2",
+        "ps69_welzen",
+        "ps69_mcgrath",
+        "ps69_templehist"
+      ]
+    },
+    "related_claims": [
+      "MP-122",
+      "MP-123",
+      "MP-125",
+      "MP-126",
+      "MP-127",
+      "MP-128"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-125",
