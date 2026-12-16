@@ -21559,7 +21559,7 @@
     "source_group": "messianic",
     "source_number": 120,
     "title": "Christ bestows gifts on people",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Christ bestows gifts on people.",
+    "source_claim_summary": "Catalogue row 120 interprets Psalm 68:18 as Christ giving gifts to people, citing Ephesians 4:7–16. Verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -21573,23 +21573,167 @@
         "url": "https://www.biblegateway.com/passage/?search=Ephesians+4%3A7-16&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The verse celebrates divine victory and sanctuary ascent, not an independently established future Jesus-specific oracle.",
+            "source_ids": [
+              "ps68_text",
+              "ps68_greever"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to the pre-Christian Psalter; exact verse witness and a prior Christian-specific interpretation are not established.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps68_greever",
+              "ps68_giffone"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The cited verse describes receipt of gifts, not a future messiah distributing specific church ministries.",
+            "source_ids": [
+              "ps68_text",
+              "ps68_hebrew",
+              "ps68_eph"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A human distribution can be observed, but divine attribution and the proposed church gifts lack independently specified failure conditions in the psalm.",
+            "source_ids": [
+              "ps68_text",
+              "ps68_eph"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Ephesians attests belief in Christ as source of grace and ministries; their supernatural bestowal is not independently verified.",
+            "source_ids": [
+              "ps68_eph",
+              "ps68_giffone"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Ascent and gifts are shared motifs; direction of transfer is reversed, and the original referent differs.",
+            "source_ids": [
+              "ps68_text",
+              "ps68_eph",
+              "ps68_greek"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Victorious rulers receiving tribute and distributing benefits are familiar patterns; no constrained prediction of church ministries is supplied.",
+            "source_ids": [
+              "ps68_text",
+              "ps68_greever"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Ephesians explicitly adapts the psalm as part of its theological argument. Independence of that interpretation from the earlier text is absent; the event's causal history is not thereby proved.",
+            "source_ids": [
+              "ps68_eph",
+              "ps68_giffone"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The proposed match depends on contextual or typological expansion and shares the same verse and ascent with MP-121.",
+            "source_ids": [
+              "messianic",
+              "ps68_text",
+              "ps68_eph",
+              "ps68_greever"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 68:18 depicts God receiving gifts; Ephesians 4:8 depicts Christ giving gifts.",
+        "The broader psalm does describe divine beneficence, so the adaptation has thematic grounding even though the direction of transfer changes.",
+        "The proposed earlier Aramaic tradition is plausible but not directly established by the later Targum.",
+        "Church offices or activities do not independently establish Christ as their supernatural donor."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 68",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+68&version=NRSVUE"
+        },
+        {
+          "reference": "Ephesians 4",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians+4&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 24",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+24&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The original hymn celebrates divine victory; Ephesians reuses the ascent and captivity motifs while reversing the gift transfer, applying it to Christ's provision for the church.",
+      "literary_historical_context": "Psalm 68 is a hymn associated with David, celebrating the God of Israel as victorious divine warrior and protector. Verses 7–10 recall the wilderness and Sinai; vv. 11–14 depict defeated kings and divided spoil; vv. 15–18 contrast mountains and describe the divine arrival at the holy place. Verses 24–27 picture a sanctuary procession; vv. 29–35 anticipate tribute, praise and divine power for Israel. The poem mixes remembered acts, liturgical praise and hopes for divine victory; it is not simply a future oracle. Its precise composition and cultic occasion are debated. The immediate ascent belongs to this sanctuary setting, while the wider hymn also uses cosmic imagery. The text is pre-Christian; exact verse-specific manuscript dating was not independently established.",
+      "original_language": "English Psalm 68:18 corresponds to Hebrew 68:19 and Greek Psalm 67:19. The Hebrew lāqaḥtā (you took/received) and mattānôt (gifts) are second-person action and object; ʿālîtā describes ascending. The Greek Psalter likewise has elabes (you received), as discussed by Giffone. Ephesians 4:8 changes the recipient into a giver with edōken (he gave), third-person aorist of didōmi. The phrase about ascending on high can be applied to different locations; the surrounding mountain and sanctuary imagery constrains its initial referent. The Hebrew verbal form alone does not determine every temporal nuance of poetry. Edition-level readings, not manuscript collation.",
+      "counterargument": "Greever argues that Psalm 68 builds on earlier divine-warrior patterns and anticipates a greater victory, so Christ's ascent, captives and gifts are an escalated typological realization rather than a verbatim prediction. He relates the whole psalm's distribution of benefits and proclamation to the church-building gifts in Ephesians. Giffone proposes that the author draws on a Jewish interpretive tradition in which Moses receives and distributes Torah, and that knowledge of Christ is the gift brought to people. The extant Targum is later than Ephesians (reported dating fourth to seventh century); an earlier related tradition is possible but direct priority or contact cannot be established from the parallel. Alternative proposals include deliberate contextual adaptation and a conjectured Hebrew variant. These explanations make the reuse intelligible within Christian theology, but do not independently establish a pre-event, Jesus-specific prediction or supernatural occurrence.",
+      "open_questions": [
+        "Claimant rows 120–121 retrieved 2026-12-16; neither row links an expanded note. NRSVUE chapters retrieved individually.",
+        "Exact composition date and earliest manuscript witness to the particular verse not independently established. Hebrew and Greek edition-level comparison; Targum and LXX discussed through Giffone.",
+        "Greever consulted in reproduced HTML, Giffone in publisher HTML. Proposed proto-Targumic tradition is not directly attested here.",
+        "No independent evidence establishing supernatural bestowal or bodily arrival in heaven; conclusions distinguish lack of demonstration from disproof."
+      ],
+      "interpretation": "Ephesians 4:7–16 connects Christ's grace with the ministries that build up the church, using Psalm 68:18 as scriptural justification and interpreting the ascent through descent and heavenly exaltation. The psalm's vv. 6, 9–12 and 35 do depict God providing benefits, and its concluding tribute imagery can support the victorious-ruler reading. Nevertheless, giving benefits elsewhere is not identical to the particular receipt of gifts in v.18. Neither the Hebrew nor Greek base reading explicitly names Jesus, apostles, evangelists or a future church. The theological application may be coherent without constituting a precise prior forecast.",
+      "empirical_verification": "The letter is evidence that early Christians understood their ministries as gifts from Christ. The existence of teachers or leaders is a distinct, mundane historical claim; their divine appointment or supernatural distribution cannot be inferred merely from their existence. No independent observation of the asserted distribution as an act of the ascended Jesus is established. F1 is uncertain, not a claim that the community or its ministries did not exist.",
+      "logical_analysis": "The narrower predictive claim requires independently establishing both a future giver and the specific transfer to people. Instead the prior text depicts receipt; the later author supplies the giving interpretation and the claimant uses that interpretation to identify the prediction. This creates a dependence problem for evidential use even if the theology is consistent. A victorious figure receiving and redistributing tribute is a possible explanatory analogy, not a demonstrated prediction of the particular church roles. MP-121 counts another motif in the same verse and theological ascent, not an independent predictive unit. No evidence is presented that Ephesians fabricated an event or directly copied the later Targum.",
+      "conclusion": "Interpretive extension; fulfillment not demonstrated; evidential value not established. The gift-transfer reversal is a material mismatch for a narrow predictive reading, while whole-psalm and Aramaic explanations remain legitimate interpretive alternatives. The supernatural attribution is uncertain rather than disproved.",
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps68_text",
+        "ps68_eph",
+        "ps68_luke",
+        "ps68_acts",
+        "ps68_hebrew",
+        "ps68_greek",
+        "ps68_greever",
+        "ps68_giffone"
+      ]
+    },
+    "related_claims": [
+      "MP-121",
+      "MP-095",
+      "MP-301"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-121",
     "source_group": "messianic",
     "source_number": 121,
     "title": "Jesus rises to heaven",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus rises to heaven.",
+    "source_claim_summary": "Catalogue row 121 interprets Psalm 68:18 as Jesus ascending into heaven, citing Luke 24:51. Verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -21603,16 +21747,164 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+24%3A51&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation",
+        "textual_variant"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The verse celebrates divine victory and sanctuary ascent, not an independently established future Jesus-specific oracle.",
+            "source_ids": [
+              "ps68_text",
+              "ps68_greever"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to the pre-Christian Psalter; exact verse witness and a prior Christian-specific interpretation are not established.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps68_greever",
+              "ps68_giffone"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The sanctuary ascent does not specify a future human messiah leaving earth after resurrection or entering heaven.",
+            "source_ids": [
+              "ps68_text",
+              "ps68_luke"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A departure could be witnessed, but the original verse lacks defined conditions for a future bodily ascent and heavenly arrival.",
+            "source_ids": [
+              "ps68_text",
+              "ps68_luke",
+              "ps68_acts"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke-Acts narrates an ascension; the physical event and heavenly destination are not independently established.",
+            "source_ids": [
+              "ps68_luke",
+              "ps68_acts"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Ascending is a thematic match, but the mountain/sanctuary and heavenly destination differ; the original subject and setting are not independently shown to predict Jesus.",
+            "source_ids": [
+              "ps68_text",
+              "ps68_luke",
+              "ps68_eph"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The antecedent contains familiar divine victory imagery rather than a risky constrained forecast of a particular human ascension.",
+            "source_ids": [
+              "ps68_text",
+              "ps68_greever"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Ephesians explicitly reuses the psalm; Luke does not identify it as the source of the ascension narrative. Direct dependence is not established, and Luke-Acts is not two independent witnesses.",
+            "source_ids": [
+              "ps68_eph",
+              "ps68_luke",
+              "ps68_acts"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same ascent motif is counted with gift-giving in MP-120 and in other catalogue entries about ascension; thematic parallels are not independent confirmations.",
+            "source_ids": [
+              "messianic",
+              "ps68_text",
+              "ps68_luke",
+              "ps68_eph"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 68:18 concerns divine ascent in a mountain and sanctuary context, not explicitly Jesus' bodily ascent into heaven.",
+        "Luke 24:51 narrates Jesus' departure into heaven but does not identify Psalm 68 as the prediction.",
+        "Acts 1 adds a visible departure and forty-day framework; Luke and Acts are related volumes, not independent eyewitness reports.",
+        "Luke 24:51 has a textual variant omitting the explicit ascent clause; Acts still narrates the ascent."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 68",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+68&version=NRSVUE"
+        },
+        {
+          "reference": "Ephesians 4",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians+4&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 24",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+24&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue connects a divine victory ascent in Psalm 68 with Luke's account of Jesus' heavenly departure. The common ascent image does not establish a shared destination, subject or prior predictive intention.",
+      "literary_historical_context": "Psalm 68 is a hymn associated with David, celebrating the God of Israel as victorious divine warrior and protector. Verses 7–10 recall the wilderness and Sinai; vv. 11–14 depict defeated kings and divided spoil; vv. 15–18 contrast mountains and describe the divine arrival at the holy place. Verses 24–27 picture a sanctuary procession; vv. 29–35 anticipate tribute, praise and divine power for Israel. The poem mixes remembered acts, liturgical praise and hopes for divine victory; it is not simply a future oracle. Its precise composition and cultic occasion are debated. The immediate ascent belongs to this sanctuary setting, while the wider hymn also uses cosmic imagery. The text is pre-Christian; exact verse-specific manuscript dating was not independently established.",
+      "original_language": "English Psalm 68:18 corresponds to Hebrew 68:19 and Greek Psalm 67:19. The Hebrew lāqaḥtā (you took/received) and mattānôt (gifts) are second-person action and object; ʿālîtā describes ascending. The Greek Psalter likewise has elabes (you received), as discussed by Giffone. Ephesians 4:8 changes the recipient into a giver with edōken (he gave), third-person aorist of didōmi. The phrase about ascending on high can be applied to different locations; the surrounding mountain and sanctuary imagery constrains its initial referent. The Hebrew verbal form alone does not determine every temporal nuance of poetry. Edition-level readings, not manuscript collation.",
+      "counterargument": "Greever argues that Psalm 68 builds on earlier divine-warrior patterns and anticipates a greater victory, so Christ's ascent, captives and gifts are an escalated typological realization rather than a verbatim prediction. He relates the whole psalm's distribution of benefits and proclamation to the church-building gifts in Ephesians. Giffone proposes that the author draws on a Jewish interpretive tradition in which Moses receives and distributes Torah, and that knowledge of Christ is the gift brought to people. The extant Targum is later than Ephesians (reported dating fourth to seventh century); an earlier related tradition is possible but direct priority or contact cannot be established from the parallel. Alternative proposals include deliberate contextual adaptation and a conjectured Hebrew variant. These explanations make the reuse intelligible within Christian theology, but do not independently establish a pre-event, Jesus-specific prediction or supernatural occurrence.",
+      "open_questions": [
+        "Claimant rows 120–121 retrieved 2026-12-16; neither row links an expanded note. NRSVUE chapters retrieved individually.",
+        "Exact composition date and earliest manuscript witness to the particular verse not independently established. Hebrew and Greek edition-level comparison; Targum and LXX discussed through Giffone.",
+        "Greever consulted in reproduced HTML, Giffone in publisher HTML. Proposed proto-Targumic tradition is not directly attested here.",
+        "No independent evidence establishing supernatural bestowal or bodily arrival in heaven; conclusions distinguish lack of demonstration from disproof."
+      ],
+      "interpretation": "Psalm 68:15–18 describes God's chosen dwelling and arrival from Sinai; vv. 24–27 portray sanctuary processions. The wider hymn includes heavenly riding and universal kingship, so the divine ascent imagery is not reducible to an ordinary human climb. A Christian canonical reading can relate this divine movement to Christ's heavenly exaltation, as Ephesians explicitly does. Luke 24:44–49 broadly appeals to scripture for the Messiah's suffering, resurrection and proclamation but does not name Psalm 68 as an ascension prediction. The catalogue's application to Luke is therefore distinct from Ephesians' explicit application. The NRSVUE footnote at Luke 24:51 records witnesses omitting the explicit ascent clause; that textual variation does not erase the tradition in Acts 1.",
+      "empirical_verification": "Luke 24:50–53 places the departure near Bethany and follows the resurrection-day narrative without an explicit forty-day interval. Acts 1:3 and 9–11 gives forty days of appearances and a departure obscured by a cloud. The difference in narrative pacing may be reconciled by compression in Luke, but neither a harmonized chronology nor two volumes of a related literary work constitute independent observation. The texts attest early Christian belief and a narrative tradition; the actual ascent and destination remain unverified. A departure from view is logically distinct from reaching heaven.",
+      "logical_analysis": "A prior predictive reading would need a defensible link between the divine warrior of the psalm, a future human messiah, and a heavenly departure. Ephesians explicitly supplies such a Christological application after the alleged event, whereas Luke does not explicitly cite the verse. Literary dependence of Luke on Psalm 68 is therefore not demonstrated. Even if a witnessed departure were historically established, the destination and supernatural interpretation would require separate evidence. MP-120 and MP-121 split a single source verse, and MP-004, MP-055, MP-095 and MP-301 reuse the broader ascension theme; their specific textual and historical claims should still be assessed individually.",
+      "conclusion": "Interpretive extension; fulfillment not demonstrated; evidential value not established. The ascent motif is genuinely shared, and Christian typology can explain its reuse, but neither the original predictive specificity nor the alleged supernatural event is independently demonstrated.",
+      "source_ids": [
+        "messianic",
+        "ps22_sots_dating",
+        "ps68_text",
+        "ps68_eph",
+        "ps68_luke",
+        "ps68_acts",
+        "ps68_hebrew",
+        "ps68_greek",
+        "ps68_greever",
+        "ps68_giffone"
+      ]
+    },
+    "related_claims": [
+      "MP-004",
+      "MP-015",
+      "MP-055",
+      "MP-095",
+      "MP-120",
+      "MP-301"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-122",
