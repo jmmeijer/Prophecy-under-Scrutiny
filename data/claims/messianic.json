@@ -22501,7 +22501,7 @@
     "source_group": "messianic",
     "source_number": 125,
     "title": "Jesus' emotional suffering before execution",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' emotional suffering before execution.",
+    "source_claim_summary": "Catalogue row 125 identifies the Messiah's anguish before crucifixion in Psalm 69:14–20, citing Matthew 26:36–45. Row verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -22515,23 +22515,178 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A36-45&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The passage petitions for rescue from present danger and describes existing humiliation; no future Jesus-specific oracle is established.",
+            "source_ids": [
+              "ps69_context"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to the pre-Christian Psalter; precise verse-specific manuscript priority was not independently established.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps69_context"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future execution, named subject, garden, timing or particular prayer is specified.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_mt26"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The psalm supplies no independent future conditions or measurement of anguish.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_mt26"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Execution is historically well supported; the precise emotional episode and private prayer are not independently established.",
+            "source_ids": [
+              "ps69b_mt26",
+              "ps69b_mk14",
+              "ps69b_murphy",
+              "ps69b_barbour",
+              "ps35_trial"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The distress and request for help are thematic parallels; the particular dangers, insults and absence of comfort are not a specified future Gethsemane event.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_mt26"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Distress under threat is a familiar response and the source lacks distinctive prospective constraints.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_mt26"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew is closely related to Mark and the speech echoes Psalms 42–43; specific direct dependence on Psalm 69 is not demonstrated.",
+            "source_ids": [
+              "ps69b_mt26",
+              "ps69b_mk14",
+              "ps69b_nepesh",
+              "ps69b_murphy"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-126 uses the same scene and a subset of both source and fulfillment verses; not independent confirmations.",
+            "source_ids": [
+              "messianic",
+              "ps69_context",
+              "ps69b_mt26"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 69 is an individual lament associated with David. The speaker describes present and past distress, hostility, guilt (v.5), social isolation and insults, petitions for rescue, calls for judgment on persecutors (vv.22–28), then anticipates praise and the restoration of Zion. The precise speaker, occasion and composition history are disputed; the superscription does not establish a date. Its pre-Christian setting is distinct from the question of an independently identifiable messianic oracle. The poem's imagery may be figurative, and later Christian application need not require literal identity of every detail.",
+      "open_questions": [
+        "Claimant rows 125–128 verified 2026-12-16; no linked expanded notes in these rows. NRSVUE chapters accessed individually.",
+        "Exact date, original occasion and earliest verse-specific witness not independently established. Edition-level language comparison, not manuscript collation.",
+        "Christian typological reading considered without treating later theological attribution as independent evidence of prior predictive intent.",
+        "Murphy-O'Connor and Barbour accessed through publisher abstract/extract, not complete works. The historicity of the scene and exact words remains uncertain."
+      ],
+      "original_language": "The psalm describes danger using flood and mire imagery and attributes a broken heart to insults (v.20). Matthew 26:38 and Mark 14:34 use perilypos and psychē to express deep sorrow. The Greek wording closely evokes the refrain of Psalms 42–43, as the HTR article notes, rather than uniquely reproducing Psalm 69:20. A shared experience of suffering is not evidence that the earlier text specifically forecasts Gethsemane. The Hebrew and Greek readings are edition-level; no critical apparatus or complete verse-specific collation was examined.",
+      "empirical_verification": "Jesus' execution is historically well supported, and anxiety in anticipation of danger is plausible. The precise emotional state, dialogue and private prayers at Gethsemane are not independently confirmed. Matthew closely follows Mark, and the accounts of companions sleeping complicate any claim of direct observation of every prayer; they do not prove that no words could have been heard or later reported. Murphy-O'Connor's chapter abstract emphasizes Markan priority and literary doublets; Barbour's extract explores possible late integration of the scene into the Passion tradition. These are source-critical alternatives rather than proof of invention.",
+      "counterargument": "A Christian canonical reading can recognize a Davidic pattern of distress, isolation and trust in God fulfilled in Jesus' suffering. Waltke and Zaspel's commentary reads Psalm 69 typologically, including the difficulty of v.5 for a strictly sinless referent. The HTR article identifies Jesus' use of Psalms 42–43 as expressive of inner tension and trust. Genuine historical anguish and scriptural language can coexist, and the prayer's request for God's will can be read as submission rather than failed faith. This does not independently establish a predictive intention in Psalm 69. The type's original setting and the later application must remain distinguishable.",
+      "key_findings": [
+        "Psalm 69:14–20 describes present peril, humiliation and lack of comfort; it is not explicitly an oracle.",
+        "Matthew 26:36–45 depicts distress, prayer and sleeping disciples, a genuine thematic parallel.",
+        "MP-126 selects v.20 and Matthew 26:38 from those same ranges.",
+        "Matthew's narrative is substantially parallel to Mark; historical execution is distinct from exact private emotion and dialogue."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 69",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+69&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 42",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+42&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 43",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+43&version=NRSVUE"
+        }
+      ],
+      "text_summary": "A lamenter's request for rescue and complaint of suffering are applied retrospectively to Jesus' anguish in Gethsemane. The underlying distress motif is shared, but no independently constrained future event is specified.",
+      "interpretation": "The psalmist requests rescue from waters, enemies and humiliation and complains that comforters are absent. Matthew narrates a different scene in which Jesus seeks the companionship of disciples and asks that the cup pass, while accepting the Father's will. Their sleep makes the motif of absent comfort particularly understandable. The psalm does not identify a garden or an impending crucifixion; metaphorical waters should not be equated mechanically with any particular episode. Conversely, a type need not reproduce the setting literally. The wider psalm's admission of fault and imprecations also complicate direct identity.",
+      "logical_analysis": "A person expecting violence or death may naturally experience fear and grief; no distinctive prior prediction is required to explain that possibility. The claimant counts one Gethsemane narrative twice: row 126 uses one verse from each range of row 125. This is a nested evidential unit, not two independent successes. Direct dependence on Psalm 69 for the scene is not demonstrated, whereas the wording of the sorrow declaration has a closer intertext in Psalms 42–43.",
+      "conclusion": "Interpretive extension; fulfillment not demonstrated; evidential value not established. The thematic fit and plausibility of anguish are credited; the original forecast and independent verification of the private event are not established.",
+      "source_ids": [
+        "messianic",
+        "ps69_context",
+        "ps69_tgc",
+        "ps22_sots_dating",
+        "ps69_usccb",
+        "ps69b_mt26",
+        "ps69b_mk14",
+        "ps69b_ps42",
+        "ps69b_ps43",
+        "ps69b_greek",
+        "ps69b_nepesh",
+        "ps69b_murphy",
+        "ps69b_barbour",
+        "ps35_trial"
+      ]
+    },
+    "related_claims": [
+      "MP-126",
+      "MP-122",
+      "MP-123",
+      "MP-124",
+      "MP-127",
+      "MP-128",
+      "MP-148"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-126",
     "source_group": "messianic",
     "source_number": 126,
     "title": "Jesus expresses profound sorrow",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus expresses profound sorrow.",
+    "source_claim_summary": "Catalogue row 126 links Psalm 69:20 with Jesus' declaration of profound sorrow in Matthew 26:38. Row verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -22545,23 +22700,173 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A38&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The broken heart and lack of comfort describe experienced suffering in the lament.",
+            "source_ids": [
+              "ps69_context"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to the pre-Christian Psalter; precise verse-specific manuscript priority was not independently established.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps69_context"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The psalm gives neither a future speaker nor the wording of Matthew's declaration.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_mt26",
+              "ps69b_greek"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No prior future test distinguishes this sorrow from other experiences of grief.",
+            "source_ids": [
+              "ps69_context"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The declaration is reported in Matthew and Mark; its precise historical wording is not independently established.",
+            "source_ids": [
+              "ps69b_mt26",
+              "ps69b_mk14",
+              "ps69b_murphy",
+              "ps69b_barbour"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The emotional motif matches, but the Greek declaration more closely evokes Psalms 42–43 and does not specify the psalm's cause of despair.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_mt26",
+              "ps69b_nepesh"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Profound grief is a recurring human and scriptural experience.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_ps42",
+              "ps69b_ps43"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The speech is shared by Matthew and Mark and has a recognized Psalm 42–43 echo; Psalm 69-specific literary dependence is uncertain.",
+            "source_ids": [
+              "ps69b_mt26",
+              "ps69b_mk14",
+              "ps69b_nepesh"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The two cited verses are nested within MP-125's cited ranges.",
+            "source_ids": [
+              "messianic",
+              "ps69_context",
+              "ps69b_mt26"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 69 is an individual lament associated with David. The speaker describes present and past distress, hostility, guilt (v.5), social isolation and insults, petitions for rescue, calls for judgment on persecutors (vv.22–28), then anticipates praise and the restoration of Zion. The precise speaker, occasion and composition history are disputed; the superscription does not establish a date. Its pre-Christian setting is distinct from the question of an independently identifiable messianic oracle. The poem's imagery may be figurative, and later Christian application need not require literal identity of every detail.",
+      "open_questions": [
+        "Claimant rows 125–128 verified 2026-12-16; no linked expanded notes in these rows. NRSVUE chapters accessed individually.",
+        "Exact date, original occasion and earliest verse-specific witness not independently established. Edition-level language comparison, not manuscript collation.",
+        "Christian typological reading considered without treating later theological attribution as independent evidence of prior predictive intent.",
+        "HTR article passage consulted; Murphy-O'Connor and Barbour accessed through abstract/extract. Exact historical speech and the role of oral/scriptural tradition remain uncertain."
+      ],
+      "original_language": "The psalm describes danger using flood and mire imagery and attributes a broken heart to insults (v.20). Matthew 26:38 and Mark 14:34 use perilypos and psychē to express deep sorrow. The Greek wording closely evokes the refrain of Psalms 42–43, as the HTR article notes, rather than uniquely reproducing Psalm 69:20. A shared experience of suffering is not evidence that the earlier text specifically forecasts Gethsemane. The Hebrew and Greek readings are edition-level; no critical apparatus or complete verse-specific collation was examined.",
+      "empirical_verification": "Jesus' execution is historically well supported, and anxiety in anticipation of danger is plausible. The precise emotional state, dialogue and private prayers at Gethsemane are not independently confirmed. Matthew closely follows Mark, and the accounts of companions sleeping complicate any claim of direct observation of every prayer; they do not prove that no words could have been heard or later reported. Murphy-O'Connor's chapter abstract emphasizes Markan priority and literary doublets; Barbour's extract explores possible late integration of the scene into the Passion tradition. These are source-critical alternatives rather than proof of invention.",
+      "counterargument": "A Christian canonical reading can recognize a Davidic pattern of distress, isolation and trust in God fulfilled in Jesus' suffering. Waltke and Zaspel's commentary reads Psalm 69 typologically, including the difficulty of v.5 for a strictly sinless referent. The HTR article identifies Jesus' use of Psalms 42–43 as expressive of inner tension and trust. Genuine historical anguish and scriptural language can coexist, and the prayer's request for God's will can be read as submission rather than failed faith. This does not independently establish a predictive intention in Psalm 69. The type's original setting and the later application must remain distinguishable.",
+      "key_findings": [
+        "Both cited verses are subsets of MP-125's ranges.",
+        "Psalm 69:20 describes heartbreak from insults and lack of comfort; Matthew reports a declaration of sorrow before arrest.",
+        "Psalms 42–43 provide a closer Greek intertext for the declaration.",
+        "A plausible emotional reaction does not independently verify the words or a prior prediction."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 69",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+69&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 42",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+42&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 43",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+43&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue separates Jesus' explicit statement of grief from the wider anguish narrative already used by MP-125. Psalm 69:20 provides a thematic parallel but not the exact Gospel wording.",
+      "interpretation": "The complaint in Psalm 69:20 has a specified immediate cause: reproach and the failure to find comfort. Matthew 26:38 presents intense sorrow and a request that disciples remain awake. Their sleep provides a narrative parallel, but Matthew does not cite Psalm 69 here. Psalms 42–43 offer a more specific lexical echo, which can be a remembered prayer or a literary formulation. Neither possibility requires fabrication of the experience.",
+      "logical_analysis": "The narrower allegation is not independent of MP-125; it reuses the precise same textual episode. A different degree of sorrow would not falsify a prior forecast because the psalm does not independently specify a future person or incident. The lexical echo of another psalm cautions against assigning a unique source on thematic grounds alone.",
+      "conclusion": "Interpretive extension; fulfillment not demonstrated; evidential value not established. The grief parallel is credited without counting it independently from MP-125 or asserting direct dependence on Psalm 69.",
+      "source_ids": [
+        "messianic",
+        "ps69_context",
+        "ps69_tgc",
+        "ps22_sots_dating",
+        "ps69_usccb",
+        "ps69b_mt26",
+        "ps69b_mk14",
+        "ps69b_ps42",
+        "ps69b_ps43",
+        "ps69b_greek",
+        "ps69b_nepesh",
+        "ps69b_murphy",
+        "ps69b_barbour"
+      ]
+    },
+    "related_claims": [
+      "MP-125",
+      "MP-124",
+      "MP-148"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-127",
     "source_group": "messianic",
     "source_number": 127,
     "title": "Sour drink offered to Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Sour drink offered to Jesus.",
+    "source_claim_summary": "Catalogue row 127 specifically claims vinegar given in thirst, citing Psalm 69:21 and Matthew 27:34. Row verified 2026-12-16; no linked expanded note. Preserve the cited reference even though Matthew 27:48 is a closer parallel.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -22575,23 +22880,179 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A34&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "source_factual_errors",
+        "conflation_of_passages",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The speaker recounts hostile food and drink within an existing lament; future messianic prediction is not independently established.",
+            "source_ids": [
+              "ps69_context"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to the pre-Christian Psalter; precise verse-specific manuscript priority was not independently established.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps69_context"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The two substances are relatively concrete, but no future recipient, time, place or execution is specified.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_heb21"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Food and drink could be observed, but the source is not an independently specified future test.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_mt27"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Drink offerings are plausible and reported in several traditions, but the precise substance, sequence and historical independence are not established.",
+            "source_ids": [
+              "ps69b_mt27",
+              "ps69b_mk15",
+              "ps69b_jn19",
+              "ps69b_lk23",
+              "ps69b_euler"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The cited Matthew 27:34 describes gall mixed with wine, not the distinct sour-wine offering in v.48; Psalm 69 also describes poison as food.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_mt27",
+              "ps69b_mk15",
+              "ps69b_heb21"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Offering wine or sour wine is an intelligible ordinary act; no constrained prediction of this execution is supplied.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_mk15",
+              "ps69b_nicoll"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Matthew's gall wording and the Johannine fulfillment formula show a substantial scriptural framing alternative; fabrication or causation of the underlying event is not proved.",
+            "source_ids": [
+              "ps69b_euler",
+              "ps69b_mt27",
+              "ps69b_mk15",
+              "ps69b_jn19"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Replacing the cited verse with a closer one and combining distinct offerings requires transparent accounting; neither establishes a unique prior prediction.",
+            "source_ids": [
+              "messianic",
+              "ps69_context",
+              "ps69b_mt27",
+              "ps69b_jn19",
+              "ps69b_euler"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 69 is an individual lament associated with David. The speaker describes present and past distress, hostility, guilt (v.5), social isolation and insults, petitions for rescue, calls for judgment on persecutors (vv.22–28), then anticipates praise and the restoration of Zion. The precise speaker, occasion and composition history are disputed; the superscription does not establish a date. Its pre-Christian setting is distinct from the question of an independently identifiable messianic oracle. The poem's imagery may be figurative, and later Christian application need not require literal identity of every detail.",
+      "open_questions": [
+        "Claimant rows 125–128 verified 2026-12-16; no linked expanded notes in these rows. NRSVUE chapters accessed individually.",
+        "Exact date, original occasion and earliest verse-specific witness not independently established. Edition-level language comparison, not manuscript collation.",
+        "Christian typological reading considered without treating later theological attribution as independent evidence of prior predictive intent.",
+        "Euler consulted via publisher abstract and indexed article excerpts, not full article. Nicoll accessed in reproduced commentary. Exact drink composition, motive and independence of traditions remain uncertain."
+      ],
+      "key_findings": [
+        "Claimant specifies vinegar in thirst but cites Matthew 27:34, wine mixed with gall.",
+        "Matthew 27:48 and Mark 15:36 separately describe sour wine; John 19:28–30 explicitly connects thirst to scripture.",
+        "Psalm 69:21 distinguishes poisonous food from vinegar for thirst.",
+        "Euler identifies both Matthean offerings as Psalm 69 intertexts. The historical event is distinct from narrative shaping."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 69",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+69&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 23",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+23&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The cited psalm describes hostile provision of poisonous food and vinegar. The catalogue's fulfillment reference concerns a different drink from the later sour-wine offering, although other Gospel passages give a closer thematic match.",
+      "original_language": "Hebrew rōʾš denotes a bitter or poisonous substance and ḥōmeṣ vinegar. The Greek Psalter distinguishes cholē (gall) and oxos (sour wine/vinegar). Matthew 27:34 describes oinos mixed with cholē, while Mark 15:23 reports wine mixed with myrrh. Matthew 27:48, Mark 15:36 and John 19:29 refer to sour wine; Luke 23:36 also mentions sour wine. The difference between gall and myrrh should not be erased by translating every bitter drink as vinegar. Lexical comparison is edition-level and the exact chemical composition of the drinks cannot be recovered.",
+      "interpretation": "Psalm 69:21 is a two-part complaint: harmful food and vinegar in response to thirst. Matthew's first offer is tasted and refused; its second is sour wine. Mark's first offer differs in additive, and John explicitly connects the thirst declaration to scripture before reporting reception of sour wine. Euler's 2021 abstract proposes deliberate intertextual pairing of the Matthean offers with both halves of the psalm. The identity of the second offerer is not explicit in Matthew 27:48; the article's interpretation of the actors is not a separately established historical fact. A Christian may reasonably cite Matthew 27:48 or John 19 for the vinegar motif, but this repairs the citation rather than validating v.34 as the same event. Neither the psalm nor the Gospel accounts requires collective blame of Jewish people.",
+      "empirical_verification": "Jesus' execution is historically well supported. The early Passion narratives report drinks offered in that setting; historical plausibility of an ordinary drink does not establish the exact ingredients or whether the reports are independent. Matthew's relationship to Mark, different additives and John's explicit scriptural framing limit verification. Nicoll discusses the possibility of a merciful purpose for myrrhed wine, whereas the gall imagery suggests hostility; precise purpose is disputed. No independent physical evidence of the drinks exists in this review.",
+      "logical_analysis": "The narrower catalogue claim cannot be credited from Matthew 27:34 as cited, since the text distinguishes wine with gall from sour wine later in the narrative. Even a corrected citation retains a different contextual subject and lacks predictive intent. The shift from Mark's myrrh to Matthew's gall is consistent with literary shaping by the psalm, as Euler argues; this does not prove that the underlying offer never occurred. John's stated fulfillment motive directly establishes theological framing of the speech, not independent supernatural foreknowledge. No assumption is made that the actual execution was staged.",
+      "counterargument": "Christian typology may read both offers as a composite realization of the psalm's bitter food and drink imagery. The Gospel Coalition commentary treats the psalm's suffering pattern as fulfilled in Christ. The earlier lament and later reports genuinely share unusually concrete drink imagery; correcting the catalogue to Matthew 27:48 or John 19:28–30 gives a closer match. Ordinary historical actions and scriptural interpretation can coexist. However, the alternative reference must be made explicit, and the original source lacks an independently justified future messianic referent. The divergent additives and explicit scriptural reuse remain relevant alternatives.",
+      "conclusion": "Interpretive extension; fulfillment not demonstrated; evidential value not established. The cited verse is a material mismatch for vinegar in thirst; a closer reference exists, but does not establish a prior prediction. The historical offer of a drink remains plausible.",
+      "source_ids": [
+        "messianic",
+        "ps69_context",
+        "ps69_tgc",
+        "ps22_sots_dating",
+        "ps69_usccb",
+        "ps69b_mt27",
+        "ps69b_mk15",
+        "ps69b_lk23",
+        "ps69b_jn19",
+        "ps69b_heb21",
+        "ps69b_euler",
+        "ps69b_nicoll",
+        "ps35_trial"
+      ]
+    },
+    "related_claims": [
+      "MP-125",
+      "MP-126",
+      "MP-128"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-128",
     "source_group": "messianic",
     "source_number": 128,
     "title": "Jesus' suffering attributed to God's purpose",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' suffering attributed to God's purpose.",
+    "source_claim_summary": "Catalogue row 128 identifies the Savior as given and struck by God, citing Psalm 69:26 and John 17:4; 18:11. Row verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -22609,16 +23070,167 @@
         "url": "https://www.biblegateway.com/passage/?search=John+18%3A11&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "scope_expansion",
+        "unverifiable_supernatural_causation",
+        "causal_attribution_not_established",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The verse explains a petition for judgment against persecutors of people already afflicted by God, not a future savior oracle.",
+            "source_ids": [
+              "ps69_context"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to the pre-Christian Psalter; precise verse-specific manuscript priority was not independently established.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps69_context"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The verse does not identify a future messiah, saving mission or sacrificial death; wounded people are plural.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_heb26"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Human suffering can be observed, but divine causation or intention lacks independent operational failure conditions.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_jn17",
+              "ps69b_jn18"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Execution is historically established, but the asserted divine commission and causation are theological claims not independently verified.",
+            "source_ids": [
+              "ps35_trial",
+              "ps69b_jn17",
+              "ps69b_jn18"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "John describes an entrusted task and cup; neither passage explicitly identifies Psalm 69 or establishes that God struck Jesus in the psalm's sense.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_jn17",
+              "ps69b_jn18",
+              "ps69b_heb26"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Attribution of suffering to divine purpose is a familiar religious explanation without distinctive prior specification.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_jn17",
+              "ps69b_jn18"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The Gospel interprets suffering through divine purpose; direct dependence on this psalm verse and causal divine agency are unestablished.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_jn17",
+              "ps69b_jn18"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The theological explanation cannot serve as independent verification of the premise that the psalm predicts God's treatment of Jesus.",
+            "source_ids": [
+              "ps69_context",
+              "ps69b_jn17",
+              "ps69b_jn18",
+              "ps69_tgc"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 69 is an individual lament associated with David. The speaker describes present and past distress, hostility, guilt (v.5), social isolation and insults, petitions for rescue, calls for judgment on persecutors (vv.22–28), then anticipates praise and the restoration of Zion. The precise speaker, occasion and composition history are disputed; the superscription does not establish a date. Its pre-Christian setting is distinct from the question of an independently identifiable messianic oracle. The poem's imagery may be figurative, and later Christian application need not require literal identity of every detail.",
+      "open_questions": [
+        "Claimant rows 125–128 verified 2026-12-16; no linked expanded notes in these rows. NRSVUE chapters accessed individually.",
+        "Exact date, original occasion and earliest verse-specific witness not independently established. Edition-level language comparison, not manuscript collation.",
+        "Christian typological reading considered without treating later theological attribution as independent evidence of prior predictive intent."
+      ],
+      "key_findings": [
+        "Psalm 69:26 condemns persecution of those already afflicted by God.",
+        "The Hebrew includes a singular relative expression and plural wounded ones; the verse does not identify a unique savior.",
+        "John 17:4 concerns completing the Father's work; John 18:11 portrays acceptance of the Father's cup.",
+        "Historical suffering and the assertion that God caused or intended it require different evidence."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 69",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+69&version=NRSVUE"
+        },
+        {
+          "reference": "John 17",
+          "url": "https://www.biblegateway.com/passage/?search=John+17&version=NRSVUE"
+        },
+        {
+          "reference": "John 18",
+          "url": "https://www.biblegateway.com/passage/?search=John+18&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalm attributes existing affliction to God while condemning human persecution. The catalogue interprets the Johannine portrayal of divine commission and acceptance of suffering as fulfillment.",
+      "original_language": "Hebrew hikîta is a second-person masculine singular form of nākâ, strike; the expression referring to the one struck is followed by ḥălālêkā, your wounded/slain ones, plural. The verse's persecutors are plural. NRSVUE uses plural sufferers in the first line and a text-critical footnote in the second. The lexical wording does not itself designate a savior or describe the Father giving him as a sacrifice. John's cup is a metaphor for the ordeal received from the Father, not an explicit quotation of Psalm 69:26. No manuscript collation is claimed.",
+      "interpretation": "The verse explains why the enemies deserve judgment in the lament's imprecatory section: they intensify the suffering of those God has already afflicted. The surrounding admissions of wrongdoing and prayers for mercy allow a reading of divine discipline, but the verse does not explicitly define the purpose of the affliction. John 17:4 speaks of the work entrusted by the Father before the arrest; John 18:11 depicts Jesus accepting a cup from the Father and forbidding resistance. Neither says that the Father physically struck Jesus, nor explicitly identifies this psalm. Matthew's Gethsemane prayer likewise interprets suffering in relation to God's will. Divine purpose, permission and direct agency are distinguishable theological claims. The psalm's plural wounded sufferers also constrain an exclusively singular identification.",
+      "empirical_verification": "The historical execution and human agency can be assessed using historical sources. Whether God gave Jesus a saving mission or caused, permitted or intended the suffering is not independently observable from the execution alone. The Johannine speeches attest the Gospel's theology; their exact historical wording and metaphysical claims are not independently established. F1 remains uncertain for the composite divine-action allegation, without denying the historical event or presuming divine action impossible.",
+      "logical_analysis": "A claim of divine purpose may be compatible with the observed suffering without being independently verified by it. If the Messiah's divine commission is assumed to identify the psalm's referent and the resulting match is then offered as proof of that commission, the argument would be circular. This is a conditional inference critique, not an assertion that the catalogue explicitly argues in that form. The original context concerns persecutors of already afflicted sufferers; the saving role is supplied by later interpretation. An unrestricted appeal to invisible divine intention does not distinguish the proposed explanation from ordinary human agency. Direct textual dependence on this particular verse is not established.",
+      "counterargument": "The Christian theological view can distinguish God's sovereign purpose from the culpable actions of human persecutors. The lament's distinction between divine affliction and human mistreatment provides a genuine conceptual parallel to that view. Waltke and Zaspel's typological reading allows Jesus to embody the pattern without sharing the psalmist's personal guilt. John's cup imagery and account of entrusted work give meaningful Christian grounds for the application. This is a legitimate theological interpretation, but neither the psalm nor the later narrative independently verifies the divine cause or a unique prospective saving mission.",
+      "conclusion": "Interpretive extension; fulfillment not demonstrated; evidential value not established. The historical suffering and conceptual correspondence are credited; divine causation, saving purpose and the original predictive referent remain unestablished.",
+      "source_ids": [
+        "messianic",
+        "ps69_context",
+        "ps69_tgc",
+        "ps22_sots_dating",
+        "ps69_usccb",
+        "ps69b_jn17",
+        "ps69b_jn18",
+        "ps69b_mt26",
+        "ps69b_jn19",
+        "ps69b_heb26",
+        "ps35_trial"
+      ]
+    },
+    "related_claims": [
+      "MP-125",
+      "MP-127",
+      "MP-255",
+      "MP-272"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-129",

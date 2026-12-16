@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-125",
+  "figures": [
+    {
+      "id": "mp-125-nested-anguish",
+      "section": "logical_analysis",
+      "title": "Two claims, one Gethsemane episode",
+      "caption": "MP-126 uses subsets of both references in MP-125. The two catalogue entries therefore do not constitute independent evidence.",
+      "description": "Compare the cited ranges and the closer lexical intertext for Jesus' sorrow.",
+      "source_ids": [
+        "messianic",
+        "ps69_context",
+        "ps69b_mt26",
+        "ps69b_mk14",
+        "ps69b_ps42",
+        "ps69b_ps43",
+        "ps69b_nepesh"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Entry or text",
+        "Earlier passage",
+        "Later passage or relationship"
+      ],
+      "rows": [
+        [
+          "MP-125",
+          "Psalm 69:14–20",
+          "Matthew 26:36–45: anguish and prayer"
+        ],
+        [
+          "MP-126",
+          "Psalm 69:20, inside MP-125",
+          "Matthew 26:38, inside MP-125"
+        ],
+        [
+          "Mark 14:32–42",
+          "No explicit Psalm 69 citation",
+          "Closely parallel Gethsemane narrative"
+        ],
+        [
+          "Psalms 42–43",
+          "Recurring refrain about the downcast soul",
+          "Closer Greek intertext for Matthew 26:38 and Mark 14:34"
+        ]
+      ]
+    }
+  ]
+}

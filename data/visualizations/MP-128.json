@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-128",
+  "figures": [
+    {
+      "id": "mp-128-agency-distinction",
+      "section": "logical_analysis",
+      "title": "Suffering and its theological attribution",
+      "caption": "The occurrence of an event and the attribution of divine causation are different evidential propositions. Compatibility is not independent confirmation.",
+      "description": "Compare what each passage actually asserts with the historical and theological claims it can support.",
+      "source_ids": [
+        "ps69_context",
+        "ps69b_heb26",
+        "ps69b_jn17",
+        "ps69b_jn18",
+        "ps69b_jn19",
+        "ps35_trial"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Passage",
+        "Assertion",
+        "Evidential limit"
+      ],
+      "rows": [
+        [
+          "Psalm 69:26",
+          "Persecutors mistreat those God has afflicted",
+          "No uniquely identified future savior"
+        ],
+        [
+          "John 17:4",
+          "Work entrusted by Father",
+          "Theological commission"
+        ],
+        [
+          "John 18:11",
+          "Acceptance of Father's cup",
+          "Theological interpretation of ordeal"
+        ],
+        [
+          "John 19; historical trial scholarship",
+          "Human agents execute Jesus",
+          "Historical suffering does not determine divine causation"
+        ]
+      ]
+    }
+  ]
+}

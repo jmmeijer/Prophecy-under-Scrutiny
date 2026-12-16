@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-127",
+  "figures": [
+    {
+      "id": "mp-127-drink-comparison",
+      "section": "interpretation",
+      "title": "Gall, myrrh and sour wine are not interchangeable",
+      "caption": "The catalogue cites Matthew 27:34 for vinegar. Matthew 27:48 is the closer reference. The Gospel traditions differ in detail and literary relationship; the rows are not independent witnesses.",
+      "description": "Distinguish the Psalm's two clauses and the Gospel accounts without harmonizing the substances or claiming a securely reconstructed chronology.",
+      "source_ids": [
+        "messianic",
+        "ps69_context",
+        "ps69b_mt27",
+        "ps69b_mk15",
+        "ps69b_lk23",
+        "ps69b_jn19",
+        "ps69b_euler"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Text",
+        "Substance or action",
+        "Relationship to claim"
+      ],
+      "rows": [
+        [
+          "Psalm 69:21a",
+          "Poisonous food",
+          "Earlier lament; distinct from vinegar"
+        ],
+        [
+          "Psalm 69:21b",
+          "Vinegar in response to thirst",
+          "Earlier lament; source of claimed match"
+        ],
+        [
+          "Matthew 27:34 (cited)",
+          "Wine mixed with gall; refused",
+          "Not the later sour-wine offer"
+        ],
+        [
+          "Mark 15:23",
+          "Wine mixed with myrrh; refused",
+          "Different additive in parallel account"
+        ],
+        [
+          "Matthew 27:48; Mark 15:36",
+          "Sour wine on sponge",
+          "Closer parallel; shared tradition"
+        ],
+        [
+          "Luke 23:36",
+          "Sour wine offered in mockery",
+          "Related drink motif"
+        ],
+        [
+          "John 19:28–30",
+          "Thirst, sour wine, reception",
+          "Explicit scriptural fulfillment framing"
+        ]
+      ]
+    }
+  ]
+}
