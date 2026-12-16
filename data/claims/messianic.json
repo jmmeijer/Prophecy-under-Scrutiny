@@ -21158,7 +21158,7 @@
     "source_group": "messianic",
     "source_number": 118,
     "title": "Betrayal by a trusted associate",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Betrayal by a trusted associate.",
+    "source_claim_summary": "Catalogue row 118 claims betrayal by a friend rather than an enemy, citing Psalm 55:12–14 and John 13:18. Row verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -21172,23 +21172,189 @@
         "url": "https://www.biblegateway.com/passage/?search=John+13%3A18&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "conflation_of_passages"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The cited lines describe experienced betrayal and former companionship within a lament; a future Jesus-specific oracle is not established.",
+            "source_ids": [
+              "ps55_text",
+              "ps55_botha",
+              "ps55_dickie",
+              "ps55_heb14"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to the pre-Christian Psalter; exact composition date and earliest individual verse witness remain unverified here.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps55_botha"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No independently constrained future messianic referent, named betrayer, time or distinctive act of surrender is specified.",
+            "source_ids": [
+              "ps55_text",
+              "ps55_heb13",
+              "ps55_heb14"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Insider betrayal is observable in principle, but the passage does not identify a future subject or independently justified predictive success conditions.",
+            "source_ids": [
+              "ps55_text",
+              "ps55_botha"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The basic betrayal by one of Jesus' Twelve is historically well supported; exact dialogue and personal closeness are not independently established.",
+            "source_ids": [
+              "ps55_mark",
+              "ps55_john",
+              "ps55_historical",
+              "ps55_ehrman"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "There is a genuine thematic match, but John quotes Psalm 41, not Psalm 55; original referent and the complete companionship description are not established.",
+            "source_ids": [
+              "ps55_text",
+              "ps55_john",
+              "ps41_text",
+              "ps41_menken"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Betrayal by a trusted associate is a recognizable ordinary human pattern and already appears in the Davidic narrative.",
+            "source_ids": [
+              "ps55_dickie",
+              "ps55_sam15",
+              "ps55_text"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John's Psalm 41 application is explicit; direct influence from Psalm 55 on the event or narrative is not established. Reporting independence is limited.",
+            "source_ids": [
+              "ps55_john",
+              "ps55_mark",
+              "ps41_text"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-112 and MP-118 reuse the same event and John 13:18. A second literary parallel is not an independent predictive success.",
+            "source_ids": [
+              "messianic",
+              "ps55_text",
+              "ps41_text",
+              "ps55_john"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 55 is an individual lament over experienced betrayal, not an explicit announcement of a future messiah.",
+        "John 13:18 quotes Psalm 41:9, not Psalm 55:12–14. MP-112 uses the identical Gospel verse and the same betrayal.",
+        "The basic historical betrayal by one of Jesus' chosen disciples is well supported; the precise friendship, dialogue and foreknowledge are distinct claims.",
+        "Ahithophel's betrayal of David provides a proposed contextual analogue; the precise occasion of Psalm 55 is disputed."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 55",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+55&version=NRSVUE"
+        },
+        {
+          "reference": "2 Samuel 15",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+15&version=NRSVUE"
+        },
+        {
+          "reference": "2 Samuel 17:23",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+17%3A23&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 41",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+41&version=NRSVUE"
+        },
+        {
+          "reference": "John 13:1–30",
+          "url": "https://www.biblegateway.com/passage/?search=John+13%3A1-30&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14:10–21",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A10-21&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 55 is an individual lament over experienced betrayal, not an explicit announcement of a future messiah. John 13:18 quotes Psalm 41:9, not Psalm 55:12–14. MP-112 uses the identical Gospel verse and the same betrayal.",
+      "literary_historical_context": "Psalm 55 is a maskil associated with David. It opens with prayer and fear, describes present hostility and civic violence, then directly addresses a former intimate companion (vv.12–14), petitions for judgment on enemies (v.15), returns to prayer, and describes broken covenant and deceptive speech (vv.20–21). Its emotional movement belongs to lament rather than an oracle addressed to future readers. Dickie's peer-reviewed article examines Psalms 41 and 55 as laments about betrayal. Botha discusses the disputed literary unity, possible exilic/post-exilic setting and editorial links to David, Jeremiah and the surrounding psalm cluster, proposing a didactic function. That is a serious alternative to direct Davidic authorship, not a certain date for the poem. The traditional identification with David's counselor Ahithophel is plausible as reception: 2 Samuel 15 narrates his joining Absalom's conspiracy and David's prayer against his counsel; 17:23 reports his death. Guzik notes that some details do not fit the Absalom setting and allows an unknown occasion. The superscription does not establish a specific event or prove a Jesus-specific forecast. Hebrew numbering runs one verse ahead of the English numbering.",
+      "original_language": "Psalm 55:13 directly addresses a second-person masculine singular individual, kəʿerkî (one like me in standing), ʾallûpî (my companion) and məyuddāʿî (one familiar to me). Verse 14 describes shared counsel/fellowship (sôd) and walking in the house of God together; the imperfect forms are interpreted in this context as former habitual actions, not automatically future predictions. Verses 12–13 contrast the unexpected taunting of an intimate with what the speaker could bear from a known enemy. John 13:18 instead uses the bread and raised-heel image of Psalm 41:9, as analyzed in MP-112. No matching quotation of Psalm 55 is present. The general relationship motif overlaps, but does not establish direct literary dependence of John on Psalm 55. Edition-level readings, not manuscript collation.",
+      "interpretation": "The claimant's narrow thematic match is real: Judas belonged to the Twelve rather than being an external adversary from the outset. Mark 14:10–21 presents him as one of the chosen group handing Jesus over, and John 13 situates the action within a meal. The claim that he was a close friend in the exact sense of the psalm is less directly established: group membership is not proof of subjective intimacy, equal status or all details of shared temple fellowship. John depicts Jesus knowing of the betrayal, whereas the lament foregrounds pain at unexpected disloyalty; this is a difference of emphasis, not proof that foreknowledge precludes emotional distress. John 13:19–21 itself presents a prediction within the narrative, but that is not independent pre-event documentation that Psalm 55 predicted the incident. John explicitly cites Psalm 41 and identifies Judas; the catalogue applies a second lament to that same narrative. A Christian may reasonably identify a recurring pattern of the righteous Davidic sufferer betrayed by an insider, while the original genre and addressee remain distinct from an independently specified forecast.",
+      "empirical_verification": "Multiple early Christian narrative traditions identify Judas as a member of the Twelve who handed Jesus over. The popular scholarly summary hosted on Ehrman's website reports strong historical judgments from Ehrman and Meier, with multiple attestation and the awkwardness of the betrayal by a chosen disciple as considerations. Their original cited works were not independently consulted here; Ehrman's publisher abstract emphasizes uncertainty about details. Credit F1 for the basic historically well-supported insider betrayal, not the exact words spoken at the meal, psychological closeness, independent eyewitness status of each Gospel, or supernatural foreknowledge. Matthew and Luke use Mark substantially, while the precise relationship between Johannine and other traditions is disputed. Multiple narratives are not automatically multiple independent eyewitnesses.",
+      "logical_analysis": "The relevant event and its reporting must be distinguished. The betrayal may have occurred historically regardless of scriptural interpretation, while John's explicit application of Psalm 41 shows theological framing of the event. Direct shaping by Psalm 55 itself is not demonstrated. An insider turning against a leader is an intelligible ordinary pattern, as the David/Ahithophel narrative already illustrates. No date, name, unique act of surrender, payment or future messianic identity is supplied by the Psalm 55 verses. The catalogue counts the same Judas betrayal and the exact same cited Gospel verse in MP-112 and MP-118. That is demonstrable shared evidence, not two independent successful predictions; it also relates to later payment claims MP-339–341 without prejudging those assessments.",
+      "counterargument": "A Christian canonical reading can regard David's sufferings as types of those of the greater Davidic king. Guzik's commentary acknowledges a Davidic setting while connecting the lament to the experiences of Jesus; John explicitly reads another Davidic lament in relation to Judas. The historicity of insider betrayal makes the correspondence meaningful, and a type need not be a verbatim quotation or an exclusively future-oriented oracle. But the typological and predictive claims have different evidential requirements. The shared motif and later fulfillment formula do not independently establish a specific prior prediction in Psalm 55, and the same event cannot be counted twice as independent evidence.",
+      "conclusion": "Interpretive extension; fulfillment not demonstrated; evidential value not established. The historically credible betrayal by a disciple is positively credited. Psalm 55's retrospective complaint, disputed original setting and different explicit source of John 13:18 prevent a finding of complete predictive fulfillment. This does not deny the betrayal or the legitimacy of studying Christian typological reception.",
+      "open_questions": [
+        "Claimant rows 118–119 verified 2026-12-16, no linked expanded notes. NRSVUE passages retrieved individually; some narrower supplementary requests failed, and no unsupported retrieval is claimed.",
+        "Exact Psalm 55 occasion, composition date and individual pre-Christian verse witness not independently established; Hebrew and Greek edition-level comparison only.",
+        "Botha, Keener and Carson consulted through reproduced HTML; Hamilton, MacDonald and Ehrman through publisher or bibliographic abstracts, not complete articles or books. Historical consensus summary is a secondary account of the cited scholars.",
+        "No independent verification of the full betrayal dialogue or Judas's final spiritual condition. No direct Psalm 55 dependence established."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps55_text",
+        "ps55_botha",
+        "ps55_dickie",
+        "ps55_guzik",
+        "ps55_heb13",
+        "ps55_heb14",
+        "ps55_sam15",
+        "ps55_sam17",
+        "ps55_john",
+        "ps55_mark",
+        "ps55_ehrman",
+        "ps55_historical",
+        "ps41_text",
+        "ps41_menken",
+        "ps41_greekjohn",
+        "ps22_sots_dating"
+      ]
+    },
+    "related_claims": [
+      "MP-112",
+      "MP-119",
+      "MP-339",
+      "MP-340",
+      "MP-341"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-119",
     "source_group": "messianic",
     "source_number": 119,
     "title": "Death of Judas without repentance",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Death of Judas without repentance.",
+    "source_claim_summary": "Catalogue row 119 alleges the betrayer's death without repentance, citing Psalm 55:15, Matthew 27:3–5 and Acts 1:16–19. Row verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -21206,16 +21372,187 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+1%3A16-19&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence",
+        "semantic_equivocation",
+        "argument_from_silence",
+        "translation_dependency",
+        "unresolved_theological_tension"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The immediate source is a plural imprecation within a lament. Its surrounding judgment language does not establish a future prediction of Judas's final spiritual condition.",
+            "source_ids": [
+              "ps55_text",
+              "ps55_net",
+              "ps55_botha"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to the pre-Christian Psalter; the exact date and earliest individual witness remain unverified, and the opening wording is disputed.",
+            "source_ids": [
+              "ps22_sots_dating",
+              "ps55_botha",
+              "ps55_net"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No named betrayer, specific death circumstances or independently defined absence of repentance is specified in v.15.",
+            "source_ids": [
+              "ps55_text",
+              "ps55_heb15",
+              "ps55_net"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Death and outward acts are testable, but the proposed final spiritual state lacks independent observable conditions. The original petition does not fix them.",
+            "source_ids": [
+              "ps55_text",
+              "ps55_mt",
+              "ps55_tnotes"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Early death has a shared narrative tradition; precise circumstances and final spiritual condition are unverified. Matthew reports a change of mind and confession.",
+            "source_ids": [
+              "ps55_mt",
+              "ps55_acts",
+              "ps55_keener",
+              "ps55_macdonald"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Death is a thematic correspondence, but the plural petition is different and Matthew's repentance language conflicts with the unqualified no-repentance claim. A salvific reading remains uncertain.",
+            "source_ids": [
+              "ps55_text",
+              "ps55_mt",
+              "ps55_mt21",
+              "ps55_greek27",
+              "ps55_hamilton"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A general wish for enemies to die is not a distinctive prediction; no bounded uncommon manner or timing is given.",
+            "source_ids": [
+              "ps55_text",
+              "ps55_net",
+              "ps55_sam17"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew and Acts explicitly use other scriptures. A common death tradition is plausible, but dependence on Psalm 55 and independent corroboration of unrepentance are not established.",
+            "source_ids": [
+              "ps55_mt",
+              "ps55_acts",
+              "ps55_keener",
+              "ps55_hamilton"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Selecting the death while discounting Matthew's repentance language or changing the meaning to an unobservable spiritual state weakens robustness. The same Judas tradition recurs in adjacent and later claims.",
+            "source_ids": [
+              "messianic",
+              "ps55_mt",
+              "ps55_acts",
+              "ps55_mt21",
+              "ps55_carson"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "key_findings": [
+        "Psalm 55:15 asks for death upon a plural group of enemies; it does not explicitly predict an individual's unrepentant death.",
+        "Matthew 27:3 explicitly depicts Judas changing his mind, followed by confession and return of the payment. NRSVUE renders the verb as repentance.",
+        "The same Greek lemma is used positively in Matthew 21:29 and in the rebuke at 21:32; a lexical rule excluding genuine repentance is untenable.",
+        "Matthew and Acts share a tradition about Judas's death but differ in their accounts of the field and the death; harmonization is possible but not independently verified. Acts does not report his inner state."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 55",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+55&version=NRSVUE"
+        },
+        {
+          "reference": "2 Samuel 17:23",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+17%3A23&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27:1–10",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A1-10&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1:15–26",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+1%3A15-26&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21:28–32",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+21%3A28-32&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 55:15 asks for death upon a plural group of enemies; it does not explicitly predict an individual's unrepentant death. Matthew 27:3 explicitly depicts Judas changing his mind, followed by confession and return of the payment. NRSVUE renders the verb as repentance.",
+      "literary_historical_context": "The imprecation of Psalm 55:15 follows the speaker's complaint about a former friend. The switch from singular address to plural enemies matters: the prayer is not limited to one specified future betrayer. Verses 16–19 turn to confidence in rescue and describe opponents who do not change or fear God. That wider context is the strongest textual basis for a possible persistent-wickedness reading, but it does not explicitly forecast a particular person's lack of repentance at death. Verse 23 also wishes judgment on violent and deceitful people. Botha's discussion of a lament with debated literary unity and a Davidic editorial setting cautions against an overly precise historical identification. Ahithophel's death in 2 Samuel 17:23 is a traditional analogue, not proof that the psalm refers to him or a second fulfillment in Judas. No specific death method, payment, field or date is prescribed by the psalm.",
+      "original_language": "The opening Hebrew of English v.15 (Hebrew v.16) is textually difficult: NET distinguishes the consonantal and marginal readings and proposes a conjectural jussive reconstruction. The following plural yērədû šeʾôl ḥayyîm is a wish that they descend alive to Sheol; the Greek version in the NET parallel text uses third-person imperatives, reinforcing the imprecatory reading. Even a translation allowing a future assertion does not add a named betrayer or an unrepentant mental state. Sheol is not automatically equivalent to the later Christian conception of final damnation. Matthew 27:3 has metamelētheis, a nominative masculine singular aorist passive-form participle of metamelomai, describing a change of mind or regret. NRSVUE translates it as repentance. Matthew 21:29 uses the same lemma and participle for the son who changes his mind and acts obediently; Greek editions differ in the ordering of the sons, not the existence of the positive use. Matthew 21:32 uses the same lemma in a rebuke for not changing one's mind and believing John. The lexical ranges of metamelomai and metanoeō may differ but overlap, as Carson explicitly acknowledges. It is not linguistically defensible to infer absence of genuine repentance solely from the former verb. Conversely, the word by itself does not establish salvation or reconciliation with God.",
+      "interpretation": "Matthew's account portrays Judas acknowledging wrongdoing and returning the payment after Jesus is condemned. Its explicit narrative description is at odds with an unqualified assertion that Judas never repented or changed his mind. If the claimant means full salvific repentance rather than acknowledged wrongdoing and a change of mind, the question becomes theological and the supplied verses cannot determine it independently. Matthew 26:24 and the narrative contrast with Peter are substantial grounds for the traditional negative reading, but neither proves that the Greek verb must mean only superficial regret. The Tyndale notes defend the remorse-versus-saving-repentance distinction and reconcile Matthew with Acts. Sider Hamilton's article abstract documents opposite scholarly readings and argues that the Jeremiah/Zechariah intertext opens the debate about Judas and restoration; it does not establish a consensus that Judas is saved. Acts 1 describes Judas's participation and death, a field, and replacement in the Twelve, without a report of repentance. Absence of such a report is not evidence that repentance did not occur. Peter's scriptural argument in Acts 1:20 cites Psalms 69:25 and 109:8, not Psalm 55:15. Matthew 27:9–10 instead invokes a quotation attributed to Jeremiah with a Zechariah parallel. Thus neither alleged fulfillment passage expressly identifies Psalm 55:15 as its source.",
+      "empirical_verification": "The early death of Judas is supported by Matthew and Acts as a common Christian tradition; the precise circumstances are disputed. Matthew attributes the field purchase to the priests after the money is returned, whereas Acts attributes acquisition to Judas and recounts the death differently. The explanations of the field's name also differ in emphasis. Keener discusses a possible abbreviated account or purchase on Judas's behalf and a distinction between the death and subsequent bodily fate; he also notes difficulties in access to the reported conversation and the limits of harmonization. MacDonald's publisher abstract similarly identifies shared traditional details without establishing independent confirmation of every event. The accounts can be reconciled by adding unstated circumstances, but the resulting synthesis is not an additional witness. F1 remains uncertain for the composite claim of an unrepentant death: death itself is plausible, while the final spiritual condition and exact circumstances cannot be independently established. No inference about salvation or moral character is drawn simply from a person's manner of death.",
+      "logical_analysis": "The prediction asserted by the catalogue contains at least two conditions: death of a specified betrayer and absence of repentance. The source supplies a plural petition for judgment, not those two independently bounded conditions. Matthew supplies positive narrative evidence of a change of mind, confession and return of payment; Acts is silent about those acts. Treating that silence as disproof of repentance is an argument from silence. Redefining repentance after encountering Matthew's description as an inaccessible final spiritual condition reduces testability unless the narrower meaning is independently justified. A Christian may consistently distinguish remorse and reconciliation, but the resulting spiritual claim cannot be independently tested by the death alone. The broader Psalm 55 unit is shared with MP-118, while Judas and the payment overlap later claims MP-339–341. Explicit reuse of other biblical passages documents theological framing, not proven literary dependence on Psalm 55 or fabrication of Judas's death.",
+      "counterargument": "The traditional Christian reading distinguishes a remorseful response to consequences from a saving return to God, drawing on Matthew's negative portrayal of Judas, the comparison with Peter, and Acts' judgment/replacement language. Tyndale notes make this argument and propose a compatible account of the death and field. Carson grants that remorse is not necessarily repentance but also recognizes overlap of the two Greek verbs. A Christian can therefore argue for a specific theological notion of repentance without claiming a rigid lexical distinction. The broader psalm describes people who do not change and fear God, so the idea of persistent wickedness is not wholly foreign to its context. Yet a plural imprecatory prayer is not an independently established prediction of Judas, the same Gospel positively uses metamelomai for a changed response, and the final spiritual outcome is not historically verified. Sider Hamilton's contrasting scholarly discussion warrants retaining uncertainty rather than presuming either damnation or salvation.",
+      "conclusion": "Interpretive extension; fulfillment not demonstrated; evidential value not established. The ordinary-language unrepentance claim faces a direct tension with Matthew's explicit account. The stronger theological definition of saving repentance remains unverified rather than disproved. The source's plural petition, absence of independently established predictive intent and disputed composite fulfillment preclude treating the death as a demonstrated prophetic success.",
+      "open_questions": [
+        "Claimant rows 118–119 verified 2026-12-16, no linked expanded notes. NRSVUE passages retrieved individually; some narrower supplementary requests failed, and no unsupported retrieval is claimed.",
+        "Exact Psalm 55 occasion, composition date and individual pre-Christian verse witness not independently established; Hebrew and Greek edition-level comparison only.",
+        "Botha, Keener and Carson consulted through reproduced HTML; Hamilton, MacDonald and Ehrman through publisher or bibliographic abstracts, not complete articles or books. Historical consensus summary is a secondary account of the cited scholars.",
+        "No independent verification of the full betrayal dialogue or Judas's final spiritual condition. No direct Psalm 55 dependence established."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps55_text",
+        "ps55_botha",
+        "ps55_guzik",
+        "ps55_heb15",
+        "ps55_net",
+        "ps55_sam17",
+        "ps55_mt",
+        "ps55_acts",
+        "ps55_mt21",
+        "ps55_greek27",
+        "ps55_greek21a",
+        "ps55_greek21b",
+        "ps55_tnotes",
+        "ps55_keener",
+        "ps55_carson",
+        "ps55_hamilton",
+        "ps55_macdonald",
+        "ps22_sots_dating"
+      ]
+    },
+    "related_claims": [
+      "MP-112",
+      "MP-118",
+      "MP-339",
+      "MP-340",
+      "MP-341"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-120",

@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-119",
+  "figures": [
+    {
+      "id": "mp-119-repentance-language",
+      "section": "original_language",
+      "title": "Repentance, remorse and final spiritual condition",
+      "caption": "The same Greek lemma can describe positive change of mind or remorse. The context matters; neither vocabulary alone nor the manner of death establishes a person's final spiritual condition.",
+      "description": "Compare the plural imprecation and the Gospel's usage of metamelomai.",
+      "source_ids": [
+        "ps55_text",
+        "ps55_net",
+        "ps55_mt",
+        "ps55_acts",
+        "ps55_mt21",
+        "ps55_greek27",
+        "ps55_greek21a",
+        "ps55_greek21b",
+        "ps55_tnotes",
+        "ps55_carson",
+        "ps55_hamilton"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Text or reading",
+        "What it says",
+        "Evidential limit"
+      ],
+      "rows": [
+        [
+          "Psalm 55:15",
+          "Petition for judgment against plural enemies",
+          "No specified individual's unrepentant death"
+        ],
+        [
+          "Matthew 27:3–5",
+          "Change of mind, confession and return of payment",
+          "Positive narrative evidence against an unqualified denial of repentance"
+        ],
+        [
+          "Matthew 21:29",
+          "Same lemma describes the son changing his mind and obeying",
+          "Cannot restrict the word to superficial regret"
+        ],
+        [
+          "Matthew 21:32",
+          "Same lemma in rebuke for failing to change one's mind and believe",
+          "Context can associate it with belief"
+        ],
+        [
+          "Acts 1:15–26",
+          "Death and replacement; no repentance account",
+          "Silence does not establish absence"
+        ],
+        [
+          "Traditional Christian interpretation",
+          "Remorse distinguished from saving repentance",
+          "Theological inference; final state unverified"
+        ]
+      ]
+    }
+  ]
+}
