@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-117",
+  "figures": [
+    {
+      "id": "mp-117-remembrance-versus-exaltation",
+      "section": "interpretation",
+      "title": "Remembrance, praise and exaltation are different claims",
+      "caption": "Jesus' long-standing fame is documented. The poet's commemorative pledge and subsequent religious transmission provide ordinary mechanisms; none of the cited evidence establishes endless duration or supernatural origin.",
+      "description": "Compare the source's causal structure, the cited New Testament passages and observable historical evidence.",
+      "source_ids": [
+        "ps45_text",
+        "ps117_net",
+        "ps117_ubs",
+        "ps117_eph",
+        "ps45_heb1",
+        "ps117_waltke",
+        "ps117_sivan",
+        "ps117_derricourt",
+        "ps117_pew"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Text or evidence",
+        "What it establishes or asserts",
+        "Limit"
+      ],
+      "rows": [
+        [
+          "Psalm 45:17a",
+          "Poet resolves to preserve the king's reputation",
+          "Commemorative action, not an independently specified Jesus prediction"
+        ],
+        [
+          "Psalm 45:17b",
+          "Expectation of lasting praise as consequence",
+          "Future expectation; indefinite duration"
+        ],
+        [
+          "Ephesians 1:20–21",
+          "Christ exalted above powers and names",
+          "Theological rank, not measured historical fame"
+        ],
+        [
+          "Hebrews 1:8–9",
+          "Christological application of Psalm 45:6–7",
+          "Not a quotation of v.17"
+        ],
+        [
+          "Historical transmission",
+          "Evangelization and traditions sustained Christian remembrance",
+          "Ordinary causal mechanism; no proof of direct dependence on v.17"
+        ],
+        [
+          "Pew 2020 estimate",
+          "About 2.3 billion Christian affiliates",
+          "Finite evidence of global presence, not direct recognition or endless praise"
+        ]
+      ]
+    }
+  ]
+}
