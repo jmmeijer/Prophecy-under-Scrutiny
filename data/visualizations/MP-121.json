@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-121",
+  "figures": [
+    {
+      "id": "mp-121-ascent-comparison",
+      "section": "interpretation",
+      "title": "Three ascent accounts, different evidential roles",
+      "caption": "The common ascent image does not demonstrate a prior prediction or independently verify the heavenly destination. Luke and Acts are related accounts.",
+      "description": "Compare the original ascent context with later Christian application and narrative.",
+      "source_ids": [
+        "ps68_text",
+        "ps68_eph",
+        "ps68_luke",
+        "ps68_acts"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Passage",
+        "Ascent setting",
+        "Evidential role"
+      ],
+      "rows": [
+        [
+          "Psalm 68:15–18, 24–27",
+          "God's mountain dwelling and sanctuary procession",
+          "Prior hymn; no explicit future Jesus-specific forecast"
+        ],
+        [
+          "Ephesians 4:8–10",
+          "Christ's descent and exaltation above heavens",
+          "Explicit theological reuse of Psalm 68"
+        ],
+        [
+          "Luke 24:50–53",
+          "Jesus departs near Bethany",
+          "Narrative; textual variant in v.51; no explicit Psalm 68 citation"
+        ],
+        [
+          "Acts 1:3, 9–11",
+          "Departure after forty days of appearances",
+          "Related narrative; not independent confirmation of heavenly arrival"
+        ]
+      ]
+    }
+  ]
+}
