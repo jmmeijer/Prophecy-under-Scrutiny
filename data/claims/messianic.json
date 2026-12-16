@@ -23603,7 +23603,7 @@
     "source_group": "messianic",
     "source_number": 131,
     "title": "Spiritual offspring through belief in Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Spiritual offspring through belief in Jesus.",
+    "source_claim_summary": "Catalogue row 131 claims that belief in the king's name would produce offspring, citing Psalm 72:17 and John 1:12–13. Verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -23617,23 +23617,162 @@
         "url": "https://www.biblegateway.com/passage/?search=John+1%3A12%2C+13&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Royal prayer for an enduring name or dynasty, not an independently established prediction of faith-induced spiritual birth.",
+            "source_ids": [
+              "ps72_text",
+              "ps7217_net",
+              "ps72_davage"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The pre-Christian literary origin of the royal psalm is well supported; precise redaction and earliest surviving verse-specific manuscript evidence remain uncertain.",
+            "source_ids": [
+              "ps72_davage",
+              "ps72_carr",
+              "ps22_sots_dating"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No belief condition, spiritual birth or divine parentage is specified in the psalm.",
+            "source_ids": [
+              "ps7217_heb",
+              "ps7217_john",
+              "ps7217_grjohn"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Spiritual parentage lacks an independently observable success or failure condition; persistence of a name is a different test.",
+            "source_ids": [
+              "ps72_text",
+              "ps7217_john"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Believing communities exist, but the claimed divine birth is theological and not independently verified.",
+            "source_ids": [
+              "ps7217_john",
+              "ps7217_wp_john"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Enduring royal name and spiritual children are different outcomes; the causal faith condition is imported.",
+            "source_ids": [
+              "ps7217_net",
+              "ps7217_john"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Royal dynastic continuity and enduring fame are conventional aspirations; the source gives no distinctive spiritual-birth forecast.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_davage"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Direct dependence on Psalm 72 is not established; the later theological assertion is not independent verification.",
+            "source_ids": [
+              "ps7217_john",
+              "ps7217_net"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The reading adds the belief mechanism retrospectively and overlaps with adjacent royal-name and blessing claims.",
+            "source_ids": [
+              "ps72_text",
+              "ps7217_john"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 72 is a prayer for the king and a king's son, associated with Solomon and closing the collection of David's prayers. Its royal ideal comprises justice for the vulnerable, peace, international tribute, agricultural fertility and enduring royal reputation. Verse 17 concludes the royal petitions; vv.18–19 praise Israel's God, and v.20 closes the collection. Davage traces the shift from royal liturgical and Solomonic framing to possible future Davidic messianic readings in the Second Temple period. Such reception deserves positive credit; it does not identify Jesus independently. Carr's abstract supports early royal material; precise layering and the earliest verse-specific manuscript evidence remain uncertain.",
+      "open_questions": [
+        "Claimant rows 131–133 checked on 2026-12-16; no linked expanded notes in these rows. Numbering and cited references preserved.",
+        "Original-language comparisons are edition-level, not a manuscript collation. The rare Hebrew verb and blessing voice admit alternatives; no full critical apparatus consulted.",
+        "Davage and Guzik HTML consulted; Carr's source is an abstract from the preceding research. Exact date of verse-level composition remains uncertain.",
+        "Pre-Christian royal/messianic reception is credited without assuming that it uniquely identifies Jesus.",
+        "Working Preacher commentary consulted through indexed excerpt, not full article.",
+        "No independent verification of the supernatural outcome was located."
+      ],
+      "key_findings": [
+        "The Hebrew permits a dynastic interpretation, which is credited.",
+        "John describes children of God, not biological children of Jesus, and adds a condition of reception or belief.",
+        "Observable Christian affiliation is not verification of supernatural birth.",
+        "The shared royal-name motif does not establish a distinct predictive unit."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 72",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+72&version=NRSVUE"
+        },
+        {
+          "reference": "John 1",
+          "url": "https://www.biblegateway.com/passage/?search=John+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The earlier prayer asks that a king's name and fame continue; the later prologue offers believers the status of children of God. A dynastic reading of the rare Hebrew verb is possible, but faith-induced spiritual birth is not specified in the psalm.",
+      "original_language": "Psalm 72:17 has yəhî šəmô (a wish that his name endure), followed by the rare verb whose consonantal and marginal readings are conventionally represented as yanin and yinnon. NET notes that the related noun can denote offspring, and reads the expression as royal name perpetuation through dynasty. The subject in the text is his name, not people believing in it. The Greek of John 1:12 has pisteuousin eis to onoma (believing in the name) and tekna theou (children of God); v.13 expressly contrasts divine birth with ordinary human generation. No equivalent faith condition or divine parentage is explicit in the Hebrew. Etymological association with offspring is a possible interpretive bridge, not proof of spiritual offspring.",
+      "interpretation": "The clauses about name and fame are parallel to longevity imagery in v.5. Dynastic perpetuation makes sense within the king-and-son setting, even if a reader takes the name as enduring renown rather than biological succession. John 1:10–13 contrasts the world's and his own people's rejection with reception by believers. The Gospel explicitly attributes birth to God. It does not cite Psalm 72:17 here. The claimant changes a wish for enduring royal identity into a causal condition of belief followed by spiritual birth.",
+      "empirical_verification": "The existence of believers and a continuing Christian tradition is observable; divine parentage as asserted in the prologue is not established by that observation. No independently specified measure of spiritual birth or divine causation is supplied. The name's survival in human memory is distinct from the claimant's causal claim.",
+      "logical_analysis": "The proposed fulfilment needs an independently justified antecedent (faith in this name) and a testable consequent (offspring). Neither is specified as such in the royal prayer. Redefining ordinary dynasty as spiritual children only after comparison with John does not establish a prediction. It overlaps with the enduring-name claim MP-117 and the growth metaphor MP-130, as well as the adjacent blessing claims; these are not independent demonstrations.",
+      "counterargument": "A Christian reading can see the king's enduring name and dynasty realized in the messianic community rather than biological children. Guzik presents the everlasting royal name as ultimately Christ's, and the Working Preacher commentary explains Johannine birth as God's gift. The semantic connection to offspring is real, making the analogy more substantial than a mere shared word. But the new-birth condition, divine parentage and identification of Jesus are supplied by the later theology, not established by the earlier prayer.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The Hebrew permits a dynastic interpretation, which is credited. Observable Christian affiliation is not verification of supernatural birth.",
+      "source_ids": [
+        "messianic",
+        "ps72_text",
+        "ps72_davage",
+        "ps72_carr",
+        "ps72_guzik",
+        "ps22_sots_dating",
+        "ps7217_heb",
+        "ps7217_net",
+        "ps7217_john",
+        "ps7217_grjohn",
+        "ps7217_wp_john"
+      ]
+    },
+    "related_claims": [
+      "MP-117",
+      "MP-129",
+      "MP-130",
+      "MP-132",
+      "MP-133",
+      "MP-160"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-132",
     "source_group": "messianic",
     "source_number": 132,
     "title": "Blessing of all peoples through Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Blessing of all peoples through Jesus.",
+    "source_claim_summary": "Catalogue row 132 claims blessing of all nations through the king, citing Psalm 72:17 and Galatians 3:8. Verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -23647,23 +23786,182 @@
         "url": "https://www.biblegateway.com/passage/?search=Galatians+3%3A8&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "translation_dependency",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Royal petition with a genuine blessing motif and possible messianic reception, not a uniquely identified forecast of Jesus's justification of Gentiles.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_davage",
+              "ps72_guzik"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The pre-Christian literary origin of the royal psalm is well supported; precise redaction and earliest surviving verse-specific manuscript evidence remain uncertain.",
+            "source_ids": [
+              "ps72_davage",
+              "ps72_carr",
+              "ps22_sots_dating"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Universal scope is stated, but blessing's nature, mechanism, recipient king and timing are not constrained to the Pauline interpretation.",
+            "source_ids": [
+              "ps7217_net",
+              "mp_ab_gal",
+              "ps7217_heb"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The proposed divine justification lacks a testable measure and universal scope has no specified completion point.",
+            "source_ids": [
+              "mp_ab_gal",
+              "ps72_text"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Gentile Christian communities are attested in Paul's letter; supernatural justification and universal blessing are not independently documented.",
+            "source_ids": [
+              "mp_ab_gal",
+              "mp_ab_paul"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The blessing motif corresponds, but its intended scope, nature and actual realization are unverified; an exhaustive outcome is not shown.",
+            "source_ids": [
+              "ps72_text",
+              "mp_ab_gal",
+              "ps7217_net"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An ideal king as source or exemplar of blessing echoes familiar Abrahamic promises without distinctive event constraints.",
+            "source_ids": [
+              "ps72_text",
+              "mp_ab_gen12",
+              "ps7217_gen22"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Paul explicitly interprets the Abrahamic scripture, not an independent observation of universal blessing; direct dependence on Psalm 72 is not established.",
+            "source_ids": [
+              "mp_ab_gal",
+              "ps7217_grgal",
+              "mp_isaac_collins_full"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Same blessing theme and Pauline evidence recur in MP-006 and MP-013; alternative translation and scope cannot be ignored.",
+            "source_ids": [
+              "ps7217_net",
+              "mp_ab_gal",
+              "ps72_text"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 72 is a prayer for the king and a king's son, associated with Solomon and closing the collection of David's prayers. Its royal ideal comprises justice for the vulnerable, peace, international tribute, agricultural fertility and enduring royal reputation. Verse 17 concludes the royal petitions; vv.18–19 praise Israel's God, and v.20 closes the collection. Davage traces the shift from royal liturgical and Solomonic framing to possible future Davidic messianic readings in the Second Temple period. Such reception deserves positive credit; it does not identify Jesus independently. Carr's abstract supports early royal material; precise layering and the earliest verse-specific manuscript evidence remain uncertain.",
+      "open_questions": [
+        "Claimant rows 131–133 checked on 2026-12-16; no linked expanded notes in these rows. Numbering and cited references preserved.",
+        "Original-language comparisons are edition-level, not a manuscript collation. The rare Hebrew verb and blessing voice admit alternatives; no full critical apparatus consulted.",
+        "Davage and Guzik HTML consulted; Carr's source is an abstract from the preceding research. Exact date of verse-level composition remains uncertain.",
+        "Pre-Christian royal/messianic reception is credited without assuming that it uniquely identifies Jesus.",
+        "Earlier registered Genesis scholarship reused; Collins HTML summary and introduction rechecked. HTR and other prior sources not independently reread in full.",
+        "No independent verification of the supernatural outcome was located."
+      ],
+      "key_findings": [
+        "Universal blessing is genuinely present in the psalm; this is stronger textual overlap than MP-131.",
+        "The NRSVUE footnote and NET notes acknowledge alternative blessing-formula readings.",
+        "Galatians 3:8 explicitly invokes Abraham; v.14 specifies a theological benefit through faith.",
+        "The same Abrahamic source and Pauline evidence recur in MP-006 and MP-013."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 72",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+72&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 12:1–9",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis%2012%3A1-9&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 22",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+22&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 3",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians%203&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalm does contain a genuine universal blessing motif, which closely resembles the Abrahamic promises. Paul explicitly invokes Abraham, not Psalm 72:17, and applies blessing to Gentile justification through faith. That establishes a theological interpretation, not independently documented universal blessing.",
+      "original_language": "The Hebrew wəyitbārəkû bô is a Hitpael form of brk with 'in/by him'. NRSVUE favors a passive reading but notes the alternative of blessing oneself by him. NET discusses reciprocal/reflexive blessing formulas and the difficulty of proving a passive sense. Psalm 72's all nations and blessing wording connects with Genesis 12:3 and especially 22:18 and 26:4. Galatians 3:8 uses ethnē and eneulogēthēsontai; the speech is explicitly addressed to Abraham. Greek passive-looking morphology does not by itself resolve the semantic debate, as the cited HTR study argues for the Genesis 12 LXX formulation.",
+      "interpretation": "The universal blessing of the king can be read in continuity with Abraham's blessing of the nations; it is not necessary to deny a messianic canonical trajectory. But Galatians 3:6–9 discusses Abraham's faith, and v.14 specifies the blessing in Christ as reception of the Spirit through faith. Verse 29 describes Christ's followers as heirs of Abraham. Paul makes an argument about Gentile inclusion without Torah observance, rather than reporting an independently measured blessing of every nation. The psalm's context also includes the king's concrete protection of the needy and just rule, not solely spiritual justification.",
+      "empirical_verification": "Paul's letter provides early evidence for Gentile Christian communities and their theology. It does not independently establish divine justification, reception of the Spirit, universal benefit or blessing across all peoples. A representative cross-national reading is weaker than an exhaustive claim; neither the outcome metric nor timeframe is specified here. No claim is made that every individual must be Christian.",
+      "logical_analysis": "The correspondence in broad blessing language is genuine. The cited NT text, however, invokes the Abrahamic promise already used for MP-006 and MP-013. Treating the same theological interpretation and blessing motif as separate independent confirmations inflates evidence. The stronger passive reading can be granted for argument without establishing the recipient, meaning, mechanism or actual occurrence of the blessing. Faith-based justification is a doctrinal interpretation, not an independently measured causal outcome.",
+      "counterargument": "Guzik expressly relates the royal blessing to both Davidic and Abrahamic promises. Collins argues in his scholarly Christian defense of Galatians 3:16 that Genesis 22:18 refers to an individual messianic offspring and draws on Psalm 72:17. This supports a serious canonical reading of the king as mediator of the Abrahamic blessing rather than an arbitrary verbal match. Even granting it, Galatians 3:8 is an interpretation of the promise to Abraham, and neither its divine justification claim nor its universal scope is independently established as an event. Collins's argument concerns v.16 in particular, not a direct quotation of Psalm 72 in v.8.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. Universal blessing is genuinely present in the psalm; this is stronger textual overlap than MP-131. Galatians 3:8 explicitly invokes Abraham; v.14 specifies a theological benefit through faith.",
+      "source_ids": [
+        "messianic",
+        "ps72_text",
+        "ps72_davage",
+        "ps72_carr",
+        "ps72_guzik",
+        "ps22_sots_dating",
+        "ps7217_heb",
+        "ps7217_net",
+        "mp_ab_gen12",
+        "mp_ab_gal",
+        "mp_ab_net12",
+        "mp_ab_lxx",
+        "mp_ab_paul",
+        "mp_isaac_collins_full",
+        "ps7217_gen22",
+        "ps7217_grgal",
+        "ps7217_john",
+        "ps72_jn12",
+        "ps7217_ps118",
+        "ps7217_rev"
+      ]
+    },
+    "related_claims": [
+      "MP-006",
+      "MP-013",
+      "MP-129",
+      "MP-131",
+      "MP-133"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-133",
     "source_group": "messianic",
     "source_number": 133,
     "title": "All nations acclaim Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: All nations acclaim Jesus.",
+    "source_claim_summary": "Catalogue row 133 claims that all nations would call the king blessed, citing Psalm 72:17, John 12:13 and Revelation 5:8–12. Verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -23681,16 +23979,166 @@
         "url": "https://www.biblegateway.com/passage/?search=Revelation+5%3A8-12&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "scope_expansion",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The text is a royal wish; messianic reception is plausible, but a specific forecast of the Jerusalem welcome or heavenly event is not established.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_davage"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The pre-Christian literary origin of the royal psalm is well supported; precise redaction and earliest surviving verse-specific manuscript evidence remain uncertain.",
+            "source_ids": [
+              "ps72_davage",
+              "ps72_carr",
+              "ps22_sots_dating"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "All nations are named as a scope but no independently constrained Jesus-specific occasion or timing is given.",
+            "source_ids": [
+              "ps7217_heb",
+              "ps72_jn12",
+              "ps7217_rev"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Universal acclaim is observable in principle; an open-ended or heavenly realization supplies no independently justified historical completion test.",
+            "source_ids": [
+              "ps72_text",
+              "ps7217_rev"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "A crowd is reported in John; the universal acclamation in Revelation is visionary and not independently documented as an event.",
+            "source_ids": [
+              "ps72_jn12",
+              "ps7217_rev",
+              "ps7217_wp_rev"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "A festival crowd and the heavenly worshippers in cited verses do not establish all nations acclaiming Jesus; v.13 is a vision of universal praise.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_jn12",
+              "ps7217_rev"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "International acclaim is a conventional ideal of royal praise; no distinctive public event is prospectively specified.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_davage"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John explicitly echoes Psalm 118, and Revelation uses theological worship imagery; direct dependence on Psalm 72 and the historical crowd details remain uncertain.",
+            "source_ids": [
+              "ps7217_ps118",
+              "ps72_jn12",
+              "ps7217_rev"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The claim shifts from local to universal or visionary acclaim and shares source and evidence with other catalogue claims.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_jn12",
+              "ps7217_rev"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 72 is a prayer for the king and a king's son, associated with Solomon and closing the collection of David's prayers. Its royal ideal comprises justice for the vulnerable, peace, international tribute, agricultural fertility and enduring royal reputation. Verse 17 concludes the royal petitions; vv.18–19 praise Israel's God, and v.20 closes the collection. Davage traces the shift from royal liturgical and Solomonic framing to possible future Davidic messianic readings in the Second Temple period. Such reception deserves positive credit; it does not identify Jesus independently. Carr's abstract supports early royal material; precise layering and the earliest verse-specific manuscript evidence remain uncertain.",
+      "open_questions": [
+        "Claimant rows 131–133 checked on 2026-12-16; no linked expanded notes in these rows. Numbering and cited references preserved.",
+        "Original-language comparisons are edition-level, not a manuscript collation. The rare Hebrew verb and blessing voice admit alternatives; no full critical apparatus consulted.",
+        "Davage and Guzik HTML consulted; Carr's source is an abstract from the preceding research. Exact date of verse-level composition remains uncertain.",
+        "Pre-Christian royal/messianic reception is credited without assuming that it uniquely identifies Jesus.",
+        "Working Preacher commentary consulted through indexed excerpt, not full article.",
+        "The exact crowd composition, historicity and any direct dependence on Psalm 72 remain uncertain."
+      ],
+      "key_findings": [
+        "The psalm explicitly wishes for international acclaim; the general motif is present.",
+        "John 12 describes a festival crowd and echoes Psalm 118:26, not an independently documented gathering of every nation.",
+        "Revelation 5:8–12 distinguishes the heavenly worshippers from people redeemed out of nations; v.13 extends the vision to all creation.",
+        "A future or heavenly fulfilment remains unverified, not disproved by lack of historical documentation."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 72",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+72&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John+12&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 118",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+118&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 5",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+5&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalm wishes for international acclamation of the king. John reports a festival crowd acclaiming Jesus in Jerusalem; Revelation depicts heavenly worship and redemption of people from nations. Neither passage documents the claimed universal historical acclamation.",
+      "original_language": "The final Hebrew verb yə'aššərûhû, from 'šr, expresses pronouncing him happy or blessed; it differs from brk in the preceding blessing formula. The NRSVUE renders this as pronouncing him happy. John 12:13 uses a blessing acclamation echoing Psalm 118:26 and adds king of Israel. Revelation 5 uses blessing and praise language in an apocalyptic song. Similar praise does not establish lexical identity or direct dependence on Psalm 72.",
+      "interpretation": "John 12:12–13 situates the event among people attending the festival in Jerusalem, not representatives proven to encompass all nations. The quoted acclamation corresponds to Psalm 118:26; the subsequent donkey scene cites a separate prophetic passage. Revelation 5:8–12 depicts living creatures, elders and angels praising the Lamb; the redeemed are described as drawn from every tribe, language, people and nation. Being drawn from nations is not identical to all nations themselves acclaiming him. Verse 13, outside the claimant's cited range, does depict universal creaturely praise, but remains part of the visionary narrative. This wider context strengthens theological correspondence while not supplying independent historical verification.",
+      "empirical_verification": "The Johannine account is textual evidence of a reported public welcome; its exact historical details and crowd composition were not independently verified here. Revelation is evidence for Christian apocalyptic belief and worship imagery, not independent documentation that all nations acclaimed Jesus. Present worship by people in many nations would demonstrate spread of a religion, not necessarily every nation's acclamation, and is not the event cited by the claimant.",
+      "logical_analysis": "Distinguish a local crowd, people selected from various nations, and all nations as a whole. Moving between those groups changes the scope of the material claim. An eschatological completion may be a valid theological expectation, but an anticipated or visionary event is not a verified historical fulfilment. John 12's Psalm 118 acclamation also belongs to the evidence family of MP-158; the universal royal homage overlaps MP-129 and blessing overlaps MP-132. Neither the repeated source verse nor the reused report warrants independent probability multiplication.",
+      "counterargument": "A Christian inaugurated-and-future kingdom reading can treat the Jerusalem crowd as a representative beginning, the redeemed from every nation as the kingdom's expansion, and Revelation 5:13 as the ultimate worship of all creation. Guzik explicitly presents Psalm 72 as a hope of the perfect kingdom; Working Preacher treats Revelation's scene as a theological vision of allegiance to the Lamb rather than imperial power. This is a coherent reading of canonical hope, but it does not demonstrate completed universal acclamation in the cited historical event. The vision's theological truth is distinct from verification of its imagery as a publicly documented event.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The psalm explicitly wishes for international acclaim; the general motif is present. Revelation 5:8–12 distinguishes the heavenly worshippers from people redeemed out of nations; v.13 extends the vision to all creation.",
+      "source_ids": [
+        "messianic",
+        "ps72_text",
+        "ps72_davage",
+        "ps72_carr",
+        "ps72_guzik",
+        "ps22_sots_dating",
+        "ps7217_heb",
+        "ps7217_net",
+        "ps72_jn12",
+        "ps7217_ps118",
+        "ps7217_rev",
+        "ps7217_wp_rev"
+      ]
+    },
+    "related_claims": [
+      "MP-117",
+      "MP-129",
+      "MP-131",
+      "MP-132",
+      "MP-158"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-134",
