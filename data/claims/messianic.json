@@ -23237,7 +23237,7 @@
     "source_group": "messianic",
     "source_number": 129,
     "title": "Distinguished visitors pay homage to Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Distinguished visitors pay homage to Jesus.",
+    "source_claim_summary": "Catalogue row 129 asserts that great persons would visit Jesus, citing Psalm 72:10–11 and Matthew 2:1–11. Row verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -23251,23 +23251,183 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A1-11&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "scope_expansion",
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "speculative_identification"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The original verses are wishes for a king's international tribute and allegiance. A later pre-Christian messianic reception is plausible, but a prediction of visitors to a future infant is not established.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_davage",
+              "ps72_guzik"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Pre-Christian origin of the royal psalm is well supported by its literary history; precise dates of individual layers and earliest verse-specific manuscript evidence remain uncertain.",
+            "source_ids": [
+              "ps72_davage",
+              "ps72_carr",
+              "ps22_sots_dating"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The source identifies kings of specified regions and all nations serving the king; the catalogue broadens this to great persons visiting. It does not specify infancy, magi, Bethlehem or a star.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_heb10",
+              "ps72_mt2"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Tribute from named kings and service by nations are observable in principle, but the narrowed visit criterion is not independently justified by the royal prayer.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_mt2"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew reports the Magi episode; no independent confirmation of the specific visit, gifts or identities is established in the sources consulted.",
+            "source_ids": [
+              "ps72_mt2",
+              "ps72_williams"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Homage and gifts correspond, but Matthew calls the visitors magi rather than kings, names none of the psalm's regions and does not report universal royal submission.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_mt2",
+              "ps72_grmt",
+              "ps72_williams"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Foreign homage and gifts fit familiar royal conventions and the literary precedent of Solomon. The narrower visitor claim supplies no distinctive prior constraints.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_kings10",
+              "ps72_poverty"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Psalm 72, Isaiah 60 and Solomon's story are plausible intertexts for Matthew. Direct exclusive dependence and the causal history of any visit remain uncertain.",
+            "source_ids": [
+              "ps72_davage",
+              "ps72_wp",
+              "ps72_mt2",
+              "ps72_isa60",
+              "ps72_kings10"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The narrowed label omits specified kings and universal allegiance. Later royal identification of the magi cannot independently verify the source's conditions.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_mt2",
+              "ps72_williams",
+              "ps72_powell"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 72 is a royal prayer for the king and a king's son, associated with Solomon by its superscription and with David's prayers by v.20. It asks for just governance, defense of the poor, peace, dominion, tribute, agricultural fertility and enduring royal reputation (vv.1–17), followed by a doxology and collection-ending colophon. Davage discusses how the headings and colophon frame an earlier royal poem as David's prayer for Solomon and, in the kingless Second Temple period, as a potential prayer for a future Davidic king. This is a genuine pre-Christian interpretive possibility: parallels in the Psalms of Solomon show a broader messianic reception of this royal ideology, not a pre-event identification of Jesus or a precise forecast of the events claimed here. The exact author, composition layers and occasion remain disputed. Carr's abstract identifies early pre-exilic material; the 2024 study discusses a proposed seventh-century core and Assyrian coronation-hymn comparisons. These are historical hypotheses rather than a settled date. Davage reports that Psalm 72 is not preserved in the extant Dead Sea Scrolls; the psalm's pre-Christian literary setting is well supported, but no verse-specific dated manuscript was independently examined.",
+      "open_questions": [
+        "Claimant rows 129–130 inspected on 2026-12-16; no linked expanded note in either row. The original cited references remain intact.",
+        "NRSVUE chapters retrieved individually. Hebrew/Greek edition-level comparisons only; no manuscript collation.",
+        "Davage and the 2024 study consulted in relevant HTML sections; Carr accessed through publisher abstract. Earlier royal-liturgical use and exact redaction chronology remain disputed.",
+        "Christian messianic reception is credited as a genuine alternative to a solely Solomonic reading; it does not settle the specificity or historicity of either claim.",
+        "Powell and Williams consulted through publisher abstracts; the Working Preacher commentary's citations to Brown and other works were not independently consulted.",
+        "No independent historical evidence identifying the magi or establishing their precise rank, origins, number or visit. Direct dependence on a particular scriptural source remains unresolved."
+      ],
+      "key_findings": [
+        "Psalm 72:10–11 prays for tribute by kings of Tarshish, the islands, Sheba and Seba, and service by all kings and nations.",
+        "Matthew calls the visitors magi from the east; it supplies neither royal titles nor their number, exact origins or identities.",
+        "The gifts and homage provide a genuine literary/thematic correspondence, but not the complete geopolitical conditions of the psalm.",
+        "The royal imagery had pre-Christian messianic reception; that fact does not establish a prediction of the particular Matthean visit."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 72",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+72&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 2",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+2&version=NRSVUE"
+        },
+        {
+          "reference": "1 Kings 10",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+10&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 60",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+60&version=NRSVUE"
+        }
+      ],
+      "text_summary": "A prayer for international allegiance and tribute to the ideal king is applied to Matthew's account of magi bringing gifts to Jesus. The catalogue's great-person formulation is broader and less demanding than the cited source.",
+      "original_language": "Psalm 72:10 names melākîm, kings, with tribute/gift language (minḥâ and ʾeškār); v.11 expands to all kings and nations rendering homage and service. The verbs occur within a prayer, for which the NRSVUE uses optative English wording; future-indicative translations do not alone establish an oracle. Matthew 2:1 instead uses magoi and explicitly labels Herod basileus, king. Magoi can denote eastern religious specialists or astrologers; their social rank and role are debated, and Powell challenges the conventional wise-men label. Matthew uses homage language, but it does not promote them to kings. The words are compared at edition level; there is no manuscript collation or claim that magi could never hold a royal office.",
+      "interpretation": "The source's explicit royal and international setting matters: tribute is linked with dominion (vv.8–11) and the king's rescue of vulnerable people (vv.12–14). The queen of Sheba's visit and gifts to Solomon in 1 Kings 10 provide a closer narrative analogue for named royal homage; this is a literary comparison, not independent proof of the queen's historicity or an assertion that Solomon fulfilled every universal condition. Isaiah 60's nations, kings and gifts of gold and frankincense are another possible background to Matthew. Matthew 2 explicitly quotes a Bethlehem prophecy, not Psalm 72; its magi bring gold, frankincense and myrrh, and the reigning king Herod is hostile rather than submissive. The narrative therefore gives representative homage, not a report of all rulers submitting to Jesus. The source does not require the royal gifts to be presented in infancy. The claimant's label does not explicitly insist that the visitors were kings, but that is precisely the loss of specificity from the cited psalm.",
+      "empirical_verification": "The Magi visit appears in Matthew's distinctive infancy narrative; Williams identifies it as unique in the Bible. No independently corroborating contemporary record of the visit, identities, number, country of origin or gifts was established in this review. A narrative report is evidence that the author presents the episode, not proof that the episode was invented or that every detail is historical. The three visitors and royal status belong to later reception, not explicit Matthean data. Williams dates an established royal identification by the beginning of the sixth century, while acknowledging uncertainty about when it first arose. The historicity of the specific visit remains uncertain.",
+      "logical_analysis": "Under a literal royal-tribute reading, the outcome must involve the specified kinds of donors and broad service of the nations; an account of unnamed visitors with gifts is only partial correspondence. Under a symbolic reading, the visitors may represent Gentiles and the later worldwide reception of Jesus. That is a coherent literary claim, but it requires a different success condition and cannot be substituted retrospectively as independent evidence of a concrete prior prediction. The tribute motif is already present in royal tradition and available to a Gospel author. Plausible scriptural influence does not establish that Matthew fabricated an event or copied a single verse directly. The broader question of universal acclamation recurs in MP-133 and should not be counted independently on the strength of the same royal ideal.",
+      "counterargument": "Guzik, drawing on Kidner, argues that the scope and enduring nature of the royal reign exceed an ordinary king and legitimately point toward a Messiah. Davage independently discusses pre-Christian reception of the royal ideology and the impact of the loss of monarchy. The Working Preacher commentary interprets the magi as representative Gentiles, anticipating the nations' homage and the Gospel's wider mission; it expressly recognizes that the royal titles and the number three are later tradition. This is a serious Christian reading without the need to identify the visitors as literal kings. It supports canonical thematic correspondence, not an independently specified prediction that magi would visit an infant, nor completed worldwide royal submission. A messianic reading and uncertainty about predictive evidential value can coexist.",
+      "conclusion": "Interpretive extension; fulfillment not demonstrated; evidential value not established. The royal-homage and gift motif and possible pre-Christian messianic horizon are positively credited. The identity of the visitors, scope of service, and independent verification of the episode do not establish the narrower predictive claim.",
+      "source_ids": [
+        "messianic",
+        "ps72_text",
+        "ps72_davage",
+        "ps72_poverty",
+        "ps72_carr",
+        "ps72_guzik",
+        "ps22_sots_dating",
+        "ps72_mt2",
+        "ps72_kings10",
+        "ps72_isa60",
+        "ps72_heb10",
+        "ps72_grmt",
+        "ps72_wp",
+        "ps72_williams",
+        "ps72_powell"
+      ]
+    },
+    "related_claims": [
+      "MP-130",
+      "MP-131",
+      "MP-132",
+      "MP-133",
+      "MP-052",
+      "MP-316"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-130",
     "source_group": "messianic",
     "source_number": 130,
     "title": "Grain imagery linked to Jesus' death",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Grain imagery linked to Jesus' death.",
+    "source_claim_summary": "Catalogue row 130 claims that a grain of wheat would fall into the ground, citing Psalm 72:16 and John 12:24–25. The catalogue associates the image with Jesus' death. Row verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -23281,16 +23441,162 @@
         "url": "https://www.biblegateway.com/passage/?search=John+12%3A24-25&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "unwarranted_analogy_extension",
+        "selective_correspondence",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The verse wishes for agricultural abundance and flourishing people under the ideal king. No independently supported prediction of a messiah's death is present.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_poverty",
+              "ps72_davage"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Pre-Christian origin of the royal psalm is well supported by its literary history; precise dates of individual layers and earliest verse-specific manuscript evidence remain uncertain.",
+            "source_ids": [
+              "ps72_davage",
+              "ps72_carr",
+              "ps22_sots_dating"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The psalm describes grain on mountain tops and fruitfulness, not a single grain falling, dying or a future person's death.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_heb16",
+              "ps72_jn12",
+              "ps72_grjn"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Agricultural yield is testable in principle; the psalm supplies no independently justified future test about Jesus' death or its spiritual consequences.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_jn12"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Jesus' execution is historically well supported; the criterion credits that basic event, not the exact reported saying or supernatural significance.",
+            "source_ids": [
+              "ps35_trial",
+              "ps72_jn12"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "John's grain falls and dies to produce fruit; the psalm describes existing or desired abundant grain. Only the broad grain/fruitfulness motif overlaps.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_jn12",
+              "ps72_heb16",
+              "ps72_grjn"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Grain growth and fruitfulness are familiar agricultural observations. The royal prayer does not supply a distinctive prospective death prediction.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_poverty",
+              "ps72_jn12"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John's metaphor is a theological application of agricultural imagery; no direct dependence on Psalm 72:16 or deliberate staging of death is established.",
+            "source_ids": [
+              "ps72_jn12",
+              "ps72_davage",
+              "ps72_text"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The claim imports falling and dying from the Gospel and treats a shared image as a specific forecast; the royal agricultural context is not accounted for.",
+            "source_ids": [
+              "ps72_text",
+              "ps72_jn12",
+              "ps72_poverty",
+              "ps72_net"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 72 is a royal prayer for the king and a king's son, associated with Solomon by its superscription and with David's prayers by v.20. It asks for just governance, defense of the poor, peace, dominion, tribute, agricultural fertility and enduring royal reputation (vv.1–17), followed by a doxology and collection-ending colophon. Davage discusses how the headings and colophon frame an earlier royal poem as David's prayer for Solomon and, in the kingless Second Temple period, as a potential prayer for a future Davidic king. This is a genuine pre-Christian interpretive possibility: parallels in the Psalms of Solomon show a broader messianic reception of this royal ideology, not a pre-event identification of Jesus or a precise forecast of the events claimed here. The exact author, composition layers and occasion remain disputed. Carr's abstract identifies early pre-exilic material; the 2024 study discusses a proposed seventh-century core and Assyrian coronation-hymn comparisons. These are historical hypotheses rather than a settled date. Davage reports that Psalm 72 is not preserved in the extant Dead Sea Scrolls; the psalm's pre-Christian literary setting is well supported, but no verse-specific dated manuscript was independently examined.",
+      "open_questions": [
+        "Claimant rows 129–130 inspected on 2026-12-16; no linked expanded note in either row. The original cited references remain intact.",
+        "NRSVUE chapters retrieved individually. Hebrew/Greek edition-level comparisons only; no manuscript collation.",
+        "Davage and the 2024 study consulted in relevant HTML sections; Carr accessed through publisher abstract. Earlier royal-liturgical use and exact redaction chronology remain disputed.",
+        "Christian messianic reception is credited as a genuine alternative to a solely Solomonic reading; it does not settle the specificity or historicity of either claim.",
+        "Meaning of the rare Hebrew noun remains uncertain; no full critical apparatus consulted. A small-quantity translation would not resolve the missing actions.",
+        "Exact historicity of John's speech and any particular intertextual dependence on Psalm 72:16 are not established."
+      ],
+      "key_findings": [
+        "Psalm 72:16 requests abundant grain and prosperity; it does not describe a grain falling into the ground or dying.",
+        "John 12:24 explicitly develops a single grain's death and fruit-bearing into an analogy in the context of Jesus' approaching death and discipleship.",
+        "The rare Hebrew noun is disputed; even a small-quantity or handful translation does not supply a fall or death.",
+        "The execution is historically well supported, but the shared agricultural imagery does not demonstrate a prior prediction."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 72",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+72&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John+12&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The source concerns fertile land and flourishing cities under an ideal king. The Gospel uses a different agricultural analogy for fruitful death; the claimant supplies the falling and dying from the later passage rather than the psalm.",
+      "original_language": "Psalm 72:16 opens with yəhî pissat-bar, a wish for grain in the land. Pissat is a rare noun (NET notes it occurs only here); translations differ between abundance and a small amount or handful. Bar denotes grain, not necessarily a specifically identified single wheat kernel. The imagery describes growth on mountain tops and the flourishing of fruit and inhabitants, without a verb for falling or dying. John 12:24 uses kokkos tou sitou, a grain of wheat, pesōn, having fallen, and apothanē, dies, with a conditional comparison between remaining alone and bearing much fruit. Neither the Hebrew ambiguity nor the shared agricultural subject establishes lexical identity of the actions. A figurative saying should not be treated as a literal botanical claim about germination.",
+      "interpretation": "Verse 16 connects with the psalm's opening wish for prosperity (v.3), rain (v.6), flourishing righteousness and peace (v.7), and benefits of just rule. The 2024 study explicitly relates the grain, fruit and grass imagery to fertility and agricultural productivity during a just king's reign. John 12:20–26 situates Jesus' analogy after Greeks seek him and his statement about the hour of glorification; the surrounding discourse connects the loss of life with discipleship and Jesus' coming death. It is not introduced as a quotation or fulfillment of Psalm 72. Both passages can be understood as images of beneficial abundance, but the mechanisms differ: prosperity under royal rule versus death and subsequent fruitfulness. The psalm's difficult noun may invite a reading of small beginnings yielding abundance; it still does not specify death of the seed or a royal savior.",
+      "empirical_verification": "The historical execution of Jesus is positively credited, consistent with the earlier Passion assessments. The historicity of the precise Johannine speech, the identification of Jesus as a grain, and any supernatural causation of later religious growth are separate matters. The existence of followers after his death does not independently establish a causal supernatural mechanism or a specific prior forecast. No historical data on agricultural fulfillment in a particular reign are supplied or necessary to identify the mismatch with the catalogue's death claim.",
+      "logical_analysis": "A shared image is insufficient to identify a prior prediction. The earlier verse supplies grain and abundance, while the later text supplies a single seed, falling, death and conditional fruitfulness. The omitted actions are material to the catalogue's stated claim. An independently grounded typological association may still have literary value, but an interpretation generated by comparing the later story to the earlier image cannot alone establish predictive specificity. The broad theme of growth after Jesus' death overlaps with MP-131's claimed spiritual offspring; that later claim has its own source verse and must be assessed separately without assuming independence of the evidence.",
+      "counterargument": "A Christian canonical reading can relate the prosperous reign of the ideal Davidic king to the fruitfulness of Jesus' death and the spread of his followers. Guzik's commentary treats the psalm's royal vision as ultimately messianic; Davage describes the interpretive shift toward a future king. The rare noun also permits the traditional handful-of-grain translation, which can evoke growth from small beginnings. That is a plausible theological analogy between the two passages, not a demonstration that the psalm predicted a grain would fall or die. John supplies those actions explicitly. The source's agricultural context need not be denied for a typological application, but the application must not be presented as a verified specific forecast.",
+      "conclusion": "Interpretive extension; fulfillment not demonstrated; evidential value not established. The historical death and general agricultural imagery are credited, but the prior verse contains no falling or dying seed and no independently identifiable prediction of Jesus' death.",
+      "source_ids": [
+        "messianic",
+        "ps72_text",
+        "ps72_davage",
+        "ps72_poverty",
+        "ps72_carr",
+        "ps72_guzik",
+        "ps22_sots_dating",
+        "ps72_jn12",
+        "ps72_heb16",
+        "ps72_grjn",
+        "ps72_net",
+        "ps35_trial"
+      ]
+    },
+    "related_claims": [
+      "MP-129",
+      "MP-131",
+      "MP-132",
+      "MP-133",
+      "MP-272"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-131",
