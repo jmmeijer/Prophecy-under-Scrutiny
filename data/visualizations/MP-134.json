@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-134",
+  "figures": [
+    {
+      "id": "mp-134-psalm-quotation-comparison",
+      "section": "original_language",
+      "title": "From ancestral instruction to kingdom mysteries",
+      "caption": "The shared first line is real. Matthew's second line and narrative setting give the quotation a new emphasis; the earlier psalm itself identifies its content as received tradition.",
+      "description": "Compare Hebrew Psalm 78, its ancient Greek translation, the Markan parallel and Matthew's explicit quotation; distinguish reuse from historical event dependence.",
+      "source_ids": [
+        "exbatch_ps",
+        "ps78_heb",
+        "ps78_lxx",
+        "ps78_grmt13",
+        "ps78_mt13",
+        "ps78_mark4",
+        "ps78_sim"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Text",
+        "Teaching and content",
+        "Evidential distinction"
+      ],
+      "rows": [
+        [
+          "Psalm 78:1–8 (Hebrew context)",
+          "Speaker intends to teach using comparison and ancient riddles; ancestral history",
+          "First-person introduction followed by the instruction itself"
+        ],
+        [
+          "LXX Psalm 77:2–4",
+          "Plural parables; riddles from the beginning; things received from ancestors",
+          "Ancient translation supports first-line verbal correspondence"
+        ],
+        [
+          "Mark 4:33–34",
+          "Public parables and private explanation",
+          "Parallel teaching report without Psalm 78 fulfilment quotation"
+        ],
+        [
+          "Matthew 13:34–35",
+          "Parables; hidden things since the foundation",
+          "Explicit reuse of Psalm 78, adapting second clause; no proof that teaching was invented"
+        ],
+        [
+          "MP-135: Psalm 78:2 / Matthew 7:29",
+          "Same source verse; audience perceives authority",
+          "Additional predicate not explicit in psalm; not an independent forecast"
+        ]
+      ]
+    }
+  ]
+}

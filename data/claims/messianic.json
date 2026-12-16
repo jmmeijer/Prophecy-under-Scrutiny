@@ -24145,7 +24145,7 @@
     "source_group": "messianic",
     "source_number": 134,
     "title": "Jesus teaches by means of parables",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus teaches by means of parables.",
+    "source_claim_summary": "Catalogue row 134 claims that he would teach in parables, citing Psalm 78:1–2 and Matthew 13:34–35. Row verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -24159,23 +24159,184 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+13%3A34-35&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "First-person teaching intention fulfilled within the psalm itself; no independently supported future messianic teacher identified.",
+            "source_ids": [
+              "exbatch_ps",
+              "ps78_heb",
+              "ps78_bodner"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Pre-Christian origin of the historical psalm is well supported by its literary setting and ancient translation tradition. The indexed scroll inventory lists portions of Psalm 78, including v.1, but does not establish a dated surviving fragment of v.2; exact composition date and earliest verse-specific witness remain uncertain.",
+            "source_ids": [
+              "ps78_bodner",
+              "ps78_dss",
+              "ps78_lxx"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "A figurative teaching method is specified, but no second speaker, distinctive story, occasion or Jesus-specific condition.",
+            "source_ids": [
+              "exbatch_ps",
+              "ps78_heb",
+              "ps78_mt13"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Teaching in parables is observable, but no independently justified future candidate or failure conditions follow from the first-person instruction.",
+            "source_ids": [
+              "exbatch_ps",
+              "ps78_mt13"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The general practice of parabolic teaching is historically credible across early Jesus traditions; exact speech and divine revelation are not thereby verified.",
+            "source_ids": [
+              "ps78_klopp",
+              "ps78_zimm",
+              "ps78_mark4",
+              "ps78_mt13"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Teaching method corresponds, but the referent and inherited historical content differ from Matthew's hidden kingdom knowledge; no prior Jesus-specific forecast.",
+            "source_ids": [
+              "exbatch_ps",
+              "ps78_lxx",
+              "ps78_mt13"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Figurative teaching is already attested in ancient literature, including Nathan and Jotham; no distinctive forecast.",
+            "source_ids": [
+              "ps78_nathan",
+              "ps78_jotham",
+              "ps78_klopp"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Matthew explicitly quotes and adapts Psalm 78; his use of the text is dependent, while historical teaching may be genuine and not deliberately staged.",
+            "source_ids": [
+              "ps78_mt13",
+              "ps78_lxx",
+              "ps78_grmt13",
+              "ps78_sim",
+              "ps78_mark4"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Retrospective referent change and adaptation of the second line, with overlapping teaching claims and shared Gospel evidence.",
+            "source_ids": [
+              "exbatch_ps",
+              "ps78_mt13",
+              "ps78_mark4"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 78 is an Asaphic maskil and historical-didactic psalm. Its speaker asks Israel to hear his instruction, then recounts received ancestral traditions to encourage fidelity and prevent repetition of past rebellion. Verses 3–8 specify the audience, content and pedagogical objective; the ensuing narrative surveys Egypt, wilderness, disobedience, divine response and the election of Judah and David. Bodner places it among historical psalms; the exact author, setting and date are debated and are not necessary to identify the first-person instructional genre. The attribution to Asaph is not independently verified authorship. The pre-Christian origin of the psalm is supported by its transmission and literary context; the scroll inventory lists v.1 and other fragments, not v.2 in the consulted extract.",
+      "open_questions": [
+        "Catalogue rows 134–135 inspected 2026-12-16; no row-linked expanded notes. Original references retained.",
+        "NRSVUE Psalm 78, Matthew 13 and 7, Mark 4 and 1 consulted; Hebrew and Greek edition-level comparison, not manuscript collation.",
+        "Bodner and Sim publisher abstracts; Kloppenborg publisher introduction; Christian typological and authority commentaries through indexed excerpts; Blomberg and Turner cited secondhand by the 2015 article.",
+        "No exact composition date or dated verse-2 manuscript independently established. The ancient Greek text is an edition, not itself a dated manuscript.",
+        "Exact sayings, manuscript variants and causation of the historical teaching practice not independently established."
+      ],
+      "key_findings": [
+        "The Hebrew is a first-person announcement of instruction and the psalm immediately proceeds to teach.",
+        "Matthew explicitly quotes the earlier psalm; the first line closely follows LXX while the second changes the wording and emphasis.",
+        "Jesus' use of parables is historically credible; literary dependence of the quotation is not proof of invention of the practice.",
+        "Pre-Christian literary examples establish that teaching through figurative stories was not a uniquely identifying prediction."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 78",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+78&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 13",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+13&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 4",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+4&version=NRSVUE"
+        },
+        {
+          "reference": "2 Samuel 12",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+12&version=NRSVUE"
+        },
+        {
+          "reference": "Judges 9",
+          "url": "https://www.biblegateway.com/passage/?search=Judges+9&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalmist announces his own instruction using ancient inherited traditions. Matthew explicitly applies the first-person speech to Jesus, retaining the teaching motif but recasting the second clause as disclosure of hidden knowledge. Jesus' use of parables is historically credible without establishing a prediction about him.",
+      "original_language": "The Hebrew verbs eptĕḥah and abbiʿah are first-person singular cohortative forms, expressing the speaker's intention. Mashal is singular and can cover comparison, proverbial teaching or figurative speech; hidot is plural, referring to riddles or enigmatic sayings; minni-qedem denotes ancient times. LXX Psalm 77:2 has a plural parabolais and renders the second line with phthengxomai problēmata ap' archēs (uttering problems/riddles from the beginning). Matthew 13:35 reproduces the first Greek line closely but uses ereuxomai kekrymmena apo katabolēs, proclaiming hidden things since the foundation. This is a material shift in expression, reinforced by the psalm's following verses about already received knowledge. Hebrew qedem can have broad temporal force; the difference is contextual, not a claim that the Hebrew cannot ever mean beginning. NRSVUE notes textual variants in Matthew's formula; edition-level evidence only.",
+      "interpretation": "The original speaker immediately performs the announced act through historical instruction. No explicit messianic title, future second speaker, date or distinctive future parable occurs. In Matthew 13, Jesus teaches the crowds figuratively and gives disciples explanations; the chapter links understanding to the mysteries of the kingdom and invokes Isaiah 6 as well as Psalm 78. The Gospel's Psalm quotation is explicit evidence of literary reuse in the narrator's presentation. The first clause corresponds in teaching method; the second shifts from inherited ancient tradition to disclosure of secrets. Mark 4:33–34 already describes public parables and private explanation, without Psalm 78's fulfilment formula. Under the mainstream view of Matthew's use of Mark, these parallels are not fully independent accounts. That does not establish that the teaching itself was invented or that Jesus intentionally enacted Psalm 78.",
+      "empirical_verification": "Parabolic teaching is strongly characteristic of the surviving Jesus tradition, attested throughout the Synoptic material and other early Christian texts discussed by Kloppenborg. Zimmermann cautions against reducing remembered parables to an unqualified reconstruction of the historical speaker. The basic practice is historically credible and is credited positively; exact utterances, the scope of the generalization about public teaching and supernatural disclosure are less secure. No independent verification of divine revelation is supplied by the narrative's explicit fulfilment formula.",
+      "logical_analysis": "An announcement of the speaker's imminent instruction is not an independently constrained forecast of another teacher centuries later. The passage itself already supplies a case of its stated teaching method. Nathan's ewe-lamb story and Jotham's trees provide pre-Christian scriptural comparators; one need not demonstrate the historicity of those ancient episodes to establish the existence of the literary form. Jesus may use the method distinctively, but the psalm predicts no particular new story, doctrine, hearer or occasion. Explicit textual dependence of Matthew's quotation on Psalm 78 is established; dependence of the historical event itself remains unproved. MP-135 uses the same introductory verse and MP-171 uses the same Matthean discourse, so independent evidence cannot simply be multiplied.",
+      "counterargument": "A serious Christian reading need not deny the original speaker or historical genre. Waltke explicitly understands Asaph's teaching of his own generation as a pattern brought to fullness by Christ. The 2015 article describes Matthew's application as indirect typology, citing Blomberg and Turner. The NABRE note also recognizes the historical teaching context while explaining Matthew's application. These approaches recognize canonical continuity in teaching through comparison and divine disclosure. They do not independently establish a pre-event, Jesus-specific prediction or demonstrate that supernatural foreknowledge produced the correspondence. The explicit fulfilment formula is evidence for Matthew's interpretation, not by itself a verification of that interpretation.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The Hebrew is a first-person announcement of instruction and the psalm immediately proceeds to teach. Jesus' use of parables is historically credible; literary dependence of the quotation is not proof of invention of the practice.",
+      "source_ids": [
+        "messianic",
+        "exbatch_ps",
+        "ps78_heb",
+        "ps78_lxx",
+        "ps78_bodner",
+        "ps78_dss",
+        "ps78_nabre",
+        "ps78_mt13",
+        "ps78_grmt13",
+        "ps78_typology",
+        "ps78_waltke",
+        "ps78_klopp",
+        "ps78_zimm",
+        "ps78_mark4",
+        "ps78_nathan",
+        "ps78_jotham",
+        "ps78_sim"
+      ]
+    },
+    "related_claims": [
+      "MP-135",
+      "MP-171",
+      "MP-113"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-135",
     "source_group": "messianic",
     "source_number": 135,
     "title": "Jesus teaches divine wisdom authoritatively",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus teaches divine wisdom authoritatively.",
+    "source_claim_summary": "Catalogue row 135 claims speaking God's wisdom with authority, citing Psalm 78:2 and Matthew 7:29. Row verified 2026-12-16; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -24189,16 +24350,165 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A29&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "scope_expansion",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The psalmist announces present instruction, not a future teacher's authority.",
+            "source_ids": [
+              "exbatch_ps",
+              "ps78_heb",
+              "ps78_bodner"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Pre-Christian origin of the historical psalm is well supported by its literary setting and ancient translation tradition. The indexed scroll inventory lists portions of Psalm 78, including v.1, but does not establish a dated surviving fragment of v.2; exact composition date and earliest verse-specific witness remain uncertain.",
+            "source_ids": [
+              "ps78_bodner",
+              "ps78_dss",
+              "ps78_lxx"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No independently constrained future speaker, wisdom criterion or authority comparison in v.2.",
+            "source_ids": [
+              "ps78_heb",
+              "ps78_mt7",
+              "ps78_grmt7"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No specified observable standard for divine wisdom or authority, candidate or failure condition.",
+            "source_ids": [
+              "exbatch_ps",
+              "ps78_mt7"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Teaching is credible, but the particular audience response and divine provenance are not independently established.",
+            "source_ids": [
+              "ps78_mt7",
+              "ps78_mark1",
+              "ps78_starr"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Matthew reports authority, whereas the source speaks of figurative instruction from ancient tradition; the claimed divine wisdom and future referent are not established.",
+            "source_ids": [
+              "exbatch_ps",
+              "ps78_heb",
+              "ps78_grmt7"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Authoritative religious teaching is not a distinctive prior condition; the psalm supplies no unique forecast.",
+            "source_ids": [
+              "exbatch_ps",
+              "ps78_mt7"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Mark 1:22 and Matthew 7:29 closely parallel each other; mainstream literary dependence reduces independent reporting, but direct dependence on Psalm 78 is not shown.",
+            "source_ids": [
+              "ps78_mark1",
+              "ps78_mt7",
+              "ps78_sim"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Authority and divine wisdom are added retrospectively; source overlaps MP-134 and similar teaching motifs recur.",
+            "source_ids": [
+              "exbatch_ps",
+              "ps78_mt7",
+              "ps78_mt13"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 78 is an Asaphic maskil and historical-didactic psalm. Its speaker asks Israel to hear his instruction, then recounts received ancestral traditions to encourage fidelity and prevent repetition of past rebellion. Verses 3–8 specify the audience, content and pedagogical objective; the ensuing narrative surveys Egypt, wilderness, disobedience, divine response and the election of Judah and David. Bodner places it among historical psalms; the exact author, setting and date are debated and are not necessary to identify the first-person instructional genre. The attribution to Asaph is not independently verified authorship. The pre-Christian origin of the psalm is supported by its transmission and literary context; the scroll inventory lists v.1 and other fragments, not v.2 in the consulted extract.",
+      "open_questions": [
+        "Catalogue rows 134–135 inspected 2026-12-16; no row-linked expanded notes. Original references retained.",
+        "NRSVUE Psalm 78, Matthew 13 and 7, Mark 4 and 1 consulted; Hebrew and Greek edition-level comparison, not manuscript collation.",
+        "Bodner and Sim publisher abstracts; Kloppenborg publisher introduction; Christian typological and authority commentaries through indexed excerpts; Blomberg and Turner cited secondhand by the 2015 article.",
+        "No exact composition date or dated verse-2 manuscript independently established. The ancient Greek text is an edition, not itself a dated manuscript.",
+        "Exact crowd reaction and divine provenance not independently verified; no direct Psalm 78 dependence shown for Matthew 7."
+      ],
+      "key_findings": [
+        "Psalm 78:2 contains neither an explicit wisdom term nor an explicit authority prediction.",
+        "Matthew 7:29 reports perceived authority in contrast to scribes; it does not explicitly quote Psalm 78.",
+        "The Christian reading of inherent divine authority is coherent within Matthew but remains a theological inference.",
+        "The claim reuses MP-134's source verse while introducing additional predicates."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 78",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+78&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 7",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+7&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 1",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 78:2 introduces ancient sayings in the speaker's own instruction, not a forecast of another teacher's divine wisdom or authority. Matthew 7 describes astonishment and a contrast with scribes. Perceived authority is distinct from independently demonstrated divine origin.",
+      "original_language": "The Hebrew first-person cohortatives announce opening the mouth in a mashal and uttering hidot from ancient times. Neither the word for wisdom nor an explicit equivalent of authority occurs in v.2. The instructional context can legitimately be associated with wisdom and transmission of God's deeds, but the claimant's specific predicates are interpretive. Matthew 7:29 uses didaskōn and exousian echōn, teaching as one having authority, in contrast to the scribes. It does not contain a word for wisdom (sophia) or explicitly state in this verse that the authority is divine. The wider Sermon is relevant to the Gospel's theological characterization, not independent proof of divine origin.",
+      "interpretation": "Psalm 78:1–8 instructs Israel to transmit the known history and commands of its God. Its authority derives within the poem from the inherited tradition; it neither singles out a future messiah nor forecasts a contrast with scribes. Matthew 7:28–29 closes the Sermon on the Mount by describing the crowd's astonishment and the manner of Jesus' teaching. The speech contains striking first-person claims (e.g. acting on his words in vv.24–27 and judgment in vv.21–23), which are relevant to the Christian reading of authority. Mark 1:21–22 has a close parallel about synagogue teaching in a different narrative setting. Matthew's use of Mark is widely accepted; the similar descriptions need not be independent historical testimony. Unlike Matthew 13:35, Matthew 7:29 does not quote or identify Psalm 78 as its source.",
+      "empirical_verification": "Jesus as a teacher is historically credible. The particular audience's reaction, its degree of astonishment and comparative assessment of all relevant scribes are not independently established by the sources consulted. Authority can refer to perceived personal force, social recognition, interpretive competence or claimed divine delegation. A crowd's response could support a report of perceived authority, not the supernatural source of the teaching. No objective measure of divine wisdom or authority is specified by the catalogue.",
+      "logical_analysis": "Even granting the narrated crowd reaction and theological reading, the source verse does not contain the claimed prediction. The argument adds authority and divine wisdom to an ancient instructional introduction, then reads them back from Matthew. Authoritative religious teaching is a broad description not unique to Jesus. The claim shares Psalm 78:2 with MP-134; MP-113 and MP-192 concern similar qualities, though their source passages differ. A single literary utterance can support several distinct testable predictions only if the material conditions actually occur in it and evidence is not double counted. Here the added authority condition is not textually established.",
+      "counterargument": "The IVP commentary interprets Jesus' authority as greater than the scribes and Moses, grounded in his role as judge and declarer of God's word. The Sermon's first-person demands support this as an internally coherent Christian reading; Waltke's typological approach also allows Asaph's teaching to be brought to fullness in Christ. Psalm 78 is indeed religious instruction about divine acts, so a thematic connection is not arbitrary. But neither thematic association nor a later audience's reported astonishment establishes a prospective messianic prediction or independently verifies divine authority. The traditional personal-force interpretation reported by Starr illustrates a non-supernatural sense of the term without excluding theological meanings.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. Psalm 78:2 contains neither an explicit wisdom term nor an explicit authority prediction. The Christian reading of inherent divine authority is coherent within Matthew but remains a theological inference.",
+      "source_ids": [
+        "messianic",
+        "exbatch_ps",
+        "ps78_heb",
+        "ps78_lxx",
+        "ps78_bodner",
+        "ps78_dss",
+        "ps78_nabre",
+        "ps78_mt7",
+        "ps78_grmt7",
+        "ps78_mark1",
+        "ps78_sim",
+        "ps78_ivp",
+        "ps78_starr",
+        "ps78_waltke",
+        "ps78_mt13"
+      ]
+    },
+    "related_claims": [
+      "MP-113",
+      "MP-134",
+      "MP-171",
+      "MP-192",
+      "MP-205"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-136",
