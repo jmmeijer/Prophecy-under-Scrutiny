@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-120",
+  "figures": [
+    {
+      "id": "mp-120-gift-direction",
+      "section": "original_language",
+      "title": "Receiving and giving: three textual traditions",
+      "caption": "The extant Targum is later than Ephesians. An earlier related tradition is possible, but dependence and priority are not demonstrated.",
+      "description": "Compare the action, subject and direction of transfer across the psalm and its interpretations.",
+      "source_ids": [
+        "ps68_text",
+        "ps68_hebrew",
+        "ps68_eph",
+        "ps68_greek",
+        "ps68_giffone",
+        "ps68_greever"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Text",
+        "Gift transfer",
+        "Interpretive significance"
+      ],
+      "rows": [
+        [
+          "Hebrew Psalm 68:19 / English 68:18",
+          "God receives gifts from people",
+          "Divine victory and sanctuary setting"
+        ],
+        [
+          "Greek Psalm 67:19",
+          "God receives gifts",
+          "Retains the direction of transfer"
+        ],
+        [
+          "Ephesians 4:8–16",
+          "Christ gives gifts to people",
+          "Adaptation applied to church ministries"
+        ],
+        [
+          "Targum (as discussed by Giffone)",
+          "Moses receives Torah and gives it to people",
+          "Later attested interpretive parallel; earlier tradition uncertain"
+        ],
+        [
+          "Whole-psalm typological reading",
+          "Victorious God benefits his people",
+          "Explains thematic continuity, not independent prediction"
+        ]
+      ]
+    }
+  ]
+}
