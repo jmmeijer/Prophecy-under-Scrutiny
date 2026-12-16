@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-132",
+  "figures": [
+    {
+      "id": "mp-132-royal-blessing-overlap",
+      "section": "logical_analysis",
+      "title": "One royal verse, three catalogue claims",
+      "caption": "The clauses have distinct emphases but share a single royal prayer. The New Testament passages supply additional interpretations and partly overlapping evidence, not three independent verified forecasts.",
+      "description": "Compare the material wording, the later application and evidential limitations across MP-131–133 and related claims.",
+      "source_ids": [
+        "ps72_text",
+        "ps7217_net",
+        "ps7217_john",
+        "mp_ab_gal",
+        "mp_ab_gen12",
+        "ps7217_gen22",
+        "ps72_jn12",
+        "ps7217_ps118",
+        "ps7217_rev"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Claim and earlier motif",
+        "Later application",
+        "Verification and overlap"
+      ],
+      "rows": [
+        [
+          "MP-131: enduring name or dynasty",
+          "John 1:12–13: believers become children of God",
+          "Faith condition and divine birth supplied later; overlaps MP-117 and MP-130"
+        ],
+        [
+          "MP-132: nations blessed in/by the king",
+          "Galatians 3:8,14: Abrahamic blessing and justification by faith",
+          "Paul invokes Abraham; overlaps MP-006 and MP-013; universal blessing not independently documented"
+        ],
+        [
+          "MP-133: nations pronounce the king happy",
+          "John 12:13: festival crowd; Revelation 5:8–12: heavenly praise",
+          "Local crowd and vision are not universal historical acclaim; Psalm 118 link overlaps MP-158"
+        ],
+        [
+          "Revelation 5:13 (context beyond citation)",
+          "Vision of all creatures praising God and Lamb",
+          "Stronger thematic correspondence, not independent event verification"
+        ]
+      ]
+    }
+  ]
+}
