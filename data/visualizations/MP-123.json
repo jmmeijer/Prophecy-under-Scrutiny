@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-123",
+  "figures": [
+    {
+      "id": "mp-123-family-evidence",
+      "section": "interpretation",
+      "title": "Unbelief, estrangement and later participation",
+      "caption": "The records support possible family tension but do not establish its exact duration or severity. Later participation is compatible with temporary unbelief.",
+      "description": "Distinguish the lament's family alienation from the Gospel's broader reception language and evidence of family association.",
+      "source_ids": [
+        "ps69_context",
+        "ps69_john1",
+        "ps69_john7",
+        "ps69_john2",
+        "ps69_mark3",
+        "ps69_acts1",
+        "ps69_gal1"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Passage",
+        "Description",
+        "Limit"
+      ],
+      "rows": [
+        [
+          "Psalm 69:8",
+          "Estrangement from siblings",
+          "Existing lament rather than specified future event"
+        ],
+        [
+          "John 1:11–12",
+          "Rejection and acceptance",
+          "Not universal rejection by all his people"
+        ],
+        [
+          "John 7:3–5",
+          "Brothers' unbelief",
+          "Not necessarily complete estrangement"
+        ],
+        [
+          "John 2:12",
+          "Travel with family and disciples",
+          "Evidence of continued association in the narrative"
+        ],
+        [
+          "Mark 3:21,31–35",
+          "Family tension and redefinition",
+          "Identity of group in v.21 has interpretive nuance"
+        ],
+        [
+          "Acts 1:14; Galatians 1:19",
+          "Family participation and Paul's meeting with James",
+          "Later association does not disprove earlier tension"
+        ]
+      ]
+    }
+  ]
+}
