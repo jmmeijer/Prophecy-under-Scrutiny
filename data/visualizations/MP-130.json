@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-130",
+  "figures": [
+    {
+      "id": "mp-130-grain-contrast",
+      "section": "original_language",
+      "title": "Agricultural abundance and the dying grain",
+      "caption": "The Hebrew rare noun has competing translations, but neither a handful nor an abundance of grain supplies the falling and dying actions found in John.",
+      "description": "Compare the material components of each passage and the claimed predictive correspondence.",
+      "source_ids": [
+        "ps72_text",
+        "ps72_heb16",
+        "ps72_net",
+        "ps72_jn12",
+        "ps72_grjn",
+        "ps72_poverty"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Component",
+        "Psalm 72:16",
+        "John 12:24–25"
+      ],
+      "rows": [
+        [
+          "Grain",
+          "Grain in the land; quantity disputed",
+          "Single grain of wheat"
+        ],
+        [
+          "Setting",
+          "Mountain tops; flourishing cities",
+          "Grain falls into the earth"
+        ],
+        [
+          "Death",
+          "No death of grain described",
+          "Grain dies in the analogy"
+        ],
+        [
+          "Fruitfulness",
+          "Desired prosperity under just rule",
+          "Fruitfulness associated with death"
+        ],
+        [
+          "Literary function",
+          "Royal prayer for agricultural abundance",
+          "Metaphor in discourse about death and discipleship"
+        ]
+      ]
+    }
+  ]
+}
