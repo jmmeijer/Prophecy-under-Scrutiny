@@ -24515,7 +24515,7 @@
     "source_group": "messianic",
     "source_number": 136,
     "title": "Jesus at God's right side",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus at God's right side.",
+    "source_claim_summary": "Catalogue row 136 identifies Jesus as the man of God's right hand, citing Psalm 80:17 and Mark 14:61–62. Row verified 2026-12-16; no row-linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -24529,16 +24529,184 @@
         "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A61-62&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "possibility_actuality_conflation",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Psalm 80:17 is a petition for divine support within a national restoration lament. Pre-Christian royal and eschatological reception is plausible and supported by scholarly argument, but an intended forecast of Jesus's heavenly session is not established.",
+            "source_ids": [
+              "ps80_text",
+              "ps80_heb",
+              "ps80_streett_book",
+              "ps80_ahn"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm's pre-Christian literary setting and reception are well supported; Streett argues for an eighth-century origin and postexilic development. Exact date of the clause and earliest dated manuscript of v.17 were not independently established.",
+            "source_ids": [
+              "ps80_streett_book",
+              "ps80_ahn",
+              "ps80_utley"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Right-hand imagery and a strengthened human figure are explicit, but the identity is disputed and the verse contains neither seating nor cloud-coming, a date or an independently justified Jesus-specific condition.",
+            "source_ids": [
+              "ps80_heb",
+              "ps80_net",
+              "ps80_grmark",
+              "mp_mel_ps110",
+              "ps80_dan"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "National restoration can in principle be assessed against historical outcomes, but the catalogue's heavenly enthronement has no independently specified observation or completion condition in Psalm 80; Mark's future promise is not a recorded observation.",
+            "source_ids": [
+              "ps80_text",
+              "ps80_mark",
+              "ps80_grmark"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Mark reports a declaration anticipating future sight of an enthroned and coming figure, not eyewitness observation of the event. The precise historical utterance and claimed heavenly enthronement are not independently verified.",
+            "source_ids": [
+              "ps80_mark",
+              "ps80_grmark",
+              "ps80_smith_vaillancourt"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The right-hand and human-figure imagery overlaps, but divine support for Israel or its representative is not equivalent to observed heavenly enthronement. The cited NT passage anticipates, rather than documents, the outcome; national restoration is not demonstrated.",
+            "source_ids": [
+              "ps80_text",
+              "ps80_mark",
+              "ps80_net",
+              "ps80_smith_vaillancourt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Royal favor and national rescue are familiar religious and political hopes; the source does not constrain an extraordinary future observation to a particular person. This does not deny the significance of the messianic reception.",
+            "source_ids": [
+              "ps80_text",
+              "ps80_utley",
+              "ps80_streett_book"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Psalm 110 and Daniel 7 have strong lexical ties to Mark 14:62. Streett makes a substantial case for additional Psalm 80 influence, but the degree of direct dependence and origin of the saying remain uncertain. Neither an allusion nor possible dependence verifies the event.",
+            "source_ids": [
+              "ps80_streett_article",
+              "ps80_smith_vaillancourt",
+              "ps80_burkett",
+              "ps80_mark"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The claim shifts a prayer for national restoration into a heavenly session claim and cites a future assertion as fulfilment. The exaltation motif recurs in MP-152 and MP-301–303; common intertexts and theological claims are not automatically independent successes.",
+            "source_ids": [
+              "ps80_text",
+              "ps80_mark",
+              "mp_mel_ps110",
+              "ps80_dan",
+              "ps80_streett_article"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 80 is an Asaphic communal lament for Israel's restoration. Its repeated refrain (vv.3,7,19) requests deliverance; Joseph, Ephraim, Benjamin and Manasseh are named and the damaged vine recalls the nation brought from Egypt. Verses 14–19 connect the plea for the vine to the figure of v.17 and the community's revival. A northern Assyrian-era crisis is a plausible setting; later adaptation to Judah and the Babylonian disaster has also been proposed. Streett's monograph argues for an eighth-century origin, postexilic editing and an eschatological shift in the Psalter. Ahn describes northern communal and southern royal traditions and interprets the change from son to son of man as a move toward future messianic kingship. These are serious scholarly alternatives to a solely national reading, not an agreed exact chronology or a unique identification with Jesus. In Hebrew versification the relevant verse is 18 and in the Greek Psalter the psalm is numbered 79. The NRSVUE reference is retained.",
+      "open_questions": [
+        "Claimant row 136 inspected 2026-12-16; no row-linked expanded note. Original catalogue references retained.",
+        "NRSVUE Psalm 80, Mark 14, Psalm 110 and Daniel 7 retrieved. The separately requested Psalm 80:14–19 URL failed, but the relevant verses and footnotes were available in the whole chapter.",
+        "Hebrew and Greek edition-level morphology, not manuscript collation. Exact date of v.17 and earliest verse-specific manuscript not independently verified.",
+        "Streett 2014 monograph accessible only as publisher description and chapter previews; 2016 article relevant pages in HTML transcription consulted, with corrupted Greek transcription; Greek wording independently checked for Hebrew Psalm 80 and Mark 14, not a critical LXX collation.",
+        "Ahn and Boyarin abstracts/extracts, Burkett summary, Smith and Vaillancourt relevant HTML article passages and Utley study guide consulted.",
+        "Pre-Christian messianic reception and Psalm 80 as an additional Markan intertext have scholarly support; extent and direction of the dependence are debated. Exact historical utterance, heavenly session and future appearance are not independently established."
+      ],
+      "key_findings": [
+        "Psalm 80:17 requests protection for a figure already described as strengthened; it does not explicitly predict that he will sit beside God.",
+        "Collective Israel, royal representative and messianic interpretations are credible; Streett argues for a pre-Christian messianic trajectory and a role in Mark.",
+        "Psalm 110:1 provides seating language, Daniel 7:13 supplies cloud-coming, and Psalm 80 may bridge the two; the shared imagery is real.",
+        "Mark 14:62 is a reported prediction or assertion about what hearers will see, not a report of the enthronement occurring.",
+        "The same heavenly exaltation motif recurs in later catalogue entries and cannot be counted automatically as independent confirmation."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 80",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+80&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 110",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20110&version=NRSVUE"
+        },
+        {
+          "reference": "Daniel 7",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel+7&version=NRSVUE"
+        }
+      ],
+      "text_summary": "A prayer for divine aid to Israel or its representative contains right-hand and human-figure imagery that may have developed messianic meaning. Mark reports Jesus anticipating heavenly exaltation and cloud-coming. The intertext is plausible, but the catalogue's cited passage supplies no observed occurrence of the proposed fulfilment.",
+      "original_language": "Psalm 80:17 opens with təhî yādəḵā ʿal, a jussive request that God's hand be upon someone. ʾîš yəmîneḵā means the man of your right hand; ben-ʾādām denotes a human or son of man; ʾimmaṣtā is a perfect verb describing prior strengthening. The NRSVUE renders the two human expressions inclusively as one rather than printing Son of Man as a title. The NET notes emphasize the ambiguity and the parallel with the son or branch in v.15. NRSVUE v.15 footnotes additional Hebrew wording corresponding to v.17. Neither the Hebrew phrase nor the grammar requires a divine person or a future enthronement. Mark 14:62 instead uses opsesthe (you will see, future second person plural), ton huion tou anthrōpou (the Son of Man), kathēmenon (sitting) at the right hand of the Power, and erchomenon (coming) with the clouds. Streett notes that the Greek Psalm 80 also connects right-hand and son-of-man expressions; that observation is reported from his article, not from an independent LXX manuscript examination.",
+      "interpretation": "The verse stands in a petition for collective restoration, rather than a declaration that a new person will one day take a seat in heaven. NET notes allow collective personification, and the royal interpretation can fit the community represented by its king. Streett and Ahn give grounds for a future messianic reading of the psalm in its canonical or reception history, so it would be misleading to dismiss the motif as purely Christian invention. Mark 14:61–62 presents a trial exchange about messianic identity and anticipated vindication. Psalm 110:1 explicitly invites the addressee to sit at God's right hand; Daniel 7:13 presents a human-like figure coming with clouds. Daniel's later interpretation associates kingdom receipt with the holy ones, while scholarly readings of the figure differ. Smith and Vaillancourt demonstrate strong lexical links and defend an enthronement-then-advent reading. Streett additionally argues that Psalm 80 connects the human figure and right-hand imagery, making a three-text allusion plausible. The exact contribution of Psalm 80 is not settled; there is no explicit quotation attribution to Psalm 80 in Mark 14.",
+      "empirical_verification": "Mark is evidence for an early Christian narrative and exaltation belief; it reports the words of Jesus before the alleged event, not the event itself. Even granting the historicity of the speech, a claim of future sight does not document subsequent observation. The passage reports the high priest's adverse response, not that those addressed saw the Son of Man enthroned or arriving with clouds. The plural second-person verb raises an audience and timing question, but the verse does not explicitly set a calendar deadline. A Christian reading may take seeing as recognition, future judgment or an eschatological appearance rather than an immediate physical sighting. Those possibilities require independent justification and evidence; they do not establish completed fulfilment. Heavenly enthronement is not independently verified by the consulted sources. The psalm's collective restoration and continued fidelity in vv.18–19 likewise are not established by Mark's declaration.",
+      "logical_analysis": "A prayer for support, an invitation to sit beside God, a vision of kingdom-bestowal and a later prediction of vindication are distinct speech acts. The claim relies on the similarity of right-hand imagery while importing seating and a Jesus-specific identity from later or other texts. The pre-Christian messianic reading strengthens textual plausibility but not the verification of the alleged event. The Markan speech is not an independent observation of the outcome, even if it is authentic. The intertextual relationship to Psalm 110 and Daniel 7 also means that MP-152 and MP-301–303 share theological and literary material with MP-136. Do not equate distinct catalogue rows with independent evidence. The absence of verification of a heavenly event is not a demonstration that it is metaphysically impossible.",
+      "counterargument": "The strongest Christian or canonical argument is not simply that both verses contain the expression right hand. Streett's 2014 and 2016 studies argue that Psalm 80 had a pre-Christian eschatological reception and that its royal human figure bridges the enthronement of Psalm 110 with the Son of Man of Daniel 7. Ahn independently argues that the canonical poem can depict a future king restoring the community. A Christian can therefore understand Jesus as representative Israel and as the royal figure through whom God effects restoration. Smith and Vaillancourt argue that Mark anticipates an initial heavenly session followed by a later open manifestation of rule; this explains why immediate earthly victory is not required on that reading. These arguments give substantial interpretive coherence and are credited. They still do not identify Jesus independently before the event, transform the psalm's petition into a specific forecast of seating, or supply historical observation of the claimed heavenly session. A still-future manifestation is an expectation, not a completed verification.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The psalm has meaningful royal and messianic interpretive potential, including plausible pre-Christian reception, and may be an additional intertext behind Mark 14:62. The cited Gospel passage is a future-directed declaration rather than a documented enthronement; the prayer's original restoration context and the unresolved identity of its figure prevent a distinct verified prediction of Jesus's heavenly session.",
+      "source_ids": [
+        "messianic",
+        "ps80_text",
+        "ps80_heb",
+        "ps80_net",
+        "ps80_mark",
+        "ps80_grmark",
+        "ps80_dan",
+        "ps80_streett_book",
+        "ps80_streett_article",
+        "ps80_ahn",
+        "ps80_smith_vaillancourt",
+        "ps80_utley",
+        "ps80_burkett",
+        "ps80_boyarin",
+        "mp_mel_ps110"
+      ]
+    },
+    "related_claims": [
+      "MP-028",
+      "MP-095",
+      "MP-151",
+      "MP-152",
+      "MP-153",
+      "MP-301",
+      "MP-302",
+      "MP-303"
+    ],
+    "reviewed_on": "2026-12-16"
   },
   {
     "id": "MP-137",

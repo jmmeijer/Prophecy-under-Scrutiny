@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-136",
+  "figures": [
+    {
+      "id": "mp-136-right-hand-intertexts",
+      "section": "interpretation",
+      "title": "Three scriptural backgrounds to Mark 14:62",
+      "caption": "The phrase about the right hand and the human figure is genuinely shared. Psalm 110 and Daniel 7 have strong verbal links; Psalm 80 as an additional bridge is a scholarly proposal. None of these links by itself verifies the anticipated event.",
+      "description": "Distinguish the contextual function of Psalm 80, the more explicit seating and cloud-coming language in other texts, and Mark's reported future declaration.",
+      "source_ids": [
+        "ps80_text",
+        "ps80_heb",
+        "mp_mel_ps110",
+        "ps80_dan",
+        "ps80_mark",
+        "ps80_grmark",
+        "ps80_streett_article",
+        "ps80_smith_vaillancourt"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Passage",
+        "Material wording or motif",
+        "Relationship to claim"
+      ],
+      "rows": [
+        [
+          "Psalm 80:14–19",
+          "Israel's damaged vine; petition for support of the right-hand figure and revival of the people",
+          "Collective or royal reading; later messianic reading credible; no act of seating or clouds"
+        ],
+        [
+          "Psalm 110:1",
+          "Invitation to sit at God's right hand until enemies are subdued",
+          "Strong verbal background to seating in Mark; separate catalogue MP-152"
+        ],
+        [
+          "Daniel 7:13–14",
+          "Human-like figure comes with clouds before Ancient One and receives dominion",
+          "Strong verbal background to cloud-coming; related claims MP-301–303"
+        ],
+        [
+          "Mark 14:61–62",
+          "Jesus says his hearers will see the Son of Man seated and coming with clouds",
+          "Reported future assertion, not a narrated observation of enthronement"
+        ],
+        [
+          "Streett's synthesis (2016)",
+          "Psalm 80 bridges Psalm 110 and Daniel 7",
+          "Serious additional allusion hypothesis, not proof of direct dependence or occurrence"
+        ]
+      ]
+    }
+  ]
+}
