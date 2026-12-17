@@ -1,0 +1,4627 @@
+{
+  "schema_version": "1.0.0",
+  "title": "Messianic prophecy claims: second interim synthesis (156 assessments)",
+  "status": "draft",
+  "date": "2026-12-17",
+  "collection": "messianic",
+  "evaluation_version": "1.2.0",
+  "basis_commit": "9ce7327951164e6e4e67b9e67e27416a4907f4fd",
+  "scope": {
+    "first_claim": "MP-001",
+    "last_claim": "MP-188",
+    "assessed": 156,
+    "total": 356,
+    "unreviewed": 200,
+    "selection": "Nonconsecutive, nonrandom subset: MP-001–144 and MP-177–188. The Isaiah 9 group was assessed ahead of catalogue order; MP-145–176 and MP-189–356 remain unassessed. The subset is not representative of the whole claimant catalogue or all biblical prophecy.",
+    "research_status_counts": {
+      "draft": 156
+    },
+    "claim_ids": [
+      "MP-001",
+      "MP-002",
+      "MP-003",
+      "MP-004",
+      "MP-005",
+      "MP-006",
+      "MP-007",
+      "MP-008",
+      "MP-009",
+      "MP-010",
+      "MP-011",
+      "MP-012",
+      "MP-013",
+      "MP-014",
+      "MP-015",
+      "MP-016",
+      "MP-017",
+      "MP-018",
+      "MP-019",
+      "MP-020",
+      "MP-021",
+      "MP-022",
+      "MP-023",
+      "MP-024",
+      "MP-025",
+      "MP-026",
+      "MP-027",
+      "MP-028",
+      "MP-029",
+      "MP-030",
+      "MP-031",
+      "MP-032",
+      "MP-033",
+      "MP-034",
+      "MP-035",
+      "MP-036",
+      "MP-037",
+      "MP-038",
+      "MP-039",
+      "MP-040",
+      "MP-041",
+      "MP-042",
+      "MP-043",
+      "MP-044",
+      "MP-045",
+      "MP-046",
+      "MP-047",
+      "MP-048",
+      "MP-049",
+      "MP-050",
+      "MP-051",
+      "MP-052",
+      "MP-053",
+      "MP-054",
+      "MP-055",
+      "MP-056",
+      "MP-057",
+      "MP-058",
+      "MP-059",
+      "MP-060",
+      "MP-061",
+      "MP-062",
+      "MP-063",
+      "MP-064",
+      "MP-065",
+      "MP-066",
+      "MP-067",
+      "MP-068",
+      "MP-069",
+      "MP-070",
+      "MP-071",
+      "MP-072",
+      "MP-073",
+      "MP-074",
+      "MP-075",
+      "MP-076",
+      "MP-077",
+      "MP-078",
+      "MP-079",
+      "MP-080",
+      "MP-081",
+      "MP-082",
+      "MP-083",
+      "MP-084",
+      "MP-085",
+      "MP-086",
+      "MP-087",
+      "MP-088",
+      "MP-089",
+      "MP-090",
+      "MP-091",
+      "MP-092",
+      "MP-093",
+      "MP-094",
+      "MP-095",
+      "MP-096",
+      "MP-097",
+      "MP-098",
+      "MP-099",
+      "MP-100",
+      "MP-101",
+      "MP-102",
+      "MP-103",
+      "MP-104",
+      "MP-105",
+      "MP-106",
+      "MP-107",
+      "MP-108",
+      "MP-109",
+      "MP-110",
+      "MP-111",
+      "MP-112",
+      "MP-113",
+      "MP-114",
+      "MP-115",
+      "MP-116",
+      "MP-117",
+      "MP-118",
+      "MP-119",
+      "MP-120",
+      "MP-121",
+      "MP-122",
+      "MP-123",
+      "MP-124",
+      "MP-125",
+      "MP-126",
+      "MP-127",
+      "MP-128",
+      "MP-129",
+      "MP-130",
+      "MP-131",
+      "MP-132",
+      "MP-133",
+      "MP-134",
+      "MP-135",
+      "MP-136",
+      "MP-137",
+      "MP-138",
+      "MP-139",
+      "MP-140",
+      "MP-141",
+      "MP-142",
+      "MP-143",
+      "MP-144",
+      "MP-177",
+      "MP-178",
+      "MP-179",
+      "MP-180",
+      "MP-181",
+      "MP-182",
+      "MP-183",
+      "MP-184",
+      "MP-185",
+      "MP-186",
+      "MP-187",
+      "MP-188"
+    ],
+    "book_counts": [
+      {
+        "book": "Psalm",
+        "count": 84
+      },
+      {
+        "book": "Genesis",
+        "count": 21
+      },
+      {
+        "book": "Isaiah",
+        "count": 12
+      },
+      {
+        "book": "Exodus",
+        "count": 10
+      },
+      {
+        "book": "Leviticus",
+        "count": 7
+      },
+      {
+        "book": "Deuteronomy",
+        "count": 5
+      },
+      {
+        "book": "2 Samuel",
+        "count": 4
+      },
+      {
+        "book": "1 Chronicles",
+        "count": 3
+      },
+      {
+        "book": "Numbers",
+        "count": 3
+      },
+      {
+        "book": "1 Samuel",
+        "count": 2
+      },
+      {
+        "book": "Job",
+        "count": 2
+      },
+      {
+        "book": "2 Kings",
+        "count": 1
+      },
+      {
+        "book": "Joshua",
+        "count": 1
+      },
+      {
+        "book": "Ruth",
+        "count": 1
+      }
+    ],
+    "book_count_rule": "First cited prophecy reference per assessed claim, normalized by stripping verse/chapter suffix.",
+    "claim_ranges": [
+      {
+        "first": "MP-001",
+        "last": "MP-144",
+        "count": 144
+      },
+      {
+        "first": "MP-177",
+        "last": "MP-188",
+        "count": 12
+      }
+    ]
+  },
+  "summary": "This second frozen snapshot covers 156 of 356 catalogue entries (43.8%), 60 more than the first. All 156 are draft assessments. Prior scripture and some genuine prospective royal or prophetic expectations receive credit, as do several historically credible or textually documented elements. None of the assessed interpretations currently demonstrates fulfilled predictive prophecy or establishes evidential value under standard v1.2.0. This result is limited to the assessed catalogue entries. A record-level consistency audit identifies scope distinctions and follow-up checks; it is not peer review or independent source re-verification.",
+  "statistics": {
+    "denominator": 156,
+    "verdicts": {
+      "textual_support": {
+        "interpretive_extension": 156
+      },
+      "fulfilment": {
+        "not_demonstrated": 156
+      },
+      "evidential_value": {
+        "not_established": 156
+      }
+    },
+    "criteria": [
+      {
+        "id": "P1",
+        "stage": "prediction",
+        "title": "Predictive intent and context",
+        "counts": {
+          "satisfied": 20,
+          "not_satisfied": 116,
+          "uncertain": 20,
+          "not_applicable": 0
+        },
+        "claim_ids_by_status": {
+          "satisfied": [
+            "MP-018",
+            "MP-021",
+            "MP-041",
+            "MP-042",
+            "MP-044",
+            "MP-051",
+            "MP-052",
+            "MP-053",
+            "MP-054",
+            "MP-056",
+            "MP-057",
+            "MP-058",
+            "MP-067",
+            "MP-140",
+            "MP-141",
+            "MP-142",
+            "MP-185",
+            "MP-186",
+            "MP-187",
+            "MP-188"
+          ],
+          "not_satisfied": [
+            "MP-001",
+            "MP-004",
+            "MP-005",
+            "MP-006",
+            "MP-007",
+            "MP-008",
+            "MP-009",
+            "MP-010",
+            "MP-011",
+            "MP-012",
+            "MP-014",
+            "MP-015",
+            "MP-016",
+            "MP-020",
+            "MP-022",
+            "MP-023",
+            "MP-024",
+            "MP-025",
+            "MP-026",
+            "MP-027",
+            "MP-028",
+            "MP-029",
+            "MP-030",
+            "MP-031",
+            "MP-032",
+            "MP-033",
+            "MP-034",
+            "MP-035",
+            "MP-036",
+            "MP-037",
+            "MP-038",
+            "MP-039",
+            "MP-040",
+            "MP-043",
+            "MP-045",
+            "MP-046",
+            "MP-047",
+            "MP-048",
+            "MP-049",
+            "MP-050",
+            "MP-055",
+            "MP-059",
+            "MP-060",
+            "MP-062",
+            "MP-063",
+            "MP-064",
+            "MP-065",
+            "MP-066",
+            "MP-068",
+            "MP-069",
+            "MP-070",
+            "MP-075",
+            "MP-076",
+            "MP-077",
+            "MP-078",
+            "MP-079",
+            "MP-080",
+            "MP-081",
+            "MP-082",
+            "MP-083",
+            "MP-084",
+            "MP-085",
+            "MP-086",
+            "MP-087",
+            "MP-088",
+            "MP-089",
+            "MP-090",
+            "MP-091",
+            "MP-093",
+            "MP-094",
+            "MP-095",
+            "MP-096",
+            "MP-097",
+            "MP-098",
+            "MP-099",
+            "MP-100",
+            "MP-101",
+            "MP-102",
+            "MP-103",
+            "MP-104",
+            "MP-105",
+            "MP-106",
+            "MP-107",
+            "MP-108",
+            "MP-109",
+            "MP-110",
+            "MP-111",
+            "MP-112",
+            "MP-113",
+            "MP-114",
+            "MP-115",
+            "MP-116",
+            "MP-118",
+            "MP-119",
+            "MP-120",
+            "MP-121",
+            "MP-122",
+            "MP-123",
+            "MP-124",
+            "MP-125",
+            "MP-126",
+            "MP-127",
+            "MP-128",
+            "MP-129",
+            "MP-130",
+            "MP-131",
+            "MP-132",
+            "MP-133",
+            "MP-134",
+            "MP-135",
+            "MP-136",
+            "MP-137",
+            "MP-138",
+            "MP-139",
+            "MP-143",
+            "MP-144"
+          ],
+          "uncertain": [
+            "MP-002",
+            "MP-003",
+            "MP-013",
+            "MP-017",
+            "MP-019",
+            "MP-061",
+            "MP-071",
+            "MP-072",
+            "MP-073",
+            "MP-074",
+            "MP-092",
+            "MP-117",
+            "MP-177",
+            "MP-178",
+            "MP-179",
+            "MP-180",
+            "MP-181",
+            "MP-182",
+            "MP-183",
+            "MP-184"
+          ],
+          "not_applicable": []
+        }
+      },
+      {
+        "id": "P2",
+        "stage": "prediction",
+        "title": "Demonstrable temporal priority",
+        "counts": {
+          "satisfied": 154,
+          "not_satisfied": 0,
+          "uncertain": 2,
+          "not_applicable": 0
+        },
+        "claim_ids_by_status": {
+          "satisfied": [
+            "MP-001",
+            "MP-002",
+            "MP-003",
+            "MP-004",
+            "MP-005",
+            "MP-006",
+            "MP-007",
+            "MP-008",
+            "MP-009",
+            "MP-010",
+            "MP-011",
+            "MP-012",
+            "MP-013",
+            "MP-014",
+            "MP-015",
+            "MP-016",
+            "MP-017",
+            "MP-018",
+            "MP-019",
+            "MP-020",
+            "MP-021",
+            "MP-022",
+            "MP-023",
+            "MP-024",
+            "MP-025",
+            "MP-026",
+            "MP-027",
+            "MP-028",
+            "MP-029",
+            "MP-030",
+            "MP-031",
+            "MP-032",
+            "MP-033",
+            "MP-034",
+            "MP-035",
+            "MP-036",
+            "MP-037",
+            "MP-038",
+            "MP-039",
+            "MP-040",
+            "MP-041",
+            "MP-042",
+            "MP-043",
+            "MP-044",
+            "MP-045",
+            "MP-046",
+            "MP-047",
+            "MP-048",
+            "MP-049",
+            "MP-050",
+            "MP-051",
+            "MP-052",
+            "MP-053",
+            "MP-054",
+            "MP-055",
+            "MP-056",
+            "MP-057",
+            "MP-058",
+            "MP-059",
+            "MP-060",
+            "MP-061",
+            "MP-062",
+            "MP-063",
+            "MP-064",
+            "MP-065",
+            "MP-066",
+            "MP-067",
+            "MP-068",
+            "MP-069",
+            "MP-070",
+            "MP-071",
+            "MP-072",
+            "MP-073",
+            "MP-074",
+            "MP-075",
+            "MP-076",
+            "MP-077",
+            "MP-078",
+            "MP-079",
+            "MP-080",
+            "MP-081",
+            "MP-082",
+            "MP-083",
+            "MP-084",
+            "MP-085",
+            "MP-087",
+            "MP-088",
+            "MP-089",
+            "MP-090",
+            "MP-091",
+            "MP-092",
+            "MP-093",
+            "MP-094",
+            "MP-095",
+            "MP-096",
+            "MP-097",
+            "MP-098",
+            "MP-099",
+            "MP-100",
+            "MP-101",
+            "MP-102",
+            "MP-103",
+            "MP-104",
+            "MP-105",
+            "MP-106",
+            "MP-107",
+            "MP-108",
+            "MP-109",
+            "MP-110",
+            "MP-111",
+            "MP-112",
+            "MP-113",
+            "MP-114",
+            "MP-115",
+            "MP-116",
+            "MP-117",
+            "MP-118",
+            "MP-119",
+            "MP-120",
+            "MP-121",
+            "MP-122",
+            "MP-123",
+            "MP-124",
+            "MP-125",
+            "MP-126",
+            "MP-127",
+            "MP-128",
+            "MP-129",
+            "MP-130",
+            "MP-131",
+            "MP-132",
+            "MP-133",
+            "MP-134",
+            "MP-135",
+            "MP-136",
+            "MP-137",
+            "MP-138",
+            "MP-139",
+            "MP-140",
+            "MP-141",
+            "MP-142",
+            "MP-143",
+            "MP-177",
+            "MP-178",
+            "MP-179",
+            "MP-180",
+            "MP-181",
+            "MP-182",
+            "MP-183",
+            "MP-184",
+            "MP-185",
+            "MP-186",
+            "MP-187",
+            "MP-188"
+          ],
+          "not_satisfied": [],
+          "uncertain": [
+            "MP-086",
+            "MP-144"
+          ],
+          "not_applicable": []
+        }
+      },
+      {
+        "id": "P3",
+        "stage": "prediction",
+        "title": "Specificity and constrained meaning",
+        "counts": {
+          "satisfied": 13,
+          "not_satisfied": 136,
+          "uncertain": 7,
+          "not_applicable": 0
+        },
+        "claim_ids_by_status": {
+          "satisfied": [
+            "MP-018",
+            "MP-051",
+            "MP-052",
+            "MP-054",
+            "MP-056",
+            "MP-057",
+            "MP-067",
+            "MP-140",
+            "MP-141",
+            "MP-142",
+            "MP-185",
+            "MP-186",
+            "MP-188"
+          ],
+          "not_satisfied": [
+            "MP-001",
+            "MP-002",
+            "MP-003",
+            "MP-004",
+            "MP-005",
+            "MP-006",
+            "MP-007",
+            "MP-008",
+            "MP-009",
+            "MP-010",
+            "MP-011",
+            "MP-012",
+            "MP-013",
+            "MP-014",
+            "MP-015",
+            "MP-016",
+            "MP-017",
+            "MP-019",
+            "MP-020",
+            "MP-022",
+            "MP-023",
+            "MP-024",
+            "MP-025",
+            "MP-026",
+            "MP-027",
+            "MP-028",
+            "MP-029",
+            "MP-030",
+            "MP-031",
+            "MP-032",
+            "MP-033",
+            "MP-034",
+            "MP-035",
+            "MP-036",
+            "MP-037",
+            "MP-038",
+            "MP-039",
+            "MP-040",
+            "MP-041",
+            "MP-042",
+            "MP-043",
+            "MP-044",
+            "MP-045",
+            "MP-046",
+            "MP-047",
+            "MP-048",
+            "MP-049",
+            "MP-050",
+            "MP-053",
+            "MP-055",
+            "MP-058",
+            "MP-059",
+            "MP-060",
+            "MP-061",
+            "MP-062",
+            "MP-063",
+            "MP-065",
+            "MP-066",
+            "MP-068",
+            "MP-069",
+            "MP-070",
+            "MP-071",
+            "MP-072",
+            "MP-073",
+            "MP-074",
+            "MP-075",
+            "MP-076",
+            "MP-077",
+            "MP-078",
+            "MP-079",
+            "MP-080",
+            "MP-081",
+            "MP-082",
+            "MP-083",
+            "MP-084",
+            "MP-085",
+            "MP-087",
+            "MP-089",
+            "MP-090",
+            "MP-091",
+            "MP-092",
+            "MP-093",
+            "MP-094",
+            "MP-095",
+            "MP-096",
+            "MP-097",
+            "MP-098",
+            "MP-099",
+            "MP-100",
+            "MP-101",
+            "MP-102",
+            "MP-103",
+            "MP-104",
+            "MP-105",
+            "MP-106",
+            "MP-107",
+            "MP-108",
+            "MP-109",
+            "MP-110",
+            "MP-111",
+            "MP-112",
+            "MP-113",
+            "MP-114",
+            "MP-115",
+            "MP-116",
+            "MP-117",
+            "MP-118",
+            "MP-119",
+            "MP-120",
+            "MP-121",
+            "MP-122",
+            "MP-123",
+            "MP-124",
+            "MP-125",
+            "MP-126",
+            "MP-127",
+            "MP-128",
+            "MP-129",
+            "MP-130",
+            "MP-131",
+            "MP-132",
+            "MP-133",
+            "MP-134",
+            "MP-135",
+            "MP-136",
+            "MP-137",
+            "MP-138",
+            "MP-139",
+            "MP-143",
+            "MP-144",
+            "MP-177",
+            "MP-178",
+            "MP-179",
+            "MP-180",
+            "MP-181",
+            "MP-182"
+          ],
+          "uncertain": [
+            "MP-021",
+            "MP-064",
+            "MP-086",
+            "MP-088",
+            "MP-183",
+            "MP-184",
+            "MP-187"
+          ],
+          "not_applicable": []
+        }
+      },
+      {
+        "id": "P4",
+        "stage": "prediction",
+        "title": "Testability and failure conditions",
+        "counts": {
+          "satisfied": 4,
+          "not_satisfied": 128,
+          "uncertain": 24,
+          "not_applicable": 0
+        },
+        "claim_ids_by_status": {
+          "satisfied": [
+            "MP-018",
+            "MP-051",
+            "MP-056",
+            "MP-064"
+          ],
+          "not_satisfied": [
+            "MP-001",
+            "MP-002",
+            "MP-003",
+            "MP-004",
+            "MP-005",
+            "MP-006",
+            "MP-007",
+            "MP-008",
+            "MP-009",
+            "MP-010",
+            "MP-011",
+            "MP-012",
+            "MP-013",
+            "MP-014",
+            "MP-015",
+            "MP-016",
+            "MP-017",
+            "MP-019",
+            "MP-020",
+            "MP-022",
+            "MP-023",
+            "MP-024",
+            "MP-025",
+            "MP-026",
+            "MP-027",
+            "MP-028",
+            "MP-029",
+            "MP-030",
+            "MP-031",
+            "MP-032",
+            "MP-033",
+            "MP-034",
+            "MP-035",
+            "MP-036",
+            "MP-037",
+            "MP-038",
+            "MP-039",
+            "MP-040",
+            "MP-041",
+            "MP-042",
+            "MP-043",
+            "MP-044",
+            "MP-045",
+            "MP-046",
+            "MP-047",
+            "MP-048",
+            "MP-049",
+            "MP-050",
+            "MP-053",
+            "MP-055",
+            "MP-058",
+            "MP-059",
+            "MP-060",
+            "MP-061",
+            "MP-062",
+            "MP-063",
+            "MP-065",
+            "MP-066",
+            "MP-068",
+            "MP-069",
+            "MP-070",
+            "MP-071",
+            "MP-075",
+            "MP-076",
+            "MP-078",
+            "MP-081",
+            "MP-083",
+            "MP-086",
+            "MP-087",
+            "MP-088",
+            "MP-089",
+            "MP-090",
+            "MP-091",
+            "MP-093",
+            "MP-094",
+            "MP-095",
+            "MP-096",
+            "MP-097",
+            "MP-098",
+            "MP-099",
+            "MP-100",
+            "MP-101",
+            "MP-102",
+            "MP-103",
+            "MP-104",
+            "MP-105",
+            "MP-106",
+            "MP-107",
+            "MP-108",
+            "MP-109",
+            "MP-110",
+            "MP-111",
+            "MP-112",
+            "MP-113",
+            "MP-114",
+            "MP-115",
+            "MP-116",
+            "MP-118",
+            "MP-119",
+            "MP-120",
+            "MP-121",
+            "MP-122",
+            "MP-123",
+            "MP-124",
+            "MP-125",
+            "MP-126",
+            "MP-127",
+            "MP-128",
+            "MP-129",
+            "MP-130",
+            "MP-131",
+            "MP-132",
+            "MP-133",
+            "MP-134",
+            "MP-135",
+            "MP-136",
+            "MP-137",
+            "MP-138",
+            "MP-139",
+            "MP-143",
+            "MP-144",
+            "MP-178",
+            "MP-179",
+            "MP-180",
+            "MP-181",
+            "MP-182",
+            "MP-183",
+            "MP-184"
+          ],
+          "uncertain": [
+            "MP-021",
+            "MP-052",
+            "MP-054",
+            "MP-057",
+            "MP-067",
+            "MP-072",
+            "MP-073",
+            "MP-074",
+            "MP-077",
+            "MP-079",
+            "MP-080",
+            "MP-082",
+            "MP-084",
+            "MP-085",
+            "MP-092",
+            "MP-117",
+            "MP-140",
+            "MP-141",
+            "MP-142",
+            "MP-177",
+            "MP-185",
+            "MP-186",
+            "MP-187",
+            "MP-188"
+          ],
+          "not_applicable": []
+        }
+      },
+      {
+        "id": "F1",
+        "stage": "fulfilment",
+        "title": "Actual, documented occurrence",
+        "counts": {
+          "satisfied": 9,
+          "not_satisfied": 62,
+          "uncertain": 85,
+          "not_applicable": 0
+        },
+        "claim_ids_by_status": {
+          "satisfied": [
+            "MP-062",
+            "MP-084",
+            "MP-117",
+            "MP-118",
+            "MP-124",
+            "MP-130",
+            "MP-134",
+            "MP-137",
+            "MP-178"
+          ],
+          "not_satisfied": [
+            "MP-001",
+            "MP-002",
+            "MP-003",
+            "MP-004",
+            "MP-005",
+            "MP-006",
+            "MP-007",
+            "MP-008",
+            "MP-009",
+            "MP-011",
+            "MP-012",
+            "MP-013",
+            "MP-014",
+            "MP-015",
+            "MP-016",
+            "MP-018",
+            "MP-019",
+            "MP-020",
+            "MP-021",
+            "MP-022",
+            "MP-024",
+            "MP-025",
+            "MP-026",
+            "MP-028",
+            "MP-029",
+            "MP-030",
+            "MP-031",
+            "MP-032",
+            "MP-034",
+            "MP-036",
+            "MP-037",
+            "MP-040",
+            "MP-041",
+            "MP-042",
+            "MP-043",
+            "MP-044",
+            "MP-045",
+            "MP-046",
+            "MP-049",
+            "MP-050",
+            "MP-051",
+            "MP-052",
+            "MP-053",
+            "MP-054",
+            "MP-055",
+            "MP-056",
+            "MP-057",
+            "MP-058",
+            "MP-059",
+            "MP-060",
+            "MP-063",
+            "MP-067",
+            "MP-068",
+            "MP-070",
+            "MP-071",
+            "MP-092",
+            "MP-140",
+            "MP-141",
+            "MP-142",
+            "MP-185",
+            "MP-186",
+            "MP-188"
+          ],
+          "uncertain": [
+            "MP-010",
+            "MP-017",
+            "MP-023",
+            "MP-027",
+            "MP-033",
+            "MP-035",
+            "MP-038",
+            "MP-039",
+            "MP-047",
+            "MP-048",
+            "MP-061",
+            "MP-064",
+            "MP-065",
+            "MP-066",
+            "MP-069",
+            "MP-072",
+            "MP-073",
+            "MP-074",
+            "MP-075",
+            "MP-076",
+            "MP-077",
+            "MP-078",
+            "MP-079",
+            "MP-080",
+            "MP-081",
+            "MP-082",
+            "MP-083",
+            "MP-085",
+            "MP-086",
+            "MP-087",
+            "MP-088",
+            "MP-089",
+            "MP-090",
+            "MP-091",
+            "MP-093",
+            "MP-094",
+            "MP-095",
+            "MP-096",
+            "MP-097",
+            "MP-098",
+            "MP-099",
+            "MP-100",
+            "MP-101",
+            "MP-102",
+            "MP-103",
+            "MP-104",
+            "MP-105",
+            "MP-106",
+            "MP-107",
+            "MP-108",
+            "MP-109",
+            "MP-110",
+            "MP-111",
+            "MP-112",
+            "MP-113",
+            "MP-114",
+            "MP-115",
+            "MP-116",
+            "MP-119",
+            "MP-120",
+            "MP-121",
+            "MP-122",
+            "MP-123",
+            "MP-125",
+            "MP-126",
+            "MP-127",
+            "MP-128",
+            "MP-129",
+            "MP-131",
+            "MP-132",
+            "MP-133",
+            "MP-135",
+            "MP-136",
+            "MP-138",
+            "MP-139",
+            "MP-143",
+            "MP-144",
+            "MP-177",
+            "MP-179",
+            "MP-180",
+            "MP-181",
+            "MP-182",
+            "MP-183",
+            "MP-184",
+            "MP-187"
+          ],
+          "not_applicable": []
+        }
+      },
+      {
+        "id": "F2",
+        "stage": "fulfilment",
+        "title": "Complete and accurate correspondence",
+        "counts": {
+          "satisfied": 1,
+          "not_satisfied": 133,
+          "uncertain": 22,
+          "not_applicable": 0
+        },
+        "claim_ids_by_status": {
+          "satisfied": [
+            "MP-088"
+          ],
+          "not_satisfied": [
+            "MP-001",
+            "MP-002",
+            "MP-003",
+            "MP-004",
+            "MP-005",
+            "MP-006",
+            "MP-007",
+            "MP-008",
+            "MP-009",
+            "MP-010",
+            "MP-011",
+            "MP-012",
+            "MP-013",
+            "MP-014",
+            "MP-015",
+            "MP-016",
+            "MP-017",
+            "MP-019",
+            "MP-020",
+            "MP-021",
+            "MP-022",
+            "MP-024",
+            "MP-025",
+            "MP-026",
+            "MP-027",
+            "MP-028",
+            "MP-029",
+            "MP-030",
+            "MP-031",
+            "MP-032",
+            "MP-033",
+            "MP-034",
+            "MP-035",
+            "MP-036",
+            "MP-037",
+            "MP-038",
+            "MP-039",
+            "MP-040",
+            "MP-041",
+            "MP-042",
+            "MP-043",
+            "MP-044",
+            "MP-045",
+            "MP-046",
+            "MP-047",
+            "MP-048",
+            "MP-049",
+            "MP-050",
+            "MP-052",
+            "MP-053",
+            "MP-054",
+            "MP-055",
+            "MP-059",
+            "MP-060",
+            "MP-062",
+            "MP-063",
+            "MP-064",
+            "MP-065",
+            "MP-066",
+            "MP-067",
+            "MP-068",
+            "MP-069",
+            "MP-070",
+            "MP-071",
+            "MP-075",
+            "MP-076",
+            "MP-078",
+            "MP-081",
+            "MP-083",
+            "MP-090",
+            "MP-091",
+            "MP-092",
+            "MP-093",
+            "MP-094",
+            "MP-095",
+            "MP-096",
+            "MP-097",
+            "MP-098",
+            "MP-099",
+            "MP-100",
+            "MP-101",
+            "MP-102",
+            "MP-103",
+            "MP-104",
+            "MP-105",
+            "MP-106",
+            "MP-107",
+            "MP-108",
+            "MP-109",
+            "MP-110",
+            "MP-111",
+            "MP-112",
+            "MP-113",
+            "MP-114",
+            "MP-115",
+            "MP-116",
+            "MP-117",
+            "MP-118",
+            "MP-119",
+            "MP-120",
+            "MP-121",
+            "MP-122",
+            "MP-123",
+            "MP-124",
+            "MP-125",
+            "MP-126",
+            "MP-127",
+            "MP-128",
+            "MP-129",
+            "MP-130",
+            "MP-131",
+            "MP-133",
+            "MP-134",
+            "MP-135",
+            "MP-136",
+            "MP-137",
+            "MP-138",
+            "MP-139",
+            "MP-141",
+            "MP-142",
+            "MP-143",
+            "MP-177",
+            "MP-178",
+            "MP-179",
+            "MP-180",
+            "MP-181",
+            "MP-182",
+            "MP-183",
+            "MP-184",
+            "MP-185",
+            "MP-186",
+            "MP-187",
+            "MP-188"
+          ],
+          "uncertain": [
+            "MP-018",
+            "MP-023",
+            "MP-051",
+            "MP-056",
+            "MP-057",
+            "MP-058",
+            "MP-061",
+            "MP-072",
+            "MP-073",
+            "MP-074",
+            "MP-077",
+            "MP-079",
+            "MP-080",
+            "MP-082",
+            "MP-084",
+            "MP-085",
+            "MP-086",
+            "MP-087",
+            "MP-089",
+            "MP-132",
+            "MP-140",
+            "MP-144"
+          ],
+          "not_applicable": []
+        }
+      },
+      {
+        "id": "E1",
+        "stage": "evidence",
+        "title": "Risk and distinctiveness",
+        "counts": {
+          "satisfied": 0,
+          "not_satisfied": 153,
+          "uncertain": 3,
+          "not_applicable": 0
+        },
+        "claim_ids_by_status": {
+          "satisfied": [],
+          "not_satisfied": [
+            "MP-001",
+            "MP-003",
+            "MP-004",
+            "MP-005",
+            "MP-006",
+            "MP-007",
+            "MP-008",
+            "MP-009",
+            "MP-010",
+            "MP-011",
+            "MP-012",
+            "MP-013",
+            "MP-014",
+            "MP-015",
+            "MP-016",
+            "MP-017",
+            "MP-018",
+            "MP-019",
+            "MP-020",
+            "MP-022",
+            "MP-023",
+            "MP-024",
+            "MP-025",
+            "MP-026",
+            "MP-027",
+            "MP-028",
+            "MP-029",
+            "MP-030",
+            "MP-031",
+            "MP-032",
+            "MP-033",
+            "MP-034",
+            "MP-035",
+            "MP-036",
+            "MP-037",
+            "MP-038",
+            "MP-039",
+            "MP-040",
+            "MP-041",
+            "MP-042",
+            "MP-043",
+            "MP-044",
+            "MP-045",
+            "MP-046",
+            "MP-047",
+            "MP-048",
+            "MP-049",
+            "MP-050",
+            "MP-051",
+            "MP-052",
+            "MP-053",
+            "MP-054",
+            "MP-055",
+            "MP-056",
+            "MP-057",
+            "MP-058",
+            "MP-059",
+            "MP-060",
+            "MP-061",
+            "MP-062",
+            "MP-063",
+            "MP-064",
+            "MP-065",
+            "MP-066",
+            "MP-068",
+            "MP-069",
+            "MP-070",
+            "MP-071",
+            "MP-072",
+            "MP-073",
+            "MP-074",
+            "MP-075",
+            "MP-076",
+            "MP-077",
+            "MP-078",
+            "MP-079",
+            "MP-080",
+            "MP-081",
+            "MP-082",
+            "MP-083",
+            "MP-084",
+            "MP-085",
+            "MP-086",
+            "MP-087",
+            "MP-088",
+            "MP-089",
+            "MP-090",
+            "MP-091",
+            "MP-092",
+            "MP-093",
+            "MP-094",
+            "MP-095",
+            "MP-096",
+            "MP-097",
+            "MP-098",
+            "MP-099",
+            "MP-100",
+            "MP-101",
+            "MP-102",
+            "MP-103",
+            "MP-104",
+            "MP-105",
+            "MP-106",
+            "MP-107",
+            "MP-108",
+            "MP-109",
+            "MP-110",
+            "MP-111",
+            "MP-112",
+            "MP-113",
+            "MP-114",
+            "MP-115",
+            "MP-116",
+            "MP-117",
+            "MP-118",
+            "MP-119",
+            "MP-120",
+            "MP-121",
+            "MP-122",
+            "MP-123",
+            "MP-124",
+            "MP-125",
+            "MP-126",
+            "MP-127",
+            "MP-128",
+            "MP-129",
+            "MP-130",
+            "MP-131",
+            "MP-132",
+            "MP-133",
+            "MP-134",
+            "MP-135",
+            "MP-136",
+            "MP-137",
+            "MP-138",
+            "MP-139",
+            "MP-140",
+            "MP-141",
+            "MP-142",
+            "MP-143",
+            "MP-144",
+            "MP-177",
+            "MP-178",
+            "MP-179",
+            "MP-180",
+            "MP-181",
+            "MP-182",
+            "MP-183",
+            "MP-184",
+            "MP-185",
+            "MP-186",
+            "MP-187",
+            "MP-188"
+          ],
+          "uncertain": [
+            "MP-002",
+            "MP-021",
+            "MP-067"
+          ],
+          "not_applicable": []
+        }
+      },
+      {
+        "id": "E2",
+        "stage": "evidence",
+        "title": "Causal independence and reporting independence",
+        "counts": {
+          "satisfied": 0,
+          "not_satisfied": 73,
+          "uncertain": 83,
+          "not_applicable": 0
+        },
+        "claim_ids_by_status": {
+          "satisfied": [],
+          "not_satisfied": [
+            "MP-005",
+            "MP-006",
+            "MP-007",
+            "MP-008",
+            "MP-009",
+            "MP-011",
+            "MP-013",
+            "MP-014",
+            "MP-015",
+            "MP-016",
+            "MP-024",
+            "MP-026",
+            "MP-030",
+            "MP-032",
+            "MP-033",
+            "MP-034",
+            "MP-040",
+            "MP-043",
+            "MP-045",
+            "MP-046",
+            "MP-050",
+            "MP-051",
+            "MP-052",
+            "MP-053",
+            "MP-054",
+            "MP-055",
+            "MP-056",
+            "MP-057",
+            "MP-058",
+            "MP-059",
+            "MP-060",
+            "MP-061",
+            "MP-062",
+            "MP-063",
+            "MP-064",
+            "MP-065",
+            "MP-066",
+            "MP-067",
+            "MP-069",
+            "MP-070",
+            "MP-071",
+            "MP-072",
+            "MP-075",
+            "MP-077",
+            "MP-079",
+            "MP-080",
+            "MP-084",
+            "MP-085",
+            "MP-097",
+            "MP-103",
+            "MP-109",
+            "MP-112",
+            "MP-114",
+            "MP-117",
+            "MP-120",
+            "MP-122",
+            "MP-124",
+            "MP-127",
+            "MP-132",
+            "MP-134",
+            "MP-140",
+            "MP-141",
+            "MP-142",
+            "MP-143",
+            "MP-177",
+            "MP-179",
+            "MP-180",
+            "MP-183",
+            "MP-184",
+            "MP-185",
+            "MP-186",
+            "MP-187",
+            "MP-188"
+          ],
+          "uncertain": [
+            "MP-001",
+            "MP-002",
+            "MP-003",
+            "MP-004",
+            "MP-010",
+            "MP-012",
+            "MP-017",
+            "MP-018",
+            "MP-019",
+            "MP-020",
+            "MP-021",
+            "MP-022",
+            "MP-023",
+            "MP-025",
+            "MP-027",
+            "MP-028",
+            "MP-029",
+            "MP-031",
+            "MP-035",
+            "MP-036",
+            "MP-037",
+            "MP-038",
+            "MP-039",
+            "MP-041",
+            "MP-042",
+            "MP-044",
+            "MP-047",
+            "MP-048",
+            "MP-049",
+            "MP-068",
+            "MP-073",
+            "MP-074",
+            "MP-076",
+            "MP-078",
+            "MP-081",
+            "MP-082",
+            "MP-083",
+            "MP-086",
+            "MP-087",
+            "MP-088",
+            "MP-089",
+            "MP-090",
+            "MP-091",
+            "MP-092",
+            "MP-093",
+            "MP-094",
+            "MP-095",
+            "MP-096",
+            "MP-098",
+            "MP-099",
+            "MP-100",
+            "MP-101",
+            "MP-102",
+            "MP-104",
+            "MP-105",
+            "MP-106",
+            "MP-107",
+            "MP-108",
+            "MP-110",
+            "MP-111",
+            "MP-113",
+            "MP-115",
+            "MP-116",
+            "MP-118",
+            "MP-119",
+            "MP-121",
+            "MP-123",
+            "MP-125",
+            "MP-126",
+            "MP-128",
+            "MP-129",
+            "MP-130",
+            "MP-131",
+            "MP-133",
+            "MP-135",
+            "MP-136",
+            "MP-137",
+            "MP-138",
+            "MP-139",
+            "MP-144",
+            "MP-178",
+            "MP-181",
+            "MP-182"
+          ],
+          "not_applicable": []
+        }
+      },
+      {
+        "id": "E3",
+        "stage": "evidence",
+        "title": "Robustness against hindsight and selection bias",
+        "counts": {
+          "satisfied": 0,
+          "not_satisfied": 156,
+          "uncertain": 0,
+          "not_applicable": 0
+        },
+        "claim_ids_by_status": {
+          "satisfied": [],
+          "not_satisfied": [
+            "MP-001",
+            "MP-002",
+            "MP-003",
+            "MP-004",
+            "MP-005",
+            "MP-006",
+            "MP-007",
+            "MP-008",
+            "MP-009",
+            "MP-010",
+            "MP-011",
+            "MP-012",
+            "MP-013",
+            "MP-014",
+            "MP-015",
+            "MP-016",
+            "MP-017",
+            "MP-018",
+            "MP-019",
+            "MP-020",
+            "MP-021",
+            "MP-022",
+            "MP-023",
+            "MP-024",
+            "MP-025",
+            "MP-026",
+            "MP-027",
+            "MP-028",
+            "MP-029",
+            "MP-030",
+            "MP-031",
+            "MP-032",
+            "MP-033",
+            "MP-034",
+            "MP-035",
+            "MP-036",
+            "MP-037",
+            "MP-038",
+            "MP-039",
+            "MP-040",
+            "MP-041",
+            "MP-042",
+            "MP-043",
+            "MP-044",
+            "MP-045",
+            "MP-046",
+            "MP-047",
+            "MP-048",
+            "MP-049",
+            "MP-050",
+            "MP-051",
+            "MP-052",
+            "MP-053",
+            "MP-054",
+            "MP-055",
+            "MP-056",
+            "MP-057",
+            "MP-058",
+            "MP-059",
+            "MP-060",
+            "MP-061",
+            "MP-062",
+            "MP-063",
+            "MP-064",
+            "MP-065",
+            "MP-066",
+            "MP-067",
+            "MP-068",
+            "MP-069",
+            "MP-070",
+            "MP-071",
+            "MP-072",
+            "MP-073",
+            "MP-074",
+            "MP-075",
+            "MP-076",
+            "MP-077",
+            "MP-078",
+            "MP-079",
+            "MP-080",
+            "MP-081",
+            "MP-082",
+            "MP-083",
+            "MP-084",
+            "MP-085",
+            "MP-086",
+            "MP-087",
+            "MP-088",
+            "MP-089",
+            "MP-090",
+            "MP-091",
+            "MP-092",
+            "MP-093",
+            "MP-094",
+            "MP-095",
+            "MP-096",
+            "MP-097",
+            "MP-098",
+            "MP-099",
+            "MP-100",
+            "MP-101",
+            "MP-102",
+            "MP-103",
+            "MP-104",
+            "MP-105",
+            "MP-106",
+            "MP-107",
+            "MP-108",
+            "MP-109",
+            "MP-110",
+            "MP-111",
+            "MP-112",
+            "MP-113",
+            "MP-114",
+            "MP-115",
+            "MP-116",
+            "MP-117",
+            "MP-118",
+            "MP-119",
+            "MP-120",
+            "MP-121",
+            "MP-122",
+            "MP-123",
+            "MP-124",
+            "MP-125",
+            "MP-126",
+            "MP-127",
+            "MP-128",
+            "MP-129",
+            "MP-130",
+            "MP-131",
+            "MP-132",
+            "MP-133",
+            "MP-134",
+            "MP-135",
+            "MP-136",
+            "MP-137",
+            "MP-138",
+            "MP-139",
+            "MP-140",
+            "MP-141",
+            "MP-142",
+            "MP-143",
+            "MP-144",
+            "MP-177",
+            "MP-178",
+            "MP-179",
+            "MP-180",
+            "MP-181",
+            "MP-182",
+            "MP-183",
+            "MP-184",
+            "MP-185",
+            "MP-186",
+            "MP-187",
+            "MP-188"
+          ],
+          "uncertain": [],
+          "not_applicable": []
+        }
+      }
+    ],
+    "issues": [
+      {
+        "id": "retrospective_interpretation",
+        "count": 152,
+        "claim_ids": [
+          "MP-001",
+          "MP-002",
+          "MP-003",
+          "MP-004",
+          "MP-005",
+          "MP-006",
+          "MP-007",
+          "MP-008",
+          "MP-009",
+          "MP-010",
+          "MP-011",
+          "MP-012",
+          "MP-013",
+          "MP-014",
+          "MP-015",
+          "MP-016",
+          "MP-017",
+          "MP-019",
+          "MP-020",
+          "MP-021",
+          "MP-022",
+          "MP-023",
+          "MP-024",
+          "MP-025",
+          "MP-026",
+          "MP-027",
+          "MP-028",
+          "MP-029",
+          "MP-030",
+          "MP-031",
+          "MP-032",
+          "MP-033",
+          "MP-034",
+          "MP-035",
+          "MP-036",
+          "MP-037",
+          "MP-038",
+          "MP-039",
+          "MP-040",
+          "MP-042",
+          "MP-043",
+          "MP-044",
+          "MP-045",
+          "MP-046",
+          "MP-047",
+          "MP-048",
+          "MP-049",
+          "MP-050",
+          "MP-051",
+          "MP-052",
+          "MP-053",
+          "MP-054",
+          "MP-055",
+          "MP-056",
+          "MP-057",
+          "MP-058",
+          "MP-059",
+          "MP-060",
+          "MP-061",
+          "MP-062",
+          "MP-063",
+          "MP-064",
+          "MP-065",
+          "MP-066",
+          "MP-067",
+          "MP-068",
+          "MP-069",
+          "MP-070",
+          "MP-071",
+          "MP-072",
+          "MP-073",
+          "MP-074",
+          "MP-075",
+          "MP-076",
+          "MP-077",
+          "MP-078",
+          "MP-079",
+          "MP-080",
+          "MP-081",
+          "MP-082",
+          "MP-083",
+          "MP-084",
+          "MP-085",
+          "MP-086",
+          "MP-087",
+          "MP-088",
+          "MP-089",
+          "MP-090",
+          "MP-091",
+          "MP-092",
+          "MP-093",
+          "MP-094",
+          "MP-095",
+          "MP-096",
+          "MP-097",
+          "MP-098",
+          "MP-099",
+          "MP-100",
+          "MP-101",
+          "MP-102",
+          "MP-103",
+          "MP-104",
+          "MP-105",
+          "MP-106",
+          "MP-107",
+          "MP-108",
+          "MP-109",
+          "MP-110",
+          "MP-111",
+          "MP-112",
+          "MP-113",
+          "MP-114",
+          "MP-115",
+          "MP-116",
+          "MP-117",
+          "MP-118",
+          "MP-119",
+          "MP-120",
+          "MP-121",
+          "MP-122",
+          "MP-123",
+          "MP-124",
+          "MP-125",
+          "MP-126",
+          "MP-127",
+          "MP-128",
+          "MP-129",
+          "MP-130",
+          "MP-131",
+          "MP-132",
+          "MP-133",
+          "MP-134",
+          "MP-135",
+          "MP-136",
+          "MP-137",
+          "MP-138",
+          "MP-139",
+          "MP-140",
+          "MP-143",
+          "MP-144",
+          "MP-177",
+          "MP-178",
+          "MP-179",
+          "MP-180",
+          "MP-181",
+          "MP-182",
+          "MP-183",
+          "MP-184",
+          "MP-185",
+          "MP-186",
+          "MP-187",
+          "MP-188"
+        ]
+      },
+      {
+        "id": "contextual_misinterpretation",
+        "count": 134,
+        "claim_ids": [
+          "MP-001",
+          "MP-004",
+          "MP-005",
+          "MP-006",
+          "MP-007",
+          "MP-008",
+          "MP-009",
+          "MP-010",
+          "MP-011",
+          "MP-012",
+          "MP-013",
+          "MP-014",
+          "MP-015",
+          "MP-016",
+          "MP-017",
+          "MP-022",
+          "MP-023",
+          "MP-024",
+          "MP-025",
+          "MP-026",
+          "MP-027",
+          "MP-028",
+          "MP-029",
+          "MP-030",
+          "MP-031",
+          "MP-032",
+          "MP-033",
+          "MP-034",
+          "MP-035",
+          "MP-036",
+          "MP-037",
+          "MP-038",
+          "MP-039",
+          "MP-040",
+          "MP-046",
+          "MP-047",
+          "MP-048",
+          "MP-049",
+          "MP-050",
+          "MP-051",
+          "MP-052",
+          "MP-053",
+          "MP-054",
+          "MP-055",
+          "MP-056",
+          "MP-057",
+          "MP-058",
+          "MP-059",
+          "MP-060",
+          "MP-061",
+          "MP-062",
+          "MP-063",
+          "MP-064",
+          "MP-065",
+          "MP-066",
+          "MP-068",
+          "MP-069",
+          "MP-070",
+          "MP-071",
+          "MP-072",
+          "MP-073",
+          "MP-074",
+          "MP-075",
+          "MP-076",
+          "MP-077",
+          "MP-078",
+          "MP-079",
+          "MP-080",
+          "MP-081",
+          "MP-082",
+          "MP-083",
+          "MP-084",
+          "MP-085",
+          "MP-087",
+          "MP-089",
+          "MP-091",
+          "MP-092",
+          "MP-093",
+          "MP-094",
+          "MP-095",
+          "MP-096",
+          "MP-097",
+          "MP-098",
+          "MP-099",
+          "MP-100",
+          "MP-101",
+          "MP-102",
+          "MP-103",
+          "MP-104",
+          "MP-105",
+          "MP-106",
+          "MP-107",
+          "MP-108",
+          "MP-109",
+          "MP-110",
+          "MP-111",
+          "MP-112",
+          "MP-113",
+          "MP-114",
+          "MP-115",
+          "MP-116",
+          "MP-117",
+          "MP-118",
+          "MP-119",
+          "MP-120",
+          "MP-121",
+          "MP-122",
+          "MP-123",
+          "MP-124",
+          "MP-125",
+          "MP-126",
+          "MP-127",
+          "MP-128",
+          "MP-129",
+          "MP-130",
+          "MP-131",
+          "MP-132",
+          "MP-133",
+          "MP-134",
+          "MP-135",
+          "MP-136",
+          "MP-137",
+          "MP-138",
+          "MP-139",
+          "MP-143",
+          "MP-144",
+          "MP-177",
+          "MP-178",
+          "MP-179",
+          "MP-180",
+          "MP-181",
+          "MP-182",
+          "MP-183",
+          "MP-184"
+        ]
+      },
+      {
+        "id": "overlapping_claims",
+        "count": 124,
+        "claim_ids": [
+          "MP-001",
+          "MP-002",
+          "MP-003",
+          "MP-004",
+          "MP-006",
+          "MP-007",
+          "MP-008",
+          "MP-009",
+          "MP-010",
+          "MP-011",
+          "MP-013",
+          "MP-014",
+          "MP-016",
+          "MP-017",
+          "MP-018",
+          "MP-019",
+          "MP-020",
+          "MP-021",
+          "MP-023",
+          "MP-024",
+          "MP-025",
+          "MP-026",
+          "MP-027",
+          "MP-034",
+          "MP-035",
+          "MP-036",
+          "MP-037",
+          "MP-039",
+          "MP-042",
+          "MP-043",
+          "MP-044",
+          "MP-045",
+          "MP-051",
+          "MP-052",
+          "MP-053",
+          "MP-054",
+          "MP-055",
+          "MP-056",
+          "MP-057",
+          "MP-058",
+          "MP-061",
+          "MP-062",
+          "MP-063",
+          "MP-064",
+          "MP-065",
+          "MP-066",
+          "MP-067",
+          "MP-068",
+          "MP-071",
+          "MP-072",
+          "MP-073",
+          "MP-074",
+          "MP-075",
+          "MP-076",
+          "MP-077",
+          "MP-078",
+          "MP-079",
+          "MP-080",
+          "MP-082",
+          "MP-083",
+          "MP-084",
+          "MP-085",
+          "MP-086",
+          "MP-087",
+          "MP-088",
+          "MP-089",
+          "MP-090",
+          "MP-091",
+          "MP-092",
+          "MP-093",
+          "MP-095",
+          "MP-096",
+          "MP-097",
+          "MP-098",
+          "MP-099",
+          "MP-100",
+          "MP-101",
+          "MP-102",
+          "MP-103",
+          "MP-104",
+          "MP-105",
+          "MP-106",
+          "MP-107",
+          "MP-108",
+          "MP-109",
+          "MP-110",
+          "MP-111",
+          "MP-112",
+          "MP-113",
+          "MP-114",
+          "MP-115",
+          "MP-116",
+          "MP-117",
+          "MP-118",
+          "MP-119",
+          "MP-120",
+          "MP-121",
+          "MP-122",
+          "MP-125",
+          "MP-126",
+          "MP-131",
+          "MP-132",
+          "MP-133",
+          "MP-134",
+          "MP-135",
+          "MP-136",
+          "MP-137",
+          "MP-138",
+          "MP-140",
+          "MP-141",
+          "MP-142",
+          "MP-143",
+          "MP-177",
+          "MP-178",
+          "MP-179",
+          "MP-180",
+          "MP-181",
+          "MP-182",
+          "MP-183",
+          "MP-184",
+          "MP-185",
+          "MP-186",
+          "MP-187",
+          "MP-188"
+        ]
+      },
+      {
+        "id": "non_distinctive_prediction",
+        "count": 89,
+        "claim_ids": [
+          "MP-001",
+          "MP-003",
+          "MP-004",
+          "MP-005",
+          "MP-006",
+          "MP-009",
+          "MP-010",
+          "MP-011",
+          "MP-014",
+          "MP-016",
+          "MP-018",
+          "MP-029",
+          "MP-031",
+          "MP-032",
+          "MP-038",
+          "MP-041",
+          "MP-042",
+          "MP-043",
+          "MP-044",
+          "MP-045",
+          "MP-046",
+          "MP-047",
+          "MP-048",
+          "MP-050",
+          "MP-051",
+          "MP-052",
+          "MP-053",
+          "MP-054",
+          "MP-055",
+          "MP-056",
+          "MP-057",
+          "MP-058",
+          "MP-059",
+          "MP-060",
+          "MP-061",
+          "MP-062",
+          "MP-063",
+          "MP-064",
+          "MP-065",
+          "MP-069",
+          "MP-071",
+          "MP-077",
+          "MP-079",
+          "MP-080",
+          "MP-081",
+          "MP-082",
+          "MP-083",
+          "MP-084",
+          "MP-085",
+          "MP-087",
+          "MP-088",
+          "MP-089",
+          "MP-094",
+          "MP-098",
+          "MP-099",
+          "MP-102",
+          "MP-103",
+          "MP-104",
+          "MP-105",
+          "MP-106",
+          "MP-107",
+          "MP-108",
+          "MP-109",
+          "MP-110",
+          "MP-111",
+          "MP-112",
+          "MP-113",
+          "MP-114",
+          "MP-115",
+          "MP-116",
+          "MP-117",
+          "MP-118",
+          "MP-122",
+          "MP-123",
+          "MP-124",
+          "MP-125",
+          "MP-126",
+          "MP-129",
+          "MP-130",
+          "MP-134",
+          "MP-135",
+          "MP-137",
+          "MP-138",
+          "MP-139",
+          "MP-140",
+          "MP-177",
+          "MP-178",
+          "MP-181",
+          "MP-182"
+        ]
+      },
+      {
+        "id": "selective_correspondence",
+        "count": 74,
+        "claim_ids": [
+          "MP-003",
+          "MP-004",
+          "MP-010",
+          "MP-012",
+          "MP-023",
+          "MP-024",
+          "MP-027",
+          "MP-041",
+          "MP-046",
+          "MP-048",
+          "MP-049",
+          "MP-050",
+          "MP-051",
+          "MP-052",
+          "MP-053",
+          "MP-054",
+          "MP-055",
+          "MP-056",
+          "MP-057",
+          "MP-058",
+          "MP-061",
+          "MP-064",
+          "MP-066",
+          "MP-067",
+          "MP-070",
+          "MP-078",
+          "MP-079",
+          "MP-081",
+          "MP-083",
+          "MP-086",
+          "MP-089",
+          "MP-090",
+          "MP-091",
+          "MP-092",
+          "MP-101",
+          "MP-104",
+          "MP-105",
+          "MP-106",
+          "MP-107",
+          "MP-108",
+          "MP-109",
+          "MP-110",
+          "MP-111",
+          "MP-112",
+          "MP-113",
+          "MP-114",
+          "MP-115",
+          "MP-116",
+          "MP-117",
+          "MP-119",
+          "MP-120",
+          "MP-121",
+          "MP-122",
+          "MP-123",
+          "MP-124",
+          "MP-125",
+          "MP-126",
+          "MP-127",
+          "MP-128",
+          "MP-129",
+          "MP-130",
+          "MP-131",
+          "MP-133",
+          "MP-137",
+          "MP-138",
+          "MP-140",
+          "MP-141",
+          "MP-142",
+          "MP-143",
+          "MP-177",
+          "MP-185",
+          "MP-186",
+          "MP-187",
+          "MP-188"
+        ]
+      },
+      {
+        "id": "unverifiable_supernatural_causation",
+        "count": 56,
+        "claim_ids": [
+          "MP-002",
+          "MP-004",
+          "MP-005",
+          "MP-006",
+          "MP-008",
+          "MP-012",
+          "MP-013",
+          "MP-015",
+          "MP-022",
+          "MP-024",
+          "MP-025",
+          "MP-026",
+          "MP-028",
+          "MP-029",
+          "MP-030",
+          "MP-032",
+          "MP-034",
+          "MP-036",
+          "MP-037",
+          "MP-040",
+          "MP-044",
+          "MP-046",
+          "MP-047",
+          "MP-048",
+          "MP-049",
+          "MP-050",
+          "MP-052",
+          "MP-053",
+          "MP-054",
+          "MP-055",
+          "MP-057",
+          "MP-058",
+          "MP-059",
+          "MP-060",
+          "MP-065",
+          "MP-066",
+          "MP-067",
+          "MP-068",
+          "MP-070",
+          "MP-071",
+          "MP-076",
+          "MP-090",
+          "MP-092",
+          "MP-093",
+          "MP-094",
+          "MP-095",
+          "MP-120",
+          "MP-121",
+          "MP-128",
+          "MP-131",
+          "MP-132",
+          "MP-136",
+          "MP-144",
+          "MP-179",
+          "MP-180",
+          "MP-183"
+        ]
+      },
+      {
+        "id": "speculative_identification",
+        "count": 42,
+        "claim_ids": [
+          "MP-001",
+          "MP-002",
+          "MP-003",
+          "MP-004",
+          "MP-005",
+          "MP-006",
+          "MP-007",
+          "MP-008",
+          "MP-009",
+          "MP-010",
+          "MP-011",
+          "MP-012",
+          "MP-013",
+          "MP-014",
+          "MP-015",
+          "MP-016",
+          "MP-018",
+          "MP-019",
+          "MP-021",
+          "MP-022",
+          "MP-028",
+          "MP-030",
+          "MP-031",
+          "MP-041",
+          "MP-042",
+          "MP-043",
+          "MP-044",
+          "MP-045",
+          "MP-047",
+          "MP-051",
+          "MP-055",
+          "MP-056",
+          "MP-059",
+          "MP-060",
+          "MP-063",
+          "MP-092",
+          "MP-094",
+          "MP-095",
+          "MP-096",
+          "MP-129",
+          "MP-136",
+          "MP-144"
+        ]
+      },
+      {
+        "id": "semantic_equivocation",
+        "count": 39,
+        "claim_ids": [
+          "MP-017",
+          "MP-020",
+          "MP-022",
+          "MP-024",
+          "MP-028",
+          "MP-050",
+          "MP-052",
+          "MP-053",
+          "MP-054",
+          "MP-057",
+          "MP-058",
+          "MP-059",
+          "MP-063",
+          "MP-064",
+          "MP-065",
+          "MP-068",
+          "MP-070",
+          "MP-071",
+          "MP-072",
+          "MP-073",
+          "MP-074",
+          "MP-075",
+          "MP-078",
+          "MP-081",
+          "MP-083",
+          "MP-093",
+          "MP-095",
+          "MP-119",
+          "MP-144",
+          "MP-177",
+          "MP-178",
+          "MP-179",
+          "MP-180",
+          "MP-181",
+          "MP-182",
+          "MP-183",
+          "MP-184",
+          "MP-185",
+          "MP-187"
+        ]
+      },
+      {
+        "id": "literary_shaping_of_fulfilment",
+        "count": 38,
+        "claim_ids": [
+          "MP-015",
+          "MP-026",
+          "MP-027",
+          "MP-030",
+          "MP-045",
+          "MP-049",
+          "MP-050",
+          "MP-055",
+          "MP-058",
+          "MP-061",
+          "MP-066",
+          "MP-069",
+          "MP-079",
+          "MP-080",
+          "MP-084",
+          "MP-085",
+          "MP-087",
+          "MP-088",
+          "MP-089",
+          "MP-091",
+          "MP-097",
+          "MP-098",
+          "MP-100",
+          "MP-101",
+          "MP-103",
+          "MP-109",
+          "MP-112",
+          "MP-114",
+          "MP-115",
+          "MP-120",
+          "MP-122",
+          "MP-124",
+          "MP-127",
+          "MP-134",
+          "MP-139",
+          "MP-140",
+          "MP-143",
+          "MP-177"
+        ]
+      },
+      {
+        "id": "translation_dependency",
+        "count": 17,
+        "claim_ids": [
+          "MP-017",
+          "MP-019",
+          "MP-047",
+          "MP-060",
+          "MP-068",
+          "MP-069",
+          "MP-070",
+          "MP-071",
+          "MP-072",
+          "MP-085",
+          "MP-086",
+          "MP-119",
+          "MP-132",
+          "MP-181",
+          "MP-182",
+          "MP-183",
+          "MP-184"
+        ]
+      },
+      {
+        "id": "scope_expansion",
+        "count": 11,
+        "claim_ids": [
+          "MP-025",
+          "MP-049",
+          "MP-067",
+          "MP-068",
+          "MP-070",
+          "MP-101",
+          "MP-123",
+          "MP-128",
+          "MP-129",
+          "MP-133",
+          "MP-135"
+        ]
+      },
+      {
+        "id": "internal_counterexample",
+        "count": 10,
+        "claim_ids": [
+          "MP-001",
+          "MP-004",
+          "MP-005",
+          "MP-007",
+          "MP-012",
+          "MP-037",
+          "MP-055",
+          "MP-062",
+          "MP-142",
+          "MP-177"
+        ]
+      },
+      {
+        "id": "causal_attribution_not_established",
+        "count": 7,
+        "claim_ids": [
+          "MP-002",
+          "MP-003",
+          "MP-025",
+          "MP-033",
+          "MP-076",
+          "MP-128",
+          "MP-139"
+        ]
+      },
+      {
+        "id": "unestablished_eschatological_timing",
+        "count": 7,
+        "claim_ids": [
+          "MP-002",
+          "MP-041",
+          "MP-060",
+          "MP-067",
+          "MP-141",
+          "MP-185",
+          "MP-188"
+        ]
+      },
+      {
+        "id": "unfulfilled_prediction",
+        "count": 7,
+        "claim_ids": [
+          "MP-067",
+          "MP-071",
+          "MP-142",
+          "MP-185",
+          "MP-186",
+          "MP-187",
+          "MP-188"
+        ]
+      },
+      {
+        "id": "possibility_actuality_conflation",
+        "count": 6,
+        "claim_ids": [
+          "MP-071",
+          "MP-136",
+          "MP-141",
+          "MP-142",
+          "MP-186",
+          "MP-188"
+        ]
+      },
+      {
+        "id": "undefined_measurement",
+        "count": 6,
+        "claim_ids": [
+          "MP-017",
+          "MP-020",
+          "MP-021",
+          "MP-041",
+          "MP-045",
+          "MP-117"
+        ]
+      },
+      {
+        "id": "conflation_of_passages",
+        "count": 5,
+        "claim_ids": [
+          "MP-090",
+          "MP-100",
+          "MP-118",
+          "MP-127",
+          "MP-144"
+        ]
+      },
+      {
+        "id": "textual_variant",
+        "count": 5,
+        "claim_ids": [
+          "MP-086",
+          "MP-109",
+          "MP-121",
+          "MP-124",
+          "MP-179"
+        ]
+      },
+      {
+        "id": "unsupported_necessity_claim",
+        "count": 5,
+        "claim_ids": [
+          "MP-001",
+          "MP-005",
+          "MP-007",
+          "MP-020",
+          "MP-043"
+        ]
+      },
+      {
+        "id": "potential_self_fulfilment",
+        "count": 4,
+        "claim_ids": [
+          "MP-033",
+          "MP-093",
+          "MP-097",
+          "MP-117"
+        ]
+      },
+      {
+        "id": "unresolved_theological_tension",
+        "count": 3,
+        "claim_ids": [
+          "MP-119",
+          "MP-142",
+          "MP-184"
+        ]
+      },
+      {
+        "id": "equivocation_on_authority",
+        "count": 2,
+        "claim_ids": [
+          "MP-141",
+          "MP-186"
+        ]
+      },
+      {
+        "id": "subjective_moral_standard",
+        "count": 2,
+        "claim_ids": [
+          "MP-122",
+          "MP-187"
+        ]
+      },
+      {
+        "id": "argument_from_silence",
+        "count": 1,
+        "claim_ids": [
+          "MP-119"
+        ]
+      },
+      {
+        "id": "begging_the_question",
+        "count": 1,
+        "claim_ids": [
+          "MP-062"
+        ]
+      },
+      {
+        "id": "conflation_of_feasibility_and_fulfilment",
+        "count": 1,
+        "claim_ids": [
+          "MP-003"
+        ]
+      },
+      {
+        "id": "etymological_fallacy",
+        "count": 1,
+        "claim_ids": [
+          "MP-019"
+        ]
+      },
+      {
+        "id": "selective_scripture_use",
+        "count": 1,
+        "claim_ids": [
+          "MP-177"
+        ]
+      },
+      {
+        "id": "source_factual_errors",
+        "count": 1,
+        "claim_ids": [
+          "MP-127"
+        ]
+      },
+      {
+        "id": "temporal_selection_bias",
+        "count": 1,
+        "claim_ids": [
+          "MP-023"
+        ]
+      },
+      {
+        "id": "unwarranted_analogy_extension",
+        "count": 1,
+        "claim_ids": [
+          "MP-130"
+        ]
+      }
+    ],
+    "issue_count_rule": "Each issue counted once per assessed claim. Multiple issues may apply. Counts are not independent evidence units.",
+    "status_count_rule": "One recorded status per criterion per assessed claim; no numeric composite score. Uncertainty is not failure."
+  },
+  "comparison": {
+    "prior_snapshot": "messianic-interim-096",
+    "prior_date": "2026-12-12",
+    "prior_basis_commit": "0d1e57786a03fcc945d3db6cca625caf904bfe48",
+    "prior_denominator": 96,
+    "additional_denominator": 60,
+    "current_denominator": 156,
+    "additional_claim_ids": [
+      "MP-097",
+      "MP-098",
+      "MP-099",
+      "MP-100",
+      "MP-101",
+      "MP-102",
+      "MP-103",
+      "MP-104",
+      "MP-105",
+      "MP-106",
+      "MP-107",
+      "MP-108",
+      "MP-109",
+      "MP-110",
+      "MP-111",
+      "MP-112",
+      "MP-113",
+      "MP-114",
+      "MP-115",
+      "MP-116",
+      "MP-117",
+      "MP-118",
+      "MP-119",
+      "MP-120",
+      "MP-121",
+      "MP-122",
+      "MP-123",
+      "MP-124",
+      "MP-125",
+      "MP-126",
+      "MP-127",
+      "MP-128",
+      "MP-129",
+      "MP-130",
+      "MP-131",
+      "MP-132",
+      "MP-133",
+      "MP-134",
+      "MP-135",
+      "MP-136",
+      "MP-137",
+      "MP-138",
+      "MP-139",
+      "MP-140",
+      "MP-141",
+      "MP-142",
+      "MP-143",
+      "MP-144",
+      "MP-177",
+      "MP-178",
+      "MP-179",
+      "MP-180",
+      "MP-181",
+      "MP-182",
+      "MP-183",
+      "MP-184",
+      "MP-185",
+      "MP-186",
+      "MP-187",
+      "MP-188"
+    ],
+    "criterion_status_changes_in_prior_cohort": 0,
+    "criteria": [
+      {
+        "id": "P1",
+        "stage": "prediction",
+        "title": "Predictive intent and context",
+        "prior": {
+          "satisfied": 13,
+          "not_satisfied": 72,
+          "uncertain": 11,
+          "not_applicable": 0
+        },
+        "additional": {
+          "satisfied": 7,
+          "not_satisfied": 44,
+          "uncertain": 9,
+          "not_applicable": 0
+        },
+        "current": {
+          "satisfied": 20,
+          "not_satisfied": 116,
+          "uncertain": 20,
+          "not_applicable": 0
+        }
+      },
+      {
+        "id": "P2",
+        "stage": "prediction",
+        "title": "Demonstrable temporal priority",
+        "prior": {
+          "satisfied": 95,
+          "not_satisfied": 0,
+          "uncertain": 1,
+          "not_applicable": 0
+        },
+        "additional": {
+          "satisfied": 59,
+          "not_satisfied": 0,
+          "uncertain": 1,
+          "not_applicable": 0
+        },
+        "current": {
+          "satisfied": 154,
+          "not_satisfied": 0,
+          "uncertain": 2,
+          "not_applicable": 0
+        }
+      },
+      {
+        "id": "P3",
+        "stage": "prediction",
+        "title": "Specificity and constrained meaning",
+        "prior": {
+          "satisfied": 7,
+          "not_satisfied": 85,
+          "uncertain": 4,
+          "not_applicable": 0
+        },
+        "additional": {
+          "satisfied": 6,
+          "not_satisfied": 51,
+          "uncertain": 3,
+          "not_applicable": 0
+        },
+        "current": {
+          "satisfied": 13,
+          "not_satisfied": 136,
+          "uncertain": 7,
+          "not_applicable": 0
+        }
+      },
+      {
+        "id": "P4",
+        "stage": "prediction",
+        "title": "Testability and failure conditions",
+        "prior": {
+          "satisfied": 4,
+          "not_satisfied": 77,
+          "uncertain": 15,
+          "not_applicable": 0
+        },
+        "additional": {
+          "satisfied": 0,
+          "not_satisfied": 51,
+          "uncertain": 9,
+          "not_applicable": 0
+        },
+        "current": {
+          "satisfied": 4,
+          "not_satisfied": 128,
+          "uncertain": 24,
+          "not_applicable": 0
+        }
+      },
+      {
+        "id": "F1",
+        "stage": "fulfilment",
+        "title": "Actual, documented occurrence",
+        "prior": {
+          "satisfied": 2,
+          "not_satisfied": 56,
+          "uncertain": 38,
+          "not_applicable": 0
+        },
+        "additional": {
+          "satisfied": 7,
+          "not_satisfied": 6,
+          "uncertain": 47,
+          "not_applicable": 0
+        },
+        "current": {
+          "satisfied": 9,
+          "not_satisfied": 62,
+          "uncertain": 85,
+          "not_applicable": 0
+        }
+      },
+      {
+        "id": "F2",
+        "stage": "fulfilment",
+        "title": "Complete and accurate correspondence",
+        "prior": {
+          "satisfied": 1,
+          "not_satisfied": 76,
+          "uncertain": 19,
+          "not_applicable": 0
+        },
+        "additional": {
+          "satisfied": 0,
+          "not_satisfied": 57,
+          "uncertain": 3,
+          "not_applicable": 0
+        },
+        "current": {
+          "satisfied": 1,
+          "not_satisfied": 133,
+          "uncertain": 22,
+          "not_applicable": 0
+        }
+      },
+      {
+        "id": "E1",
+        "stage": "evidence",
+        "title": "Risk and distinctiveness",
+        "prior": {
+          "satisfied": 0,
+          "not_satisfied": 93,
+          "uncertain": 3,
+          "not_applicable": 0
+        },
+        "additional": {
+          "satisfied": 0,
+          "not_satisfied": 60,
+          "uncertain": 0,
+          "not_applicable": 0
+        },
+        "current": {
+          "satisfied": 0,
+          "not_satisfied": 153,
+          "uncertain": 3,
+          "not_applicable": 0
+        }
+      },
+      {
+        "id": "E2",
+        "stage": "evidence",
+        "title": "Causal independence and reporting independence",
+        "prior": {
+          "satisfied": 0,
+          "not_satisfied": 48,
+          "uncertain": 48,
+          "not_applicable": 0
+        },
+        "additional": {
+          "satisfied": 0,
+          "not_satisfied": 25,
+          "uncertain": 35,
+          "not_applicable": 0
+        },
+        "current": {
+          "satisfied": 0,
+          "not_satisfied": 73,
+          "uncertain": 83,
+          "not_applicable": 0
+        }
+      },
+      {
+        "id": "E3",
+        "stage": "evidence",
+        "title": "Robustness against hindsight and selection bias",
+        "prior": {
+          "satisfied": 0,
+          "not_satisfied": 96,
+          "uncertain": 0,
+          "not_applicable": 0
+        },
+        "additional": {
+          "satisfied": 0,
+          "not_satisfied": 60,
+          "uncertain": 0,
+          "not_applicable": 0
+        },
+        "current": {
+          "satisfied": 0,
+          "not_satisfied": 156,
+          "uncertain": 0,
+          "not_applicable": 0
+        }
+      }
+    ],
+    "issues": [
+      {
+        "id": "retrospective_interpretation",
+        "prior": 94,
+        "additional": 58,
+        "current": 152
+      },
+      {
+        "id": "contextual_misinterpretation",
+        "prior": 81,
+        "additional": 53,
+        "current": 134
+      },
+      {
+        "id": "overlapping_claims",
+        "prior": 72,
+        "additional": 52,
+        "current": 124
+      },
+      {
+        "id": "non_distinctive_prediction",
+        "prior": 53,
+        "additional": 36,
+        "current": 89
+      },
+      {
+        "id": "selective_correspondence",
+        "prior": 34,
+        "additional": 40,
+        "current": 74
+      },
+      {
+        "id": "unverifiable_supernatural_causation",
+        "prior": 46,
+        "additional": 10,
+        "current": 56
+      },
+      {
+        "id": "speculative_identification",
+        "prior": 39,
+        "additional": 3,
+        "current": 42
+      },
+      {
+        "id": "semantic_equivocation",
+        "prior": 27,
+        "additional": 12,
+        "current": 39
+      },
+      {
+        "id": "literary_shaping_of_fulfilment",
+        "prior": 20,
+        "additional": 18,
+        "current": 38
+      },
+      {
+        "id": "translation_dependency",
+        "prior": 11,
+        "additional": 6,
+        "current": 17
+      },
+      {
+        "id": "scope_expansion",
+        "prior": 5,
+        "additional": 6,
+        "current": 11
+      },
+      {
+        "id": "internal_counterexample",
+        "prior": 8,
+        "additional": 2,
+        "current": 10
+      },
+      {
+        "id": "causal_attribution_not_established",
+        "prior": 5,
+        "additional": 2,
+        "current": 7
+      },
+      {
+        "id": "unestablished_eschatological_timing",
+        "prior": 4,
+        "additional": 3,
+        "current": 7
+      },
+      {
+        "id": "unfulfilled_prediction",
+        "prior": 2,
+        "additional": 5,
+        "current": 7
+      },
+      {
+        "id": "possibility_actuality_conflation",
+        "prior": 1,
+        "additional": 5,
+        "current": 6
+      },
+      {
+        "id": "undefined_measurement",
+        "prior": 5,
+        "additional": 1,
+        "current": 6
+      },
+      {
+        "id": "conflation_of_passages",
+        "prior": 1,
+        "additional": 4,
+        "current": 5
+      },
+      {
+        "id": "textual_variant",
+        "prior": 1,
+        "additional": 4,
+        "current": 5
+      },
+      {
+        "id": "unsupported_necessity_claim",
+        "prior": 5,
+        "additional": 0,
+        "current": 5
+      },
+      {
+        "id": "potential_self_fulfilment",
+        "prior": 2,
+        "additional": 2,
+        "current": 4
+      },
+      {
+        "id": "unresolved_theological_tension",
+        "prior": 0,
+        "additional": 3,
+        "current": 3
+      },
+      {
+        "id": "equivocation_on_authority",
+        "prior": 0,
+        "additional": 2,
+        "current": 2
+      },
+      {
+        "id": "subjective_moral_standard",
+        "prior": 0,
+        "additional": 2,
+        "current": 2
+      },
+      {
+        "id": "argument_from_silence",
+        "prior": 0,
+        "additional": 1,
+        "current": 1
+      },
+      {
+        "id": "begging_the_question",
+        "prior": 1,
+        "additional": 0,
+        "current": 1
+      },
+      {
+        "id": "conflation_of_feasibility_and_fulfilment",
+        "prior": 1,
+        "additional": 0,
+        "current": 1
+      },
+      {
+        "id": "etymological_fallacy",
+        "prior": 1,
+        "additional": 0,
+        "current": 1
+      },
+      {
+        "id": "selective_scripture_use",
+        "prior": 0,
+        "additional": 1,
+        "current": 1
+      },
+      {
+        "id": "source_factual_errors",
+        "prior": 0,
+        "additional": 1,
+        "current": 1
+      },
+      {
+        "id": "temporal_selection_bias",
+        "prior": 1,
+        "additional": 0,
+        "current": 1
+      },
+      {
+        "id": "unwarranted_analogy_extension",
+        "prior": 0,
+        "additional": 1,
+        "current": 1
+      }
+    ],
+    "interpretation": "The first 96 are contained in the 156; they are not independent samples. Compare denominators or show the additional 60 separately. Criterion classifications for the original 96 are unchanged; differences reflect added assessments, not re-rating of those classifications. Issue label counts are nonexclusive and cohort composition differs."
+  },
+  "findings": [
+    {
+      "title": "An older text is not necessarily a prediction",
+      "text": "154 satisfy temporal priority, 20 predictive intent, 13 specificity and four testability. Only MP-018, MP-051 and MP-056 satisfy all four prediction criteria, under stated lineage interpretations; their fulfilment remains unestablished. MP-144 illustrates the special temporal problem with an alleged eternal state.",
+      "claim_ids": [
+        "MP-018",
+        "MP-051",
+        "MP-056",
+        "MP-144"
+      ]
+    },
+    {
+      "title": "Positive occurrence judgments increased without verified predictive fulfilment",
+      "text": "Nine F1 judgments are satisfied (two previously); 85 remain uncertain and 62 not satisfied. MP-062 credits a textual designation, MP-178 ordinary human birth, and other positives credit scoped historical cores. These are not nine independently verified predicted events. The sole F2-positive record MP-088 credits narrative correspondence; it does not independently verify the details. The audit recommends separating report, event and precise outcome scope in subsequent review.",
+      "claim_ids": [
+        "MP-062",
+        "MP-084",
+        "MP-117",
+        "MP-118",
+        "MP-124",
+        "MP-130",
+        "MP-134",
+        "MP-137",
+        "MP-178",
+        "MP-088"
+      ]
+    },
+    {
+      "title": "Genuine royal promises deserve full consideration",
+      "text": "Seven of the additional 60 satisfy P1, including three Psalm 89 entries and four Isaiah 9 royal claims. Their prior expectations concern rank, dynasty, peace and government. A later announcement or royal title is not accession or administration, and the historical interruption must not be hidden.",
+      "claim_ids": [
+        "MP-140",
+        "MP-141",
+        "MP-142",
+        "MP-185",
+        "MP-186",
+        "MP-187",
+        "MP-188"
+      ]
+    },
+    {
+      "title": "Interpretation, overlap and partial correspondence",
+      "text": "152 carry retrospective interpretation, 134 contextual misinterpretation, 124 overlapping claims and 74 selective correspondence tags. The first three were 94, 81 and 72 in the earlier report. The labels describe the current draft judgments; they are not independent observations or automatically established fallacies.",
+      "claim_ids": [
+        "MP-086",
+        "MP-104",
+        "MP-118",
+        "MP-124",
+        "MP-138",
+        "MP-140",
+        "MP-143"
+      ]
+    },
+    {
+      "title": "Evidence remains a separate stage",
+      "text": "No E1, E2 or E3 result is satisfied. E1 is uncertain in three cases and not satisfied in 153; E2 is uncertain in 83 and not satisfied in 73; E3 is not satisfied in all 156. None of this proves that narratives were fabricated, that every event was caused by scripture, or that religious readings are invalid.",
+      "claim_ids": [
+        "MP-018",
+        "MP-088",
+        "MP-139",
+        "MP-142",
+        "MP-144"
+      ]
+    }
+  ],
+  "case_studies": [
+    {
+      "ids": [
+        "MP-018",
+        "MP-021"
+      ],
+      "title": "A genuine prior royal expectation",
+      "supported": "Genesis 49 contains a prospective royal expectation; 4Q252 supplies evidence of ancient Davidic-messianic reception. MP-018 credits all four prediction criteria under that reading.",
+      "missing": "Neither the ancient reading nor the bounded Judahite lineage condition independently verifies Jesus' ancestry or establishes unique supernatural foreknowledge. John 10:16 is itself future-directed in MP-021.",
+      "source_ids": [
+        "judah_gen",
+        "judah_qumran",
+        "judah_qumran_date",
+        "mp_shem_matt",
+        "mp_shem_luke",
+        "judah_john10"
+      ]
+    },
+    {
+      "ids": [
+        "MP-042"
+      ],
+      "title": "Ancient expectation is not identification",
+      "supported": "Deuteronomy's prophet promise is prospective; 4Q175 supports a pre-Christian expectation of a future prophet.",
+      "missing": "The continuing prophetic office is also supported by the original context. The crowd's identification in John is evidence of reception, not independent proof of the predicted person's identity.",
+      "source_ids": [
+        "mosaic_deut",
+        "mosaic_end",
+        "mosaic_stenschke",
+        "balaam_4q"
+      ]
+    },
+    {
+      "ids": [
+        "MP-051",
+        "MP-052",
+        "MP-053",
+        "MP-054",
+        "MP-056",
+        "MP-057",
+        "MP-058"
+      ],
+      "title": "One covenant, seven catalogue entries",
+      "supported": "The Davidic covenant has a prospective dynastic dimension and an ancient messianic reading in 4Q174. Hebrews explicitly reuses the royal sonship formula.",
+      "missing": "Solomon is the immediate named recipient in Chronicles. The disputed genealogies, temple and throne conditions, and theological extension of royal sonship require separate evidence. Legal adoption and Marian ancestry are proposed Christian harmonizations, not established physical lineage.",
+      "source_ids": [
+        "dc_samuel",
+        "dc_chronicles",
+        "dc_solomon",
+        "dc_4q174",
+        "dc_matthew",
+        "dc_luke_genealogy",
+        "dc_levin",
+        "dc_friedeman",
+        "dc_hebrews"
+      ]
+    },
+    {
+      "ids": [
+        "MP-062",
+        "MP-084"
+      ],
+      "title": "Documented elements receive credit",
+      "supported": "F1 is satisfied for these two entries: Christian writings apply the anointed designation to Jesus, and crucifixion and associated suffering are historically well supported.",
+      "missing": "The title does not establish divine appointment; execution does not independently establish the precise sensations or words attributed to Jesus. Neither establishes a prior distinctive prediction.",
+      "source_ids": [
+        "ps2_saul",
+        "ps2_john1",
+        "ps2_acts2",
+        "ps22_mark15_full",
+        "ps22_medical_review"
+      ]
+    },
+    {
+      "ids": [
+        "MP-088"
+      ],
+      "title": "Direct correspondence without independent verification",
+      "supported": "John 19 describes both allocation of garments and casting lots, directly corresponding to Psalm 22:18. F2 is satisfied at the narrative level.",
+      "missing": "The original lament does not establish a future messianic referent. The exact actions are not independently corroborated in this assessment; scriptural shaping remains possible. IVP's typological reading deserves recognition without equating typology with prediction.",
+      "source_ids": [
+        "ps22_text",
+        "ps22_john19",
+        "ps22_ivp_garments",
+        "ps22_combs"
+      ]
+    },
+    {
+      "ids": [
+        "MP-073",
+        "MP-096"
+      ],
+      "title": "Resurrection as a theological and historical claim",
+      "supported": "Acts explicitly interprets Psalm 16 in relation to resurrection; Psalm 30 expresses deliverance from death. Later Christian reception of Psalm 30 is documented.",
+      "missing": "Psalm 30's healing context and alternative wording permit preservation from death; Acts 2:32 does not cite Psalm 30. Both claims rely on the same alleged resurrection. Neither assessment is a comprehensive disproof of resurrection.",
+      "source_ids": [
+        "ps16_text",
+        "ps16_acts2",
+        "ps30_text",
+        "ps30_net",
+        "ps30_augustine",
+        "ps30_cor"
+      ]
+    },
+    {
+      "ids": [
+        "MP-086"
+      ],
+      "title": "A disputed reading is not a unique prediction of crucifixion",
+      "supported": "Psalm 22:16 has genuinely disputed Hebrew and Greek readings. The verbal piercing interpretation is defensible; the analysis considers lion, binding and other readings and the Christian case for wordplay.",
+      "missing": "Even a wound reading does not specify a future Messiah, crucifixion or nails. The cited Gospel passages do not independently establish pierced feet. The stronger chronology claim that the verse predates the invention of crucifixion remains unestablished.",
+      "source_ids": [
+        "ps22_text",
+        "ps22_flowers",
+        "ps22_postell_justiss",
+        "ps22_john19",
+        "ps22_john20",
+        "ps22_crucifixion_cook"
+      ]
+    },
+    {
+      "ids": [
+        "MP-117",
+        "MP-124",
+        "MP-130",
+        "MP-134"
+      ],
+      "title": "Observable history, poetic imagery and explicit quotation",
+      "supported": "Enduring historical fame, a temple intervention, Jesus' execution and the general practice of parabolic teaching receive positive F1 judgments at the stated scope. John 2 and Matthew 13 explicitly apply earlier psalms.",
+      "missing": "Finite fame does not demonstrate eternal praise. Psalm 69 describes the lamenter's zeal; Psalm 72 does not describe the death of a falling grain. Psalm 78 announces the author's own teaching. Credible events and literary connections do not establish independently constrained predictions.",
+      "source_ids": [
+        "ps117_eph",
+        "ps117_derricourt",
+        "ps69_context",
+        "ps69_john2",
+        "ps69_templehist",
+        "ps72_text",
+        "ps72_jn12",
+        "ps78_heb",
+        "ps78_mt13",
+        "ps78_zimm"
+      ]
+    },
+    {
+      "ids": [
+        "MP-104",
+        "MP-138"
+      ],
+      "title": "Two psalms, one reported observation",
+      "supported": "Psalm 38's standing/distance language and Psalm 88's acquaintance/distance vocabulary both offer plausible intertexts for Luke 23:49.",
+      "missing": "The same verse is cited for both claims; neither establishes a future execution prediction. Exact witness location and direct dependence on one or both psalms remain uncertain. John's nearby witnesses can reflect different groups or moments.",
+      "source_ids": [
+        "ps38_text",
+        "ps38_lxx",
+        "ps88_text",
+        "ps88_lxx",
+        "ps88_lk",
+        "ps88_jn",
+        "ps88_contexts"
+      ]
+    },
+    {
+      "ids": [
+        "MP-140",
+        "MP-141",
+        "MP-142",
+        "MP-143"
+      ],
+      "title": "A genuine dynastic promise and its later restatement",
+      "supported": "The royal grants in Psalm 89 are genuinely prospective. The firstborn and highest-king clauses are closely linked; Revelation 1:5 combines them with the faithful-witness motif. Christian canonical interpretation of the unresolved covenant is substantive.",
+      "missing": "The poem itself laments the king's rejection. The historical monarchy was interrupted. Luke announces future reign, not accession. The faithful witness belongs to celestial imagery, not an explicit personal-character prediction. A restored or heavenly reign remains unverified.",
+      "source_ids": [
+        "ps89roy_ps",
+        "ps89roy_h27",
+        "ps89roy_h37",
+        "ps89roy_northcott",
+        "ps89roy_ellison",
+        "ps89roy_lk",
+        "ps89roy_rev1",
+        "ps89roy_iowa"
+      ]
+    },
+    {
+      "ids": [
+        "MP-139",
+        "MP-144"
+      ],
+      "title": "Existing divine attributes and future prediction",
+      "supported": "The Psalms describe the creator's sovereignty over the sea and eternal existence. Matthew's storm account and John's preexistence theology provide meaningful Christological associations. Micah 5 contains a prospective royal oracle.",
+      "missing": "Neither psalm announces a discrete future messianic event. The divine-identity premise is not independently demonstrated by the association itself. An eternal state is not a newly occurring outcome. Micah's ancient origins permit a Davidic reading.",
+      "source_ids": [
+        "ps89_storm_text",
+        "ps89_storm_mt",
+        "ps89_storm_barton",
+        "ps90_text",
+        "ps90_john",
+        "ps90_micah",
+        "ps90_saet",
+        "ps90_netmic"
+      ]
+    },
+    {
+      "ids": [
+        "MP-177",
+        "MP-178",
+        "MP-185",
+        "MP-186",
+        "MP-187",
+        "MP-188"
+      ],
+      "title": "Isaiah's royal and political conditions",
+      "supported": "Isaiah 9's Assyrian-era setting is historically grounded; the oracle anticipates relief and durable just rule. Jesus' human birth is credited and Galilean preaching is historically credible. Luke's throne language closely echoes the royal expectation.",
+      "missing": "The precise beginning of ministry remains uncertain, and birth is not accession. Spiritual peace and self-attributed justice differ from public relief, sustained royal administration and enduring peace. The latter outcomes are not documented by repeated promises. Future consummation remains a legitimate theological interpretation, not a verified outcome.",
+      "source_ids": [
+        "is9_text",
+        "is9_prism",
+        "is177_assyria",
+        "is9_mt4",
+        "is9_lk2",
+        "is9_j16",
+        "is9_lk1",
+        "is186_oliver",
+        "is186_howe",
+        "is187_jer22",
+        "is188_cor15"
+      ]
+    }
+  ],
+  "overlap_examples": [
+    {
+      "title": "Davidic covenant and parallel retelling",
+      "passage": "2 Samuel 7 / 1 Chronicles 17",
+      "groups": [
+        {
+          "label": "Descent",
+          "claim_ids": [
+            "MP-051",
+            "MP-056"
+          ]
+        },
+        {
+          "label": "Kingdom and throne",
+          "claim_ids": [
+            "MP-052",
+            "MP-054",
+            "MP-057"
+          ]
+        },
+        {
+          "label": "Royal sonship",
+          "claim_ids": [
+            "MP-053",
+            "MP-058"
+          ]
+        }
+      ],
+      "note": "Shared literary unit and correlated outcomes, not seven independent successes.",
+      "source_ids": [
+        "dc_samuel",
+        "dc_chronicles",
+        "dc_4q174"
+      ]
+    },
+    {
+      "title": "Shared resurrection assertion",
+      "passage": "Psalm 16 / Psalm 30",
+      "groups": [
+        {
+          "label": "Psalm 16",
+          "claim_ids": [
+            "MP-073"
+          ]
+        },
+        {
+          "label": "Psalm 30",
+          "claim_ids": [
+            "MP-096"
+          ]
+        }
+      ],
+      "note": "Different cited psalms, shared alleged outcome; Acts explicitly cites Psalm 16 rather than Psalm 30. Illustrative, not exhaustive.",
+      "source_ids": [
+        "ps16_text",
+        "ps30_text",
+        "ps16_acts2"
+      ]
+    },
+    {
+      "title": "Crucifixion witnesses at a distance",
+      "passage": "Psalm 38:11 / Psalm 88:8 → Luke 23:49",
+      "groups": [
+        {
+          "label": "Psalm 38",
+          "claim_ids": [
+            "MP-104"
+          ]
+        },
+        {
+          "label": "Psalm 88",
+          "claim_ids": [
+            "MP-138"
+          ]
+        }
+      ],
+      "note": "Identical fulfilment-reference string; one reported observation, with multiple plausible intertexts. Does not prove fabrication or direct dependence.",
+      "source_ids": [
+        "ps38_text",
+        "ps88_text",
+        "ps88_lk"
+      ]
+    },
+    {
+      "title": "Betrayal by a companion",
+      "passage": "Psalm 41:9 / Psalm 55:12–14 → John 13:18",
+      "groups": [
+        {
+          "label": "Psalm 41",
+          "claim_ids": [
+            "MP-112"
+          ]
+        },
+        {
+          "label": "Psalm 55",
+          "claim_ids": [
+            "MP-118"
+          ]
+        }
+      ],
+      "note": "John explicitly quotes Psalm 41; both catalogue entries use the same reported betrayal. Historical core and specific scriptural correspondence are distinct.",
+      "source_ids": [
+        "ps41_text",
+        "ps55_text",
+        "ps55_john",
+        "ps41_menken"
+      ]
+    },
+    {
+      "title": "Royal rank, throne and witness",
+      "passage": "Psalm 89 / Davidic covenant / Isaiah 9",
+      "groups": [
+        {
+          "label": "Rank and firstborn",
+          "claim_ids": [
+            "MP-140",
+            "MP-141"
+          ]
+        },
+        {
+          "label": "Throne and continuity",
+          "claim_ids": [
+            "MP-054",
+            "MP-057",
+            "MP-142",
+            "MP-186",
+            "MP-188"
+          ]
+        },
+        {
+          "label": "Faithful witness",
+          "claim_ids": [
+            "MP-143"
+          ]
+        }
+      ],
+      "note": "The groups cross passages and share aspects of the royal expectation. MP-057,141,142 cite identical Luke 1:32, 33; other entries cite parts of it. Revelation 1:5 combines three titles. This is correlated evidence, not an estimate of distinct predictions.",
+      "source_ids": [
+        "ps89roy_ps",
+        "ps89roy_lk",
+        "ps89roy_rev1",
+        "ps89roy_ellison",
+        "dc_samuel",
+        "is9_text"
+      ]
+    }
+  ],
+  "reference_reuse": {
+    "method": "For each assessed claim, deduplicate its fulfilment_scripture_as_cited reference strings after trimming and collapsing whitespace; group identical strings across distinct claims. Do not expand ranges, equate punctuation variants, use citation notes, or infer shared historical events. This narrow indicator misses partial verse overlaps, parallel accounts and broader common outcomes, and cannot measure independence.",
+    "group_count": 19,
+    "claim_count": 39,
+    "groups": [
+      {
+        "reference": "John 19:31-36",
+        "claim_ids": [
+          "MP-027",
+          "MP-039",
+          "MP-101"
+        ]
+      },
+      {
+        "reference": "Luke 1:32",
+        "claim_ids": [
+          "MP-053",
+          "MP-179",
+          "MP-186"
+        ]
+      },
+      {
+        "reference": "Luke 1:32, 33",
+        "claim_ids": [
+          "MP-057",
+          "MP-141",
+          "MP-142"
+        ]
+      },
+      {
+        "reference": "Galatians 3:16",
+        "claim_ids": [
+          "MP-007",
+          "MP-013"
+        ]
+      },
+      {
+        "reference": "Galatians 3:8",
+        "claim_ids": [
+          "MP-006",
+          "MP-132"
+        ]
+      },
+      {
+        "reference": "Galatians 4:4",
+        "claim_ids": [
+          "MP-017",
+          "MP-041"
+        ]
+      },
+      {
+        "reference": "Hebrews 1:8",
+        "claim_ids": [
+          "MP-114",
+          "MP-117"
+        ]
+      },
+      {
+        "reference": "Hebrews 2:14",
+        "claim_ids": [
+          "MP-002",
+          "MP-090"
+        ]
+      },
+      {
+        "reference": "John 1:14",
+        "claim_ids": [
+          "MP-041",
+          "MP-179"
+        ]
+      },
+      {
+        "reference": "John 13:18",
+        "claim_ids": [
+          "MP-112",
+          "MP-118"
+        ]
+      },
+      {
+        "reference": "John 15:25",
+        "claim_ids": [
+          "MP-103",
+          "MP-122"
+        ]
+      },
+      {
+        "reference": "John 8:58",
+        "claim_ids": [
+          "MP-022",
+          "MP-184"
+        ]
+      },
+      {
+        "reference": "Luke 23:46",
+        "claim_ids": [
+          "MP-089",
+          "MP-097"
+        ]
+      },
+      {
+        "reference": "Luke 23:49",
+        "claim_ids": [
+          "MP-104",
+          "MP-138"
+        ]
+      },
+      {
+        "reference": "Luke 24:51",
+        "claim_ids": [
+          "MP-055",
+          "MP-121"
+        ]
+      },
+      {
+        "reference": "Luke 4:22",
+        "claim_ids": [
+          "MP-113",
+          "MP-181"
+        ]
+      },
+      {
+        "reference": "Matthew 1:1",
+        "claim_ids": [
+          "MP-051",
+          "MP-056"
+        ]
+      },
+      {
+        "reference": "Matthew 27:43",
+        "claim_ids": [
+          "MP-080",
+          "MP-100"
+        ]
+      },
+      {
+        "reference": "Revelation 12:5",
+        "claim_ids": [
+          "MP-004",
+          "MP-067"
+        ]
+      }
+    ],
+    "overlap_tag_count": 124,
+    "interpretation": "19 identical cited reference strings occur across 39 distinct assessed claims. This is a conservative reference-string inventory, not a deduplicated prediction count. The 124 overlap-tagged claims capture a broader qualitative judgment. Neither can be used as independent probability trials."
+  },
+  "counterarguments": [
+    {
+      "title": "Typology and fuller meaning",
+      "text": "Christian interpreters may understand scripture as having a fuller divine intention revealed through Christ. That reading can coherently explain canonical resonance. The project's standard evaluates whether the link constitutes publicly demonstrable prior prediction and foreknowledge, not whether typology is a legitimate theological practice. A fuller-meaning claim would need independent evidential support to count as predictive evidence.",
+      "claim_ids": [
+        "MP-058",
+        "MP-088",
+        "MP-096"
+      ]
+    },
+    {
+      "title": "Multiple individually weak correspondences may accumulate",
+      "text": "A cumulative argument is possible in principle, but shared passages, sources, outcomes and selection processes must be accounted for. A list of correlations is not a set of independent probability trials. No combined odds are calculated here.",
+      "claim_ids": [
+        "MP-051",
+        "MP-056",
+        "MP-073",
+        "MP-096"
+      ]
+    },
+    {
+      "title": "Historical testimony and ordinary fulfilment",
+      "text": "Religious texts can provide historical evidence; they are not excluded by genre or affiliation. An ordinary event can be a risky, precise prediction. The questions are whether the original outcome was constrained, whether the report is reliable for the detail, and whether alternatives are distinguished.",
+      "claim_ids": [
+        "MP-018",
+        "MP-084",
+        "MP-088"
+      ]
+    },
+    {
+      "title": "Canonical royal hope and inaugurated eschatology",
+      "text": "A strong Christian reading treats the disrupted Davidic monarchy and Psalm 89's unresolved lament as grounds for future messianic hope. Jesus may be understood as presently enthroned through resurrection and exaltation with a future visible consummation. Credit the genuine prospective royal core and canonical coherence; distinguish the historical continuity condition from restoration and heavenly interpretations. A future promise remains pending and metaphysical rule requires evidence of its own.",
+      "claim_ids": [
+        "MP-140",
+        "MP-141",
+        "MP-142",
+        "MP-186",
+        "MP-188"
+      ]
+    },
+    {
+      "title": "A genuine historical core can coexist with literary shaping",
+      "text": "The use of scripture in a narrative is not proof that the underlying event was invented. The positive occurrence judgments for betrayal, temple intervention and teaching exemplify why event historicity must be separated from an author's literary presentation and a prior forecast.",
+      "claim_ids": [
+        "MP-118",
+        "MP-124",
+        "MP-134",
+        "MP-137"
+      ]
+    }
+  ],
+  "limitations": [
+    "All 156 are drafts, not independently peer reviewed. This synthesis performs a record-level audit only; it does not reread every primary source, independently verify historical propositions, or measure inter-rater reliability.",
+    "All three overarching verdicts are uniform. The consistency audit identifies areas requiring scrutiny, not a reason to force positive or negative results. No claim status or canonical standard is altered here.",
+    "The subset is nonrandom, nonconsecutive and weighted by catalogue ordering and the separately selected Isaiah 9 group. No population success estimate, confidence interval or extrapolation to the remaining 200 claims is justified.",
+    "Issue labels overlap; the exact-reference inventory is deliberately narrow. Shared wording or evidence is not proof of causal dependence and no effective independent prediction count is estimated.",
+    "Scope matters: a positive F1 may concern a title, an ordinary event, or only a historically plausible core; a positive F2 may concern narrative correspondence rather than an observed event. The audit flags this as a possible consistency issue for source-level review.",
+    "Source access limitations remain applicable. Source registry links may later be updated; this snapshot fixes the claim IDs, counts, criteria and basis commit, not the content of external pages."
+  ],
+  "quality_review": {
+    "status": "record_level_audit_completed_source_review_pending",
+    "checks": [
+      "Completed: checked all 156 draft records for the adopted v1.2.0 version, all nine criteria, valid statuses, nonempty reasons and criterion source IDs, owning-claim source membership, registered issue tags and nonempty counterargument fields.",
+      "Completed: compared all original 96 criterion-to-status memberships with the earlier frozen snapshot; no changes. Verified cohort arithmetic and explicit snapshot claim membership.",
+      "Completed: inspected the recorded rationales for all 20 P1-positive, nine F1-positive and one F2-positive records (30 distinct claims). Positive P1 recognizes genuinely prospective royal or prophetic elements, not necessarily original Jesus-specific intent. Positive F1 and F2 are explicitly scoped, rather than a verdict of overall fulfilment.",
+      "Completed: mapped exact reused fulfilment references and checked the illustrative overlap groups; these are not independence estimates.",
+      "Follow-up: audit F1 scope across MP-062 (title), MP-130 (execution rather than exact grain saying), MP-137 (execution rather than the whole lament), MP-177 (stronger claim about inaugural ministry), and MP-178 (ordinary birth). The MP-177 record tightened F1 to uncertain for its precise temporal claim. Check whether comparable scope changes in other entries warrant adjustments. Preserve historic snapshots; do not silently rewrite assessments.",
+      "Follow-up: audit P2 uncertainty in MP-086 (wording and invention chronology) and MP-144 (eternal state), compared with ordinary ancient-text priority judgments and other divine-attribute claims; consider whether a non-applicable judgment is more consistent when no subsequent event exists. No re-rating is performed here.",
+      "Follow-up: compare P1-positive royal predictions against P1-uncertain poetic oracles and personal statements, and test the strongest counterarguments under the same standard. Review E3's uniform negative classifications for reasons specific to each claim and avoid treating P1 failure as an automatic E3 failure.",
+      "Follow-up: independently re-read a stratified sample across genres with explicit evidence that would change the verdict; ideally obtain a second reviewer using blinded or independently coded ratings. No source-level or independent review is claimed."
+    ],
+    "record_audit": {
+      "claims_checked": 156,
+      "criterion_records_checked": 1404,
+      "original_criterion_memberships_changed": 0,
+      "positive_rationales_checked": [
+        {
+          "claim_id": "MP-018",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "The text predicts Judah's royal prominence and provides independent ancient evidence of a Davidic messianic reading in 4Q252. This supports a prospective lineage expectation without assuming Jesus is the referent.",
+              "source_ids": [
+                "judah_gen",
+                "judah_qumran",
+                "judah_qumran_date"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-021",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "The oracle genuinely anticipates peoples' obedience to Judah or its ruler, with ancient evidence of a messianic interpretation. The identity of the ruler and nature of the obedience remain separate issues.",
+              "source_ids": [
+                "judah_gen",
+                "judah_qumran"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-041",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "The oracle is genuinely prospective in literary form and its inclusion in pre-Christian 4Q175 alongside other expectation texts supports an independently attested royal-messianic reading.",
+              "source_ids": [
+                "balaam_num",
+                "balaam_4q",
+                "balaam_collins"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-042",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "The promise is prospective and pre-Christian Qumran reception supplies evidence of a specific future-prophet expectation, though the original context also supports a continuing office.",
+              "source_ids": [
+                "mosaic_deut",
+                "mosaic_stenschke",
+                "balaam_4q"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-044",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "The verse prospectively describes the role of a prophet; the later expectation of an individual prophet is independently attested, but the role is not unique to Jesus.",
+              "source_ids": [
+                "mosaic_deut",
+                "mosaic_stenschke",
+                "balaam_4q"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-051",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+              "source_ids": [
+                "dc_samuel",
+                "dc_chronicles",
+                "dc_solomon",
+                "dc_4q174",
+                "dc_sonship"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-052",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+              "source_ids": [
+                "dc_samuel",
+                "dc_chronicles",
+                "dc_solomon",
+                "dc_4q174",
+                "dc_sonship"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-053",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+              "source_ids": [
+                "dc_samuel",
+                "dc_chronicles",
+                "dc_solomon",
+                "dc_4q174",
+                "dc_sonship"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-054",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+              "source_ids": [
+                "dc_samuel",
+                "dc_chronicles",
+                "dc_solomon",
+                "dc_4q174",
+                "dc_sonship"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-056",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+              "source_ids": [
+                "dc_samuel",
+                "dc_chronicles",
+                "dc_solomon",
+                "dc_4q174",
+                "dc_sonship"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-057",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+              "source_ids": [
+                "dc_samuel",
+                "dc_chronicles",
+                "dc_solomon",
+                "dc_4q174",
+                "dc_sonship"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-058",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+              "source_ids": [
+                "dc_samuel",
+                "dc_chronicles",
+                "dc_solomon",
+                "dc_4q174",
+                "dc_sonship"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-062",
+          "positive_criteria": [
+            {
+              "id": "F1",
+              "reason": "The cited Christian texts demonstrably apply the title to Jesus; this establishes the textual designation, not divine appointment.",
+              "source_ids": [
+                "ps2_john1",
+                "ps2_acts2"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-067",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "Verses 8–9 contain a genuinely prospective royal promise of dominion, conditional in its invitation to ask; future messianic application is plausible, although Jesus-specific intent is not established.",
+              "source_ids": [
+                "ps2_text",
+                "ps2b_calvin"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-084",
+          "positive_criteria": [
+            {
+              "id": "F1",
+              "reason": "Jesus' execution by crucifixion is historically well supported, and severe suffering is an ordinary consequence. This does not independently establish the exact cry, sensations or medical condition.",
+              "source_ids": [
+                "ps22_mark15_full",
+                "ps22_medical_review"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-088",
+          "positive_criteria": [
+            {
+              "id": "F2",
+              "reason": "At the narrative level John explicitly describes both material actions in the psalm. This is a correspondence judgment, not a finding of independent historical verification or predictive intent.",
+              "source_ids": [
+                "ps22_text",
+                "ps22_john19"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-117",
+          "positive_criteria": [
+            {
+              "id": "F1",
+              "reason": "Jesus' enduring historical prominence across many centuries is well established by historical scholarship and contemporary evidence of Christianity's worldwide presence. This credits the finite observable fact, not literal perpetual praise, divine supremacy or every individual's recognition.",
+              "source_ids": [
+                "ps117_sivan",
+                "ps117_derricourt",
+                "ps117_pew"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-118",
+          "positive_criteria": [
+            {
+              "id": "F1",
+              "reason": "The basic betrayal by one of Jesus' Twelve is historically well supported; exact dialogue and personal closeness are not independently established.",
+              "source_ids": [
+                "ps55_mark",
+                "ps55_john",
+                "ps55_historical",
+                "ps55_ehrman"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-124",
+          "positive_criteria": [
+            {
+              "id": "F1",
+              "reason": "Credit the historically well-supported core temple intervention as the observable behavior; exact intention, chronology and supernatural interpretation remain uncertain.",
+              "source_ids": [
+                "ps69_mark11",
+                "ps69_john2",
+                "ps69_mcgrath",
+                "ps69_templehist"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-130",
+          "positive_criteria": [
+            {
+              "id": "F1",
+              "reason": "Jesus' execution is historically well supported; the criterion credits that basic event, not the exact reported saying or supernatural significance.",
+              "source_ids": [
+                "ps35_trial",
+                "ps72_jn12"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-134",
+          "positive_criteria": [
+            {
+              "id": "F1",
+              "reason": "The general practice of parabolic teaching is historically credible across early Jesus traditions; exact speech and divine revelation are not thereby verified.",
+              "source_ids": [
+                "ps78_klopp",
+                "ps78_zimm",
+                "ps78_mark4",
+                "ps78_mt13"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-137",
+          "positive_criteria": [
+            {
+              "id": "F1",
+              "reason": "The core event of Jesus's suffering and execution is historically well supported; this does not verify every detail or divine causation.",
+              "source_ids": [
+                "ps35_trial",
+                "ps88_mt"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-140",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "God prospectively confers royal rank on David in the oracle; later Davidic messianic reception is credible. The passage does not itself specify Jesus or resurrection.",
+              "source_ids": [
+                "ps89roy_ps",
+                "ps89roy_h27",
+                "ps89roy_ellison"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-141",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "A prospective divine grant of supremacy is explicit, originally directed to David and his royal house; a future Davidide reading is reasonable.",
+              "source_ids": [
+                "ps89roy_ps",
+                "ps89roy_h27",
+                "ps89roy_ellison"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-142",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "A genuine future dynastic covenant is explicitly sworn; the lament and later messianic reception keep the unresolved royal hope visible.",
+              "source_ids": [
+                "ps89roy_ps",
+                "ps89roy_h36",
+                "ps89roy_ellison",
+                "dc_samuel"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-178",
+          "positive_criteria": [
+            {
+              "id": "F1",
+              "reason": "Jesus was a human being and therefore born. Luke's announcement and narrative do not independently establish supernatural circumstances; none is required for the narrow human-birth proposition.",
+              "source_ids": [
+                "is9_lk1",
+                "is9_lk2",
+                "is9_crossley"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-185",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "The source genuinely anticipates relief and durable peace in a just royal regime; the exact ruler is disputed.",
+              "source_ids": [
+                "is9_text",
+                "is182_goldingay",
+                "is182_ubs"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-186",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "A Davidic royal office and kingdom are genuinely anticipated; the original king and horizon remain uncertain.",
+              "source_ids": [
+                "is9_text",
+                "is186_wlc",
+                "is179_samuel"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-187",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "The source anticipates just administration as a means of sustaining the Davidic kingdom.",
+              "source_ids": [
+                "is9_text",
+                "is186_wlc",
+                "is187_oxisa"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        },
+        {
+          "claim_id": "MP-188",
+          "positive_criteria": [
+            {
+              "id": "P1",
+              "reason": "Enduring Davidic government and peace are genuinely anticipated, although the precise original horizon and royal referent are debated.",
+              "source_ids": [
+                "is9_text",
+                "is186_wlc",
+                "is179_samuel"
+              ]
+            }
+          ],
+          "overall_verdicts": {
+            "textual_support": "interpretive_extension",
+            "fulfilment": "not_demonstrated",
+            "evidential_value": "not_established"
+          }
+        }
+      ],
+      "all_prediction_criteria_satisfied": [
+        "MP-018",
+        "MP-051",
+        "MP-056"
+      ],
+      "p2_uncertain": [
+        "MP-086",
+        "MP-144"
+      ],
+      "source_level_review": "pending",
+      "independent_reviewer": "not performed",
+      "canonical_claims_modified": 0
+    }
+  },
+  "conclusion": "The enlarged dataset reinforces the distinction between an ancient text, a prospective expectation, later literary or theological correspondence, an independently documented outcome, and evidence of foreknowledge. No assessed entry presently establishes fulfilled predictive prophecy or evidential value under the adopted standard. The finding is not a disproof of Christianity, supernatural prophecy or every religious interpretation. It is an interim assessment of 156 specific catalogue entries, open to correction and additional evidence. The 200 remaining claims may yield different results."
+}
