@@ -6639,5 +6639,85 @@
     "title": "Tacitus, Annals 15.44 — Dickinson College Commentaries",
     "url": "https://dcc.dickinson.edu/tacitus-annals/15-44",
     "access_note": "Indexed Latin text consulted; later Roman testimony to execution under Pilate, not the detailed passion narrative or independent source chain."
+  },
+  "ps109_catalog": {
+    "title": "According to the Scriptures — row 150",
+    "url": "https://www.accordingtothescriptures.org/prophecy/353prophecies.html",
+    "access_note": "Direct catalogue row consulted; no linked expanded note."
+  },
+  "ps109_text": {
+    "title": "Psalm 109 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+109&version=NRSVUE",
+    "access_note": "Full chapter consulted; first-person plea and contested speech attribution in vv.6–19."
+  },
+  "ps109_matt": {
+    "title": "Matthew 27 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE",
+    "access_note": "Chapter consulted; ridicule and head-shaking, temple accusation, adjacent Psalm 22 motifs."
+  },
+  "ps109_mark": {
+    "title": "Mark 15 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE",
+    "access_note": "Chapter consulted; parallel passersby scene."
+  },
+  "ps109_hebrew": {
+    "title": "Psalm 109:25 — Hebrew interlinear and morphology",
+    "url": "https://biblehub.com/interlinear/psalms/109-25.htm",
+    "access_note": "Edition-level Hebrew and morphological tags consulted; no manuscript collation."
+  },
+  "ps109_lxx": {
+    "title": "Psalm 108:25 (LXX), Rahlfs–Hanhart",
+    "url": "https://www.die-bibel.de/bibel/LXX/PSA.108",
+    "access_note": "Greek chapter directly consulted; Hebrew Psalm 109 in common English numbering."
+  },
+  "ps109_lxx22": {
+    "title": "Psalm 21:8–9 (LXX), Rahlfs–Hanhart",
+    "url": "https://www.die-bibel.de/bibel/LXX/PSA.21",
+    "access_note": "Greek chapter directly consulted; English Psalm 22:7–8."
+  },
+  "ps109_lxxlam": {
+    "title": "Lamentations 2:15 (LXX), Rahlfs–Hanhart",
+    "url": "https://www.die-bibel.de/bibel/LXX/LAM.2",
+    "access_note": "Greek chapter directly consulted; passersby deride Jerusalem."
+  },
+  "ps109_grmatt": {
+    "title": "Matthew 27:39 — Greek interlinear",
+    "url": "https://biblehub.com/interlinear/matthew/27-39.htm",
+    "access_note": "Edition-level wording and morphology consulted."
+  },
+  "ps109_jenkins": {
+    "title": "Steffen G. Jenkins — A Quotation in Psalm 109 as Defence Exhibit A, Tyndale Bulletin 71.1 (2020), 115–135",
+    "url": "https://doi.org/10.53751/001c.27738",
+    "access_note": "Indexed PDF summary/introduction consulted; article landing page blocked by verification. Scope of disputed quotation not resolved here."
+  },
+  "ps109_moffitt": {
+    "title": "David M. Moffitt — Righteous Bloodshed, Matthew's Passion Narrative, and the Temple's Destruction: Lamentations as a Matthean Intertext, JBL 125.2 (2006), 299–320",
+    "url": "https://www.jstor.org/stable/27638362",
+    "access_note": "Publication details verified via JSTOR issue and St Andrews research portal; specific argument consulted through secondary excerpt, full article not assessed."
+  },
+  "ps109_moffitt_excerpt": {
+    "title": "Intertextual Bible — Lamentations 2:15 and Matthew 27:39",
+    "url": "https://intertextual.bible/text/lamentations-2.15/matthew-27.39",
+    "access_note": "Directly consulted quotation of Moffitt's lexical and temple-context comparison; not a substitute for full article."
+  },
+  "ps109_bond": {
+    "title": "The Trial and Death of Jesus — St Andrews Encyclopaedia of Theology",
+    "url": "https://www.saet.ac.uk/Christianity/TrialandDeathofJesus",
+    "access_note": "Directly consulted section 5.5 on crucifixion and mockery, with ancient comparison."
+  },
+  "ps109_apology": {
+    "title": "Bible.org — Messianic Prophecies",
+    "url": "https://bible.org/article/messianic-prophecies",
+    "access_note": "Indexed extract for item 13 directly pairs Psalm 109:25 and Matthew 27:39; direct open failed."
+  },
+  "ps109_synoptic": {
+    "title": "Stephen C. Barton — The Gospel according to Matthew, Cambridge Companion to the Gospels (2007 online)",
+    "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-the-gospels/gospel-according-to-matthew/AE19309D9D53550DB16ADF10E928B2B4",
+    "access_note": "Indexed chapter summary consulted; Matthew's use of Mark and scriptural fulfilment."
+  },
+  "ps109_gesture": {
+    "title": "ESV — comparison of biblical head-shaking passages",
+    "url": "https://www.esv.org/2K19.21%3BPs22.7%3BPs109.25%3BIs37.22%3BJr18.16%3BLm2.15%3BMt27.39%3BMk15.29/",
+    "access_note": "Indexed comparison; conventional gesture across individual, city and royal contexts."
   }
 }

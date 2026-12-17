@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-150",
+  "figures": [
+    {
+      "id": "mp150-head-shaking-intertexts",
+      "section": "original_language",
+      "type": "comparison",
+      "title": "One reported gesture, multiple scriptural parallels",
+      "caption": "The Hebrew psalm's gesture is real, but the Greek gospel wording shares more features with other texts. The two catalogue entries cite the same report; this is a comparison of textual evidence, not proof of borrowing or invention.",
+      "description": "Compare the LXX wording with Matthew's Greek and the Markan parallel, distinguishing the gesture from a unique forecast.",
+      "source_ids": [
+        "ps109_lxx",
+        "ps109_lxx22",
+        "ps109_lxxlam",
+        "ps109_grmatt",
+        "ps109_mark",
+        "ps109_catalog",
+        "ps22_combs",
+        "ps109_moffitt_excerpt"
+      ],
+      "columns": [
+        "Passage",
+        "Gesture and distinct wording",
+        "Context / evidential role"
+      ],
+      "rows": [
+        [
+          "Psalm 109:25 / LXX 108:25",
+          "saleuō + plural heads with possessive",
+          "Petitioner's personal humiliation (MP-150)."
+        ],
+        [
+          "Psalm 22:7 / LXX 21:8",
+          "kineō + singular head",
+          "Individual lament and rescue taunt (MP-079–080)."
+        ],
+        [
+          "Lamentations 2:15",
+          "Passersby + kineō + head with possessive",
+          "Jerusalem's ruin; temple-context parallel."
+        ],
+        [
+          "Mark 15:29; Matthew 27:39",
+          "Passersby + kineō + plural heads with possessive",
+          "One closely related gospel scene; Matthew 27:39 included in both catalogue entries."
+        ]
+      ]
+    }
+  ]
+}
