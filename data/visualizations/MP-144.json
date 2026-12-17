@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-144",
+  "figures": [
+    {
+      "id": "mp-144-eternity-referents",
+      "section": "logical_analysis",
+      "title": "Divine eternity, ancient origins and the Logos",
+      "caption": "The texts have meaningful theological connections, but describe different referents and temporal conditions. No independently documented event establishes the proposed beginningless existence.",
+      "description": "Distinguishes the texts' statements from the additional identity premise needed to treat them as predictive fulfilment.",
+      "source_ids": [
+        "ps90_text",
+        "ps90_heb",
+        "ps90_lxx",
+        "ps90_john",
+        "ps90_grjohn",
+        "ps90_micah",
+        "ps90_hebmic",
+        "ps90_netmic",
+        "ps90_saet",
+        "ps90_jones"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Passage",
+        "What the text establishes",
+        "Limit of predictive inference"
+      ],
+      "rows": [
+        [
+          "Psalm 90:1–2",
+          "Prayer to the enduring creator before the world's formation",
+          "No specified future incarnation or messiah"
+        ],
+        [
+          "Micah 5:2–6",
+          "Expected ruler with ancient origins, associated with Bethlehem and Israel",
+          "Davidic antiquity is plausible; beginningless existence not required"
+        ],
+        [
+          "John 1:1–3,14,17",
+          "The Logos exists at the beginning; incarnation and identification with Jesus",
+          "Theological attribution; not independently observed preexistence"
+        ],
+        [
+          "Christian canonical synthesis",
+          "Jesus shares the divine identity and eternity",
+          "Coherent on theological premises; those premises need independent support for predictive evidence"
+        ]
+      ]
+    }
+  ]
+}

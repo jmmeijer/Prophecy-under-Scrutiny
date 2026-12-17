@@ -26054,7 +26054,7 @@
     "source_group": "messianic",
     "source_number": 144,
     "title": "Jesus' eternal existence",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' eternal existence.",
+    "source_claim_summary": "Catalogue row 144 claims that Jesus is from everlasting, citing Psalm 90:2, with Micah 5:2 parenthetically in the interpretation column, and John 1:1 as fulfilment. No linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -26068,16 +26068,177 @@
         "url": "https://www.biblegateway.com/passage/?search=John+1%3A1&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "conflation_of_passages",
+        "semantic_equivocation",
+        "speculative_identification",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Psalm 90:2 addresses the already-existing God and describes divine eternity; it announces neither a future person nor incarnation. Micah 5 anticipates a ruler but does not independently establish his eternal divine existence.",
+            "source_ids": [
+              "ps90_text",
+              "ps90_heb",
+              "ps90_jacobson",
+              "ps90_micah"
+            ]
+          },
+          "P2": {
+            "status": "uncertain",
+            "reason": "The pre-Christian psalm tradition precedes the Christian text and Jesus' human lifetime; Greek Psalter dating supports this. But an eternal existence has no beginning for a prior forecast to precede; the date of the particular wording was not independently established by manuscript collation.",
+            "source_ids": [
+              "ps90_lxx",
+              "ps90_septdate",
+              "ps90_john",
+              "ps90_text"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The psalm clearly specifies its divine addressee and eternity, but not a future messiah or incarnation. Micah's ancient origins need not denote existence before creation.",
+            "source_ids": [
+              "ps90_heb",
+              "ps90_micah",
+              "ps90_hebmic",
+              "ps90_netmic"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Neither an eternal past nor an eternal future is established by ordinary finite observation; the passage gives no independent identifying condition or test of the proposed incarnation.",
+            "source_ids": [
+              "ps90_text",
+              "ps90_john",
+              "ps90_saet"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John documents an early Christian theological attribution of preexistence. No independent observation establishes existence before creation or the identity of the Logos with the historical person as an empirical event. This does not disprove the proposition.",
+            "source_ids": [
+              "ps90_john",
+              "ps90_saet",
+              "ps90_jones"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The traditional Christian reading coherently relates divine eternity and the preexistent Logos; the psalm does not establish that its addressee is Jesus, and John does not document the asserted metaphysical state independently.",
+            "source_ids": [
+              "ps90_text",
+              "ps90_john",
+              "ps90_heb",
+              "ps90_grjohn",
+              "ps90_saet"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Attribution of eternity to God is a theological predicate, not a distinctive dated forecast with an observed result. A later divine title or identity assertion is not evidence that the underlying metaphysical state was foreknown.",
+            "source_ids": [
+              "ps90_text",
+              "ps90_john",
+              "ps90_jacobson",
+              "ps90_jones"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John deliberately uses creation and Word language compatible with Genesis and other intellectual backgrounds. No direct Psalm 90 dependence is established, and the independence of the asserted preexistence from the theological interpretation cannot be verified.",
+            "source_ids": [
+              "ps90_john",
+              "ps90_ashton",
+              "ps90_engberg",
+              "ps90_jones"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The application requires identifying Jesus with the God addressed by the psalm; using the resulting attribution to establish that identification would presuppose the disputed premise. Micah's royal context and distinct temporal idiom offer a competing explanation.",
+            "source_ids": [
+              "ps90_text",
+              "ps90_john",
+              "ps90_micah",
+              "ps90_netmic",
+              "ps90_saet"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null,
+    "analysis": {
+      "literary_historical_context": "Psalm 90 opens Book IV of the Psalter. Its superscription associates it with Moses, but this does not establish Mosaic authorship or an exact composition date. It contrasts the enduring creator and refuge of the community with transient humans, divine judgment, and the need for wisdom and mercy. Verses 12–17 ask for compassion and for human work to endure. Jacobson treats the poem as a prayer about God, human finitude and time rather than a messianic oracle. The canonical transition follows Psalm 89's lament over the Davidic monarchy; this literary placement can illuminate the turn to divine permanence without transforming v.2 into a prediction of incarnation. The Greek Psalter is generally dated to the second or first century BCE, although the exact history of this verse is not established by this research. The English/Hebrew numbering Psalm 90 corresponds to Greek Psalm 89.",
+      "open_questions": [
+        "Claimant row 144 and its supplementary Micah 5:2 reference were retrieved directly; no linked expanded note.",
+        "NRSVUE contextual chapters and Hebrew/Greek edition-level texts consulted; no manuscript collation or verse-specific earliest dated witness established.",
+        "Jacobson, Jones and the St Andrews theological article directly consulted. Ashton and Engberg-Pedersen consulted through publisher extract/abstract, and NET Micah note via indexing only; no claims about unavailable full texts.",
+        "Whether God exists eternally, whether Jesus shares that divine existence, and how preexistence relates to incarnation are theological/metaphysical questions not resolved by the comparative textual evidence. No direct literary dependence of John on Psalm 90 was established."
+      ],
+      "key_findings": [
+        "Psalm 90:2 predicates eternity of the God directly addressed, not a future messiah.",
+        "John 1 presents real preexistence theology, not an independent historical observation of eternal existence.",
+        "Micah 5:2 is a genuine future royal oracle, but ancient Davidic origins and eternal divine preexistence are distinct readings.",
+        "The older text predates the Christian attribution, but an eternal state has no temporally subsequent beginning to predict."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 90",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+90&version=NRSVUE"
+        },
+        {
+          "reference": "John 1",
+          "url": "https://www.biblegateway.com/passage/?search=John+1&version=NRSVUE"
+        },
+        {
+          "reference": "Micah 5",
+          "url": "https://www.biblegateway.com/passage/?search=Micah+5&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 90:1–2 describes God as the community's enduring refuge and creator existing before the world. John 1:1–3 presents the Logos as already existing at the beginning, in relation to God and sharing divine status; v.14 describes incarnation and v.17 identifies Jesus Christ in the prologue. Micah 5:2, also cited by the claimant, anticipates a ruler emerging from Bethlehem whose origins reach into antiquity. These are three distinct textual assertions.",
+      "original_language": "Psalm 90:2 uses bəṭerem (before), the passive perfect yullāḏû for mountains being brought forth, a second-person form wattəḥōlēl for forming the world, and mēʿōlām ʿad-ʿōlām (from age/everlasting to age/everlasting). The nominal clause ʾattâ ʾēl directly addresses God; there is no future verb for a coming person. Greek Psalm 89:2 similarly uses the present second-person sy ei after the age-to-age expression, without the explicit noun God at the end in the consulted edition. John 1:1 repeats ēn, the imperfect of eimi, with ho logos, pros ton theon and the predicate theos. The Word is already present at the beginning, distinguished relationally from God yet characterized as divine; the precise metaphysics should not be deduced from the absence of the article alone. The broader creation and incarnation context supports strong preexistence theology. Micah 5:2 uses yēṣēʾ for the future emergence of a ruler, and môṣāʾōtāyw miqqedem mîmê ʿōlām for ancient origins or goings forth. This past-oriented idiom can refer to remote antiquity; it does not by itself require beginningless existence.",
+      "interpretation": "The psalm's focus is the difference between God's enduring existence and the generations that pass away. Nothing in v.2 names an anointed ruler, a second divine person or a future embodiment. John's opening instead interprets Jesus through divine Word and creation imagery. The St Andrews theological article argues strongly for personal preexistence and incarnation; Jones connects the Logos to God's creative speech and divine self-expression. Ashton notes debated literary and historical questions about the prologue, and Engberg-Pedersen proposes a philosophical context involving Logos and pneuma. These are competing accounts of the prologue's background, not evidence that John quotes Psalm 90. Micah 5's future ruler is associated with Bethlehem, the rule of Israel, security and deliverance from Assyria. The NET notes relate ancient origins to David's era. A Christian may see a deeper divine origin, but the royal context supplies an intelligible reading without that assumption. The specific Bethlehem claim and other Micah conditions warrant separate assessment when their catalogue entries are reached.",
+      "empirical_verification": "The texts establish that their authors or communities articulated divine eternity and attributed preexistence to the Logos associated with Jesus. The historical existence of Jesus as a first-century person does not establish existence before creation. There is no independent historical or observational evidence in the cited material for a beginningless past or an endless future. An ordinary human birth or death would not by itself falsify the classical Christian distinction between the Word's divine nature and assumed human nature. Conversely, making that distinction does not verify the metaphysical premise. This assessment concerns demonstrability, not a proof of nonexistence or a blanket rejection of theological testimony.",
+      "logical_analysis": "Separate (1) the psalm's assertion of God's eternity, (2) John's assertion of the Logos' preexistence and incarnation, and (3) the claim that the earlier text predicted Jesus' eternal existence. The first two can be textually established; the third requires an independent prospective link between the original divine addressee and the later individual. If the bridge is that Jesus is God in the relevant sense, the conclusion is compatible with the premise but does not independently establish it. Treating the compatibility as proof of that same premise would be circular. An eternal state is not a new event after the psalm; the later attribution is new, not necessarily the state asserted. Micah's genuine prospective royal element cannot transfer predictive force to a different passage that describes God, nor does the shared broad temporal theme establish identical referents. John 1's creation language has other well-attested intellectual backgrounds, so direct dependence on Psalm 90 should not be asserted. Related catalogue entries MP-149 and MP-318 address overlapping preexistence propositions and require their own source-specific analyses, not additional independent observations of eternity.",
+      "counterargument": "A strong Christian reading treats the eternal Word as sharing the divine identity, so the divine eternity celebrated in the psalm applies to Christ, without requiring the psalmist to know the later historical name. The St Andrews theological article and Jones defend the prologue's substantive preexistence and incarnation claims, not merely a superficial similarity. A canonical or fuller-sense approach can also relate Micah's ancient ruler to the divine Word and distinguish divine eternity from a human birth in time. This is a meaningful theological synthesis, and the psalm's statement is compatible with it. Yet accepting that synthesis is not equivalent to establishing a separately specified prior forecast or independently verifying the metaphysical identity. Micah's remote-past wording also admits a Davidic reading. The evaluation standard does not adjudicate every spiritual or canonical use of scripture; it requires evidence of predictive foreknowledge.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. Psalm 90 praises the eternal God; John asserts the preexistent Logos and incarnation. The meaningful theological association does not establish predictive intent or independently demonstrate eternal existence. Micah's royal oracle is separately acknowledged without conflating ancient origins with beginningless existence.",
+      "source_ids": [
+        "messianic",
+        "ps90_catalog",
+        "ps90_text",
+        "ps90_john",
+        "ps90_micah",
+        "ps90_heb",
+        "ps90_lxx",
+        "ps90_grjohn",
+        "ps90_hebmic",
+        "ps90_jacobson",
+        "ps90_septdate",
+        "ps90_saet",
+        "ps90_jones",
+        "ps90_ashton",
+        "ps90_engberg",
+        "ps90_netmic"
+      ]
+    },
+    "related_claims": [
+      "MP-139",
+      "MP-149",
+      "MP-183",
+      "MP-184",
+      "MP-318"
+    ],
+    "reviewed_on": "2026-12-17",
     "citation_note": "The interpretation column additionally cites Micah 5:2."
   },
   {
