@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-142",
+  "figures": [
+    {
+      "id": "mp-142-royal-promise-shared-evidence",
+      "section": "logical_analysis",
+      "title": "One royal covenant, overlapping claims and different evidence",
+      "caption": "The prospective promise, historical interruption and later theological restatements are distinct. MP-140–141 share royal rank, MP-141–142 share Luke's announcement, and Revelation combines three titles; no row is an independent proof of the others.",
+      "description": "Compare the covenant's components, original referents and what later evidence establishes.",
+      "source_ids": [
+        "ps89roy_ps",
+        "ps89roy_h36",
+        "ps89roy_h37",
+        "ps89roy_lk",
+        "ps89roy_iowa",
+        "ps89roy_oxford",
+        "ps89roy_ellison",
+        "dc_samuel"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Passage or historical context",
+        "Material claim",
+        "Evidential distinction"
+      ],
+      "rows": [
+        [
+          "Psalm 89:27 (MP-140–141)",
+          "Firstborn appointment and supreme royal rank",
+          "Closely linked status, not two independent events"
+        ],
+        [
+          "Psalm 89:35–37 (MP-142–143)",
+          "Enduring line and throne; celestial witness",
+          "Duration promise and sign of reliability, not a stated personal-character forecast"
+        ],
+        [
+          "Psalm 89:38–51",
+          "Lament of rejected king and apparent covenant repudiation",
+          "Tension internal to the poem; restoration hope remains possible"
+        ],
+        [
+          "587/586 BCE",
+          "Babylonian conquest and end of Davidic monarchy",
+          "Interruption of historical throne, not proof that lineage ended"
+        ],
+        [
+          "Luke 1:32–33 (MP-141–142; MP-057,186)",
+          "Future Davidic reign over Jacob",
+          "Same announcement; not documented accession"
+        ],
+        [
+          "Canonical restoration or heavenly reading",
+          "Later hope or theological enthronement",
+          "Requires separate evidence; future consummation is not already verified"
+        ]
+      ]
+    }
+  ]
+}

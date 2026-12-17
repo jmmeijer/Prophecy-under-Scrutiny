@@ -25291,7 +25291,7 @@
     "source_group": "messianic",
     "source_number": 140,
     "title": "Jesus' status as firstborn",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' status as firstborn.",
+    "source_claim_summary": "Catalogue row 140 identifies the firstborn title in Psalm 89:27 with Colossians 1:15,18. No linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -25305,23 +25305,176 @@
         "url": "https://www.biblegateway.com/passage/?search=Colossians+1%3A15%2C+18&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "overlapping_claims",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "God prospectively confers royal rank on David in the oracle; later Davidic messianic reception is credible. The passage does not itself specify Jesus or resurrection.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_h27",
+              "ps89roy_ellison"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The pre-Christian Davidic covenant and psalm tradition precede the Christian texts. Exact compositional strata and verse-specific manuscript dating were not independently established.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_ellison",
+              "ps89_storm_carr",
+              "dc_4q174"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "The second colon defines firstborn as exceptional rank among kings; this constrains the royal-office meaning, though it does not identify a unique future individual.",
+            "source_ids": [
+              "ps89roy_h27",
+              "ps89roy_lxx27",
+              "ps89roy_northcott"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Political primacy is testable in principle; cosmic preeminence and priority over the resurrected require different evidence and no agreed public failure condition.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_col",
+              "ps89roy_mcd"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Colossians attests the confession of Christ's firstborn status, not independent documentation of cosmic primacy, resurrection or public royal accession.",
+            "source_ids": [
+              "ps89roy_col",
+              "ps89roy_mcd",
+              "ps89roy_iowa"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Real royal vocabulary and rank correspondence; the scope shifts to creation and resurrection, with no established historical Davidic enthronement.",
+            "source_ids": [
+              "ps89roy_h27",
+              "ps89roy_lxx27",
+              "ps89roy_col",
+              "ps89roy_northcott"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Royal adoption and firstborn rank are familiar concepts; no distinctive independently verified event separates this application from inherited royal theology.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_northcott",
+              "ps89roy_mcd"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The shared royal lexicon and kingdom context support intertextual application; the title itself is not independent confirmation of the asserted status.",
+            "source_ids": [
+              "ps89roy_lxx27",
+              "ps89roy_gcol",
+              "ps89roy_mcd",
+              "ps89roy_northcott"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-141 divides the same parallel royal statement; Revelation also combines the titles. Counting each as an independent prediction or observed outcome would inflate the evidence.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_col",
+              "ps89roy_rev1",
+              "ps89roy_northcott"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 89 combines praise of the LORD, a royal oracle recalling David's selection and covenant, and a lament over the humiliation of the anointed king. The covenant section (English vv.19–37) promises royal protection, rank and dynastic permanence; vv.30–34 allow punishment for disobedience but expressly maintain covenant fidelity. The final lament (vv.38–51) confronts the apparent repudiation of that promise. Composition and unity are disputed; Ellison argues that the canonical position and unresolved ending invite future Davidic hope. Early Jewish reception of the Davidic covenant is documented by 4Q174 (see MP-051–057); Ellison also discusses a collective interpretation of Psalm 89 in 4QPs[x]. This supports a prospective messianic tradition but not a uniquely Jesus-specific identification. Hebrew verse numbering is one higher than the English catalogue; the Greek psalm is numbered 88.",
+      "open_questions": [
+        "Claimant rows 140–143 and NRSVUE contextual chapters directly retrieved; no linked expanded notes in these rows.",
+        "Hebrew and Greek consulted at edition or interlinear level; no fresh manuscript collation. Some language and scholarly sources available as indexed excerpts or abstracts only; Northcott direct access blocked.",
+        "Ellison's article directly consulted; underlying Qumran and other scholarly publications cited there are not all independently examined. Earlier repository research on Davidic descent and covenant reception is explicitly reused.",
+        "Historical accession, resurrection, supernatural status and indefinite future fulfilment must be distinguished; absence of independent verification does not by itself disprove a theological proposition."
+      ],
+      "key_findings": [
+        "The Hebrew describes appointment to firstborn rank, not a birth-order prediction.",
+        "Psalm 89:27's two clauses express closely linked royal superiority (MP-141).",
+        "Colossians uses the same Greek title but expands its scope to creation and resurrection."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 89",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+89&version=NRSVUE"
+        },
+        {
+          "reference": "Colossians 1",
+          "url": "https://www.biblegateway.com/passage/?search=Colossians+1&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 1",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The divine speaker promises to appoint David firstborn and supreme among earthly kings. Colossians 1:15,18 calls Christ firstborn in relation to creation and the dead, framing the description with cosmic sovereignty and reconciliation.",
+      "original_language": "Hebrew bəkōr means firstborn, and ʾettenēhû is a first-person imperfect of ntn with a third-person object: appointment, not literal delivery of a child. The parallel ʿelyôn lə-malkê ʾāreṣ specifies superior royal status. LXX Psalm 88:28 uses prōtotokos and a future of tithēmi. Colossians 1:15 uses prōtotokos pasēs ktiseōs; v.18 adds priority in resurrection. Shared vocabulary is substantial, but the complements and scope differ.",
+      "interpretation": "The oracle addresses David through divine royal sonship (v.26), and appointment to preeminence follows. It need not predict the first biological child of a family. Colossians 1:13 introduces the Son's kingdom, and vv.15–20 portray his supremacy over creation and resurrection. McDonough's abstract argues that the Davidic background is more direct than Wisdom imagery, while allowing Wisdom resonances; Northcott connects the psalmic rank with Colossians' authority language. This makes a royal-messianic allusion plausible and stronger than an accidental verbal resemblance.",
+      "empirical_verification": "The epistle documents a Christian attribution of status. Its cosmic assertions, resurrection priority and royal standing are not independently established by that title. Historical political rule is a different kind of claim, not attested by Colossians. No independent proof of Davidic accession is supplied. This is not a determination that resurrection or cosmic rule is impossible.",
+      "logical_analysis": "The royal designation and the highest-king phrase in v.27 are mutually explanatory, not two independent observations. MP-140 and MP-141 use different New Testament references to support a shared ancient royal predicate. Revelation 1:5 actually combines both designations with the witness title used in MP-143. A later author can deliberately employ familiar royal language without thereby establishing the truth of the attributed office. Distinguish the prior expectation from the confessional match.",
+      "counterargument": "A serious Christian reading sees Jesus as the ideal Davidic heir, with the royal grant expanded to all creation and confirmed through resurrection. Northcott and McDonough provide scholarly grounds for that connection; Ellison supports a canonical future Davidide. Accepting the intertextual relationship does not establish that the specific expanded cosmic or resurrection predicates were predicted, or that the asserted office occurred. The royal sense should be credited rather than treating firstborn as an automatic biological contradiction.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The prospective royal grant is genuine and the Christological title is a meaningful application. Neither an independently verified royal/cosmic status nor Jesus-specific predictive success is established.",
+      "source_ids": [
+        "messianic",
+        "ps89roy_catalog",
+        "ps89roy_ps",
+        "ps89roy_ellison",
+        "ps89_storm_carr",
+        "dc_4q174",
+        "ps89roy_h27",
+        "ps89roy_lxx27",
+        "ps89roy_northcott",
+        "ps89roy_col",
+        "ps89roy_mcd",
+        "ps89roy_iowa",
+        "ps89roy_gcol",
+        "ps89roy_rev1",
+        "ps89roy_net",
+        "ps89roy_grev"
+      ]
+    },
+    "related_claims": [
+      "MP-141",
+      "MP-142",
+      "MP-143",
+      "MP-054"
+    ],
+    "reviewed_on": "2026-12-17"
   },
   {
     "id": "MP-141",
     "source_group": "messianic",
     "source_number": 141,
     "title": "Jesus' supremacy over earthly monarchs",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' supremacy over earthly monarchs.",
+    "source_claim_summary": "Catalogue row 141 claims Emmanuel will outrank earthly kings (Psalm 89:27; Luke 1:32–33). No linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -25335,23 +25488,186 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A32%2C+33&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "overlapping_claims",
+        "selective_correspondence",
+        "possibility_actuality_conflation",
+        "equivocation_on_authority",
+        "unestablished_eschatological_timing"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "A prospective divine grant of supremacy is explicit, originally directed to David and his royal house; a future Davidide reading is reasonable.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_h27",
+              "ps89roy_ellison"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The pre-Christian Davidic covenant and psalm tradition precede the Christian texts. Exact compositional strata and verse-specific manuscript dating were not independently established.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_ellison",
+              "ps89_storm_carr",
+              "dc_4q174"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "Supremacy among earthly kings is a defined royal condition, although the precise political mechanism and temporal horizon are unspecified; Emmanuel is not named.",
+            "source_ids": [
+              "ps89roy_h27",
+              "ps89roy_lxx27",
+              "ps89roy_ps"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Actual political superiority can be assessed; an invisible enthronement or indefinitely deferred universal reign lacks a fixed test.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_lk",
+              "ps89roy_rev19"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Luke's future-tense angelic announcement does not document accession or superiority over earthly monarchs; historical Judea was under Roman rule.",
+            "source_ids": [
+              "ps89roy_lk",
+              "ps89roy_glk",
+              "ps89roy_grabbe",
+              "ps89roy_iowa"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Luke promises David's throne and rule over Jacob, not explicitly superiority over all earthly kings; actual reign and the larger scope are not established.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_lk",
+              "ps89roy_rev1"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Actual universal royal supremacy would be substantial; an announcement or title alone supplies no independently established unusual outcome.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_lk",
+              "ps89roy_rev1"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Luke's promise is framed in the inherited Davidic tradition. Revelation's close verbal echo is a theological attribution, not an independent record of political supremacy.",
+            "source_ids": [
+              "ps89roy_lk",
+              "ps89roy_rev1",
+              "ps89roy_grev",
+              "ps89roy_ellison"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The claim overlaps MP-140 and reuses the exact Luke passage of MP-142, MP-057 and MP-186. Heavenly or future readings cannot be counted as verified earthly rule.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_lk",
+              "ps89roy_northcott",
+              "ps89roy_rev19"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 89 combines praise of the LORD, a royal oracle recalling David's selection and covenant, and a lament over the humiliation of the anointed king. The covenant section (English vv.19–37) promises royal protection, rank and dynastic permanence; vv.30–34 allow punishment for disobedience but expressly maintain covenant fidelity. The final lament (vv.38–51) confronts the apparent repudiation of that promise. Composition and unity are disputed; Ellison argues that the canonical position and unresolved ending invite future Davidic hope. Early Jewish reception of the Davidic covenant is documented by 4Q174 (see MP-051–057); Ellison also discusses a collective interpretation of Psalm 89 in 4QPs[x]. This supports a prospective messianic tradition but not a uniquely Jesus-specific identification. Hebrew verse numbering is one higher than the English catalogue; the Greek psalm is numbered 88.",
+      "open_questions": [
+        "Claimant rows 140–143 and NRSVUE contextual chapters directly retrieved; no linked expanded notes in these rows.",
+        "Hebrew and Greek consulted at edition or interlinear level; no fresh manuscript collation. Some language and scholarly sources available as indexed excerpts or abstracts only; Northcott direct access blocked.",
+        "Ellison's article directly consulted; underlying Qumran and other scholarly publications cited there are not all independently examined. Earlier repository research on Davidic descent and covenant reception is explicitly reused.",
+        "Historical accession, resurrection, supernatural status and indefinite future fulfilment must be distinguished; absence of independent verification does not by itself disprove a theological proposition."
+      ],
+      "key_findings": [
+        "The source promises elevated royal rank, not simply greatness or divine sonship.",
+        "Luke 1:32–33 is a prospective announcement; it does not document rule over earthly monarchs.",
+        "MP-140 shares the same royal clause pair; MP-142 and earlier throne claims share the same fulfilment reference."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 89",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+89&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+1&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 1",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+1&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 19",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 89:27 designates the Davidic ruler as supreme among earthly kings. Luke's annunciation promises the child David's throne and lasting rule over Jacob. The original catalogue introduces Emmanuel, a name absent from Psalm 89.",
+      "original_language": "The Hebrew ʿelyôn lə-malkê ʾāreṣ and LXX hypsēlon para tois basileusin tēs gēs express elevated rank relative to earthly kings. Luke uses future estai, klēthēsetai, dōsei and basileusei: greatness, sonship, grant of throne and reign. Hypsistou (Most High) describes the one whose Son he will be called; it is not a direct statement that the child ranks above every earthly king. Revelation 1:5 more closely echoes kings of the earth, but remains an attribution.",
+      "interpretation": "The original grant is political royal language grounded in divine patronage. A Christian canonical reading can see the Davidic heir as greater than David, ruling cosmically and ultimately over nations. Luke's text, however, announces a kingdom rather than describing its actual administration, and its explicit domain is Jacob's house. Revelation expands the picture, with a future-oriented or visionary judgment scene in ch.19. These may be compatible theological readings, but the original material scope and the claimed evidence must be kept separate.",
+      "empirical_verification": "The historical Second Temple setting includes foreign imperial rule, not Jesus' documented accession to a Judean throne. No independent evidence of his political superiority over earthly kings was identified. The cited passage reports an annunciation, not an observed political outcome. The later growth of Christianity would be a different observable outcome, not automatically the personal royal rule promised.",
+      "logical_analysis": "The identical Psalm 89:27 underlies MP-140 and MP-141, and Luke 1:32–33 is reused by MP-142 and earlier MP-057 and MP-186. The same text can contain more than one condition, but these should not be multiplied as independent predictive successes. The promised future office and an assertion of its holder are not the occurrence of the office. If the criterion is invisible sovereignty, ordinary historical records cannot establish it; if it is political sovereignty, public records are relevant.",
+      "counterargument": "Christian theology can appeal to resurrection and exaltation, Acts 2's enthronement interpretation and Revelation's ruler titles; Ellison reads Revelation 1:5 as the Davidic hope realized on an elevated eschatological plane. This is a substantial canonical argument, not merely a superficial similarity. A future return could be consistent with a restoration reading, but it would leave the full outcome pending rather than fulfilled. A heavenly reign is a different evidentiary claim from actual earthly monarchy.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The prospective expectation is real, but Luke's promise and Revelation's confessional titles do not demonstrate the specified political superiority.",
+      "source_ids": [
+        "messianic",
+        "ps89roy_catalog",
+        "ps89roy_ps",
+        "ps89roy_ellison",
+        "ps89_storm_carr",
+        "dc_4q174",
+        "ps89roy_h27",
+        "ps89roy_lxx27",
+        "ps89roy_lk",
+        "ps89roy_rev19",
+        "ps89roy_glk",
+        "ps89roy_grabbe",
+        "ps89roy_iowa",
+        "ps89roy_rev1",
+        "ps89roy_grev",
+        "ps89roy_northcott",
+        "ps89roy_col",
+        "ps89roy_gcol",
+        "ps16_acts2",
+        "dc_luke1",
+        "ps89roy_net"
+      ]
+    },
+    "related_claims": [
+      "MP-140",
+      "MP-142",
+      "MP-143",
+      "MP-057",
+      "MP-186"
+    ],
+    "reviewed_on": "2026-12-17"
   },
   {
     "id": "MP-142",
     "source_group": "messianic",
     "source_number": 142,
     "title": "Enduring Davidic throne and dynasty",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Enduring Davidic throne and dynasty.",
+    "source_claim_summary": "Catalogue row 142 claims David's seed, throne and kingdom endure forever (Psalm 89:35–37; Luke 1:32–33). No linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -25365,23 +25681,190 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A32%2C+33&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "overlapping_claims",
+        "selective_correspondence",
+        "internal_counterexample",
+        "unfulfilled_prediction",
+        "possibility_actuality_conflation",
+        "unresolved_theological_tension"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "A genuine future dynastic covenant is explicitly sworn; the lament and later messianic reception keep the unresolved royal hope visible.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_h36",
+              "ps89roy_ellison",
+              "dc_samuel"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The pre-Christian Davidic covenant and psalm tradition precede the Christian texts. Exact compositional strata and verse-specific manuscript dating were not independently established.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_ellison",
+              "ps89_storm_carr",
+              "dc_4q174"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "Davidic line and throne are bounded royal conditions; the sun/moon comparisons convey persistence, not a calendar deadline. A restoration or heavenly interpretation requires further justification.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_h36",
+              "ps89roy_h37",
+              "dc_samuel"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Uninterrupted public dynastic rule is falsifiable by interruption. Eventual restoration or eternal invisible kingship has no specified deadline or equivalent public failure condition.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_iowa",
+              "ps89roy_oxford",
+              "ps89roy_lk"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The Davidic monarchy was interrupted in 586 BCE; Luke promises rather than documents Jesus' accession. Eternal or heavenly rule is not independently established.",
+            "source_ids": [
+              "ps89roy_iowa",
+              "ps89roy_oxford",
+              "ps89roy_lk",
+              "ps89roy_grabbe"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Luke closely restates throne and duration but supplies no occurrence of the reign, and the original dynasty experienced interruption. Davidic biological or legal lineage is a separate unresolved issue.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_lk",
+              "ps89roy_iowa",
+              "dc_luke_genealogy"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Continuous dynasty or verified restoration would be substantive; reiterated hope after a historical rupture is not a demonstrated extraordinary outcome.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_iowa",
+              "ps89roy_ellison",
+              "ps89roy_lk"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Luke's Davidic language shares the prior covenant tradition; announcement and later Christian enthronement proclamation do not independently verify the metaphysical outcome.",
+            "source_ids": [
+              "ps89roy_lk",
+              "dc_samuel",
+              "ps16_acts2",
+              "ps89roy_ellison"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The psalm itself protests covenant failure. Counting the promise while omitting that lament, or counting Luke's repeated announcement as outcome, selects favourable evidence. MP-054,057,141,186 overlap.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_lk",
+              "ps89roy_iowa",
+              "ps89roy_ellison"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 89 combines praise of the LORD, a royal oracle recalling David's selection and covenant, and a lament over the humiliation of the anointed king. The covenant section (English vv.19–37) promises royal protection, rank and dynastic permanence; vv.30–34 allow punishment for disobedience but expressly maintain covenant fidelity. The final lament (vv.38–51) confronts the apparent repudiation of that promise. Composition and unity are disputed; Ellison argues that the canonical position and unresolved ending invite future Davidic hope. Early Jewish reception of the Davidic covenant is documented by 4Q174 (see MP-051–057); Ellison also discusses a collective interpretation of Psalm 89 in 4QPs[x]. This supports a prospective messianic tradition but not a uniquely Jesus-specific identification. Hebrew verse numbering is one higher than the English catalogue; the Greek psalm is numbered 88.",
+      "open_questions": [
+        "Claimant rows 140–143 and NRSVUE contextual chapters directly retrieved; no linked expanded notes in these rows.",
+        "Hebrew and Greek consulted at edition or interlinear level; no fresh manuscript collation. Some language and scholarly sources available as indexed excerpts or abstracts only; Northcott direct access blocked.",
+        "Ellison's article directly consulted; underlying Qumran and other scholarly publications cited there are not all independently examined. Earlier repository research on Davidic descent and covenant reception is explicitly reused.",
+        "Historical accession, resurrection, supernatural status and indefinite future fulfilment must be distinguished; absence of independent verification does not by itself disprove a theological proposition."
+      ],
+      "key_findings": [
+        "The covenant is a genuine prospective promise, and its duration is compared with the sun and moon.",
+        "The same psalm directly laments the crown's humiliation and apparent covenant repudiation.",
+        "The historical Davidic monarchy was interrupted; Luke's future-tense promise is not a documented restoration."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 89",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+89&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+1&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 2",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 89:35–37 invokes a divine oath concerning the enduring Davidic line and throne. In vv.38–45 the psalmist describes the anointed king's humiliation, challenging the apparent failure of the covenant. Luke 1:32–33 assigns the future throne and endless reign to Jesus.",
+      "original_language": "Hebrew zarʿô means his seed/offspring, ləʿôlām expresses enduring duration, yihyeh is a prospective form of to be, and kisʾô is his throne. Sun and moon images reinforce permanence; they are not dates. Luke's dōsei and basileusei are futures; eis tous aiōnas and ouk estai telos express indefinite or endless duration. The shared dynastic concepts are strong, but future grammatical forms do not report an accomplished reign.",
+      "interpretation": "Read together with vv.28–34, the oath does not simply cancel the covenant if descendants sin: discipline is allowed, yet divine loyalty is affirmed. The subsequent lament accuses God of repudiation and asks how long the crisis will last. It would be selective to omit it, but equally simplistic to equate a lament with an authorial denial of all future hope. Ellison argues that the unresolved crisis and the shape of the Psalter anticipate a future Davidide. The earlier covenant oracle of 2 Samuel 7 and its Jewish reception support a real restoration expectation. Distinguish uninterrupted monarchy, continued lineage, eventual restoration, heavenly kingship and a future consummation.",
+      "empirical_verification": "Zedekiah's removal and the Babylonian destruction of Jerusalem in 586 BCE mark an interruption of the Davidic monarchy. Survival of Jehoiachin or other descendants is compatible with lineage continuing but does not restore the throne. Persian, Hellenistic and Roman periods do not document a continuous Davidic monarchy. Luke's annunciation is a promised future reign; it does not verify Jesus' accession. The earlier MP-051 and MP-056 analyses identify difficulties in verifying biological descent, including different genealogical lines and virgin conception. Those difficulties are not proof that no biological connection existed.",
+      "logical_analysis": "The uninterrupted political interpretation faces a historical counterexample. A restoration reading may avoid that precise counterexample, but then needs an actual restored reign; no deadline is supplied. Theological heavenly enthronement is not independently tested by the historical absence of a king, nor verified by a text asserting it. Eternal duration cannot be fully observed at any finite date, although interruption can disconfirm a continuity claim. The same Luke 1:32–33 supports MP-141, MP-057 and MP-186; the underlying Davidic covenant also overlaps MP-054. Lineage, throne and permanence should be tracked as components rather than counted as independently established events.",
+      "counterargument": "The strongest Christian argument is that God preserves the covenant despite judgment, that the lament deliberately points forward rather than announces final cancellation, and that Jesus' resurrection and heavenly enthronement inaugurate a reign later consummated visibly. Ellison's canonical interpretation and Acts 2 offer substantial grounds for that reading within Christian theology. It is not refuted merely by the absence of an earthly monarch during an intermediate period if continuity was not the intended condition. But this interpretation must still establish the claimed heavenly enthronement and ultimate restored rule, rather than treating a promise or its repetition as documentation. The duration is not independently established.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. Genuine dynastic promise; continuous historical monarchy faces contrary evidence, and a restored or heavenly endless reign remains unverified. The catalogue's specific Jesus application is not demonstrated.",
+      "source_ids": [
+        "messianic",
+        "ps89roy_catalog",
+        "ps89roy_ps",
+        "ps89roy_ellison",
+        "ps89_storm_carr",
+        "dc_4q174",
+        "ps89roy_h36",
+        "dc_samuel",
+        "ps89roy_h37",
+        "ps89roy_iowa",
+        "ps89roy_oxford",
+        "ps89roy_lk",
+        "ps89roy_grabbe",
+        "dc_luke_genealogy",
+        "ps16_acts2",
+        "dc_psalm89",
+        "dc_exile",
+        "dc_conditions",
+        "dc_conditional",
+        "ps89roy_net",
+        "ps89roy_glk"
+      ]
+    },
+    "related_claims": [
+      "MP-054",
+      "MP-057",
+      "MP-141",
+      "MP-143",
+      "MP-186",
+      "MP-051",
+      "MP-056"
+    ],
+    "reviewed_on": "2026-12-17"
   },
   {
     "id": "MP-143",
     "source_group": "messianic",
     "source_number": 143,
     "title": "Jesus' fidelity",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' fidelity.",
+    "source_claim_summary": "Catalogue row 143 interprets Psalm 89:36–37 as predicting Jesus' faithful character, citing Revelation 1:5 and 19:11. No linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -25399,16 +25882,172 @@
         "url": "https://www.biblegateway.com/passage/?search=Revelation+19%3A11&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The prospective oath concerns David's dynasty and throne. The faithful witness in the sky belongs to the celestial permanence imagery; it is not an explicit prediction of a future person's moral character.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_h36",
+              "ps89roy_h37",
+              "ps89roy_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The pre-Christian Davidic covenant and psalm tradition precede the Christian texts. Exact compositional strata and verse-specific manuscript dating were not independently established.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_ellison",
+              "ps89_storm_carr",
+              "dc_4q174"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No behavioral criterion for a future messiah's faithfulness is stated; the original referent is the enduring witness or sign, with divine covenant reliability central.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_h37",
+              "ps89roy_lxx37"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Personal fidelity can be tested against specified duties or actions, but the catalogue supplies no independently constrained behavior or failure condition from these verses.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_rev1",
+              "ps89roy_rev19"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Revelation attests the titles and visionary portrait, not an independent behavioral record establishing the intended character or divine fidelity.",
+            "source_ids": [
+              "ps89roy_rev1",
+              "ps89roy_rev19",
+              "ps89roy_ellison"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "There is strong witness/faithful verbal correspondence in Revelation 1:5, but Psalm 89's celestial witness does not describe the personal character claimed; Revelation 19 is visionary.",
+            "source_ids": [
+              "ps89roy_h37",
+              "ps89roy_lxx37",
+              "ps89roy_grev",
+              "ps89roy_rev19"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Faithfulness is a broad religious and moral ideal; a title shared with scripture is not a distinctive independently verified prediction.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_rev1",
+              "ps89roy_rev19"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Revelation's cluster of royal titles provides strong evidence of literary allusion, not an independent verification of the attributed qualities. No direct Psalm 89 dependence is asserted for 19:11 specifically.",
+            "source_ids": [
+              "ps89roy_lxx27",
+              "ps89roy_lxx37",
+              "ps89roy_grev",
+              "ps89roy_ellison",
+              "ps89roy_rev19"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The interpretation changes the referent and overlaps the same covenant imagery used by MP-142 and the title cluster used by MP-140–141; retaining the original context weakens the predictive claim.",
+            "source_ids": [
+              "ps89roy_ps",
+              "ps89roy_rev1",
+              "ps89roy_rev19",
+              "ps89roy_ellison"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 89 combines praise of the LORD, a royal oracle recalling David's selection and covenant, and a lament over the humiliation of the anointed king. The covenant section (English vv.19–37) promises royal protection, rank and dynastic permanence; vv.30–34 allow punishment for disobedience but expressly maintain covenant fidelity. The final lament (vv.38–51) confronts the apparent repudiation of that promise. Composition and unity are disputed; Ellison argues that the canonical position and unresolved ending invite future Davidic hope. Early Jewish reception of the Davidic covenant is documented by 4Q174 (see MP-051–057); Ellison also discusses a collective interpretation of Psalm 89 in 4QPs[x]. This supports a prospective messianic tradition but not a uniquely Jesus-specific identification. Hebrew verse numbering is one higher than the English catalogue; the Greek psalm is numbered 88.",
+      "open_questions": [
+        "Claimant rows 140–143 and NRSVUE contextual chapters directly retrieved; no linked expanded notes in these rows.",
+        "Hebrew and Greek consulted at edition or interlinear level; no fresh manuscript collation. Some language and scholarly sources available as indexed excerpts or abstracts only; Northcott direct access blocked.",
+        "Ellison's article directly consulted; underlying Qumran and other scholarly publications cited there are not all independently examined. Earlier repository research on Davidic descent and covenant reception is explicitly reused.",
+        "Historical accession, resurrection, supernatural status and indefinite future fulfilment must be distinguished; absence of independent verification does not by itself disprove a theological proposition."
+      ],
+      "key_findings": [
+        "The faithful witness in Psalm 89:37 belongs to celestial imagery of covenant permanence.",
+        "Revelation 1:5 combines faithful witness, firstborn and ruler titles; deliberate Psalm 89 allusion is strongly supported.",
+        "Revelation 19:11 is a visionary character designation, not an independently observed fulfilment."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 89",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+89&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 1",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+1&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 19",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 89:36–37 describes the enduring Davidic line and throne using sun, moon and a reliable witness in the sky. Revelation 1:5 describes Jesus as faithful witness alongside firstborn and royal titles; Revelation 19:11 describes a visionary rider as faithful and true.",
+      "original_language": "Hebrew ʿēd means witness and neʾĕmān (from ʾmn) conveys reliability or faithfulness; bəššaḥaq locates the witness in the sky. The moon is a natural contextual referent, though the clause may be read as a separate celestial witness. LXX Psalm 88:38 has ho martys en ouranō pistos, while Revelation 1:5 has ho martys ho pistos. The Greek overlap is substantial despite the changed referent and omission of the sky phrase. Revelation 19:11 uses the paired titles faithful and true rather than repeating the entire psalmic phrase.",
+      "interpretation": "The royal covenant section emphasizes God's faithful commitment, with heavenly objects serving as images or witnesses of permanence. The NRSVUE renders the witness as enduring; other translations emphasize faithfulness. Neither requires that the original clause is about a future individual's moral behavior. Ellison, citing Beale and other commentators, makes a strong case that Revelation 1:5 consciously brings together Psalm 89's three royal designations and presents Jesus as the answer to the unresolved covenant. The text may legitimately be reused in a new theological setting. That is distinct from a prior prediction of personal character. Revelation 19's judgment scene develops the rider's theological identity and does not directly document a historical test of his character.",
+      "empirical_verification": "The later documents establish that their author attributes faithful witness and true judgment to Jesus. They do not independently measure a person's fidelity against a condition stated by the psalm, nor establish heavenly events. The ancient text supplies no defined actions, time interval or observable standard against which the alleged personal trait can be tested. No contrary claim about Jesus' moral character is established by this limitation.",
+      "logical_analysis": "A lexical link can be compelling evidence of intertextuality without proving the attributed property. Here Revelation 1:5 unifies the three labels divided by MP-140, MP-141 and MP-143; the earlier celestial-witness imagery also supports MP-142's duration claim. Counting the same royal poem and a single cluster of later titles as independent events overstates evidential weight. The shifted referent matters: the faithful celestial sign or witness is not explicitly the promised royal person. One could argue that the person embodies divine fidelity, but that is a theological bridge, not an independently specified forecast.",
+      "counterargument": "A Christian canonical reading can reasonably see Jesus as embodying God's faithfulness and the faithful witness as a royal title applied in Revelation. Ellison explicitly argues for this broader synthesis. That is a stronger argument than ignoring the lexical connection or insisting only the modern English translation matters. Nevertheless, even a deliberate and theologically coherent allusion does not supply a prior personal-character prediction or independent verification of the asserted identity. The possibility of such meaning is credited without converting it into a predictive success.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. Strong literary and theological correspondence in Revelation 1:5 is acknowledged, but the original celestial witness and divine covenant faithfulness do not specify the claimed personal-character forecast.",
+      "source_ids": [
+        "messianic",
+        "ps89roy_catalog",
+        "ps89roy_ps",
+        "ps89roy_ellison",
+        "ps89_storm_carr",
+        "dc_4q174",
+        "ps89roy_h36",
+        "ps89roy_h37",
+        "ps89roy_net",
+        "ps89roy_lxx37",
+        "ps89roy_rev1",
+        "ps89roy_rev19",
+        "ps89roy_grev",
+        "ps89roy_lxx27",
+        "ps89roy_h27",
+        "ps89roy_northcott",
+        "ps89roy_col",
+        "ps89roy_lk"
+      ]
+    },
+    "related_claims": [
+      "MP-140",
+      "MP-141",
+      "MP-142"
+    ],
+    "reviewed_on": "2026-12-17"
   },
   {
     "id": "MP-144",

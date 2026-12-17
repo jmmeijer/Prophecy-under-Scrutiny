@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-143",
+  "figures": [
+    {
+      "id": "mp-143-royal-title-overlap",
+      "section": "logical_analysis",
+      "title": "Three royal titles, one Revelation salutation",
+      "caption": "The shared Greek vocabulary strongly supports an intertextual reading. Title attribution does not independently establish the office or moral property attributed.",
+      "description": "Compare the Psalm's royal and celestial imagery with the Christian texts, without treating overlapping titles as separate events.",
+      "source_ids": [
+        "ps89roy_ps",
+        "ps89roy_h27",
+        "ps89roy_h37",
+        "ps89roy_lxx27",
+        "ps89roy_lxx37",
+        "ps89roy_col",
+        "ps89roy_lk",
+        "ps89roy_rev1",
+        "ps89roy_grev",
+        "ps89roy_rev19",
+        "ps89roy_ellison"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Psalm 89",
+        "Later application",
+        "Limit"
+      ],
+      "rows": [
+        [
+          "v.27 firstborn (MP-140)",
+          "Colossians 1:15,18; Revelation 1:5",
+          "Royal designation expanded to creation and resurrection"
+        ],
+        [
+          "v.27 highest of kings (MP-141)",
+          "Luke 1:32–33; Revelation 1:5",
+          "Announced rule and title, not a documented accession"
+        ],
+        [
+          "vv.36–37 celestial witness (MP-142–143)",
+          "Revelation 1:5 faithful witness; 19:11 faithful and true",
+          "Changed referent and visionary attribution"
+        ],
+        [
+          "Revelation 1:5 as a unit",
+          "Three designations combined in one salutation",
+          "Strong literary resonance; not three independently verified events"
+        ]
+      ]
+    }
+  ]
+}
