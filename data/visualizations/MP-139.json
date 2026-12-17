@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-139",
+  "figures": [
+    {
+      "id": "mp-139-storm-motifs",
+      "section": "logical_analysis",
+      "title": "Divine sea rule and the storm narratives",
+      "caption": "The texts share a sea-control motif; the Synoptic accounts describe a single reported episode. Connections are literary or theological possibilities, not independently verified predictions.",
+      "description": "Compare the earlier texts and reported storm-stilling, with their differences and limits of inference.",
+      "source_ids": [
+        "ps89_storm_text",
+        "ps89_storm_ps107",
+        "ps89_storm_jonah",
+        "ps89_storm_mt",
+        "ps89_storm_mk",
+        "ps89_storm_lk",
+        "ps89_storm_barton",
+        "ps89_storm_jonahstudy"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Passage",
+        "Textual role",
+        "Limit of predictive inference"
+      ],
+      "rows": [
+        [
+          "Psalm 89:8–12",
+          "Hymn to the LORD's sovereignty, including rule over waves",
+          "No specified future storm or human agent"
+        ],
+        [
+          "Psalm 107:23–32",
+          "Sailors appeal to the LORD and are delivered from a storm",
+          "Thanksgiving motif; no specified future Galilean episode"
+        ],
+        [
+          "Jonah 1",
+          "Sleeping prophet, endangered ship; sea quiets after Jonah is thrown overboard",
+          "Narrative contrast: Jonah does not directly command the sea"
+        ],
+        [
+          "Matthew 8:23–27",
+          "Jesus rebukes wind and sea; disciples question his identity",
+          "Theological resemblance; no explicit fulfilment citation"
+        ],
+        [
+          "Mark 4:35–41; Luke 8:22–25",
+          "Parallel versions of the same reported crossing",
+          "Related traditions; independent occurrence and causation unverified"
+        ]
+      ]
+    }
+  ]
+}

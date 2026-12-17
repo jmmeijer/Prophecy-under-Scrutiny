@@ -6124,5 +6124,75 @@
     "title": "USCCB — Psalm 88, text and notes",
     "url": "https://bible.usccb.org/bible/psalms/88",
     "access_note": "Indexed notes consulted; lament about alienation and approaching death; cross-references Psalm 38 and Job."
+  },
+  "ps89_storm_text": {
+    "title": "Psalm 89 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+89&version=NRSVUE",
+    "access_note": "Full chapter consulted; vv.5–18 address the LORD, including sea rule; vv.19ff distinguish Davidic king."
+  },
+  "ps89_storm_mt": {
+    "title": "Matthew 8 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+8&version=NRSVUE",
+    "access_note": "Chapter and vv.23–27 consulted; storm narrative and adjacent explicit Isaiah fulfilment formula at v.17."
+  },
+  "ps89_storm_mk": {
+    "title": "Mark 4 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+4&version=NRSVUE",
+    "access_note": "Chapter and vv.35–41 consulted; parallels, distinctive details and question about identity."
+  },
+  "ps89_storm_lk": {
+    "title": "Luke 8 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+8&version=NRSVUE",
+    "access_note": "Chapter and vv.22–25 consulted; related storm episode."
+  },
+  "ps89_storm_ps107": {
+    "title": "Psalm 107 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+107&version=NRSVUE",
+    "access_note": "Full chapter and vv.23–32 consulted; rescue of sailors as thanksgiving motif."
+  },
+  "ps89_storm_jonah": {
+    "title": "Jonah 1 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Jonah+1&version=NRSVUE",
+    "access_note": "Chapter consulted; sleeping prophet, threatened ship, cessation of storm after Jonah is thrown overboard."
+  },
+  "ps89_storm_heb": {
+    "title": "Bible Hub — Psalm 89:9 Hebrew text analysis",
+    "url": "https://biblehub.com/text/psalms/89-9.htm",
+    "access_note": "Hebrew morphology consulted directly; edition-level analysis, not manuscript collation."
+  },
+  "ps89_storm_gr": {
+    "title": "Matthew 8:26 — Greek interlinear",
+    "url": "https://openbible.com/text/matthew/8-26.htm",
+    "access_note": "Indexed morphology and wording consulted; not a manuscript collation."
+  },
+  "ps89_storm_usccb": {
+    "title": "USCCB — Psalm 89, text and notes",
+    "url": "https://bible.usccb.org/bible/psalms/89",
+    "access_note": "Direct notes consulted; cosmic kingship, Rahab and royal lament. Hebrew-style numbering is one higher."
+  },
+  "ps89_storm_barton": {
+    "title": "Stephen C. Barton — Christ and Creation in the Synoptic Gospels (2025)",
+    "url": "https://journals.sagepub.com/doi/10.1177/0142064X241300470",
+    "access_note": "Direct article section on storm-stilling consulted; argues for Jesus' lordship in creation and resonances with Psalms 89 and 107."
+  },
+  "ps89_storm_jonahstudy": {
+    "title": "In the same boat? Jonah and Jesus as wave-beaten heralds (2021)",
+    "url": "https://scielo.org.za/scielo.php?pid=S2305-08532021000100012&script=sci_arttext",
+    "access_note": "Direct article consulted, especially discussion of historicity, allusion and contrasting missions. Marcus, Meier, Cranfield and Stein positions are cited through this article, not independently read."
+  },
+  "ps89_storm_clifford": {
+    "title": "Richard J. Clifford — Psalm 89: A Lament over the Davidic Ruler's Continued Failure",
+    "url": "https://www.cambridge.org/core/journals/harvard-theological-review/article/abs/psalm-89-a-lament-over-the-davidic-rulers-continued-failure/863CB15327C6FB50E6F4CA185E7D88C2",
+    "access_note": "Indexed extract consulted; composition and unity debated, not full article."
+  },
+  "ps89_storm_ellison": {
+    "title": "Singing Steadfast Love and Faithfulness: The Messianic Significance of Ps 89 (2024)",
+    "url": "https://www.scielo.org.za/scielo.php?lng=en&nrm=iso&pid=S1010-99192024000300002&script=sci_arttext",
+    "access_note": "Indexed article excerpts consulted; royal lament, pre-exilic/post-exilic dating debate and canonical messianic hope. No claim made that author specifically argues v.9 predicts the storm."
+  },
+  "ps89_storm_carr": {
+    "title": "David M. Carr — Royal Psalms: Locating Judah and Israel's Early Pro-Royal Literature (2011)",
+    "url": "https://academic.oup.com/book/4907/chapter-abstract/147318003",
+    "access_note": "Abstract consulted; early royal material in Psalm 89:19–37 and Qumran parallel, not direct manuscript attestation of v.9."
   }
 }

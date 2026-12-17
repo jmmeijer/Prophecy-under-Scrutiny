@@ -25096,7 +25096,7 @@
     "source_group": "messianic",
     "source_number": 139,
     "title": "Jesus stills a storm",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus stills a storm.",
+    "source_claim_summary": "Catalogue row 139 says that he calms the wind and sea, citing Psalm 89:9 and Matthew 8:26. Row inspected directly; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -25110,16 +25110,181 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+8%3A26&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "causal_attribution_not_established",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The psalm praises the LORD's existing sovereign power; the surrounding royal oracle concerns David and is distinct from this hymn. No future storm event is announced.",
+            "source_ids": [
+              "ps89_storm_text",
+              "ps89_storm_heb",
+              "ps89_storm_usccb"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Pre-Christian literary setting of Psalm 89 is well supported despite disputed composition dates. Carr identifies early royal material and a Qumran parallel for a different section; verse-specific manuscript dating was not established.",
+            "source_ids": [
+              "ps89_storm_clifford",
+              "ps89_storm_ellison",
+              "ps89_storm_carr"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Sea and waves are specified as objects of God's rule; no future human messiah, crossing, winds, disciples, location or particular occasion is specified. The problem is absent predictive referent, not missing incidental details.",
+            "source_ids": [
+              "ps89_storm_text",
+              "ps89_storm_heb",
+              "ps89_storm_mt"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A particular reported storm could in principle be observed, but v.9 supplies no event-specific future test or conditions distinguishing the claimant's reading from general divine sovereignty.",
+            "source_ids": [
+              "ps89_storm_text",
+              "ps89_storm_mt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Synoptic reports describe a storm and its cessation, but their independence is limited; no independent record was found to verify this episode or causal intervention. Historicity is disputed, not disproved.",
+            "source_ids": [
+              "ps89_storm_mt",
+              "ps89_storm_mk",
+              "ps89_storm_lk",
+              "ps89_storm_jonahstudy"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Genuine thematic correspondence between calming waters and the Gospel scene; the psalm addresses the LORD and makes no forecast of Jesus' action. Identifying Jesus with or as agent of the LORD is a further theological premise.",
+            "source_ids": [
+              "ps89_storm_text",
+              "ps89_storm_mt",
+              "ps89_storm_barton"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Divine command of waters is a recurring scriptural motif; ordinary cessation of storms is not distinctive. An extraordinary causal claim would require its own evidence, and no uniquely bounded prior prediction is present.",
+            "source_ids": [
+              "ps89_storm_ps107",
+              "ps89_storm_jonah",
+              "ps89_storm_text",
+              "ps89_storm_mt"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Scriptural shaping and Synoptic literary dependence are serious alternatives to independent prediction and verification; the degree of direct Psalm 89 dependence and historical core are not established.",
+            "source_ids": [
+              "ps89_storm_barton",
+              "ps89_storm_jonahstudy",
+              "ps89_storm_mk",
+              "ps89_storm_mt",
+              "ps89_storm_lk"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue selects a divine action from the hymn and reassigns it to the messiah without an independent predictive basis; Psalm 107 and Jonah illustrate shared motifs rather than multiple independent observations.",
+            "source_ids": [
+              "ps89_storm_text",
+              "ps89_storm_ps107",
+              "ps89_storm_jonah",
+              "ps89_storm_barton"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 89 is a royal lament framed by a hymn and the Davidic covenant. In NRSVUE vv.5–18 the psalmist addresses the LORD, praising divine rule of creation and the defeat of Rahab; vv.19–37 recount a divine oracle about David and his line. The final lament (vv.38–51) protests the apparent rejection of the anointed king. The distinction between God and the royal beneficiary is explicit in the poem even if Christian theology later relates them. The USCCB notes identify Rahab as a personification of primeval chaos and explain the relationship between divine and royal kingship. Composition and unity are debated; Clifford's extract describes competing models, while the 2024 study of messianic significance considers pre- and post-exilic dating. Carr's abstract identifies early royal material in a different section with a Qumran parallel; it does not establish a verse-specific witness for v.9. Hebrew verse numbering is one higher than the catalogue's English numbering.",
+      "open_questions": [
+        "Claimant row 139 inspected directly; no linked expanded note. No distinct pre-Christian interpretation identifying v.9 as a forecast of the Galilean event was located.",
+        "NRSVUE chapters and Hebrew morphology consulted; Greek morphology accessed through indexed material. No manuscript collation or verse-specific earliest witness established.",
+        "Barton and the 2021 Jonah study consulted directly; Clifford, Carr and Ellison available as indexed excerpts or abstracts. Other scholars' views on historicity are reported through the Jonah study.",
+        "Exact history, timing and mechanism of the alleged event, and degree of specific Psalm 89 literary dependence remain uncertain."
+      ],
+      "key_findings": [
+        "Psalm 89:9 praises the LORD's rule over the waters rather than predicting a future human messiah's action.",
+        "Matthew 8:23–27 supplies an authentic thematic parallel; it is not framed as an explicit Psalm 89 fulfilment quotation.",
+        "Psalm 107:23–32 and Jonah 1 offer additional scriptural backgrounds; Synoptic versions report the same narrative episode, not three independently verified events.",
+        "A Christological reading may be coherent on Christian premises without establishing predictive foreknowledge."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 89",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+89&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 8",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+8&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 4",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+4&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 8",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+8&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 107",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+107&version=NRSVUE"
+        },
+        {
+          "reference": "Jonah 1",
+          "url": "https://www.biblegateway.com/passage/?search=Jonah+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 89:9 addresses the LORD as ruler of the sea who quiets its rising waves. Matthew 8:26 describes Jesus commanding the wind and water after his disciples wake him during a dangerous crossing. The resemblance concerns control of water, but the earlier verse is a description of divine sovereignty, not an announcement of a particular future storm. Matthew asks about Jesus' identity through the disciples' response.",
+      "original_language": "The Hebrew begins with ʾattāh (you, masculine singular) and mōšēl (Qal active participle, ruling); bəśōʾ gallāw describes the rising of the sea's waves. The repeated second-person pronoun and təšabbəḥēm (Piel imperfect, second-person masculine singular with third-person plural object) express the addressee's control of the waves. An imperfect can have future force in suitable contexts, but the participle, repeated address and surrounding hymn support habitual or characteristic action here, not a discrete future prediction. Matthew 8:26 uses epetimēsen (rebuked, aorist), anemois (winds), thalassē (sea) and galēnē megalē (great calm). The Gospel describes a specific narrated action, not an explicit quotation of the psalm. The comparison is semantic, not a demonstrated unique verbal dependence.",
+      "interpretation": "The preceding verse explicitly addresses the LORD of hosts, and the next verses associate his rule with Rahab, creation and divine kingship. Only later does the psalm turn to the Davidic oracle. A canonical messianic reading of the whole poem can therefore be defended without treating each line as a specific forecast. Matthew 8:23–27 places the event among accounts of Jesus' authority and discipleship; the question about his identity follows the calm. Unlike the explicit Isaiah fulfilment formula in Matthew 8:17, the storm passage does not identify Psalm 89 as an announced event now fulfilled. Psalm 107's sequence of endangered sailors, appeal to God, relief and calm is a closer narrative analogue. Jonah 1 also contains a sleeping central figure and a ship in danger, but Jonah is thrown overboard and Jesus commands the elements. Barton interprets the episode in terms of Jesus' lordship within creation. The 2021 Jonah study argues for an ironic contrast of missions, not a simple retelling. These connections are meaningful but do not establish direct dependence on this one verse.",
+      "empirical_verification": "The three Synoptic Gospels attest a shared storm narrative. Under the widely held Markan-priority model, Matthew and Luke's parallel accounts cannot automatically be treated as independent eyewitness records. Matthew places the question about faith before the rebuke, unlike Mark and Luke; the difference does not establish that no event occurred, but illustrates narrative variation. No independent contemporary account, date or physical observation establishing this particular storm or Jesus' control of it was identified. A storm can cease naturally; even a real cessation following a command would not establish causation without further evidence. A reported miracle is not excluded a priori, and absence of independent evidence does not prove fabrication. The 2021 Jonah study reports historical scepticism from Marcus and Meier and a contrary eyewitness argument from Cranfield; these underlying works were not independently examined.",
+      "logical_analysis": "Distinguish three propositions: the psalm describes God controlling water; the Gospel portrays Jesus doing something analogous; and the psalm specifically predicted that event. The first two are textual observations, while the third requires an independently justified prospective interpretation. Assuming Jesus is the divine addressee or agent may make the application coherent, but using this assumption as the evidence that the earlier text predicted Jesus would be circular if the identity itself is what is being proved. Scriptural motifs could shape an account of a real event, a remembered tradition or a literary construction; the present evidence does not choose decisively among these. The other Synoptic versions report the same episode and Psalm 107 and Jonah share motifs; none automatically adds independent confirmation. MP-140–143 share the psalm but concern a different royal unit and should be assessed separately.",
+      "counterargument": "A strong Christian reading is not merely a coincidental word match: Israel's scriptures attribute mastery of the sea to God, and the evangelists portray Jesus as exercising that authority. Barton interprets Mark's narrative in the context of divine agency, cosmic sovereignty and deliverance, connecting the question about Jesus with Psalm 89 and the rescue pattern of Psalm 107. A Christian may understand this as disclosure of divine identity or as typological fulfilment rather than a narrowly literal prediction. Ellison's broader canonical reading identifies messianic hope in Psalm 89's royal lament. The Jonah study also reports Cranfield's argument for eyewitness-like detail and Stein's objections to a strong Jonah typology. Even if the event were historical and the allusions intentional, however, those concessions would not supply a prior prediction of a particular future storm. Conversely, literary resonance is not proof of invention. The theological interpretation and the public predictive claim require different kinds of evidence.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The Gospel's portrait of Jesus controlling the sea genuinely resonates with Psalm 89's divine sovereignty and other scriptural sea narratives. The cited psalm does not establish an intended prediction of this specific future episode, and the reported miracle and its cause lack independent verification. This assessment does not disprove the event or adjudicate Christian theology.",
+      "source_ids": [
+        "messianic",
+        "ps89_storm_text",
+        "ps89_storm_mt",
+        "ps89_storm_mk",
+        "ps89_storm_lk",
+        "ps89_storm_ps107",
+        "ps89_storm_jonah",
+        "ps89_storm_heb",
+        "ps89_storm_gr",
+        "ps89_storm_usccb",
+        "ps89_storm_barton",
+        "ps89_storm_jonahstudy",
+        "ps89_storm_clifford",
+        "ps89_storm_ellison",
+        "ps89_storm_carr"
+      ]
+    },
+    "related_claims": [
+      "MP-140",
+      "MP-141",
+      "MP-142",
+      "MP-143"
+    ],
+    "reviewed_on": "2026-12-17"
   },
   {
     "id": "MP-140",
