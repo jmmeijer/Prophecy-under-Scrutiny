@@ -26820,7 +26820,7 @@
     "source_group": "messianic",
     "source_number": 148,
     "title": "Jesus' anguish and disgrace at execution",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' anguish and disgrace at execution.",
+    "source_claim_summary": "Catalogue row 148 interprets Psalm 102:1–11 as the suffering and reproach of Calvary, citing John 19:16–30. No row-linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -26834,23 +26834,164 @@
         "url": "https://www.biblegateway.com/passage/?search=John+19%3A16-30&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims",
+        "speculative_identification"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The superscription and first-person lament describe present distress; the prospective material concerns Zion's restoration, not a future crucifixion.",
+            "source_ids": [
+              "ps102_text",
+              "ps102_waltke",
+              "ps102_usccb"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The pre-Christian Psalter tradition precedes the execution reported in John; this credits textual tradition priority, not a pre-event Calvary interpretation. No verse-specific manuscript collation performed.",
+            "source_ids": [
+              "ps90_septdate",
+              "ps102_text",
+              "ps102_john"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The passage describes wasting, isolation, taunts and divine anger without specifying a messiah, execution method, place or date.",
+            "source_ids": [
+              "ps102_text",
+              "ps102_heb10",
+              "ps102_waltke"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A concrete execution is testable, but the lament supplies no independently justified conditions distinguishing Jesus from other sufferers. Poetic imagery cannot be turned into flexible post-event success conditions.",
+            "source_ids": [
+              "ps102_text",
+              "ps102_john"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Jesus' execution is historically well supported at the level of the broad event by the Gospel tradition and later Roman testimony to execution under Pilate. Tacitus does not verify each detail, his source chain is uncertain, and divine anger is not independently observable.",
+            "source_ids": [
+              "ps102_john",
+              "ps102_tacitus"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Suffering and public disgrace correspond at a broad level. The cited John unit does not establish the psalmist's emaciation, sleeplessness, mourning imagery or divine rejection; explicit mockery is earlier in John 19:1–3. The psalm's request to be spared is distinct from the reported death.",
+            "source_ids": [
+              "ps102_text",
+              "ps102_john",
+              "ps102_waltke"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Suffering, isolation and humiliation are ordinary motifs of distress and punishment; no distinctive prior prediction of crucifixion is specified.",
+            "source_ids": [
+              "ps102_text",
+              "ps102_waltke",
+              "ps102_john"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John explicitly interprets the passion through scripture, including other psalms; direct dependence on Psalm 102 is not demonstrated. Historical execution and literary framing can coexist.",
+            "source_ids": [
+              "ps102_john",
+              "ps102_text"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue selects the distress section and maps it broadly onto Calvary without independent grounds for the future referent. Related suffering claims reuse the same passion narrative; the omitted restoration and mortal-speaker context warrant synthesis-level comparison.",
+            "source_ids": [
+              "ps102_text",
+              "ps102_john",
+              "ps102_waltke"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 102",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+102&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 102:1–11 presents the complaint of an afflicted speaker, who petitions God, describes bodily wasting, sleeplessness, isolation, enemies' reproach and God's anger. John 19:16–30 reports Jesus' crucifixion, the inscription, the division of clothing, his concern for his mother, thirst and death. There is a genuine general thematic correspondence in suffering and disgrace, not a textually specified execution.",
+      "literary_historical_context": "The anonymous superscription identifies the poem as the prayer of an afflicted person. Verses 1–11 describe personal distress; vv.12–22 look toward God's compassion for Zion, rebuilding and future worship; vv.23–28 return to shortened life and confidence in God's enduring existence. Waltke reads the speaker as a pious exile and connects individual distress with Zion's condition; a precise historical occasion is uncertain. The USCCB note classifies it as a lament and one of the traditional penitential psalms, although this poem does not explicitly confess a particular sin. Its genuinely forward-looking restoration language should not be confused with the first-person complaint. The distinct referent of the creator address is central to MP-149. No claim is made that every verse must be predictive merely because one passage receives a later application.",
+      "original_language": "The second-person forms zaʿamkha and qitspekha in English v.10 refer to the addressee's anger and wrath; the ensuing verbs describe the addressee lifting and casting the speaker aside. The Hebrew idiom is not an explicit reference to suspension on a cross. Images of smoke, burned bones, grass and birds convey distress rather than supplying a technical description of an execution. The NRSVUE notes uncertainty over the Hebrew bird term in v.6. No detailed manuscript collation is attempted.",
+      "interpretation": "The immediate reading is an afflicted person appealing to God in present distress and trusting that God will restore Zion. In John 19 the historical and narrative event is Roman execution. Public disgrace and bodily suffering fit the lament broadly, but the specific reproach by soldiers occurs in vv.1–3, outside the claimant's cited range, and John does not identify the psalmist's circumstances with the execution. John explicitly invokes scripture over garments and thirst, but does not quote Psalm 102 in this passage. The attribution of the sufferer's condition to divine anger and the plea against premature death (v.24) require separate theological interpretation if transferred to Jesus. The central claim is not disproven by absence of an incidental detail; rather, the alleged prospective identification is not independently constrained.",
+      "empirical_verification": "The broad historical execution under Pilate is credited. Tacitus provides later non-Christian testimony to the execution, though his information source is not established and he supplies no details corresponding to Psalm 102. John records a theological passion narrative and its authorial scriptural framing. Particular physical experiences, inner emotions and divine causation are not independently verified by the supplied evidence; no reconstruction of Jesus' unrecorded experiences is warranted.",
+      "logical_analysis": "A general resemblance between a lament and an execution account cannot distinguish a prior forecast from the ordinary experience of distress or retrospective application. The selected unit itself includes physical wasting, insomnia, social isolation, mourning and divine anger, and the wider poem includes the speaker's request to avoid premature death and Zion's restoration. These contextual features matter when a single consistent messianic referent is proposed; they are not automatically additional predictions. MP-149 applies the later creator address to the same person, requiring an explicit account of the change in speaker/addressee. The whole-psalm selection analysis is deferred to issue #140. Other suffering claims, especially MP-076–093 and MP-125–127, use overlapping motifs and passion evidence; their evidential weights are not independent. Direct literary dependence of John on Psalm 102 is unestablished.",
+      "counterargument": "Waltke offers a serious Christian reading of the individual lament as a type of Jesus' suffering, deliverance and ultimately worldwide salvation; his interpretation acknowledges the original exilic lament and Zion restoration rather than erasing it. Within a canonical theology Jesus and the church can share the sufferer's voice, and a doctrine of atoning suffering can account for divine anger without imputing wrongdoing to Jesus. This is a meaningful theological interpretation, but typological correspondence does not independently establish a predictive unit or verify that the speaker anticipated a particular execution. The original passage does not itself specify the proposed atoning mechanism.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The broad historical execution and thematic resemblance are credited, without equating a first-person lament with an independently established prior forecast of Calvary.",
+      "key_findings": [
+        "Psalm 102:1–11 is an individual lament, not an explicit forecast of execution.",
+        "The broad execution is historically supported; the specific circumstances of the psalm are not independently documented in John.",
+        "The strongest Christian reading is typological and connects the sufferer with Zion's restoration.",
+        "The creator address in MP-149 is a distinct literary role."
+      ],
+      "open_questions": [
+        "Claimant rows and NRSVUE chapters directly consulted; no expanded note linked.",
+        "Hebrew morphology and Waltke commentary directly consulted; USCCB note and Tacitus Latin text consulted through indexed excerpts; no verse-specific manuscript collation.",
+        "Historical independence of particular narrative details and direct Psalm 102 dependence remain unestablished."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps102_catalog",
+        "ps102_text",
+        "ps102_john",
+        "ps102_waltke",
+        "ps102_usccb",
+        "ps102_heb10",
+        "ps102_tacitus",
+        "ps90_septdate"
+      ]
+    },
+    "related_claims": [
+      "MP-076",
+      "MP-079",
+      "MP-085",
+      "MP-088",
+      "MP-125",
+      "MP-127",
+      "MP-137",
+      "MP-149",
+      "MP-150"
+    ],
+    "reviewed_on": "2026-12-17"
   },
   {
     "id": "MP-149",
     "source_group": "messianic",
     "source_number": 149,
     "title": "The Son exists before creation",
-    "source_claim_summary": "The source interprets this passage as referring to the following: The Son exists before creation.",
+    "source_claim_summary": "Catalogue row 149 identifies the Messiah as the preexistent Son, citing Psalm 102:25–27 and Hebrews 1:10–12. No row-linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -26864,16 +27005,160 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+1%3A10-12&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "textual_variant",
+        "translation_dependency",
+        "speculative_identification",
+        "circular_reasoning",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The Hebrew psalm addresses the creator's past work and enduring existence, not a future person's preexistence. The Greek wording opens a possible dialogue reading but does not explicitly name a messiah.",
+            "source_ids": [
+              "ps102_text",
+              "ps102_heb25",
+              "ps102_lxx",
+              "ps102_steyn"
+            ]
+          },
+          "P2": {
+            "status": "uncertain",
+            "reason": "The pre-Christian Psalter and Greek translation precede Hebrews, but the claimed existence before creation necessarily precedes the psalm. No pre-event forecast of the metaphysical state can be shown; verse-specific manuscript dating not established.",
+            "source_ids": [
+              "ps90_septdate",
+              "ps102_text",
+              "ps102_heb1"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The creator is clearly addressed, but the source does not identify the Son or a future incarnation. Greek vocative and speaker ambiguity permit, rather than compel, the later interpretation.",
+            "source_ids": [
+              "ps102_text",
+              "ps102_lxx",
+              "ps102_ash"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The metaphysical claim of existence before creation and endless divine duration is not independently operationalized as an observable future condition.",
+            "source_ids": [
+              "ps102_text",
+              "ps102_heb1"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Hebrews attests early Christian preexistence and creation theology; it does not supply independent observation of a person existing before creation.",
+            "source_ids": [
+              "ps102_heb1",
+              "ps102_waltke"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Hebrews genuinely quotes the psalm and applies its creator language to the Son; the underlying identity and precreation existence are not independently verified. The Hebrew source addresses God, not a named Son.",
+            "source_ids": [
+              "ps102_text",
+              "ps102_heb1",
+              "ps102_lxx",
+              "ps102_grheb"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The creator's enduring nature is a theological predicate; the later attribution does not constitute a distinctive, observed prior forecast.",
+            "source_ids": [
+              "ps102_text",
+              "ps102_heb1"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Hebrews explicitly reuses the earlier text; the wording correspondence is literarily dependent. This does not demonstrate that the underlying theology is false, but it is not independent confirmation of the metaphysical state.",
+            "source_ids": [
+              "ps102_lxx",
+              "ps102_heb1",
+              "ps102_steyn"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Treating the creator as Jesus requires a Christological bridge; quoting the same text after that identification cannot independently prove it. MP-144 shares the preexistence proposition.",
+            "source_ids": [
+              "ps102_text",
+              "ps102_heb1",
+              "ps102_ash"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 102",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+102&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 1",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 102:25–27 addresses the creator who founded the earth in the past and endures beyond the changing cosmos. Hebrews 1:10–12 explicitly quotes this passage in a chain of scriptural citations about the Son's superiority to angels. Hebrews 1:2 already attributes creation through the Son. This is substantive Christological interpretation, not a new historical observation of creation.",
+      "literary_historical_context": "The Hebrew psalm contrasts the afflicted human speaker's brief days with God's enduring years (vv.23–27), grounding hope for Zion and future generations. Verse 24 addresses 'my God' and pleads against premature death; the second-person creator language follows. The Greek translation (Psalm 101 in traditional LXX numbering) introduces a third-person answer formula at English v.23 and the explicit vocative Lord at v.25. Steyn's abstract identifies the Greek vocative as an interpretive opening for Hebrews. The precise historical setting and manuscript history remain uncertain. Hebrews 1 contrasts the Son with angels through a sequence of quotations; the conjunction at v.10 continues the preceding Son-focused address. The text is evidence for high Christology, not simply a modern identification.",
+      "original_language": "English Psalm 102:25 has lefanîm (formerly) and yāsadtā (you founded), a second-person Qal perfect; the Hebrew clause lacks the explicit vocative at that point. The Greek at English v.23 reads apekrithē autō (he answered him), unlike the Hebrew account of weakened strength; the continuation contains first-person pleas and second-person address. At English v.25 Greek kyrie (Lord) supplies the vocative, also used in Hebrews 1:10. The Greek wording allows a reading with a change of speaker, but does not explicitly label the interlocutors Father and Son. Translation-level evidence is not proof of a specifically messianic pre-Christian interpretation. The future disappearance of creation is a separate prospective proposition from the already-existing creator's preexistence.",
+      "interpretation": "On the ordinary Hebrew reading the afflicted person addresses the eternal creator. Hebrews transfers this creator address to the Son, in keeping with its opening creation theology. The Greek wording gives a real textual basis for the possibility of a dialogue, and a Christian reader can understand God as answering the Son; this is stronger than asserting an arbitrary resemblance. But the interlocutors' identity and a future historical incarnation are not explicit in the Greek psalm. Nor does an older translation's existence establish that its translators understood the speaker as a future messiah. A later theological appropriation can be textually deliberate and coherent without being an independently demonstrated prediction.",
+      "empirical_verification": "The textual fact of Hebrews' quotation and its attribution of creation to the Son are established. The alleged existence of Jesus before the cosmos is not observable in ordinary historical records, and the quotation supplies no independent witness to it. This does not disprove divine preexistence. The psalm's language of cosmic impermanence and eternal duration should not be counted as verified simply because a later text repeats it.",
+      "logical_analysis": "Separate four propositions: the psalm attributes creation and enduring existence to God; the Greek translation permits an alternative construal of speech; Hebrews identifies the creator address with the Son; Jesus in fact existed before creation. The first three are textual and interpretive propositions of different strengths; they do not establish the fourth by themselves. If the asserted identity of the Son with the creator is used to establish the connection, the connection cannot independently establish that same identity. The same metaphysical claim appears in MP-144 and other preexistence entries, not as multiple independently observed events. Unlike the uncertain relationship of John 19 to Psalm 102, Hebrews' quotation is directly demonstrable. MP-148 concerns the human sufferer; interpreting both the suffering speaker and the divine addressee as Christ requires a principled theological explanation of their roles, not simply treating them as one grammatical referent. A Trinitarian or typological reading can distinguish those roles and is not logically refuted merely by the distinction.",
+      "counterargument": "Ash argues that the Septuagint reflects a pre-Christian messianic understanding and may correctly preserve an address from God to the Son; the indexed excerpt permits a dual reading in which the sufferer addresses God and the Father addresses the Son. Waltke similarly reads the sufferer typologically as Christ while identifying the creator with Christ in Hebrews. Steyn's scholarly abstract credits the Greek text as facilitating the Christological reading. A strong Christian case thus rests on the wider royal and divine scriptural framework, not the Hebrew perfect alone. The possibility of such a reading is acknowledged; the Greek wording does not independently establish that the translator intended Jesus or any future messiah, and no independent historical verification of precreation existence follows. Full Ash volume and Steyn article not directly available; conclusions about their arguments are limited to the accessible excerpt and abstract.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. Hebrews' explicit application of the creator language to the Son and the Greek interpretive opening are genuine textual findings. A specific prior prediction of preexistence and independent verification of the metaphysical claim are not established.",
+      "key_findings": [
+        "The Hebrew text contrasts a mortal petitioner with the enduring creator.",
+        "Greek Psalm 101 introduces an answer formula and explicit Lord vocative, allowing but not requiring a dialogue reading.",
+        "Hebrews explicitly quotes the Greek creator address and applies it to the Son.",
+        "Pre-Christian textual priority does not establish a pre-Christian messianic interpretation or verify existence before creation."
+      ],
+      "open_questions": [
+        "Claimant rows and NRSVUE chapters directly consulted; no linked expanded note. Hebrew and Greek edition-level morphology and Greek chapter consulted; no manuscript collation.",
+        "Steyn publisher page inaccessible; indexed abstract consulted. Ash indexed excerpt consulted; full volume not assessed. Waltke commentary directly consulted.",
+        "A pre-Christian specifically messianic interpretation of the Greek wording and actual metaphysical preexistence remain unestablished."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps102_catalog",
+        "ps102_text",
+        "ps102_heb1",
+        "ps102_waltke",
+        "ps102_steyn",
+        "ps102_ash",
+        "ps102_heb25",
+        "ps102_lxx",
+        "ps102_grheb",
+        "ps90_septdate"
+      ]
+    },
+    "related_claims": [
+      "MP-065",
+      "MP-114",
+      "MP-144",
+      "MP-146",
+      "MP-148",
+      "MP-318"
+    ],
+    "reviewed_on": "2026-12-17"
   },
   {
     "id": "MP-150",
