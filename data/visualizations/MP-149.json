@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-149",
+  "figures": [
+    {
+      "id": "mp149-psalm102-speaker-comparison",
+      "section": "interpretation",
+      "type": "comparison",
+      "title": "Psalm 102: the afflicted speaker, creator and later application",
+      "caption": "The Greek wording permits an alternative dialogue reading; it does not explicitly identify the speakers as Father and Son. This comparison maps textual roles, not proven historical identities.",
+      "description": "Compare the first-person lament, the Hebrew creator address, the Greek interpretive opening and the explicit reuse in Hebrews. The same psalm supplies two catalogue claims, but the roles and kinds of evidence differ.",
+      "source_ids": [
+        "ps102_text",
+        "ps102_lxx",
+        "ps102_heb1",
+        "ps102_waltke",
+        "ps102_steyn",
+        "ps102_ash"
+      ],
+      "columns": [
+        "Passage",
+        "Speaker and addressee",
+        "Evidential distinction"
+      ],
+      "rows": [
+        [
+          "Psalm 102:1–11 (MP-148)",
+          "Afflicted human petitions God.",
+          "Present distress; no specified future execution."
+        ],
+        [
+          "Psalm 102:23–27 (Hebrew; MP-149)",
+          "Mortal petitioner addresses enduring creator.",
+          "Past creation and enduring status, not a future incarnation."
+        ],
+        [
+          "Greek Psalm 101:23–27 (English verse numbering)",
+          "Answer formula and explicit Lord vocative permit alternative dialogue.",
+          "Father-to-Son reading possible, but interlocutors not named."
+        ],
+        [
+          "Hebrews 1:10–12",
+          "Creator address reapplied to the Son.",
+          "Explicit literary reuse; not independent verification of precreation existence."
+        ]
+      ]
+    }
+  ]
+}
