@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-146",
+  "figures": [
+    {
+      "id": "mp146-divine-hierarchy-comparison",
+      "section": "literary_historical_context",
+      "type": "comparison",
+      "title": "Divine hierarchy and exaltation: three distinct textual assertions",
+      "caption": "Comparative readings, not a dated reconstruction of religious development. The distinct-deities reading of Deuteronomy 32 is disputed.",
+      "description": "Three passages differ in subject, relationship and action. Deuteronomy 32 describes allocation; Psalm 97 directly calls YHWH Most High; Ephesians describes God exalting Christ. Christian identity theology can link the latter two, but the link is not itself a prediction.",
+      "source_ids": [
+        "ps97_deut",
+        "ps97_netdeut",
+        "ps97_smithreception",
+        "ps97_heiser",
+        "ps97_text",
+        "ps97_heb",
+        "ps97_eph"
+      ],
+      "columns": [
+        "Passage",
+        "Divine hierarchy or action",
+        "Limit of inference"
+      ],
+      "rows": [
+        [
+          "Deuteronomy 32:8–9",
+          "Elyon allocates nations; Israel is YHWH's portion. Distinct-deities and same-deity readings compete.",
+          "Does not settle the earlier historical relationship by grammar alone."
+        ],
+        [
+          "Psalm 97:7–9",
+          "YHWH is explicitly Most High; other gods bow and are subordinated.",
+          "No future messiah or ascent is specified."
+        ],
+        [
+          "Ephesians 1:19–23",
+          "God raises and seats Jesus above cosmic authorities.",
+          "Theological participation or delegated authority is distinct from prior predictive intent."
+        ]
+      ]
+    }
+  ]
+}

@@ -26445,7 +26445,7 @@
     "source_group": "messianic",
     "source_number": 146,
     "title": "Jesus' elevation above other powers",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' elevation above other powers.",
+    "source_claim_summary": "Catalogue row 146 claims that Jesus' exaltation was predicted by Psalm 97:9, citing Acts 1:11 and Ephesians 1:20. No row-linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -26463,23 +26463,179 @@
         "url": "https://www.biblegateway.com/passage/?search=Ephesians+1%3A20&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "semantic_equivocation",
+        "circular_reasoning",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The psalm praises YHWH's reigning supremacy; it does not announce a future messiah's ascent or enthronement.",
+            "source_ids": [
+              "ps97_text",
+              "ps97_heb",
+              "ps97_mccann"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The pre-Christian Psalter precedes the reported first-century ascension; this credits textual tradition priority, not a pre-event Jesus-specific interpretation. No verse-specific manuscript collation undertaken.",
+            "source_ids": [
+              "ps90_septdate",
+              "ps97_text",
+              "ps97_acts"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The addressee is YHWH, not a named future person; no death, resurrection, ascent, seating at God's right hand or date is specified.",
+            "source_ids": [
+              "ps97_heb",
+              "ps97_acts",
+              "ps97_eph"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "An ascent could in principle be observed; cosmic sovereignty is not independently operationalized here and the psalm supplies no forecast-specific success or failure condition.",
+            "source_ids": [
+              "ps97_text",
+              "ps97_acts",
+              "ps97_eph"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Acts reports an ascent; Ephesians asserts resurrection and cosmic enthronement. Independent corroboration of the ascent and supernatural status is not established by these texts.",
+            "source_ids": [
+              "ps97_acts",
+              "ps97_eph"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "There is thematic correspondence in supreme rank, but YHWH's celebrated sovereignty is distinct from God's raising and seating Jesus. The identity bridge and the proposed event are not established by the psalm.",
+            "source_ids": [
+              "ps97_text",
+              "ps97_heb",
+              "ps97_eph"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Divine supremacy is a familiar hymnic predicate rather than a constrained prior forecast of a distinctive event.",
+            "source_ids": [
+              "ps97_text",
+              "ps97_mccann",
+              "ps97_eph"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Christian exaltation language is compatible with scriptural royal and divine imagery. Neither direct borrowing from Psalm 97 nor independence of the cosmic status assertion is established.",
+            "source_ids": [
+              "ps97_acts",
+              "ps97_eph",
+              "ps97_bauckhamreview"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The association requires a prior Christological identification or a representative reading; treating the resulting association as proof of that identification risks circularity. Related ascension entries share the same reported outcome.",
+            "source_ids": [
+              "ps97_text",
+              "ps97_eph",
+              "ps97_bauckham"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 97",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+97&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+1&version=NRSVUE"
+        },
+        {
+          "reference": "Ephesians 1",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians+1&version=NRSVUE"
+        },
+        {
+          "reference": "Deuteronomy 32",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 97:9 identifies YHWH as Most High over the earth and exalted over the gods. Acts 1:9–11 narrates Jesus being taken up and the witnesses receiving a promise of return. Ephesians 1:19–23 depicts God raising Jesus from the dead and seating him at God's right hand above every power. Shared supremacy language does not make the actions or referents identical.",
+      "literary_historical_context": "Psalm 97 is a hymn of divine kingship: v.1 announces YHWH's reign, vv.2–6 use theophanic imagery, v.7 addresses other gods and idol worship, vv.8–9 celebrate divine judgments and supremacy, and vv.10–12 exhort the faithful. McCann situates it within the celebration of God's reign and discusses a possible exilic setting; precise dating remains uncertain. Neither the genre nor v.9 identifies a future messiah. Deuteronomy 32:8–9 distinguishes the allocation of nations by Elyon from Israel as YHWH's portion. The older reading of divine sons (supported by Qumran and Greek traditions; Greek witnesses vary) contrasts with the Masoretic sons of Israel. Smith's historical reconstruction, as quoted in the JAAR article, understands this as a vestige of distinct El/Elyon and YHWH later identified. Heiser disputes the distinct-deities inference, appealing especially to the preceding verses. In contrast, Psalm 97:9 directly predicates Elyon of YHWH; its vv.7 and 9 retain a hierarchy of other elohim. Whether these are understood as real subordinate deities, heavenly beings, or polemical language about rival gods is a separate interpretive question. The psalm alone cannot date or prove a historical merger or a linear shift to monotheism.",
+      "original_language": "Psalm 97:9 reads kî ʾattâ YHWH ʿelyôn ʿal-kol-hāʾāreṣ: the second-person pronoun and named addressee identify YHWH as Most High; Elyon is an adjective/title, not a separate agent here. Meʾōd naʿălêtā ʿal-kol-ʾĕlōhîm uses a second-person Niphal perfect of ʿlh, expressing exalted status or achieved exaltation; it is not an explicit future ascent. Hebrew perfects are context-sensitive, so the tense alone is not decisive. Elohim in this context is plural in sense (other gods); the wording does not settle their ontology. Ephesians 1:20 specifies God's action of raising and seating Christ; Acts 1 distinguishes the one taken up and the witnesses. No Greek manuscript collation undertaken.",
+      "interpretation": "The strongest immediate reading is praise of YHWH's existing sovereignty. Even if the hymn celebrates an attained exaltation or expects God's reign to become manifest, it does not identify a future human messiah or the sequence of death, resurrection and ascension. Acts 1:11 itself primarily announces Jesus' return by analogy with his departure in v.9. Ephesians expands the alleged parallel in vv.21–23, but divine authority and its conferral are conceptually distinct. Deuteronomy 32's disputed divine allocation is useful comparative background, not a second prophecy or proof of a historical chronology. The Christian claim requires additional premises about Jesus' participation in YHWH's identity or divine representation.",
+      "empirical_verification": "The sources establish the existence of an ancient ascension report and a Christian assertion of cosmic enthronement. They do not independently establish the observed ascent or rule over all supernatural powers. A reported visible ascent would be distinguishable from a metaphysical claim about heavenly rank; neither the report nor its scriptural compatibility independently verifies the latter. This does not demonstrate that ascension or exaltation did not occur.",
+      "logical_analysis": "Separate (1) YHWH is supreme, (2) God exalted Jesus, (3) Jesus shares YHWH's identity, and (4) Psalm 97 predicted the event. The first is a textual assertion, the second is a later theological assertion with an ascent report, the third is a Christological premise, and the fourth requires independent prospective evidence. If (3) is used to infer that the psalm applies to Jesus, the application cannot independently prove (3). A representative or delegated-authority reading avoids strict identity but also requires a bridge absent from v.9. MP-028, MP-055, MP-095 and MP-152 share ascent/exaltation themes or reports; do not treat these as independent observations. Direct literary dependence of Acts or Ephesians on Psalm 97 is not demonstrated.",
+      "counterargument": "A strong Christian canonical reading includes Jesus within the divine identity while distinguishing Father and Son personally. Bauckham's divine-identity approach, represented here by his Revelation chapter summary and a scholarly review of his larger work, provides a serious model in which divine sovereignty is shared and resurrection/exaltation is its manifestation in salvation history. Thus existing supremacy and later exaltation are not necessarily contradictory in Trinitarian theology. The divine hierarchy may also be read as subordinate created beings, consistent with monotheism; Heiser's objections to reading Deut 32 as two gods deserve credit. Neither model supplies an independently specified future event in Psalm 97 itself. No argument depends on rejecting Trinitarianism or accepting the disputed historical reconstruction.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The psalm directly identifies YHWH as Most High and celebrates divine supremacy. The later accounts attribute ascent and exaltation to Jesus, a meaningful theological association but not a demonstrated prior prediction.",
+      "key_findings": [
+        "YHWH is directly identified as Elyon in Psalm 97:9; other gods are subordinated.",
+        "Deuteronomy 32's distinct-deities reading is historically significant but disputed; Psalm 97 alone cannot establish chronology of divine identification.",
+        "Existing divine supremacy and a later exaltation event are distinct propositions.",
+        "The Christian divine-identity reading is coherent within its own framework but does not independently establish prior prediction."
+      ],
+      "open_questions": [
+        "Claimant rows inspected directly; no linked expanded note. NRSVUE chapters retrieved and Hebrew edition-level morphology consulted; no verse-specific manuscript collation.",
+        "Smith chapter abstract, JAAR discussion, Heiser dissertation excerpts, McCann commentary excerpt and Bauckham publisher summary/review consulted; full books and dissertation not reviewed.",
+        "No direct Psalm 97 dependence or independent corroboration of heavenly enthronement established."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps97_catalog",
+        "ps97_text",
+        "ps97_acts",
+        "ps97_eph",
+        "ps97_deut",
+        "ps97_heb",
+        "ps97_mccann",
+        "ps97_smith",
+        "ps97_smithreception",
+        "ps97_heiser",
+        "ps97_netdeut",
+        "ps97_bauckham",
+        "ps97_bauckhamreview",
+        "ps90_septdate"
+      ]
+    },
+    "related_claims": [
+      "MP-028",
+      "MP-055",
+      "MP-095",
+      "MP-139",
+      "MP-144",
+      "MP-147",
+      "MP-152"
+    ],
+    "reviewed_on": "2026-12-17"
   },
   {
     "id": "MP-147",
     "source_group": "messianic",
     "source_number": 147,
     "title": "Jesus' goodness",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' goodness.",
+    "source_claim_summary": "Catalogue row 147 attributes Jesus' goodness to Psalm 100:5 and cites Matthew 19:16–17. No row-linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -26493,16 +26649,171 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+19%3A16%2C+17&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "speculative_identification",
+        "circular_reasoning",
+        "textual_variant",
+        "semantic_equivocation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Psalm 100 praises YHWH's existing goodness and enduring faithfulness; it does not predict a future person displaying goodness.",
+            "source_ids": [
+              "ps100_text",
+              "ps100_heb",
+              "ps100_cepreach"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The pre-Christian Psalter precedes the reported encounter; priority of the text is distinct from priority of a messianic reading. No verse-specific manuscript collation undertaken.",
+            "source_ids": [
+              "ps90_septdate",
+              "ps100_text",
+              "ps100_matt"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future individual, event or distinct moral behavior is specified. The adjective predicates goodness of YHWH.",
+            "source_ids": [
+              "ps100_text",
+              "ps100_heb"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A defined moral action can be assessed, but perfect divine goodness is not operationalized; the psalm provides no test for a future claimant.",
+            "source_ids": [
+              "ps100_text",
+              "ps100_matt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew reports an ethical conversation; the cited exchange does not independently document perfect goodness or establish Jesus' divine identity.",
+            "source_ids": [
+              "ps100_matt",
+              "ps100_mark",
+              "ps100_luke"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Matthew's critical wording asks about the good and asserts one is good; it does not explicitly identify Jesus as that one. Even the alternative wording does not logically entail the identification.",
+            "source_ids": [
+              "ps100_text",
+              "ps100_matt",
+              "ps100_greek",
+              "ps100_cambridge"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Ordinary goodness is a common moral ideal; divine perfection is a theological attribution, not an independently specified distinctive forecast.",
+            "source_ids": [
+              "ps100_text",
+              "ps100_matt"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The Synoptic reports are parallel traditions, not automatically independent attestations. No direct Psalm 100 quotation or dependence is established.",
+            "source_ids": [
+              "ps100_matt",
+              "ps100_mark",
+              "ps100_luke",
+              "ps100_cambridge"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Using a presumed divine identity to transfer YHWH's attribute and then count it as evidence of that identity risks circularity; textual variants and alternative readings limit the inference.",
+            "source_ids": [
+              "ps100_text",
+              "ps100_greek",
+              "ps100_gotquestions",
+              "ps100_nabre"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 100",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+100&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 19",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+19&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 10",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+10&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 18",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+18&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 100:5 grounds thanksgiving in YHWH's goodness, enduring steadfast love and faithfulness. Matthew 19:16–17 presents a question about good conduct and eternal life, and Jesus directs the question toward the one who is good and keeping commandments. Mark 10:17–18 and Luke 18:18–19 instead have the man address Jesus as good teacher and Jesus ask why he is called good.",
+      "literary_historical_context": "Psalm 100 is a short thanksgiving hymn summoning the earth to worship YHWH. Verse 3 identifies YHWH as God, creator and shepherd; v.4 invites worship at his gates and courts; v.5 gives the rationale. Continuing love and faithfulness are assurances about the same deity, not a new character arising in a future individual. The Christian Center for Excellence in Preaching commentary applies the hymn to Yahweh/Jesus and worship. Matthew 19:16–30 concerns eternal life, commandments, wealth, following Jesus and divine possibility, not an explicit fulfilment citation. The Synoptic parallels share this moral and discipleship setting.",
+      "original_language": "Hebrew kî ṭôḇ YHWH is a nominal clause predicating goodness of YHWH; ḥasdô and ʾĕmûnātô refer to his steadfast love and faithfulness. No future messianic subject is present. Matthew 19:17 in the critical Greek wording has ti me erōtas peri tou agathou (why ask me about the good?) and heis estin ho agathos (one is the good one). The Textus Receptus instead has ti me legeis agathon and the explicit exception of God alone, corresponding more closely to Mark 10:18 and Luke 18:19. The Cambridge Greek commentary distinguishes these formulations; SIL treats Matthew's question as rhetorical. Edition-level comparison does not establish the history of every manuscript or Matthew's motivation. The traditional wording still contains a question rather than an explicit assertion of Jesus' own goodness.",
+      "interpretation": "The psalm praises God rather than forecasting the ethical character of a future messiah. In Matthew, the rich man's question is about action; Jesus' response directs attention to the one who is good and to commandments. In Mark and Luke, the wording more directly raises the question of Jesus' own status. A Christian interpreter can understand the question as an invitation to recognize his divine goodness; another reading, represented by the NABRE note, sees redirection to God. Neither an unequivocal denial of Jesus' divinity nor an unequivocal claim to it follows from the question alone. No explicit Psalm 100 quotation is made. The catalogue's use of Matthew is weaker than a simple good-teacher parallel suggests, especially in the critical wording.",
+      "empirical_verification": "The texts document an ethical teaching tradition and differing wording of the dialogue. Even granting a historical encounter, it does not empirically establish a person's perfect moral goodness or divine identity. Particular acts of generosity and mercy are in principle historically assessable, but the psalm does not specify such an act and the cited exchange does not prove a universal character predicate. Lack of independent verification is not proof of wrongdoing.",
+      "logical_analysis": "Distinguish ordinary moral goodness from perfect divine goodness. The former is a common property and is not unique to Jesus; the latter requires independent justification. If the proposed inference is that only God is good, Jesus is good, therefore Jesus is God, the critical Matthew text does not independently establish the second premise. If Jesus is already identified as YHWH, the transfer of the psalm's predicate is theological compatibility and cannot then independently establish that identity. The alternative Synoptic wording does not logically force either affirmation or denial. No direct literary dependence on Psalm 100 is established, and the parallel reports should not be multiplied as independent observations. Other catalogue character claims (MP-029, MP-031, MP-063, MP-107, MP-143) require independent source-specific assessment, not automatic accumulation of divine attributes.",
+      "counterargument": "GotQuestions argues that Jesus' question in Mark invites reflection on his deity rather than denying goodness; the later call to follow Jesus and his authority over the disciple's priorities can support a high Christological reading. The Christian preaching commentary explicitly applies Psalm 100's praise to Yahweh/Jesus. This is compatible with the Christian doctrine that Jesus shares divine goodness. The Catholic NABRE note instead reads the question as redirecting goodness toward God. Matthew's distinctive critical wording deserves separate weight rather than treating all three Gospels as identical. Even granting Jesus' divine goodness, the prior hymn does not independently announce a future identifying characteristic or event. A meaningful theological application is not ruled out.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. Psalm 100 describes YHWH's goodness; Matthew reports ethical teaching rather than an explicit self-identification as the good one. The later theological inference cannot independently demonstrate prior predictive intent.",
+      "key_findings": [
+        "The original hymn identifies YHWH as good; no future messianic character is announced.",
+        "Matthew's critical Greek wording differs materially from the good-teacher wording of Mark and Luke and the received text.",
+        "The encounter is compatible with more than one Christological interpretation and does not independently demonstrate perfect goodness.",
+        "Even accepting the Christian theological association does not establish a prediction."
+      ],
+      "open_questions": [
+        "Claimant row inspected directly; no linked expanded note. NRSVUE chapters and Hebrew morphology retrieved; Greek editions and commentary excerpts consulted, not manuscript collation.",
+        "Christian homiletic, apologetic, Catholic translation and Greek commentary excerpts considered; no full modern critical monograph on the passage consulted.",
+        "Historical independence of the dialogue and direct Psalm 100 dependence not established."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps97_catalog",
+        "ps100_text",
+        "ps100_matt",
+        "ps100_mark",
+        "ps100_luke",
+        "ps100_heb",
+        "ps100_greek",
+        "ps100_cambridge",
+        "ps100_sil",
+        "ps100_cepreach",
+        "ps100_gotquestions",
+        "ps100_nabre",
+        "ps90_septdate"
+      ]
+    },
+    "related_claims": [
+      "MP-029",
+      "MP-031",
+      "MP-063",
+      "MP-107",
+      "MP-143",
+      "MP-146"
+    ],
+    "reviewed_on": "2026-12-17"
   },
   {
     "id": "MP-148",
