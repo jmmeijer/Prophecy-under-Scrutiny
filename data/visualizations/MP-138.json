@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-138",
+  "figures": [
+    {
+      "id": "mp-138-distance-shared-evidence",
+      "section": "logical_analysis",
+      "title": "One Gospel observation, two catalogue claims",
+      "caption": "Psalm 88 supplies acquaintance and distance language; Psalm 38 more directly supplies standing at a distance. Luke 23:49 is the identical fulfilment reference for MP-104 and MP-138. The Gospel parallels do not establish independent observations.",
+      "description": "Compare the material conditions and shared evidence, including the near-cross scene in John; exact timing is not established.",
+      "source_ids": [
+        "ps88_text",
+        "ps88_heb",
+        "ps88_lxx",
+        "ps38_text",
+        "ps38_lxx",
+        "ps88_lk",
+        "ps88_grlk",
+        "ps88_mk",
+        "ps88_mt",
+        "ps88_jn",
+        "ps88_contexts",
+        "ps88_cambridge"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Passage / claim",
+        "What the text describes",
+        "Limits of correspondence"
+      ],
+      "rows": [
+        [
+          "MP-138 — Psalm 88:8,18",
+          "God distances acquaintances; revulsion, confinement and isolation",
+          "No standing, watching or specified execution"
+        ],
+        [
+          "MP-104 — Psalm 38:11",
+          "Friends and relatives stand away from a sufferer",
+          "Closer standing/distance parallel, still a personal lament"
+        ],
+        [
+          "Luke 23:49 (both claims)",
+          "Acquaintances and Galilean women stand at a distance",
+          "Same reported event; not two independent confirmations"
+        ],
+        [
+          "Mark 15:40–41; Matthew 27:55–56",
+          "Women observe from a distance",
+          "Related Synoptic traditions, not necessarily independent"
+        ],
+        [
+          "John 19:25–27",
+          "Several women and beloved disciple near cross",
+          "Tension with universal distance; different times or groups possible"
+        ],
+        [
+          "Luke 23:55–56",
+          "Women observe burial and prepare spices",
+          "Continued attachment; revulsion not established"
+        ]
+      ]
+    }
+  ]
+}

@@ -24713,7 +24713,7 @@
     "source_group": "messianic",
     "source_number": 137,
     "title": "Jesus' ordeal and humiliation at crucifixion",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' ordeal and humiliation at crucifixion.",
+    "source_claim_summary": "Catalogue row 137 claims that the suffering and reproach of Calvary are predicted by the whole of Psalm 88, citing Matthew 27:26–50. Row inspected directly; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -24727,23 +24727,178 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A26-50&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Present and past personal complaint with pleas for deliverance; no independently established prediction of a future messiah's crucifixion.",
+            "source_ids": [
+              "ps88_text",
+              "ps88_contexts",
+              "ps88_wendland"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm's pre-Christian literary setting is well supported; the scholarship considers pre-exilic through post-exilic settings. No independently dated verse-specific manuscript or exact composition date was established.",
+            "source_ids": [
+              "ps88_contexts",
+              "ps88_lxx"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The psalm contains distress and impending death but no specified crucifixion, future individual, location or distinctive event sequence.",
+            "source_ids": [
+              "ps88_text",
+              "ps88_mt"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A specific execution is testable in principle; the claimant supplies no independently justified success and failure conditions for the whole lament.",
+            "source_ids": [
+              "ps88_text",
+              "ps88_mt",
+              "ps88_wendland"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The core event of Jesus's suffering and execution is historically well supported; this does not verify every detail or divine causation.",
+            "source_ids": [
+              "ps35_trial",
+              "ps88_mt"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "General suffering motifs match, but ongoing distress from youth, isolation and the petition's context do not establish complete correspondence with the cited death narrative.",
+            "source_ids": [
+              "ps88_text",
+              "ps88_mt",
+              "ps88_wendland"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Severe suffering, social isolation and death anxiety are recurring human experiences; the poem supplies no distinctive execution conditions.",
+            "source_ids": [
+              "ps88_contexts",
+              "ps88_wendland",
+              "ps88_text"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew invokes Psalm 22 and biblical lament motifs; direct dependence on Psalm 88 is not established, nor is deliberate enactment or fabrication.",
+            "source_ids": [
+              "ps88_mt",
+              "ps88_contexts",
+              "ps35_trial"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Whole-psalm claim selects shared motifs and does not resolve other material content; overlaps MP-138, MP-077, MP-078 and MP-148.",
+            "source_ids": [
+              "ps88_text",
+              "ps88_mt",
+              "ps88_lk"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 88, attributed in its superscription to Heman the Ezrahite and associated with the Korahites, is a first-person individual lament addressed to Israel's God. The speaker approaches Sheol, compares himself with the dead, complains of divine wrath and alienation, and repeatedly asks for relief. The historical setting and identity of the speaker are uncertain; the 2023 Scriptura study reviews illness, cultic or priestly suffering, and pre-exilic, exilic and post-exilic dating proposals. It also compares Job and Lamentations. Wendland's discourse analysis identifies repeated appeals and accusatory laments around rhetorical questions concerning the dead. Despite the lack of a narrated resolution, the prayer itself expresses continued reliance on God. No uniquely identified messianic speaker, execution method or prospective chronology is stated. The Hebrew superscription shifts verse numbering by one; LXX Psalm 87 corresponds to English Psalm 88. Catalogue NRSVUE numbering is retained.",
+      "open_questions": [
+        "Claimant rows 137–138 inspected directly; no row-linked expanded notes. Original catalogue scope and references retained.",
+        "NRSVUE Psalm 88 and Matthew 27, Luke 23, Mark 15, John 19 and Psalm 38 consulted; edition-level Hebrew and Greek, not manuscript collation.",
+        "Scriptura 2023 and Wendland 2016 relevant HTML sections consulted. Thornhill's argument and other earlier scholarly positions are reported through the Scriptura article rather than independently examined original publications. Waltke and Cambridge commentary available as indexed excerpts only.",
+        "Exact date, historical speaker and earliest verse-specific manuscript remain uncertain; pre-Christian literary setting is well supported.",
+        "The exact Passion details and divine causal claims are not independently verified; no direct Matthew dependence on Psalm 88 established."
+      ],
+      "key_findings": [
+        "The whole psalm is a lament about current and longstanding distress, not an explicit forecast of Calvary.",
+        "Suffering, isolation and abandonment overlap with the Passion; crucifixion and its specific circumstances are absent.",
+        "Jesus's historical execution is credited, while supernatural causation and all narrative particulars remain distinct questions.",
+        "The lifelong distress, rhetorical questions about the dead and unresolved ending constrain a whole-psalm application."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 88",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+88&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 23",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+23&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The entire psalm is a plea from a severely distressed person who fears death, feels rejected and attributes the plight to God. Matthew describes humiliation, suffering and execution. Shared motifs support a Christian typological reading but do not identify Calvary prospectively; the whole poem contains additional conditions and imagery not documented in the cited narrative.",
+      "original_language": "The psalm's first-person complaints concern distress already experienced; its petitions seek a change in the speaker's situation. Sheol, the pit and grave imagery in vv.3–6 describe nearness to death and comparison to the dead. The Hebrew of v.8 has completed-action forms describing God's distancing of acquaintances and making the speaker repulsive. The Greek version has corresponding distance and acquaintance vocabulary, with wording about being handed over or confined. Verse 15 explicitly locates distress from youth; the death imagery is not a technical description of crucifixion. Matthew 27:46 has an explicit cry associated with Psalm 22:1, not a quotation attributed to Psalm 88. The LXX and Hebrew can legitimately be read figuratively; the question is what identifies the specific referent and outcome.",
+      "interpretation": "Because the claimant cites the entire poem, vv.1–18 must be considered rather than selecting only distress, darkness and rejection. Verses 3–7 depict impending death and figurative engulfment; v.8 describes isolation and confinement; vv.9–13 repeatedly appeal for help and ask whether the dead can praise God; vv.14–18 lament divine absence, longstanding misery and loss of companions. Matthew 27:26–50 reports abuse, mockery, execution and a cry of abandonment. This offers genuine similarities to the lament, but Psalm 88 never states crucifixion, Roman authority, Calvary or the particular actions in Matthew. The psalmist's recurrent appeals and suffering from youth are not established by Matthew's brief death narrative. The poem's darkness is associated with isolation and the realm of death, not a specified astronomical event. The questions about the dead ordinarily anticipate negative answers, as Wendland explains; they aim to persuade God to preserve life, not to predict resurrection. This is a tension with a retrospective Christian resurrection reading, not a formal contradiction requiring that no resurrection is possible. The claimant's cited range itself does not narrate resurrection.",
+      "empirical_verification": "The basic historical fact of Jesus's execution is well supported and credited separately (F1 satisfied for the core suffering and death). Bond discusses historical sources and the literary and theological shaping of trial and death narratives. The exact words, details of abuse, divine wrath and extraordinary darkness are not all independently established by those sources. The psalm provides a historically common language for suffering; the occurrence of execution does not verify the proposed supernatural origin of the earlier poem or every component of the later account.",
+      "logical_analysis": "Whole-text correspondence matters. If a reader can select familiar suffering motifs while treating unmatched details as figurative, an independently justified interpretive rule is needed. The poem does not give a constrained future event or distinguish the Messiah from other sufferers. Psalm 88 is used again in MP-138; Psalm 102 is used for a similar broad Passion claim in MP-148. MP-077 already analyzes Matthew 27:46 as a Psalm 22 quotation, and MP-078 concerns the same narrative's darkness. These are shared evidential materials rather than independent confirmations. A Christian typological interpretation may have literary and devotional value without supplying a prediction that can be tested independently.",
+      "counterargument": "A strong Christian reading does not have to deny the original lament. The Scriptura study reads Jesus as a fellow-sufferer and cites Thornhill's proposed Luke 23:49 echo, as well as the resonances between Jesus's abandonment cry and Psalm 88. It also reports Tate's reading of Psalm 88 as a model of Christ's suffering. Waltke treats the poem as a personal complaint whose resolution can be read in the wider canon; his indexed excerpt locates ultimate hope in the Parousia. Figurative descriptions of divine wrath, darkness and isolation can therefore be applied coherently to the Passion. The study also notes that imagining Jesus praying the psalm cannot be substantiated. No explicit predictive intention or pre-event identification of Calvary follows from these theological applications, and the original prayer remains a meaningful description of suffering in its own right.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The whole psalm is a lament about current and longstanding distress, not an explicit forecast of Calvary. Jesus's historical execution is credited, while supernatural causation and all narrative particulars remain distinct questions.",
+      "source_ids": [
+        "messianic",
+        "ps88_text",
+        "ps88_heb",
+        "ps88_lxx",
+        "ps88_contexts",
+        "ps88_wendland",
+        "ps88_waltke",
+        "ps88_usccb",
+        "ps35_trial",
+        "ps88_mt",
+        "ps88_lk",
+        "ps88_mk",
+        "ps88_jn"
+      ]
+    },
+    "related_claims": [
+      "MP-076",
+      "MP-077",
+      "MP-078",
+      "MP-098",
+      "MP-104",
+      "MP-125",
+      "MP-126",
+      "MP-138",
+      "MP-148",
+      "MP-150"
+    ],
+    "reviewed_on": "2026-12-17"
   },
   {
     "id": "MP-138",
     "source_group": "messianic",
     "source_number": 138,
     "title": "Acquaintances witness Jesus' death from afar",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Acquaintances witness Jesus' death from afar.",
+    "source_claim_summary": "Catalogue row 138 claims that people stood far away and watched, citing Psalm 88:8 and Luke 23:49. Row inspected directly; no linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -24757,16 +24912,184 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+23%3A49&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Personal complaint about current isolation, not a prospective statement that acquaintances will witness a messiah's execution.",
+            "source_ids": [
+              "ps88_text",
+              "ps88_heb",
+              "ps88_wendland"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm's pre-Christian literary setting is well supported; the scholarship considers pre-exilic through post-exilic settings. No independently dated verse-specific manuscript or exact composition date was established.",
+            "source_ids": [
+              "ps88_contexts",
+              "ps88_lxx"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Acquaintances and distance are present; standing, watching, death scene and future messianic identity are absent.",
+            "source_ids": [
+              "ps88_heb",
+              "ps88_lxx",
+              "ps88_grlk"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Physical observation is testable in principle, but the source specifies no independent future candidate or occasion and describes different social conditions.",
+            "source_ids": [
+              "ps88_text",
+              "ps88_lk"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke and related Gospel traditions report distant observers; exact identities, timing and distance are not independently verified.",
+            "source_ids": [
+              "ps88_lk",
+              "ps88_mk",
+              "ps88_mt",
+              "ps88_jn",
+              "ps35_trial"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Distance and acquaintances overlap, but revulsion and divine-caused separation are not shown; the original contains no standing or watching.",
+            "source_ids": [
+              "ps88_heb",
+              "ps88_lxx",
+              "ps88_lk",
+              "ps88_grlk"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Distance or loss of companions in distress is a familiar lament motif; no distinctive prior execution condition is specified.",
+            "source_ids": [
+              "ps88_contexts",
+              "ps38_text",
+              "ps88_text"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Psalm 88 and Psalm 38 are plausible intertexts for Luke; Synoptic parallels reduce independent reporting. Direct source choice and dependence of the event itself are uncertain.",
+            "source_ids": [
+              "ps88_contexts",
+              "ps88_cambridge",
+              "ps38_lxx",
+              "ps88_mk",
+              "ps38_synoptic"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Same fulfilment verse as MP-104; selective comparison of distance without revulsion or confinement and tension with John 19's nearby figures.",
+            "source_ids": [
+              "ps88_text",
+              "ps38_text",
+              "ps88_lk",
+              "ps88_jn"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 88, attributed in its superscription to Heman the Ezrahite and associated with the Korahites, is a first-person individual lament addressed to Israel's God. The speaker approaches Sheol, compares himself with the dead, complains of divine wrath and alienation, and repeatedly asks for relief. The historical setting and identity of the speaker are uncertain; the 2023 Scriptura study reviews illness, cultic or priestly suffering, and pre-exilic, exilic and post-exilic dating proposals. It also compares Job and Lamentations. Wendland's discourse analysis identifies repeated appeals and accusatory laments around rhetorical questions concerning the dead. Despite the lack of a narrated resolution, the prayer itself expresses continued reliance on God. No uniquely identified messianic speaker, execution method or prospective chronology is stated. The Hebrew superscription shifts verse numbering by one; LXX Psalm 87 corresponds to English Psalm 88. Catalogue NRSVUE numbering is retained.",
+      "open_questions": [
+        "Claimant rows 137–138 inspected directly; no row-linked expanded notes. Original catalogue scope and references retained.",
+        "NRSVUE Psalm 88 and Matthew 27, Luke 23, Mark 15, John 19 and Psalm 38 consulted; edition-level Hebrew and Greek, not manuscript collation.",
+        "Scriptura 2023 and Wendland 2016 relevant HTML sections consulted. Thornhill's argument and other earlier scholarly positions are reported through the Scriptura article rather than independently examined original publications. Waltke and Cambridge commentary available as indexed excerpts only.",
+        "Exact date, historical speaker and earliest verse-specific manuscript remain uncertain; pre-Christian literary setting is well supported.",
+        "Exact witness locations, timing, group membership and direct Psalm 88 or Psalm 38 dependence remain uncertain."
+      ],
+      "key_findings": [
+        "The Hebrew describes divine-caused distancing and revulsion; Luke adds standing and watching.",
+        "The Greek acquaintance and distance vocabulary gives a plausible allusion, while Psalm 38:11 has a closer posture-and-distance parallel.",
+        "MP-104 already uses the exact same Luke 23:49 verse, so the two entries do not provide independent observations.",
+        "John reports people near the cross; different times or groups are possible, but universal distancing is not independently established."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 88",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+88&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 23",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+23&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 38",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+38&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 88:8 describes God causing companions to distance themselves in revulsion and the speaker being confined. Luke 23:49 describes acquaintances and Galilean women standing away from Jesus during the crucifixion account. There is real lexical overlap in Greek, and a scholarly case for allusion, but the action and social meaning are not identical. Psalm 38:11 is already used with the same Gospel verse in MP-104.",
+      "original_language": "Hebrew hirḥaqta is Hiphil perfect second-person masculine singular of rḥq (you have distanced); məyuddāʿay means my acquaintances; the speaker attributes their distancing and revulsion to God, and describes being shut in. The Greek Psalm 87:9 in conventional LXX numbering (English v.8) uses emakrynas and tous gnōstous mou, which share the distance root and acquaintance vocabulary with Luke. Luke 23:49 has heistēkeisan (stood), pantes hoi gnōstoi autō (all his acquaintances) and apo makrothen (at a distance); the feminine plural horōsai (seeing) grammatically agrees with the women, so the precise distribution of the watching action should not be over-specified beyond the narrative. Psalm 88 contains neither a verb of standing nor watching. LXX Psalm 37:12 (English 38:11) combines standing and distance, a closer parallel to Luke's posture phrase. This supports possible multiple intertexts rather than uniquely establishing Psalm 88 as source.",
+      "interpretation": "Psalm 88:8 and v.18 form a recurring complaint about social abandonment. The speaker is repulsive to companions and confined; no one is described as watching an execution. Luke 23:49 contrasts the spectators departing in distress with acquaintances and women standing at a distance. In vv.55–56 the women follow to observe the burial and prepare spices, which suggests ongoing attachment rather than established revulsion. Mark 15:40–41 and Matthew 27:55–56 describe women looking from a distance; Luke includes acquaintances more broadly. Under Markan priority, these accounts need not be independent descriptions. The Scriptura study reports Thornhill's proposed Psalm 88 allusion and considers it relevant to innocent suffering; Cambridge commentary proposes Psalm 38:11. Both are plausible. John 19:25–27 instead locates several women and the beloved disciple near the cross, producing a narrative tension with a universal distance reading. Movement between locations or different moments is possible; the texts do not establish a shared exact instant, so this is not a demonstrated contradiction.",
+      "empirical_verification": "The underlying execution is historically credible. The exact identity, number, distance and conduct of acquaintances are not independently established by the sources consulted. The Gospel traditions attest reported watchers, but shared Synoptic material limits their independence. John's near-cross scene and Luke's distant witnesses do not by themselves establish that all acquaintances were distant throughout the execution. Luke reports the women's continued participation in burial preparations. None of the cited accounts independently establishes that God caused companions to shun Jesus in revulsion.",
+      "logical_analysis": "The claimant transforms a statement of social separation into an observation of physical distance and imports standing and watching from Luke. Spatial distance can accompany isolation, so there is genuine partial resemblance, not no connection. It is not equivalent to the social and causal condition in Psalm 88:8. MP-104 already cites precisely Luke 23:49 for Psalm 38:11; this is the same alleged observation, not a second independently documented event. If Luke draws on either or both psalms, literary shaping of the report would reduce its evidential independence without proving the scene was invented. The claim also overlaps MP-137's whole-psalm assessment and MP-098's abandonment motif.",
+      "counterargument": "A Christian intertextual reading can emphasize the common Greek root for distance, the acquaintances vocabulary and the portrait of a righteous sufferer. The Scriptura article identifies Luke 23:49 as a proposed Psalm 88 echo through Thornhill, and sees Jesus as participating in the psalmist's suffering. Such a connection is more plausible than a mere English-word coincidence. Christian harmonization may also distinguish different groups or moments in John and Luke. Nevertheless, allusion, spiritual solidarity and plausible reconciliation do not demonstrate an independent prior prediction. The Psalm's revulsion and confinement are not reported as the reason for the distance in Luke; the watchers' continued burial involvement is compatible with devotion. The duplicated fulfilment verse remains a shared evidential unit.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The Hebrew describes divine-caused distancing and revulsion; Luke adds standing and watching. MP-104 already uses the exact same Luke 23:49 verse, so the two entries do not provide independent observations.",
+      "source_ids": [
+        "messianic",
+        "ps88_text",
+        "ps88_heb",
+        "ps88_lxx",
+        "ps88_contexts",
+        "ps88_wendland",
+        "ps88_waltke",
+        "ps88_usccb",
+        "ps35_trial",
+        "ps88_lk",
+        "ps88_grlk",
+        "ps88_mk",
+        "ps88_mt",
+        "ps88_jn",
+        "ps38_text",
+        "ps38_lxx",
+        "ps88_cambridge",
+        "ps38_synoptic"
+      ]
+    },
+    "related_claims": [
+      "MP-098",
+      "MP-104",
+      "MP-137"
+    ],
+    "reviewed_on": "2026-12-17"
   },
   {
     "id": "MP-139",
