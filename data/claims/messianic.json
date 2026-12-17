@@ -27165,7 +27165,7 @@
     "source_group": "messianic",
     "source_number": 150,
     "title": "Jesus subjected to mockery",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus subjected to mockery.",
+    "source_claim_summary": "Catalogue row 150 interprets Psalm 109:25 as Jesus' ridicule, citing Matthew 27:39. No row-linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -27179,16 +27179,176 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A39&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The first-person lament describes already experienced reproach; neither the source passage nor its context specifies a future messiah.",
+            "source_ids": [
+              "ps109_text",
+              "ps109_hebrew",
+              "ps109_jenkins"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm and Greek Psalter tradition precede the passion narratives and the purported historical episode; verse-specific manuscript dating has not been independently collated.",
+            "source_ids": [
+              "ps90_septdate",
+              "ps109_lxx",
+              "ps109_synoptic"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The gesture is concrete, but no future referent, occasion or timing is identified in the psalm.",
+            "source_ids": [
+              "ps109_text",
+              "ps109_hebrew"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Ridicule and head-shaking can in principle be observed and tested for a specified person, but the earlier text provides no defined future target.",
+            "source_ids": [
+              "ps109_text",
+              "ps109_matt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The execution and ordinary plausibility of ridicule are credited; the cited specific act by passersby lacks independent confirmation, and the Synoptic parallels are closely related.",
+            "source_ids": [
+              "ps109_matt",
+              "ps109_mark",
+              "ps109_bond",
+              "ps109_synoptic"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Both ridicule and head-shaking correspond to the narrative, but the historical occurrence of the specified gesture is unverified and the earlier speaker is not identified as Jesus.",
+            "source_ids": [
+              "ps109_text",
+              "ps109_matt",
+              "ps109_hebrew"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Head-shaking as contempt occurs in multiple biblical contexts and is not distinctive enough to identify a specific future messiah.",
+            "source_ids": [
+              "ps109_gesture",
+              "ps109_lxxlam",
+              "ps109_lxx22"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Scripture shapes the passion narrative; Psalm 22 and Lamentations have substantial lexical/contextual support, and Mark/Matthew are literarily related. Direct borrowing specifically from Psalm 109 is possible, not established.",
+            "source_ids": [
+              "ps22_combs",
+              "ps109_moffitt_excerpt",
+              "ps109_lxx",
+              "ps109_grmatt",
+              "ps109_synoptic"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-079 includes Matthew 27:39 in its fulfilment citation, exactly the verse used here, so the same gesture cannot serve as two independent outcomes. MP-080 cites the adjacent taunt.",
+            "source_ids": [
+              "ps109_catalog",
+              "ps109_matt",
+              "ps22_combs"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 109",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+109&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 22:7–8; Lamentations 2:15",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22%3A7-8%2CLamentations+2%3A15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 109:25 depicts the speaker's present or experienced humiliation and his opponents' gesture of contempt. Matthew 27:39 depicts passersby insulting Jesus and shaking their heads during the crucifixion. Both mockery and the gesture are explicit, not merely an English translation coincidence. The source does not name Jesus, a future messiah, or crucifixion.",
+      "literary_historical_context": "Psalm 109 is a first-person prayer attributed to David, framed by hostile accusations (vv.1–5), a disputed imprecatory section (vv.6–19), a plea for vindication (vv.20–29) and praise for God's protection of the needy (vv.30–31). Jenkins (2020) discusses the longstanding debate over whether the central imprecation is the petitioner's own curse or quotations of enemies' accusations and curses; the NRSVUE supplies an explicit speech formula absent in the Hebrew. Neither reading changes the first-person speaker's experienced humiliation in v.25. Verse 24 attributes bodily weakness to fasting, and vv.26–31 request rescue and anticipate vindication. None specifies a future execution. The original biographical setting is uncertain. Matthew 27:39–40 follows Mark 15:29–30 very closely, under the usual Markan-priority model (Barton). The surrounding mockery, rescue challenges and temple accusation are embedded within a larger scripturally shaped passion account.",
+      "original_language": "Hebrew hāyîtî is a first-person singular Qal perfect (I have become); ḥerpāh means shame or reproach. The verbs yirʾûnî (they see me) and yənîʿûn (they shake) are imperfect forms describing the recurring response to the speaker; the grammar is not intrinsically a future messianic forecast. The equivalent Greek Psalm 108:25 uses aorists egenḗthēn (became), eídosan (saw), esáleusan (shook), and the plural heads with a possessive pronoun. Matthew 27:39 uses kinountes (from kineō, moving or shaking), not the LXX Psalm 108 verb saleuō. Greek Psalm 21:8 (English Psalm 22:7) instead uses ekinēsan with singular head, while Lamentations 2:15 combines the same kineō root, head plus possessive and the participial expression hoi paraporeuomenoi for passersby, as Matthew does. These are edition-level comparisons; the common gesture is clear but a unique source cannot be established from the shared vocabulary.",
+      "interpretation": "The immediate reading is an afflicted speaker seeking vindication from false accusations. Christian typology can identify Jesus with that righteous sufferer and interpret the later mockery as a recapitulation of Israel's laments. The correspondence is meaningful even if the historical detail also occurred. But the earlier text does not forecast a future messiah and the latter text neither quotes Psalm 109 explicitly nor gives a fulfilment formula at v.39. Psalm 22:7–8 supplies an especially strong surrounding intertext (Combs); Lamentations 2:15 offers a closer match to passersby, the shaking idiom and the temple theme (Moffitt, via excerpt). Psalm 109:25 remains a possible echo among multiple candidates, not an established exclusive source.",
+      "empirical_verification": "The general historical event of Jesus' execution is strongly supported, and the historical plausibility of contempt and public mockery is substantial. The St Andrews Encyclopaedia of Theology discusses ridicule as a characteristic accompaniment of Roman crucifixion and compares Philo's account of mock royal homage to Carabbas. The actual actions of the passersby at Jesus' execution are more specific than the broad fact of crucifixion or general Roman practices. Matthew and Mark provide closely related accounts, not automatically independent attestations of that detail. No independent witness verifying their exact gesture has been identified in this review. A conventional gesture could genuinely have occurred; its presence in a scripturally shaped narrative is not evidence that it was invented.",
+      "logical_analysis": "Three distinctions are essential: (1) the psalm describes humiliation; (2) Matthew reports the same conventional gesture concerning Jesus; (3) the psalm independently predicted that event. The first two are established as textual facts, not the third. Compare 2 Kings 19:21 and its parallel Isaiah 37:22 (Zion toward the Assyrian king), Jeremiah 18:16 (passersby at a ruined land), Lamentations 2:15 (Jerusalem), and Psalm 22:7. The widespread idiom weakens uniqueness without making the correspondence imaginary. MP-079 cites Matthew 27:39–44 for similar gestures, so MP-150's Matthew 27:39 is literally contained in its cited evidence. MP-080 concerns the adjacent rescue taunt (Matthew 27:43), not a second head-shaking event. Neither multiple scriptural verses nor the Mark/Matthew transmission independently multiplies the observed outcomes. Combs recognizes alternative evoked texts including Psalm 108:25 LXX, though he favors Psalm 22 in Mark's surrounding motif sequence. The competing literary-source proposals also illustrate why precise direct borrowing from Psalm 109 must not be asserted.",
+      "counterargument": "The Christian list on Bible.org explicitly pairs the same two verses as prediction and fulfilment, as a fulfilled prediction. One can strengthen that case by noting that the concrete gesture is performed by others, not deliberately enacted by Jesus. A strong canonical argument is that Davidic laments exemplify the unjust suffering and divine vindication culminating in Christ, with the convergence of mockery motifs strengthening a unified portrait; Combs's study shows that reuse of the psalm can carry genuine theological significance. The repeated gesture is indeed matched, and it would not be adequate merely to dismiss it because the event is ordinary. However, the prediction must first identify a future referent, and the specific conduct of spectators needs independent verification. Literary convergence could reflect a historical event described in scriptural language, a common idiom, multiple intertexts, or narrative construction. The canonical reading does not choose between these explanations independently. The Bible.org extract is indexed, not full-page retrieval; the full Moffitt article was not examined.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The match in ridicule and head-shaking is real at the narrative level. Psalm 109:25 describes an already afflicted petitioner, includes no distinct future messianic condition, and MP-150 reuses the same reported gesture already counted in MP-079. Independent confirmation of the specific incident is not established.",
+      "key_findings": [
+        "Psalm 109:25 describes the speaker's own humiliation; neither the Hebrew perfect nor the context specifies a future messiah.",
+        "Matthew 27:39 reports both ridicule and head-shaking, closely paralleling Mark 15:29.",
+        "Psalm 22:7 and Lamentations 2:15 are competing or complementary intertexts; the latter also shares passersby language.",
+        "MP-150's entire fulfilment reference is contained in MP-079's range. The same reported gesture is not a second independent event.",
+        "Historical mockery is plausible; independent confirmation of the precise spectator gesture remains unestablished."
+      ],
+      "open_questions": [
+        "Claimant row, biblical chapters and edition-level Hebrew and Greek consulted directly; no row-linked note or verse-specific manuscript collation.",
+        "Jenkins's indexed PDF summary/introduction, Bible.org extract and Barton's chapter summary consulted; Moffitt's specific argument is via secondary quotation, with publication metadata verified. Entire works not reviewed.",
+        "No independent evidence for the precise gesture or exhaustive study of pre-Christian reception was identified. The precise intertextual origin of the gospel phrase remains uncertain."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps109_catalog",
+        "ps109_text",
+        "ps109_matt",
+        "ps109_mark",
+        "ps109_hebrew",
+        "ps109_lxx",
+        "ps109_lxx22",
+        "ps109_lxxlam",
+        "ps109_grmatt",
+        "ps109_jenkins",
+        "ps109_moffitt",
+        "ps109_moffitt_excerpt",
+        "ps109_bond",
+        "ps109_apology",
+        "ps109_synoptic",
+        "ps109_gesture",
+        "ps22_combs",
+        "ps22_berkovitz",
+        "ps90_septdate"
+      ]
+    },
+    "related_claims": [
+      "MP-076",
+      "MP-077",
+      "MP-079",
+      "MP-080",
+      "MP-148"
+    ],
+    "reviewed_on": "2026-12-17"
   },
   {
     "id": "MP-151",
