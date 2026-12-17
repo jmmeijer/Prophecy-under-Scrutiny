@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-145",
+  "figures": [
+    {
+      "id": "mp-145-quotation-vs-protection",
+      "section": "logical_analysis",
+      "title": "A promise, a quotation and an unperformed test",
+      "caption": "The catalogue claims the text was used in temptation. That is a genuine literary correspondence, but the psalm does not predict its later quotation. The proposed test is not carried out.",
+      "description": "Compare the promise in Psalm 91 with the Gospel quotation, response and reported outcome. Distinguishes textual facts from historical or supernatural verification.",
+      "source_ids": [
+        "ps91_text",
+        "ps91_lxx",
+        "ps91_luke",
+        "ps91_matt",
+        "ps91_mark",
+        "ps91_deut",
+        "ps91_sloan"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Text or narrative element",
+        "What is stated",
+        "Evidential distinction"
+      ],
+      "rows": [
+        [
+          "Psalm 91:11–12",
+          "God commissions angels to protect the trusting person",
+          "General assurance; no predicted temptation or quotation"
+        ],
+        [
+          "Luke 4:9–11",
+          "Devil quotes the assurance while proposing a jump",
+          "Explicit quotation; historical utterance unverified"
+        ],
+        [
+          "Luke 4:12–13",
+          "Jesus refuses to test God; devil departs",
+          "Proposed jump not attempted; no test result"
+        ],
+        [
+          "Matthew 4:11 / Mark 1:13",
+          "Angels attend Jesus",
+          "Broader protection motif, not rescue from a fall"
+        ],
+        [
+          "Catalogue inference",
+          "Messianic application counted as fulfilment",
+          "Application and prior predictive intent are distinct"
+        ]
+      ]
+    }
+  ]
+}

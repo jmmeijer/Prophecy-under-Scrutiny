@@ -26246,7 +26246,7 @@
     "source_group": "messianic",
     "source_number": 145,
     "title": "Psalm applied to Jesus during his temptation",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Psalm applied to Jesus during his temptation.",
+    "source_claim_summary": "Catalogue row 145 presents Psalm 91:11–12 as messianically identified and used in tempting Christ, citing Luke 4:10–11. The claimed correspondence is the use of scripture, not expressly an angelic rescue. No linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -26260,16 +26260,185 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+4%3A10%2C+11&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "literary_shaping_of_fulfilment",
+        "non_distinctive_prediction",
+        "possibility_actuality_conflation",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Psalm 91 contains prospective assurances of protection to a person taking refuge in God, but no forecast of a future messiah being tempted or of a future quotation. A Christian messianic reading is a distinct interpretive step.",
+            "source_ids": [
+              "ps91_text",
+              "ps91_h11",
+              "ps91_h12",
+              "ps91_sloan",
+              "ps91_jenkins"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to the pre-Christian Greek Psalter tradition. Its textual priority to the Gospel attribution is well supported; the 50–68 CE 11Q11 manuscript illustrates reception, not a manuscript demonstrably copied before the alleged temptation.",
+            "source_ids": [
+              "ps91_lxx",
+              "ps91_reception",
+              "ps91_q"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Angelically mediated protection is described, but the beneficiary is characterized by trust rather than identified as Jesus. No devil, temple jump, testing dialogue or specific date is predicted.",
+            "source_ids": [
+              "ps91_text",
+              "ps91_h11",
+              "ps91_h12",
+              "ps91_luke"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Physical injury and rescue would in principle be observable, but the psalm does not specify a particular test or measurable deadline, and the quoted proposal is refused. No independent operational criterion distinguishes divine rescue from other safety outcomes.",
+            "source_ids": [
+              "ps91_text",
+              "ps91_luke",
+              "ps91_deut",
+              "ps91_sloan"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke and Matthew undeniably contain the Psalm quotation, a positive textual finding. The historical claim that Satan uttered it to Jesus is not independently verified; Mark reports testing without dialogue. No temple-fall rescue occurs in these accounts.",
+            "source_ids": [
+              "ps91_luke",
+              "ps91_matt",
+              "ps91_mark"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The cited verses closely reproduce the earlier protection language; they establish a literary quotation at narrative level. The original psalm does not describe temptation or quotation, and the narrative does not report the proposed jump and rescue. Quotation is not the promised outcome.",
+            "source_ids": [
+              "ps91_text",
+              "ps91_lxx",
+              "ps91_luke",
+              "ps91_matt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A writer or speaker citing an available psalm is an ordinary culturally intelligible event, not a distinctive realization of a prior forecast. Jewish anti-demonic use explains the relevance of Psalm 91 to the narrative.",
+            "source_ids": [
+              "ps91_q",
+              "ps91_jenkins",
+              "ps91_luke",
+              "ps91_sloan"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The Gospel explicitly marks the words as scripture, establishing literary dependence of the quotation. The relationship between the Gospel accounts and the historical origin of the dialogue are separate questions; no independent record confirms the attributed utterance.",
+            "source_ids": [
+              "ps91_lxx",
+              "ps91_luke",
+              "ps91_matt",
+              "ps91_mark"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue credits scriptural use rather than the psalm's promised protection. Counting the unperformed proposed test as successful, or the same narrative in multiple Gospels as independent observations, would not establish predictive fulfilment. The Christian contextual reading remains possible without establishing the claim.",
+            "source_ids": [
+              "ps91_text",
+              "ps91_luke",
+              "ps91_matt",
+              "ps91_sloan"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "literary_historical_context": "Psalm 91 is a song of trust and divine protection, with shifts between the voice of the worshipper, assurances addressed to a protected person and divine speech in vv.14–16. It speaks of dangers such as disease, night terrors, violence and dangerous creatures. The original setting and date are debated; Jenkins proposes a plague-protection origin and describes later anti-demonic use. The Greek Psalter (Psalm 90 in its numbering) belongs to a pre-Christian translation tradition. Psalm 91's presence in 11Q11 with anti-demonic compositions is strong evidence for Jewish reception around the Second Temple era; the manuscript is dated 50–68 CE in the Oxford Handbook account and cannot by itself prove a pre-Jesus specifically messianic interpretation. Luke 4 follows the baptism and genealogy, emphasizes sonship, and frames the testing with scriptural dialogue. Matthew gives a parallel narrative with different ordering; Mark 1:12–13 briefly reports testing and angelic service but no quoted exchange.",
+      "open_questions": [
+        "Claimant row 145 directly inspected; it explicitly claims messianic identification and use in temptation, not an actual angelic rescue.",
+        "NRSVUE contextual chapters retrieved; Hebrew edition-level texts and indexed Greek edition/interlinear consulted, not manuscript collation.",
+        "Sloan's author-uploaded HTML article sections consulted, including the messianic argument and conclusion. Jenkins publisher abstracts and Oxford Handbook indexed section consulted; full chapters not read.",
+        "Whether a particular form of messianic interpretation predates Jesus is unresolved; evidence for anti-demonic use is not equivalent to a specifically messianic prediction.",
+        "No independent source was identified verifying the dialogue as historical or the proposed rescue as an event."
+      ],
+      "key_findings": [
+        "Psalm 91 promises protection to a person who trusts God, not a future quotation or temptation episode.",
+        "Luke and Matthew undeniably quote the psalm; this is genuine textual correspondence and is not denied.",
+        "Luke preserves the purpose of guarding but omits the phrase in all your ways; Matthew omits the guarding clause altogether. The omission does not by itself establish dishonest intent.",
+        "Jesus rejects the proposed test by invoking Deuteronomy 6:16; no jump or angelic rescue from a fall is reported.",
+        "Jewish anti-demonic reception and a serious canonical messianic reading explain the relevance of this passage without proving prior predictive intent."
+      ],
+      "biblical_context": [
+        {
+          "reference": "Psalm 91",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+91&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 4",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+4&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 4",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+4&version=NRSVUE"
+        },
+        {
+          "reference": "Deuteronomy 6",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+6&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 1",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 91:11–12 assures the protected person that God will command angels to guard and support them against injury. The catalogue claims that the passage is messianic and used to tempt Christ. In Luke 4:9–12 the devil challenges Jesus' divine sonship through a proposed demonstration of protection, quoting the two verses; Jesus refuses by appealing to the prohibition on testing God. Matthew 4 parallels the exchange and later describes angels serving Jesus, while Mark's condensed version mentions angels without quoting the psalm or describing the temple proposal.",
+      "original_language": "Hebrew yəṣawweh is a Piel imperfect of ṣwh (command), malʾāḵāw denotes his messengers/angels, lišmorkā expresses guarding the second-person beneficiary, and bəḵol dərāḵeḵā means in all your ways. Yiśśāʾūnəḵā denotes lifting or carrying the beneficiary, followed by pen to indicate avoidance of injury. These future-oriented assurances do not specify an act of temptation. Greek Psalm 90:11 uses enteleitai peri sou and tou diaphylaxai se en pasais tais hodois sou. Luke reproduces the guarding purpose without the final all-your-ways phrase, and v.11 closely follows the next verse; Matthew 4:6 abbreviates further. The Greek scripture introduction in Luke identifies a quotation, not an assertion that the psalm predicted the quotation. Textual abbreviation is evident; the narrator's or quoted speaker's reason for omission is not independently established.",
+      "interpretation": "The protection promise is addressed to one who takes refuge in God and is not limited by its wording to one future messiah. Jenkins documents a tradition of anti-demonic application, making the selection of Psalm 91 in a confrontation with the devil especially apt. Sloan argues that Psalm 91 may have a particular messianic significance in light of its canonical position, royal hope and related eschatological texts. He also argues that the promise should not be read as a guarantee against every instance of earthly harm and that using scripture to induce disobedience subverts its purpose. This is a credible Christian reading of the narrative: even the tempter may recognize a text's relevance while trying to manipulate its use. It does not show that the original psalm foretold someone quoting it at a temple or that it uniquely identified Jesus. The distinction between an originally prospective general assurance and a specific prediction is essential.",
+      "empirical_verification": "The existence of the quotation in Luke and Matthew is independently checkable as a textual fact; there is no uncertainty about this narrow correspondence. The historical occurrence of a conversation with Satan, however, is not independently established by those literary texts. Mark supplies no quoted dialogue. The proposed jump is refused in Luke and Matthew. Matthew 4:11 and Mark 1:13 describe angelic service, which is relevant to broader Christian protection theology but is not a rescue from the proposed fall and is not independently verified. Therefore the exact promised action is not reported as taking place in the proposed test. This is not a falsification of Psalm 91 through a failed jump, because no jump occurs; it is a failure to demonstrate the claimed predictive fulfilment. An unrestricted promise of immunity would face tension with Jesus' subsequent suffering, but the Christian interpretation that protection is not absolute or is ultimately eschatological must be addressed on its own terms.",
+      "logical_analysis": "Separate four levels: (1) the psalm gives an assurance of divine protection, (2) Luke's text quotes that assurance, (3) the attributed dialogue occurred historically, and (4) the earlier text specifically predicted the later event. Only the first two are established directly by comparing the documents. The catalogue actually claims messianic identification and use in temptation, so it would be a straw man to insist that its wording expressly claims a completed fall and rescue. Nevertheless the quoted content does not predict its later quotation; the actual rescue is the proposed outcome of the quoted promise, not what Luke reports. A later author can select an earlier text precisely because it is relevant to the scene. The direct literary dependence of the quotation is certain; the origin of the event or dialogue and the relationship between the Gospel narratives remain separate. The conditional proposal in Luke is not carried out, so neither successful rescue nor failed rescue can be inferred. Even if the historical dialogue were granted, someone quoting a known text would not establish that the text predicted that conversation. Likewise, the messianic use of a broadly applicable text cannot independently prove messianic identification.",
+      "counterargument": "A strong Christian response is that the messianic era realizes scripture at a deeper level, that Psalm 91 applies especially to the Son of God, and that the temptation narrative dramatizes the difference between faithful trust and presumptuous testing. Sloan's article defends this contextual and canonical relevance, with the anti-demonic reception adding historical plausibility to the selection of the psalm. Angelic service in Matthew and Mark may be seen as a broader realization of divine care, and eschatological deliverance can coexist with earthly suffering. Such readings deserve credit as theology and literary interpretation. They do not establish that the psalm announced a specific future testing episode, that the attributed words were spoken historically, or that a rescue from the proposed fall occurred. The standard does not require dismissing theological application; it requires evidence of a prior, independently constrained prediction and its fulfilment.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The exact catalogue claim of messianic application and scriptural quotation is credited at the textual level. Psalm 91 contains genuine assurances of protection but no specified future temptation or quotation. The historical dialogue and supernatural protection remain unverified, and the proposed fall is not attempted. The narrative's theological and literary coherence is not independent proof of predictive foreknowledge.",
+      "source_ids": [
+        "messianic",
+        "ps91_catalog",
+        "ps91_text",
+        "ps91_luke",
+        "ps91_matt",
+        "ps91_deut",
+        "ps91_mark",
+        "ps91_h11",
+        "ps91_h12",
+        "ps91_lxx",
+        "ps91_grlk",
+        "ps91_usccb",
+        "ps91_sloan",
+        "ps91_jenkins",
+        "ps91_jenkins_christ",
+        "ps91_q",
+        "ps91_reception"
+      ]
+    },
+    "related_claims": [
+      "MP-105",
+      "MP-139",
+      "MP-144"
+    ],
+    "reviewed_on": "2026-12-17"
   },
   {
     "id": "MP-146",
