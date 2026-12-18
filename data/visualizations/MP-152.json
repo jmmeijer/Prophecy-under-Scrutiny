@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-152",
+  "figures": [
+    {
+      "id": "mp152-royal-victory-stages",
+      "section": "interpretation",
+      "type": "comparison",
+      "title": "Enthronement and victory are separate claims",
+      "caption": "Smith and Vaillancourt's Christian reading separates stages of the royal oracle. The interval is unspecified; final victory is future on this reading, not a demonstrated failure or success.",
+      "description": "Distinguish the text's material components, the Christian claim and the state of historical verification.",
+      "source_ids": [
+        "ps110_text",
+        "ps110_smith",
+        "ps110_mark16",
+        "ps110_acts",
+        "ps110_cor"
+      ],
+      "columns": [
+        "Stage",
+        "Text / Christian claim",
+        "Evidential status"
+      ],
+      "rows": [
+        [
+          "Invitation to sit at God's right hand",
+          "Psalm 110:1; Mark 16:19 reports heavenly session",
+          "Reported; heavenly location not independently verified."
+        ],
+        [
+          "Interval of rule",
+          "Psalm 110:2; Paul depicts Christ reigning",
+          "Theological interpretation; no specified interval."
+        ],
+        [
+          "Final subjugation",
+          "Psalm 110:1, 5–6; 1 Corinthians 15:25–26",
+          "Anticipated; no completion established."
+        ]
+      ]
+    }
+  ]
+}

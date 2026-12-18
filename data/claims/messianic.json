@@ -8968,12 +8968,15 @@
           },
           "E3": {
             "status": "not_satisfied",
-            "reason": "The original Solomon context, later Jewish messianic reception, Christian reinterpretation and overlapping source accounts offer ordinary explanations for the correspondence. No independent evidence establishes the specifically Jesus-identifying fulfillment as supernatural foreknowledge.",
+            "reason": "The original Solomon context, later Jewish messianic reception, Christian reinterpretation and overlapping source accounts offer ordinary explanations for the correspondence. No independent evidence establishes the specifically Jesus-identifying fulfillment as supernatural foreknowledge. The Psalm 110 riddle (MP-151/153) further shows why the messianic title and its interpretation cannot serve as independent genealogical verification; it is not proof of non-descent.",
             "source_ids": [
               "dc_solomon",
               "dc_4q174",
               "dc_knoppers",
-              "dc_matthew"
+              "dc_matthew",
+              "ps110_matt",
+              "ps110_botner",
+              "ps110_nabre"
             ]
           }
         }
@@ -8987,7 +8990,8 @@
         "Legal adoption and Marian ancestry are proposed harmonizations, not independently established facts. Friedeman contests Levin's view of adoption; the full response was not available.",
         "Jeconiah's royal restriction in Jeremiah 22 complicates Matthew's line; Haggai's signet imagery may revise it, so it is not an uncontested disqualification.",
         "Matthew 1:1 states ancestry, and 1:2–16 presents Joseph's genealogy; the narrative then excludes biological paternity. Neither the designation nor the list establishes the relevant physical ancestry independently.",
-        "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed."
+        "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed.",
+        "The Psalm 110 riddle qualifies the use of Davidic titles as evidence: neither an explicit denial nor independent verification of biological lineage (MP-151/153)."
       ],
       "biblical_context": [
         {
@@ -9029,6 +9033,14 @@
         {
           "reference": "Haggai 2:20–23",
           "url": "https://www.biblegateway.com/passage/?search=Haggai%202%3A20%E2%80%9323&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 22:41–46 (see also MP-151/153)",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+22&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 110",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+110&version=NRSVUE"
         }
       ],
       "text_summary": "2 Samuel 7:12 promises David a successor from his bodily offspring after his death. The claimant cites Matthew 1:1's Davidic designation.",
@@ -9036,7 +9048,7 @@
       "original_language": "The Hebrew expression in 2 Samuel 7:12 uses zeraʿ (seed/offspring) with bodily origin; 1 Chronicles 17:11 specifies one of David's sons. In context the language refers to physical descent and direct succession, not an abstract title. Greek genealogical usage need not imply a modern civil register; legal and biological ancestry are distinct.",
       "interpretation": "Matthew 1:1 states ancestry, and 1:2–16 presents Joseph's genealogy; the narrative then excludes biological paternity. Neither the designation nor the list establishes the relevant physical ancestry independently. The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed.",
       "empirical_verification": "Ancestry could be verified in principle by reliable independent records, but none establishes Jesus' biological descent from David here. The Gospels and Paul are evidence for Christian belief and lineage attribution; the discrepancies do not prove he could not have had Davidic ancestry.",
-      "logical_analysis": "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed. The argument must distinguish possibility from proof: even an established ancient adoption custom does not prove a specific adoption, inheritance of a royal right or biological descent. Harmonizations that add an unnamed maternal line or alternate paternity need independent support. A title or assertion is not its own verification.",
+      "logical_analysis": "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed. The argument must distinguish possibility from proof: even an established ancient adoption custom does not prove a specific adoption, inheritance of a royal right or biological descent. Harmonizations that add an unnamed maternal line or alternate paternity need independent support. A title or assertion is not its own verification.\n\nAdditional cross-reference (Psalm 110, MP-151/153): Matthew 22:41–46 reports the Pharisees stating the conventional Davidic expectation and Jesus challenging how David's lord can be his son; parallels in Mark 12:35–37 and Luke 20:41–44 do not resolve the riddle. The psalm's original royal court reading identifies an unnamed poet addressing the king, possibly David himself, not necessarily David speaking about his descendant (NABRE and NET notes). Hebrew YHWH and adoni (my lord) are distinct expressions; the LXX uses the same kyrios lemma but preserves distinct speaker/addressee roles. The translation can facilitate later theological interpretation, but the question remains possible in Hebrew if Davidic authorship and a messianic addressee are assumed. The Christian response (Botner; NET Mark note; Smith and Vaillancourt) is that the descendant can also outrank David; Matthew 1:1, Mark 10:47 and Romans 1:3 support the existence of Davidic identification in early Christian tradition. The riddle is neither categorical denial nor proof of biological descent. It cannot resolve the genealogy problems; it supplies no independent lineage evidence.",
       "counterargument": "Christian harmonizations include legal fatherhood or adoption by Joseph, a maternal genealogy attributed to Luke, and levirate marriage or legal/biological dual paternity (Julius Africanus, discussed by Guignard). Levin argues that Jewish legal adoption was unavailable and proposes Roman legal background; Friedeman's 2020 abstract directly challenges this, arguing early Judaism recognized adoption. The full response was not accessible, so its detailed evidence is not assessed. Even if adoption existed, the historical act, its royal succession effect and its equivalence to physical ancestry are separate questions. Matthew's naming of the child and the Davidic title given to Joseph make a legal-literary reading plausible; no explicit adoption procedure or independent evidence of its dynastic effect is supplied. Luke never says Heli was Mary's father. The harmonizations are possible explanations, not demonstrated reconciliations. A maternal Davidic line remains possible but not established. Haggai's reversal reading is a genuine counterargument to a blanket Jeconiah disqualification.",
       "conclusion": "The original covenant is a dynastic promise with Solomon as immediate named recipient; ancient Jewish messianic reception is acknowledged. Matthew reports the correct broad ancestry category, but the cited assertion and Joseph's genealogical line do not establish the physical descent promised in the oracle. The specifically Christian application remains an interpretive extension whose fulfillment and independent evidential value are not established.",
       "source_ids": [
@@ -9058,7 +9070,19 @@
         "dc_marian",
         "dc_jeremiah",
         "dc_haggai",
-        "dc_haggai_study"
+        "dc_haggai_study",
+        "ps110_text",
+        "ps110_matt",
+        "ps110_mark",
+        "ps110_luke",
+        "ps110_heb",
+        "ps110_lxx",
+        "ps110_nabre",
+        "ps110_net",
+        "ps110_botner",
+        "ps110_netmark",
+        "ps110_smith",
+        "ps110_mark10"
       ],
       "open_questions": [
         "Friedeman's full article was not accessible; the publisher abstract is used for his thesis only. Guignard's institutional abstract was consulted, not the full critical edition. Further primary evidence for ancient royal adoption and the actual genealogies would be needed.",
@@ -9073,7 +9097,9 @@
       "MP-054",
       "MP-056",
       "MP-057",
-      "MP-058"
+      "MP-058",
+      "MP-151",
+      "MP-153"
     ],
     "reviewed_on": "2026-12-10"
   },
@@ -9629,13 +9655,16 @@
           },
           "E3": {
             "status": "not_satisfied",
-            "reason": "The original Solomon context, later Jewish messianic reception, Christian reinterpretation and overlapping source accounts offer ordinary explanations for the correspondence. No independent evidence establishes the specifically Jesus-identifying fulfillment as supernatural foreknowledge.",
+            "reason": "The original Solomon context, later Jewish messianic reception, Christian reinterpretation and overlapping source accounts offer ordinary explanations for the correspondence. No independent evidence establishes the specifically Jesus-identifying fulfillment as supernatural foreknowledge. The Psalm 110 riddle (MP-151/153) further shows why the messianic title and its interpretation cannot serve as independent genealogical verification; it is not proof of non-descent.",
             "source_ids": [
               "dc_solomon",
               "dc_4q174",
               "dc_knoppers",
               "dc_luke_genealogy",
-              "dc_revelation"
+              "dc_revelation",
+              "ps110_matt",
+              "ps110_botner",
+              "ps110_nabre"
             ]
           }
         }
@@ -9648,7 +9677,8 @@
         "The political Davidic monarchy ended around 587/586 BCE; Psalm 89 voices the crisis and Chronicles also includes obedience conditions.",
         "Solomon built the physical temple. John's bodily temple metaphor and heavenly or future kingship are possible theological readings, not the same empirically verified outcome.",
         "Luke 3:31 and Revelation 22:16 concern ancestry or Davidic identity; neither describes uninterrupted dynastic reign. The continued existence of descendants does not entail continuation of the monarchy. The separate genealogy limitations in MP-051/056 also apply.",
-        "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed."
+        "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed.",
+        "The Psalm 110 riddle qualifies the use of Davidic titles as evidence: neither an explicit denial nor independent verification of biological lineage (MP-151/153)."
       ],
       "biblical_context": [
         {
@@ -9690,6 +9720,14 @@
         {
           "reference": "2 Chronicles 7:17–22",
           "url": "https://www.biblegateway.com/passage/?search=2%20Chronicles%207%3A17%E2%80%9322&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 22:41–46 (see also MP-151/153)",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+22&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 110",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+110&version=NRSVUE"
         }
       ],
       "text_summary": "2 Samuel 7:16 promises enduring house, kingdom and throne. The claimant cites Luke 3:31 and Revelation 22:16, which identify Jesus with David's lineage.",
@@ -9697,7 +9735,7 @@
       "original_language": "Hebrew bayit (house) functions in the oracle for both temple and dynasty; kisseʾ denotes throne and ʿolam expresses enduring or perpetual duration in context. The phrase does not by itself specify heavenly government; God's house in Chronicles and David's house in Samuel must be read within the respective accounts.",
       "interpretation": "Luke 3:31 and Revelation 22:16 concern ancestry or Davidic identity; neither describes uninterrupted dynastic reign. The continued existence of descendants does not entail continuation of the monarchy. The separate genealogy limitations in MP-051/056 also apply. The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed.",
       "empirical_verification": "The existence and interruption of a political monarchy are historically testable. The New Testament declarations of eternal or future reign do not independently verify it, and a finite observation cannot prove endless duration. The bodily temple analogy requires an independently established resurrection and a justified semantic transfer.",
-      "logical_analysis": "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed. Selecting throne language while omitting the original temple-building role, historical interruption or obedience conditions risks selective correspondence. A claim of descent is not a claim of actual reign; changing political continuity to heavenly sovereignty changes the criterion being tested.",
+      "logical_analysis": "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed. Selecting throne language while omitting the original temple-building role, historical interruption or obedience conditions risks selective correspondence. A claim of descent is not a claim of actual reign; changing political continuity to heavenly sovereignty changes the criterion being tested.\n\nAdditional cross-reference (Psalm 110, MP-151/153): Matthew 22:41–46 reports the Pharisees stating the conventional Davidic expectation and Jesus challenging how David's lord can be his son; parallels in Mark 12:35–37 and Luke 20:41–44 do not resolve the riddle. The psalm's original royal court reading identifies an unnamed poet addressing the king, possibly David himself, not necessarily David speaking about his descendant (NABRE and NET notes). Hebrew YHWH and adoni (my lord) are distinct expressions; the LXX uses the same kyrios lemma but preserves distinct speaker/addressee roles. The translation can facilitate later theological interpretation, but the question remains possible in Hebrew if Davidic authorship and a messianic addressee are assumed. The Christian response (Botner; NET Mark note; Smith and Vaillancourt) is that the descendant can also outrank David; Matthew 1:1, Mark 10:47 and Romans 1:3 support the existence of Davidic identification in early Christian tradition. The riddle is neither categorical denial nor proof of biological descent. It cannot resolve the genealogy problems; it supplies no independent lineage evidence. An asserted lineage also cannot establish continuity of royal office.",
       "counterargument": "A Christian canonical reading can understand Solomon as the initial realization and Jesus as the ultimate Davidic ruler, whose reign is heavenly or will be manifest at a future return. The ancient messianic reception in 4Q174 makes the general future expectation more than a purely Christian invention. One can also understand God's house spiritually, including the resurrected Jesus (John 2:21). Such readings require distinguishing dynastic continuity from restoration, and an observable political kingdom from heavenly or future sovereignty. They do not independently verify that Jesus now occupies David's throne or that the original temple-building referent was Jesus.",
       "conclusion": "The original covenant is a dynastic promise with Solomon as immediate named recipient; ancient Jewish messianic reception is acknowledged. The alleged fulfillments address Davidic identification, not the duration or continuity of his dynasty's rule. The specifically Christian application remains an interpretive extension whose fulfillment and independent evidential value are not established.",
       "source_ids": [
@@ -9716,7 +9754,21 @@
         "dc_john",
         "dc_luke1",
         "dc_luke_genealogy",
-        "dc_revelation"
+        "dc_revelation",
+        "ps110_text",
+        "ps110_matt",
+        "ps110_mark",
+        "ps110_luke",
+        "ps110_heb",
+        "ps110_lxx",
+        "ps110_nabre",
+        "ps110_net",
+        "ps110_botner",
+        "ps110_netmark",
+        "ps110_smith",
+        "ps110_mark10",
+        "dc_matthew",
+        "dc_romans"
       ],
       "open_questions": [
         "The exact literary history of the covenant and the intended scope of perpetual or conditional kingship remain debated.",
@@ -9731,7 +9783,9 @@
       "MP-053",
       "MP-056",
       "MP-057",
-      "MP-058"
+      "MP-058",
+      "MP-151",
+      "MP-153"
     ],
     "reviewed_on": "2026-12-10"
   },
@@ -10096,13 +10150,16 @@
           },
           "E3": {
             "status": "not_satisfied",
-            "reason": "The original Solomon context, later Jewish messianic reception, Christian reinterpretation and overlapping source accounts offer ordinary explanations for the correspondence. No independent evidence establishes the specifically Jesus-identifying fulfillment as supernatural foreknowledge.",
+            "reason": "The original Solomon context, later Jewish messianic reception, Christian reinterpretation and overlapping source accounts offer ordinary explanations for the correspondence. No independent evidence establishes the specifically Jesus-identifying fulfillment as supernatural foreknowledge. The Psalm 110 riddle (MP-151/153) further shows why the messianic title and its interpretation cannot serve as independent genealogical verification; it is not proof of non-descent.",
             "source_ids": [
               "dc_solomon",
               "dc_4q174",
               "dc_knoppers",
               "dc_matthew",
-              "dc_matthew9"
+              "dc_matthew9",
+              "ps110_matt",
+              "ps110_botner",
+              "ps110_nabre"
             ]
           }
         }
@@ -10116,7 +10173,8 @@
         "Legal adoption and Marian ancestry are proposed harmonizations, not independently established facts. Friedeman contests Levin's view of adoption; the full response was not available.",
         "Jeconiah's royal restriction in Jeremiah 22 complicates Matthew's line; Haggai's signet imagery may revise it, so it is not an uncontested disqualification.",
         "Chronicles makes the immediate son relationship particularly clear. Matthew 9:27 reports the blind men's royal acclamation, not a second genealogical source. Matthew 1:1 repeats the evidence already used in MP-051.",
-        "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed."
+        "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed.",
+        "The Psalm 110 riddle qualifies the use of Davidic titles as evidence: neither an explicit denial nor independent verification of biological lineage (MP-151/153)."
       ],
       "biblical_context": [
         {
@@ -10162,6 +10220,14 @@
         {
           "reference": "Haggai 2:20–23",
           "url": "https://www.biblegateway.com/passage/?search=Haggai%202%3A20%E2%80%9323&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 22:41–46 (see also MP-151/153)",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+22&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 110",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+110&version=NRSVUE"
         }
       ],
       "text_summary": "1 Chronicles 17:11 promises one of David's own sons as successor. The claimant cites Matthew 1:1 and the address to Jesus as Son of David in 9:27.",
@@ -10169,7 +10235,7 @@
       "original_language": "The Hebrew expression in 2 Samuel 7:12 uses zeraʿ (seed/offspring) with bodily origin; 1 Chronicles 17:11 specifies one of David's sons. In context the language refers to physical descent and direct succession, not an abstract title. Greek genealogical usage need not imply a modern civil register; legal and biological ancestry are distinct.",
       "interpretation": "Chronicles makes the immediate son relationship particularly clear. Matthew 9:27 reports the blind men's royal acclamation, not a second genealogical source. Matthew 1:1 repeats the evidence already used in MP-051. The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed.",
       "empirical_verification": "Ancestry could be verified in principle by reliable independent records, but none establishes Jesus' biological descent from David here. The Gospels and Paul are evidence for Christian belief and lineage attribution; the discrepancies do not prove he could not have had Davidic ancestry.",
-      "logical_analysis": "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed. The argument must distinguish possibility from proof: even an established ancient adoption custom does not prove a specific adoption, inheritance of a royal right or biological descent. Harmonizations that add an unnamed maternal line or alternate paternity need independent support. A title or assertion is not its own verification.",
+      "logical_analysis": "The inventory divides one covenant and its parallel retelling into seven entries. MP-051/056 overlap in descent, MP-052/054/057 in kingdom and throne, and MP-053/058 in royal sonship. Distinct dimensions can be evaluated separately but the parallel retellings and correlated outcomes are not seven independent predictions. No statistical independence is assumed. The argument must distinguish possibility from proof: even an established ancient adoption custom does not prove a specific adoption, inheritance of a royal right or biological descent. Harmonizations that add an unnamed maternal line or alternate paternity need independent support. A title or assertion is not its own verification.\n\nAdditional cross-reference (Psalm 110, MP-151/153): Matthew 22:41–46 reports the Pharisees stating the conventional Davidic expectation and Jesus challenging how David's lord can be his son; parallels in Mark 12:35–37 and Luke 20:41–44 do not resolve the riddle. The psalm's original royal court reading identifies an unnamed poet addressing the king, possibly David himself, not necessarily David speaking about his descendant (NABRE and NET notes). Hebrew YHWH and adoni (my lord) are distinct expressions; the LXX uses the same kyrios lemma but preserves distinct speaker/addressee roles. The translation can facilitate later theological interpretation, but the question remains possible in Hebrew if Davidic authorship and a messianic addressee are assumed. The Christian response (Botner; NET Mark note; Smith and Vaillancourt) is that the descendant can also outrank David; Matthew 1:1, Mark 10:47 and Romans 1:3 support the existence of Davidic identification in early Christian tradition. The riddle is neither categorical denial nor proof of biological descent. It cannot resolve the genealogy problems; it supplies no independent lineage evidence.",
       "counterargument": "Christian harmonizations include legal fatherhood or adoption by Joseph, a maternal genealogy attributed to Luke, and levirate marriage or legal/biological dual paternity (Julius Africanus, discussed by Guignard). Levin argues that Jewish legal adoption was unavailable and proposes Roman legal background; Friedeman's 2020 abstract directly challenges this, arguing early Judaism recognized adoption. The full response was not accessible, so its detailed evidence is not assessed. Even if adoption existed, the historical act, its royal succession effect and its equivalence to physical ancestry are separate questions. Matthew's naming of the child and the Davidic title given to Joseph make a legal-literary reading plausible; no explicit adoption procedure or independent evidence of its dynastic effect is supplied. Luke never says Heli was Mary's father. The harmonizations are possible explanations, not demonstrated reconciliations. A maternal Davidic line remains possible but not established. Haggai's reversal reading is a genuine counterargument to a blanket Jeconiah disqualification.",
       "conclusion": "The original covenant is a dynastic promise with Solomon as immediate named recipient; ancient Jewish messianic reception is acknowledged. Matthew's title and acclamation fit a Davidic identity at the level of assertion; neither shows that Jesus was David's direct son or independently verifies biological descent. The specifically Christian application remains an interpretive extension whose fulfillment and independent evidential value are not established.",
       "source_ids": [
@@ -10192,7 +10258,19 @@
         "dc_jeremiah",
         "dc_haggai",
         "dc_haggai_study",
-        "dc_matthew9"
+        "dc_matthew9",
+        "ps110_text",
+        "ps110_matt",
+        "ps110_mark",
+        "ps110_luke",
+        "ps110_heb",
+        "ps110_lxx",
+        "ps110_nabre",
+        "ps110_net",
+        "ps110_botner",
+        "ps110_netmark",
+        "ps110_smith",
+        "ps110_mark10"
       ],
       "open_questions": [
         "Friedeman's full article was not accessible; the publisher abstract is used for his thesis only. Guignard's institutional abstract was consulted, not the full critical edition. Further primary evidence for ancient royal adoption and the actual genealogies would be needed.",
@@ -10207,7 +10285,9 @@
       "MP-053",
       "MP-054",
       "MP-057",
-      "MP-058"
+      "MP-058",
+      "MP-151",
+      "MP-153"
     ],
     "reviewed_on": "2026-12-10"
   },
@@ -27355,7 +27435,7 @@
     "source_group": "messianic",
     "source_number": 151,
     "title": "Jesus as David's descendant",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus as David's descendant.",
+    "source_claim_summary": "Catalogue row 151 claims that Psalm 110:1 predicts the Messiah as David's son, citing Matthew 22:42–43. No row-linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -27369,23 +27449,204 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+22%3A42-43&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "An oracle of royal victory is prospective, but v.1 does not expressly forecast Davidic descent. Canonical Davidic reading requires the superscription and broader covenant to supply the identification.",
+            "source_ids": [
+              "ps110_text",
+              "ps110_nabre",
+              "ps110_smith"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm and Greek Psalter tradition precede the Christian narratives; verse-specific manuscript dating and original author are not independently established.",
+            "source_ids": [
+              "ps110_lxx",
+              "ps90_septdate"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No genealogical relationship between speaker and addressee is specified. The title alone describes rank.",
+            "source_ids": [
+              "ps110_heb",
+              "ps110_nabre",
+              "ps110_smith"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A specified claim of physical Davidic ancestry is in principle testable by reliable genealogical evidence, even though the psalm does not specify it and relevant records are unavailable.",
+            "source_ids": [
+              "dc_samuel",
+              "dc_matthew",
+              "dc_luke_genealogy"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Pharisees' reported answer and early Christian Davidic identity claims are not independent verification of Jesus' ancestry. The riddle's historical origin and genealogy remain uncertain.",
+            "source_ids": [
+              "ps110_matt",
+              "dc_matthew",
+              "dc_luke_genealogy",
+              "dc_romans"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The cited verses report a general messianic expectation and begin Jesus' challenge, not Jesus' demonstrated descent. The text does not specify descent as the outcome.",
+            "source_ids": [
+              "ps110_text",
+              "ps110_matt",
+              "ps110_mark"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Royal status and Davidic descent were familiar expectations; ancestry is a shared property not a uniquely identifying prediction.",
+            "source_ids": [
+              "ps110_net",
+              "dc_4q174",
+              "dc_samuel"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The Gospel explicitly invokes the psalm; its literary/theological discussion does not independently establish a genealogical outcome.",
+            "source_ids": [
+              "ps110_matt",
+              "ps110_grmatt",
+              "ps110_novenson"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The selected verses omit the unresolved question's conclusion, and share the same dialogue with MP-153. Applying the royal oracle to Jesus assumes an identification that is not independently established.",
+            "source_ids": [
+              "ps110_catalog",
+              "ps110_matt",
+              "ps110_botner_survey"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 110",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+110&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 22",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+22&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 12",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+12&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 20",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+20&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1",
+          "url": "https://bible.usccb.org/bible/matthew/1"
+        },
+        {
+          "reference": "Luke 3",
+          "url": "https://bible.usccb.org/bible/luke/3"
+        },
+        {
+          "reference": "Romans 1:3–4",
+          "url": "https://bible.usccb.org/bible/romans/1"
+        }
+      ],
+      "text_summary": "Psalm 110:1 presents YHWH's oracle to the speaker's lord. Matthew 22:42–43 reports the Pharisees' conventional Davidic answer and Jesus' challenge to it, not evidence of his personal ancestry.",
+      "literary_historical_context": "Psalm 110 is a royal oracle concerning the king's exalted status, rule from Zion, victory over enemies and a priestly role. The NABRE note distinguishes the original royal court singer addressing the king from the later Synoptic interpretation that David speaks about the Messiah. The NET psalm note similarly identifies an unnamed royal prophetic voice and subsequent application to successive Davidic kings and the ideal king. David himself could be the royal addressee on a reading of the heading as a dedication, but the original date and individual king are not established. Smith and Vaillancourt (2022, pp.515–517) instead defend the canonical presentation of David as prophetic speaker anticipating his promised descendant; the divine-oracle formula and Davidic superscription are real evidence for their reading. The psalm's royal setting and prospective divine promise should not be reduced to a non-predictive remark.",
+      "original_language": "The Hebrew reads nĕʾum YHWH laʾdōnî: an oracle of YHWH to my lord. YHWH is the divine name; ʾadōnî is a common title with the first-person possessive, distinct from the Masoretic divine title ʾădōnāy. Smith and Vaillancourt recognize that the form emphasizes the addressee's humanity, while arguing for exalted status. The pointing is later than the consonantal text; it is not a categorical rule that every use of the root denotes an ordinary human. The preposition lĕ in lĕdāwîd (of/for David) permits attribution or association and does not by itself independently authenticate authorship. Greek Psalm 109:1 (Hebrew 110:1) renders both terms with forms of kyrios: ho kyrios and tō kyriō mou. This removes the lexical distinction of the name versus title but retains subject, dative addressee and possessive roles. Matthew 22:44 similarly has kyrios tō kyriō mou, with a variant in the footstool phrasing. The translation can facilitate later theological association but does not collapse the two referents into one or necessitate equality or deity. The riddle still works in Hebrew if David is assumed to be speaker and a descendant his superior. We cannot establish that the Greek translation caused the interpretation, or the exact historical language of Jesus' utterance.",
+      "interpretation": "Matthew 22:41–46 has the Pharisees, not Jesus, supply the answer that the Messiah is David's son. Jesus then quotes Psalm 110 and asks how the figure can be David's son if David calls him lord. Matthew records no answer; Mark 12:35–37 and Luke 20:41–44 pose the question directly about the teaching without resolving it. The excerpt used for MP-151 ends just as the challenge begins; MP-153 quotes its continuation. The dialogue may challenge the sufficiency or validity of Davidic messiahship, but it does not explicitly deny biological descent. Matthew 1:1 affirms Davidic identity, Luke 3 traces Joseph's line, Romans 1:3 reports Davidic descent according to the flesh, and Mark 10:46–52 and 11:10 use Davidic acclamations. Botner's thesis argues Mark presents Davidic sonship throughout the narrative and the riddle integrates it with Psalm 110; Novenson reads the exchange as an exegetical riddle with a wider Markan Son-of-God emphasis. These are not genealogical records established by the exchange.",
+      "empirical_verification": "The textual fact of the argument is established; its historical utterance remains uncertain. Independent biological descent is not documented by this exchange. Matthew and Luke report different lines through Joseph and narrate virginal conception; the previous MP-051/056 analyses evaluate adoption, maternal-line and levirate proposals and their limits. Romans 1:3 is an early positive assertion, not a separately authenticated genealogy. A historical Davidic claim is neither proved nor disproved by the Psalm 110 question.",
+      "logical_analysis": "The claimant selects the interlocutors' answer and an incomplete challenge as evidence of Davidic descent, yet the complete exchange problematizes that answer. Its two underlying assumptions (David spoke the words; the other lord is his descendant) are not established by Psalm 110:1 alone. A Davidic king can be called lord without being the speaker's son, and a descendant can outrank an ancestor; neither a title nor relative status demonstrates ancestry. The royal court reading removes the apparent paradox. MP-153 uses the same dialogue and same psalm, so neither provides a second independent genealogical outcome. Cross-reference MP-051, MP-054 and MP-056.",
+      "counterargument": "Smith and Vaillancourt defend David as the canonical prophetic voice and connect the lord to 2 Samuel 7's promised seed. The NET Mark note and Botner's thesis offer a serious Christian response: Jesus challenges a limited understanding of Messiah, not necessarily Davidic descent, and the rest of the narratives affirm Davidic identity. The two titles need not be contradictory if the descendant is elevated above the ancestor. This makes an outright denial an overstatement; it does not establish physical descent, authenticate David as original author, or turn the Pharisees' statement into independent verification.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The psalm does not expressly predict genealogical descent and the cited Gospel exchange challenges a prevailing expectation; the stronger Christian reading remains possible without proving ancestry.",
+      "key_findings": [
+        "Psalm 110:1 is a royal oracle but gives no explicit genealogical relation.",
+        "The Pharisees, not Jesus, state the conventional answer in Matthew 22:42; Jesus poses an unresolved riddle.",
+        "The court-singer reading and Davidic canonical reading give different speaker/addressee roles.",
+        "Greek kyrios obscures the name/title lexical distinction, not the two grammatical roles; the Hebrew riddle remains possible.",
+        "MP-153 shares the same passage and debate; neither independently verifies Jesus' biological ancestry."
+      ],
+      "open_questions": [
+        "Claimant rows and biblical chapters consulted directly; no linked expanded note. Hebrew and Greek edition-level comparison, not manuscript collation. Smith and Vaillancourt's relevant HTML transcription consulted; Botner's thesis and survey abstracts and Novenson excerpt, not entire works. Exact historical psalm authorship, historical origin and language of the Synoptic riddle are not independently established.",
+        "Genealogical evidence and Christian harmonization limitations remain as in MP-051/056; no fresh independent verification was located."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps110_text",
+        "ps110_heb",
+        "ps110_lxx",
+        "ps110_nabre",
+        "ps110_net",
+        "ps110_smith",
+        "ps90_septdate",
+        "ps110_matt",
+        "ps110_mark",
+        "ps110_luke",
+        "ps110_grmatt",
+        "ps110_botner_survey",
+        "ps110_botner",
+        "ps110_novenson",
+        "ps110_netmark",
+        "ps110_mark10",
+        "ps110_mark11",
+        "dc_matthew",
+        "dc_luke_genealogy",
+        "dc_romans",
+        "dc_samuel",
+        "dc_4q174"
+      ]
+    },
+    "related_claims": [
+      "MP-051",
+      "MP-054",
+      "MP-056",
+      "MP-142",
+      "MP-152",
+      "MP-153",
+      "MP-160",
+      "MP-186",
+      "MP-293",
+      "MP-297",
+      "MP-298",
+      "MP-299"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-152",
     "source_group": "messianic",
     "source_number": 152,
     "title": "Jesus enthroned beside God",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus enthroned beside God.",
+    "source_claim_summary": "Catalogue row 152 interprets Psalm 110:1 as ascent to the Father's right hand, citing Mark 16:19. No row-linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -27399,23 +27660,186 @@
         "url": "https://www.biblegateway.com/passage/?search=Mark+16%3A19&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "textual_variant",
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle prospectively promises the addressed ruler divine support and enemy subjugation. There is a genuine future royal outcome, but a heavenly ascent of Jesus is not explicitly predicted.",
+            "source_ids": [
+              "ps110_text",
+              "ps110_nabre",
+              "ps110_smith"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm and pre-Christian Greek Psalter tradition precede the Christian reports; exact textual transmission and date of composition not independently collated.",
+            "source_ids": [
+              "ps110_lxx",
+              "ps90_septdate"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Right-hand seating and enemies' defeat are explicit; the addressee, heavenly location and process of ascent are not specified as Jesus' experience.",
+            "source_ids": [
+              "ps110_heb",
+              "ps110_net",
+              "ps110_text",
+              "ps110_mark16"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Earthly victory can in principle be observed, but heavenly session lacks independently operationalized observation conditions and the interval before final subjugation is unspecified.",
+            "source_ids": [
+              "ps110_text",
+              "ps110_smith",
+              "ps110_cor"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Multiple Christian texts affirm exaltation; Mark 16:19 belongs to the disputed longer ending, and no independent observation of a heavenly throne is established.",
+            "source_ids": [
+              "ps110_mark16",
+              "ps110_houghton",
+              "ps110_lunn",
+              "ps110_acts",
+              "ps110_cor"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The later narrative matches the right-hand motif, but converts a royal invitation to a heavenly ascent report. Actual heavenly session and complete enemy subjugation are not demonstrated.",
+            "source_ids": [
+              "ps110_text",
+              "ps110_mark16",
+              "ps110_acts",
+              "ps110_smith",
+              "ps110_cor"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Divine right-hand favor is conventional royal symbolism; no uniquely identifying event and no independent observation of the metaphysical outcome are established.",
+            "source_ids": [
+              "ps110_nabre",
+              "ps110_net",
+              "ps110_smith"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Acts explicitly quotes the oracle and Mark's longer ending reports matching theology. The theological correspondence is not demonstrably independent observation of enthronement; no unique direct source of Mark 16:19 is established.",
+            "source_ids": [
+              "ps110_acts",
+              "ps110_mark16",
+              "ps110_houghton",
+              "ps110_cor"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Claiming completed fulfilment from one stage while leaving the promised ultimate victory future confuses reported and anticipated outcomes. Other exaltation claims reuse this theological motif.",
+            "source_ids": [
+              "ps110_text",
+              "ps110_smith",
+              "ps110_cor",
+              "ps110_catalog"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 110",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+110&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 16",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+16&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 2",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+2&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15:20–28",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A20-28&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 110:1 invites the royal addressee to God's right hand until God subdues enemies. Mark 16:19 reports Jesus' ascent and heavenly seating. It is close narrative correspondence in right-hand imagery but not independent verification or established prior prediction of ascent.",
+      "literary_historical_context": "Psalm 110 is a royal oracle concerning the king's exalted status, rule from Zion, victory over enemies and a priestly role. The NABRE note distinguishes the original royal court singer addressing the king from the later Synoptic interpretation that David speaks about the Messiah. The NET psalm note similarly identifies an unnamed royal prophetic voice and subsequent application to successive Davidic kings and the ideal king. David himself could be the royal addressee on a reading of the heading as a dedication, but the original date and individual king are not established. Smith and Vaillancourt (2022, pp.515–517) instead defend the canonical presentation of David as prophetic speaker anticipating his promised descendant; the divine-oracle formula and Davidic superscription are real evidence for their reading. The psalm's royal setting and prospective divine promise should not be reduced to a non-predictive remark. The earliest attainable text of Mark ends at 16:8 according to the ECM editorial consensus discussed by Houghton (2023); Sinaiticus and Vaticanus lack the longer ending, while many witnesses include it. Houghton distinguishes certain much later catena manuscripts from genuine early short-ending evidence. Lunn (2014) challenges the consensus, defending the longer ending as original and proposing early omission. That view and the church's actual reception of the passage deserve credit. Acts 2:32–36 and 1 Corinthians 15:20–28 attest related early exaltation theology independently of this particular textual dispute; no inference that the whole belief emerged with the longer ending is warranted.",
+      "original_language": "Hebrew šēb is a masculine singular imperative to sit; ʿad introduces the point when enemies are placed beneath the addressee's feet. Greek Psalm 109 uses kathou and heōs an, retaining the command and temporal expectation. Neither term by itself describes rising from earth to heaven. The NET notes cite the right-hand position's royal honor and vice-regency sense. Mark 16:19 supplies the ascent and interprets the location as heaven.",
+      "interpretation": "The court context supports divine authorization and victory of a king; the New Testament reads it as heavenly session of Jesus. Smith and Vaillancourt's canonical reading credits the exalted figure and separates enthronement, an interval of rule amid opposition, and eventual earthly universal victory. This is stronger than ignoring the context; yet it explicitly identifies final victory as later, not already completed.",
+      "empirical_verification": "Mark 16:19 contains a direct assertion, not independently verifiable observation of heavenly seating. Its disputed textual history affects the attribution to the original evangelist but does not by itself refute Christian theology. Acts 2 and Paul affirm the belief; Paul's 1 Corinthians 15:25–26 presents enemy subjugation and defeat of death as still envisaged as part of the eschatological sequence. No independent confirmation of the supernatural session or complete defeat of enemies is established.",
+      "logical_analysis": "Separate (a) the royal invitation, (b) the report of Jesus' heavenly ascent and session, (c) the final enemy defeat. The command does not specify ascent or an earthly-to-heavenly process; the reported narrative corresponds to the imagery. The later right-hand belief cannot by itself identify the original royal addressee. Even on the Christian staged reading, reporting the initial stage does not demonstrate the complete promised outcome. No deadline is imposed where none is stated; the final stage is pending on that interpretation, not a proved failure. MP-136 and MP-146 discuss related exaltation motifs.",
+      "counterargument": "The canonical Davidic-prophetic reading by Smith and Vaillancourt interprets the oracle as a human yet extraordinarily exalted promised descendant, not merely a historical monarch. They argue for enthronement followed by an unspecified interval and universal terrestrial victory at the advent. This provides a serious rationale for reading the later texts as the first stage; Acts and Paul show the belief is not dependent on the longer ending. Lunn defends Mark 16:9–20's authenticity on linguistic and patristic grounds, though the consulted book description is not a full evaluation. Accepting traditional authenticity or pre-existing Christology still does not verify the heavenly event or show final subjugation.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. Genuine divine-right-hand correspondence is credited, but the ascent is not explicit in the psalm, the cited account has a disputed ending, and the heavenly event and full promised victory remain unverified.",
+      "key_findings": [
+        "A real prospective royal victory promise is embedded in Psalm 110:1.",
+        "Right-hand seating is not the same proposition as a bodily ascent to heaven.",
+        "Mark 16:19 is in the textually disputed longer ending; Acts and Paul independently attest the belief, not necessarily the event.",
+        "Even a serious Christian staged interpretation leaves final enemy subjugation anticipated rather than established."
+      ],
+      "open_questions": [
+        "Claimant rows, biblical text and editions directly consulted; no linked notes. Smith and Vaillancourt relevant HTML sections consulted; Houghton indexed abstract/introduction and Lunn publisher description only.",
+        "No independent manuscript collation or historical verification of heavenly enthronement. Actual original Mark ending and a precise date of the final stage are unresolved."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps110_text",
+        "ps110_heb",
+        "ps110_lxx",
+        "ps110_nabre",
+        "ps110_net",
+        "ps110_smith",
+        "ps90_septdate",
+        "ps110_mark16",
+        "ps110_houghton",
+        "ps110_lunn",
+        "ps110_acts",
+        "ps110_cor"
+      ]
+    },
+    "related_claims": [
+      "MP-004",
+      "MP-055",
+      "MP-136",
+      "MP-146",
+      "MP-151",
+      "MP-153",
+      "MP-154",
+      "MP-301",
+      "MP-302"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-153",
     "source_group": "messianic",
     "source_number": 153,
     "title": "David addresses his descendant as lord",
-    "source_claim_summary": "The source interprets this passage as referring to the following: David addresses his descendant as lord.",
+    "source_claim_summary": "Catalogue row 153 claims that Psalm 110:1 describes David's son being called Lord, citing Matthew 22:44–45. No row-linked expanded note.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -27429,16 +27853,182 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+22%3A44%2C+45&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "translation_dependency",
+        "speculative_identification",
+        "overlapping_claims",
+        "circular_reasoning"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The psalm makes a prospective royal oracle but the claimed statement that David addresses his own descendant is dependent on contested authorship and identification, not an explicit prediction.",
+            "source_ids": [
+              "ps110_text",
+              "ps110_nabre",
+              "ps110_smith"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm and Greek Psalter tradition predate the New Testament; exact original authorship and manuscript chronology of the clause not independently established.",
+            "source_ids": [
+              "ps110_lxx",
+              "ps90_septdate"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The titles distinguish divine speaker and the poet's lord. Neither Davidic authorship nor the biological relation is explicit in the oracle's words.",
+            "source_ids": [
+              "ps110_heb",
+              "ps110_lxx",
+              "ps110_smith"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Historical attribution and ancestry are researchable in principle, but the claimed prophetic address specifies no identifiable future event beyond the disputed referent. The question of higher rank is theological rather than a defined observation.",
+            "source_ids": [
+              "ps110_text",
+              "ps110_matt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew demonstrably contains the quotation and riddle; authorship by David, historical origin of the saying and the alleged referent's ancestry are not independently verified.",
+            "source_ids": [
+              "ps110_matt",
+              "ps110_mark",
+              "ps110_botner_survey",
+              "dc_matthew",
+              "dc_luke_genealogy"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The Gospel repeats the royal address but the quotation alone cannot demonstrate that the historical David addressed Jesus as his own descendant.",
+            "source_ids": [
+              "ps110_heb",
+              "ps110_grmatt",
+              "ps110_matt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Higher rank expressed by a conventional title is not a distinctive prior prediction of a specific person's ancestry and identity.",
+            "source_ids": [
+              "ps110_nabre",
+              "ps110_net",
+              "ps110_heb"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The cited correspondence is an explicit re-quotation of the earlier text; it is not independent confirmation of the original speaker or referent.",
+            "source_ids": [
+              "ps110_lxx",
+              "ps110_grmatt",
+              "ps110_matt"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "If Davidic authorship and messianic identification are established solely through the Gospel's use, its quotation cannot independently prove those premises. MP-151 divides the same source and question into separate entries.",
+            "source_ids": [
+              "ps110_catalog",
+              "ps110_matt",
+              "ps110_botner_survey",
+              "ps110_smith"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 110",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+110&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 22",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+22&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 12",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+12&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 20",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+20&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The psalm distinguishes YHWH from the poet's lord. Matthew 22:44–45 quotes the royal address and asks how David can call the Messiah lord if he is David's son; it does not supply a genealogy.",
+      "literary_historical_context": "Psalm 110 is a royal oracle concerning the king's exalted status, rule from Zion, victory over enemies and a priestly role. The NABRE note distinguishes the original royal court singer addressing the king from the later Synoptic interpretation that David speaks about the Messiah. The NET psalm note similarly identifies an unnamed royal prophetic voice and subsequent application to successive Davidic kings and the ideal king. David himself could be the royal addressee on a reading of the heading as a dedication, but the original date and individual king are not established. Smith and Vaillancourt (2022, pp.515–517) instead defend the canonical presentation of David as prophetic speaker anticipating his promised descendant; the divine-oracle formula and Davidic superscription are real evidence for their reading. The psalm's royal setting and prospective divine promise should not be reduced to a non-predictive remark.",
+      "original_language": "The Hebrew reads nĕʾum YHWH laʾdōnî: an oracle of YHWH to my lord. YHWH is the divine name; ʾadōnî is a common title with the first-person possessive, distinct from the Masoretic divine title ʾădōnāy. Smith and Vaillancourt recognize that the form emphasizes the addressee's humanity, while arguing for exalted status. The pointing is later than the consonantal text; it is not a categorical rule that every use of the root denotes an ordinary human. The preposition lĕ in lĕdāwîd (of/for David) permits attribution or association and does not by itself independently authenticate authorship. Greek Psalm 109:1 (Hebrew 110:1) renders both terms with forms of kyrios: ho kyrios and tō kyriō mou. This removes the lexical distinction of the name versus title but retains subject, dative addressee and possessive roles. Matthew 22:44 similarly has kyrios tō kyriō mou, with a variant in the footstool phrasing. The translation can facilitate later theological association but does not collapse the two referents into one or necessitate equality or deity. The riddle still works in Hebrew if David is assumed to be speaker and a descendant his superior. We cannot establish that the Greek translation caused the interpretation, or the exact historical language of Jesus' utterance.",
+      "interpretation": "Matthew 22:41–46 has the Pharisees, not Jesus, supply the answer that the Messiah is David's son. Jesus then quotes Psalm 110 and asks how the figure can be David's son if David calls him lord. Matthew records no answer; Mark 12:35–37 and Luke 20:41–44 pose the question directly about the teaching without resolving it. The excerpt used for MP-151 ends just as the challenge begins; MP-153 quotes its continuation. The dialogue may challenge the sufficiency or validity of Davidic messiahship, but it does not explicitly deny biological descent. Matthew 1:1 affirms Davidic identity, Luke 3 traces Joseph's line, Romans 1:3 reports Davidic descent according to the flesh, and Mark 10:46–52 and 11:10 use Davidic acclamations. Botner's thesis argues Mark presents Davidic sonship throughout the narrative and the riddle integrates it with Psalm 110; Novenson reads the exchange as an exegetical riddle with a wider Markan Son-of-God emphasis. These are not genealogical records established by the exchange.",
+      "empirical_verification": "Matthew genuinely quotes Psalm 110; this establishes literary reception. It cannot independently establish whether David wrote the psalm, whether David's lord was a descendant, or whether the historical Jesus uttered the reported argument. Neither physical lineage nor an extraordinary status is verified by the shared vocabulary.",
+      "logical_analysis": "The riddle's force rests on the conventional social assumption that an ancestor is superior to a descendant. If a court singer addresses his king, there is no paradox; if David speaks of a future superior, a descendant is not logically excluded. The shared Greek lexeme is evidence of translation ambiguity but people and God may both receive that title without identity. Deriving both premises from the later Christological interpretation and then using the quotation to prove them would be circular. Even if David authored the poem, the biological identity of his lord remains a separate inference. MP-151 and MP-153 cite adjacent portions of one discourse.",
+      "counterargument": "The canonical superscription and oracle formula support the reading defended in Smith and Vaillancourt, including the claim that the Davidic descendant participates in God's rule. Botner sees the question as integrating Davidic descent with superior status; the NET Mark notes explicitly harmonize both titles. A Christian fuller-sense or typological reading can preserve the original court setting while accepting New Testament application, but that is a theological framework, not independently established predictive intent. The Greek rendering can aid the later reading; it does not establish that the translation produced the historical argument.",
+      "conclusion": "Interpretive extension; fulfilment not demonstrated; evidential value not established. The quotation is explicit but the original speaker, addressee's genealogy and later identification are not independently confirmed. The translation ambiguity and the alternative court interpretation must be distinguished from proof of historical misinterpretation or denial of ancestry.",
+      "key_findings": [
+        "YHWH and adoni are distinct Hebrew expressions; the LXX uses the same kyrios lemma but preserves grammatical roles.",
+        "Davidic authorship is a traditional/canonical reading rather than an independently proven premise.",
+        "The royal court reading makes the speaker the court poet, with the ruler as lord.",
+        "The riddle can be made from Hebrew; Greek may have amplified reinterpretation without demonstrably causing it.",
+        "MP-151 and MP-153 rely on adjacent parts of the same exchange."
+      ],
+      "open_questions": [
+        "Claimant rows and biblical chapters consulted directly; no linked expanded note. Hebrew and Greek edition-level comparison, not manuscript collation. Smith and Vaillancourt's relevant HTML transcription consulted; Botner's thesis and survey abstracts and Novenson excerpt, not entire works. Exact historical psalm authorship, historical origin and language of the Synoptic riddle are not independently established.",
+        "The relative strength of pre-Christian explicit readings involving David's future superior and the exact history of the divine-name rendering require further source-level study."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps110_text",
+        "ps110_heb",
+        "ps110_lxx",
+        "ps110_nabre",
+        "ps110_net",
+        "ps110_smith",
+        "ps90_septdate",
+        "ps110_matt",
+        "ps110_mark",
+        "ps110_luke",
+        "ps110_grmatt",
+        "ps110_botner_survey",
+        "ps110_botner",
+        "ps110_novenson",
+        "ps110_netmark",
+        "ps110_mark10",
+        "ps110_mark11",
+        "dc_matthew",
+        "dc_luke_genealogy",
+        "dc_romans",
+        "dc_samuel",
+        "dc_4q174"
+      ]
+    },
+    "related_claims": [
+      "MP-051",
+      "MP-054",
+      "MP-056",
+      "MP-136",
+      "MP-151",
+      "MP-152",
+      "MP-154"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-154",
