@@ -29856,7 +29856,7 @@
     "source_group": "messianic",
     "source_number": 164,
     "title": "Jesus sends God's Spirit",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus sends God's Spirit.",
+    "source_claim_summary": "Row 164 interprets Wisdom’s offer in Proverbs 1:23 as a promise that Jesus would send God’s Spirit, citing John 16:7.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -29870,23 +29870,169 @@
         "url": "https://www.biblegateway.com/passage/?search=John+16%3A7&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Wisdom offers instruction to hearers who respond to correction. The future response within the speech gives no indication of a later Messiah’s departure.",
+            "source_ids": [
+              "pw_p1",
+              "pw_net0"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Fox places the Greek translation well before John. It includes a promise to convey teaching.",
+            "source_ids": [
+              "pw_l1",
+              "pw_fox"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The speaker is Wisdom and her audience includes scoffers and fools. Identifying both Jesus and a distinct divine agent adds information to the saying.",
+            "source_ids": [
+              "pw_p1",
+              "pw_j16"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The text supplies no criteria for recognizing a particular future gift following a departure. Acceptance of instruction is a different observable outcome.",
+            "source_ids": [
+              "pw_p1",
+              "pw_j16"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John 16 reports a promise. John 20 describes Jesus breathing on disciples and instructing them to receive the Spirit. The supernatural gift cannot be independently established from either report.",
+            "source_ids": [
+              "pw_j16",
+              "ps22_john20"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The audience, condition and stated purpose change. Teaching is common to both passages but Wisdom’s offer does not specify another advocate.",
+            "source_ids": [
+              "pw_p1",
+              "pw_j14",
+              "pw_j16"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Sharing insight with learners is a familiar function of wisdom. The distinctive departure condition occurs only in the later saying.",
+            "source_ids": [
+              "pw_p1",
+              "pw_j16"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John does not quote Proverbs here. A broad teaching motif is compatible with several explanations and does not establish an independent record of divine action.",
+            "source_ids": [
+              "pw_l1",
+              "pw_j15",
+              "pw_j16"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Choosing the English word spirit and assigning a divine referent before testing the parallel favors the target. MP-221 reuses John 16 with a different source.",
+            "source_ids": [
+              "ps110_catalog",
+              "pw_net0",
+              "pw_j16"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Proverbs 1",
+          "url": "https://www.biblegateway.com/passage/?search=Proverbs+1&version=NRSVUE"
+        },
+        {
+          "reference": "John 14",
+          "url": "https://www.biblegateway.com/passage/?search=John+14&version=NRSVUE"
+        },
+        {
+          "reference": "John 15",
+          "url": "https://www.biblegateway.com/passage/?search=John+15&version=NRSVUE"
+        },
+        {
+          "reference": "John 16",
+          "url": "https://www.biblegateway.com/passage/?search=John+16&version=NRSVUE"
+        },
+        {
+          "reference": "John 20",
+          "url": "https://www.biblegateway.com/passage/?search=John+20&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 1",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The comparison depends on two identifications. Is Wisdom speaking as Jesus, and is what she pours out the Advocate of John’s Gospel?",
+      "literary_historical_context": "Wisdom speaks in public places, challenging those who resist correction. Proverbs 1:23 offers a response to those who turn. Verses 24–33 then describe refusal, disaster and the security of those who listen. The appeal gives readers a reason to accept instruction now. The addressees can already hear the speaker.",
+      "original_language": "The Hebrew rûḥî means my spirit. The next line speaks of making Wisdom’s words known. The NET notes understand the first expression as what is on Wisdom’s mind, hence the rendering thoughts. The Greek translation also connects breath with an utterance, using pnoēs and rhēsin, followed by a promise to teach her word. Translating spirit is defensible. Identifying that spirit as another personal agent requires an additional argument.",
+      "interpretation": "John 16:7 makes Jesus’ departure a condition for sending the Advocate. John 14:26 identifies the Advocate as the Holy Spirit sent by the Father in Jesus’ name to teach and remind the disciples. In John 15:26 Jesus sends the Spirit of truth from the Father. These parallels explain the Gospel’s meaning far more directly than the isolated English word spirit in Proverbs.",
+      "empirical_verification": "John 16 describes what Jesus promises to do. John 20:22 supplies a closer narrative candidate for enactment when the risen Jesus breathes on the disciples. A report of a gesture and an instruction to receive the Spirit can document a community’s understanding of the gift. They do not independently verify the transfer of divine agency.",
+      "logical_analysis": "Even granting the Christian identification of Jesus with Wisdom, the speaker could be offering his own teaching. Even granting a reference to God’s Spirit, Proverbs still lacks John’s condition about leaving the disciples. The two inferences must each be defended. MP-221 uses John 16:7 again with Isaiah 44:3, so the Gospel promise is shared evidence.",
+      "counterargument": "Paul calls Christ God’s wisdom in 1 Corinthians 1:24. Barnes links Wisdom’s promise with John’s teaching that the Spirit teaches believers. This is a substantial thematic link because both passages connect divine instruction and reception. Paul’s description of Christ does not settle the referent of every first-person speech in Proverbs.",
+      "conclusion": "The comparison illuminates how a Christian reader might understand Wisdom’s teaching. It leaves the later sender, recipient group and event unspecified in the proposed prediction.",
+      "key_findings": [
+        "The parallel line explains the gift through Wisdom’s words.",
+        "John explicitly identifies the Advocate elsewhere in the discourse.",
+        "The cited verse promises a sending. John 20 supplies a possible enactment."
+      ],
+      "open_questions": [
+        "Is there an independently dated interpretation before John connecting this particular speech with a departing Messiah and a second agent?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps7217_ps118",
+        "pw_barnes",
+        "is9_cor",
+        "pw_p1",
+        "pw_net0",
+        "pw_l1",
+        "pw_fox",
+        "pw_j16",
+        "ps22_john20",
+        "pw_j14",
+        "pw_j15"
+      ]
+    },
+    "related_claims": [
+      "MP-165",
+      "MP-221"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-165",
     "source_group": "messianic",
     "source_number": 165,
     "title": "Messiah appointed before creation",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Messiah appointed before creation.",
+    "source_claim_summary": "Row 165 interprets Proverbs 8:23 as the Messiah’s eternal foreordination, citing Revelation 13:8 and 1 Peter 1:19–20.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -29904,23 +30050,171 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Peter+1%3A19-20&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "retrospective_interpretation",
+        "translation_dependency",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Wisdom looks back to her place before the world was formed. No future act of messianic appointment is announced.",
+            "source_ids": [
+              "pw_p8",
+              "pw_l8"
+            ]
+          },
+          "P2": {
+            "status": "uncertain",
+            "reason": "Greek Proverbs predates the Christian texts, but no human document predates a claimed event before creation. Priority over the testimony cannot establish priority over the event.",
+            "source_ids": [
+              "pw_fox",
+              "pw_l8",
+              "pass_1pet"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The temporal setting is distinctive. Neither an identity with the Messiah nor a specific redemptive commission is given in verse 23.",
+            "source_ids": [
+              "pw_p8",
+              "pw_net1"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The claim offers no independent observation capable of ruling out an appointment in God’s purpose before creation.",
+            "source_ids": [
+              "pass_1pet",
+              "pw_p8"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "First Peter attests Christian belief in a prior divine purpose. The writing cannot independently document an act outside human history.",
+            "source_ids": [
+              "pass_1pet",
+              "pw_peter"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The strongest link is the timing in 1 Peter. Wisdom’s establishment, Christ’s foreknowledge and the writing of names are distinct propositions.",
+            "source_ids": [
+              "pw_net1",
+              "pass_1pet",
+              "pw_net2"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A precreation role is striking, yet a later theological account can assign such a role without encountering a distinctive observable event.",
+            "source_ids": [
+              "pw_p8",
+              "ps22_col1"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Direct borrowing from this proverb by either cited author is unestablished. Neither offers an independent observation of a precreation decision.",
+            "source_ids": [
+              "pw_p8",
+              "pw_r13",
+              "pass_1pet"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Taking a disputed reading in Revelation and isolating verse 23 from the birth language in Proverbs makes the identification appear more determinate than it is.",
+            "source_ids": [
+              "pw_p8",
+              "pw_r17",
+              "pw_net2"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Proverbs 8",
+          "url": "https://www.biblegateway.com/passage/?search=Proverbs+8&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 13",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+13&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 17",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+17&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 1",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+1&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 1",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+1&version=NRSVUE"
+        },
+        {
+          "reference": "Colossians 1",
+          "url": "https://www.biblegateway.com/passage/?search=Colossians+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The strongest evidence for the catalogue’s wording is in 1 Peter. Its writer places Christ in God’s purpose before creation. The earlier poem describes Wisdom’s origins. The issue is whether those statements identify the same person and action.",
+      "literary_historical_context": "Proverbs 8 opens with Wisdom calling to people at public places. She offers instruction, describes her value to rulers and then traces her place in the ordering of the world. The account moves from a time before oceans and mountains through creation to delight in humankind. Verses 32–36 return to the listeners. Wisdom’s antiquity gives them a reason to heed her now.",
+      "original_language": "Verse 23 uses nissaktî, rendered set up in the NRSVUE. The NET notes discuss installation, establishment and shaping. Greek ethemeliōsen me means he founded me. Verse 22 has its own disputed verb, qānānî, rendered with created in the Greek version. Verses 24–25 picture birth. These expressions have long raised questions for readers who equate Wisdom with the eternal Son. One can read them poetically without making verse 23 a technical description of appointment to a messianic office.",
+      "interpretation": "First Peter 1:19–20 contrasts Christ as a sacrificial lamb known beforehand with his later manifestation. The Greek participle proegnōsmenou expresses prior knowledge, rendered destined by the NRSVUE. The context supports divine purpose. Revelation 13:8 poses a different problem. The time phrase can qualify the slaughter of the Lamb or the writing of names in the book of life. Proximity favors connecting it to slaughter. Revelation 17:8 repeats the book and time language without a competing reference to slaughter, supporting the reading preferred by the NET and NRSVUE. Even the alternative needs a further move from a Lamb slain in the divine plan to Wisdom installed before creation.",
+      "empirical_verification": "Readers can check which text makes each assertion. They can also investigate the historical proclamation about Jesus. No such inquiry gives direct access to what God knew or decided before creation. An early text about Wisdom can predate Christian testimony while still being later than the event proposed as fulfilment.",
+      "logical_analysis": "Three propositions need separate support. Wisdom precedes the formed world. Christ was known before creation. Wisdom and Christ are the same subject acting in the same capacity. The first two do not entail the third. The catalogue also moves between before creation and from its foundation, expressions with overlapping theological uses but different wording.",
+      "counterargument": "Paul’s designation of Christ as divine wisdom in 1 Corinthians 1:24 and the cosmic role assigned to him in Colossians 1:15–17 give Christian readers a substantial reason to connect the texts. A reading that distinguishes poetic personification from a literal account of the Son’s origin can accommodate the birth imagery. It remains a synthesis across books. Even granting that synthesis, the poem looks backward and the proposed appointment precedes the poem.",
+      "conclusion": "The Christian sources support belief in a precreation purpose. Proverbs 8:23 neither predicts a later appointment nor independently identifies Wisdom’s role with Christ’s sacrificial mission.",
+      "key_findings": [
+        "First Peter gives the clearest expression of prior divine purpose.",
+        "Revelation 17:8 favors attaching the disputed time phrase to the book of life.",
+        "A text earlier than a belief can still postdate the event that belief describes."
+      ],
+      "open_questions": [
+        "How much does the personification imply about Wisdom’s status beyond a literary voice? The assessment does not require resolving every historical Christological dispute."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps7217_ps118",
+        "ps22_col1",
+        "is9_cor",
+        "pw_p8",
+        "pw_l8",
+        "pw_fox",
+        "pass_1pet",
+        "pw_net1",
+        "pw_peter",
+        "pw_net2",
+        "pw_r13",
+        "pw_r17"
+      ]
+    },
+    "related_claims": [
+      "MP-149",
+      "MP-164"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-166",
     "source_group": "messianic",
     "source_number": 166,
     "title": "Jesus' attractive and gracious character",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' attractive and gracious character.",
+    "source_claim_summary": "Row 166 takes the description of the beloved in Song of Solomon 5:16 as referring to Jesus and cites John 1:17.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -29934,16 +30228,140 @@
         "url": "https://www.biblegateway.com/passage/?search=John+1%3A17&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The speaker answers a question about her beloved. The answer praises a person she already knows.",
+            "source_ids": [
+              "pw_song",
+              "pw_songintro"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Song’s likely postexilic literary setting predates John. The date of the individual poem and its collection remains uncertain.",
+            "source_ids": [
+              "pw_songintro"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The poem supplies a detailed personal portrait. The catalogue selects its general expression of admiration, which does not distinguish a particular Messiah.",
+            "source_ids": [
+              "pw_song",
+              "pw_ubs"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No criterion is offered for deciding in advance who would count as altogether desirable to this speaker. General admiration cannot identify her beloved.",
+            "source_ids": [
+              "ps110_catalog",
+              "pw_song"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John attests a community’s confession about grace through Jesus. The historical identity of the Song’s beloved is not established by that confession.",
+            "source_ids": [
+              "ps69_john1",
+              "pw_song"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The prologue speaks of grace and truth mediated through Jesus. It does not report recognition by the woman, the qualities she lists or a matching declaration about his desirability.",
+            "source_ids": [
+              "pw_song",
+              "pw_gj",
+              "ps69_john1"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Admiration for a beloved and devotion to a religious figure are both common. Their shared positive tone has little power to identify a person.",
+            "source_ids": [
+              "pw_song",
+              "pw_sp"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John 1:17 gives no explicit citation or distinctive verbal echo of this line. Direct dependence is uncertain, and the proposed match is a later judgment.",
+            "source_ids": [
+              "ps69_john1",
+              "pw_gj"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Interpreting the final compliment spiritually while leaving the preceding physical imagery aside requires a consistent rationale. The catalogue supplies no independent identification.",
+            "source_ids": [
+              "ps110_catalog",
+              "pw_ubs",
+              "pw_song"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Song of Solomon 5",
+          "url": "https://www.biblegateway.com/passage/?search=Song+of+Solomon+5&version=NRSVUE"
+        },
+        {
+          "reference": "John 1",
+          "url": "https://www.biblegateway.com/passage/?search=John+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The woman in the Song explains why she desires her beloved. John explains what came through Jesus Christ. The catalogue connects the woman’s delight with the grace of the Gospel prologue.",
+      "literary_historical_context": "In Song 5:2–8 the woman searches for the lover who has gone. The daughters of Jerusalem ask in verse 9 what makes him special. Her answer moves from his head, hair and eyes to his hands, body and legs before ending with his mouth and her delight in the whole person. Calling him her beloved and friend answers the question. The sequence gives the closing praise its meaning.",
+      "original_language": "The Hebrew ḥikkô refers to his palate or mouth. The NRSVUE understands sweet speech. Ogden and Zogbo also consider kisses in light of the physical description. The phrase wĕkullô maḥămaddîm conveys delight in all of him. The KJV’s lovely and the NRSVUE’s desirable express the woman’s evaluation. John 1:17 uses charis and alētheia, grace and truth. Neither term translates the lover’s desirability.",
+      "interpretation": "John 1:14–18 places verse 17 between the community’s account of receiving grace and a statement about making God known. Moses mediates the law and Jesus Christ mediates grace and truth. The grammar concerns what people receive through Jesus. Even on the speech reading of the Song, John 1:17 offers no sample of speech by Jesus. MP-113 uses this same verse for a claim about gracious teaching.",
+      "empirical_verification": "One can document that Christian readers admire Jesus and apply the Song to him. That reception is different from establishing that the woman originally had him in view. John supplies no testimony about her identity, her lover’s appearance or her response to him.",
+      "logical_analysis": "If the portrait is treated as literal identifying evidence, the source must explain how its details match the proposed individual. If each feature symbolizes a spiritual excellence, the reading needs a reason to assign those meanings independently of already knowing the intended answer. Merely choosing the closing praise does neither.",
+      "counterargument": "Spurgeon’s Altogether Lovely exemplifies a Christian devotional approach in which the believer speaks of Christ using the woman’s language. Read within a tradition that understands the lovers as Christ and the church, the whole poem can express devotion without requiring literal correspondence to physical traits. This explains the later use. The prior identification of the lovers carries the argument.",
+      "conclusion": "The Song’s closing compliment can express Christian devotion. John 1:17 supplies a reason for such devotion but does not identify the beloved or record the fulfilment of a forecast.",
+      "key_findings": [
+        "The description directly answers the question in verse 9.",
+        "Both speech and kisses are possible interpretations of the mouth imagery.",
+        "Grace mediated through Jesus and attraction felt toward a beloved play different roles in their passages."
+      ],
+      "open_questions": [
+        "What independent evidence would establish a pre-Christian expectation that this speaker’s beloved was a future Messiah? The exact date of the individual love poem remains uncertain."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps7217_ps118",
+        "pw_sp",
+        "pw_song",
+        "pw_songintro",
+        "pw_ubs",
+        "ps69_john1",
+        "pw_gj"
+      ]
+    },
+    "related_claims": [
+      "MP-113",
+      "MP-155"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-167",

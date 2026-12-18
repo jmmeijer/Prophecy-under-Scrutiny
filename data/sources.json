@@ -7119,5 +7119,102 @@
     "title": "C. H. Spurgeon, Healing for the Wounded (1855)",
     "url": "https://www.spurgeon.org/sermons/healing-for-the-wounded",
     "access_note": "Christian pastoral reading of Psalm 147:3."
+  },
+  "pw_p1": {
+    "title": "Proverbs 1 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+1&version=NRSVUE"
+  },
+  "pw_p8": {
+    "title": "Proverbs 8 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+8&version=NRSVUE"
+  },
+  "pw_j14": {
+    "title": "John 14 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+14&version=NRSVUE"
+  },
+  "pw_j15": {
+    "title": "John 15 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+15&version=NRSVUE"
+  },
+  "pw_j16": {
+    "title": "John 16 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=John+16&version=NRSVUE"
+  },
+  "pw_r13": {
+    "title": "Revelation 13 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Revelation+13&version=NRSVUE"
+  },
+  "pw_r17": {
+    "title": "Revelation 17 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Revelation+17&version=NRSVUE"
+  },
+  "pw_song": {
+    "title": "Song of Solomon 5 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Song+of+Solomon+5&version=NRSVUE"
+  },
+  "pw_fox": {
+    "title": "Michael V. Fox, Proverbs, Hebrew Bible Critical Edition, Greek version",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Proverbs_Fox_SBL.pdf#page=58",
+    "access_note": "Indexed dating discussion. Approximate date of Greek Proverbs, not individual manuscripts."
+  },
+  "pw_l1": {
+    "title": "Greek Proverbs 1, Deutsche Bibelgesellschaft",
+    "url": "https://www.die-bibel.de/bibel/LXX/PRO.1",
+    "access_note": "Greek text at verse 23 and its immediate context."
+  },
+  "pw_l8": {
+    "title": "Greek Proverbs 8, Deutsche Bibelgesellschaft",
+    "url": "https://www.die-bibel.de/bibel/LXX/PRO.8",
+    "access_note": "Greek text at verse 23 and its immediate context."
+  },
+  "pw_net0": {
+    "title": "Proverbs 1:20-33 NET translation and notes",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+1%3A20-33&version=NET",
+    "access_note": "Parallelism of spirit and words."
+  },
+  "pw_net1": {
+    "title": "Proverbs 8:22-31 NET translation and notes",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+8%3A22-31&version=NET",
+    "access_note": "Alternative readings of Wisdom’s origin."
+  },
+  "pw_net2": {
+    "title": "Revelation 13:8 NET translation and notes",
+    "url": "https://www.biblegateway.com/passage/?search=Revelation+13%3A8&version=NET",
+    "access_note": "Competing attachments of the time phrase."
+  },
+  "pw_barnes": {
+    "title": "Barnes’ Notes on Proverbs 1:23, Bible Hub",
+    "url": "https://biblehub.com/commentaries/proverbs/1-23.htm",
+    "access_note": "Christian comparison with John’s teaching on the Spirit."
+  },
+  "pw_peter": {
+    "title": "1 Peter 1:20, Greek interlinear",
+    "url": "https://biblehub.com/interlinear/1_peter/1-20.htm",
+    "access_note": "Perfect passive participle of foreknowledge."
+  },
+  "pw_songintro": {
+    "title": "USCCB introduction to the Song of Songs",
+    "url": "https://bible.usccb.org/bible/songofsongs/0",
+    "access_note": "Genre, attribution, interpretation and proposed postexilic setting."
+  },
+  "pw_ubs": {
+    "title": "Graham S. Ogden and Lynell Zogbo, A Handbook on the Book of Song of Songs, UBS (1998)",
+    "url": "https://tips.translation.bible/tip_verse/song-516/",
+    "access_note": "Published translation handbook excerpt on 5:16."
+  },
+  "pw_sp": {
+    "title": "C. H. Spurgeon, Altogether Lovely",
+    "url": "https://www.spurgeon.org/sermons/altogether-lovely",
+    "access_note": "Christian application of Song 5:16 to Christ."
+  },
+  "pw_gj": {
+    "title": "John 1:17 Greek interlinear",
+    "url": "https://biblehub.com/interlinear/john/1-17.htm",
+    "access_note": "Wording of grace and truth."
+  },
+  "pw_sh": {
+    "title": "Song of Solomon 5:16, Hebrew interlinear",
+    "url": "https://biblehub.com/interlinear/songs/5-16.htm",
+    "access_note": "Hebrew forms and comparison with the KJV rendering."
   }
 }
