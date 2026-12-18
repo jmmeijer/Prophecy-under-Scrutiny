@@ -28227,7 +28227,7 @@
     "source_group": "messianic",
     "source_number": 155,
     "title": "Jesus' compassion and graciousness",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' compassion and graciousness.",
+    "source_claim_summary": "Catalogue row 155 treats Psalm 112:4 as a description of the Messiah’s compassionate and gracious character, leaves further traits unspecified and cites Matthew 9:36.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -28241,16 +28241,178 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+9%3A36&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The blessing concerns people who delight in God’s commands. The poem anticipates benefits for them, while verse 4 describes qualities without forecasting a Messiah’s response to a crowd.",
+            "source_ids": [
+              "mp155_ps",
+              "mp155_pair",
+              "mp155_love"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Psalter already contains the three qualities in verse 4. The dating of the translation supports priority over Jesus, though the precise date of this poem remains open.",
+            "source_ids": [
+              "mp155_lxx",
+              "ps90_septdate"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Neither the representative worshipper nor the alternative divine subject singles out a future individual. No occasion, audience or distinctive deed is specified.",
+            "source_ids": [
+              "mp155_ubs",
+              "mp155_ps"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Sustained cruelty would count against calling someone compassionate. The catalogue gives no advance rule for weighing a whole life, deciding how many traits count or identifying the intended person.",
+            "source_ids": [
+              "ps110_catalog",
+              "mp155_ps",
+              "mp155_mt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew portrays compassion and describes care for the sick. Mark has a close parallel in another setting. The two accounts cannot simply be counted as independent access to Jesus’ feelings at this particular moment.",
+            "source_ids": [
+              "mp155_mt",
+              "mp155_mk"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The scene illustrates mercy. It supplies no separate demonstration of all three qualities as a sustained pattern, and no identification of Jesus as the individual anticipated by the psalm.",
+            "source_ids": [
+              "mp155_ps",
+              "mp155_mt",
+              "mp155_greek"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Compassion is a virtue the poem commends to its audience. A sympathetic portrait of a teacher helping distressed people would fit many candidates.",
+            "source_ids": [
+              "mp155_ps",
+              "mp155_love",
+              "mp155_mt"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew’s language differs from the Greek psalm. The shepherd image has close parallels elsewhere. Direct borrowing from Psalm 112 is unproven, as is independent reporting of the scene.",
+            "source_ids": [
+              "mp155_lxx",
+              "mp155_greek",
+              "mp155_mk",
+              "mp155_num",
+              "ps23_ezek34"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue leaves the list of traits open. Paul’s use of the same poem to encourage donors illustrates how readily the portrait applies to other people.",
+            "source_ids": [
+              "ps110_catalog",
+              "mp155_ps",
+              "mp155_paul"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 112",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+112&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 111",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+111&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 9:35–38",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+9%3A35-38&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 6:30–44",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+6%3A30-44&version=NRSVUE"
+        },
+        {
+          "reference": "2 Corinthians 9:6–11",
+          "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+9%3A6-11&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 10:1–8",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+10%3A1-8&version=NRSVUE"
+        },
+        {
+          "reference": "Numbers 27",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+27&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew describes Jesus seeing a distressed crowd and feeling compassion. Psalm 112:4 associates mercy with graciousness and righteousness. The two texts share an ethical theme. Who does the psalm have in view?",
+      "literary_historical_context": "Read the last line of Psalm 111 beside the first blessing of Psalm 112. Fear of the Lord is the beginning of wisdom in the first poem and the mark of the happy person in the second. Both poems arrange their lines in Hebrew alphabetical order. Their corresponding verses make the connection unusually clear. Psalm 111:3–4 praises God’s enduring righteousness, grace and mercy. Psalm 112:3–4 repeats those qualities in a portrait of life shaped by God’s commands. Verses 5 and 9 show what this looks like in practice through fair dealing, generous lending and gifts to the poor. The household, descendants and wealth in verses 2–3 also belong to this wisdom portrait. They help identify its setting without becoming a checklist of separate predictions.",
+      "original_language": "Psalm 112:1 opens with a grammatically singular man who represents a class of worshippers. The NRSVUE uses a plural to convey that scope. Verse 4 raises two distinct translation questions. Does light dawn for the upright, or does the righteous person shine like a light? Who is gracious, compassionate and righteous? The Hebrew second half gives three masculine singular adjectives (ḥannûn, raḥûm, ṣaddîq) without an explicit noun or pronoun. Bratcher and Reyburn favor the righteous person throughout, following the surrounding verses. They note that the RSV supplies the Lord in the second half, a reading made intelligible by Psalm 111:4. With the human subject, the worshipper reflects God’s character. With the divine subject, the verse describes God’s own character. Neither grammatical choice identifies a coming Messiah.",
+      "interpretation": "Matthew 9:35–38 moves from teaching and healing to a crowd compared to sheep lacking a shepherd. Jesus asks for workers for the harvest. Matthew 10:1–8 follows with the commissioning of the Twelve. The sheep image recalls Moses’ request for a successor in Numbers 27:15–18 and the neglected flock in Ezekiel 34:5. Mark 6:34 pairs the same image with compassion before the feeding of the crowd. Greek Psalm 111:4 (Hebrew 112:4) uses the adjectives eleēmōn, oiktirmōn and dikaios. Matthew uses the verb esplagchnisthē for Jesus’ response. A thematic echo remains possible, but Matthew gives no quotation or fulfilment formula linking this scene to Psalm 112. The catalogue makes that connection.",
+      "empirical_verification": "The narrative evidence for compassion is straightforward. The narrator attributes an emotion to Jesus and describes conduct consistent with it. A historian can assess reports of care more readily than an inner state. Mark’s close parallel warrants caution about treating the accounts as independent witnesses to one episode. Even if the event and the motive are accepted in full, the psalm offers no prior way to distinguish this occasion from other acts of mercy.",
+      "logical_analysis": "A useful comparison comes from 2 Corinthians 9:6–11. Paul explicitly quotes Psalm 112:9 while encouraging the Corinthians to give generously. The quotation concerns another verse, so it cannot settle the grammar of verse 4. It does show how an early Christian writer could use this very poem to guide ordinary believers. If their generosity illustrates the psalm without making each donor its predicted subject, the same distinction must be considered when Jesus displays mercy. The catalogue also moves from one reported response to a broader character assessment without specifying what its additional traits include.",
+      "counterargument": "The Reformed Presbyterian Witness offers a stronger Christian reading than a match on compassion alone. If Psalm 112 portrays someone who perfectly reflects the God praised in Psalm 111, Christians who understand Jesus as God’s perfect image can regard him as the fullest embodiment of the poem. This reading explains why both Jesus and believers can exemplify it. Its decisive premise comes from a wider theology of Christ. The paired psalms themselves do not say that only one future person will embody the virtues, and Matthew 9:36 does not establish unique perfection.",
+      "conclusion": "Matthew gives a clear example of the compassion celebrated in Psalm 112. The further claim that the psalm predicted Jesus depends on identifying an ideal with a particular future person. Neither the Hebrew wording nor the Gospel scene establishes that step.",
+      "key_findings": [
+        "Psalm 112 echoes the qualities attributed to God in the same verses of Psalm 111.",
+        "The Hebrew permits debate about the subject. A singular form alone cannot identify the Messiah.",
+        "Matthew describes compassion without citing Psalm 112. Paul explicitly quotes verse 9 in an appeal for generosity."
+      ],
+      "open_questions": [
+        "Could an early interpretation establish that Psalm 112:4 was expected to identify a specific future Messiah? The sources examined here do not supply one.",
+        "The comparison uses published texts and translation notes. It leaves the precise literary relationship between Matthew 9:36 and Mark 6:34 open."
+      ],
+      "source_ids": [
+        "messianic",
+        "mp155_ps",
+        "mp155_pair",
+        "mp155_love",
+        "mp155_lxx",
+        "ps90_septdate",
+        "mp155_ubs",
+        "ps110_catalog",
+        "mp155_mt",
+        "mp155_mk",
+        "mp155_greek",
+        "mp155_num",
+        "ps23_ezek34",
+        "mp155_paul",
+        "mp155_rp",
+        "mp155_mission"
+      ]
+    },
+    "related_claims": [
+      "MP-094",
+      "MP-113",
+      "MP-166",
+      "MP-218"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-156",
