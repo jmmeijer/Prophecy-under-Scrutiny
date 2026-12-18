@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-159",
+  "figures": [
+    {
+      "id": "mp159-blessing-location",
+      "section": "interpretation",
+      "type": "comparison",
+      "title": "Who speaks, and where does the blessing occur?",
+      "caption": "The words of welcome occur on the road in Matthew. The temple scene follows. The destruction date comes from later history.",
+      "description": "Compare the speakers, location and content of each passage used to construct the proposed deadline.",
+      "source_ids": [
+        "ps7217_ps118",
+        "ps118_mt",
+        "ps118_mt24",
+        "ps118_met"
+      ],
+      "columns": [
+        "Passage",
+        "Speakers",
+        "Setting",
+        "What they say or do"
+      ],
+      "rows": [
+        [
+          "Psalm 118:26",
+          "A group blessing visitors",
+          "From the Lord’s house",
+          "Welcome one arriving person and bless a group."
+        ],
+        [
+          "Matthew 21:9",
+          "Crowds",
+          "Approach to Jerusalem",
+          "Use the welcome and acclaim David’s son."
+        ],
+        [
+          "Matthew 21:12–15",
+          "Children and religious leaders",
+          "Temple precincts",
+          "Children acclaim Jesus. Leaders object."
+        ],
+        [
+          "Matthew 24:1–2",
+          "Jesus and disciples",
+          "Leaving the temple",
+          "Discuss the buildings’ destruction without dating the welcome."
+        ]
+      ]
+    }
+  ]
+}
