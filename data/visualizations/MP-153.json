@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-153",
+  "figures": [
+    {
+      "id": "mp153-speaker-addressee-comparison",
+      "section": "original_language",
+      "type": "comparison",
+      "title": "Psalm 110:1 — who calls whom lord?",
+      "caption": "The Hebrew distinguishes God's name from a human or superior title. Greek uses one lemma but retains distinct grammatical roles. Neither version explicitly identifies the addressee as David's biological descendant.",
+      "description": "Compare the court oracle and the Davidic canonical reading, and then the Synoptic riddle. The roles are interpretations, not established historical identities.",
+      "source_ids": [
+        "ps110_heb",
+        "ps110_lxx",
+        "ps110_grmatt",
+        "ps110_nabre",
+        "ps110_smith",
+        "ps110_matt",
+        "ps110_botner"
+      ],
+      "columns": [
+        "Reading",
+        "Speaker / narrator",
+        "Divine speaker → addressee",
+        "Implication"
+      ],
+      "rows": [
+        [
+          "Hebrew court oracle",
+          "Court singer or prophet",
+          "YHWH → my lord (king)",
+          "Royal grant of honor; no father–son riddle."
+        ],
+        [
+          "Hebrew Davidic canonical reading",
+          "David as prophetic voice",
+          "YHWH → my lord (future figure)",
+          "Descendant identification requires wider covenant."
+        ],
+        [
+          "Greek LXX / Matthew quotation",
+          "Psalm attributed to David in Gospel",
+          "kyrios → kyriō mou",
+          "Same lemma; distinct roles remain."
+        ],
+        [
+          "Matthew 22:41–46",
+          "Jesus cites David in debate",
+          "God → Messiah, on his reading",
+          "Raises relative status; no independently verified ancestry."
+        ]
+      ]
+    }
+  ]
+}
