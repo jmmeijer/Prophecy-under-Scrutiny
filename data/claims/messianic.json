@@ -28419,7 +28419,7 @@
     "source_group": "messianic",
     "source_number": 156,
     "title": "Jesus survives death through resurrection",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus survives death through resurrection.",
+    "source_claim_summary": "Row 156 reads Psalm 118:17–18 as assurance of the Messiah’s resurrection and cites Luke 24:5–7 and 1 Corinthians 15:20.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -28437,16 +28437,162 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A20&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The speaker expects to live and recount a rescue already experienced. A prospective resolve to testify supplies no prediction of death followed by resurrection.",
+            "source_ids": [
+              "ps7217_ps118",
+              "ps118_notes"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Psalter predates Jesus and preserves both negatives. The precise historical occasion of the hymn remains uncertain.",
+            "source_ids": [
+              "ps118_lxx",
+              "ps90_septdate"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The text distinguishes survival from death quite sharply. It supplies neither a future messianic subject nor an interval between death and return.",
+            "source_ids": [
+              "ps118_h17",
+              "ps118_h18"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Death in the crisis would count against ordinary preservation. Treating both escape from death and death followed by vindication as successes removes that test without an advance warrant.",
+            "source_ids": [
+              "ps7217_ps118",
+              "ps22_1cor15"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Execution and early resurrection proclamation have evidence. The reported appearances and empty tomb require evaluation beyond the fact that believers proclaimed resurrection.",
+            "source_ids": [
+              "mp_tacitus",
+              "ps22_luke24",
+              "ps22_1cor15"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Even granting Luke and Paul’s complete account, Jesus dies and is raised. The speaker says God withheld death in the crisis.",
+            "source_ids": [
+              "ps118_h18",
+              "ps118_lxx",
+              "ps118_death",
+              "ps22_luke24",
+              "ps22_1cor15"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A resurrection would be extraordinary. The less specific resemblance actually available here, deliverance from danger, is familiar in a thanksgiving song.",
+            "source_ids": [
+              "ps118_notes",
+              "ps118_mck"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Neither cited writer quotes these lines. A general appeal to Scripture establishes neither direct dependence on this verse nor independent verification of the miracle.",
+            "source_ids": [
+              "ps22_luke24",
+              "ps22_1cor15"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The identification requires importing the death from the later narrative and reading the psalm’s negation as referring only to permanent death. The catalogue gives no prior criterion for this change.",
+            "source_ids": [
+              "ps110_catalog",
+              "ps118_mck",
+              "ps118_h17",
+              "ps118_h18"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 118",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+118&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 23:44-56",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+23%3A44-56&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 24",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+24&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue links a worshipper’s relief at being spared to the Christian proclamation that Jesus died and rose. Verse 18 offers a way to test that link. What does the speaker say God allowed to happen?",
+      "literary_historical_context": "Psalm 118 opens and closes with communal thanks. In verses 5–14 the first-person speaker recalls distress, encirclement by nations and a near fall. Songs of victory follow. The speaker then asks for the gates to open so that thanks can be offered (vv. 19–21). A king leading a procession could speak on the people’s behalf. A collective voice is also possible. Either way, verses 17–18 explain why the speaker can join the celebration. The severity of the danger makes survival worth proclaiming.",
+      "original_language": "In verse 17 lōʾ ʾāmût kî ʾeḥyeh contrasts dying with continuing to live. The next clause gives the survivor a task, recounting God’s deeds. Verse 18 pairs an emphatic expression of discipline with a limit on its severity. The words wĕlammāwet lōʾ nĕtānānî deny that God handed the speaker over to death. Greek Psalm 117 retains both negatives, including ou paredōken me in verse 18. Neither version adds a qualification such as permanently. The point concerns this danger and says nothing about immunity to eventual death.",
+      "interpretation": "Luke 23:44–56 narrates death and burial. In Luke 24:5–7 two figures at the tomb remind the women of Jesus’ own earlier words about crucifixion and rising on the third day. Luke 24:44–46 later appeals broadly to Scripture, including the Psalms. Paul likewise reports a received tradition about death, burial, raising and appearances (1 Corinthians 15:3–8). Verse 20 uses firstfruits to argue that Jesus’ resurrection anticipates that of others. Neither passage identifies Psalm 118:17–18 as its source. Matthew’s explicit quotation of the rejected stone in verses 22–23 concerns a different image.",
+      "empirical_verification": "Paul distinguishes received reports from his own claimed experience. That makes his letter valuable evidence for early resurrection belief. Luke supplies a narrative of the tomb and appearances. Tacitus later reports execution under Pilate, with an uncertain information source. His testimony extends no further on the resurrection question. The correspondence can be assessed without deciding whether a miracle occurred.",
+      "logical_analysis": "Consider two outcomes. A ruler escapes an attack and goes to the sanctuary to give thanks. That fits both verses directly. A ruler dies, is buried and returns to life. That would be a more dramatic rescue, but it requires death to occur where verse 18 says it was withheld. Accepting the resurrection for the sake of argument therefore leaves the textual problem intact.",
+      "counterargument": "McKelvey understands the deliverance of the king as foreshadowing Christ’s victory over the grave and the rescue of his people. Vaillancourt argues that the psalm’s position in the Egyptian Hallel and the wider Psalter supports a royal, future-oriented reading. On that approach a greater deliverance can surpass the earlier pattern. This gives Christian readers a reason to use the hymn at Easter. The difference between the two rescues is precisely what makes the later application an extension of the earlier pattern.",
+      "conclusion": "Psalm 118:17–18 celebrates a life spared. The cited Christian texts insist that Jesus actually died. The hymn supplies a theme of deliverance, while the sequence of death and resurrection comes from the later testimony.",
+      "key_findings": [
+        "Verse 18 limits the punishment and clarifies the contrast in verse 17.",
+        "Luke and Paul affirm actual death before resurrection.",
+        "The correspondence problem remains even if resurrection is granted."
+      ],
+      "open_questions": [
+        "Is there a securely dated pre-Christian interpretation of these particular lines in which a Messiah dies and returns to life? The sources examined do not establish one."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps7217_ps118",
+        "ps118_vail",
+        "ps118_notes",
+        "ps118_lxx",
+        "ps90_septdate",
+        "ps118_h17",
+        "ps118_h18",
+        "ps22_1cor15",
+        "mp_tacitus",
+        "ps22_luke24",
+        "ps118_death",
+        "ps118_mck"
+      ]
+    },
+    "related_claims": [
+      "MP-060",
+      "MP-066",
+      "MP-073",
+      "MP-096",
+      "MP-108",
+      "MP-157"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-157",
