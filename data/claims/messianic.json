@@ -28142,7 +28142,7 @@
               "mp154_corley",
               "mp_mel_gen",
               "mp_mel_heb7",
-              "ps110_catalog"
+              "i6_catalog"
             ]
           }
         }
@@ -28208,7 +28208,7 @@
         "mp_mel_heb6",
         "ps22_heb5",
         "mp_mel_gen",
-        "ps110_catalog",
+        "i6_catalog",
         "mp154_emadi"
       ]
     },
@@ -28285,7 +28285,7 @@
             "status": "not_satisfied",
             "reason": "Sustained cruelty would count against calling someone compassionate. The catalogue gives no advance rule for weighing a whole life, deciding how many traits count or identifying the intended person.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "mp155_ps",
               "mp155_mt"
             ]
@@ -28331,7 +28331,7 @@
             "status": "not_satisfied",
             "reason": "The catalogue leaves the list of traits open. Paul’s use of the same poem to encourage donors illustrates how readily the portrait applies to other people.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "mp155_ps",
               "mp155_paul"
             ]
@@ -28395,7 +28395,7 @@
         "mp155_lxx",
         "ps90_septdate",
         "mp155_ubs",
-        "ps110_catalog",
+        "i6_catalog",
         "mp155_mt",
         "mp155_mk",
         "mp155_greek",
@@ -28523,7 +28523,7 @@
             "status": "not_satisfied",
             "reason": "The identification requires importing the death from the later narrative and reading the psalm’s negation as referring only to permanent death. The catalogue gives no prior criterion for this change.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "ps118_mck",
               "ps118_h17",
               "ps118_h18"
@@ -28569,7 +28569,7 @@
       ],
       "source_ids": [
         "messianic",
-        "ps110_catalog",
+        "i6_catalog",
         "ps7217_ps118",
         "ps118_vail",
         "ps118_notes",
@@ -28697,7 +28697,7 @@
             "status": "not_satisfied",
             "reason": "Christian and Davidic applications show that the same image can be assigned more than one historical referent. The catalogue supplies no prior rule selecting Jesus.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "ps118_vail",
               "ps118_acts"
             ]
@@ -28746,7 +28746,7 @@
       ],
       "source_ids": [
         "messianic",
-        "ps110_catalog",
+        "i6_catalog",
         "ps7217_ps118",
         "ps118_mck",
         "ps118_notes",
@@ -28830,7 +28830,7 @@
             "status": "uncertain",
             "reason": "A public arrival is historically investigable. The catalogue gives no threshold for presentation to Israel, and the verse sets no exclusive occasion for the greeting.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "ps118_mt"
             ]
           },
@@ -28875,7 +28875,7 @@
             "reason": "The same blessing appears again in Matthew 23. MP-159 draws a separate chronological inference from the line, without adding a separate witness to its meaning.",
             "source_ids": [
               "ps118_mt23",
-              "ps110_catalog",
+              "i6_catalog",
               "ps118_mt"
             ]
           }
@@ -28927,7 +28927,7 @@
       ],
       "source_ids": [
         "messianic",
-        "ps110_catalog",
+        "i6_catalog",
         "ps7217_ps118",
         "ps118_mck",
         "ps118_notes",
@@ -29012,7 +29012,7 @@
             "status": "satisfied",
             "reason": "On the conventional identification with the Second Temple, an arrival only after 70 CE would fail the catalogue’s timing test. That test is clear once the assumption is supplied.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "ps118_met"
             ]
           },
@@ -29057,7 +29057,7 @@
             "status": "not_satisfied",
             "reason": "MP-158 and MP-159 separate the greeting and an inferred timing condition within a single line and narrative sequence. The second use provides no independent prediction.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "ps118_mt",
               "ps118_h26"
             ]
@@ -29106,7 +29106,7 @@
       ],
       "source_ids": [
         "messianic",
-        "ps110_catalog",
+        "i6_catalog",
         "ps7217_ps118",
         "ps118_vail",
         "ps118_notes",
@@ -29246,7 +29246,7 @@
             "status": "not_satisfied",
             "reason": "Selecting Jesus requires moving beyond the immediate dynastic precedent. Rows 56, 57, 142, 160 and 186 reuse the family and throne traditions.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "mp160_k",
               "ps18_132"
             ]
@@ -29307,8 +29307,7 @@
       ],
       "source_ids": [
         "messianic",
-        "ps110_catalog",
-        "ps7217_ps118",
+        "i6_catalog",
         "mp160_human",
         "mp160_nich",
         "dc_levin",
@@ -29447,7 +29446,7 @@
             "status": "not_satisfied",
             "reason": "The reading singles out the back while leaving Israel, repeated assaults and severed cords outside the comparison. MP-237 also invokes the motif of blows to the back.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "p129_t"
             ]
           }
@@ -29491,8 +29490,7 @@
       ],
       "source_ids": [
         "messianic",
-        "ps110_catalog",
-        "ps7217_ps118",
+        "i6_catalog",
         "p129_s",
         "p129_t",
         "p129_n",
@@ -29572,7 +29570,7 @@
             "reason": "All kings praising God is a demanding condition at a defined point. No endpoint is given, and a representative delegation is a different test.",
             "source_ids": [
               "p138_t",
-              "ps110_catalog"
+              "i6_catalog"
             ]
           },
           "F1": {
@@ -29612,7 +29610,7 @@
             "reason": "Reading kings into Matthew through Psalm 72 and then counting the visitors as a separate confirmation of Psalm 138 would reuse the proposed identification.",
             "source_ids": [
               "ps72_text",
-              "ps110_catalog",
+              "i6_catalog",
               "ps72_mt2"
             ]
           }
@@ -29656,8 +29654,7 @@
       ],
       "source_ids": [
         "messianic",
-        "ps110_catalog",
-        "ps7217_ps118",
+        "i6_catalog",
         "ps72_powell",
         "ps72_grmt",
         "p138_t",
@@ -29737,7 +29734,7 @@
             "status": "not_satisfied",
             "reason": "A mission statement can be compared with subsequent conduct. The catalogue gives no advance threshold for the scope of restoration or reversal required by verse 6.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "p147_t",
               "ps91_luke"
             ]
@@ -29781,7 +29778,7 @@
             "status": "not_satisfied",
             "reason": "Choosing the longer text and the positive half of verse 6 increases the apparent match. The catalogue also uses the Nazareth discourse in MP-289.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "p147_t",
               "ps91_luke"
             ]
@@ -29826,8 +29823,7 @@
       ],
       "source_ids": [
         "messianic",
-        "ps110_catalog",
-        "ps7217_ps118",
+        "i6_catalog",
         "p147_s",
         "p147_t",
         "p147_n",
@@ -29954,7 +29950,7 @@
             "status": "not_satisfied",
             "reason": "Choosing the English word spirit and assigning a divine referent before testing the parallel favors the target. MP-221 reuses John 16 with a different source.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "pw_net0",
               "pw_j16"
             ]
@@ -30007,8 +30003,7 @@
       ],
       "source_ids": [
         "messianic",
-        "ps110_catalog",
-        "ps7217_ps118",
+        "i6_catalog",
         "pw_barnes",
         "is9_cor",
         "pw_p1",
@@ -30188,8 +30183,7 @@
       ],
       "source_ids": [
         "messianic",
-        "ps110_catalog",
-        "ps7217_ps118",
+        "i6_catalog",
         "ps22_col1",
         "is9_cor",
         "pw_p8",
@@ -30269,7 +30263,7 @@
             "status": "not_satisfied",
             "reason": "No criterion is offered for deciding in advance who would count as altogether desirable to this speaker. General admiration cannot identify her beloved.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "pw_song"
             ]
           },
@@ -30310,7 +30304,7 @@
             "status": "not_satisfied",
             "reason": "Interpreting the final compliment spiritually while leaving the preceding physical imagery aside requires a consistent rationale. The catalogue supplies no independent identification.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "pw_ubs",
               "pw_song"
             ]
@@ -30347,8 +30341,7 @@
       ],
       "source_ids": [
         "messianic",
-        "ps110_catalog",
-        "ps7217_ps118",
+        "i6_catalog",
         "pw_sp",
         "pw_song",
         "pw_songintro",
@@ -30463,7 +30456,7 @@
             "status": "not_satisfied",
             "reason": "The selection omits the surrounding movement of nations and its peaceful outcome, assigned separately to MP-168. Both belong to one vision.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "i2_t"
             ]
           }
@@ -30515,8 +30508,7 @@
       ],
       "source_ids": [
         "messianic",
-        "ps110_catalog",
-        "ps7217_ps118",
+        "i6_catalog",
         "i2_n",
         "i2_t",
         "i2_m",
@@ -30636,7 +30628,7 @@
             "status": "not_satisfied",
             "reason": "A reading that counts the grant of authority now and defers the specified result cannot count both as one completed success. The vision also supplies MP-167.",
             "source_ids": [
-              "ps110_catalog",
+              "i6_catalog",
               "i2_t",
               "i2_just"
             ]
@@ -30677,8 +30669,7 @@
       ],
       "source_ids": [
         "messianic",
-        "ps110_catalog",
-        "ps7217_ps118",
+        "i6_catalog",
         "i2_n",
         "i2_t",
         "i2_m",
@@ -30704,7 +30695,7 @@
     "source_group": "messianic",
     "source_number": 169,
     "title": "Isaiah's vision understood as Jesus' glory",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Isaiah's vision understood as Jesus' glory.",
+    "source_claim_summary": "Row 169 identifies the glory Isaiah saw in Isaiah 6:1 with Jesus’ glory, citing John 12:40–41.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -30718,23 +30709,153 @@
         "url": "https://www.biblegateway.com/passage/?search=John+12%3A40-41&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The speaker recalls a vision in the year of Uzziah’s death. The later commission concerns future resistance, but the vision itself is narrated as past.",
+            "source_ids": [
+              "i6_text",
+              "i6_hays"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll establishes the account before John’s application. This establishes priority over the Gospel, without independently dating the experience.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The divine king is identifiable in verse 5. The text gives no separate marker by which to identify the figure specifically as Jesus.",
+            "source_ids": [
+              "i6_text",
+              "i6_lxx"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The claim supplies no public observation that would distinguish seeing the preexistent Jesus from seeing the Lord without that identification.",
+            "source_ids": [
+              "i6_text",
+              "pass_j12"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John records the identification and Isaiah relates a vision. Neither provides an independent means of checking the perceived figure’s identity.",
+            "source_ids": [
+              "pass_j12",
+              "mp050_john"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "John’s glory language fits the Greek vision closely. Whether the two authors had the same personal referent remains unresolved.",
+            "source_ids": [
+              "i6_lxx",
+              "i6_j",
+              "pass_j12"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A distinctive theological claim is made, but no independently observable later event is specified.",
+            "source_ids": [
+              "i6_text",
+              "pass_j12"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "John expressly appeals to Isaiah while explaining unbelief. The verbal correspondence arises within that interpretation.",
+            "source_ids": [
+              "pass_j12",
+              "ps23_isa53"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Reading the Gospel’s identification back into the opening vision and counting that vision as an independent prediction would use the same interpretation twice.",
+            "source_ids": [
+              "i6_catalog",
+              "i6_hen"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 6",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+6&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John+12&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        }
+      ],
+      "text_summary": "John gives strong evidence for how an early Christian author read Isaiah. The catalogue asks the reader to take a further step and identify the figure in Isaiah’s original experience.",
+      "literary_historical_context": "The narrator dates the scene by the death of King Uzziah. Against that loss of a human king, Isaiah sees a ruler enthroned above the temple. In verse 5 he identifies the king as YHWH of hosts. His immediate concern is how a person with unclean lips can survive that encounter. The narrative then turns to cleansing and service.",
+      "original_language": "In Isaiah 6:1 the Hebrew account describes the hem of the robe filling the temple. In verse 3 the whole earth is full of divine glory. Greek Isaiah 6:1 brings glory into the opening line itself, where the house is filled with his glory. This makes the verbal connection to John especially close. John 12:41 uses the pronoun autou, his. The surrounding discussion of belief in Jesus strongly favors Jesus as its referent, as the NABRE note also concludes.",
+      "interpretation": "John 12:37–41 sets Isaiah 53:1 beside Isaiah 6:10 to explain why signs elicited resistance. The statement about seeing glory follows both quotations. Earlier in the chapter Jesus connects his hour of glory with death and being lifted up (vv. 23–33). Reading the throne scene and the rejected servant together helps explain why John places glory in a discussion of rejection.",
+      "empirical_verification": "We can establish the sequence of quotations and assess the pronoun in John. We cannot interview a second observer of the vision or independently establish the identity John attributes to its subject. The historical claim about the Gospel’s interpretation is stronger than the claim about Isaiah’s original perception.",
+      "logical_analysis": "Even granting John’s identification, the proposed correspondence would be an earlier encounter with a preexistent person. It would still lack a forecast of an event later performed by Jesus. Recognition of identity and fulfilment of a prediction require different evidence.",
+      "counterargument": "Henning argues that John deliberately moves Jesus from the role of the rejected prophet to the role of the glorious Lord. This accounts for a striking feature of the passage and makes the Christian reading stronger than a loose similarity of words. Accepting that reading as John’s intended theology still leaves the earlier vision’s referent dependent on John’s testimony.",
+      "conclusion": "John probably does mean that Isaiah saw Jesus’ glory. That finding supports the catalogue as a description of Johannine belief. Isaiah 6:1 gives no future event against which to test the identification.",
+      "key_findings": [
+        "Isaiah identifies the enthroned king in verse 5.",
+        "Greek Isaiah brings glory into verse 1 itself.",
+        "John’s identification can be clear even when predictive intent is absent."
+      ],
+      "open_questions": [
+        "How widely does John’s reference to what Isaiah said extend across the two quotations? The assessment allows both the throne and servant contexts."
+      ],
+      "source_ids": [
+        "messianic",
+        "i6_catalog",
+        "i6_text",
+        "i6_hays",
+        "ps23_isa53",
+        "i2_scroll",
+        "i6_lxx",
+        "pass_j12",
+        "mp050_john",
+        "i6_j",
+        "i6_hen"
+      ]
+    },
+    "related_claims": [
+      "MP-149",
+      "MP-170",
+      "MP-171",
+      "MP-172"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-170",
     "source_group": "messianic",
     "source_number": 170,
     "title": "Jesus commissioned by God",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus commissioned by God.",
+    "source_claim_summary": "Row 170 reads Isaiah 6:8 as identifying Jesus as the one sent by God. It cites John 12:38–45.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -30748,23 +30869,149 @@
         "url": "https://www.biblegateway.com/passage/?search=John+12%3A38-45&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The question solicits a volunteer and receives an answer in the same scene. Verse 9 commissions the respondent.",
+            "source_ids": [
+              "i6_text",
+              "i6_h8"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The commission narrative predates John’s account of Jesus’ mission.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The scene specifies Isaiah’s commission. No further envoy, later occasion or criterion selecting Jesus is stated.",
+            "source_ids": [
+              "i6_text"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "The narrative identifies who answered, so a direct substitution is testable. A repeated prophetic pattern has no stated limit on later applications.",
+            "source_ids": [
+              "i6_text",
+              "i6_hen"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John documents Jesus’ claim to represent his sender. The divine authorization is not independently observable in the passage.",
+            "source_ids": [
+              "pass_j12"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Jesus speaks of having been sent. John does not report him answering the question in Isaiah’s temple scene or receiving that scene’s instructions.",
+            "source_ids": [
+              "i6_text",
+              "pass_j12"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Being sent by God is a general feature of prophetic vocation. The details that distinguish this call are not repeated.",
+            "source_ids": [
+              "i6_text",
+              "i6_hays"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John quotes the neighboring hardening passage. Whether the sending language specifically echoes verse 8 remains open.",
+            "source_ids": [
+              "pass_j12",
+              "i6_hen"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-169 and MP-170 draw two roles out of the same Johannine argument. A case for typology must explain the shift instead of treating the roles as separate confirmations.",
+            "source_ids": [
+              "i6_catalog",
+              "i6_hen"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 6",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+6&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John+12&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The Lord asks who will go. The narrator volunteers. In John 12 Jesus speaks of the one who sent him. The shared idea of a commission raises a question about which role Jesus occupies in the earlier scene.",
+      "literary_historical_context": "The sequence matters. The person who confesses unclean lips in verse 5 receives purification in verses 6–7, answers in verse 8 and asks how long the task will last in verse 11. No speaker change introduces another volunteer. The answer to the divine question is already present before the message begins.",
+      "original_language": "The Hebrew moves from a singular sender to the question of who will go for us. The answer hinnĕnî, šĕlāḥēnî offers the speaker himself. Debate about the heavenly plural concerns those represented by the sender. It does not change the first-person response. Greek Isaiah likewise keeps the offer in the first person.",
+      "interpretation": "John 12:38–41 cites Isaiah 53:1 and 6:10. In verses 44–45 Jesus says that believing in him and seeing him lead to the one who sent him. The emphasis is on representation. John does not quote the volunteer’s words in verse 8. The specific link between that response and Jesus is made by the catalogue.",
+      "empirical_verification": "The two narratives permit comparison of how messengers describe their authority. They do not establish that the volunteer in Isaiah was Jesus or that the speech reports a second commission of a future Messiah.",
+      "logical_analysis": "The accompanying row makes Jesus the glorious figure whom Isaiah saw. This row compares him with the person who was sent. Christian theology can give Jesus a role in relation to the Father as well as divine status. The methodological problem is narrower. A direct identification with one participant cannot by itself establish a direct identification with another.",
+      "counterargument": "Henning’s reading takes the shift seriously. The rejection of Jesus can recall the rejection encountered by Isaiah, while John’s language of glory connects Jesus to the Lord. The two comparisons illuminate the Gospel together. This gives a coherent account of literary roles without replacing Isaiah as the original volunteer.",
+      "conclusion": "Isaiah 6:8 supplies a model of prophetic vocation with an explicit respondent. John presents Jesus as God’s envoy. Their common pattern does not establish a separate forecast of Jesus’ commission.",
+      "key_findings": [
+        "The same narrator is cleansed, volunteers and receives instructions.",
+        "John quotes verse 10 and speaks of sending without quoting verse 8.",
+        "The messenger and the enthroned king occupy distinct roles."
+      ],
+      "open_questions": [
+        "Does John intend a specific echo of Isaiah 6:8 in verses 44–45, beyond the broader comparison with a rejected prophet?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i6_catalog",
+        "i6_text",
+        "i6_hays",
+        "ps23_isa53",
+        "i6_lxx",
+        "i6_h8",
+        "i2_scroll",
+        "i6_hen",
+        "pass_j12"
+      ]
+    },
+    "related_claims": [
+      "MP-169",
+      "MP-171",
+      "MP-172",
+      "MP-226"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-171",
     "source_group": "messianic",
     "source_number": 171,
     "title": "Parables not understood by their audience",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Parables not understood by their audience.",
+    "source_claim_summary": "Row 171 takes Isaiah 6:9–10 as predicting that hearers would fail to understand Jesus’ parables, citing Matthew 13:13–15.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -30778,23 +31025,166 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+13%3A13-15&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "translation_dependency",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The commission anticipates sustained incomprehension among Isaiah’s hearers. This grants genuine forward reference within the narrative.",
+            "source_ids": [
+              "i6_text"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah’s wording predates the Gospel application.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The oracle addresses this people in Isaiah’s commission. It specifies neither a parable nor an identifiable later teacher.",
+            "source_ids": [
+              "i6_text",
+              "i6_h10"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Understanding can sometimes be checked by responses. The catalogue gives no proportion, time or test separating the predicted failure from ordinary misunderstanding.",
+            "source_ids": [
+              "i6_catalog",
+              "ps78_mt13"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew distinguishes receptive disciples from uncomprehending hearers. The narrative supplies no independent assessment of how much particular listeners understood.",
+            "source_ids": [
+              "ps78_mt13",
+              "ps78_mark4"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The motif and quotation match closely. The commission’s agency, setting and duration are not reproduced in full.",
+            "source_ids": [
+              "i6_h10",
+              "i6_lxx",
+              "i6_m",
+              "ps78_mt13"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Uneven comprehension of figurative instruction is common. A general report of it is a weak discriminator.",
+            "source_ids": [
+              "ps78_mt13",
+              "ps78_mark4"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Matthew explicitly quotes the Scripture being offered as prediction. His interpretation of the audience cannot count as a second independent identification of Isaiah’s intended occasion.",
+            "source_ids": [
+              "ps78_mt13",
+              "i6_lxx"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same passage also explains responses to signs in John and to Paul’s exposition in Acts. Choosing parables as the unique target requires another reason.",
+            "source_ids": [
+              "i6_catalog",
+              "pass_j12",
+              "i6_acts"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 6",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+6&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 13",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+13&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 4",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+4&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John+12&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 28",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+28&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew explicitly says that Isaiah’s prophecy is fulfilled in these hearers. That is stronger evidence of deliberate application than a resemblance noticed only by the catalogue. The remaining question is what Isaiah had specified about the teaching itself.",
+      "literary_historical_context": "Isaiah’s messenger must speak to people who will hear without grasping the message. When he asks how long, the answer in verses 11–12 describes abandoned towns and displacement. The commission has consequences for a land and people. No form of storytelling is prescribed.",
+      "original_language": "The Hebrew of Isaiah 6:10 commands the messenger to dull the people’s capacity to respond. Greek Isaiah reports a heart grown dull, heavy hearing and people closing their own eyes. Matthew’s extended quotation follows that Greek pattern. The conjunction hoti in Matthew 13:13 gives a reason for speaking in parables. Mark 4:12 frames its shorter citation with purpose language, rendered in order that. As Lo’s comparison shows, the wording affects how readers understand the function of parables.",
+      "interpretation": "Matthew 13:10–17 holds two ideas together. Knowledge of the kingdom is given to the disciples, and the wider audience is already failing to perceive. The following explanation of the sower depicts several responses to one message. Later the disciples answer affirmatively when asked whether they understand (v. 51). Matthew’s fulfilment claim therefore concerns particular hearers. Extending it to everyone would misread the chapter.",
+      "empirical_verification": "The episode documents a tradition of uneven reception. Even Mark’s insiders need explanation in 4:13. Needing help with a story, rejecting a teaching and being unable to understand are distinguishable states. The narratives give little basis for measuring them independently in the original audience.",
+      "logical_analysis": "Whether the parables expose resistance, deepen it or do both affects the proposed match. John 12 applies the same oracle to unbelief despite signs. Acts 28 applies it to an extended argument from Scripture. The repeated theme travels across forms of communication. That flexibility weakens the claim that parables were the distinctive feature predicted.",
+      "counterargument": "Matthew’s own formula is the strongest Christian evidence. A prophetic pattern of resisted revelation can reach a fuller expression in Jesus’ ministry even when the teaching method differs. That approach can accept Isaiah’s first audience and Matthew’s later one together. It explains a theological use of fulfilment without making the earlier text a specific forecast about parables.",
+      "conclusion": "Matthew deliberately interprets his audience through Isaiah. The original commission anticipates resistance, but the detail that the message would take the form of Jesus’ parables comes from the Gospel.",
+      "key_findings": [
+        "Matthew explicitly uses a fulfilment formula.",
+        "The Greek quotation gives the hearers a more active role in closing their eyes.",
+        "The same oracle is applied elsewhere to signs and scriptural argument."
+      ],
+      "open_questions": [
+        "How much of the difference between Mark and Matthew reflects their literary relationship? The comparison does not require resolving the Synoptic problem."
+      ],
+      "source_ids": [
+        "messianic",
+        "i6_catalog",
+        "i6_text",
+        "i6_hays",
+        "i6_koh",
+        "pass_j12",
+        "i6_acts",
+        "i2_scroll",
+        "i6_h10",
+        "ps78_mt13",
+        "ps78_mark4",
+        "i6_lxx",
+        "i6_m"
+      ]
+    },
+    "related_claims": [
+      "MP-134",
+      "MP-169",
+      "MP-170",
+      "MP-172"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-172",
     "source_group": "messianic",
     "source_number": 172,
     "title": "Audience fails to recognize Christ or heed him",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Audience fails to recognize Christ or heed him.",
+    "source_claim_summary": "Row 172 reads Isaiah 6:9–12 as anticipating failure to recognize or heed Christ and cites Acts 28:23–29.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -30808,16 +31198,148 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+28%3A23-29&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The commission anticipates persistent resistance and specifies the devastation that marks its duration.",
+            "source_ids": [
+              "i6_text"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah scroll establishes textual priority over the Roman setting of Acts.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The commission speaks of a people, towns and land. It never specifies Paul, Rome or a dispute about Jesus.",
+            "source_ids": [
+              "i6_text",
+              "i6_acts"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "The geographical consequences are concrete. The catalogue supplies no criterion connecting those consequences to the Roman discussion.",
+            "source_ids": [
+              "i6_catalog",
+              "i6_text"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Acts attests a divided response to Paul. Its account offers no independent record of the participants’ beliefs or the cause of disagreement.",
+            "source_ids": [
+              "i6_acts"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Some listeners believe. The resistant group fits a limited analogy, but Acts gives no counterpart in this episode to the devastation in the catalogue’s verses 11–12.",
+            "source_ids": [
+              "i6_text",
+              "i6_acts"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Disagreement during an extended religious argument is ordinary. The more distinctive sequence of collective judgment is not documented in this encounter.",
+            "source_ids": [
+              "i6_acts",
+              "i6_text"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The speech cites the oracle to interpret opposition. This makes the scriptural framing explicit and dependent on the text being assessed.",
+            "source_ids": [
+              "i6_acts",
+              "i6_lxx"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The selected range reaches beyond Paul’s quotation. Counting only the negative responses overlooks both the positive responses and the omitted endpoint.",
+            "source_ids": [
+              "i6_catalog",
+              "i6_text",
+              "i6_acts"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 6",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+6&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 28",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+28&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 13",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+13&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John+12&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Paul spends a day explaining his case about Jesus in Rome. Acts records both persuasion and disbelief before Paul quotes Isaiah. The catalogue’s Isaiah reference continues two verses beyond the quotation.",
+      "literary_historical_context": "Isaiah 6:9–10 describes the reception of the prophet’s message. In verses 11–12 the prophet asks how long the commission will last. The answer evokes cities emptied of inhabitants, deserted houses and removal far from the land. These details belong to the passage the catalogue chose. They constrain a claim that the entire unit was fulfilled.",
+      "original_language": "Acts 28:26–27 follows the Greek form of Isaiah in describing the hearers as closing their eyes. The verb ekammysan has a plural subject. In the Hebrew commission the prophet receives commands about the people’s faculties. The change affects responsibility and makes the Greek version particularly apt for a speech addressed to listeners who have just disagreed.",
+      "interpretation": "In Acts 28:23–25 Paul speaks to members of the Jewish community in Rome about the kingdom of God and Jesus. Some accept his argument and others do not. Paul attributes the earlier message to the Holy Spirit speaking through Isaiah to their ancestors. Verse 28 turns to Gentile listeners. The NRSVUE places verse 29 in a textual note. The longer form reports disagreement at departure, already present in verse 25. Neither reading makes the initial response unanimous.",
+      "empirical_verification": "The narrator provides a report of disagreement about Jesus after an exposition by Paul. That is indirect testimony about responses to preaching, not an encounter in which these listeners failed to recognize Jesus in person. Disagreement alone cannot establish inability to understand. The speech does not independently establish supernatural hardening.",
+      "logical_analysis": "The narrow comparison concerns those who rejected Paul’s argument. Their response fits a pattern without requiring every listener to reject it. A broader assertion about all Jewish people conflicts with the believers in verse 24. A claim covering the full source range must also explain what corresponds to the emptied towns and displacement. The Roman scene supplies no such sequence.",
+      "counterargument": "A Christian reading can see Paul continuing a prophetic mission in which opposition helps carry the message to more people. Köhler highlights the turn to Gentiles in Luke–Acts while recognizing that some Jewish listeners participate in salvation. Paul’s express appeal to Isaiah makes this reading substantial. Its force rests on the recurrence of a pattern, leaving the geographic endpoint of the original commission outside the comparison.",
+      "conclusion": "Acts applies Isaiah to one side of a divided audience. The application is explicit, yet the catalogue’s longer passage includes consequences that Acts does not identify with this meeting.",
+      "key_findings": [
+        "The audience divides before Paul quotes Isaiah.",
+        "Acts quotes Isaiah 6:9–10. The catalogue includes verses 11–12 as well.",
+        "The variant at Acts 28:29 does not change the mixed response."
+      ],
+      "open_questions": [
+        "Can the additional verses about devastation be connected to the proposed fulfilment by evidence independent of this analogy? The textual note follows the NRSVUE and the reception study uses Köhler’s abstract."
+      ],
+      "source_ids": [
+        "messianic",
+        "i6_catalog",
+        "i6_text",
+        "i6_hays",
+        "i6_koh",
+        "ps78_mt13",
+        "pass_j12",
+        "i2_scroll",
+        "i6_acts",
+        "i6_lxx"
+      ]
+    },
+    "related_claims": [
+      "MP-169",
+      "MP-170",
+      "MP-171",
+      "MP-233"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-173",

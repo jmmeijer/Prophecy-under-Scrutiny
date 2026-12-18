@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-171",
+  "figures": [
+    {
+      "id": "mp171-hardening-agency",
+      "section": "original_language",
+      "type": "comparison",
+      "title": "Who closes the eyes in Isaiah’s commission?",
+      "caption": "The Hebrew command and Greek account differ in agency. The later authors also apply the imagery to different encounters.",
+      "description": "Read across each row to compare who acts, what the audience encounters and how the writer explains the response.",
+      "source_ids": [
+        "i6_text",
+        "i6_h10",
+        "i6_lxx",
+        "pass_j12",
+        "ps78_mt13",
+        "i6_acts",
+        "i6_koh"
+      ],
+      "columns": [
+        "Passage",
+        "Who acts?",
+        "Setting",
+        "How the response is framed"
+      ],
+      "rows": [
+        [
+          "Hebrew Isaiah 6:9–12",
+          "The prophet receives commands.",
+          "A commission to this people",
+          "The prophet asks how long. The answer describes desolation."
+        ],
+        [
+          "Greek Isaiah 6:9–10",
+          "The people close their eyes.",
+          "The same commission",
+          "A description of dullness replaces commands in verse 10."
+        ],
+        [
+          "John 12:37–43",
+          "A singular agent blinds and hardens.",
+          "Signs performed by Jesus",
+          "Unbelief persists, though some leaders believe privately."
+        ],
+        [
+          "Matthew 13:10–17",
+          "Hearers close their eyes.",
+          "Jesus teaches in parables",
+          "Matthew explicitly calls the response fulfilment."
+        ],
+        [
+          "Acts 28:23–28",
+          "Hearers close their eyes.",
+          "Paul explains Scripture in Rome",
+          "Some are persuaded. Paul applies Isaiah amid disagreement."
+        ]
+      ]
+    }
+  ]
+}
