@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-173",
+  "figures": [
+    {
+      "id": "mp173-child-and-crisis",
+      "section": "literary_historical_context",
+      "type": "comparison",
+      "title": "What does the child’s age tell the audience?",
+      "caption": "Isaiah uses two childhood milestones to mark political change. Matthew and Luke explain the conception. The comparison leaves open whether the children in Isaiah 7 and 8 are the same person.",
+      "description": "Compare the recipients of each message, the detail about the child and the outcome that detail helps explain.",
+      "source_ids": [
+        "i7_seven",
+        "i7_eight",
+        "i7_pekah",
+        "i7_rezin",
+        "i7_mt",
+        "ps89roy_lk"
+      ],
+      "columns": [
+        "Passage",
+        "Audience",
+        "Marker",
+        "What the audience learns"
+      ],
+      "rows": [
+        [
+          "Isaiah 7:13–17",
+          "House of David and Ahaz",
+          "Before the boy can distinguish good from evil",
+          "The land of the two feared kings will be deserted. Assyria will threaten Judah."
+        ],
+        [
+          "Isaiah 8:1–4",
+          "Isaiah",
+          "Before the boy can address his parents",
+          "Assyria will carry off wealth from Damascus and spoil from Samaria."
+        ],
+        [
+          "2 Kings 15:29–30 and 16:5–9",
+          "Readers of the royal history",
+          "No child’s age supplied",
+          "Rezin and Pekah lose power. The account gives no date for Immanuel’s birth."
+        ],
+        [
+          "Matthew 1:18–25",
+          "Joseph and the reader",
+          "Pregnancy before marital relations",
+          "Joseph is to name the child Jesus. The narrator applies the sign of Emmanuel."
+        ],
+        [
+          "Luke 1:26–38",
+          "Mary",
+          "Her question before conception",
+          "The angel attributes conception to the Holy Spirit. The two kings play no role."
+        ]
+      ]
+    }
+  ]
+}

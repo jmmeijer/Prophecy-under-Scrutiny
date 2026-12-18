@@ -31346,7 +31346,7 @@
     "source_group": "messianic",
     "source_number": 173,
     "title": "Birth to a virgin",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Birth to a virgin.",
+    "source_claim_summary": "Row 173 claims that Isaiah 7:14 predicts birth to a virgin and cites Luke 1:35. The relevant claim concerns conception without a human father.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -31360,23 +31360,190 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A35&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Isaiah offers the house of David a sign involving a birth and the fate of two threatening rulers before the child matures. The forecast is real even on a present-pregnancy reading.",
+            "source_ids": [
+              "i7_seven",
+              "i7_nab"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll and Greek translation tradition predate the Gospels. This establishes priority over the Jesus claim, without dating the oracle’s first formulation relative to the war.",
+            "source_ids": [
+              "i2_scroll",
+              "i7_berg",
+              "i7_l7"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The political setting constrains the sign closely. The Hebrew does not specify conception without intercourse, identify Mary or announce a second pregnancy centuries later.",
+            "source_ids": [
+              "i7_h7",
+              "i7_net",
+              "i7_de"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "The condition involving the kings is testable in principle given a dated birth. The mother and birth date remain disputed, and a later repetition lacks a separate deadline.",
+            "source_ids": [
+              "i7_seven",
+              "i7_pekah",
+              "i7_rezin"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke and Matthew attest a tradition of virginal conception. The cited material cannot independently verify the circumstances of conception or divine causation.",
+            "source_ids": [
+              "ps89roy_lk",
+              "i7_mt"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The birth narratives match a virginal reading. They give no role to Jesus’ childhood in determining the fate of the rulers feared by Ahaz.",
+            "source_ids": [
+              "i7_seven",
+              "i7_mt",
+              "ps89roy_lk"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "An independently verified virginal conception would be extraordinary. The extent to which the earlier wording specifies such an event is disputed.",
+            "source_ids": [
+              "i7_de",
+              "i7_post",
+              "i7_net"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew quotes Isaiah directly. Luke does not quote the line here. Separate narratives do not by themselves establish independent channels of information about conception.",
+            "source_ids": [
+              "i7_mt",
+              "ps89roy_lk"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "A reading centered on verse 14 must explain verses 15–17 and the similar child marker in chapter 8. The wider royal reading gives a reason to revisit the sign but no independent date for a second fulfilment.",
+            "source_ids": [
+              "i7_seven",
+              "i7_eight",
+              "i7_post"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 7",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+7&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 8",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+8&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+1&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+1&version=NRSVUE"
+        },
+        {
+          "reference": "2 Kings 15",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+15&version=NRSVUE"
+        },
+        {
+          "reference": "2 Kings 16",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+16&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 24",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+24&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 9",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+9&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The decisive question is more specific than whether the young woman could be a virgin. Does Isaiah require that she conceive while still a virgin? Luke supplies that idea through Mary’s question and the angel’s answer. Isaiah gives the child a different job in the story. His development marks the time left to two kings.",
+      "literary_historical_context": "In the Syro-Ephraimite conflict of about 735–732 BCE, Rezin of Aram and Pekah of Israel threatened Jerusalem and intended to replace Ahaz. Isaiah addresses the house of David after Ahaz declines an offered sign. Before the boy can distinguish good from evil, the land of the two feared kings will be deserted. Assyria then threatens Judah itself. Second Kings 15:29–30 and 16:5–9 report territorial losses, Pekah’s assassination and Rezin’s death. They illuminate the political reversal but supply neither a birth record for Immanuel nor an exact measure of the land’s abandonment.",
+      "original_language": "The Hebrew hāʿalmâ refers to the young woman. The article can suggest a figure familiar in the scene without identifying her for us. Genesis 24:43 uses ʿalmâ of Rebekah, whose lack of sexual experience is stated separately in 24:16. This demonstrates compatibility with virginity. A further inference is needed to specify the circumstances of conception. The adjective hārâ can describe an existing pregnancy, as in the NRSVUE, or an imminent conception, as the NET understands it. Greek Isaiah has parthenos and a future expression for pregnancy. De Sousa cautions that the semantic ranges overlap enough to make deliberate theological alteration difficult to establish.",
+      "interpretation": "Luke 1:27, 34–35 identifies Mary as a virgin, records her question about sexual relations and attributes conception to the Holy Spirit. Verse 35 is an announcement. It does not cite Isaiah. Matthew 1:18–25 explicitly connects the pregnancy with Isaiah and places it before marital relations. The Greek rendering was available before Christianity. Neither a charge that Matthew invented that translation nor a claim that the translator already expected this particular miracle follows from the word choice.",
+      "empirical_verification": "Two Gospels describe the conception from different narrative perspectives. Their agreement is evidence for the belief, although neither supplies independently checkable evidence of parentage at conception. No conclusion that the event was impossible follows. Even granting the event for this assessment leaves the question of what Ahaz was meant to learn from the child’s age.",
+      "logical_analysis": "A child born centuries later would technically come after both rulers had fallen. That would satisfy an unrestricted reading of before, yet give Ahaz almost no information about the duration of his danger. Isaiah 8:1–4 offers a close comparison. Before another named child can address his parents, Assyria will take the wealth of Damascus and the spoil of Samaria. The parallel gives childhood milestones a concrete function even if the two children are distinct.",
+      "counterargument": "Postell defends a direct messianic reading from the shape of Isaiah 2–12, the royal hope of chapters 9 and 11, and the extraordinary sign offered to Ahaz. He sees Hezekiah as anticipating a greater ruler and argues for a miraculous conception. The NET notes instead allow an immediate child whose significance reaches a fuller expression in Christ. The first reading gives weight to the wider book but must still explain the local timing. The second preserves that timing but needs an additional reason to expect the later conception to differ from the first.",
+      "conclusion": "The sign genuinely looks forward. Its strongest immediate constraint is a political reversal measured by a child’s development. The catalogue’s specific claim about the manner of conception depends on a further reading of the sign. Luke describes that conception without independently establishing that Isaiah predicted it.",
+      "key_findings": [
+        "A virgin can be called ʿalmâ. The word alone does not explain how she conceives.",
+        "Luke supplies an announcement. Matthew explicitly applies Isaiah.",
+        "The fate of Rezin and Pekah is part of the test the oracle gives its audience."
+      ],
+      "open_questions": [
+        "Who was the woman known to the original audience, and was the child already conceived? A royal household and Isaiah’s household remain competing proposals.",
+        "The lexical discussion uses published editions, De Sousa’s abstract and selected sections of Postell. The scroll is dated from the museum description, without a new manuscript collation."
+      ],
+      "source_ids": [
+        "messianic",
+        "i7_catalog",
+        "i7_seven",
+        "i7_eight",
+        "i7_mt",
+        "i7_gen",
+        "i7_reb",
+        "is9_text",
+        "i7_nab",
+        "i2_scroll",
+        "i7_berg",
+        "i7_l7",
+        "i7_h7",
+        "i7_net",
+        "i7_de",
+        "i7_pekah",
+        "i7_rezin",
+        "ps89roy_lk",
+        "i7_post"
+      ]
+    },
+    "related_claims": [
+      "MP-001",
+      "MP-174",
+      "MP-175",
+      "MP-178",
+      "MP-295"
+    ],
+    "reviewed_on": "2026-12-19"
   },
   {
     "id": "MP-174",
     "source_group": "messianic",
     "source_number": 174,
     "title": "Jesus identified with Immanuel and divine presence",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus identified with Immanuel and divine presence.",
+    "source_claim_summary": "Row 174 identifies Jesus as Emmanuel, understood as God with us. It cites Matthew 1:18–23 and 1 Timothy 3:16 for Isaiah 7:14.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -31394,23 +31561,172 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Timothy+3%3A16&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle anticipates the birth and naming of a child as a sign for David’s house. The sign’s content and the child’s identity need separate evaluation.",
+            "source_ids": [
+              "i7_seven",
+              "i7_nab"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Immanuel name and its Greek transliteration belong to a textual tradition older than Matthew.",
+            "source_ids": [
+              "i2_scroll",
+              "i7_berg",
+              "i7_l7"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The name is unusually precise. Its meaning permits a claim about God’s presence with the people without specifying that the bearer is himself God.",
+            "source_ids": [
+              "i7_seven",
+              "i7_eight",
+              "i7_net"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Ordinary naming can be investigated. A symbolic title and a claim of incarnation require different evidence from a report of what Joseph called the child.",
+            "source_ids": [
+              "i7_mt",
+              "i7_tim"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew’s application and an early confession of manifestation in flesh are documented. Divine identity lies beyond what the occurrence of the words can verify.",
+            "source_ids": [
+              "i7_mt",
+              "is9_tim",
+              "i7_tim"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Matthew explains the name and applies it to Jesus. Joseph gives the child the name Jesus. A symbolic reading can reconcile these details but cannot independently establish incarnation.",
+            "source_ids": [
+              "i7_mt",
+              "i2_mt",
+              "i7_bock"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A prior name would be striking if independently attested in use. Here the exact form appears in the narrator’s quotation of the passage under test.",
+            "source_ids": [
+              "i7_l7",
+              "i7_gr",
+              "i7_mt"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Matthew directly quotes Isaiah. First Timothy gives no independent attestation of the child being called Emmanuel.",
+            "source_ids": [
+              "i7_mt",
+              "is9_tim"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Rows 174 and 175 use the same clause of Matthew. Switching between an ordinary name and a theological description changes the test for success.",
+            "source_ids": [
+              "i7_catalog",
+              "i7_mt",
+              "i7_eight"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 7",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+7&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 8",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+8&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+1&version=NRSVUE"
+        },
+        {
+          "reference": "1 Timothy 3",
+          "url": "https://www.biblegateway.com/passage/?search=1+Timothy+3&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 28",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+28&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue combines two claims. Matthew calls attention to the name Emmanuel, and the catalogue understands its meaning as identifying Jesus with God present among people. The first is explicit in the Gospel. The second requires an argument about what the name tells us about its bearer.",
+      "literary_historical_context": "Isaiah places named children inside a political crisis. Shear-jashub accompanies Isaiah to meet Ahaz in 7:3. The birth and name of Maher-shalal-hash-baz in 8:1–4 communicate a coming reversal. In 8:18 Isaiah describes himself and his children as signs. A child’s name can therefore convey a message about what God is doing. This explains the function of Immanuel even if the exact family is unknown.",
+      "original_language": "Hebrew ʿimmānû ʾēl forms a short statement about God being with us. Greek Isaiah 7:14 renders the name as Emmanouēl. Its naming verb kaleseis addresses a singular you. Matthew 1:23 has kalesousin, they will call. The NRSVUE renders the Hebrew with the mother naming the child. The NET notes discuss whether the Hebrew directly addresses her. The change to a plural in Matthew allows a wider group to recognize the significance of the name.",
+      "interpretation": "Within Matthew 1 the angel instructs Joseph to use Jesus in verse 21. The narrator then quotes Isaiah and translates Emmanuel in verse 23. Verse 25 records Joseph doing what the angel requested. The author holds both designations together. At the close of Matthew, Jesus promises continuing presence with his disciples (28:20). Bockmuehl’s study highlights how this theme extends across the Gospel. A reader has good literary reasons to take Emmanuel as an account of Jesus’ significance.",
+      "empirical_verification": "First Timothy 3:16 presents a confession about manifestation in flesh. The NRSVUE notes Greek who and variants God and which. The NET textual discussion favors the masculine relative pronoun hos over theos. The pronoun remains compatible with a Christological confession. Even adopting the explicit God reading would strengthen a statement about incarnation without supplying an independent witness to the name Emmanuel, the circumstances of conception or a link to Ahaz.",
+      "logical_analysis": "A name can assert that God is present through a person. A further premise is needed to conclude that the person is God. Conversely, insisting that Matthew must have intended a second everyday name overlooks his own account of Joseph’s action. The distinction protects a coherent theological interpretation while limiting what the verbal correspondence proves.",
+      "counterargument": "The strongest Christian case draws on the whole Gospel. An announcement of divine presence at the opening and Jesus’ own promise of presence at the end invite a reading in which he personally embodies what Isaiah’s sign expressed. A confession of Christ manifested in flesh can reinforce that reading. The key identification is supplied by the later Christian sources. It remains an open historical question whether it was independently recoverable from the eighth-century sign.",
+      "conclusion": "Matthew deliberately interprets Jesus as Emmanuel. The difference between the two names does not defeat that interpretation. The proposed prediction of divine identity remains unestablished because the earlier name can communicate God’s presence without defining the child’s nature.",
+      "key_findings": [
+        "The name Jesus and the explanation Emmanuel appear together in Matthew’s account.",
+        "The final promise of presence supports a thematic reading.",
+        "Neither main reading of 1 Timothy 3:16 names Emmanuel or cites Isaiah."
+      ],
+      "open_questions": [
+        "Can a pre-Christian source establish that the name required the child himself to be divine?",
+        "The discussion of 1 Timothy relies on published translation and textual notes. Bockmuehl’s argument is represented from the publisher abstract."
+      ],
+      "source_ids": [
+        "messianic",
+        "i7_catalog",
+        "i7_seven",
+        "i7_eight",
+        "i7_mt",
+        "i7_bock",
+        "i7_nab",
+        "i2_scroll",
+        "i7_berg",
+        "i7_l7",
+        "i7_net",
+        "i7_tim",
+        "is9_tim",
+        "i2_mt",
+        "i7_gr"
+      ]
+    },
+    "related_claims": [
+      "MP-173",
+      "MP-175",
+      "MP-179",
+      "MP-183"
+    ],
+    "reviewed_on": "2026-12-19"
   },
   {
     "id": "MP-175",
     "source_group": "messianic",
     "source_number": 175,
     "title": "Immanuel applied to Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Immanuel applied to Jesus.",
+    "source_claim_summary": "Row 175 cites Isaiah 8:8 as a prediction that Jesus would be called Emmanuel. It gives Matthew 1:23 as the fulfilment.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -31424,16 +31740,158 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A23&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The verse predicts the reach of Assyria’s advance. In the NRSVUE the speaker addresses Immanuel during that description. No second act of naming is foretold.",
+            "source_ids": [
+              "i7_eight",
+              "i7_h8"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Hebrew tradition and the Greek rendering of the phrase precede Matthew.",
+            "source_ids": [
+              "i2_scroll",
+              "i7_berg",
+              "i7_l8"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The address and the land are identifiable elements of the oracle. The verse supplies no future naming verb or distinguishing information about Jesus.",
+            "source_ids": [
+              "i7_h8",
+              "i7_eight"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "The extent of a military advance is historically assessable. A symbolic address without a future naming occasion supplies no comparable test of who would later receive the designation.",
+            "source_ids": [
+              "i7_eight",
+              "i7_net"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Matthew demonstrably applies Emmanuel to Jesus in the account of his birth. This limited literary observation requires no claim about ordinary usage.",
+            "source_ids": [
+              "i7_mt",
+              "i7_gr"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Matthew reproduces the birth and naming language of 7:14. His cited clause supplies neither the Assyrian setting nor a fulfilment of the flood described in 8:8.",
+            "source_ids": [
+              "i7_seven",
+              "i7_eight",
+              "i7_mt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A repeated name is expected where adjacent passages share a sign and a later author quotes that sign.",
+            "source_ids": [
+              "i7_l7",
+              "i7_l8",
+              "i7_gr"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The same quotation in Matthew supports row 174. There is no second naming report in row 175.",
+            "source_ids": [
+              "i7_catalog",
+              "i7_mt"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Separating the address from the invasion creates a second apparent success without a distinct prospective claim or outcome.",
+            "source_ids": [
+              "i7_catalog",
+              "i7_eight"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 7",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+7&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 8",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+8&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+1&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 28",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+28&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The name returns in Isaiah 8:8, but the action has changed. Isaiah 7 announces a birth. Isaiah 8 describes the waters of Assyria reaching into Judah. Which of those actions does Matthew quote?",
+      "literary_historical_context": "The chapter first places a time limit on the spoiling of Damascus and Samaria. Verses 5–8 then contrast the quiet waters of Shiloah with the overwhelming river identified as the king of Assyria. The water reaches Judah’s neck and the imagery shifts to outspread wings covering the land. Verses 9–10 challenge hostile peoples and explain why their plans will fail. Divine presence can carry a warning of judgment and a ground for hope in the same passage.",
+      "original_language": "In the Hebrew of verse 8 the land belongs to a singular addressee. The NRSVUE takes the closing words as a direct address to Immanuel. In verse 10 the corresponding words form a declaration that God is with us. Greek Isaiah translates the expression in 8:8 with meth’ hēmōn ho theos, the same words Matthew uses to explain the name. In 7:14 Greek Isaiah instead gives the transliterated name and a verb of calling. This distinction helps identify the source of each part of Matthew’s wording.",
+      "interpretation": "Matthew’s quotation has the woman, conception, son and naming formula of Isaiah 7:14. Its explanatory translation could also remind a Greek reader of Isaiah 8:8 and 8:10. The shared wording is a genuine link across the chapters. An author translating the name could also arrive at the same straightforward phrase without separately quoting chapter 8. Either way, Matthew 1:23 contains a single application.",
+      "empirical_verification": "One can verify that Matthew associates Jesus with Emmanuel. The passage supplies no separate record of people addressing him by that name in daily life. It also makes no claim that an Assyrian invasion of Judah occurred during his childhood. This limits the specific correspondence being counted, without requiring that a later literary allusion repeat every detail of its source.",
+      "logical_analysis": "Compare the catalogue entries as evidence. Removing row 175 leaves row 174’s quotation and explanation intact. Removing Matthew 1:23 deprives both rows of their only explicit Gospel naming formula. Isaiah 8 adds context to the earlier sign, but the rows remain dependent on the same later statement.",
+      "counterargument": "The singular expression your land can suggest a royal figure with a special relationship to Judah. Postell’s wider Davidic reading strengthens that possibility. The NET notes also consider the prophet’s household, including a proposed identification with Maher-shalal-hash-baz. Different names and developmental milestones leave the identification disputed. Even a royal addressee would give a reason to read the chapters together without creating another birth prediction in verse 8.",
+      "conclusion": "Isaiah 8:8 deepens the meaning of Immanuel in the crisis. Matthew’s explanation may resonate with its Greek wording. Counting this as a second fulfilled naming prediction gives one Gospel quotation more evidential weight than it can bear.",
+      "key_findings": [
+        "The predicted action in Isaiah 8:8 is an invasion.",
+        "The Greek wording may illuminate Matthew’s explanation of the name.",
+        "MP-174 and MP-175 share a single Gospel naming formula."
+      ],
+      "open_questions": [
+        "Did Matthew deliberately echo Greek Isaiah 8 when translating Emmanuel, or does the overlap follow directly from the name’s meaning?",
+        "Does the singular possessive favor a royal recipient strongly enough to resolve the child’s identity? The textual evidence considered here does not settle it."
+      ],
+      "source_ids": [
+        "messianic",
+        "i7_catalog",
+        "i7_seven",
+        "i7_eight",
+        "i7_mt",
+        "i7_bock",
+        "i7_h8",
+        "i2_scroll",
+        "i7_berg",
+        "i7_l8",
+        "i7_net",
+        "i7_gr",
+        "i7_l7",
+        "i7_post"
+      ]
+    },
+    "related_claims": [
+      "MP-173",
+      "MP-174",
+      "MP-177",
+      "MP-179"
+    ],
+    "reviewed_on": "2026-12-19"
   },
   {
     "id": "MP-176",
