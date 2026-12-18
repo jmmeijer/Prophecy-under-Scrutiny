@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-168",
+  "figures": [
+    {
+      "id": "mp168-authority-and-arbitration",
+      "section": "logical_analysis",
+      "type": "comparison",
+      "title": "What would count as arbitration between nations?",
+      "caption": "John 5 addresses authority. Isaiah 2 also describes a public action and its consequences. Conflict records test whether the outcome is complete today.",
+      "description": "Compare the claims at three stages, from authorization to the conduct of nations.",
+      "source_ids": [
+        "i2_t",
+        "i2_j5",
+        "i2_m",
+        "violence_ucdp2025"
+      ],
+      "columns": [
+        "Question",
+        "Isaiah 2:3–4",
+        "John 5:19–30 and other evidence"
+      ],
+      "rows": [
+        [
+          "Who judges?",
+          "The God of Jacob teaches and judges.",
+          "The Father gives judgment to the Son."
+        ],
+        [
+          "Which disputes?",
+          "Between nations and peoples.",
+          "John discusses life and resurrection. No international case is described."
+        ],
+        [
+          "What changes?",
+          "Nations abandon warfare and military training.",
+          "UCDP recorded eight interstate conflicts in 2025. Worldwide peace remains unrealized."
+        ]
+      ]
+    }
+  ]
+}
