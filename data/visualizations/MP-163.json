@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-163",
+  "figures": [
+    {
+      "id": "mp163-luke-healing",
+      "section": "original_language",
+      "type": "comparison",
+      "title": "Where does the healing phrase appear?",
+      "caption": "The longer reading brings Luke closer to Psalm 147. Isaiah already supplies the phrase in the scroll Luke names.",
+      "description": "Compare the speaker and the healing language in the two Greek sources and two English versions of Luke.",
+      "source_ids": [
+        "p147_g",
+        "p147_ig",
+        "p147_k",
+        "ps91_luke",
+        "p147_net"
+      ],
+      "columns": [
+        "Text",
+        "Healing the brokenhearted",
+        "Role in the passage"
+      ],
+      "rows": [
+        [
+          "Greek Psalm 146:3 (Hebrew 147:3)",
+          "Present",
+          "The worshipper praises the Lord’s care."
+        ],
+        [
+          "Greek Isaiah 61:1",
+          "Present",
+          "The anointed speaker describes a mission."
+        ],
+        [
+          "Luke 4:18, KJV",
+          "Present",
+          "Jesus reads from Isaiah, including the healing clause."
+        ],
+        [
+          "Luke 4:18, NRSVUE",
+          "Absent",
+          "Jesus reads from Isaiah, moving from good news for the poor to release for captives."
+        ]
+      ]
+    }
+  ]
+}

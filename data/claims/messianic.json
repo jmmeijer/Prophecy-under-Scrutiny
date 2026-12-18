@@ -29347,7 +29347,7 @@
     "source_group": "messianic",
     "source_number": 161,
     "title": "Jesus undergoes whipping",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus undergoes whipping.",
+    "source_claim_summary": "Row 161 takes the furrows on the speaker’s back in Psalm 129:3 as a prediction of the flogging of Jesus reported in Matthew 27:26.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -29361,23 +29361,161 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A26&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The opening instruction assigns the first-person recollection to Israel. Verse 3 illustrates its experience of repeated oppression.",
+            "source_ids": [
+              "p129_t",
+              "p129_n"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Psalter predates the Passion narratives. The priority of the poem need not entail an early prediction of flogging.",
+            "source_ids": [
+              "ps90_septdate",
+              "p129_t"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "A back and long furrows create a vivid image. The verse identifies no individual, whip, Roman official or execution.",
+            "source_ids": [
+              "p129_h",
+              "p129_t"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A report excluding a flogging would challenge the proposed parallel. The poem itself permits oppression without literal lash wounds, so the proposed event is not required in advance.",
+            "source_ids": [
+              "p129_t",
+              "p129_n"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Matthew, Mark and John attest flogging in the Passion. The basic event is historically credible even allowing literary dependence and uncertainty over its timing and instrument.",
+            "source_ids": [
+              "ps69b_mt27",
+              "ps69b_mk15",
+              "ps69b_jn19",
+              "p129_a"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The accounts describe flogging but provide no measurement or pattern of wounds. The poem describes Israel’s prolonged ordeal rather than a single prisoner’s punishment.",
+            "source_ids": [
+              "p129_t",
+              "ps69b_mt27",
+              "p129_a"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A beating in the context of Roman punishment offers a familiar basis for the comparison. The distinctive furrow pattern is precisely what the accounts do not document.",
+            "source_ids": [
+              "p129_a",
+              "p129_h"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew shares the sequence with Mark. No direct quotation from this psalm is apparent. A genuine beating and later scriptural comparison are compatible.",
+            "source_ids": [
+              "ps69b_mk15",
+              "ps69b_mt27",
+              "ps69b_jn19"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The reading singles out the back while leaving Israel, repeated assaults and severed cords outside the comparison. MP-237 also invokes the motif of blows to the back.",
+            "source_ids": [
+              "ps110_catalog",
+              "p129_t"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 129",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+129&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The Gospel reports a flogging. The psalm pictures plowers cutting long furrows across a back. Before deciding how closely the images match, the poem tells us whose back this is.",
+      "literary_historical_context": "Psalm 129:1 calls on Israel to speak. The first-person voice recalls attacks from youth onward and insists that the attackers have failed to prevail. In verse 4 the Lord cuts the cords of the wicked, possibly the harness that made plowing possible. Hostility to Zion, withered grass and empty harvests carry the agricultural imagery through verses 5–8. The poem lets a community tell its history through the body of one speaker.",
+      "original_language": "The Hebrew verb ḥārĕšû and the noun for plowers repeat the same root. The following line extends the image with long furrows. Stripes left by a beating are a plausible physical analogy. The words themselves describe cultivation. Matthew’s phragellōsas explicitly refers to flogging and gives no description of the resulting marks.",
+      "interpretation": "Matthew 27:26 and Mark 15:15 place the punishment at the handover for crucifixion. John 19:1 places it earlier in the hearing, with further exchanges before the final handover. This difference affects reconstruction of the sequence more than the basic report. None of these passages directs the reader to Psalm 129.",
+      "empirical_verification": "The shared report gives good grounds to accept a flogging. Matthew and Mark are closely parallel and should not be counted as wholly independent reports. Nicolotti stresses the lack of detail about the implement. The accounts cannot establish the exact shape or length of wounds. An illustration based on the psalm could not supply the missing observation.",
+      "logical_analysis": "The strongest visible feature of the proposed match is a reconstruction. A reader imagines stripes after a flogging and compares them with furrows. Even if the poet had actual whipping in mind as a model for oppression, an image borrowed from a familiar punishment would still describe Israel’s experience.",
+      "counterargument": "The readings collected in Spurgeon’s Treasury of David include an explicitly predictive interpretation and the observation that the aftermath of a severe flogging resembles plowed ground. A Christian who sees Jesus as embodying Israel can connect both the suffering and the eventual vindication. That representative role supplies the bridge from the nation to Jesus. Verse 1 by itself directs the song to Israel.",
+      "conclusion": "The event is credible and the metaphor evocative. The text gives the experience to Israel and recalls what its enemies have already done. A prediction of Jesus’ punishment requires a further identification.",
+      "key_findings": [
+        "The opening verse identifies the collective speaker.",
+        "The evangelists report a flogging without describing a furrow pattern.",
+        "A historical event can be credible while its proposed prediction remains unsupported."
+      ],
+      "open_questions": [
+        "Was the agricultural image originally prompted by lash wounds, invasion or another experience of oppression? The poem does not decide the physical origin of its imagery."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps7217_ps118",
+        "p129_s",
+        "p129_t",
+        "p129_n",
+        "ps90_septdate",
+        "p129_h",
+        "ps69b_mt27",
+        "ps69b_mk15",
+        "ps69b_jn19",
+        "p129_a"
+      ]
+    },
+    "related_claims": [
+      "MP-086",
+      "MP-237"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-162",
     "source_group": "messianic",
     "source_number": 162,
     "title": "Rulers marvel at David's descendant",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Rulers marvel at David's descendant.",
+    "source_claim_summary": "Row 162 treats Psalm 138:1–6 as predicting that kings would marvel at the supremacy of David’s descendant. The cited passage is Matthew 2:2–6.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -29391,23 +29529,159 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A2-6&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "Verses 4–5 can express expectation or prayer for universal praise of the Lord. Neither requires a particular royal birth.",
+            "source_ids": [
+              "p138_t",
+              "p138_n"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The psalm belongs to a pre-Christian collection. The Davidic heading by itself cannot establish authorship.",
+            "source_ids": [
+              "ps90_septdate",
+              "p138_t"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The universal scope is explicit, but the object is the Lord. The poem does not specify a child, star, Bethlehem or visit.",
+            "source_ids": [
+              "p138_h",
+              "p138_t"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "All kings praising God is a demanding condition at a defined point. No endpoint is given, and a representative delegation is a different test.",
+            "source_ids": [
+              "p138_t",
+              "ps110_catalog"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew narrates the visitors and Herod’s response. The cited material offers no independent documentation of this audience or its dialogue.",
+            "source_ids": [
+              "ps72_mt2",
+              "ps72_grmt"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The named king is alarmed. The visitors are magi, and the act of homage occurs beyond the cited verses. Even that wider scene lacks the universal praise specified.",
+            "source_ids": [
+              "ps72_mt2",
+              "p138_t"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A scene of visitors honoring a child can illustrate international recognition. The more distinctive response of all rulers is absent.",
+            "source_ids": [
+              "p138_t",
+              "ps72_mt2"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew explicitly invokes a different passage about Bethlehem. Scriptural shaping is evident, while direct use of Psalm 138 remains unestablished.",
+            "source_ids": [
+              "ps72_mt2",
+              "ps72_isa60"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Reading kings into Matthew through Psalm 72 and then counting the visitors as a separate confirmation of Psalm 138 would reuse the proposed identification.",
+            "source_ids": [
+              "ps72_text",
+              "ps110_catalog",
+              "ps72_mt2"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 138",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+138&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 2",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+2&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 72",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+72&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 60",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+60&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue speaks of astonished kings. In Matthew 2:2–6 the visitors ask where to find a newborn king, the reigning king is alarmed and the scriptural experts identify Bethlehem. The roles are easy to conflate.",
+      "literary_historical_context": "Psalm 138 begins with an individual thanking the Lord for answering a plea. Verses 4–5 extend the praise to the kings of the earth, who hear God’s words and sing of his ways. Verse 6 explains that the exalted Lord attends to lowly people. The Davidic heading associates the song with David. It does not introduce a descendant into this scene.",
+      "original_language": "In verse 4 yôdûkā has a plural subject and a second-person singular object. The speakers praise you, and the address names YHWH. The scope is all the kings of the earth. The verb expresses praise or thanksgiving rather than surprise. Matthew 2:1 calls the eastern visitors magoi. The royal title in their question belongs to the child they seek. Herod is the ruler who hears the news.",
+      "interpretation": "Verse 2 gives the visitors’ purpose. Verse 3 reports Herod’s disturbance. Verses 4–6 describe his consultation and a scriptural answer concerning the birthplace of a ruler. Extending the passage to verse 11 strengthens the proposed parallel by including actual homage and gifts. It still supplies no royal title for the visitors. Verse 13 makes Herod’s hostile purpose explicit.",
+      "empirical_verification": "Even accepting the entire visit as historical, the cited account gives no evidence that the magi ruled kingdoms. It also distinguishes a king seeking information from visitors seeking to honor Jesus. No worldwide response follows from this one encounter.",
+      "logical_analysis": "Each step changes a different element. The divine recipient becomes David’s descendant, all rulers become a delegation, and sung thanks become wonder or homage. MP-129 already considers the same visitors in relation to royal gifts in Psalm 72. Those gifts cannot independently establish the visitors’ rank in Matthew.",
+      "counterargument": "The Epiphany tradition offers a coherent representative reading. Benedict XVI treats the magi as representing peoples coming to Christ and invokes Isaiah 60. Psalm 72 likewise pictures kings bringing gifts. If Christ manifests divine glory, honoring him may count theologically as honoring God. The visitors could then anticipate a fuller response. Representation and anticipation explain why the scene matters to Christians without establishing that the response of all kings has occurred.",
+      "conclusion": "The only reigning king identified in the cited scene reacts with alarm. The visitors’ homage can illustrate a hope for the nations, but Matthew does not report the universal royal praise addressed to the Lord in Psalm 138.",
+      "key_findings": [
+        "Matthew distinguishes the royal child, the visitors and King Herod.",
+        "The actual homage occurs in Matthew 2:11, outside the catalogue’s range.",
+        "The psalm’s universal language exceeds even the extended Gospel scene."
+      ],
+      "open_questions": [
+        "Can evidence independent of the later royal interpretation establish the visitors’ status or the historical details of their audience with Herod?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps7217_ps118",
+        "ps72_powell",
+        "ps72_grmt",
+        "p138_t",
+        "p138_n",
+        "ps90_septdate",
+        "p138_h",
+        "ps72_mt2",
+        "ps72_isa60",
+        "ps72_text"
+      ]
+    },
+    "related_claims": [
+      "MP-129",
+      "MP-133",
+      "MP-323"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-163",
     "source_group": "messianic",
     "source_number": 163,
     "title": "Jesus' ministry to the afflicted",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' ministry to the afflicted.",
+    "source_claim_summary": "Row 163 presents Psalm 147:3, 6 as a description of Christ’s earthly ministry and cites Luke 4:18.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -29421,16 +29695,161 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+4%3A18&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "translation_dependency",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The hymn praises the Lord’s care for a scattered people. The cited verses do not announce a future human ministry.",
+            "source_ids": [
+              "p147_t",
+              "p147_n"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Psalter predates Luke and already contains the healing expression. This does not establish a prior messianic reading.",
+            "source_ids": [
+              "p147_g",
+              "ps90_septdate"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Healing distress and sustaining vulnerable people describe a broad field of activity. The poem identifies the Lord and gives no distinctive earthly ministry or time.",
+            "source_ids": [
+              "p147_t"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A mission statement can be compared with subsequent conduct. The catalogue gives no advance threshold for the scope of restoration or reversal required by verse 6.",
+            "source_ids": [
+              "ps110_catalog",
+              "p147_t",
+              "ps91_luke"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke portrays proclamation and healing, but the cited verse is a reading in a synagogue. It cannot itself verify a full ministry or divine agency.",
+            "source_ids": [
+              "ps91_luke",
+              "p147_net"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The longer reading strengthens a verbal correspondence with verse 3. Neither form of the speech reports both the lifting of the oppressed and the humbling of the wicked in verse 6.",
+            "source_ids": [
+              "p147_k",
+              "ps91_luke",
+              "p147_t"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Care for the vulnerable is a recurring scriptural theme. Isaiah supplies the same vocabulary and mission directly.",
+            "source_ids": [
+              "p147_i",
+              "p147_j",
+              "p147_ig"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Luke expressly reads Isaiah. The link to Psalm 147 is thematic, and an expanded reading may reflect further alignment to Isaiah. Direct dependence on this psalm remains unproven.",
+            "source_ids": [
+              "p147_g",
+              "p147_ig",
+              "p147_net"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Choosing the longer text and the positive half of verse 6 increases the apparent match. The catalogue also uses the Nazareth discourse in MP-289.",
+            "source_ids": [
+              "ps110_catalog",
+              "p147_t",
+              "ps91_luke"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 147",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+147&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 4",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+4&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 61",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+61&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 58",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+58&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The closest verbal parallel depends on which text of Luke a reader opens. The King James Version includes healing the brokenhearted in Luke 4:18. The NRSVUE omits that clause. Both versions identify the scroll being read as Isaiah.",
+      "literary_historical_context": "Psalm 147:2–6 moves from rebuilding Jerusalem and gathering scattered Israelites to healing broken hearts, numbering stars and reversing the position of the oppressed and wicked. The same Lord governs creation and attends to people in distress. In this setting wounded people can include a community recovering from displacement. The image can also speak to individual grief.",
+      "original_language": "Greek Psalm 146:3, corresponding to Hebrew Psalm 147:3, describes one who heals those broken in heart. Greek Isaiah 61:1 uses closely related language with an infinitive of healing. Luke’s longer reading includes that infinitive. The NET textual note reports the clause in many manuscripts, especially later Byzantine witnesses, and its absence in major witnesses including Sinaiticus and Vaticanus. The editors prefer the shorter reading because a scribe familiar with Isaiah could readily supply the clause. That judgment explains the translation difference without making the assessment hinge on it.",
+      "interpretation": "Luke 4:16–21 names Isaiah, describes a reading that combines Isaiah 61:1–2 with release language from Isaiah 58:6, and reports Jesus applying the reading to the present. The fulfilment declaration in verse 21 points to what he has just read. The catalogue supplies the additional link to Psalm 147. Even if the longer wording is original, Isaiah already accounts for the shared phrase.",
+      "empirical_verification": "Luke 4:31–41 subsequently portrays Jesus relieving suffering, including that of Simon’s mother-in-law. Those episodes give the mission narrative content beyond the reading. They do not independently document the whole range of claims about divine action in the hymn. The synagogue speech itself states a vocation rather than measuring its results.",
+      "logical_analysis": "The proposed comparison works best with verse 3 and the first half of verse 6. The same verse that lifts the downtrodden brings the wicked to the ground. A selective thematic comparison need not reproduce every surrounding image, but it cannot gain the evidential force of a precise prediction by leaving its scope undefined. MP-289 also draws on this same speech.",
+      "counterargument": "A Christian can understand Jesus’ acts of mercy as the way Israel’s God carries out the work the psalm celebrates. Spurgeon’s sermon on Psalm 147:3 illustrates the pastoral force of applying the healing image to Christ. Luke’s claim about the Spirit gives that application a theological basis. The additional premise is that divine action described in the hymn takes historical form in Jesus. The hymn does not single out that mode of action.",
+      "conclusion": "The language of healing genuinely connects these texts. The longer form of Luke makes the resemblance more visible, yet Isaiah remains the named reading under either textual choice. The identification of Psalm 147 as a separate prediction remains unsupported.",
+      "key_findings": [
+        "The psalm praises God for restoration and reversal.",
+        "The disputed words in Luke are already present in Greek Isaiah.",
+        "Luke 4:21 applies the scroll Jesus has just read."
+      ],
+      "open_questions": [
+        "The textual discussion relies on the NET apparatus and published Greek editions. It does not independently collate manuscripts or settle the exact wording of a historical synagogue reading."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps7217_ps118",
+        "p147_s",
+        "p147_t",
+        "p147_n",
+        "p147_g",
+        "ps90_septdate",
+        "ps91_luke",
+        "p147_net",
+        "p147_k",
+        "p147_i",
+        "p147_j",
+        "p147_ig"
+      ]
+    },
+    "related_claims": [
+      "MP-155",
+      "MP-208",
+      "MP-288",
+      "MP-289",
+      "MP-290",
+      "MP-291"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-164",

@@ -7029,5 +7029,95 @@
   "mp160_k": {
     "title": "1 Kings 2:10-12 (NRSVUE)",
     "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A10-12&version=NRSVUE"
+  },
+  "p129_t": {
+    "title": "Psalm 129 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+129&version=NRSVUE"
+  },
+  "p129_n": {
+    "title": "Psalm 129 (NABRE), USCCB",
+    "url": "https://bible.usccb.org/bible/psalms/129",
+    "access_note": "Literary context and translation notes."
+  },
+  "p138_t": {
+    "title": "Psalm 138 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+138&version=NRSVUE"
+  },
+  "p138_n": {
+    "title": "Psalm 138 (NABRE), USCCB",
+    "url": "https://bible.usccb.org/bible/psalms/138",
+    "access_note": "Literary context and translation notes."
+  },
+  "p147_t": {
+    "title": "Psalm 147 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+147&version=NRSVUE"
+  },
+  "p147_n": {
+    "title": "Psalm 147 (NABRE), USCCB",
+    "url": "https://bible.usccb.org/bible/psalms/147",
+    "access_note": "Literary context and translation notes."
+  },
+  "p129_h": {
+    "title": "Psalm 129:3 Hebrew interlinear",
+    "url": "https://biblehub.com/interlinear/psalms/129-3.htm",
+    "access_note": "Hebrew forms and syntax."
+  },
+  "p138_h": {
+    "title": "Psalm 138:4 Hebrew interlinear",
+    "url": "https://biblehub.com/interlinear/psalms/138-4.htm",
+    "access_note": "Hebrew forms and syntax."
+  },
+  "p129_g": {
+    "title": "Matthew 27:26 Greek interlinear",
+    "url": "https://biblehub.com/interlinear/matthew/27-26.htm",
+    "access_note": "Greek verb for flogging."
+  },
+  "p129_s": {
+    "title": "C. H. Spurgeon, Treasury of David, Psalm 129",
+    "url": "https://archive.spurgeon.org/treasury/ps129.php",
+    "access_note": "Especially the collected Christian readings of verse 3."
+  },
+  "p129_a": {
+    "title": "Andrea Nicolotti, The Scourge of Jesus and the Roman Scourge",
+    "url": "https://iris.unito.it/retrieve/e27ce433-7236-2581-e053-d805fe0acbaa/Nicolotti%2C%20The%20Scourge%20of%20Jesus%20and%20the%20Roman%20Scourge.pdf",
+    "access_note": "Opening discussion of the Gospel evidence and limits on reconstructing the instrument."
+  },
+  "p138_b": {
+    "title": "Benedict XVI, Epiphany Angelus, 6 January 2006",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/angelus/2006/documents/hf_ben-xvi_ang_20060106_epifania.html",
+    "access_note": "Magi as representatives of the nations, with reference to Isaiah 60."
+  },
+  "p147_i": {
+    "title": "Isaiah 61 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Isaiah+61&version=NRSVUE"
+  },
+  "p147_j": {
+    "title": "Isaiah 58 (NRSVUE)",
+    "url": "https://www.biblegateway.com/passage/?search=Isaiah+58&version=NRSVUE"
+  },
+  "p147_g": {
+    "title": "Greek Psalm 146 (Hebrew 147:1–11), Deutsche Bibelgesellschaft",
+    "url": "https://www.die-bibel.de/bibel/LXX/PSA.146",
+    "access_note": "Verse 3, healing the brokenhearted."
+  },
+  "p147_ig": {
+    "title": "Greek Isaiah 61, Deutsche Bibelgesellschaft",
+    "url": "https://www.die-bibel.de/bibel/LXX/ISA.61",
+    "access_note": "Verse 1 in comparison with Luke 4."
+  },
+  "p147_k": {
+    "title": "Luke 4:18 (KJV)",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+4%3A18&version=KJV",
+    "access_note": "Example of the longer reading."
+  },
+  "p147_net": {
+    "title": "Luke 4:16–30, NET translation and notes",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+4%3A16-30&version=NET",
+    "access_note": "Textual note on verse 18 and sources of the reading in Isaiah 61 and 58."
+  },
+  "p147_s": {
+    "title": "C. H. Spurgeon, Healing for the Wounded (1855)",
+    "url": "https://www.spurgeon.org/sermons/healing-for-the-wounded",
+    "access_note": "Christian pastoral reading of Psalm 147:3."
   }
 }
