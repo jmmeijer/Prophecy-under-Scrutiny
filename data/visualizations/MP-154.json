@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-154",
+  "figures": [
+    {
+      "id": "mp154-priesthood-comparison",
+      "section": "interpretation",
+      "type": "comparison",
+      "title": "How does the priest of Salem become a model for Jesus?",
+      "caption": "The oath comes from the psalm. The identification of Jesus and the location of his ministry come from Hebrews.",
+      "description": "Read across each row to distinguish the person in view, the contribution of the passage and the question it leaves open.",
+      "source_ids": [
+        "mp_mel_gen",
+        "ps110_text",
+        "ps110_lxx",
+        "mp_mel_heb6",
+        "mp_mel_heb7",
+        "mp154_heb8"
+      ],
+      "columns": [
+        "Passage",
+        "Person in view",
+        "What the text supplies",
+        "What remains open"
+      ],
+      "rows": [
+        [
+          "Genesis 14:18–20",
+          "Melchizedek",
+          "A king of Salem who serves as priest and blesses Abram.",
+          "How long did he serve?"
+        ],
+        [
+          "Psalm 110:1–4",
+          "The ruler addressed",
+          "God swears to sustain his priesthood.",
+          "Which ruler receives the oath?"
+        ],
+        [
+          "Greek Psalm 109:4",
+          "The same addressee",
+          "An explicit comparison with Melchizedek’s order.",
+          "What does the resemblance entail?"
+        ],
+        [
+          "Hebrews 6:19–20",
+          "Jesus",
+          "The author names Jesus as high priest and forerunner.",
+          "How can someone from Judah qualify?"
+        ],
+        [
+          "Hebrews 7:11–25 and 8:1–5",
+          "Jesus in heaven",
+          "Enduring life grounds his service in a heavenly sanctuary.",
+          "What independently confirms the appointment?"
+        ]
+      ]
+    }
+  ]
+}
