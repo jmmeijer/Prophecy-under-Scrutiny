@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-155",
+  "figures": [
+    {
+      "id": "mp155-paired-acrostics",
+      "section": "literary_historical_context",
+      "type": "comparison",
+      "title": "Whose character does Psalm 112 describe?",
+      "caption": "Psalm 111 names God in verse 4. Psalm 112 repeats two qualities and adds righteousness, leaving the subject of the adjectives implicit.",
+      "description": "Compare the same positions in the two alphabetic poems, then read their closing and opening lines together.",
+      "source_ids": [
+        "mp155_pair",
+        "mp155_ps",
+        "mp155_ubs",
+        "mp155_love"
+      ],
+      "columns": [
+        "Passage",
+        "Psalm 111",
+        "Psalm 112",
+        "Connection"
+      ],
+      "rows": [
+        [
+          "Verse 3",
+          "God’s works display majesty. His righteousness endures.",
+          "The household prospers. The worshipper’s righteousness endures.",
+          "Both lines affirm lasting righteousness."
+        ],
+        [
+          "Verse 4",
+          "The Lord is gracious and merciful.",
+          "Three qualities appear together — grace, mercy and righteousness.",
+          "The worshipper may mirror God, or the line may again describe God."
+        ],
+        [
+          "Verse 5",
+          "God feeds those who fear him.",
+          "The generous lender acts justly.",
+          "Provision for others gives mercy a practical form."
+        ],
+        [
+          "Psalm 111:10 → 112:1",
+          "Wisdom begins with reverence for the Lord.",
+          "The blessing opens with people who revere the Lord.",
+          "The second poem shows how the first poem’s wisdom shapes a life."
+        ]
+      ]
+    }
+  ]
+}
