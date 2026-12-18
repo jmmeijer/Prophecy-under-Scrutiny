@@ -29136,7 +29136,7 @@
     "source_group": "messianic",
     "source_number": 160,
     "title": "Davidic offspring occupies the throne",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Davidic offspring occupies the throne.",
+    "source_claim_summary": "Row 160 emphasizes physical descent from David in Psalm 132:11 and cites Luke 1:32 and Acts 2:30. The verse also promises that David’s offspring will occupy his throne.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -29154,16 +29154,193 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A30&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oath anticipates a Davidic successor. Verse 12 separately conditions the continuation through later sons on covenant fidelity.",
+            "source_ids": [
+              "ps18_132",
+              "mp160_n",
+              "is179_samuel"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Psalter predates Jesus. This does not date the poem before Solomon’s accession, which is a different historical comparison.",
+            "source_ids": [
+              "mp160_lxx",
+              "ps90_septdate",
+              "mp160_k"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Family and office constrain the promise, but a succession of Davidic heirs fits. No date or further criterion isolates Jesus from that line.",
+            "source_ids": [
+              "mp160_h",
+              "ps18_132",
+              "mp160_k"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "Documentary evidence could in principle establish or contradict descent and public accession. The later heavenly interpretation of the office is less accessible to those tests.",
+            "source_ids": [
+              "mp160_h",
+              "ps89roy_lk",
+              "ps110_acts"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Paul attests an early claim of descent. The Gospel lines differ and both involve Joseph. The available evidence neither verifies the biological chain nor excludes every possible line.",
+            "source_ids": [
+              "dc_romans",
+              "dc_luke_genealogy",
+              "dc_matthew",
+              "ps89roy_lk"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Luke announces the throne and Acts associates David’s oath with exaltation. Physical ancestry and the identification of heavenly rule with David’s throne remain unresolved.",
+            "source_ids": [
+              "ps89roy_lk",
+              "ps110_acts",
+              "mp160_nich"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Hereditary succession is expected in a dynasty. Claiming its ancestry is also intelligible for a movement presenting a Davidic Messiah.",
+            "source_ids": [
+              "is179_samuel",
+              "mp160_k",
+              "dc_romans"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Acts restates the scriptural oath. Luke and Acts are linked accounts, while Paul supplies an earlier assertion without a documented chain of descent.",
+            "source_ids": [
+              "mp160_lxx",
+              "mp160_g",
+              "ps89roy_lk",
+              "dc_romans"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Selecting Jesus requires moving beyond the immediate dynastic precedent. Rows 56, 57, 142, 160 and 186 reuse the family and throne traditions.",
+            "source_ids": [
+              "ps110_catalog",
+              "mp160_k",
+              "ps18_132"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 132",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+132&version=NRSVUE"
+        },
+        {
+          "reference": "2 Samuel 7:8-16",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+7%3A8-16&version=NRSVUE"
+        },
+        {
+          "reference": "1 Kings 2:10-12",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A10-12&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+1&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+3&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+1&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 2",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+2&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 1",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue stresses whose child the promised ruler is. Psalm 132:11 also specifies what that child receives. Evidence for membership in David’s house, physical ancestry and accession to the throne needs to be assessed separately.",
+      "literary_historical_context": "Psalm 132 pairs David’s vow to find a dwelling for the Lord with God’s oath concerning David’s house. Verses 11–12 deal with descendants, verses 13–16 with Zion and verses 17–18 with renewed royal strength. Human places this interplay of ark, kingship and Zion within the Songs of Ascents. Verse 11 commits God to installing an heir. Verse 12 makes the continuing succession of later generations conditional. The royal tradition offers a concrete comparison. Second Samuel 7:12–13 associates the heir with building the sanctuary, 1 Chronicles 22:7–10 names Solomon and 1 Kings 2:12 describes his accession. This is a literary precedent. It cannot date the psalm before Solomon.",
+      "original_language": "The Hebrew mippĕrî biṭnĕkā uses the image of fruit from David’s body. It implies bodily descent without naming a generation or demanding an immediate son. Greek Psalm 131:11 has karpou tēs koilias sou. Acts 2:30 uses karpou tēs osphyos autou, shifting the body image to his loins. The oath, fruit and throne together make the allusion strong despite the difference in wording. The words express the promised ancestry. They supply no family records.",
+      "interpretation": "Luke 1:32–33 announces what God will give Jesus. Acts 2:29–36 has Peter move from David’s tomb and oath to resurrection, exaltation and Psalm 110. This is a substantial argument that the risen Jesus occupies the royal position. The speech draws together several psalms. Verse 30 restates the oath, verse 31 interprets David’s words about resurrection and verses 33–35 explain exaltation at God’s right hand. Reading verse 30 alone as an independently witnessed succession would miss how that argument works.",
+      "empirical_verification": "Romans 1:3 is positive early testimony to a claim of fleshly descent. Matthew 1 traces Joseph’s ancestry through Solomon and Jacob. Luke 3 goes through Nathan and Heli and qualifies Joseph’s paternity. The conception narratives complicate a biological route through Joseph. Neither genealogy explicitly traces Mary’s parents to David. A maternal route remains possible. Levin and Friedeman disagree about the legal background for adoption. Even if Joseph could convey family standing, that mechanism alone would leave bodily descent unverified. These limitations justify uncertainty about ancestry, not a finding of biological impossibility.",
+      "logical_analysis": "The claim can be tested at two levels. If the requirement is descent alone, an early confession gives it some support but the transmission of that ancestry remains unclear. If the whole oath is in view, a claimant must also accede. The available evidence does not show Jesus governing from Jerusalem as Solomon did. Equating exaltation with accession is a further interpretive step. The same succession tradition appears across MP-056, MP-057, MP-142 and MP-186. Repeating it does not multiply the genealogical evidence.",
+      "counterargument": "A strong Christian reading treats the throne as Davidic authority wherever exercised. Peter’s sequence from sworn succession to resurrection and exaltation supports that construction. Nichols documents disagreements even among Christian interpreters over whether present exaltation is itself Davidic enthronement, inaugurates active rule or anticipates a later reign. On the first reading an earthly coronation would be unnecessary. On the last, full accession remains future. No choice among those positions independently verifies descent.",
+      "conclusion": "The oath is genuinely prospective within the poem and specifies a family and office. The catalogue’s narrower ancestry claim has early testimony but lacks a verifiable chain. A specifically Jesus-centered fulfilment of the whole oath also depends on how one understands heavenly rule.",
+      "key_findings": [
+        "Verse 11 promises an heir. Verse 12 addresses the conditions for subsequent generations.",
+        "Solomon supplies an immediate dynastic comparison.",
+        "Acts uses the oath in an argument for exaltation. Ancestry remains a separate historical question."
+      ],
+      "open_questions": [
+        "What evidence independent of royal claims could resolve the biological line? The adoption discussion uses Levin’s article and Friedeman’s publisher abstract. Nichols is used for the competing enthronement positions."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps7217_ps118",
+        "mp160_human",
+        "mp160_nich",
+        "dc_levin",
+        "dc_friedeman",
+        "ps110_text",
+        "ps18_132",
+        "mp160_n",
+        "is179_samuel",
+        "mp160_lxx",
+        "ps90_septdate",
+        "mp160_k",
+        "mp160_h",
+        "ps89roy_lk",
+        "ps110_acts",
+        "dc_romans",
+        "dc_luke_genealogy",
+        "dc_matthew",
+        "mp160_g",
+        "dc_solomon"
+      ]
+    },
+    "related_claims": [
+      "MP-051",
+      "MP-054",
+      "MP-056",
+      "MP-057",
+      "MP-142",
+      "MP-152",
+      "MP-153",
+      "MP-186"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-161",
