@@ -28599,7 +28599,7 @@
     "source_group": "messianic",
     "source_number": 157,
     "title": "Rejected Jesus becomes foundational",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Rejected Jesus becomes foundational.",
+    "source_claim_summary": "Row 157 identifies the rejected stone elevated in Psalm 118:22–23 with Jesus, citing Matthew 21:42–43.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -28613,23 +28613,168 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+21%3A42%2C+43&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "speculative_identification",
+        "contextual_misinterpretation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The worshippers marvel at a reversal described as accomplished. Its use as a proverb permits further application without stipulating another event.",
+            "source_ids": [
+              "ps7217_ps118",
+              "ps118_notes"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Psalter already has the rejection and reversal before the Gospel tradition.",
+            "source_ids": [
+              "ps118_lxx",
+              "ps90_septdate"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "A rejected object becoming structurally important is a real constraint. The builders, the person represented and the historical occasion remain unnamed.",
+            "source_ids": [
+              "ps118_h22",
+              "ps118_notes"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Rejection followed by lasting insignificance would weaken the analogy. The text gives no independent deadline or measure for deciding whether the decisive position was attained.",
+            "source_ids": [
+              "ps7217_ps118",
+              "ps118_mt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Execution and later centrality to a religious movement are well supported. Divine installation as the uniquely chosen stone goes beyond those facts.",
+            "source_ids": [
+              "mp_tacitus",
+              "ps118_acts",
+              "ps23_pet2"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The Christian story fits the reversal. The interpretation of the builders as specific opponents and the change in status as divine vindication relies on later testimony.",
+            "source_ids": [
+              "ps118_mt",
+              "ps118_acts",
+              "ps118_notes"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Reversal of status makes a meaningful pattern but is reusable for many figures once their later prominence is known.",
+            "source_ids": [
+              "ps118_notes",
+              "ps118_vail"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Matthew openly quotes the psalm. Execution has evidence beyond this quotation, but the architectural characterization is supplied by the scriptural analogy itself.",
+            "source_ids": [
+              "ps118_mt",
+              "ps118_mk12",
+              "mp_tacitus"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Christian and Davidic applications show that the same image can be assigned more than one historical referent. The catalogue supplies no prior rule selecting Jesus.",
+            "source_ids": [
+              "ps110_catalog",
+              "ps118_vail",
+              "ps118_acts"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 118",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+118&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+21&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 12",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+12&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 4",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+4&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 2",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The most direct link in this cluster is a quotation. Matthew’s Jesus invokes the rejected stone immediately after telling a story about tenants who kill the owner’s son. The question is whether the earlier audience could identify that son from the psalm.",
+      "literary_historical_context": "The crowd at the gates celebrates rescue. After a first-person declaration of thanks in verse 21, the speakers marvel together at an unexpected reversal in verses 22–23. The NABRE notes treat the stone saying as proverbial and allow a temple association. A rescued ruler or a community once dismissed by its enemies could find its experience expressed here. The poem never labels the builders or explains which structure they were constructing.",
+      "original_language": "The Hebrew ʾeben is a stone. The builders rejected it, yet it became lĕrōʾš pinnâ, literally the head of a corner. Greek Psalm 117:22 preserves the image as kephalēn gōnias. Proposals include a foundation stone and a capstone. Both give the rejected object an important place, but the metaphor cannot establish an exact architectural role. The Hebrew verbs describe rejection and changed status as the starting point for the speakers’ amazement.",
+      "interpretation": "Matthew 21:33–41 ends the vineyard story with the son dead and a judgment on the tenants. The quotation in verses 42–43 supplies something the story itself lacks, the rejected figure’s elevation. The new tenants must produce fruit. Verse 45 identifies chief priests and Pharisees as recognizing themselves in the criticism. It would overextend the scene to identify all Jews with the hostile builders. Mark 12:10–12 also has the quotation. Acts 4:10–11 explicitly identifies Jesus as the stone and the authorities addressed as builders. First Peter 2:4–8 applies the imagery to a community built around Jesus.",
+      "empirical_verification": "Execution under Pilate and the central role of Jesus in communities represented by Acts and 1 Peter give the analogy a real historical basis. The Romans who carried out the execution and the leaders confronted in the parable play distinguishable roles. Those facts alone cannot establish that God chose Jesus as the cornerstone. Lanier defends attribution of the quotation to Jesus against proposals of later addition. Even granting authenticity, self-application would show how Jesus interpreted Scripture.",
+      "logical_analysis": "The two parts of the analogy have different kinds of evidence. A person’s execution can be investigated independently of a metaphor. Calling that person the cornerstone already expresses a judgment about what the rejection meant. Counting the precise wording of the later quotation as an additional independent observation would count the original poem twice.",
+      "counterargument": "Vaillancourt argues that the Psalter’s arrangement, royal imagery and festival reception support expectation of a Davidic deliverer. The Aramaic Targum he discusses turns the stone into a rejected youth among Jesse’s sons who becomes king. This supplies a Jewish royal parallel and explains the appeal of connecting the son and the stone. The date of the interpretive tradition remains difficult to fix. A Davidic retelling alone would still leave open which later figure, if any, the psalm anticipated.",
+      "conclusion": "The quotation and the reversal are both substantial. They document a Christian reading with a plausible historical analogy. The psalm does not independently identify Jesus, the opposing leaders or resurrection as the means of elevation.",
+      "key_findings": [
+        "Matthew adds the stone’s elevation to a story ending in the son’s death.",
+        "Acts makes the identification of Jesus and the builders explicit.",
+        "Uncertainty over foundation stone or capstone leaves the central reversal intact."
+      ],
+      "open_questions": [
+        "Can the Davidic reading of the stone be dated securely before the Gospel tradition? The Targum is considered through Vaillancourt. Only the opening excerpt of Lanier’s article was available."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps7217_ps118",
+        "ps118_mck",
+        "ps118_notes",
+        "ps118_lxx",
+        "ps90_septdate",
+        "ps118_h22",
+        "ps118_mt",
+        "mp_tacitus",
+        "ps118_acts",
+        "ps23_pet2",
+        "ps118_vail",
+        "ps118_mk12"
+      ]
+    },
+    "related_claims": [
+      "MP-156",
+      "MP-158",
+      "MP-159",
+      "MP-300"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-158",
     "source_group": "messianic",
     "source_number": 158,
     "title": "Israel welcomes Jesus as the blessed visitor",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Israel welcomes Jesus as the blessed visitor.",
+    "source_claim_summary": "Row 158 says the blessed visitor of Psalm 118:26 would be presented to Israel. It cites the crowd’s acclamation in Matthew 21:9.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -28643,23 +28788,175 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+21%3A9&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "speculative_identification",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The line blesses someone arriving in a worship setting. No future presentation to Israel is announced.",
+            "source_ids": [
+              "ps7217_ps118",
+              "ps118_notes"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek translation predates Jesus and already preserves the greeting.",
+            "source_ids": [
+              "ps118_lxx",
+              "ps90_septdate"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "An arriving individual and a group receiving blessing are present. No name, date or distinctive procession identifies Jesus in advance.",
+            "source_ids": [
+              "ps118_h26",
+              "ps118_lxx"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A public arrival is historically investigable. The catalogue gives no threshold for presentation to Israel, and the verse sets no exclusive occasion for the greeting.",
+            "source_ids": [
+              "ps110_catalog",
+              "ps118_mt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The Gospels attest a public welcome. The extent of the crowd, its exact words and the independence of the accounts remain uncertain.",
+            "source_ids": [
+              "ps118_mt",
+              "pass_mk11",
+              "ps118_lk19",
+              "pass_j12"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The acclamation closely matches the first half of the verse. Matthew’s crowd is compatible with a public presentation, but the second blessing from the sanctuary is absent from the greeting.",
+            "source_ids": [
+              "ps118_mt",
+              "ps118_h26"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A familiar festival blessing is readily available for an arrival at Jerusalem, especially at Passover.",
+            "source_ids": [
+              "ps118_vail",
+              "ps118_notes",
+              "pass_j12"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Participants could use familiar liturgy and narrators could express the event in scriptural language. Either route explains the verbal match.",
+            "source_ids": [
+              "ps118_mt",
+              "pass_j12",
+              "ps118_lxx"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same blessing appears again in Matthew 23. MP-159 draws a separate chronological inference from the line, without adding a separate witness to its meaning.",
+            "source_ids": [
+              "ps118_mt23",
+              "ps110_catalog",
+              "ps118_mt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 118",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+118&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+21&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 11",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+11&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 19",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+19&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John+12&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 23",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+23&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue claims a public presentation to Israel. Matthew describes people greeting Jesus on the road to Jerusalem in words from Psalm 118. That is a narrower claim than national acceptance, which the catalogue does not require.",
+      "literary_historical_context": "Psalm 118:19–27 moves from a request to enter the gates through thanksgiving, prayer for rescue and a blessing from the Lord’s house. One plausible reconstruction places priests inside the sanctuary welcoming a leader with fellow worshippers. A festival procession could repeat that welcome. The Egyptian Hallel, Psalms 113–118, supplies the wider setting for Vaillancourt’s proposal that royal hope and festival worship belonged together.",
+      "original_language": "The Hebrew bārûk habbāʾ blesses the one coming. The participle is singular. In the second half bēraḵnûḵem means we bless you, with a plural object. Greek Psalm 117:26 likewise moves from ho erchomenos to plural hymas. A leader accompanied by others fits both forms. The singular permits a messianic title in a later setting without requiring one in every use. Hosanna draws on the plea for rescue in verse 25.",
+      "interpretation": "Matthew 21:9 puts the blessing in the mouths of crowds ahead of and behind Jesus and adds a Davidic acclamation. In verses 10–11 the city asks who he is and the crowds identify a prophet from Nazareth. Mark 11:9–10 adds the coming kingdom of David. Luke 19:37–38 specifies disciples and calls the visitor king. John 12:12–16 calls him king of Israel and describes the disciples’ later understanding. The witnesses agree on the scriptural greeting while varying its framing.",
+      "empirical_verification": "A public welcome is plausible and the use of familiar words by real pilgrims would be unsurprising. The texts cannot establish a verbatim transcript or a count of participants. Matthew distinguishes the welcoming group from the questioning city. The broader public encounters Jesus in the story even though the reactions differ.",
+      "logical_analysis": "Two explanations can operate together. Worshippers could use an existing acclamation and Gospel writers could emphasize its royal associations. Neither explanation requires invention. Both make verbal precision a poor measure of independent prediction. Matthew 23:37–39 addresses Jerusalem with the same formula again in a future setting. That reuse cautions against making Matthew 21 the greeting’s only possible occasion.",
+      "counterargument": "On a Christian royal reading, the congregation welcomes the representative king through whom God saves Israel. The Davidic language surrounding the greeting supports that interpretation in Matthew. The psalm’s liturgical use would even provide an appropriate means of enactment. Yet the royal titles that most clearly identify Jesus’ role in the narrative come from the Gospel framing. Verse 26 alone leaves the identity open.",
+      "conclusion": "Matthew depicts a public messianic welcome using the psalm’s language. The scene supports the catalogue’s description of a presentation, while the earlier blessing gives no unique forecast of that event.",
+      "key_findings": [
+        "A singular visitor and plural recipients occur in the same verse.",
+        "The crowd’s greeting and the city’s question are distinct responses.",
+        "A real use of liturgy can explain a close verbal match."
+      ],
+      "open_questions": [
+        "How early can a specifically messianic use of this exact greeting be demonstrated independently of the Gospel accounts?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps7217_ps118",
+        "ps118_mck",
+        "ps118_notes",
+        "ps118_lxx",
+        "ps90_septdate",
+        "ps118_h26",
+        "ps118_mt",
+        "pass_mk11",
+        "ps118_lk19",
+        "pass_j12",
+        "ps118_vail",
+        "ps118_mt23"
+      ]
+    },
+    "related_claims": [
+      "MP-069",
+      "MP-157",
+      "MP-159",
+      "MP-323",
+      "MP-328"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-159",
     "source_group": "messianic",
     "source_number": 159,
     "title": "Arrival before the temple's destruction",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Arrival before the temple's destruction.",
+    "source_claim_summary": "Row 159 infers from Psalm 118:26 that the Messiah would come while the temple was standing. It cites Matthew 21:12–15.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -28673,16 +28970,165 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+21%3A12-15&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The house supplies the place from which the speakers bless worshippers. No destruction or deadline is announced.",
+            "source_ids": [
+              "ps7217_ps118",
+              "ps118_notes"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek text already locates the blessing at the Lord’s house before the time of Jesus. Priority applies to this wording alone.",
+            "source_ids": [
+              "ps118_lxx",
+              "ps90_septdate"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The line names neither the Second Temple nor its destruction and does not specify which visit or visitor will be decisive.",
+            "source_ids": [
+              "ps118_h26",
+              "ps118_notes"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "On the conventional identification with the Second Temple, an arrival only after 70 CE would fail the catalogue’s timing test. That test is clear once the assumption is supplied.",
+            "source_ids": [
+              "ps110_catalog",
+              "ps118_met"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The evidence supports the limited historical claim of Jesus’ presence in the Jerusalem temple before its destruction. This judgment does not extend to every healing or spoken detail.",
+            "source_ids": [
+              "pass_mk11",
+              "ps69_john2",
+              "ps118_luff",
+              "mp_tacitus",
+              "ps118_met"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The chronological condition fits. Matthew does not narrate the quoted blessing being given by a group inside the temple to the arriving party. Whether the psalm refers to that visit remains unresolved.",
+            "source_ids": [
+              "ps118_mt",
+              "ps118_h26"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A pilgrim visiting the functioning sanctuary necessarily arrives while it stands. Many visitors satisfy this condition.",
+            "source_ids": [
+              "ps118_notes",
+              "ps118_met",
+              "ps118_mt"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The chronology of destruction can be checked separately. Matthew’s placement of the temple scene beside a scriptural welcome cannot independently establish a predictive connection.",
+            "source_ids": [
+              "ps118_met",
+              "ps118_mt",
+              "pass_mk11"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-158 and MP-159 separate the greeting and an inferred timing condition within a single line and narrative sequence. The second use provides no independent prediction.",
+            "source_ids": [
+              "ps110_catalog",
+              "ps118_mt",
+              "ps118_h26"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 118",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+118&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+21&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 11",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+11&version=NRSVUE"
+        },
+        {
+          "reference": "John 2",
+          "url": "https://www.biblegateway.com/passage/?search=John+2&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 24",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+24&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The temple still stood when Jesus visited Jerusalem. MP-159 asks whether a blessing spoken from the Lord’s house supplied an advance deadline for that visit.",
+      "literary_historical_context": "Psalm 118:19–27 evokes gates, a gathering, a blessing and an altar. The language suits worship at a functioning sanctuary. A procession entering that space would naturally find it standing. Nothing in the scene contrasts an existing temple with a future period after its destruction. Assigning the words to a particular phase of Jerusalem’s temple history requires additional evidence.",
+      "original_language": "The Hebrew mibbêt YHWH means from the house of the Lord. The preposition marks the source of the blessing. The plural speakers bless a plural audience. Greek ex oikou kyriou likewise indicates origin. Reading a time limit into this phrase requires identifying the sanctuary with a specific building and assuming that the psalm predicts a future enactment there.",
+      "interpretation": "Matthew 21:9 uses the first part of the greeting on the road. In the cited verses 12–15 Jesus enters the temple, disrupts trade and heals people. Children repeat the Davidic acclamation, while chief priests and scribes object. The speakers and direction of the blessing matter. The children praise Jesus inside the temple, while the psalm’s speakers bless a group from the sanctuary. Matthew 24:1–2 discusses the building’s destruction separately. The catalogue joins details from different contexts.",
+      "empirical_verification": "Mark 11:11–17 separates the initial visit from the intervention on the following day. John 2:13–22 places a similar action near the beginning of Jesus’ ministry. Luff argues from Mark and John for a historical temple incident. The placement differs, but either chronology puts Jesus at the functioning sanctuary. Tacitus places his execution under Pilate. The Metropolitan Museum’s chronology dates the Roman destruction of the temple to 70 CE. The broad sequence is much firmer than the precise day or the full detail of the scene.",
+      "logical_analysis": "Accept the proposed test and suppose a claimant first appeared in 80 CE. That person would miss a deadline tied to the Second Temple. Jesus passes the same test. The difficulty lies in deriving the test from the psalm before knowing which temple was destroyed and which visitor was proposed. The date comes from history. The restriction to that building comes from the interpretation.",
+      "counterargument": "If Psalm 118 anticipates a royal deliverer who must receive this particular sanctuary welcome, the arrival must take place while the relevant sanctuary functions. That conditional inference is valid. Even then, identifying the sanctuary as the one destroyed in 70 CE and excluding any later sanctuary require premises the verse leaves unstated. A general royal reading cannot settle those choices by itself.",
+      "conclusion": "The historical timing is well supported. The catalogue turns a location into a deadline by supplying the identity of the visitor, the building and the future event that closes the window. Psalm 118:26 supplies none of those restrictions independently.",
+      "key_findings": [
+        "The temple visit predates the destruction in 70 CE.",
+        "The Hebrew phrase locates the speakers who bless the visitors.",
+        "MP-158 and MP-159 use the same verse for two different inferences."
+      ],
+      "open_questions": [
+        "Does any securely pre-70 interpretation make the destruction of this particular temple the deadline for the visitor of Psalm 118:26? Luff’s argument was consulted through the publisher’s summary."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps7217_ps118",
+        "ps118_vail",
+        "ps118_notes",
+        "ps118_lxx",
+        "ps90_septdate",
+        "ps118_h26",
+        "ps118_met",
+        "pass_mk11",
+        "ps69_john2",
+        "ps118_luff",
+        "mp_tacitus",
+        "ps118_mt"
+      ]
+    },
+    "related_claims": [
+      "MP-069",
+      "MP-124",
+      "MP-157",
+      "MP-158",
+      "MP-328"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-160",
