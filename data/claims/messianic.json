@@ -28034,8 +28034,8 @@
     "id": "MP-154",
     "source_group": "messianic",
     "source_number": 154,
-    "title": "Melchizedek as model for Jesus' priesthood",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Melchizedek as model for Jesus' priesthood.",
+    "title": "Jesus as a priest in the order of Melchizedek",
+    "source_claim_summary": "Catalogue row 154 takes Psalm 110:4 as a prediction of Jesus’ priesthood in the order of Melchizedek and cites Hebrews 6:20.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -28049,16 +28049,178 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+6%3A20&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oath grants an office to the ruler and commits God to its continuation. This prospective element survives even if the ceremony concerns a reigning king. The identity of a later recipient requires a separate argument.",
+            "source_ids": [
+              "ps110_text",
+              "ps110_nabre",
+              "mp154_corley"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Psalter predates Jesus and already contains the order reading. This dates the translation tradition, without claiming a surviving pre-Christian copy of this particular line.",
+            "source_ids": [
+              "ps90_septdate",
+              "ps110_lxx",
+              "mp154_corley"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "An enduring royal priesthood is quite specific. The line leaves the recipient unnamed and does not specify a later high priest from Judah serving in heaven. The precise comparison to Melchizedek is disputed.",
+            "source_ids": [
+              "mp154_heb",
+              "mp154_net",
+              "mp154_cargill",
+              "ps110_lxx"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Death without restoration would defeat Hebrews’ argument for uninterrupted personal service. No independent observation supplied here could distinguish heavenly appointment from the absence of that appointment, even if resurrection were granted.",
+            "source_ids": [
+              "mp_mel_heb7",
+              "mp154_heb8"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Hebrews documents belief in Jesus’ appointment. Its account places his ministry beyond earthly observation and supplies no independent witness to the appointment.",
+            "source_ids": [
+              "mp_mel_heb6",
+              "mp154_heb8"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The repetition of the priestly formula is exact in substance. Whether Jesus actually holds that enduring office remains unresolved. The psalm does not require Aaronic descent, so Judah alone cannot establish failure.",
+            "source_ids": [
+              "ps110_lxx",
+              "ps22_heb5",
+              "mp_mel_heb7"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An independently attested permanent priest-king would be striking. The observed result is a writer assigning the very title available in the text he expounds, an unsurprising verbal match.",
+            "source_ids": [
+              "ps22_heb5",
+              "mp_mel_heb6",
+              "mp_mel_heb7"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Hebrews quotes the oath and reasons from it. Its wording is directly dependent on the material offered as prediction.",
+            "source_ids": [
+              "ps110_lxx",
+              "ps22_heb5",
+              "mp_mel_heb7"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "A heavenly Melchizedek has a Jewish precedent, but that precedent does not identify Jesus. Counting Genesis and the psalm as independent confirmations would reuse one argument in Hebrews.",
+            "source_ids": [
+              "mp154_corley",
+              "mp_mel_gen",
+              "mp_mel_heb7",
+              "ps110_catalog"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Psalm 110",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+110&version=NRSVUE"
+        },
+        {
+          "reference": "Genesis 14",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+14&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 5",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+5&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 6",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+6&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 7",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+7&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 8",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+8&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Psalm 110:4 gives the ruler a priestly office under an irrevocable oath. Hebrews 6:19–20 pictures Jesus entering the inner sanctuary ahead of believers and identifies him as their permanent high priest. What connects the unnamed ruler to Jesus?",
+      "literary_historical_context": "Two divine pronouncements frame the question. Verse 1 seats the poet’s lord at God’s right hand. Verse 4 grants priesthood to the person addressed. Between them the ruler exercises power from Zion. A court poet could thus celebrate a king’s sacred authority at his installation. The oath binds the future even if the king is already present. The date and occasion remain disputed. Corley favors an early royal setting. In the later Jewish text 11QMelchizedek (11Q13), Melchizedek appears as a heavenly figure. As Corley observes, the surviving work never quotes Psalm 110. This parallel shows how far Jewish reflection on Melchizedek could develop before the Christian application, without establishing a prior prediction of Jesus.",
+      "original_language": "The Hebrew ʾattā kōhēn lĕʿōlām addresses someone as a priest in perpetuity. It gives no starting date and uses the ordinary word for priest. The difficulty lies in ʿal-divrātî malkî-ṣedeq. The NET translators take the final yod as an archaic grammatical ending and understand a comparison with Melchizedek’s manner of priesthood. Cargill questions whether the name points back to Genesis 14 or designates the king being installed. Greek Psalm 109:4 makes the comparison explicit with kata tēn taxin Melchisedek. That reading was available before Christianity. Even on this reading, an order need not mean a succession of priests with a documented membership. Hebrews 7:15 explains the relation in terms of resemblance.",
+      "interpretation": "Genesis 14:18–20 supplies a king who is already a priest, blesses Abram and receives a tenth. Psalm 110 supplies the oath and duration. Hebrews 5:5–6 sets Psalm 2:7 beside Psalm 110:4 to argue that God appointed the Son. Hebrews 6 moves from God’s oath to Abraham to the hope anchored behind the curtain. Its closing sentence names Jesus as high priest. Chapter 7 then develops the case. In 7:3 Melchizedek resembles the Son, a striking reversal of the expected direction of comparison. Genesis records neither his ancestry nor his death. The author uses that narrative silence to portray continuity. It supplies no biographical evidence that Melchizedek never died.",
+      "empirical_verification": "Hebrews 7:11–16 acknowledges Jesus’ origin in Judah and the absence of Mosaic authorization for that tribe to serve at the altar. Hebrews 8:4 even says he would be ineligible on earth. The author argues that a change of priesthood entails a change of law and locates Jesus’ service in the heavenly sanctuary. An earthly record of Aaronic service would therefore test a different claim. The relevant evidence would have to establish that God appointed Jesus to the office and that he continues to intercede. The cited material establishes what the author believed about both.",
+      "logical_analysis": "Grant the strongest linguistic premise and read the psalm as explicitly comparing its ruler with the priest of Genesis. A second question remains. Why identify that ruler with Jesus? Hebrews answers through divine sonship, resurrection and the oath. Even granting resurrection would establish neither the particular office conferred nor its continuing exercise. MP-008 starts from Genesis and MP-154 from the psalm. They make distinct contributions to one argument in Hebrews, so the two entries cannot count as independent witnesses to the appointment. Conversely, MP-151–153 concern the royal address in verse 1. Verse 4 adds a distinct commitment.",
+      "counterargument": "Emadi argues that the same future Davidic lord receives both enthronement and priesthood. Melchizedek predates Levi, so the earlier pattern can accommodate a ruler from Judah. Successive mortal priests lose their offices at death, whereas a resurrected Messiah can personally sustain the office forever (Hebrews 7:23–25). This explains why the oath matters and answers the tribal objection within the Christian reading. Its force depends on identifying the ruler with the risen Jesus and accepting his heavenly appointment. Neither follows from the duration of the oath alone.",
+      "conclusion": "The psalm makes a real commitment about enduring priesthood. Hebrews explicitly applies it to Jesus. The evidence supports that history of interpretation, while leaving the identity of the original addressee and Jesus’ continuing heavenly ministry unverified.",
+      "key_findings": [
+        "The oath adds a promise of permanence absent from the Genesis narrative.",
+        "The Greek comparison with Melchizedek predates Hebrews.",
+        "Hebrews expressly addresses the objection from Judah by changing the basis and setting of priestly service.",
+        "MP-008 and MP-154 share the same testimony to Jesus’ appointment."
+      ],
+      "open_questions": [
+        "Can an earlier witness establish how the original audience understood the final Hebrew phrase or identify the king addressed?",
+        "The comparison uses published editions. Cargill’s position is drawn from the chapter abstract and the NET rendering from the indexed note. The discussion of 11Q13 follows Corley’s assessment of the surviving evidence."
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_text",
+        "ps110_nabre",
+        "mp154_corley",
+        "ps90_septdate",
+        "ps110_lxx",
+        "mp154_heb",
+        "mp154_net",
+        "mp154_cargill",
+        "mp_mel_heb7",
+        "mp154_heb8",
+        "mp_mel_heb6",
+        "ps22_heb5",
+        "mp_mel_gen",
+        "ps110_catalog",
+        "mp154_emadi"
+      ]
+    },
+    "related_claims": [
+      "MP-008",
+      "MP-049",
+      "MP-151",
+      "MP-152",
+      "MP-153",
+      "MP-322"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-155",
