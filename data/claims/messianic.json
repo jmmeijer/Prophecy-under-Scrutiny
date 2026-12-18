@@ -30368,7 +30368,7 @@
     "source_group": "messianic",
     "source_number": 167,
     "title": "Jesus instructs the peoples",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus instructs the peoples.",
+    "source_claim_summary": "Row 167 reads Isaiah 2:3 as a promise that Jesus will teach all nations. Its sole cited fulfilment text is John 4:25.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -30382,23 +30382,164 @@
         "url": "https://www.biblegateway.com/passage/?search=John+4%3A25&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "semantic_equivocation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "speculative_identification"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The vision explicitly places a collective movement toward Zion and instruction in days to come.",
+            "source_ids": [
+              "i2_t",
+              "i2_m"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Israel Museum dates the Great Isaiah Scroll to about 125 BCE. The vision predates John.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "The mountain, source of instruction, peoples and intended change in conduct provide real constraints. The teacher is the God of Jacob. Jesus is not named.",
+            "source_ids": [
+              "i2_t",
+              "i2_h3"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Participation by nations and resulting practices are observable. The oracle sets no closing date for the vision.",
+            "source_ids": [
+              "i2_t",
+              "i2_gr"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The speaker in John 4:25 expresses an expectation. Later verses narrate teaching and belief among Samaritans, without showing instruction of all nations from Zion.",
+            "source_ids": [
+              "i2_j4"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The scope of what a teacher will explain differs from the extent of his audience. The journey and collective transformation are missing from the cited episode.",
+            "source_ids": [
+              "i2_t",
+              "i2_j4"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Worldwide instruction linked to a particular sanctuary would be distinctive. Local recognition of a teacher does not establish that result.",
+            "source_ids": [
+              "i2_t",
+              "i2_j4"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John offers no direct Isaiah 2 quotation here. Missionary activity can deliberately implement a scriptural ideal, limiting its independence as a test.",
+            "source_ids": [
+              "i2_j4",
+              "i2_mt",
+              "i2_just"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The selection omits the surrounding movement of nations and its peaceful outcome, assigned separately to MP-168. Both belong to one vision.",
+            "source_ids": [
+              "ps110_catalog",
+              "i2_t"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 2",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+2&version=NRSVUE"
+        },
+        {
+          "reference": "Micah 4",
+          "url": "https://www.biblegateway.com/passage/?search=Micah+4&version=NRSVUE"
+        },
+        {
+          "reference": "John 4",
+          "url": "https://www.biblegateway.com/passage/?search=John+4&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 28",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+28&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 24",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+24&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue says all nations. The Samaritan woman in John 4:25 expects the Messiah to explain all things to us. What someone knows and how many people they teach are different questions.",
+      "literary_historical_context": "Isaiah 2:1–5 concerns Judah and Jerusalem. The nations stream to the Lord’s mountain and invite one another to learn how to live. Teaching goes out from Zion, disputes are settled and the nations give up military training. The vision closes by urging Jacob’s own house to walk in that light. Micah 4:1–4 preserves a closely related vision and adds the security of undisturbed life under vine and fig tree. Shared wording shows a common tradition without deciding which text borrowed from the other.",
+      "original_language": "In verse 3 the peoples speak in the first person plural. The preceding reference to the God of Jacob identifies the one they expect to teach them. Tôrâ here denotes instruction, paired with the Lord’s word. Verse 2 supplies the universal horizon and verse 3 describes many peoples. John 4:25 places the breadth of the expectation on the things to be explained. The recipients are the speaker and those she includes with herself.",
+      "interpretation": "John 4:20–24 has just raised a dispute over worship on the Samaritan mountain or in Jerusalem. Jesus anticipates worship of the Father tied exclusively to neither location. Verse 25 records the woman’s expectation and verse 26 Jesus’ identification. Verses 39–42 go further by showing Samaritans hearing him and recognizing a savior of the world. The episode crosses a communal boundary. It does not show nations ascending Zion. Worship and instruction are distinguishable, so the change of emphasis alone creates no formal contradiction.",
+      "empirical_verification": "Even accepting the conversation as reported, a local episode cannot document worldwide instruction. Matthew 28:19–20 commands the disciples to teach across nations. Luke 24:47 and Acts 1:8 bring Jerusalem into the picture as the starting point of witness. These are stronger texts for the geographical argument, although commissioning messengers is different from documenting universal reception.",
+      "logical_analysis": "The vision contains movement in both directions. Peoples approach Zion and instruction goes out from it. Highlighting the outward movement gives the Christian mission a genuine point of contact. The inward pilgrimage, the conduct of those taught and the ensuing arbitration in verse 4 remain relevant checks on a claim of complete fulfilment.",
+      "counterargument": "Justin Martyr’s First Apology 39 explicitly connects Isaiah’s vision with the apostles going out from Jerusalem. Christians can understand the Messiah teaching through delegates and the gathering of peoples as incorporation into a worshipping community. That interpretation is historically attested and explains a real geographical connection. It depends on a broader collection of texts and a transformed understanding of pilgrimage. John 4:25 alone establishes neither.",
+      "conclusion": "Isaiah offers a genuine prospective vision. John presents a woman’s expectation of comprehensive instruction and then a local example of belief. The catalogue moves from the scope of the message to a worldwide audience without evidence that the specified outcome occurred.",
+      "key_findings": [
+        "John 4:25 is spoken by the Samaritan woman.",
+        "The next verse supplies Jesus’ identification. The later scene supplies a local audience.",
+        "Justin’s appeal to a mission beginning in Jerusalem is a stronger comparison than the catalogue’s isolated verse."
+      ],
+      "open_questions": [
+        "What public evidence would establish that the peoples received the instruction envisaged here, beyond evidence that a mission was launched?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps7217_ps118",
+        "i2_n",
+        "i2_t",
+        "i2_m",
+        "i2_scroll",
+        "i2_h3",
+        "i2_gr",
+        "i2_j4",
+        "i2_mt",
+        "i2_just"
+      ]
+    },
+    "related_claims": [
+      "MP-168",
+      "MP-216"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-168",
     "source_group": "messianic",
     "source_number": 168,
     "title": "Jesus arbitrates between nations",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus arbitrates between nations.",
+    "source_claim_summary": "Row 168 treats the arbitration among nations in Isaiah 2:4 as Jesus’ work and cites John 5:22, where the Father entrusts judgment to the Son.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -30412,16 +30553,151 @@
         "url": "https://www.biblegateway.com/passage/?search=John+5%3A22&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "semantic_equivocation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "unfulfilled_prediction",
+        "unestablished_eschatological_timing"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle anticipates decisions among peoples followed by the abandonment of war.",
+            "source_ids": [
+              "i2_t",
+              "i2_m"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "A complete pre-Christian Isaiah scroll establishes priority over the Gospel account.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "Interstate dispute settlement, repurposed weapons and the end of training for war sharply constrain the outcome. The text does not specify a named human intermediary.",
+            "source_ids": [
+              "i2_t",
+              "i2_h4"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Persistent interstate conflict is evidence against completed universal peace today. The open time horizon leaves a future realization possible.",
+            "source_ids": [
+              "i2_t",
+              "violence_ucdp2025"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "John describes a grant of authority. It gives no case of international arbitration by Jesus or a resulting cessation of warfare.",
+            "source_ids": [
+              "i2_j5",
+              "i2_t"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Judgment involving life and resurrection in John is different in scope from the settlement of disputes between peoples. Continued warfare excludes a completed worldwide outcome.",
+            "source_ids": [
+              "i2_j5",
+              "i2_gr",
+              "violence_ucdp2025"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The end of international war would be a striking outcome. A claim of judicial authority does not demonstrate it.",
+            "source_ids": [
+              "i2_t",
+              "i2_j5"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John need not be quoting Isaiah. His account of authority cannot serve as independent evidence of decisions among nations. External conflict records test the proposed result.",
+            "source_ids": [
+              "i2_j5",
+              "violence_ucdp2025"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "A reading that counts the grant of authority now and defers the specified result cannot count both as one completed success. The vision also supplies MP-167.",
+            "source_ids": [
+              "ps110_catalog",
+              "i2_t",
+              "i2_just"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 2",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+2&version=NRSVUE"
+        },
+        {
+          "reference": "Micah 4",
+          "url": "https://www.biblegateway.com/passage/?search=Micah+4&version=NRSVUE"
+        },
+        {
+          "reference": "John 5",
+          "url": "https://www.biblegateway.com/passage/?search=John+5&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The question is what kind of judgment the two passages describe. Isaiah gives an observable consequence of arbitration. Nations change what they do with weapons and what they teach the next generation. John 5:22 identifies who holds authority to judge.",
+      "literary_historical_context": "Isaiah 2:2–4 moves from instruction at Zion to the settlement of disputes. The nations themselves turn weapons into tools and stop learning war. The parallel in Micah 4:3–4 extends the picture to security at home. Groenewald emphasizes that the Lord’s rulings govern how nations relate to each other. The peace imagery explains what effective judgment means here.",
+      "original_language": "The Hebrew verb šāphaṭ can cover more than one judicial role. The phrase bên haggôyim locates this judgment between nations. The parallel verb conveys deciding disputes for peoples. Even if swords and agricultural tools stand for a broader change of priorities, the final clauses spell out a change in military behavior. The English word judgment alone conceals this specificity.",
+      "interpretation": "John 5:19–30 describes the relationship of Father and Son. The Father gives judgment to the Son so that people will honor him. The discourse concerns hearing, believing, life, death and the resurrection of those in the tombs. Verse 27 returns to authority and verse 30 to the justice of the Son’s decisions. Those claims can encompass great authority without narrating a dispute between political communities.",
+      "empirical_verification": "The narrower question is whether John records Jesus settling a conflict among nations. It does not. The wider question is whether the international outcome has already occurred. Uppsala’s Conflict Data Program recorded eight interstate conflicts in 2025, a narrower category than its 65 state-based conflicts. The interstate subset alone is enough to rule out an already established and continuing worldwide end of war. These data say nothing about whether a future settlement is possible.",
+      "logical_analysis": "Authorization, exercise and outcome are three different claims. A court can have jurisdiction without hearing a particular dispute. A ruling can be issued without securing compliance. John 5:22 addresses the first question. Isaiah’s scene includes the latter two. Even if the catalogue intends only the first clause of Isaiah 2:4, it still needs evidence of the specified exercise of authority.",
+      "counterargument": "Christians can understand the Son as exercising the Father’s judgment, with its worldwide effects still future. Justin Martyr offers a concrete early interpretation in First Apology 39. He points to converts who renounced violence against their enemies. Such conduct fits the ethical direction of the vision. A community’s refusal to fight is a narrower result than the cessation of war between nations. A future completion remains an expectation.",
+      "conclusion": "Isaiah’s public outcome is clear enough to test a claim of completed fulfilment. John attributes authority to Jesus but records no international arbitration. The broader end of warfare remains unrealized.",
+      "key_findings": [
+        "The phrase between nations defines the dispute being judged.",
+        "John’s immediate context is life, resurrection and the Son’s authority.",
+        "Modern conflict data address present completion only. They cannot rule out a future outcome."
+      ],
+      "open_questions": [
+        "What independently documented decision between peoples can be attributed to Jesus under the catalogue’s reading? What endpoint would a future interpretation use?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps110_catalog",
+        "ps7217_ps118",
+        "i2_n",
+        "i2_t",
+        "i2_m",
+        "i2_scroll",
+        "i2_h4",
+        "violence_ucdp2025",
+        "i2_j5",
+        "i2_gr",
+        "i2_just"
+      ]
+    },
+    "related_claims": [
+      "MP-071",
+      "MP-167",
+      "MP-185",
+      "MP-195",
+      "MP-223"
+    ],
+    "reviewed_on": "2026-12-18"
   },
   {
     "id": "MP-169",
