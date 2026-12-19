@@ -35548,7 +35548,7 @@
     "source_group": "messianic",
     "source_number": 193,
     "title": "Jesus perceives unspoken thoughts",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus perceives unspoken thoughts.",
+    "source_claim_summary": "The catalogue infers from Isaiah 11:3 that the Messiah would know what people thought and cites Luke’s Sabbath healing and John’s account of Jesus in Jerusalem.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -35566,16 +35566,160 @@
         "url": "https://www.biblegateway.com/passage/?search=John+2%3A25&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "scope_expansion",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "Isaiah predicts how the ruler will judge. Whether the text also anticipates knowledge of private thoughts is disputed.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_san"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah passage predates the Gospels. The later rabbinic reading cannot be assigned the same date.",
+            "source_ids": [
+              "i2_scroll",
+              "geo_isaiah",
+              "i11_san"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The ruler avoids superficial judgments. The text gives no example of identifying an unspoken thought.",
+            "source_ids": [
+              "i11_net3",
+              "geo_isaiah"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "An exact private thought could in principle be checked with the thinker. General insight into motives is harder to distinguish from inference.",
+            "source_ids": [
+              "i11_l6",
+              "ps69_john2"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke attributes knowledge of a hostile intention to Jesus. John makes a wider assertion. The accounts leave the means of knowing uncertain.",
+            "source_ids": [
+              "i11_l6",
+              "ps69_john2"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Recognizing a hostile audience or distrusting enthusiasm for signs does not demonstrate a ruler’s impartial verdict for the poor.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_l6",
+              "ps69_john2"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A broad capacity for insight is easy to attribute to a leader without specifying an instance that would count against it.",
+            "source_ids": [
+              "geo_isaiah",
+              "ps69_john2"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Luke and John describe distinct situations. Neither supplies the other participants’ independent confirmation of what Jesus knew.",
+            "source_ids": [
+              "i11_l6",
+              "ps69_john2"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The selection treats one possible means of reaching a fair judgment as the content of the prediction.",
+            "source_ids": [
+              "i11_net3",
+              "geo_isaiah",
+              "ps69_john7"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 6",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+6&version=NRSVUE"
+        },
+        {
+          "reference": "John 2",
+          "url": "https://www.biblegateway.com/passage/?search=John+2&version=NRSVUE"
+        },
+        {
+          "reference": "John 7",
+          "url": "https://www.biblegateway.com/passage/?search=John+7&version=NRSVUE"
+        },
+        {
+          "reference": "1 Samuel 16",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+16&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah says what must not determine a verdict. The catalogue adds a claim about what the judge can know. The distinction matters because a judge can reject first impressions by examining evidence.",
+      "literary_historical_context": "The Spirit gives the ruler discernment in verse 2. Verse 3 rejects judging on the basis of sight and hearing, and verse 4 describes justice for the vulnerable. The contrast also recalls 1 Samuel 16:7, where Samuel sees Eliab’s stature while God sees the heart. There the insight belongs explicitly to God.",
+      "original_language": "The opening Hebrew expression wahărîḥô evokes smell. The NET notes explain the common rendering ‘delight’ through the pleasure of a scent and discuss a textual alternative. Greek Isaiah speaks of being filled with the spirit of divine fear. The following clauses concern judging and deciding. Neither names another person’s thoughts.",
+      "interpretation": "Rava in Babylonian Sanhedrin 93b connects the smell imagery with a Messiah able to discern the right party in a dispute by scent. This later Jewish reading takes the sensory contrast seriously and allows extraordinary perception. It supplies neither a pre-Gospel prediction of thought reading nor an identification of Jesus.",
+      "empirical_verification": "Luke 6:7–11 tells the reader that observers want grounds for accusation before attributing knowledge of their thoughts (dialogismous) to Jesus. His public question addresses the legality of healing. John 2:23–25 describes Jesus withholding trust from people impressed by signs because he knows what is in a person. Neither account gives an example in which Jesus states an unspoken thought and the person concerned confirms its accuracy.",
+      "logical_analysis": "Knowing an opponent’s intentions would not guarantee fairness. Conversely, someone can judge fairly without knowing private thoughts. John 7:24 offers a useful comparison within another Sabbath dispute. Jesus directs his audience to judge rightly instead of relying on appearances, an instruction intelligible without assuming extraordinary powers in the listeners.",
+      "counterargument": "The strongest case combines the Spirit’s gifts with the rejection of both sight and hearing. Luke’s account then gives a concrete example of discernment, and John extends the ability beyond one encounter. Even granting exceptional insight, the passages do not show why Isaiah’s test of judicial conduct requires this particular ability.",
+      "conclusion": "Luke and John portray unusual insight. Isaiah’s demand for just decisions leaves the mechanism open, so these scenes do not establish fulfilment of a specific prediction about unspoken thoughts.",
+      "key_findings": [
+        "Isaiah’s positive criterion is the treatment of the vulnerable.",
+        "A rabbinic interpretation allows extraordinary discernment by scent.",
+        "John 7:24 applies the principle of sound judgment to Jesus’ listeners."
+      ],
+      "open_questions": [
+        "Is there a pre-Gospel witness explicitly connecting Isaiah 11:3 to knowledge of another person’s unspoken thoughts?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i8_cat",
+        "i11_h3",
+        "i11_lg",
+        "i11_jg",
+        "mp_mel_sam16",
+        "i11_lxx",
+        "geo_isaiah",
+        "i11_san",
+        "i2_scroll",
+        "i11_net3",
+        "i11_l6",
+        "ps69_john2",
+        "ps69_john7"
+      ]
+    },
+    "related_claims": [
+      "MP-191",
+      "MP-192",
+      "MP-194"
+    ],
+    "reviewed_on": "2026-12-19"
   },
   {
     "id": "MP-194",
