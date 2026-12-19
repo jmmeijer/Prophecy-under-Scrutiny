@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-191",
+  "figures": [
+    {
+      "id": "mp191-spirit-and-office",
+      "section": "interpretation",
+      "type": "comparison",
+      "title": "How does the Spirit equip each figure?",
+      "caption": "The accounts connect divine authority to different kinds of action.",
+      "description": "Compare David’s anointing, Isaiah’s ruler, Matthew’s baptism and Peter’s account of Jesus’ ministry in Acts.",
+      "source_ids": [
+        "mp_mel_sam16",
+        "geo_isaiah",
+        "ps45_mt3",
+        "ps38_acts"
+      ],
+      "columns": [
+        "Passage",
+        "How the Spirit is described",
+        "What the passage emphasizes"
+      ],
+      "rows": [
+        [
+          "1 Samuel 16:13",
+          "The Spirit comes upon David",
+          "Samuel anoints Jesse’s son with oil"
+        ],
+        [
+          "Isaiah 11:1–5",
+          "The Spirit rests on the ruler",
+          "He judges fairly for the poor"
+        ],
+        [
+          "Matthew 3:16–17",
+          "The Spirit descends like a dove",
+          "The voice identifies the beloved Son"
+        ],
+        [
+          "Acts 10:37–38",
+          "God anoints Jesus with Spirit and power",
+          "Jesus does good and heals"
+        ]
+      ]
+    }
+  ]
+}
