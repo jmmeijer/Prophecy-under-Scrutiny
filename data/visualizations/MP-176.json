@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-176",
+  "figures": [
+    {
+      "id": "mp176-three-stones",
+      "section": "interpretation",
+      "type": "comparison",
+      "title": "Three stone passages in one argument",
+      "caption": "The quotations in 1 Peter 2:6–8 explain three aspects of the same contrast between believers and those who reject the message.",
+      "description": "Compare each source image with its role in the letter and the catalogue entry that reuses it.",
+      "source_ids": [
+        "i8_28",
+        "ps7217_ps118",
+        "i7_eight",
+        "ps23_pet2",
+        "i8_cat"
+      ],
+      "columns": [
+        "Source",
+        "Image",
+        "Use in 1 Peter",
+        "Catalogue"
+      ],
+      "rows": [
+        [
+          "Isaiah 28:16",
+          "A secure foundation in Zion",
+          "2:6 — Trust in the chosen stone",
+          "MP-202"
+        ],
+        [
+          "Psalm 118:22",
+          "Builders discard a stone that gains honor",
+          "2:7 — Rejection and reversal",
+          "MP-157"
+        ],
+        [
+          "Isaiah 8:14",
+          "An obstacle in the path",
+          "2:8 — Disobedience and stumbling",
+          "MP-176"
+        ]
+      ]
+    }
+  ]
+}

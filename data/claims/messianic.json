@@ -31898,7 +31898,7 @@
     "source_group": "messianic",
     "source_number": 176,
     "title": "Jesus as an obstacle over which people stumble",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus as an obstacle over which people stumble.",
+    "source_claim_summary": "Row 176 applies the stumbling stone and rock in Isaiah 8:14 to Jesus through 1 Peter 2:8.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -31912,16 +31912,161 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Peter+2%3A8&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle anticipates that many will stumble, fall and be caught. It warns Isaiah’s audience about the consequences of its response to the Lord.",
+            "source_ids": [
+              "i7_eight"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah scroll predates 1 Peter. The Greek and Hebrew traditions differ over how the warning is expressed.",
+            "source_ids": [
+              "i2_scroll",
+              "i7_l8",
+              "i8_heb"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The passage names both houses of Israel and Jerusalem. The immediate referent is the Lord of hosts. No separate future human figure or identifying incident is specified.",
+            "source_ids": [
+              "i7_eight",
+              "i8_heb"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Acceptance and rejection can be investigated. The catalogue sets no threshold or historical outcome distinguishing this stumbling from ordinary opposition.",
+            "source_ids": [
+              "i8_cat",
+              "ps23_pet2"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The letter distinguishes believers from people who reject the message. It supplies no independent account identifying particular cases as the judgment Isaiah described.",
+            "source_ids": [
+              "ps23_pet2"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Trust and stumbling form a real parallel. The letter does not trace the oracle’s full sequence of consequences for the two houses and Jerusalem.",
+            "source_ids": [
+              "i7_eight",
+              "ps23_pet2"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A movement encountering opposition is common. The precise verbal match is supplied by the quotation itself.",
+            "source_ids": [
+              "ps23_pet2",
+              "i8_gr"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "First Peter constructs the contrast from three texts. Romans shares the distinctive Isaiah wording, so these cannot simply be counted as independent reports of an event.",
+            "source_ids": [
+              "i8_mar",
+              "i8_rom",
+              "ps23_pet2"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue isolates one image from a chain also used for MP-157 and MP-202. The three source passages make distinct contributions to one Christian argument.",
+            "source_ids": [
+              "i8_cat",
+              "ps23_pet2"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 8",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+8&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 28",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+28&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 118",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+118&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 2",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+2&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 3",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+3&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 9",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+9&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The letter explicitly applies Isaiah’s image to responses to Christ. The question is whether Isaiah identifies a future Messiah as the stone, and what would distinguish the predicted stumbling from ordinary disagreement.",
+      "literary_historical_context": "Isaiah 8:5–10 has described the Assyrian threat as a flood. In verses 11–13 the prophet receives an instruction about fear. He must regard the Lord of hosts as holy instead of sharing the people’s fears. That Lord remains the natural subject of verse 14. He becomes a sanctuary and also an obstacle. The warning names both houses of Israel and the inhabitants of Jerusalem. Verse 15 develops the danger through falling, breaking and capture.",
+      "original_language": "The Hebrew pairs ʾeben negep̄ and ṣûr mikšôl, images of striking a stone and losing one’s footing. Greek Isaiah 8:14 adds a condition about trusting the Lord and negatives that protect the trusting reader from encountering him as an obstacle. First Peter 2:8 has lithos proskommatos and petra skandalou without those negatives. As Marcar observes, its sense here is closer to the Hebrew warning. Romans 9:33 has almost the same Greek pair with different case endings. The evidence leaves room for shared wording in circulation as well as literary contact.",
+      "interpretation": "First Peter 2:4–5 introduces Jesus as a living stone and believers as stones in a spiritual house. Verse 6 draws the chosen foundation in Zion from Isaiah 28:16. Verse 7 takes the builders’ rejected stone from Psalm 118:22. Verse 8 brings in Isaiah 8:14 and explains stumbling as disobedience to the message. Romans 9:30–33 combines the two Isaiah passages in a discussion of righteousness and faith. The selection and arrangement explain how the Christian argument works.",
+      "empirical_verification": "The letters provide evidence for early Christian reflection on opposition. Neither identifies a dated incident in which the named populations suffer Isaiah’s full sequence of consequences. First Peter’s audience categories turn on belief and disobedience. Equating all Jewish people with the disobedient would go beyond those categories.",
+      "logical_analysis": "The model accommodates both trust and resistance. That is a strength as an explanation of how one figure can divide an audience. As a prediction it leaves a selection problem. Without advance criteria for which people stumble, when and with what consequences, a wide range of responses would fit. The detailed wording comes from the author’s scriptural sources.",
+      "counterargument": "The strongest Christian argument draws on the same letter a chapter later. First Peter 3:14–15 echoes Isaiah 8:12–13, then asks believers to honor Christ as Lord. Read alongside 2:8, this makes an intentional identification with the Lord in Isaiah more plausible than a coincidental shared metaphor. It also explains why the divine subject of Isaiah need not defeat the Christian interpretation. The identification is evidence about the letter’s Christology. Establishing that Isaiah independently foretold Jesus would require a further step.",
+      "conclusion": "Isaiah gives a genuine warning about the Lord becoming an obstacle. First Peter deliberately applies that pattern to Jesus. The evidence supports a close theological reading, while the specific future identification and its historical fulfilment remain unverified.",
+      "key_findings": [
+        "The immediate subject of Isaiah 8:14 is the Lord named in verse 13.",
+        "First Peter joins three passages and returns to Isaiah 8 in chapter 3.",
+        "The Greek wording shared with Romans differs from the surviving Old Greek form."
+      ],
+      "open_questions": [
+        "Did the writers share a revised quotation, use an earlier collection of texts or draw on one another? The comparison does not settle that question."
+      ],
+      "source_ids": [
+        "messianic",
+        "i8_cat",
+        "i8_aig",
+        "i8_28",
+        "ps7217_ps118",
+        "i7_eight",
+        "i2_scroll",
+        "i7_l8",
+        "i8_heb",
+        "ps23_pet2",
+        "i8_gr",
+        "i8_mar",
+        "i8_rom"
+      ]
+    },
+    "related_claims": [
+      "MP-157",
+      "MP-175",
+      "MP-202"
+    ],
+    "reviewed_on": "2026-12-19"
   },
   {
     "id": "MP-177",
