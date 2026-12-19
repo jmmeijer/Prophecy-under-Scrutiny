@@ -35726,7 +35726,7 @@
     "source_group": "messianic",
     "source_number": 194,
     "title": "Jesus judges justly",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus judges justly.",
+    "source_claim_summary": "The catalogue links the ruler’s righteous judgments in Isaiah 11:4 to the announcement of a world judgment in Acts 17:31.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -35740,23 +35740,152 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+17%3A31&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "scope_expansion",
+        "overlapping_claims",
+        "unestablished_eschatological_timing"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle looks ahead to the conduct of a ruler from Jesse’s line.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_chan"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah scroll attests the royal oracle before the Christian text used for this comparison.",
+            "source_ids": [
+              "i2_scroll",
+              "geo_isaiah"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "The text identifies both the judicial standard and the vulnerable parties entitled to justice.",
+            "source_ids": [
+              "i11_h4",
+              "geo_isaiah"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A biased verdict would count against the ruler. Acts gives no calendar date by which the proposed judgment must occur.",
+            "source_ids": [
+              "ps9_acts"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Acts announces the hearing without reporting its occurrence.",
+            "source_ids": [
+              "ps9_acts",
+              "i11_acts"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The speech supplies no decision by which to assess equity for the lowly.",
+            "source_ids": [
+              "ps9_acts",
+              "i11_h4"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Justice for the vulnerable already belongs to the royal and divine ideals in these texts.",
+            "source_ids": [
+              "geo_isaiah",
+              "ps9_lxx"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Shared scriptural vocabulary is evident. A specific dependence on Isaiah is unclear.",
+            "source_ids": [
+              "i11_lxx",
+              "ps9_lxx",
+              "i11_acts",
+              "ps9_egt"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Using the same speech for two entries adds no second instance of judgment.",
+            "source_ids": [
+              "messianic",
+              "ps9_acts"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 17",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+17&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 9",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+9&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah asks whose rights the ruler will defend. Acts announces who will judge the world. The common theme is justice, but the two passages supply different details.",
+      "literary_historical_context": "After rejecting verdicts based on appearances or hearsay, Isaiah names the people most at risk of a bad decision. The ruler from Jesse’s family will secure justice for the poor and lowly. This is a concrete expectation for renewed kingship in Judah.",
+      "original_language": "Hebrew beṣedeq describes how the ruler judges, and dallîm identifies the poor. Greek Isaiah speaks of giving judgment for the lowly. A closer verbal parallel to Acts occurs in Greek Psalm 9:9 (English 9:8). Both use tēn oikoumenēn en dikaiosynē, the inhabited world in righteousness.",
+      "interpretation": "In the Athens speech, God sets the day and appoints the human agent. Acts 17:18 has already identified Jesus as the subject of Paul’s preaching. Reading the appointed man as Jesus is well grounded. The speech does not explicitly identify him as Isaiah’s ruler.",
+      "empirical_verification": "Acts distinguishes the assurance offered to the audience from the event it guarantees. Even granting the resurrection as the speech presents it, the audience is being urged to repent before the judgment takes place. No verdict in a poor claimant’s case is reported.",
+      "logical_analysis": "The catalogue already pairs the same announcement with Psalm 9 in MP-071. The verbal parallel explains why that pairing is attractive. It also shows why the wording in Acts cannot by itself isolate Isaiah 11 as its source.",
+      "counterargument": "A universal judgment would include the poor, and a just judge would vindicate those wronged. That makes the two expectations compatible. Inclusion in the scope of a future hearing still leaves its decisions unknown.",
+      "conclusion": "Isaiah anticipates just rule. Acts identifies a future judge in Christian proclamation. The cited speech leaves the exercise of that justice outstanding.",
+      "key_findings": [
+        "Acts presents the resurrection as assurance of a judgment still to come.",
+        "The wording about the world has a close parallel in Greek Psalm 9."
+      ],
+      "open_questions": [
+        "Which reported verdict would demonstrate the protection of the poor that Isaiah specifies?"
+      ],
+      "source_ids": [
+        "messianic",
+        "geo_isaiah",
+        "i11_chan",
+        "i11_lxx",
+        "i2_scroll",
+        "i11_h4",
+        "ps9_acts",
+        "i11_acts",
+        "ps9_lxx",
+        "ps9_egt"
+      ]
+    },
+    "related_claims": [
+      "MP-071",
+      "MP-193",
+      "MP-195",
+      "MP-196"
+    ],
+    "reviewed_on": "2026-12-19"
   },
   {
     "id": "MP-195",
     "source_group": "messianic",
     "source_number": 195,
     "title": "Jesus executes judgment through his spoken word",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus executes judgment through his spoken word.",
+    "source_claim_summary": "The catalogue describes Isaiah’s instrument of judgment as a sword from the mouth and cites the warning to Pergamum and the rider’s victory in Revelation.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -35774,23 +35903,156 @@
         "url": "https://www.biblegateway.com/passage/?search=Revelation+19%3A11%2C+15&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "literary_shaping_of_fulfilment",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The ruler is expected to destroy the wicked by the power associated with his mouth.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_h4"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah scroll attests the royal oracle before the Christian text used for this comparison.",
+            "source_ids": [
+              "i2_scroll",
+              "geo_isaiah"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The action is distinctive, but the catalogue’s sword is absent from both forms of Isaiah 11 examined here.",
+            "source_ids": [
+              "i11_h4",
+              "i11_lxx",
+              "ps89roy_rev19"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Repentance could avert the local threat. The wider vision supplies no dated test for the catalogue’s reading.",
+            "source_ids": [
+              "ps2b_rev2",
+              "ps89roy_rev19"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The letter reports no execution of the threat. The battle is reported as a vision.",
+            "source_ids": [
+              "ps2b_rev2",
+              "ps89roy_rev19"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The mode of judgment corresponds figuratively. Its occurrence outside the narrative remains unverified.",
+            "source_ids": [
+              "i11_lxx",
+              "ps89roy_rev19"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A literal lethal utterance would be extraordinary. A weapon as a metaphor for forceful speech has a scriptural precedent.",
+            "source_ids": [
+              "i11_49",
+              "geo_isaiah"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Earlier passages supply both the action and a ready comparison of mouth to sword.",
+            "source_ids": [
+              "i11_49",
+              "i11_lxx",
+              "i11_r15"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Reading the later weapon back into the oracle overstates the precision of the match.",
+            "source_ids": [
+              "messianic",
+              "i11_h4",
+              "ps89roy_rev19"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 2",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+2&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 19",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The sword comes from Revelation’s side of the comparison. Isaiah 11 also gives the ruler’s speech lethal force, so there is a substantial connection worth testing even after correcting the weapon.",
+      "literary_historical_context": "The two halves of Isaiah 11:4 belong together. The ruler defends people who lack power and strikes down the wicked. The parallel images of mouth and lips explain how a royal pronouncement can carry the force of a sentence.",
+      "original_language": "The Hebrew šēbeṭ is a rod or staff. The parallel line speaks of breath from the lips. Greek Isaiah has logos, a word, where the Hebrew has the rod. Isaiah 49:2 offers another comparison, where the servant likens his mouth to a sharp sword. Revelation 19:15 pictures a sword emerging from the rider’s mouth.",
+      "interpretation": "The rider is called the Word of God in Revelation 19:13. His weapon thus fits a reading in which the divine word executes judgment. Isaiah 11 supplies a striking parallel for the action and Isaiah 49 for the weapon. This combination is plausible without assuming a single source for every detail.",
+      "empirical_verification": "In Revelation 2:12–16 the speaker calls the church at Pergamum to repent and threatens action against adherents of the disputed teachings if it fails to do so. The letter gives no result. Revelation 19:21 does narrate deaths by the sword within the vision, whose opponents include the armies assembled in verse 19.",
+      "logical_analysis": "The warning and the battle have different targets. Reading the battle as the recorded outcome of the warning would require evidence connecting the opponents at Pergamum to those armies. Recurrence of the weapon links the scenes within one book.",
+      "counterargument": "The strongest link is functional. A command that destroys the wicked can be pictured equally well as a rod, breath or sword. That reading accounts for the imagery and explains why a Christian author might use it to portray Christ. The same explanation limits its value as independent corroboration.",
+      "conclusion": "Revelation vividly portrays judgment by the word. The catalogue imports the sword into Isaiah 11 and offers no independent report of the judgment outside the vision.",
+      "key_findings": [
+        "Greek Isaiah makes the connection with speech especially clear.",
+        "The threat is conditional. The vision depicts its own battle and outcome."
+      ],
+      "open_questions": [
+        "What evidence outside the vision could identify the judgment and its recipients?"
+      ],
+      "source_ids": [
+        "messianic",
+        "geo_isaiah",
+        "i11_chan",
+        "i11_lxx",
+        "i2_scroll",
+        "i11_h4",
+        "ps89roy_rev19",
+        "ps2b_rev2",
+        "i11_49",
+        "i11_r15"
+      ]
+    },
+    "related_claims": [
+      "MP-194",
+      "MP-196"
+    ],
+    "reviewed_on": "2026-12-19"
   },
   {
     "id": "MP-196",
     "source_group": "messianic",
     "source_number": 196,
     "title": "Jesus' justice and reliability",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' justice and reliability.",
+    "source_claim_summary": "The catalogue reads Isaiah’s paired virtues as a prediction of Jesus’ character and points to the rider in Revelation 19:11.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -35804,16 +36066,139 @@
         "url": "https://www.biblegateway.com/passage/?search=Revelation+19%3A11&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The poem attributes enduring virtues to the anticipated ruler.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_chan"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah scroll attests the royal oracle before the Christian text used for this comparison.",
+            "source_ids": [
+              "i2_scroll",
+              "geo_isaiah"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The virtues are clear but shared by many possible conceptions of a good ruler.",
+            "source_ids": [
+              "i11_h5",
+              "geo_isaiah"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Betrayal of a commitment would challenge faithfulness, but the comparison specifies no commitment to examine.",
+            "source_ids": [
+              "i11_h5",
+              "ps89roy_rev19"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The narrator explicitly attributes the traits. The passage gives no independent assessment of them.",
+            "source_ids": [
+              "i11_r11",
+              "ps89roy_rev19"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Both qualities recur at the level of portrayal. Their demonstration in conduct remains open.",
+            "source_ids": [
+              "i11_lxx",
+              "i11_r11"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An ideal ruler portrayed as just and trustworthy is readily foreseeable.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_h5"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The author could draw on an existing scriptural portrait when describing the rider.",
+            "source_ids": [
+              "i11_lxx",
+              "ps89roy_rev19",
+              "i11_r15"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue reuses Revelation 19:11 for several claims. Its repetition cannot multiply the witnesses.",
+            "source_ids": [
+              "messianic",
+              "ps89roy_rev19"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 19",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The rider is called faithful and exercises judgment justly. Both elements matter. Comparing only his title with Isaiah’s belt would miss half the correspondence.",
+      "literary_historical_context": "Verse 5 closes the description of the ruler’s conduct before the poem turns to peace among animals. The belt makes the qualities of his rule as familiar as the clothing he wears. Verse 4 has already shown what justice means for people who come before him.",
+      "original_language": "Hebrew ṣedeq and ʾĕmûnâ pair righteousness with reliability. Greek Isaiah uses dikaiosynē and alētheia. In Revelation the title pairs pistos with alēthinos, faithful and true. The phrase en dikaiosynē then describes how the rider judges and wages war. The virtues correspond across two clauses.",
+      "interpretation": "The images serve different purposes. Isaiah clothes the ruler in virtues. Revelation names the rider and characterizes his actions. The robe in Revelation 19:13 is dipped in blood. The catalogue claims a character match, so the change of clothing imagery is no objection to that limited claim.",
+      "empirical_verification": "The vision gives readers a judgment about the rider’s trustworthiness. To assess reliability independently one could compare an earlier commitment with the person’s later conduct. Verse 11 supplies no such sequence. The narrator also gives the moral assessment of the war.",
+      "logical_analysis": "MP-143 already uses this verse for faithfulness. MP-195 draws on this very scene for the means of judgment. Distinguishing a person’s character from the means employed is useful for interpretation, but the evidence still comes from one portrait.",
+      "counterargument": "A Christian reader can reasonably take the title and the description of conduct together as a deliberate presentation of the ideal Davidic ruler. Even a deliberate identification would establish what the author wants the reader to recognize. It would leave open how to verify the assessment of the rider’s character.",
+      "conclusion": "The two virtues correspond closely. Their presence in a single visionary portrait gives limited grounds for identifying one historical individual or independently evaluating his conduct.",
+      "key_findings": [
+        "The title supplies faithfulness and the description of action supplies righteousness.",
+        "The same rider and verse support several catalogue entries."
+      ],
+      "open_questions": [
+        "Which independently documented commitment and outcome would allow a reader to assess the proposed ruler’s reliability?"
+      ],
+      "source_ids": [
+        "messianic",
+        "geo_isaiah",
+        "i11_chan",
+        "i11_lxx",
+        "i2_scroll",
+        "i11_h5",
+        "ps89roy_rev19",
+        "i11_r11",
+        "i11_r15"
+      ]
+    },
+    "related_claims": [
+      "MP-143",
+      "MP-194",
+      "MP-195"
+    ],
+    "reviewed_on": "2026-12-19"
   },
   {
     "id": "MP-197",
