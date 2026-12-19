@@ -1,7 +1,7 @@
-// SCOPE and ASSETS are generated from the completed Astro build.
+// SCOPE, ASSETS and byte limits are generated from the completed Astro build.
 // No install-time precache, navigation fallback, skipWaiting or forced reload.
 const CACHE='pus-immutable-v1:'+SCOPE;
-const MAX_ENTRIES=32,MAX_BYTES=2*1024*1024;
+const MAX_ENTRIES=32;
 let writes=Promise.resolve();
 function eligibility(request){
  if(request.method!=='GET'||request.mode==='navigate'||request.headers.has('range')||request.headers.has('authorization')||request.cache==='no-store')return null;
@@ -11,7 +11,7 @@ function eligibility(request){
  if(asset)return {sha256:asset.sha256,kind:'asset',size:asset.size};
  const path=u.pathname.slice(SCOPE.length);
  const m=path.match(/^(?:claims\/(?:search-index|inventory|(?:compare|relationships)\/data\/[A-Z]{2}-\d+)|sources\/data\/(?:index|backlinks\/[A-Za-z0-9_-]+))\.([a-f0-9]{64})\.json$/);
- return m?{sha256:m[1],kind:'data'}:null;
+ return m?{sha256:m[1],kind:'data',limit:path.startsWith('claims/search-index.')?SEARCH_INDEX_MAX_BYTES:MAX_BYTES}:null;
 }
 // Internal cache keys also include the exact asset digest, so an accidental
 // reuse of an asset filename in a later build cannot return old asset bytes.
@@ -65,10 +65,11 @@ async function respond(request,expected){
  // Cache only small, public, complete responses. No stale HTML or mutable JSON.
  if(/\b(?:no-store|private)\b/i.test(response.headers.get('cache-control')??''))return response;
  if(expected.kind==='data'&&!/^application\/json\b/i.test(response.headers.get('content-type')??''))return response;
- if(Number(response.headers.get('content-length'))>MAX_BYTES)return response;
+ const limit=expected.limit??MAX_BYTES;
+ if(Number(response.headers.get('content-length'))>limit)return response;
  try{
    const bytes=await response.clone().arrayBuffer();
-   if(bytes.byteLength>MAX_BYTES)return response;
+   if(bytes.byteLength>limit)return response;
    const actual=hex(await crypto.subtle.digest('SHA-256',bytes));
    if(actual!==expected.sha256||(expected.size!==undefined&&bytes.byteLength!==expected.size)){
      // Do not hand a mismatched versioned research record to a Vue island.

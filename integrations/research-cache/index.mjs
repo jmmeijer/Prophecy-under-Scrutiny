@@ -4,6 +4,7 @@ import {join,relative,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
 const digest=bytes=>createHash('sha256').update(bytes).digest('hex');
 const maxBytes=2*1024*1024;
+const searchIndexMaxBytes=4*1024*1024;
 async function walk(dir){
  const files=[];
  for(const entry of await readdir(dir,{withFileTypes:true})){
@@ -48,11 +49,13 @@ export default function researchCache(){
        let aliasBytes=0;
        for(const file of jsonFiles){
          const bytes=await readFile(file),version=digest(bytes);
+         const limit=file===join(out,'claims/search-index.json')?searchIndexMaxBytes:maxBytes;
+         if(bytes.length>limit)throw Error('Research cache budget exceeded for '+relative(out,file)+': '+bytes.length+' bytes (limit '+limit+')');
          await writeFile(file.slice(0,-5)+'.'+version+'.json',bytes);
          aliasBytes+=bytes.length;
        }
        const worker=await readFile(new URL('./research-sw.js',import.meta.url),'utf8');
-       await writeFile(join(out,'research-sw.js'),'const SCOPE='+JSON.stringify(scope)+';\nconst ASSETS='+JSON.stringify(assets)+';\n'+worker);
+       await writeFile(join(out,'research-sw.js'),'const SCOPE='+JSON.stringify(scope)+';\nconst ASSETS='+JSON.stringify(assets)+';\nconst MAX_BYTES='+maxBytes+';\nconst SEARCH_INDEX_MAX_BYTES='+searchIndexMaxBytes+';\n'+worker);
        await writeFile(join(out,'research-cache-manifest.json'),JSON.stringify({schemaVersion:1,scope,assets,versionedJsonCount:jsonFiles.length,versionedJsonBytes:aliasBytes}));
        logger.info('Research cache: '+Object.keys(assets).length+' fingerprinted assets, '+jsonFiles.length+' versioned JSON aliases ('+aliasBytes+' bytes). On-demand only.');
      }

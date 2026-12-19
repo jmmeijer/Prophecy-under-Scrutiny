@@ -135,6 +135,22 @@ try{
  assert.ok(!(await keys()).some(p=>[mutable,html,'/outside.txt',bad,missing].includes(p)));
  assert.ok((await keys()).length<=32);
  report.checks.push('Mutable HTML/JSON, unrelated URLs, mismatched data and errors are not cached');
+ // Exercise the index exception even on smaller builds. The same bytes must
+ // bypass storage on ordinary JSON routes, and oversized indexes stay uncached.
+ for(const [route,size,hits] of [['claims/search-index',2*1024*1024+1,1],['claims/inventory',2*1024*1024+1,2],['claims/search-index',4*1024*1024+1,2]]){
+   const body=JSON.stringify('x'.repeat(size-2));
+   const path=prefix+route+'.'+await hash(new TextEncoder().encode(body))+'.json';
+   fixtures.set(path,body);
+   for(let i=0;i<2;i++){
+     const sample=await fetchMeasure(path);
+     assert.equal(sample.status,200);
+     assert.equal(sample.bytes,size);
+   }
+   assert.equal(number(path),hits,'Unexpected network count for '+route+' at '+size+' bytes');
+   assert.equal((await keys()).includes(path),hits===1);
+   fixtures.delete(path);
+ }
+ report.checks.push('Only the versioned research index can exceed 2 MiB, up to 4 MiB');
  // Fill past the real cache bound with synthetic, digest-correct test responses.
  // This does not alter any canonical research file or use the deployment network.
  for(let i=0;i<35;i++){
