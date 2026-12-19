@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-190",
+  "figures": [
+    {
+      "id": "mp190-jesse-evidence",
+      "section": "interpretation",
+      "type": "comparison",
+      "title": "What does each source establish about Jesse’s line?",
+      "caption": "The first two sources concern the expected ruler. The other three concern Jesus.",
+      "description": "Isaiah and its Jewish interpreter establish a family expectation. Paul asserts Davidic descent, while two genealogies reach Joseph by different routes.",
+      "source_ids": [
+        "geo_isaiah",
+        "i11_q",
+        "i11_r1",
+        "i7_mt",
+        "i11_lk"
+      ],
+      "columns": [
+        "Source",
+        "Evidence",
+        "Limit"
+      ],
+      "rows": [
+        [
+          "Isaiah 11:1–5",
+          "New growth from Jesse’s family",
+          "No individual named"
+        ],
+        [
+          "4Q161",
+          "Davidic ruler in the last days",
+          "No genealogy of Jesus"
+        ],
+        [
+          "Romans 1:3",
+          "Paul affirms Davidic descent",
+          "No intervening names"
+        ],
+        [
+          "Matthew 1:6–25",
+          "David through Solomon to Jacob and Joseph",
+          "Joseph is Mary’s husband"
+        ],
+        [
+          "Luke 3:23–32",
+          "David through Nathan to Heli and Joseph",
+          "Joseph is the presumed father"
+        ]
+      ]
+    }
+  ]
+}

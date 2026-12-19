@@ -34818,7 +34818,7 @@
     "source_group": "messianic",
     "source_number": 189,
     "title": "Branch terminology linked to Nazareth",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Branch terminology linked to Nazareth.",
+    "source_claim_summary": "Row 189 reads the branch in Isaiah 11:1 as a prediction that Jesus would be called a Nazarene, citing Matthew 2:23.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -34832,23 +34832,175 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A23&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The shoot’s emergence is prospective, but the image describes renewed rule. There is no forecast about a place of upbringing.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_h1"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah tradition and its branch language predate Matthew.",
+            "source_ids": [
+              "i2_scroll",
+              "i11_lxx"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Jesse supplies a family reference. Neither the town nor any instruction to call someone by its name occurs in the line.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_gr"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "An association with Nazareth is testable. There is no advance rule requiring this particular wordplay.",
+            "source_ids": [
+              "ps72_mt2",
+              "i11_aug"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Jesus’ association with Nazareth has support beyond Matthew’s fulfilment formula. The exact sequence of family moves is a separate issue.",
+            "source_ids": [
+              "ps78_mark1",
+              "i11_j",
+              "ps89roy_lk"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The proposed link rests on similar sounds. The botanical term and the designation used for Jesus have different functions in their sentences.",
+            "source_ids": [
+              "i11_h1",
+              "i11_lxx",
+              "i11_gr"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A named village would have been striking. Selecting an approximate sound match after the name is known supplies much less information.",
+            "source_ids": [
+              "i11_jer",
+              "i11_aug"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Other texts support the geographic association. Matthew explicitly connects it to prophetic language, but it is unclear whether he intended this particular passage.",
+            "source_ids": [
+              "ps72_mt2",
+              "ps78_mark1",
+              "i11_mnet"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Competing proposals and the broad attribution to prophets make an exclusive identification with Isaiah 11:1 insecure. MP-190 uses the other half of the same parallel line.",
+            "source_ids": [
+              "i8_cat",
+              "i11_aug",
+              "geo_isaiah"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 10",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+10&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 2",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+2&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 1",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+1&version=NRSVUE"
+        },
+        {
+          "reference": "John 1",
+          "url": "https://www.biblegateway.com/passage/?search=John+1&version=NRSVUE"
+        },
+        {
+          "reference": "Judges 13",
+          "url": "https://www.biblegateway.com/passage/?search=Judges+13&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Jesus’ association with Nazareth is well attested. The disputed claim concerns how a reader could get from a branch growing out of Jesse’s roots to the name of that town.",
+      "literary_historical_context": "The close of Isaiah 10 pictures tall trees brought down. Isaiah 11 opens with new growth from what looks like a dead stump. The next verses describe the ruler’s character and justice. The two halves of verse 1 reinforce the same image. The catalogue takes a name from the second half here and ancestry from the first in MP-190.",
+      "original_language": "The Hebrew ḥōṭer and nēṣer are parallel terms for growth from a tree. The proposal depends on hearing an echo of nēṣer in the name associated with Nazareth. Matthew’s Greek Nazōraios designates a person and his sentence connects it with residence in the town. Greek Isaiah renders the branch as anthos, a blossom. The sound link requires looking behind the Greek to Hebrew. Resemblance by itself cannot establish the town’s etymology.",
+      "interpretation": "Matthew 2:22–23 describes Joseph’s fear of Archelaus, a dream warning and settlement in Galilee. It appeals to the prophets in the plural. No named prophet accompanies the designation. Jerome argues explicitly for Isaiah 11:1 in Letter 57. His reading demonstrates that a Hebrew wordplay was intelligible to a Christian interpreter. It cannot establish that Matthew intended a single source.",
+      "empirical_verification": "Mark 1:9 introduces Jesus as arriving from Nazareth. John 1:45–46 uses the town to identify him and records a skeptical reaction. Luke 1:26 locates Mary there before the birth. The convergence supports the association more strongly than any particular explanation for it.",
+      "logical_analysis": "Judges 13 offers another suggested association through Samson’s Nazirite dedication. That term concerns consecration and involves Hebrew zayin where nēṣer has tsade. Matthew describes residence. The NET notes instead consider a general theme of scorn, consistent with the reaction in John. Neither proposal has to be certain to show that identifying the unnamed prophets requires argument.",
+      "counterargument": "Matthew has already introduced Jesus as David’s son. A bilingual writer could use the sound of Nazareth to recall the Davidic branch while summarizing several prophetic themes. This would give the pun a literary purpose. August argues from the form of Matthew’s introduction that no single passage need be intended. Even if the pun is deliberate, recognizing a fitting name after the fact differs from specifying that name in advance.",
+      "conclusion": "The historical designation is credible and the proposed echo is possible. Isaiah’s botanical language gives no independent reason to expect the promised figure to live in Nazareth.",
+      "key_findings": [
+        "Matthew attributes the saying to prophets collectively.",
+        "The potential wordplay disappears in Greek Isaiah.",
+        "The historical association can stand even if the scriptural source remains unresolved."
+      ],
+      "open_questions": [
+        "Is there securely dated evidence for the proposed name association before Matthew? Jerome establishes later reception. August’s proposal was consulted through an indexed excerpt."
+      ],
+      "source_ids": [
+        "messianic",
+        "i8_cat",
+        "i11_prev",
+        "i11_chan",
+        "i11_jud",
+        "i7_mt",
+        "i11_j",
+        "geo_isaiah",
+        "i11_h1",
+        "i2_scroll",
+        "i11_lxx",
+        "i11_gr",
+        "ps72_mt2",
+        "i11_aug",
+        "ps78_mark1",
+        "ps89roy_lk",
+        "i11_jer",
+        "i11_mnet"
+      ]
+    },
+    "related_claims": [
+      "MP-177",
+      "MP-190"
+    ],
+    "reviewed_on": "2026-12-19"
   },
   {
     "id": "MP-190",
     "source_group": "messianic",
     "source_number": 190,
     "title": "Jesus descended from Jesse",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus descended from Jesse.",
+    "source_claim_summary": "The catalogue takes the new growth from Jesse’s stump in Isaiah 11:1 as a prediction of Jesus’ ancestry and appeals to Luke’s genealogy.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -34862,16 +35014,177 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A23%2C+32&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "overlapping_claims",
+        "selective_correspondence",
+        "speculative_identification"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Isaiah looks ahead to renewed leadership from Jesse’s family and describes how the ruler will govern.",
+            "source_ids": [
+              "geo_isaiah",
+              "mp_mel_sam16"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll establishes the passage before the Christian accounts. The date of the commentary is a separate question.",
+            "source_ids": [
+              "i2_scroll",
+              "geo_isaiah"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "Naming Jesse limits the family in view, even though it leaves the generation and individual open.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_h1"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A claim of biological descent could in principle be checked against family records. The availability of adequate records is a separate issue.",
+            "source_ids": [
+              "i11_lk",
+              "i7_mt",
+              "i11_r1"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Paul attests the belief. Luke and Matthew trace different paternal lines to Joseph and leave the biological link to Jesus unresolved.",
+            "source_ids": [
+              "i11_r1",
+              "i11_lk",
+              "i7_mt",
+              "ps89roy_lk"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Both lists reach Jesse through David. Whether Joseph’s household affiliation establishes the kind of descent claimed remains unclear.",
+            "source_ids": [
+              "i11_lk",
+              "i7_mt",
+              "geo_isaiah"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Ancestry is fixed at birth, but the prophecy leaves many potential descendants and no deadline for their appearance.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_net"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Paul provides testimony beyond the two lists. He gives no chain of descent that would allow an independent check of either one.",
+            "source_ids": [
+              "i11_r1",
+              "i11_lk",
+              "i7_mt"
+            ]
+          },
+          "E3": {
+            "status": "satisfied",
+            "reason": "The family criterion is visible in Isaiah itself. A Jewish commentary also explicitly reads the passage in Davidic terms.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_q",
+              "mp_mel_sam16"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+3&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+1&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+1&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 1",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+1&version=NRSVUE"
+        },
+        {
+          "reference": "1 Samuel 16",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+16&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 15",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Luke 3:32 names Jesse as David’s father. The more difficult link comes at the other end of the genealogy, where Luke qualifies Jesus’ relationship to Joseph.",
+      "literary_historical_context": "Isaiah 10 closes with great trees falling. Chapter 11 opens with fresh growth from a stump. Naming Jesse, the father whose sons Samuel examines before anointing David, evokes a new beginning for kingship. The ruler’s conduct toward the poor in verses 3–5 gives that image political content.",
+      "original_language": "The Hebrew ḥōṭer (shoot) and nēṣer (sprout) describe parallel growth from the stump and roots. The older English ‘rod’ can obscure the living plant. Neither term specifies how succession through a household would relate to biological descent.",
+      "interpretation": "The fragmentary Isaiah commentary 4Q161 identifies the figure with the Branch of David in the last days. This is strong Jewish evidence for a messianic reading independent of Luke. Paul also cites the root of Jesse in Romans 15:12, drawing on Isaiah 11:10 to explain Gentile hope. His direct assertion of physical ancestry occurs in Romans 1:3.",
+      "empirical_verification": "Read backward from Joseph, Luke goes through Heli and eventually Nathan to David. Matthew names Jacob as Joseph’s father and goes through Solomon. Both converge on David and Jesse. Matthew distinguishes Joseph from the man who begot Jesus, and Luke calls Joseph the presumed father. Neither list explicitly traces Mary’s parents back to David.",
+      "logical_analysis": "Different paths can lead to the same ancestor. The problem is establishing which relationships the lists record and how the line reaches Jesus. Once Davidic descent is granted, descent from Jesse follows from the same evidence. Counting both as independent successes would inflate the result.",
+      "counterargument": "Paul’s early statement weighs against treating Davidic ancestry as an invention of the Gospel genealogists. Joseph’s naming of Jesus in Matthew could also establish family standing appropriate to a dynastic promise. That reading deserves weight, but it does not supply the physical chain suggested by Paul. Assigning Luke’s line to Mary requires a further premise.",
+      "conclusion": "Isaiah supplies a genuine family expectation. The Christian sources attest Jesus’ Davidic identity early, but the surviving evidence leaves his biological descent from Jesse unresolved.",
+      "key_findings": [
+        "Jesse is a meaningful family restriction.",
+        "4Q161 supports a Davidic reading independently of the Gospel lists.",
+        "The Jesse and David claims depend on the same genealogical link."
+      ],
+      "open_questions": [
+        "Can a source independent of the two genealogies document the connection through either parent?",
+        "The translated extract of 4Q161 is fragmentary. Its broad date range does not establish a precise year of composition."
+      ],
+      "source_ids": [
+        "messianic",
+        "i8_cat",
+        "i11_prev",
+        "i11_chan",
+        "i11_net",
+        "i11_lxx",
+        "i11_rm",
+        "geo_isaiah",
+        "mp_mel_sam16",
+        "i2_scroll",
+        "i11_h1",
+        "i11_lk",
+        "i7_mt",
+        "i11_r1",
+        "ps89roy_lk",
+        "i11_q"
+      ]
+    },
+    "related_claims": [
+      "MP-056",
+      "MP-057",
+      "MP-142",
+      "MP-160",
+      "MP-186",
+      "MP-189",
+      "MP-191"
+    ],
+    "reviewed_on": "2026-12-19"
   },
   {
     "id": "MP-191",
