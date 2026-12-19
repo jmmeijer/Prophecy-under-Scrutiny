@@ -35191,7 +35191,7 @@
     "source_group": "messianic",
     "source_number": 191,
     "title": "Spirit consecrates Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Spirit consecrates Jesus.",
+    "source_claim_summary": "The catalogue connects the Spirit resting on Jesse’s shoot with the baptism scene in Matthew and the anointing described in Acts.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -35209,23 +35209,172 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+10%3A38&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "overlapping_claims",
+        "unverifiable_supernatural_causation",
+        "retrospective_interpretation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The promised ruler will receive the Spirit for wise and just rule.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_h2"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah’s description predates the baptism tradition.",
+            "source_ids": [
+              "i2_scroll",
+              "geo_isaiah"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The recipient is linked to Jesse. No place, rite or visible sign of endowment is specified.",
+            "source_ids": [
+              "geo_isaiah",
+              "mp_mel_sam16"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "One can investigate a baptism or a ruler’s judgments. Neither establishes divine agency by itself.",
+            "source_ids": [
+              "ps45_mt3",
+              "geo_isaiah"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew narrates the descent and Acts affirms anointing. Neither provides an independent test of what God did.",
+            "source_ids": [
+              "ps45_mt3",
+              "ps38_acts"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The endowment corresponds closely in both accounts. Whether it equips the promised Davidic ruler to administer justice remains unresolved.",
+            "source_ids": [
+              "geo_isaiah",
+              "ps38_acts",
+              "ps45_mt3"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "No observable criterion distinguishes divine consecration from the attribution of divine authority to a leader.",
+            "source_ids": [
+              "geo_isaiah",
+              "ps38_acts"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Acts summarizes Jesus’ ministry without separately attesting the dove or the voice. The extent of independent testimony is unclear.",
+            "source_ids": [
+              "ps38_acts",
+              "ps45_mt3"
+            ]
+          },
+          "E3": {
+            "status": "uncertain",
+            "reason": "A royal endowment is explicit in advance. Selecting Jesus’ baptism as its moment requires a later interpretation.",
+            "source_ids": [
+              "geo_isaiah",
+              "ps45_mt3",
+              "i11_may"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11&version=NRSVUE"
+        },
+        {
+          "reference": "1 Samuel 16",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+16&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 3",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+3&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 10",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+10&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 42",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+42&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 12",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+12&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah describes the Spirit resting on a ruler. Matthew describes a descent at baptism. Acts uses the language of anointing to explain Jesus’ power to do good and heal.",
+      "literary_historical_context": "Samuel anoints David in his brothers’ presence in 1 Samuel 16:13, and the Spirit comes upon him. Isaiah’s return to Jesse makes that precedent especially relevant. The next verses explain what the Spirit equips the new ruler to do for vulnerable people.",
+      "original_language": "The Hebrew verb in Isaiah 11:2 comes from nûaḥ, to rest or settle. Greek Isaiah similarly uses anapausetai. Acts 10:38 uses echrisen, ‘anointed’. The catalogue’s verb captures a royal interpretation of the endowment, although Isaiah specifies no anointing ceremony.",
+      "interpretation": "Matthew’s combination of Spirit and divine pleasure also resembles Isaiah 42:1. Matthew explicitly quotes that servant passage in 12:17–21. Several scriptural portraits can inform one scene, so this parallel leaves room for a Davidic echo without identifying Isaiah 11 as Matthew’s sole source.",
+      "empirical_verification": "Matthew reports what Jesus sees after leaving the water. In Acts, Peter’s speech places the ministry after John’s preaching and attributes Jesus’ works to God. It does not describe Peter witnessing the descent. These texts support belief in divine empowerment more directly than they establish its cause.",
+      "logical_analysis": "The baptism, the interpretation of the baptism and the exercise of just rule require different evidence. Even granting the baptism leaves the other questions open. MP-192 examines qualities of the same endowment.",
+      "counterargument": "The convergence is substantial. A figure presented as David’s heir receives the Spirit and acts for people in distress, as a reader of Isaiah might reasonably expect. Acts strengthens the connection by using anointing language explicitly. Its examples concern healing, however, and cannot by themselves establish the judicial role of Isaiah 11:3–5.",
+      "conclusion": "The Christian interpretation has a strong royal precedent. The cited accounts leave divine consecration and fulfilment of the ruler’s commission unverified.",
+      "key_findings": [
+        "Isaiah predicts Spirit-enabled rule.",
+        "Acts names an anointing but supplies no second account of the baptismal signs.",
+        "Isaiah 42 provides another close parallel within Matthew."
+      ],
+      "open_questions": [
+        "What independent evidence could distinguish divine empowerment from an interpretation of Jesus’ ministry?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i8_cat",
+        "i11_chan",
+        "i11_lxx",
+        "i11_q",
+        "geo_isaiah",
+        "i11_h2",
+        "i2_scroll",
+        "mp_mel_sam16",
+        "ps45_mt3",
+        "ps38_acts",
+        "i11_may",
+        "i11_ag",
+        "i11_serv",
+        "i11_mt12"
+      ]
+    },
+    "related_claims": [
+      "MP-115",
+      "MP-190",
+      "MP-192",
+      "MP-194",
+      "MP-288"
+    ],
+    "reviewed_on": "2026-12-19"
   },
   {
     "id": "MP-192",
     "source_group": "messianic",
     "source_number": 192,
     "title": "Jesus possesses wisdom and understanding",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus possesses wisdom and understanding.",
+    "source_claim_summary": "The catalogue pairs the ruler’s wisdom and knowledge in Isaiah 11:2 with the treasures of wisdom and knowledge located in Christ in Colossians 2:3.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -35239,16 +35388,160 @@
         "url": "https://www.biblegateway.com/passage/?search=Colossians+2%3A3&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "undefined_measurement"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The poem anticipates specific capacities for the future exercise of authority.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_h2"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The description of royal wisdom is older than Colossians.",
+            "source_ids": [
+              "i2_scroll",
+              "geo_isaiah"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Wisdom and discernment are expected royal virtues. Solomon supplies an earlier example within Israel’s own literature.",
+            "source_ids": [
+              "i11_sol",
+              "geo_isaiah"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Particular rulings can be examined for fairness. No threshold is given for how much wisdom would qualify.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_sol"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Colossians explicitly attributes wisdom to Christ but offers no case in this verse from which to assess his judgment.",
+            "source_ids": [
+              "i11_col",
+              "i11_cg"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The citation shares two terms but does not demonstrate the whole set of royal capacities in action.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_col",
+              "i11_lxx"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Ascribing wisdom to a revered teacher or ruler carries little risk of a clear failed prediction.",
+            "source_ids": [
+              "i11_sol",
+              "i11_mt12"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Colossians gives a theological appraisal. Its relationship to Isaiah is uncertain because the imagery also occurs in wisdom literature.",
+            "source_ids": [
+              "i11_prov",
+              "i11_col"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue selects the shared attributes without testing the paired qualities or the decisions Isaiah describes.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_col"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11&version=NRSVUE"
+        },
+        {
+          "reference": "Colossians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Colossians+2&version=NRSVUE"
+        },
+        {
+          "reference": "1 Kings 3",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+3&version=NRSVUE"
+        },
+        {
+          "reference": "Proverbs 2",
+          "url": "https://www.biblegateway.com/passage/?search=Proverbs+2&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 12",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+12&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah identifies qualities needed to judge fairly. Colossians tells readers where to find wisdom as they face persuasive arguments. The texts share vocabulary but ask different questions.",
+      "literary_historical_context": "In Isaiah 11:2–5 the ruler must look beyond appearances and decide cases for the poor. A useful comparison is 1 Kings 3. Solomon asks for discernment and the narrator then shows readers a disputed maternity case in which they can assess his judgment.",
+      "original_language": "The Hebrew verse pairs wisdom with understanding, counsel with might, and knowledge with fear of the LORD. Greek Isaiah has sophia and gnōsis in different pairs. Colossians brings those two nouns together under the metaphor of treasure. The catalogue mentions knowledge, which matches Colossians more precisely than the word ‘understanding’ in the claim title.",
+      "interpretation": "Colossians 2:2–4 locates the treasures in Christ to encourage confidence against deception. Proverbs 2:1–6 already associates searching for hidden treasure with wisdom, knowledge and reverence for God. That parallel cautions against inferring a direct quotation of Isaiah from two shared nouns.",
+      "empirical_verification": "Colossians gives strong evidence for how Christ was understood. It reports no disputed case, ruling or outcome in verse 3. Matthew 12:42 offers a comparison with Solomon, yet even an explicit claim of superiority still needs examples against which to evaluate it.",
+      "logical_analysis": "If all wisdom is in Christ, the wisdom required for rule would be included. That inference depends on accepting the letter’s central affirmation. Counting it as independent proof of the affirmation would bypass the question of how Jesus actually exercised judgment.",
+      "counterargument": "The strongest reading takes the traits together with Jesse’s line and the Spirit. This narrows the portrait considerably. It also ties the argument to MP-190 and MP-191, so the shared vocabulary cannot reasonably be counted as a separate confirmation of those premises.",
+      "conclusion": "The verbal overlap is real. Colossians affirms Christ’s wisdom without demonstrating the distinctive exercise of royal judgment described by Isaiah.",
+      "key_findings": [
+        "Greek Isaiah and Colossians share two wisdom terms.",
+        "The treasure image also belongs to the wider wisdom tradition.",
+        "The surrounding verses supply a more concrete test in the treatment of the poor."
+      ],
+      "open_questions": [
+        "Which reported decisions would allow consistent comparison with Isaiah’s standard of justice across candidates?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i8_cat",
+        "i11_chan",
+        "i11_tip",
+        "geo_isaiah",
+        "i11_h2",
+        "i2_scroll",
+        "i11_sol",
+        "i11_col",
+        "i11_cg",
+        "i11_lxx",
+        "i11_mt12",
+        "i11_prov",
+        "i11_h2"
+      ]
+    },
+    "related_claims": [
+      "MP-135",
+      "MP-190",
+      "MP-191",
+      "MP-193",
+      "MP-194"
+    ],
+    "reviewed_on": "2026-12-19"
   },
   {
     "id": "MP-193",
