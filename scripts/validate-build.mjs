@@ -335,3 +335,43 @@ assert.equal(cacheAliasBytes,cacheManifest.versionedJsonBytes);
 const builtWorker=await Deno.readTextFile(new URL('../dist/research-sw.js',import.meta.url));
 assert.ok(builtWorker.includes('const SCOPE="/Prophecy-under-Scrutiny/";'));
 console.log('Verified '+cachePaths.length+' exact content-addressed research aliases and '+Object.keys(cacheManifest.assets).length+' fingerprinted assets.');
+
+for(const size of [156,197]){
+  const slug='messianic-interim-'+size;
+  const report=JSON.parse(await Deno.readTextFile(new URL('../data/research/'+slug+'.json',import.meta.url)));
+  const html=await Deno.readTextFile(new URL('../dist/research/'+slug+'/index.html',import.meta.url));
+  assert.ok(researchIndex.includes('research/'+slug+'/')&&html.includes(report.basis_commit));
+  const members=new Set(report.scope.claim_ids);
+  assert.equal(members.size,size);
+  for(const id of members)assert.ok(allIds.has(id));
+  assert.equal(report.statistics.criteria.length,9);
+  for(const c of report.statistics.criteria){
+    const ids=Object.values(c.claim_ids_by_status).flat();
+    assert.equal(ids.length,size);
+    assert.deepEqual(new Set(ids),members);
+    for(const [status,count] of Object.entries(c.counts))assert.equal(c.claim_ids_by_status[status].length,count);
+  }
+  for(const row of report.statistics.issues){
+    assert.equal(new Set(row.claim_ids).size,row.count);
+    assert.ok(row.claim_ids.every(id=>members.has(id)));
+  }
+  for(const row of [...report.findings,...report.counterarguments,...report.case_studies,...report.overlap_examples.flatMap(e=>e.groups),...report.reference_reuse.groups,...(report.source_reuse?.groups??[])]){
+    for(const id of row.ids??row.claim_ids)assert.ok(members.has(id));
+  }
+  for(const entry of [...report.case_studies,...report.overlap_examples]){
+    for(const key of entry.source_ids)assert.ok(sourceRegistry[key]&&html.includes('id="source-'+key+'"'));
+  }
+  if(size===197){
+    assert.deepEqual(report.scope.claim_ids,Array.from({length:size},(_,i)=>'MP-'+String(i+1).padStart(3,'0')));
+    const previous=JSON.parse(await Deno.readTextFile(new URL('../data/research/messianic-interim-156.json',import.meta.url)));
+    assert.deepEqual(report.lineage.steps.map(row=>row.ancestor),['David','Jesse','Judah','Jacob','Isaac','Abraham','Adam and Eve']);
+    for(const step of report.lineage.steps)assert.ok(step.claim_ids.every(id=>members.has(id)));
+    const added=report.scope.claim_ids.filter(id=>!previous.scope.claim_ids.includes(id));
+    assert.deepEqual(report.comparison.added_ids,added);
+    for(const example of report.quotation_audit.examples)assert.ok(added.includes(example.id));
+    for(const row of report.quality_review.sensitivity){
+      const excluded=new Set(report.statistics.criteria.filter(c=>row.criteria.split(' ').includes(c.id)).flatMap(c=>c.claim_ids_by_status.not_satisfied));
+      assert.deepEqual(row.claim_ids,report.scope.claim_ids.filter(id=>!excluded.has(id)));
+    }
+  }
+}

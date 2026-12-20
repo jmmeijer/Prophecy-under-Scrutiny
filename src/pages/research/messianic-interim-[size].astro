@@ -1,0 +1,187 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {sitePath} from '../../lib/paths';
+import SynthesisHeader from '../../components/synthesis/SynthesisHeader.astro';
+import SynthesisContents from '../../components/synthesis/SynthesisContents.astro';
+import ResearchCoverage from '../../components/synthesis/ResearchCoverage.astro';
+import HeadlineCounts from '../../components/synthesis/HeadlineCounts.astro';
+import IssueDistribution from '../../components/synthesis/IssueDistribution.astro';
+import CriterionDistribution from '../../components/synthesis/CriterionDistribution.astro';
+import BookDistribution from '../../components/synthesis/BookDistribution.astro';
+import EvidenceOverlap from '../../components/synthesis/EvidenceOverlap.astro';
+import CaseStudy from '../../components/synthesis/CaseStudy.astro';
+import VerdictDistribution from '../../components/synthesis/VerdictDistribution.astro';
+import '../../styles/synthesis.css';
+import data from '../../lib/claim-data';
+import first from '../../../data/research/messianic-interim-096.json';
+import second from '../../../data/research/messianic-interim-156.json';
+import third from '../../../data/research/messianic-interim-197.json';
+export function getStaticPaths(){
+  return [{params:{size:'156'},props:{report:second}},{params:{size:'197'},props:{report:third}}];
+}
+const {report}=Astro.props;
+const latest=report.scope.assessed===197;
+const snapshots=latest?[first,second,third]:[first,second];
+const pct=(x:number,n:number)=>(100*x/n).toFixed(1)+'%';
+const series=snapshots.map((s,i)=>{
+  const prior=new Set(snapshots[i-1]?.scope.claim_ids??[]);
+  const added=s.scope.claim_ids.filter(id=>!prior.has(id));
+  const positive=s.statistics.criteria.find(c=>c.id==='P1')!.claim_ids_by_status.satisfied;
+  return {n:s.scope.assessed,added,positive:positive.filter(id=>!prior.has(id)),stats:s.statistics};
+});
+const measures=[
+  ...report.statistics.criteria.map(c=>({id:c.id,label:c.title,counts:series.map(r=>r.stats.criteria.find(k=>k.id===c.id)!.counts.satisfied)})),
+  ...['overlapping_claims','selective_correspondence','retrospective_interpretation','literary_shaping_of_fulfilment'].map(id=>({id:'Issue',label:id.replaceAll('_',' '),counts:series.map(r=>r.stats.issues.find(k=>k.id===id)?.count??0)}))
+];
+const groups=latest?[{label:'Source passages',...third.source_reuse},{label:'Fulfilment passages',...third.reference_reuse}]:[{label:'Fulfilment passages',...second.reference_reuse}];
+
+const {scope,statistics}=report;
+const n=statistics.denominator;
+const p2=statistics.criteria.find(c=>c.id==='P2')!;
+const cards=[
+  {label:'Interpretive extension',count:statistics.verdicts.textual_support.interpretive_extension,key:'textual'},
+  {label:'Demonstrated fulfilment',count:(statistics.verdicts.fulfilment as Record<string,number>).fulfilled??0,key:'fulfilment'},
+  {label:'Evidential value established',count:(statistics.verdicts.evidential_value as Record<string,number>).established??0,key:'evidence'},
+  {label:'Temporal priority satisfied (P2)',count:p2.counts.satisfied,key:'temporal'}
+];
+const claimLink=(id:string)=>sitePath('claims/'+id+'/');
+const sourceIds=[...new Set([...report.case_studies,...report.overlap_examples].flatMap(c=>c.source_ids))];
+const sections=[['summary','Executive summary'],['comparison','Snapshot comparison'],['issues','Methodological issues'],['criteria','Nine criteria'],['coverage','Coverage context'],['findings','Findings'],['case-studies','Case studies'],...(latest?[['lineage','Ancestry and double counting']]:[]),['overlap','Evidence overlap'],['counterarguments','Counterarguments'],['limitations','Limitations and audit'],['conclusion','Conclusion'],['sources','Source references']];
+---
+<BaseLayout title={report.title}>
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={sitePath('research/')}>Research</a><span aria-hidden="true">/</span><span aria-current="page">Messianic interim synthesis</span></nav>
+  <SynthesisHeader title={report.title} date={report.date} status={report.status} version={report.evaluation_version} basis={report.basis_commit} range={latest?'MP-001–197':'MP-001–144 and MP-177–188'} historical={true} />
+  <SynthesisContents sections={sections} />
+  <article class="research-article snapshot-report">
+    <section id="summary" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Executive summary</h2>
+      <p>{report.summary}</p>
+      <ResearchCoverage scope={scope} historical={true} />
+      <HeadlineCounts cards={cards} n={n} />
+      <details class="report-details print-expand"><summary>Recorded verdict distributions</summary><VerdictDistribution n={n} dimensions={[{name:"Textual support",values:statistics.verdicts.textual_support},{name:"Fulfilment",values:statistics.verdicts.fulfilment},{name:"Evidential value",values:statistics.verdicts.evidential_value}]} /></details>
+    </section>
+    <section id="comparison" aria-labelledby="compare-heading">
+      <h2 id="compare-heading">What changed between snapshots?</h2>
+      <p>Each report keeps the preceding entries. The second added MP-097–144 and MP-177–188. {latest?'The third filled the gap with MP-145–176 and added MP-189–197.':''}</p>
+      <p class="claim-links">{snapshots.map(s=><a href={sitePath('research/messianic-interim-'+String(s.scope.assessed).padStart(3,'0')+'/')} aria-current={s.scope.assessed===n?'page':undefined}>{s.scope.assessed} claims</a>)}</p>
+      <figure class="report-figure">
+        <figcaption>Predictive intent among newly assessed entries</figcaption>
+        <p>Each bar shows the share satisfying P1 within that group alone. Expand a row to inspect those claims.</p>
+        {series.map((r,i)=><details class="report-details" data-added={r.added.length}>
+          <summary>{i===0?'First':'Next'} {r.added.length} · {r.positive.length} of {r.added.length} ({pct(r.positive.length,r.added.length)})
+            <span class="report-track" aria-hidden="true"><span class="bar-coverage" style={{width:pct(r.positive.length,r.added.length)}}></span></span>
+          </summary>
+          <ul class="claim-links">{r.positive.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul>
+        </details>)}
+      </figure>
+      <h3>Cumulative results</h3>
+      <p>Each column includes all drafts at that date. Bars use a common 0–100% scale. Criterion counts show satisfied ratings. A claim can carry several issue tags.</p>
+      <div class="history-grid">{measures.map(m=><div class="measure" data-measure={m.id}>
+        <strong>{m.id} · {m.label}</strong>
+        <div class="cells" style={{'--columns':series.length}}>{series.map((r,i)=><div>
+          <span>{m.counts[i]} of {r.n}</span>
+          <div class="report-track" aria-hidden="true"><span class="bar-coverage" style={{width:pct(m.counts[i],r.n)}}></span></div>
+          <b>{pct(m.counts[i],r.n)}</b>
+        </div>)}</div>
+      </div>)}</div>
+    </section>
+    <section id="issues" aria-labelledby="issues-heading">
+      <h2 id="issues-heading">Methodological issues</h2>
+      <p>{statistics.issue_count_rule}</p>
+      <IssueDistribution rows={statistics.issues} n={n} historical={true} />
+    </section>
+    <section id="criteria" aria-labelledby="criteria-heading">
+      <h2 id="criteria-heading">Nine-criterion review</h2>
+      <p>{statistics.status_count_rule} Each row describes {n} draft assessments. <a href={sitePath('methodology/#evaluation-standard')}>Read the current evaluation standard.</a></p>
+      <CriterionDistribution rows={statistics.criteria} n={n} historical={true} />
+    </section>
+    <section id="coverage" aria-labelledby="book-heading">
+      <h2 id="book-heading">Coverage context</h2>
+      <p class="research-note">{scope.selection} {scope.book_count_rule}</p>
+      <BookDistribution rows={scope.book_counts} n={n} />
+      <p>No extrapolation to the remaining {scope.unreviewed} claims or to all biblical prophecy is justified by this selection.</p>
+      <details class="report-details print-online-only"><summary>All {scope.assessed} snapshot claim IDs</summary><ul class="claim-links">{scope.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul></details>
+    </section>
+    <section id="findings"><h2>Key findings</h2>{report.findings.map(f=><div class="report-block"><h3>{f.title}</h3><p>{f.text}</p><ul class="claim-links" aria-label="Related claim records">{f.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul></div>)}</section>
+    <section id="case-studies"><h2>Case studies</h2>{report.case_studies.map((c,i)=><CaseStudy entry={c} number={i+1} />)}</section>
+    {latest&&<section id="lineage" aria-labelledby="lineage-heading">
+      <h2 id="lineage-heading">{third.lineage.title}</h2>
+      <p>{third.lineage.premise}</p>
+      <figure class="report-figure pedigree">
+        <figcaption>One family line, seven conditions</figcaption>
+        <p>These are selected ancestors. The spacing does not represent generations. Claim links identify the ancestry component of each entry.</p>
+        <div hidden data-ancestor-controls class="print-online-only">
+          <label for="ancestor">Assume descent from</label>
+          <select id="ancestor">{third.lineage.steps.map((row,i)=><option value={i}>{row.ancestor}</option>)}</select>
+          <p role="status" id="inference-count"></p>
+        </div>
+        <ol>{third.lineage.steps.map((step,i)=><li data-ancestor={step.ancestor} data-result={i===0?'given':'follows'}>
+          <strong>{step.ancestor}</strong> <span class="result print-online-only">{i===0?'Assumed':'Follows'}</span>
+          <p>{step.reason}</p>
+          {step.claim_ids.length>0&&<ul class="claim-links">{step.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul>}
+        </li>)}</ol>
+      </figure>
+      <p>{third.lineage.inference}</p><p>{third.lineage.counting}</p><p>{third.lineage.limits}</p>
+      <ul class="source-links">{third.lineage.source_ids.map(id=><li><a href={'#source-'+id}>{data.sources[id].title}</a></li>)}</ul>
+    </section>}
+    <section id="overlap"><h2>Evidence overlap</h2><p>Groupings identify shared literary sources or alleged outcomes only. They do not establish causal dependence, statistical independence or a deduplicated prediction count.</p>
+      <h3>Repeated citations</h3>
+      <p>These counts compare exact references after normalizing spaces. They miss partial overlaps and parallel accounts. Each claim counts once per reference.</p>
+      {groups.map(g=><details class="report-details print-online-only"><summary>{g.label} · {g.group_count} repeated references across {g.claim_count} claims</summary>
+        {g.groups.map(row=><div><strong>{row.reference}</strong><ul class="claim-links">{row.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul></div>)}
+      </details>)}
+      {latest&&<div data-quotations>
+        <h3>Direct quotations in at least {third.quotation_audit.examples.length} of the 41 additions</h3>
+        <p>{third.quotation_audit.method}</p>
+        <ol class="report-prose-list">{third.quotation_audit.examples.map(x=><li><a href={claimLink(x.id)}>{x.id}</a> · {x.note}</li>)}</ol>
+        <p>{third.quotation_audit.boundary}</p>
+      </div>}
+      <EvidenceOverlap examples={report.overlap_examples} />
+    </section>
+    <section id="counterarguments"><h2>Counterarguments</h2>{report.counterarguments.map(c=><div class="report-block"><h3>{c.title}</h3><p>{c.text}</p><ul class="claim-links" aria-label="Related claim records">{c.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul></div>)}</section>
+    <section id="limitations"><h2>Limitations and quality review</h2><ul class="report-prose-list">{report.limitations.map(text=><li>{text}</li>)}</ul><h3>Internal checks</h3><p class="research-note" data-quality-status={report.quality_review.status}>Record checks completed. Independent review remains open.</p><ul class="report-prose-list">{report.quality_review.checks.map(text=><li>{text}</li>)}</ul></section>
+    {latest&&<section id="sensitivity">
+      <h2>What if every uncertain rating were favourable?</h2>
+      <p>No entry currently satisfies both predictive intent and documented occurrence. For this exercise, a claim stays in consideration until it receives an explicit negative rating on one of the listed criteria. Each row adds requirements. These hypothetical counts leave the published verdicts unchanged.</p>
+      {third.quality_review.sensitivity.map(row=><details class="report-details print-expand" data-survivors={row.claim_ids.length}><summary>{row.label} · {row.claim_ids.length} of {n}</summary>
+        <ul class="claim-links">{row.claim_ids.map(id=><li><a href={claimLink(id)}>{id}</a></li>)}</ul></details>)}
+      <p>Only <a href={claimLink('MP-190')}>MP-190</a> remains across all nine. It has five positive ratings and four uncertainties about occurrence, correspondence, distinctiveness and independence.</p>
+    </section>}
+    <section id="conclusion"><h2>Conclusion</h2><p>{report.conclusion}</p></section>
+    <section id="sources"><h2>Source references</h2><p class="fineprint">Source entries resolve the IDs recorded in this snapshot using the current source registry. See each claim assessment for context and access limitations. This presentation does not independently reverify the sources.</p><ol class="report-sources">{sourceIds.map(id=><li id={'source-'+id}><a href={data.sources[id].url}>{data.sources[id].title}</a><p class="fineprint"><code>{id}</code>{(data.sources[id] as {access_note?:string}).access_note?' · '+(data.sources[id] as {access_note?:string}).access_note:''}</p></li>)}</ol><p><a href={sitePath('sources/')}>Complete source registry →</a></p></section>
+  </article>
+</BaseLayout>
+
+<style>
+.history-grid {display:grid;gap:1rem;margin-block:1.5rem}
+.measure {break-inside:avoid;border-top:1px solid var(--line);padding-top:.6rem}
+.cells {display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:clamp(.35rem,2vw,1.2rem);font:var(--font-size-small)/1.5 var(--sans);font-variant-numeric:tabular-nums;margin-top:.4rem}
+.cells .report-track {margin:.3rem 0;height:.55rem}
+.cells span {overflow-wrap:anywhere}
+ .pedigree ol {list-style:none;padding:0}
+.pedigree select {display:block;max-width:100%;margin-block:.5rem;padding:.6rem;font:inherit;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:var(--radius-small)}
+.pedigree [data-ancestor] {margin:0;padding:.6rem .9rem;border-inline-start:4px solid var(--sat);break-inside:avoid}
+.pedigree [data-ancestor]+li {border-top:1px solid var(--line)}
+.pedigree [data-result="given"] {background:var(--soft);border-inline-start-color:var(--text)}
+.pedigree [data-result="open"] {border-inline-start:4px dashed var(--line)}
+.pedigree .result {display:inline-block;font-size:var(--font-size-meta);margin-inline-start:.5rem}
+.pedigree li p {margin-block:.2rem}
+@media print {.pedigree [data-ancestor] {background:none;border-inline-start:none}.pedigree .result,.pedigree [data-ancestor-controls]{display:none}.pedigree{break-inside:auto}}
+</style>
+<script>
+  const picker=document.querySelector<HTMLSelectElement>('#ancestor');
+  if(picker){
+    const steps=document.querySelectorAll<HTMLElement>('[data-ancestor]');
+    const showInference=()=>{
+      const index=Number(picker.value);
+      steps.forEach((step,i)=>{
+        step.dataset.result=i<index?'open':i===index?'given':'follows';
+        step.querySelector('.result')!.textContent=i<index?'Does not follow':i===index?'Assumed':'Follows';
+      });
+      document.getElementById('inference-count')!.textContent=(steps.length-index-1)+' broader conditions follow. '+index+' narrower conditions remain open.';
+    };
+    picker.addEventListener('change',showInference);
+    showInference();
+    document.querySelector<HTMLElement>('[data-ancestor-controls]')!.hidden=false;
+  }
+</script>

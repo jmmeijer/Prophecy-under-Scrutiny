@@ -3,6 +3,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import {sitePath} from '../lib/paths';
 import {getIssue} from '../lib/issues';
 import data from '../lib/claim-data';
+import third from '../../data/research/messianic-interim-197.json';
+import second from '../../data/research/messianic-interim-156.json';
 import interim from '../../data/research/messianic-interim-096.json';
 import lastDays from '../../data/research/last-days-synthesis.json';
 const statuses=[{key:'draft',name:'Draft analyses'},{key:'reviewed',name:'Reviewed'},{key:'not_reviewed',name:'Awaiting review'}] as const;
@@ -27,6 +29,8 @@ const issueLinks=(id:string)=>statuses.filter(s=>s.key!=='not_reviewed').map(s=>
   ...s,count:assessed.filter(c=>c.research_status===s.key&&c.assessment.issues.includes(id)).length
 })).filter(s=>s.count>0);
 const reports=[
+  {title:third.title,status:third.status,date:third.date,path:'research/messianic-interim-197/',scope:'197 of 356 claims assessed · MP-001–197',description:'Compare three snapshots, inspect repeated passages and see how uncertainty affects the findings.',kind:'Frozen research snapshot',link:'Read third synthesis'},
+  {title:second.title,status:second.status,date:second.date,path:'research/messianic-interim-156/',scope:'156 of 356 claims assessed · MP-001–144 and MP-177–188',description:'The first 96 claims and 60 additions, including Isaiah 9, with twelve case studies.',kind:'Frozen research snapshot',link:'Read second synthesis'},
   {title:interim.title,status:interim.status,date:interim.date,path:'research/messianic-interim-096/',scope:interim.scope.assessed+' of '+interim.scope.total+' claims assessed · '+interim.scope.first_claim+'–'+interim.scope.last_claim,description:'Recorded verdicts, criterion distributions, case studies and shared evidence.',kind:'Frozen research snapshot',link:'Read interim synthesis'},
   {title:lastDays.title,status:lastDays.status,date:lastDays.date,path:'research/last-days-synthesis/',scope:'Complete Last Days claimant inventory',description:'Collection-wide outcomes, component-level correspondence, overlapping predictions and recurring methodological issues.',kind:'Dated report · live numerical summary',link:'Read synthesis'}
 ].sort((a,b)=>b.date.localeCompare(a.date)||a.title.localeCompare(b.title));
