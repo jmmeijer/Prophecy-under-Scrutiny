@@ -37006,16 +37006,152 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+4%3A11%2C+12&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "conflation_of_passages",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "speculative_identification"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "Judgment on the rulers’ false security is prospective. The foundation may describe an assurance God has already established or a coming provision for Zion.",
+            "source_ids": [
+              "i8_28",
+              "i28_n",
+              "i28_h"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah scroll predates Acts and the Christian stone traditions. This does not establish a date for the Targum’s interpretation.",
+            "source_ids": [
+              "i2_scroll",
+              "i8_28"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The place, the qualities of the stone and the response of trust do not determine which person, institution or promise the stone represents.",
+            "source_ids": [
+              "i28_h",
+              "i28_n",
+              "i28_t"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The passage gives no criterion for identifying a later individual as the cornerstone rather than an alternative basis of security in Zion.",
+            "source_ids": [
+              "i8_28",
+              "i28_n"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Acts expressly identifies the rejected stone with Jesus. First Peter supplies the application of Isaiah’s valued stone. This credits a documented Christian identification.",
+            "source_ids": [
+              "ps118_acts",
+              "ps23_pet2"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The two images fit together in First Peter. Acts emphasizes the reversal of rejection, while the relationship of that reversal to the original assurance for Zion remains open.",
+            "source_ids": [
+              "ps7217_ps118",
+              "ps118_acts",
+              "i8_28",
+              "ps23_pet2"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An image of dependable support allows several applications. Rejection by builders would add detail, but that condition comes from the psalm.",
+            "source_ids": [
+              "i28_h",
+              "ps7217_ps118"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The Christian texts incorporate earlier biblical wording into their claims about Jesus. The resulting verbal agreement cannot independently verify the identification.",
+            "source_ids": [
+              "ps118_acts",
+              "ps23_pet2"
+            ]
+          },
+          "E3": {
+            "status": "uncertain",
+            "reason": "The Targum shows that a royal reading makes sense beyond Christian interpretation. Identifying that ruler specifically as Jesus still depends on the later texts.",
+            "source_ids": [
+              "i28_t",
+              "messianic",
+              "ps23_pet2"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 28:14–22",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+28%3A14%E2%80%9322&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 118:19–26",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+118%3A19%E2%80%9326&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 4:8–12",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+4%3A8%E2%80%9312&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 2:4–8",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+2%3A4%E2%80%938&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue links the precious cornerstone of Isaiah 28:16 to Acts 4:11–12. In the speech attributed to Peter, the rejected stone is Jesus and salvation is available through him. The speech’s reference to the builders supplies a way to identify its closest verbal source.",
+      "literary_historical_context": "Isaiah addresses the rulers of Jerusalem. They imagine that an agreement with death will shelter them when the flood passes. Against their unreliable refuge God sets a tested stone in Zion. The measuring line and plumb line in the next verse stand for justice and righteousness. The immediate contrast concerns rival grounds of public security.",
+      "original_language": "The Hebrew piles terms for a stone, a valued corner and a firm foundation together. It associates trust with freedom from panic. Psalm 118:22 supplies a different identifying feature. Builders discard a stone that then gains the leading position. Acts 4:11 turns those builders into the speaker’s audience, the authorities who rejected Jesus.",
+      "interpretation": "The strongest textual support for the proposed link comes from 1 Peter 2:4–8. Verse 6 quotes the choice of a precious stone in Zion, verse 7 adds the rejected stone of the psalm and verse 8 brings in Isaiah 8. The author can combine the passages because each makes sense of a different response to Jesus. This sequence also lets us see which detail comes from which passage.",
+      "empirical_verification": "The texts establish that Christian writers applied these images to Jesus. Acts connects rejection with crucifixion and vindication with resurrection in verse 10. Verse 12 then makes a claim about exclusive salvation. Neither the historical occurrence of a crucifixion nor the existence of this speech in Acts independently identifies the foundation Isaiah describes.",
+      "logical_analysis": "If the argument depends on rejection followed by elevation, it shares the central evidence of MP-157. If it depends on God’s reliable provision for Zion, the reader must explain why that image singles out a person. Counting both texts as separate predictions of rejection imports the identifying detail from the psalm twice.",
+      "counterargument": "A royal reading has support outside the New Testament. Targum Jonathan interprets the stone as a king appointed in Zion. The USCCB notes connect security with God’s presence and the Davidic dynasty. These readings make a personal or royal interpretation intelligible. The Targum is evidence for reception, and no claim about a pre-Christian date for that wording is required. Neither reading independently selects Jesus.",
+      "conclusion": "Acts offers a clear Christian identification using the language of Psalm 118. First Peter gives a direct link to Isaiah 28. Together they establish the interpretation more firmly than the catalogue citation alone, while leaving its status as a prior identifying prediction unresolved.",
+      "key_findings": [
+        "The builders’ rejection comes from Psalm 118.",
+        "First Peter distinguishes the valued stone, the rejected stone and the stone of stumbling within one argument."
+      ],
+      "open_questions": [
+        "Which feature of Isaiah 28 would distinguish a future individual from God’s existing commitment to Zion?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i8_28",
+        "i28_n",
+        "i28_h",
+        "i2_scroll",
+        "i28_t",
+        "ps118_acts",
+        "ps23_pet2",
+        "ps7217_ps118"
+      ]
+    },
+    "related_claims": [
+      "MP-157",
+      "MP-176",
+      "MP-203"
+    ],
+    "reviewed_on": "2026-12-20"
   },
   {
     "id": "MP-203",
@@ -37040,16 +37176,152 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+16%3A18&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "overlapping_claims",
+        "retrospective_interpretation",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The oracle expects the rulers’ refuge to fail. The foundation image can express either an existing ground of confidence or a provision still to come.",
+            "source_ids": [
+              "i8_28",
+              "i28_h",
+              "i28_n"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah text precedes both Paul’s letter and Matthew’s account.",
+            "source_ids": [
+              "i2_scroll",
+              "i8_28"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The image specifies stability in Zion. It supplies no identifying details about a congregation in Corinth, an apostle or the founding of a church.",
+            "source_ids": [
+              "i8_28",
+              "i28_c",
+              "i28_m"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The comparison gives no observable threshold for deciding when a community’s reliance on Christ has met the assurance addressed to Jerusalem.",
+            "source_ids": [
+              "i8_28",
+              "i28_c"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Paul directly identifies Jesus Christ as the foundation of his work in Corinth. This is first-person evidence for the basis of his teaching.",
+            "source_ids": [
+              "i28_c",
+              "i28_cg"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Paul clearly supplies the proposed metaphor. Matthew gives Jesus the role of builder and leaves the referent of the rock disputed. The move from Zion to the church requires interpretation.",
+            "source_ids": [
+              "i28_c",
+              "i28_m",
+              "i28_r"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A foundational role is a natural image for the central figure in a community’s message. The cited verse supplies few constraints on later uses of that image.",
+            "source_ids": [
+              "i28_c",
+              "i28_n"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Neither cited passage introduces a quotation of Isaiah 28:16. A general building metaphor could recur independently or reflect a shared scriptural tradition.",
+            "source_ids": [
+              "i28_c",
+              "i28_m",
+              "ps23_pet2"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Counting the foundation as a second independent identification assumes the same disputed move from Isaiah’s stone to Jesus as the adjacent cornerstone entry.",
+            "source_ids": [
+              "messianic",
+              "i8_28",
+              "ps23_pet2"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 28:14–22",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+28%3A14%E2%80%9322&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 3:1–17",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+3%3A1%E2%80%9317&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 16:13–23",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+16%3A13%E2%80%9323&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 2:4–8",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+2%3A4%E2%80%938&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Paul explicitly describes Jesus Christ as the foundation in 1 Corinthians 3:11. Matthew 16:18 has Jesus promise to build his church on a rock. The question is whether the two comparisons independently confirm a prediction about the same person in Isaiah 28:16.",
+      "literary_historical_context": "Isaiah contrasts the security offered by God with a refuge built on deception. Paul is addressing rivalry in Corinth. He first describes himself and Apollos as workers who plant and water. When the image shifts to construction, Paul lays the foundation and others build on it. The warning concerns the quality of their work. Even the loss of a builder’s work in verse 15 need not mean the foundation failed.",
+      "original_language": "Paul uses themelios, a foundation, and names Jesus Christ. Matthew juxtaposes Petros, Peter’s name, and petra, rock. The wordplay is clear. The difference in grammatical form by itself cannot settle whom the rock represents. Matthew gives the first-person building verb to Jesus. Paul gives the work of laying the foundation to himself.",
+      "interpretation": "Peter has just confessed Jesus as Messiah. Jesus addresses him by name, speaks of the rock and promises him the keys. These connections favour Peter in his role as confessing representative. Other readings emphasize his confession or Christ as its object. A Christ-centred reading of the whole passage can coexist with Peter serving as the rock within this particular figure.",
+      "empirical_verification": "Paul provides unusually direct evidence for how he understood his own work. The letter supports the historical claim that he taught a community organized around Christ. The existence of such a community does not decide what the eighth-century Jerusalem audience was being asked to trust. Matthew’s promise concerns what Jesus will build and offers no separate report of Isaiah’s stone being installed.",
+      "logical_analysis": "The catalogue takes two descriptions from a single image. A valued cornerstone and a dependable foundation can express distinct properties, but both applications depend on identifying the same stone with Christ. Even if Paul and Matthew arrived at their language independently, agreement about Christ’s importance would not produce two separate predictions in Isaiah.",
+      "counterargument": "The strongest canonical reading can grant the differences between the writers. Christ may be the ultimate foundation, Peter a commissioned leader and the church the community built through their work. First Peter 2 supplies a bridge by presenting believers as living stones gathered around Christ. That coherent synthesis does not require Matthew’s rock to be Christ, and it cannot demonstrate that Isaiah’s original referent was uniquely identifiable in advance.",
+      "conclusion": "Paul establishes the Christian foundation metaphor directly. Matthew provides a related image with different roles. MP-202 and MP-203 are useful as two questions about one passage, but their shared identification limits their combined evidential weight.",
+      "key_findings": [
+        "In Corinth Paul lays the foundation and Christ is the foundation. In Matthew Jesus builds.",
+        "Two descriptions of one stone share the same identification problem."
+      ],
+      "open_questions": [
+        "What additional finding would verify the foundation claim independently of the cornerstone identification in MP-202?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i8_28",
+        "i28_h",
+        "i28_n",
+        "i2_scroll",
+        "i28_c",
+        "i28_m",
+        "i28_cg",
+        "i28_r",
+        "ps23_pet2"
+      ]
+    },
+    "related_claims": [
+      "MP-157",
+      "MP-176",
+      "MP-202"
+    ],
+    "reviewed_on": "2026-12-20"
   },
   {
     "id": "MP-204",
