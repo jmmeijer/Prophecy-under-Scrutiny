@@ -36219,16 +36219,146 @@
         "url": "https://www.biblegateway.com/passage/?search=John+12%3A18-21&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Isaiah anticipates an international response to a ruler identified through Jesse. This expectation is visible before comparison with John.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_h10"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah scroll places the oracle before the Christian accounts, regardless of the precise date of composition.",
+            "source_ids": [
+              "i2_scroll",
+              "geo_isaiah"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Jesse and the public rallying point constrain the referent. The size of the response and what counts as seeking remain open.",
+            "source_ids": [
+              "i11_h10",
+              "i11_g10"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A public movement could be investigated. Neither a minimum response nor a deadline distinguishes a first sign from indefinite postponement.",
+            "source_ids": [
+              "geo_isaiah",
+              "i11_rm"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John attests a request. Paul supplies earlier evidence of Gentile participation in Christ communities but does not corroborate this festival encounter.",
+            "source_ids": [
+              "pass_j12",
+              "i11_rm"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Asking Philip for an introduction fits the narrow wording. The scene does not establish allegiance to a Davidic ruler or the public conditions of verse 10.",
+            "source_ids": [
+              "i11_h10",
+              "pass_j12",
+              "i11_j21"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Interest from visitors at a pilgrimage festival is unsurprising in a story that has just described the spread of news about Lazarus.",
+            "source_ids": [
+              "pass_j12",
+              "i11_jcom"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The request fits John’s literary design. Direct dependence on this verse is unproven, and Paul addresses an existing mixed community rather than the incident.",
+            "source_ids": [
+              "pass_j12",
+              "i11_rm",
+              "i11_g10"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "A prior reader could anticipate international interest, but selecting this request as its decisive instance depends on a threshold set after reading John.",
+            "source_ids": [
+              "messianic",
+              "geo_isaiah",
+              "pass_j12"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John+12&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 15",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The list pairs Isaiah 11:10 with John 12:18–21. Isaiah envisages peoples rallying to the root of Jesse. John describes Greeks who have come to worship at a festival and ask Philip for access to Jesus. Even on the natural reading that these visitors are Gentiles, the scale of the two scenes differs.",
+      "literary_historical_context": "Isaiah moves from the just ruler and the end of harm on the holy mountain (11:1–9) to the signal for peoples and the gathering of scattered Israel and Judah (11:10–12). The international dimension belongs to that public restoration. In John, the authorities complain in verse 19 that the whole world follows Jesus. The Greeks arrive in the next sentence. Their appearance gives the complaint an ironic force and introduces the discourse about death and drawing people to Jesus (12:23–33).",
+      "original_language": "Hebrew gôyim identifies nations, and yidrōšû describes seeking or consulting the figure who stands as a signal. Greek Isaiah speaks of ruling nations and of nations placing hope in him. Romans 15:12 follows that Greek formulation. John 12:21 uses idein, to see. A request to see someone can begin a deeper commitment, but the verb alone does not establish one.",
+      "interpretation": "Read in its strongest Christian form, the scene anticipates a wider Gentile response. John 12:32 supplies a horizon beyond the visitors. Romans 15:7–13 explicitly connects Isaiah with mutual welcome and Gentile hope in Christ. This is firmer evidence for an early Christian interpretation than a proposed verbal echo in John. Paul does not identify these particular visitors as the fulfilment.",
+      "empirical_verification": "Verse 22 takes the request to Jesus through Andrew and Philip. John then reports Jesus speaking about his hour. The reader never learns whether the visitors met him or became followers. That silence leaves the outcome open. Romans provides evidence for a wider movement, yet it supplies no second report of this exchange. Establishing Jesse’s family connection also requires the separate evidence assessed in MP-190.",
+      "logical_analysis": "The catalogue reduces an international oracle to an individual act of interest. That is a defensible illustration if the claim concerns beginnings. Treating the same act as sufficient proof removes much of what distinguishes the oracle. MP-189–196 draw on the same royal portrait. MP-133 also appeals to the Jerusalem reception in John 12, though it cites a different verse. Shared framing and exact citation reuse require separate counts.",
+      "counterargument": "A representative group can stand for a much wider population in a narrative. The later existence of Gentile churches makes the proposal more substantial than a coincidence of wording. An inaugural reading can therefore explain the scene without requiring every nation to attend one festival. Its remaining burden is to specify what evidence would distinguish the promised royal restoration from the ordinary international spread of a religious movement.",
+      "conclusion": "Isaiah genuinely anticipates a response from the nations. John supplies a plausible illustration of early interest and Paul a direct theological application. The cited request alone cannot demonstrate the wider claim, and the historical identity of the promised ruler remains unresolved.",
+      "key_findings": [
+        "The catalogue cites John. Paul supplies the explicit quotation.",
+        "The narrative records the request and leaves its outcome open.",
+        "Evidence for Gentile participation is stronger than evidence tying this particular meeting request to Isaiah."
+      ],
+      "open_questions": [
+        "What observable degree of participation would count as nations rallying to the ruler, and what would disconfirm that identification?"
+      ],
+      "source_ids": [
+        "messianic",
+        "geo_isaiah",
+        "i11_h10",
+        "i2_scroll",
+        "i11_g10",
+        "i11_rm",
+        "pass_j12",
+        "i11_j21",
+        "i11_jcom"
+      ]
+    },
+    "related_claims": [
+      "MP-133",
+      "MP-190",
+      "MP-196"
+    ],
+    "reviewed_on": "2026-12-20"
   },
   {
     "id": "MP-198",
