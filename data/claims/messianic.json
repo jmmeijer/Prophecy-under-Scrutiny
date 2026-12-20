@@ -36379,16 +36379,136 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A21&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "etymological_fallacy",
+        "retrospective_interpretation",
+        "contextual_misinterpretation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The text anticipates what worshippers will say. It gives no instruction about naming a future child.",
+            "source_ids": [
+              "i198_is"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The pre-Christian Isaiah scroll predates the Gospel and the naming it narrates.",
+            "source_ids": [
+              "i2_scroll",
+              "i198_is"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "A noun for deliverance does not select a personal name or a bearer.",
+            "source_ids": [
+              "i198_h",
+              "i198_name"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A different name for the child would leave the confession about God intact. The proposed naming test comes from the later comparison.",
+            "source_ids": [
+              "i198_is",
+              "i7_mt"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Matthew clearly calls the child Jesus. This credits the name in the record and leaves the reported angelic instruction a separate historical question.",
+            "source_ids": [
+              "mp_matt_birth",
+              "dc_matthew"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Matthew connects a name with saving people from sin. Isaiah has a speaker describe God as the source of deliverance. The two acts of speech differ.",
+            "source_ids": [
+              "i198_h",
+              "i7_mt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The personal name already belonged to other people. Even an explicit prediction of this name would need further identifying detail.",
+            "source_ids": [
+              "i198_name",
+              "dc_matthew"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew supplies his own explanation for the name. Direct dependence on Isaiah 12 is unclear, and the name alone does not corroborate the explanation.",
+            "source_ids": [
+              "dc_matthew",
+              "i198_is"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Choosing this verse by starting with the known name leaves no prior rule for distinguishing a name from ordinary salvation language.",
+            "source_ids": [
+              "messianic",
+              "i198_h",
+              "i198_name"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 11–12",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11%E2%80%9312&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:18–25",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A18%E2%80%9325&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue makes a naming claim. Its comparison depends on the similarity between a Hebrew word for salvation and the name Yeshua. Matthew 1:21 explicitly links the child’s name to his mission to save his people from sins. The question is whether Isaiah gives a reader that name in advance.",
+      "literary_historical_context": "Isaiah 11 closes with a road home for the remnant, recalling the exodus. Chapter 12 supplies words for that day. A speaker gives thanks that divine anger has turned to comfort and expresses trust in God. Verse 3 extends the image to drawing water from wells of salvation. The chapter moves from an individual confession to shared praise.",
+      "original_language": "The first expression in 12:2 is יְשׁוּעָתִי (yeshuʿati), “my salvation.” The ending marks possession. The personal name יֵשׁוּעַ (Yeshua) has a related sound and saving associations. The distinction is grammatical as well as visual. God is the subject of the confession, and the noun describes what God means to the worshipper.",
+      "interpretation": "Matthew gives the wordplay a narrative setting. Joseph is to give the child a particular name because of what the child will do. In verses 22–23 the narrator then introduces the Immanuel passage from Isaiah 7. Readers should keep that explicit quotation separate from the proposed association with Isaiah 12.",
+      "empirical_verification": "The use of Jesus as a name is easy to document. Whether an angel prescribed it and whether its bearer delivers people from sins are different questions. Neither follows from the historical use of the name.",
+      "logical_analysis": "Two counterfactuals separate the claims. A person called Yeshua could fail to deliver anyone. A worshipper could truthfully attribute rescue to God without knowing anyone called Yeshua. The connection therefore needs an additional premise about who embodies the divine saving action.",
+      "counterargument": "A Christian reader can see the earlier hymn taking personal form in Jesus. The proximity to the ruler from Jesse and Matthew’s explicit interest in the meaning of the name strengthen that reading. Even accepting that theology, a reader moving forward from the hymn still lacks a signal to extract a child’s proper name from the confession.",
+      "conclusion": "The verbal association is real, and Matthew intentionally interprets the name. Isaiah 12:2 offers no independent basis for predicting what the child would be called.",
+      "key_findings": [
+        "The prospective element concerns future praise.",
+        "The possessive form means “my salvation.” Matthew supplies the naming instruction."
+      ],
+      "open_questions": [
+        "What feature of the hymn would tell a reader to expect a personal name before encountering Matthew?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i198_is",
+        "i2_scroll",
+        "i198_h",
+        "i198_name",
+        "i7_mt",
+        "mp_matt_birth",
+        "dc_matthew"
+      ]
+    },
+    "related_claims": [
+      "MP-174",
+      "MP-175"
+    ],
+    "reviewed_on": "2026-12-20"
   },
   {
     "id": "MP-199",
@@ -36409,16 +36529,134 @@
         "url": "https://www.biblegateway.com/passage/?search=Revelation+3%3A7&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "scope_expansion",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle announces a real change of office and identifies the incoming official by name.",
+            "source_ids": [
+              "is180_isa22"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The written oracle predates Revelation. The scroll alone cannot date its composition relative to Eliakim’s appointment.",
+            "source_ids": [
+              "i2_scroll",
+              "is180_isa22"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "The outgoing steward, successor, office and emblem sharply constrain the original announcement. That precision points to Eliakim.",
+            "source_ids": [
+              "i199_is",
+              "is180_isa22"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "Retention of office by Shebna without the announced transfer would count against the immediate reading. This tests the transfer in Judah.",
+            "source_ids": [
+              "is180_isa22"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The title is documented in Revelation. The letter supplies no separately observable transfer of universal governing authority to Jesus.",
+            "source_ids": [
+              "ps2_rev3",
+              "i199_note"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The key and the power to open and shut recur. The cited letter does not recount Jesus taking over Shebna’s office or receiving every governing power.",
+            "source_ids": [
+              "is180_isa22",
+              "ps2_rev3"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "The paired actions form a striking verbal match. Their value as a risky forecast of a second appointment depends on a prior warrant for that second application.",
+            "source_ids": [
+              "is180_isa22",
+              "ps2_rev3"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The later portrait draws on the distinctive words of the earlier oracle. The verbal match and the portrayal cannot serve as separate attestations of an appointment.",
+            "source_ids": [
+              "i199_is",
+              "i199_note"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue extends authority over a royal household to all government while setting aside the name of the appointed official.",
+            "source_ids": [
+              "messianic",
+              "is180_isa22"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 22:15–25",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+22%3A15%E2%80%9325&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 3:7–13",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+3%3A7%E2%80%9313&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah says that God will entrust the key of David’s house to Eliakim. The letter to Philadelphia presents its speaker as already holding David’s key. The catalogue adds a further proposition that Jesus received all authority to govern.",
+      "literary_historical_context": "Isaiah addresses Shebna, the official in charge of the palace. His removal makes way for Eliakim son of Hilkiah. The robe, sash and authority pass to the successor, who is to care for Jerusalem and Judah. This is delegated authority within a royal household. The official can control access without becoming the king.",
+      "original_language": "Isaiah 22:22 pairs opening with the impossibility of another person shutting, then reverses the terms. Revelation 3:7 preserves both halves alongside the Davidic key. This unusual combination makes a deliberate allusion especially credible. The shift from placing the key on a shoulder to describing its holder matters when asking whether the second passage narrates a transfer.",
+      "interpretation": "The letter immediately speaks of an open door before a community with little power. Verse 12 promises a place in God’s temple and invokes the new Jerusalem. On a Christian reading the steward’s control of access provides a model for Christ’s authority over admission to the heavenly city. That explains why the image suits this audience.",
+      "empirical_verification": "One can verify the use of the title directly in the letter. Its speaker’s heavenly jurisdiction has a different evidential basis. The letter does not describe the circumstances under which a grant of universal political power could be independently checked.",
+      "logical_analysis": "There are two possible tests. Retain the names and office, and the announcement has a specific historical target. Abstract the authority to grant access, and the image travels readily to another setting. The argument cannot borrow its precision from the named succession after removing that succession from the proposed test.",
+      "counterargument": "Typology allows Eliakim to be a genuine historical figure whose office foreshadows a greater one. The close verbal parallel gives that reading substantial support as an interpretation of Revelation. A stronger predictive argument would also have to explain why an earlier reader should expect a second holder beyond Eliakim. The collapse of the peg in verse 25 further cautions against transferring the whole portrait indiscriminately, even if readers differ over whom that ending concerns.",
+      "conclusion": "The oracle makes a concrete prediction about Eliakim. Revelation adapts it to express Christ’s authority. The extension to a foretold grant of all governing authority to Jesus exceeds what the passages establish together.",
+      "key_findings": [
+        "The specificity of the prophecy identifies Eliakim son of Hilkiah.",
+        "Revelation describes possession of the key. It does not narrate the original handover."
+      ],
+      "open_questions": [
+        "What evidence predating Revelation would establish that a second appointment was intended, and how broad would that office be?"
+      ],
+      "source_ids": [
+        "messianic",
+        "is180_isa22",
+        "i2_scroll",
+        "i199_is",
+        "ps2_rev3",
+        "i199_note"
+      ]
+    },
+    "related_claims": [
+      "MP-063",
+      "MP-186",
+      "MP-188"
+    ],
+    "reviewed_on": "2026-12-20"
   },
   {
     "id": "MP-200",
@@ -36439,16 +36677,146 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A54&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "unestablished_eschatological_timing",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The feast and the end of mourning are announced as future divine acts. An expectation of victory over death is present in Isaiah itself.",
+            "source_ids": [
+              "i200_is",
+              "i200_wp"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah scroll establishes the antiquity of the passage before Paul’s letter.",
+            "source_ids": [
+              "i2_scroll",
+              "i200_is"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "A permanent end to death has identifiable content. The verse leaves the mode of victory, date and individual human participant unspecified.",
+            "source_ids": [
+              "i200_is",
+              "i200_pair"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Continued mortality counts against a claim of completed abolition today. Without a deadline it cannot rule out a future consummation.",
+            "source_ids": [
+              "i200_is",
+              "ps22_1cor15"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Paul reports belief in a risen Christ and places the general transformation ahead. The cited verse provides no report that mortality has ended.",
+            "source_ids": [
+              "ps22_1cor15",
+              "is188_cor15"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The quotation fits the promised endpoint. Paul explicitly distinguishes the first fruits from the resurrection of those who belong to Christ. The endpoint remains outstanding.",
+            "source_ids": [
+              "i200_pair",
+              "is188_cor15",
+              "ps22_1cor15"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "An actual permanent defeat of death would be extraordinarily distinctive. A hope with no stated time of realization carries a different predictive risk.",
+            "source_ids": [
+              "i200_is",
+              "i200_wp"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Paul expressly draws on Isaiah to describe the outcome. Independence of a future event cannot be assessed from that act of quotation.",
+            "source_ids": [
+              "i200_pair",
+              "ps22_1cor15"
+            ]
+          },
+          "E3": {
+            "status": "uncertain",
+            "reason": "The broad promise is recognizable without Paul. Equating it with one resurrection requires a narrower selection than either author’s account of the final result.",
+            "source_ids": [
+              "messianic",
+              "i200_is",
+              "ps22_1cor15"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 25:6–10",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+25%3A6%E2%80%9310&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 26:19",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+26%3A19&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15:3–28",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3%E2%80%9328&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15:50–57",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A50%E2%80%9357&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue labels Isaiah 25:8 a resurrection prediction. It does not specify whose resurrection. The distinction matters because Paul’s quotation in 1 Corinthians 15:54 concerns the transformation of mortals. Earlier in the chapter he discusses Jesus’ own resurrection.",
+      "literary_historical_context": "In Isaiah 25:6–9 the Lord prepares a feast on the mountain for all peoples. A covering over the nations disappears, death is swallowed up, tears are wiped away and the disgrace of God’s people is removed. The imagery moves between the nations and a particular community. The reversal reaches well beyond the survival of one person.",
+      "original_language": "Isaiah’s Hebrew expression lāneṣaḥ is rendered “forever” in the NRSVUE. Paul’s Greek eis nikos emphasizes victory. Both phrasings convey decisive defeat. The key to timing is the structure of the sentence in verse 54. Paul first gives the condition, mortals putting on immortality, and only then says that the written saying will come to pass.",
+      "interpretation": "The strongest reading of the catalogue takes resurrection generally. Restoring those who have died makes sense of a victory that includes the dead as well as future generations. Isaiah 26:19 strengthens that possibility. Isaiah 25:8 itself leaves the mechanism open. Paul explains it by distinguishing the raising of the dead from the change of those still alive.",
+      "empirical_verification": "Paul transmits an earlier proclamation of Christ’s death, burial, resurrection and appearances in verses 3–8. In verses 20–26 he calls Christ the first fruits, places the raising of those who belong to Christ at his coming and identifies death as the last enemy. Verses 51–54 locate the change at the last trumpet. These are different evidential claims even within the same letter.",
+      "logical_analysis": "The citation is excellent evidence that Paul understood the promise in resurrection terms. Treating the quotation itself as proof that the promised transformation had occurred reverses its temporal force. The same chapter already used for resurrection and reign claims cannot supply a new independent witness each time another verse is cited.",
+      "counterargument": "On an inaugurated reading, the first fruits guarantee a harvest. Paul can give thanks for victory through Christ in verse 57 while awaiting its completion. Even granting the historical resurrection of Jesus for this argument, the guarantee and the full harvest still have different conditions of verification. Conversely, continuing deaths do not disprove an undated promise of future change.",
+      "conclusion": "Isaiah anticipates the defeat of death, and Paul explicitly connects that hope with resurrection. The citation supports the interpretation. Paul places its full realization in the future, so it cannot document an already completed fulfilment in Jesus’ lifetime or at Easter.",
+      "key_findings": [
+        "The catalogue leaves the subject of resurrection open.",
+        "Paul’s own sequence distinguishes Christ, those raised at his coming and the defeat of the last enemy."
+      ],
+      "open_questions": [
+        "Is the proposed outcome the first resurrection, a guarantee of wider resurrection, or the end of mortality itself?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i200_is",
+        "i200_wp",
+        "i2_scroll",
+        "i200_pair",
+        "ps22_1cor15",
+        "is188_cor15"
+      ]
+    },
+    "related_claims": [
+      "MP-156",
+      "MP-188",
+      "MP-201"
+    ],
+    "reviewed_on": "2026-12-20"
   },
   {
     "id": "MP-201",
@@ -36469,16 +36837,155 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A50-54&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "selective_correspondence",
+        "causal_attribution_not_established",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The passage looks beyond failed human efforts to a reversal for the community’s dead. Both major readings give that hope a future direction.",
+            "source_ids": [
+              "i201_is",
+              "i201_cam",
+              "i201_hays"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The pre-Christian Isaiah scroll predates Matthew’s narrative of the opened tombs.",
+            "source_ids": [
+              "i2_scroll",
+              "i201_is"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The reference to bodies and dust constrains the image, while the scope of the dead and the relation between physical and national restoration remain contested.",
+            "source_ids": [
+              "i201_is",
+              "i201_cam",
+              "i201_hays"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A defined group returning to life could be investigated. Isaiah leaves the occasion open, and the alternative restoration reading requires a different test.",
+            "source_ids": [
+              "i201_cam",
+              "i201_is"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew reports appearances to many without identifying the raised individuals or those who saw them. The cited evidence offers no independently checkable account of this group.",
+            "source_ids": [
+              "ps31_matthew",
+              "i201_quarles"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "On a bodily reading there is a substantial parallel. The extent of the promised restoration and the identification of Jesus as the one exercising the power remain unclear.",
+            "source_ids": [
+              "i201_is",
+              "i201_cam",
+              "ps31_matthew",
+              "i201_gr"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A documented return of multiple dead people would be striking. National restoration expressed through the same language has ancient parallels.",
+            "source_ids": [
+              "i201_hays",
+              "i201_cam",
+              "i201_ez"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Ezekiel offers a close scriptural precedent for opening graves. That could influence the telling without settling what occurred or proving direct use of Isaiah.",
+            "source_ids": [
+              "i201_ez",
+              "i201_quarles",
+              "ps31_matthew"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The proposed agent and the link to the crucifixion enter through Matthew’s narrative setting. Isaiah gives no rule selecting this episode over other restorations.",
+            "source_ids": [
+              "messianic",
+              "i201_is",
+              "ps31_matthew"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 26:13–21",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+26%3A13%E2%80%9321&version=NRSVUE"
+        },
+        {
+          "reference": "Ezekiel 37:11–14",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+37%3A11%E2%80%9314&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27:50–54",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A50%E2%80%9354&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15:20–23",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A20%E2%80%9323&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah 26:19 anticipates life for the dead. The catalogue attributes the power of resurrection to Jesus and points to Matthew’s account of saints rising around his death. That reference makes the raising of others the principal issue. If the claim instead concerns Jesus’ own resurrection, verse 53 presupposes it while describing what happened to the group.",
+      "literary_historical_context": "The song contrasts the former lords who will not rise in verse 14 with the community’s dead in verse 19. Between them stand a growing nation and an image of labour that fails to bring deliverance. The USCCB notes read the reversal as restoration of the population. Christopher Hays documents ancient political uses of imagery about returning to life. The Cambridge Bible commentary gives the alternative serious weight by reading a promise for the buried Israelites themselves.",
+      "original_language": "The language of corpses, awakening and dwelling in dust gives the bodily reading real force. A collective setting can include the restoration of actual people who died. In Matthew 27:52 the Greek ēgerthēsan is passive. The bodies were raised. The verb leaves the agent unstated. A reader can infer divine action without the grammar identifying Jesus as the immediate actor.",
+      "interpretation": "Matthew groups the opening of tombs with the torn curtain, earthquake and split rocks. Verse 53 places the emergence from the tombs after Jesus’ resurrection. Readers differ over when the raising itself belongs in this sequence. The narrative connects the signs with Jesus, even though it records no command from him to the dead. Ezekiel 37:12–14 offers a particularly close parallel for the opening of graves and the return of a people.",
+      "empirical_verification": "Matthew says many witnessed the appearances. That is one author’s report about many observers. No individuals in either group are named here, and the account gives no later history of those raised. Verse 54 records the reaction of the guards at the crucifixion. It does not identify them as witnesses to the later appearances in the city. This limits corroboration without proving that the episode was invented.",
+      "logical_analysis": "Three questions need separate answers. Did Isaiah envisage bodily resurrection? Did the reported group appear in Jerusalem? Would that occurrence show that Jesus personally exercised the power described? Even granting the first two, the third requires an argument about agency. The timing and setting support a connection but leave open whether God acted in response to Jesus’ death.",
+      "counterargument": "Charles Quarles argues that Matthew presents the signs as events with theological significance and reads the raised saints through Ezekiel 37. On that account they signal the beginning of a new era. Historical intent and scriptural patterning can coexist. This strengthens the case for taking the narrative seriously while also showing why the specific link to Isaiah 26 needs justification. More than one prophetic text could inform the scene.",
+      "conclusion": "The bodily reading gives a stronger correspondence than a purely national reading. Even on that favourable interpretation, the record leaves the group’s return independently unconfirmed and the identity of the agent inferred. The catalogue has not established a specific prediction of Jesus raising these saints.",
+      "key_findings": [
+        "A collective promise can include the resurrection of individuals.",
+        "Matthew distinguishes the signs at the cross from the subsequent appearances in the city.",
+        "The passive verb leaves the agent open."
+      ],
+      "open_questions": [
+        "What evidence could distinguish Jesus directly raising the saints from God raising them as a sign associated with Jesus?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i201_is",
+        "i201_cam",
+        "i201_hays",
+        "i2_scroll",
+        "ps31_matthew",
+        "i201_quarles",
+        "i201_gr",
+        "i201_ez"
+      ]
+    },
+    "related_claims": [
+      "MP-060",
+      "MP-156",
+      "MP-200"
+    ],
+    "reviewed_on": "2026-12-20"
   },
   {
     "id": "MP-202",
