@@ -19,6 +19,7 @@ const cases = [
   ['methodology','methodology/'],
   ['glossary','methodology/issues/'],
   ['research','research/'], ['sources','sources/'], ['static-sources','sources/directory/1/'], ['passages','claims/passages/?q=Psalm+22%3A16'], ['comparison','claims/compare/?left=MP-001&right=LD-001'], ['relationships','claims/relationships/?claim=LD-001&kind=passage&edge=passage%3ADaniel+12%3A4'],
+  ['interim-197','research/messianic-interim-197/'], ['interim-156','research/messianic-interim-156/'],
   ['messianic-synthesis','research/messianic-interim-096/'], ['last-days-synthesis','research/last-days-synthesis/']
 ];
 const sizes = [{width:1440,height:900},{width:1280,height:800},{width:768,height:1024},{width:390,height:844},{width:320,height:800}];
@@ -166,7 +167,10 @@ try {
             assert.equal(await page.locator('.collection-entry').count(),3);
           }
           if(name==='research'){
-            assert.equal(await page.locator('[data-report]').count(),2);
+            assert.deepEqual(await page.locator('[data-report]').evaluateAll(rows=>rows.map(row=>row.dataset.report)),[
+              'research/messianic-interim-197/','research/messianic-interim-156/',
+              'research/messianic-interim-096/','research/last-days-synthesis/'
+            ]);
             assert.equal(await page.locator('[data-collection-coverage]').count(),3);
             assert.equal(await page.locator('main a[href*="/claims/MP-"],main a[href*="/claims/LD-"],main a[href*="/claims/FT-"]').count(),0);
             assert.ok(await page.evaluate(()=>document.querySelector('#collection-reports').getBoundingClientRect().top<document.querySelector('#research-coverage').getBoundingClientRect().top),'Reports must precede coverage');
@@ -300,7 +304,7 @@ try {
             assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Claim contents introduced horizontal overflow');
             if(name!=='unreviewed')entry.detailScreens.push(await save(page,key+'-findings'));
           }
-          if(name==='messianic-synthesis'||name==='last-days-synthesis'){
+          if(name==='interim-197'||name==='interim-156'||name==='messianic-synthesis'||name==='last-days-synthesis'){
             assert.equal(await page.locator('[data-issue-row]:visible').count(),Math.min(10,await page.locator('[data-issue-row]').count()));
             assert.equal(await page.locator('[data-criterion]').count(),9);
             const measurements=await page.evaluate(()=>{

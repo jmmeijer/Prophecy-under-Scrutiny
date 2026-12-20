@@ -76,9 +76,9 @@ try{
     await page.goto(base+'research/');
     const researchClaims=(await readClaims()).claims;
     const researchAssessed=researchClaims.filter(c=>c.research_status==='draft'||c.research_status==='reviewed');
-    assert.equal(await page.locator('[data-report]').count(),2);
+    assert.equal(await page.locator('[data-report]').count(),4);
     assert.equal(await page.locator('main a[href*="/claims/MP-"],main a[href*="/claims/LD-"],main a[href*="/claims/FT-"]').count(),0,'Research duplicates individual inventory');
-    assert.deepEqual(await page.locator('[data-report] time').evaluateAll(els=>els.map(e=>e.dateTime)),['2026-12-12','2026-12-09']);
+    assert.deepEqual(await page.locator('[data-report] time').evaluateAll(els=>els.map(e=>e.dateTime)),['2026-12-20','2026-12-17','2026-12-12','2026-12-09']);
     for(const s of ['draft','reviewed','not_reviewed']){
       const link=page.locator('[data-total-status="'+s+'"]');
       assert.equal(Number(await link.getAttribute('data-count')),researchClaims.filter(c=>c.research_status===s).length);
@@ -116,6 +116,32 @@ try{
     await page.goBack();await page.waitForURL('**/research/');
     await noOverflow(page);
     console.log('Verified research index reports, live counts, filtered explorer links and Back at '+viewport.width+'px.');
+    for(const size of [197,156]){
+      await page.locator('h3 a[href$="research/messianic-interim-'+size+'/"]').click();
+      await page.waitForURL('**/research/messianic-interim-'+size+'/');
+      assert.equal(await page.locator('[data-measure]').count(),13);
+      assert.equal(await page.locator('[data-measure="P1"] b').last().textContent(),size===197?'18.8%':'12.8%');
+      const added=page.locator('[data-added]').last();
+      await added.locator('summary').press('Enter');
+      assert.equal(await added.locator('a:visible').count(),size===197?17:7);
+      assert.equal(await page.locator('[data-quotations] li').count(),size===197?9:0);
+      if(size===197){
+        assert.deepEqual(await page.locator('[data-survivors]').evaluateAll(els=>els.map(el=>el.dataset.survivors)),['30','13','3','1']);
+        const picker=page.locator('#ancestor');
+        await picker.waitFor({state:'visible'});
+        assert.equal(await page.locator('[data-result="follows"]').count(),6);
+        await picker.selectOption({label:'Jesse'});
+        assert.equal(await page.locator('[data-ancestor="David"]').getAttribute('data-result'),'open');
+        assert.equal(await page.locator('[data-result="follows"]').count(),5);
+        await picker.selectOption({label:'Adam and Eve'});
+        assert.equal(await page.locator('[data-result="follows"]').count(),0);
+        const last=page.locator('[data-survivors="1"]');
+        await last.locator('summary').press('Enter');
+        assert.equal(await last.locator('a:visible').textContent(),'MP-190');
+      }
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Snapshot overflow at '+viewport.width);
+      await page.goBack();await page.waitForURL('**/research/');
+    }
     await page.locator('h3 a[href$="research/messianic-interim-096/"]').click();
     await page.waitForURL('**/research/messianic-interim-096/');
     const snapshot=JSON.parse(await Deno.readTextFile(new URL('../data/research/messianic-interim-096.json',import.meta.url)));
@@ -834,7 +860,7 @@ try{
     await printPage.emulateMedia({media:'screen'});
     await printPage.evaluate(()=>window.dispatchEvent(new Event('afterprint')));
     assert.deepEqual(await printPage.locator('details').evaluateAll(els=>els.map(e=>e.open)),before);
-    for(const slug of ['messianic-interim-096','last-days-synthesis']){
+    for(const slug of ['messianic-interim-096','messianic-interim-156','messianic-interim-197','last-days-synthesis']){
       await printPage.goto(base+'research/'+slug+'/');
       await printPage.locator('[data-print-research]').waitFor({state:'visible'});
       const initial=await printPage.locator('details').evaluateAll(els=>els.map(e=>e.open));

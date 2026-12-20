@@ -40,9 +40,15 @@ try{
  const page=await context.newPage();
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(base);
- await page.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration())?.active);
+ // A registration can expose its active worker during activation. Reload
+ // only after activation completes, so the first controlled load is deterministic.
+ report.startup='waiting for activation';
+ await page.waitForFunction(async()=>(await navigator.serviceWorker.getRegistration())?.active?.state==='activated',undefined,{polling:100});
  assert.equal(await page.evaluate(async()=>(await navigator.serviceWorker.getRegistration()).scope),base);
- await page.reload();await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
+ report.startup='waiting for page control';
+ await page.reload();
+ await page.waitForFunction(()=>!!navigator.serviceWorker.controller,undefined,{polling:100});
+ report.startup='controlled';
  const keys=()=>page.evaluate(async()=>{const cache=await caches.open('pus-immutable-v1:'+location.pathname.split('/').slice(0,2).join('/')+'/');return (await cache.keys()).map(r=>new URL(r.url).pathname);});
  const fetchMeasure=path=>page.evaluate(async path=>{const start=performance.now(),response=await fetch(path),bytes=await response.arrayBuffer();return {status:response.status,bytes:bytes.byteLength,ms:performance.now()-start};},path);
  const assets=Object.keys(manifest.assets);
