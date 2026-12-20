@@ -5031,7 +5031,7 @@
     },
     {
       "title": "The strongest predictions share a family tree",
-      "text": "Four entries meet all four prediction criteria. Judah, David and Jesse describe overlapping ancestry, and Samuel and Chronicles transmit parallel dynastic promises. One well-documented pedigree could bear on several rows at once. The genealogical evidence therefore deserves more attention than the number of entries suggests.",
+      "text": "Four entries meet all four prediction criteria. Judah, David and Jesse describe overlapping ancestry, and Samuel and Chronicles transmit parallel dynastic promises. One well-documented pedigree could bear on several rows at once. The genealogical evidence therefore deserves more attention than the number of entries suggests. Once Davidic descent is granted on the biblical tree, adding Jesse, Judah, Jacob, Isaac and Abraham excludes no further candidate.",
       "claim_ids": [
         "MP-018",
         "MP-051",
@@ -5275,6 +5275,41 @@
         "geo_isaiah",
         "i11_rm"
       ]
+    },
+    {
+      "title": "One pedigree across several passages",
+      "passage": "Descent from David",
+      "groups": [
+        {
+          "label": "Davidic line",
+          "claim_ids": [
+            "MP-051",
+            "MP-056",
+            "MP-151",
+            "MP-160"
+          ]
+        },
+        {
+          "label": "Earlier branches",
+          "claim_ids": [
+            "MP-190",
+            "MP-018",
+            "MP-016",
+            "MP-011",
+            "MP-014",
+            "MP-006",
+            "MP-007"
+          ]
+        }
+      ],
+      "note": "Only the ancestry component follows automatically. The diagram groups broader requirements under one sufficient family condition.",
+      "source_ids": [
+        "mp_genesis",
+        "mp_enoch_gen",
+        "mp_shem_luke",
+        "i7_mt",
+        "mp_mel_sam16"
+      ]
     }
   ],
   "counterarguments": [
@@ -5325,5 +5360,73 @@
     "The standard distinguishes uncertainty from a negative judgment. F1 is uncertain in 117 cases and E2 in 106. Reviewers should revisit the scope of F1, the relevance of dating to nonpredictive texts and why 195 entries receive a negative E3 rating.",
     "Reference counts use the catalogue’s wording. Different ranges, parallel accounts and common events can evade exact matching. The overlap tag involves interpretation. Neither measure establishes intentional padding."
   ],
-  "conclusion": "More of the newly examined texts anticipate future developments. The decisive gap is between those expectations and evidence that the specified outcome occurred. Jesse’s family line deserves priority in an independent review. The case retains a clear prior constraint even when the evidence for the proposed identification remains uncertain."
+  "conclusion": "More of the newly examined texts anticipate future developments. The decisive gap is between those expectations and evidence that the specified outcome occurred. Jesse’s family line deserves priority in an independent review. The case retains a clear prior constraint even when the evidence for the proposed identification remains uncertain.",
+  "lineage": {
+    "title": "How much does each ancestor add?",
+    "premise": "Assume the biblical family tree for the sake of the argument and use biological descent consistently. Start with a human candidate whose descent from David has already been established. Read down the list. Each broader condition follows from the one above, even where generations have been omitted.",
+    "steps": [
+      {
+        "ancestor": "David",
+        "claim_ids": [
+          "MP-051",
+          "MP-056",
+          "MP-151",
+          "MP-160"
+        ],
+        "reason": "The narrowest family condition in this comparison. Evidence for descent still needs to be supplied."
+      },
+      {
+        "ancestor": "Jesse",
+        "claim_ids": [
+          "MP-190"
+        ],
+        "reason": "David is one of Jesse’s sons. A descendant of another son could meet the Jesse condition without descending from David."
+      },
+      {
+        "ancestor": "Judah",
+        "claim_ids": [
+          "MP-018"
+        ],
+        "reason": "Both Gospel pedigrees trace David’s line back through Judah."
+      },
+      {
+        "ancestor": "Jacob",
+        "claim_ids": [
+          "MP-016"
+        ],
+        "reason": "Judah belongs to Jacob’s family."
+      },
+      {
+        "ancestor": "Isaac",
+        "claim_ids": [
+          "MP-011",
+          "MP-014"
+        ],
+        "reason": "Jacob is Isaac’s son."
+      },
+      {
+        "ancestor": "Abraham",
+        "claim_ids": [
+          "MP-006",
+          "MP-007"
+        ],
+        "reason": "Isaac is Abraham’s son. In the other direction, Abraham also has descendants through other lines."
+      },
+      {
+        "ancestor": "Adam and Eve",
+        "claim_ids": [],
+        "reason": "Luke traces the genealogy to Adam. Genesis 3:20 presents Eve as the mother of all living. In this account that condition excludes no human candidate."
+      }
+    ],
+    "inference": "Read in the opposite direction, each narrower branch can add information. A descendant of Abraham need not descend from Isaac, and descent from Jesse alone does not establish descent from David. This is why a specific Davidic expectation can matter even if a broader promise came first.",
+    "counting": "Given Davidic descent and the stipulated family tree, the conditional probability of descent from Jesse is 1. The same holds for the earlier ancestors. Multiplying their separate population frequencies would count the same information repeatedly. For the ancestry component, meeting all seven conditions shown here is equivalent to meeting the David condition alone. The catalogue rows remain available for individual textual analysis.",
+    "limits": "This conditional argument grants no historical conclusion about Jesus’ pedigree. A legal claim through Joseph would need its own argument and cannot silently supply biological descent. Nor does ancestry establish a virgin conception, a blessing for every nation or occupation of a throne. Adam and Eve provide the baseline here. MP-001 makes a separate claim about conception.",
+    "source_ids": [
+      "mp_genesis",
+      "mp_enoch_gen",
+      "mp_shem_luke",
+      "i7_mt",
+      "mp_mel_sam16"
+    ]
+  }
 }
