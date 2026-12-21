@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-208",
+  "figures": [
+    {
+      "id": "mp208-restoration-traditions",
+      "section": "interpretation",
+      "type": "comparison",
+      "title": "Restorative signs before and after Jesus",
+      "caption": "The scroll provides pre-Christian evidence of messianic expectation, not testimony about Jesus. Absence means not stated in these cited lines; the fragmentary scroll may once have contained more.",
+      "description": "Compare the four bodily categories from Isaiah 35 with the surviving text of 4Q521 fragment 2 ii + 4 and Matthew’s account of Jesus’ answer to John.",
+      "source_ids": [
+        "i35_is",
+        "i35_collins",
+        "i35_mt11",
+        "i35_bas"
+      ],
+      "columns": [
+        "Restoration motif",
+        "Isaiah 35:4–10",
+        "4Q521, fr. 2 ii + 4",
+        "Matthew 11:2–6"
+      ],
+      "rows": [
+        [
+          "Sight",
+          "Restored to blind people",
+          "Sight restored",
+          "Sight restored"
+        ],
+        [
+          "Hearing",
+          "Restored to deaf people",
+          "Not stated",
+          "Hearing restored"
+        ],
+        [
+          "Mobility",
+          "Lame people leap",
+          "Bent-down people lifted; not explicitly lame",
+          "Lame people walk"
+        ],
+        [
+          "Speech",
+          "Speechless people rejoice vocally",
+          "Not stated",
+          "Not stated here"
+        ],
+        [
+          "Healing / skin disease",
+          "No separate skin-disease category",
+          "Wounded people healed",
+          "Skin disease cleansed"
+        ],
+        [
+          "Reviving the dead",
+          "Not stated here",
+          "Dead revived",
+          "Dead raised"
+        ],
+        [
+          "Good news to the poor",
+          "Not stated here",
+          "Good news proclaimed",
+          "Good news proclaimed"
+        ],
+        [
+          "Wider restoration",
+          "Recompense, renewed desert, safe return to Zion",
+          "Prisoners released, needy restored",
+          "Not stated here"
+        ]
+      ]
+    }
+  ]
+}
