@@ -37679,16 +37679,158 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+23%3A37&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "retrospective_interpretation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Isaiah anticipates just government and its beneficial effects. The shelter comparison is part of that prospective vision.",
+            "source_ids": [
+              "i32_is"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah book is attested before the New Testament in the Great Isaiah Scroll.",
+            "source_ids": [
+              "i2_scroll",
+              "i32_is"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The context identifies a king and officials, but does not name Jesus or prescribe a later lament about Jerusalem. The Hebrew singular can be distributive.",
+            "source_ids": [
+              "i32_is",
+              "i32_net",
+              "i32_rashi"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Protection through just rule has observable social consequences. A general spiritual refuge or an intention to protect, without a specified outcome, is less testable.",
+            "source_ids": [
+              "i32_is",
+              "i32_mt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The Gospel tradition attributes a desire to gather Jerusalem to Jesus and preserves the refusal. Matthew and Luke record a closely related saying, not separately verified protection of the city.",
+            "source_ids": [
+              "i32_mt",
+              "i32_wings",
+              "i32_wendel"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The depicted desire to gather is not the successful protection or just government envisaged by Isaiah. Matthew explicitly acknowledges Jerusalem’s unwillingness and abandonment.",
+            "source_ids": [
+              "i32_is",
+              "i32_mt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Beneficial leadership and refuge imagery are familiar ways of describing hoped-for protection. The hen comparison is closer to established biblical wing imagery than to a distinctive sign in Isaiah 32.",
+            "source_ids": [
+              "i32_is",
+              "i32_wings"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The two texts share a broad theme, but Matthew neither quotes the wording of Isaiah 32:2 nor identifies it as fulfilled. Shared biblical imagery or deliberate appropriation is possible.",
+            "source_ids": [
+              "i32_mt",
+              "i32_lxx",
+              "i32_wings"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue selects the refuge motif while leaving the just rule and the expressed refusal outside the comparison. A refusal is not evidence that the anticipated protection occurred.",
+            "source_ids": [
+              "messianic",
+              "i32_is",
+              "i32_mt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 32:1–8",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2032%3A1%E2%80%938&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 32:15–20",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2032%3A15%E2%80%9320&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 23:29–39",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2023%3A29%E2%80%9339&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 13:34–35",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2013%3A34%E2%80%9335&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 91:1–4",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2091%3A1%E2%80%934&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah portrays a coming order in which righteous rule will offer shelter and relief. Matthew portrays Jesus longing to gather Jerusalem’s children like a protective bird, but says that the people were unwilling. The catalogue compares the protective images; it does not cite a report that the desired gathering happened.",
+      "literary_historical_context": "Isaiah 32:1 introduces both a king and subordinate rulers who administer justice. Verse 2 describes the resulting protective role with storm, water and shade similes. Verses 3–8 contrast sound judgment, generosity and protection of the hungry and poor with the behavior of foolish and oppressive people. Verses 15–20 characterize the future order by justice, peace and secure dwellings. This is a material and social vision, though it can be read as idealized or eschatological. Matthew 23 closes a confrontation with religious leaders and addresses Jerusalem as a city that has rejected God’s messengers. The next verse speaks of its house being left to it, and verse 39 expresses a condition for seeing Jesus again. Wendel discusses the parallel in Luke and Matthew as emphasizing refused protection; the saying need not be generalized into blame of all Jews.",
+      "original_language": "The Hebrew ish literally means a man or person, but its singular form can be distributive in context. The NET translation note takes it as each of the rulers already mentioned, consistent with the NRSVUE rendering. A reference to a single ruler is grammatically possible; the word itself is not a messianic title. Greek Isaiah 32:2 differs markedly: the man hides his words and is described using flowing water and appearing in Zion. The LXX does not reproduce the Hebrew storm-shelter simile in the same form. Matthew uses a separate bird-and-wings illustration, not an explicit quotation of either version.",
+      "interpretation": "The protection described by Isaiah concerns the conduct of those exercising righteous government. Rashi identifies the singular man with Hezekiah, an example of a historically oriented Jewish reading; that medieval commentary is not evidence of an interpretation before Christianity. The older Christian commentary by Jamieson, Fausset and Brown instead reads the man as Christ and places the just government in the messianic kingdom. Both readings acknowledge that the verse belongs to a description of rule, not merely a sentiment. Matthew's comparison more closely resembles the divine refuge imagery of Psalm 91:4, Ruth 2:12 and Deuteronomy 32:11–12. Those parallels do not prove direct quotation, but demonstrate that the imagery was not specific to Isaiah 32.",
+      "empirical_verification": "The passage in Matthew records Jesus’ stated willingness to protect or gather Jerusalem. The city's unwillingness is part of the same sentence; it does not show the completion of the gathering. Luke 13:34–35 offers a parallel tradition but does not independently establish a protected population either. The cited Gospel passages contain no report that Jesus implemented the civil government or secure conditions described in Isaiah. The difference between offering refuge and actually providing the predicted security is material.",
+      "logical_analysis": "A benevolent intention is compatible with Isaiah's general ideal, but wanting to provide a refuge does not establish that the refuge was realized. If the meaning is spiritual refuge available to those who accept it, that is a narrower and partly different test; neither Isaiah 32:2 nor the cited Matthew verse directly establishes measurable spiritual protection. An interpretation in which rejection explains the non-occurrence may preserve a theological hope but cannot count an unrealized consequence as evidence of fulfilment under standard 1.2.0.",
+      "counterargument": "A defender may argue that Isaiah's king is the Messiah and that Jesus' willingness to protect Jerusalem reveals the same royal character; future realization of his kingdom would complete the material promises. The hen metaphor also draws plausibly on biblical descriptions of God as protector, supporting a Christological reading. Acknowledging this thematic continuity does not require identifying the Isaiah passage as a specific forecast of this saying. Nor does a future or refused offer establish the first-century achievement of righteous rule and protection.",
+      "conclusion": "Isaiah predicts a beneficial order of just rule and uses shelter as a simile. Matthew describes a desire to gather and an expressed refusal. The literary theme is compatible with Christian interpretation, but the stated outcome has not been demonstrated by the cited passage.",
+      "key_findings": [
+        "The NET and NRSVUE readings allow each just ruler to be the refuge; the Hebrew noun does not uniquely designate Jesus.",
+        "Matthew reports a desired gathering and its refusal, not successful protection.",
+        "The context of Isaiah includes justice, security and concrete benefits of rule."
+      ],
+      "open_questions": [
+        "Which independently observable event would show that Isaiah’s protective government was realized by Jesus?",
+        "If the claim is instead an offered spiritual refuge, what textual or historical basis identifies that as the original predicted outcome?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i2_scroll",
+        "i32_is",
+        "i32_net",
+        "i32_lxx",
+        "i32_rashi",
+        "i32_jfb",
+        "i32_mt",
+        "i32_wings",
+        "i32_wendel"
+      ]
+    },
+    "related_claims": [
+      "MP-052",
+      "MP-188",
+      "MP-194",
+      "MP-207"
+    ],
+    "reviewed_on": "2026-12-21"
   },
   {
     "id": "MP-207",
@@ -37709,16 +37851,161 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A21&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "selective_correspondence",
+        "semantic_equivocation",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Isaiah promises a future divine advent bringing vindication, rescue and the return of the redeemed to Zion.",
+            "source_ids": [
+              "i35_is",
+              "i35_h",
+              "i35_yamada"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The pre-Christian Isaiah manuscript tradition establishes priority over Matthew's birth account.",
+            "source_ids": [
+              "i2_scroll",
+              "i35_is"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Isaiah specifies God’s rescue of the people addressed, accompanied by recompense and restoration. It does not specify a child named Jesus or forgiveness of sins as the form of rescue.",
+            "source_ids": [
+              "i35_h",
+              "i35_mt1"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A public return and relief from enemies admit historical investigation. The proposed forgiveness of sins as the event does not give a separately observable test in the cited verse.",
+            "source_ids": [
+              "i35_is",
+              "i35_mt1",
+              "i35_pio"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew records a naming and a prospective promise of salvation in a dream. Neither the birth nor the naming establishes that sins were removed; the divine result is not independently documented.",
+            "source_ids": [
+              "i35_mt1"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The cited verse promises future deliverance from sin rather than reporting its completion. It does not document the vindication, highway or return to Zion that develop Isaiah’s promise.",
+            "source_ids": [
+              "i35_is",
+              "i35_mt1",
+              "i35_yamada"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A broad promise of God's deliverance is a recurring scriptural and religious theme. The catalogue provides no independently identifying detail linking this rescue to a particular person.",
+            "source_ids": [
+              "i35_is",
+              "i35_pio",
+              "i35_mt1"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The Greek salvation language is shared, but Matthew does not cite Isaiah 35:4 here and other scriptural antecedents are plausible. The claimed correspondence is not demonstrably independent.",
+            "source_ids": [
+              "i35_lxx",
+              "i35_mt1",
+              "i35_pio"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Selecting the term save without the accompanying recompense and return changes the prospective conditions. MP-208 uses a further consequence of the same divine arrival; both depend on identifying the same restoration with Jesus.",
+            "source_ids": [
+              "messianic",
+              "i35_is",
+              "i35_yamada"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 35:1–10",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2035%3A1%E2%80%9310&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:18–25",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201%3A18%E2%80%9325&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 130:7–8",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20130%3A7%E2%80%938&version=NRSVUE"
+        },
+        {
+          "reference": "Ezekiel 36:28–29",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel%2036%3A28%E2%80%9329&version=NRSVUE"
+        },
+        {
+          "reference": "Ezekiel 37:21–23",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel%2037%3A21%E2%80%9323&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah 35:4 reassures frightened people that God will come with recompense and save them. Matthew 1:21 explains the name Jesus through a reported angelic promise that the child will save his people from sins. The two texts share salvation language, but differ in their specific objects and in whether a saving event is reported.",
+      "literary_historical_context": "Isaiah 35 stands between the judgment of the nations in chapter 34 and the second part of the book’s sustained theme of consolation and return. The chapter envisages the desert flourishing, the vulnerable restored, a safe highway and the redeemed returning to Zion in joy. Yamada regards it as closely aligned with exilic themes commonly attributed to Deutero-Isaiah. Its precise compositional date is debated; it is securely pre-Christian. The first addressees are frightened people awaiting national restoration, not Joseph at the birth of a child. In Matthew, Joseph receives a future promise in a dream. Verses 22–23 expressly invoke Isaiah 7:14, not Isaiah 35:4; verse 25 narrates the naming.",
+      "original_language": "Hebrew uses eloheikhem, your God, followed by language of vengeance (naqam), recompense (gemul) and the assurance that he will come and save you (from the root y-sh-ʿ). The Greek Isaiah text has God coming and saving us, using sōsei. Matthew uses the same common Greek verb but explicitly adds the object from their sins. The shared Hebrew salvation root helps explain the name Yeshua, as previously discussed in MP-198; the resemblance does not itself specify the event. Piotrowski notes that Psalm 130:8 is a common proposed background to Matthew 1:21 despite lexical differences, and makes a substantive case for Ezekiel 36:28–29 and 37:23 instead.",
+      "interpretation": "The original oracle joins rescue with the fate of a people and their land. Christian theology can understand that rescue as pointing beyond historical exile to reconciliation with God; Matthew's salvation from sins can plausibly be placed within that wider scriptural tradition. The Hebrew text does not explicitly identify a divine incarnation or define this rescue as the cancellation of individual guilt. Rashi instead reads the vengeance as coming against the wicked or enemies and the rescue as directed to those awaiting redemption. The existence of other close scriptural parallels reduces confidence in an exclusive direct link from Matthew 1:21 to Isaiah 35:4.",
+      "empirical_verification": "Matthew attests that Jesus was named and that this Gospel understands his mission as salvation from sins. It depicts the angel’s declaration as prospective. A promise that another promise will be realized is not a report of the realized event. Even if the naming account were independently confirmed, it would not verify the forgiveness of sins. A historical assessment of Isaiah's wider hope could investigate restoration of the community and its relationship to the land; the catalogue's cited Gospel passage supplies no such evidence for Jesus' ministry.",
+      "logical_analysis": "The catalogue isolates one verbal correspondence while changing the specified benefit. Rescue from enemies, return from exile and the theological removal of sin are related concepts but not interchangeable outcomes. A defence that one is the deeper meaning of the other is a theological interpretation, not a historically independent check. Both MP-207 and MP-208 arise from a single sequence: God comes, then restoration follows. The two distinct claims should be retained, but their shared premise and linked consequences must not be presented as independent identifications.",
+      "counterargument": "The strongest Christian reading treats Jesus as the manifestation of Israel’s God or his appointed agent, inaugurating an eschatological restoration whose spiritual aspect is already present while public manifestations follow. This coheres with the narrative's Emmanuel language and with scriptural themes of restoration from sin. Piotrowski’s reading of Matthew in light of Ezekiel illustrates how exile and sin can be integrated. The question is whether Isaiah 35 itself specified that two-stage realization. A future completion cannot yet count as a demonstrated occurrence, and the birth account itself only records the promise and naming.",
+      "conclusion": "Isaiah 35:4 contains genuine anticipatory language about God rescuing his people. Matthew connects Jesus’ name to a future salvation from sins. The common theme does not establish that the public rescue described in Isaiah occurred through Jesus, nor does Matthew 1:21 verify the spiritual outcome it promises.",
+      "key_findings": [
+        "God is the stated rescuer; judgment and return to Zion belong to the same oracle.",
+        "Matthew’s purported fulfilment is itself a promise of future salvation from sins, not evidence that the salvation occurred.",
+        "MP-207 and MP-208 extract linked elements of one restoration vision; they share a premise."
+      ],
+      "open_questions": [
+        "What criterion would distinguish an achieved deliverance from sin from a belief that it has occurred?",
+        "What prior evidence establishes the proposed restriction of Isaiah's rescue to a first-century spiritual event?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i2_scroll",
+        "i35_is",
+        "i35_h",
+        "i35_lxx",
+        "i35_yamada",
+        "i35_rashi",
+        "i35_mt1",
+        "i35_pio",
+        "i198_name"
+      ]
+    },
+    "related_claims": [
+      "MP-198",
+      "MP-200",
+      "MP-206",
+      "MP-208"
+    ],
+    "reviewed_on": "2026-12-21"
   },
   {
     "id": "MP-208",
@@ -37739,16 +38026,189 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+11%3A2-6&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence",
+        "causal_attribution_not_established",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The text explicitly anticipates the reversal of bodily impairments after God's coming. Literal and figurative readings both have a prospective dimension.",
+            "source_ids": [
+              "i35_is",
+              "i35_h",
+              "i35_rashi"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah text and 4Q521's pre-Christian messianic-era reception are attested before the Gospel accounts.",
+            "source_ids": [
+              "i2_scroll",
+              "i35_iaa",
+              "i35_collins"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Four distinct restorative images constrain the passage, and 4Q521 documents pre-Christian messianic-era expectations of some related deeds. Isaiah does not identify a future human healer, number of cases or occasion; the scope remains disputed.",
+            "source_ids": [
+              "i35_is",
+              "i35_h",
+              "i35_collins",
+              "i35_rashi"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Literal restoration of sight, hearing, mobility and speech could be tested in identified individuals. The passage gives no explicit case threshold or timeframe and also permits a collective or metaphorical reading.",
+            "source_ids": [
+              "i35_is",
+              "i35_rashi",
+              "i35_saet"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Early and diverse traditions support Jesus' reputation as a healer and exorcist. They do not independently establish verified diagnoses, full restoration and supernatural causation for the specified classes of impairment.",
+            "source_ids": [
+              "i35_mt11",
+              "i35_lk7",
+              "i35_mk7",
+              "i35_mt9",
+              "i35_saet",
+              "i35_stanton"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Matthew 11 names three of Isaiah's four bodily categories; speech restoration appears elsewhere, and Luke narrates some healing. Literal coincidence is substantial at the narrative level, but actual outcomes and the wider collective restoration remain unverified.",
+            "source_ids": [
+              "i35_is",
+              "i35_mt11",
+              "i35_lk7",
+              "i35_mk7",
+              "i35_mt9"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Documented restoration of specific lasting impairments, particularly in combination, would be striking. Ancient healer reputations and literary stories of restoration are not comparably rare; neither the diagnoses nor independent event evidence can be quantified here.",
+            "source_ids": [
+              "i35_collins",
+              "i35_saet",
+              "i35_stanton"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The response closely tracks Isaiah and a known pre-Christian exegetical pattern; Mark also uses unusual Greek wording found in Isaiah 35:6. This shows dependence at the textual level, but does not tell us independently whether a historical healing prompted the scriptural framing.",
+            "source_ids": [
+              "i35_lxx",
+              "i35_mt11",
+              "i35_lk7",
+              "i35_collins",
+              "i35_mog",
+              "i35_evans"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Pre-Christian expectation is positively evidenced by 4Q521, not solely a post-event invention. Nevertheless, the catalogue extracts individual healing motifs from the connected restoration vision and supplies no independent condition for accepting the first-century events or deferring the rest.",
+            "source_ids": [
+              "messianic",
+              "i35_is",
+              "i35_collins",
+              "i35_mt11",
+              "i35_yamada"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 35:1–10",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2035%3A1%E2%80%9310&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 61:1–3",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2061%3A1%E2%80%933&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 11:2–19",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2011%3A2%E2%80%9319&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 7:18–35",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%207%3A18%E2%80%9335&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 7:31–37",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%207%3A31%E2%80%9337&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 9:27–34",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%209%3A27%E2%80%9334&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah 35:5–6 predicts restored sight, hearing, movement and speech following God’s coming. Matthew 11 portrays Jesus responding to John’s messengers by listing restorative acts, including three of those categories. The correspondence is not just a modern association: a pre-Christian Dead Sea Scroll also situates related miracles in messianic expectation. The question is whether the specific historical outcomes and fulfilment of the wider oracle are established.",
+      "literary_historical_context": "The two repeated temporal markers in Isaiah 35:5–6 join the healing imagery to God's arrival in verse 4. Restoration of people is set alongside renewal of the land and the return of the redeemed to Zion. Isaiah elsewhere uses blindness and deafness for unwillingness to recognize God's message (compare Isaiah 6 and 42). Literal bodily healing, figurative restoration and a poetic vision containing both are plausible readings. Rashi's reading of blind and deaf Israel recovering recognition of God illustrates the figurative interpretation; it is medieval, not evidence of the original audience’s reading. Matthew and Luke set the response to John within his question about whether Jesus is the expected one. The list also evokes Isaiah 61 and other scriptural motifs, rather than only the two verses claimed.",
+      "original_language": "Hebrew uses az (then) twice, binding the signs to the rescue, and names the blind, deaf, lame and speechless. Greek Isaiah uses tote and similarly includes all four, but describes the speaking tongue with mogilalos, a person with impaired speech. Matthew 11:5 includes blind people regaining sight, lame walking and deaf hearing; it adds cleansing skin disease, raising the dead and preaching good news to the poor, and omits the speech category. Mark 7:32 uses the unusual Greek word mogilalos, also found in LXX Isaiah 35:6, and Mark 7:37 describes hearing and speech. Thus the broader Gospel material covers the fourth motif but also displays textual indebtedness to the oracle.",
+      "interpretation": "An important pre-Christian control is 4Q521, a fragmentary Hasmonean-period manuscript called the Messianic Apocalypse. Fragment 2 ii + 4 mentions an anointed figure and attributes acts of restoration to the Lord, including freeing prisoners, giving sight to the blind, healing the injured, raising the dead and good news to the poor. Collins argues that the Messiah may be God's prophetic agent; the fragment does not settle whether all acts are attributed directly to the anointed one. The sequence of raising the dead and good news is particularly close to Matthew 11 and Luke 7. The Biblical Archaeology Society comparison and Evans's discussion show that scriptural expectations of restoration were already being combined before Christianity. Direct dependence of the Gospels on the particular scroll is not established, and the surviving text does not explicitly list every category in Isaiah 35. This is genuine evidence for an antecedent expectation, not independent evidence that the expectation was realized.",
+      "empirical_verification": "The cited Matthew passage is a summary attributed to Jesus, not named testimony from patients. Luke 7:21 adds the narrator's report of contemporary cures witnessed by John’s messengers; the two accounts also share extensive wording, plausibly from common tradition. Individual narratives such as Mark 7:31–37 and Matthew 9:27–34 give fuller detail, and the distribution of traditions supports the historical judgment that Jesus acquired a reputation as a healer and exorcist. St Andrews Encyclopaedia of Theology distinguishes that judgment from historical verification of miracles as supernatural events. Specific diagnoses, baseline severity, durability of recovery and causal mechanisms cannot be checked independently from the cited records. Rival explanations, including recovery, reinterpretation and literary development, need not be asserted as the cause of each episode to recognize the evidential gap.",
+      "logical_analysis": "Separate four questions: whether the text anticipates healing, whether it was understood messianically before Jesus, whether a historical Jesus was known for healing, and whether the specific promised transformations have been independently confirmed. The first has strong textual support; 4Q521 supplies genuine evidence for the second at the level of an associated messianic age; diverse traditions lend weight to the third. Neither the combination nor the similarity of lists demonstrates the fourth. Because scriptural motifs were already available, a report shaped to express them can produce correspondence without independently verifying the underlying change. The linked landscape and return imagery is not included in Matthew's list. Even if one or several genuine cures were granted, the text's scope and the claimed agent would still require an argument. MP-207 and MP-208 share the premise of interpreting one divine restoration as Jesus’ mission.",
+      "counterargument": "The case is stronger than an isolated verbal resemblance. The direct answer to John's question, the combination of identifiable healings, and the independent pre-Christian witness to related messianic expectations make it reasonable to see a genuine messianic interpretation in the Gospel tradition. Evans argues that the Isaianic reply can plausibly go back to Jesus himself. A Christian may also see the healings as signs inaugurating rather than exhausting the future kingdom. Neither prior messianic expectation nor a credible historical healing reputation establishes that the signs were actually accomplished as described, however. Inauguration and later consummation may be coherent theology, but the deferred conditions cannot be counted as fulfilled now.",
+      "conclusion": "Isaiah 35:5–6 is prospective, and the connection with messianic-era healings has a demonstrable pre-Christian precedent. The Gospel's correspondence and historical healer reputation deserve positive evidential credit at those levels. What has not been established is the independent occurrence and full scope of the promised restoration through Jesus. The claim remains not demonstrated rather than dismissed as purely retrospective.",
+      "key_findings": [
+        "4Q521 is pre-Christian evidence that some Jews combined restorative acts with a messianic age; the precise agent is disputed.",
+        "Matthew 11 specifies sight, hearing and mobility, but not speech; Mark 7 and Matthew 9 contain speech-restoration accounts.",
+        "A historical healing reputation differs from independently established specific cures and fulfilment of the complete restoration oracle."
+      ],
+      "open_questions": [
+        "What was the intended extent of Isaiah's restoration: individual healings, collective renewal, or both?",
+        "Can any particular reported healing be independently verified at the level required to assess the literal claim?",
+        "Would the claimant regard the signs alone as sufficient, or must the wider restoration and return also occur?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i2_scroll",
+        "i35_is",
+        "i35_h",
+        "i35_lxx",
+        "i35_yamada",
+        "i35_rashi",
+        "i35_mt11",
+        "i35_lk7",
+        "i35_mk7",
+        "i35_mt9",
+        "i35_iaa",
+        "i35_collins",
+        "i35_bas",
+        "i35_evans",
+        "i35_saet",
+        "i35_stanton",
+        "i35_mog",
+        "p147_i"
+      ]
+    },
+    "related_claims": [
+      "MP-033",
+      "MP-147",
+      "MP-201",
+      "MP-207"
+    ],
+    "reviewed_on": "2026-12-21"
   },
   {
     "id": "MP-209",
