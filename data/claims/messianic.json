@@ -37342,16 +37342,161 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+15%3A7-9&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Verse 13 is the Lord’s indictment of conduct already occurring among the people addressed, not a forecast that a future Messiah would expose hypocrites. The prospective response begins in verse 14.",
+            "source_ids": [
+              "i29_is",
+              "i29_h"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah 29 belongs to the pre-Christian Isaiah tradition; the Great Isaiah Scroll contains the book centuries before Matthew’s narrative.",
+            "source_ids": [
+              "i2_scroll",
+              "i29_is"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The verse identifies insincere worshippers but gives no future speaker, dispute about handwashing, date or distinctive messianic qualification.",
+            "source_ids": [
+              "i29_is",
+              "i29_mt"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A report that Jesus never confronted hypocrites would not falsify the original complaint about Isaiah’s audience. No prospective test for a later individual is specified.",
+            "source_ids": [
+              "i29_h",
+              "i29_mt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew and Mark clearly attest that the tradition portrayed Jesus quoting Isaiah in the dispute. The parallel may share a literary source; historical plausibility of the debate does not establish its exact words or the opponents’ inner motives.",
+            "source_ids": [
+              "i29_mt",
+              "i29_mk",
+              "i29_syn",
+              "i29_fur"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The Gospel accusation matches the moral theme, and its wording closely matches Greek Isaiah. It changes the group addressed; Isaiah does not describe the later act of denunciation as an outcome.",
+            "source_ids": [
+              "i29_mt",
+              "i29_lxx",
+              "i29_ubs",
+              "i29_h"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Criticism of religious observance lacking justice or genuine devotion already occurs within Isaiah. A later Jewish teacher’s use of that established criticism is not a low-probability identifying event.",
+            "source_ids": [
+              "i29_is",
+              "i29_is1",
+              "i29_mt"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Both Gospel accounts explicitly present Isaiah’s text as the basis of the accusation. A speaker could deliberately quote Scripture, and a narrator could shape the report accordingly. The match in language is not independent of Scripture.",
+            "source_ids": [
+              "i29_mt",
+              "i29_mk",
+              "i29_ubs",
+              "i29_syn"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Selecting the earlier denunciation after observing a later quotation gives no prior rule for identifying Jesus rather than any other critic of religious hypocrisy. Verse 14’s distinct future action is assessed in MP-205.",
+            "source_ids": [
+              "messianic",
+              "i29_is",
+              "i29_mt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 29:1–24",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2029%3A1%E2%80%9324&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 15:1–20",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2015%3A1%E2%80%9320&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 7:1–23",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%207%3A1%E2%80%9323&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 1:10–17",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%201%3A10%E2%80%9317&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue claims that Jesus exposed hypocritical obedience, citing Isaiah 29:13 and Matthew 15:7–9. Matthew indeed portrays Jesus doing so by quoting Isaiah. The original discourse, however, has the Lord describe the conduct of the people already being addressed.",
+      "literary_historical_context": "Isaiah 29 opens with an address to Ariel, identified with Jerusalem, and depicts siege, humiliation and eventual relief. Verses 9–12 depict a people unable to understand the prophetic message. Verse 13 gives the grounds for the response in verse 14; verses 15–16 criticize people who believe they can hide their plans from God. The conflict belongs to a Judean setting in which leaders disregard prophetic counsel, commonly read against the Assyrian crisis. The chapter may contain literary developments, but the passage’s referents are supplied by its Jerusalem context rather than an explicitly named future Messiah. Matthew’s controversy begins with scribes and Pharisees challenging the disciples’ handwashing; Jesus replies with a counterexample about duties toward parents. Mark’s parallel calls the dedication Corban.",
+      "original_language": "The Hebrew describes fear or reverence of God as mitzvat anashim melummadah, a human command learned or taught. The Greek version makes the worship explicitly vain (matēn) and describes human commands and teachings. Matthew’s quotation closely follows that Greek formulation, with a shortened opening and adjusted wording. The moral parallel is real; the stronger verbal match comes from the Greek scriptural tradition. The introductory verb prophēteuō describes prophetic speech and does not by itself establish that Isaiah predicted a later event.",
+      "interpretation": "The complaint can function as an enduring diagnosis of religious hypocrisy. Rashi, reading the text within Jewish interpretation, treats outward honour as lacking wholehearted devotion; the moral diagnosis does not require the identification of Jesus. Isaiah 1:10–17 similarly rejects observance paired with wrongdoing. Matthew applies the pattern to a specific dispute about tradition and obedience. Furstenberg offers a historical account of the development of handwashing and the contested conception of purity in Mark; the practice itself should not be equated automatically with hypocrisy, nor should the Gospel’s polemic be generalized to all Pharisees or Jews.",
+      "empirical_verification": "The text of Matthew is direct evidence of this Christian use of Isaiah. Mark provides a close parallel, but on the widely held hypothesis that Matthew used Mark it is not an independent witness to the exact exchange. Different solutions to the Synoptic Problem do not remove the overt dependence of the quotation on Isaiah. A historical Jesus could quite plausibly have appealed to Isaiah in debate. The cited material cannot recover the exact conversation independently or verify the spiritual sincerity of the individual opponents.",
+      "logical_analysis": "A condemnation made by a prophet and a later person invoking that condemnation are different events. Even granting Matthew’s narrative as historical, Jesus could intentionally cite an already available passage to criticize contemporaries without thereby accomplishing anything previously forecast about himself. If the criterion were merely that a later religious teacher denounce outward piety, numerous speakers could meet it. The quoted sentence gives no means to select Jesus in advance.",
+      "counterargument": "A canonical Christian reading may take Jesus’ explicit statement about Isaiah as authoritative and regard the Pharisees as a renewed instance of the same rebellion, or see a divinely intended fuller meaning whose realization exceeds the first audience. Matthew’s use is certainly deliberate, not merely a modern resemblance imposed on unrelated passages. This is a meaningful theological interpretation, but its authority and the existence of the fuller intention are premises of the reading, not conclusions independently demonstrated by the similarity. A recurring diagnosis is not necessarily a predictive messianic identification.",
+      "conclusion": "The Gospel records an application of an earlier prophetic indictment. Isaiah 29:13 itself describes existing behavior and does not forecast a Messiah doing the exposing. Neither a plausible historical confrontation nor the explicit quotation establishes the proposed predictive fulfilment.",
+      "key_findings": [
+        "Verse 13 diagnoses present conduct; the forecast of a response begins in verse 14.",
+        "Matthew’s accusation explicitly reuses Greek Isaiah; citation is not independent evidence of prediction.",
+        "The historical plausibility of a debate over purity is distinct from verification of exact speech and motives."
+      ],
+      "open_questions": [
+        "What pre-Christian evidence would identify this criticism as a forecast of the Messiah’s conduct rather than an indictment of Isaiah’s own audience?",
+        "Could the precise wording of the historical exchange, if it occurred, be independently recovered?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i2_scroll",
+        "i29_is",
+        "i29_h",
+        "i29_lxx",
+        "i29_us",
+        "i29_mt",
+        "i29_mk",
+        "i29_fur",
+        "i29_ubs",
+        "i29_syn",
+        "i29_is1",
+        "i29_rashi"
+      ]
+    },
+    "related_claims": [
+      "MP-045",
+      "MP-135",
+      "MP-205"
+    ],
+    "reviewed_on": "2026-12-21"
   },
   {
     "id": "MP-205",
@@ -37372,16 +37517,148 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+1%3A18-31&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "scope_expansion",
+        "non_distinctive_prediction",
+        "undefined_measurement",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Unlike verse 13, verse 14 announces a future divine response to the conduct of the people: their wisdom will fail. This credits predictive intent for the original oracle, not the catalogue’s Christological mechanism.",
+            "source_ids": [
+              "i29_is",
+              "i29_h",
+              "i29_us"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah text precedes Paul’s letter, as witnessed by the pre-Christian Isaiah tradition.",
+            "source_ids": [
+              "i2_scroll",
+              "i29_is"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The Hebrew specifies the people under discussion and the failure of their wise, but supplies no messenger, crucifixion, community in Corinth or proclamation through which it would occur.",
+            "source_ids": [
+              "i29_h",
+              "i29_cor"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The original political and prophetic context can be assessed against concrete reversals of counsel. The proposed worldwide or spiritual defeat of wisdom sets no independent measure, group, deadline or outcome that could distinguish failure from rejection of the message.",
+            "source_ids": [
+              "i29_is",
+              "i29_us",
+              "i29_cor"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Paul’s letter directly documents his preaching of the cross, his view of its reception and his account of the congregation’s social composition. It does not independently establish a defeat of wise people or their discernment by divine power.",
+            "source_ids": [
+              "i29_cor",
+              "i29_heil"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The shared motif is God overturning wisdom. Paul universalizes the theme and identifies the cross as its expression, but the passage does not document the original Judean reversal or the complete outcome of the broader theological claim.",
+            "source_ids": [
+              "i29_is",
+              "i29_cor",
+              "i29_heil"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The frustration of leaders’ plans and reversal of prestige are recognizable phenomena; contrasting failed human judgment with the wisdom of God was also an existing scriptural theme. A counterintuitive message is not itself evidence that its claims are correct.",
+            "source_ids": [
+              "i29_us",
+              "i29_is",
+              "i29_cor"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Paul explicitly quotes Isaiah to support his interpretation. His first-person evidence for his preaching is valuable, but the selection of Isaiah and the theological framing of the outcome are not independent of the earlier text.",
+            "source_ids": [
+              "i29_cor",
+              "i29_heil",
+              "i29_lxx"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue extends the target from this people and their wise to worldly wisdom broadly. The cited argument can accommodate both acceptance and rejection of the Christian proclamation without an independently specified success threshold.",
+            "source_ids": [
+              "messianic",
+              "i29_is",
+              "i29_cor",
+              "i29_meyer"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 29:9–24",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2029%3A9%E2%80%9324&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 1:10–31",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A10%E2%80%9331&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah 29:14 predicts a surprising divine response to the insincerity diagnosed in verse 13, including the loss of wisdom among the people’s wise. Paul explicitly quotes the latter part of the verse in 1 Corinthians 1:19 and contrasts the message of the cross with worldly expectations. The catalogue interprets the quotation as fulfilment by the divine Word.",
+      "literary_historical_context": "The speech continues the oracle addressed to Jerusalem. Its immediate literary sequence connects rote devotion with divine action, the collapse of human wisdom and condemnation of concealed plans (verses 13–16). The opening siege and subsequent restoration supply a frame for the reversal. Catholic NABRE notes link the blindness to rulers’ rejection of prophecy when making political plans. Meyer explains the historical sense in terms of the crisis under Sennacherib, while explicitly defending a later typological messianic meaning. The exact historical occasion and the extent to which subsequent deliverance constitutes the wonder need not be settled to establish the passage’s local focus. The oracle itself does not name Jesus or a later Christian message.",
+      "original_language": "The Hebrew uses the possessive expressions for the wisdom of its wise and discernment of its discerning; both belong to the people just described. It depicts wisdom perishing and discernment becoming concealed. Greek Isaiah changes these into first-person divine actions, using apolō (I will destroy) and krypsō (I will hide). Paul follows the Greek wording closely, but substitutes athetēsō (I will set aside or thwart) for the final verb. Heil discusses the rhetorical significance of this change. Neither version identifies the instrument as the cross, the Christian message or a personal Logos; those associations are supplied by Paul and the catalogue.",
+      "interpretation": "Paul is responding to rivalries in Corinth and disavowing prestige based on eloquence. The message of a crucified Messiah appears foolish to outsiders, while Paul calls it divine power and wisdom for believers. He points to the congregation’s lack of high social standing as an example of a reversal in the community. The reversal is not a claim that human intelligence literally disappears. Heil reads the citation as integral to Paul’s persuasive argument and to an eschatological reversal already begun but not yet fully visible. This makes good sense of Paul’s use without requiring a prediction of the particular proclamation in Isaiah.",
+      "empirical_verification": "As a participant writing to a community he helped establish, Paul provides direct evidence of his message and reports the constituency of the Corinthian church. The letter can establish that a message he regarded as contrary to conventional wisdom existed and attracted followers. It cannot by itself establish that God overturned wisdom, that opponents lost their discernment, or that those who rejected the message were mistaken. There is no independent measure of the proposed worldwide or spiritual reversal. The fact of opposition is compatible with both true and false religious movements.",
+      "logical_analysis": "The move from an unexpected or rejected message to a proven divine overthrow of wisdom is not warranted by opposition alone. If believers’ acceptance is credited as proof of the message’s power while unbelievers’ rejection is credited as evidence that the wise are confounded, opposite responses can be accommodated within the same success story. A meaningful empirical test would have to specify beforehand which sages, what kind of failure and what observable change would count. The adjacent catalogue entry MP-204 uses the preceding grounds of the same oracle. The complaint and the consequence are distinct elements, not automatically a duplicate; both Christian applications depend on extending the Jerusalem-oriented text to a later setting.",
+      "counterargument": "A theological reading can accept the historical oracle while treating its pattern of divine reversal as foreshadowing the cross. Meyer expressly argues for higher messianic significance beyond the immediate historical sense; Paul’s account of a community of largely ordinary people gives the proposed reversal a concrete social dimension. It would be unfair to treat the Christian link as merely a verbal coincidence. But a recurring pattern and its explicit apostolic interpretation do not demonstrate that Isaiah specified this particular later messenger or mechanism. If the full reversal is eschatological, present preaching alone is not evidence that it is completed.",
+      "conclusion": "Verse 14 is genuinely prospective in its original setting. Paul’s letter reliably documents a deliberate appropriation of the verse to interpret the cross and the Corinthian community. The link does not establish an independently confirmed prediction of that message or of an observable defeat of human wisdom.",
+      "key_findings": [
+        "A genuine forecast of divine action against Jerusalem's wise does not identify a future messianic message.",
+        "Paul directly quotes Greek Isaiah, adjusting the final verb, within an argument against Corinthian factionalism.",
+        "Belief or rejection of a message does not measure whether human wisdom has actually been overturned."
+      ],
+      "open_questions": [
+        "Which independently observable event, group and threshold would distinguish the claimed fulfilment from ordinary disagreement with a preacher?",
+        "Is the proposed reversal intended as a completed first-century outcome or a still-future eschatological one?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i2_scroll",
+        "i29_is",
+        "i29_h",
+        "i29_lxx",
+        "i29_us",
+        "i29_cor",
+        "i29_heil",
+        "i29_meyer"
+      ]
+    },
+    "related_claims": [
+      "MP-192",
+      "MP-204"
+    ],
+    "reviewed_on": "2026-12-21"
   },
   {
     "id": "MP-206",
