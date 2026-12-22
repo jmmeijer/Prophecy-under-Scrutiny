@@ -38229,16 +38229,139 @@
         "url": "https://www.biblegateway.com/passage/?search=John+1%3A23&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "potential_self_fulfilment",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The call anticipates a cleared route and the public revelation of divine glory.",
+            "source_ids": [
+              "i40_is",
+              "i40_wp"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll predates the Baptist’s ministry.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Neither baptism nor a single predecessor of a human Messiah is specified. The Community Rule supplies a concrete alternative.",
+            "source_ids": [
+              "i40_h",
+              "i40_rule"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "The order of two ministries can be investigated. The poem gives no test for when a ministry counts as levelling the terrain.",
+            "source_ids": [
+              "i40_is",
+              "ps69_john1"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Josephus supports a baptizing teacher. The role of herald specifically for Jesus depends here on Gospel testimony.",
+            "source_ids": [
+              "i40_aj",
+              "ps69_john1"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "John applies verse 3. His answer leaves the levelling in verse 4 and its relation to the divine procession unexplained.",
+            "source_ids": [
+              "i40_is",
+              "i40_j23"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A religious community adopting the road imagery is already attested. The narrower detail of baptism comes from the proposed outcome.",
+            "source_ids": [
+              "i40_rule",
+              "i40_aj"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The speaker expressly invokes Isaiah. The account depends on the passage even if the historical speaker chose the words.",
+            "source_ids": [
+              "i40_lxx",
+              "i40_j23"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue selects the personal application without an advance rule excluding communal preparation.",
+            "source_ids": [
+              "messianic",
+              "i40_rule",
+              "ps69_john1"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 40:1-11",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2040%3A1-11&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:19-37",
+          "url": "https://www.biblegateway.com/passage/?search=John%201%3A19-37&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah’s unnamed voice orders a road prepared for Israel’s God. In John 1:23 the Baptist answers a question about his identity by applying the voice to himself. The next scene directs attention to Jesus.",
+      "literary_historical_context": "Jerusalem has served her term. Valleys rise and heights fall to clear a route for the divine arrival, whose glory all will see. Against the background of Babylonian exile, the scale of the roadworks conveys the removal of obstacles to restoration. The voice gives orders to others. Isaiah never says the voice itself will build the road.",
+      "original_language": "The parallel phrases bammidbar (in the wilderness) and baʿaravah (in the desert plain) favour locating the road there. The Greek sequence allows the wilderness to describe the caller, as in John. Where Greek Isaiah has hetoimasate (prepare) followed by a second command about straight paths, John condenses the charge to euthynate (make straight). No change of ancient punctuation alone can identify the speaker.",
+      "interpretation": "The Community Rule (1QS VIII 12–16) applies the road to communal separation and interpretation of Torah. García shows why a shared verse need not imply contact with the Baptist. This Jewish use illustrates how readers could understand themselves as participants in Isaiah’s restoration without identifying a single future herald.",
+      "empirical_verification": "Josephus describes John teaching righteousness and practising baptism before Herod had him killed. This supports a public ministry. It supplies neither the interview in John 1 nor a declaration that John was preparing for Jesus. Josephus had other interests, so his silence cannot disprove the interview.",
+      "logical_analysis": "Even an authentic self-identification would show that John could consciously adopt the role. If the evangelist supplied the wording, the dependence lies in the report. Both possibilities weaken the inference from a precise verbal match to independent prediction.",
+      "counterargument": "The sequence is compelling on a Christian reading. A public witness appears before Jesus, disclaims messianic rank and directs followers to him. Reading Jesus’ arrival as God visiting Israel gives the road a coherent figurative sense. That identification supplies the link between the two arrivals.",
+      "conclusion": "John’s ministry has historical support. The claim that Isaiah singled him out as Jesus’ predecessor remains an interpretation.",
+      "key_findings": [
+        "Isaiah locates the road and names the traveller, while leaving the voice anonymous.",
+        "The Community Rule and John assign different roles to readers of the same verse."
+      ],
+      "open_questions": [
+        "What evidence independent of the Gospel interview could establish how John himself understood Isaiah 40?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i40_is",
+        "i40_h",
+        "i40_wp",
+        "i2_scroll",
+        "i40_rule",
+        "ps69_john1",
+        "i40_aj",
+        "i40_j23",
+        "i40_lxx"
+      ]
+    },
+    "related_claims": [
+      "MP-210",
+      "MP-356"
+    ],
+    "reviewed_on": "2026-12-22"
   },
   {
     "id": "MP-210",
@@ -38263,16 +38386,160 @@
         "url": "https://www.biblegateway.com/passage/?search=John+19%3A14&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "conflation_of_passages",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The imperative announces an impending arrival described in verses 10–11. It does not prescribe a future trial scene.",
+            "source_ids": [
+              "i40_is",
+              "i40_h"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The proclamation is attested before the Gospel period.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Judah and its God are identifiable. No feature selects two presentations of a Galilean by a baptizer and a governor.",
+            "source_ids": [
+              "i40_is",
+              "ps69_john1",
+              "ps22_john19"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Titles and audiences can be compared directly. A hidden identity perceived by the reader has no equivalent public criterion.",
+            "source_ids": [
+              "i40_lxx",
+              "ps22_john20"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Neither cited scene reports a herald presenting Jesus to the towns as their God.",
+            "source_ids": [
+              "ps69_john1",
+              "ps22_john19"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The grammatical predicates differ. Thomas supplies the divine title in a different speech act.",
+            "source_ids": [
+              "i40_lxx",
+              "i40_j36",
+              "i40_j14",
+              "ps22_john20"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Pointing someone out is a routine speech act. The more distinctive identification is missing from both introductions.",
+            "source_ids": [
+              "i40_j36",
+              "i40_j14"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The Gospel knows Isaiah 40, yet the short formulas alone cannot establish deliberate borrowing in these scenes.",
+            "source_ids": [
+              "i40_j23",
+              "i40_lxx",
+              "i40_j36",
+              "i40_j14"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "A uniform comparison of speaker, audience and title cannot recover the proposed match from either citation.",
+            "source_ids": [
+              "messianic",
+              "i40_is",
+              "ps69_john1",
+              "ps22_john19"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 40:1-11",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2040%3A1-11&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:1-18",
+          "url": "https://www.biblegateway.com/passage/?search=John%201%3A1-18&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:35-37",
+          "url": "https://www.biblegateway.com/passage/?search=John%201%3A35-37&version=NRSVUE"
+        },
+        {
+          "reference": "John 19:12-16",
+          "url": "https://www.biblegateway.com/passage/?search=John%2019%3A12-16&version=NRSVUE"
+        },
+        {
+          "reference": "John 20:24-31",
+          "url": "https://www.biblegateway.com/passage/?search=John%2020%3A24-31&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah calls for an announcement of God’s presence to Judah’s towns. The catalogue pairs this with two introductions of Jesus. John the Baptist points him out to two disciples as God’s lamb. Pilate presents him to the crowd as their king.",
+      "literary_historical_context": "The herald climbs a mountain and raises a fearless voice. The next lines explain why this is good news for Jerusalem. The returning ruler gathers the vulnerable. In John 19 the immediate question is allegiance to Caesar, and the response to Pilate is a demand for crucifixion.",
+      "original_language": "Hebrew hinneh ʾelohekhem directs attention to the audience’s God. The NRSVUE treats Zion as herald, while Rashi understands heralds addressing Zion. Both readings retain Judah’s towns in the proclamation. Greek Isaiah has idou ho theos hymōn. Both Johannine introductions use ide. In 1:36 God qualifies the lamb, and in 19:14 the noun followed by hymōn (your) is king.",
+      "interpretation": "John 20:28 offers a useful control. Thomas directly addresses Jesus as his Lord and God. There the title is explicit, but the speaker confesses his own recognition to Jesus. He does not introduce Jesus to Judah’s towns. Each comparison matches a different element.",
+      "empirical_verification": "The Gospel documents a literary sequence of recognition, rejection and confession. The two presentations belong to that same narrative. Neither independently verifies a public proclamation identifying Jesus as the returning God of Isaiah.",
+      "logical_analysis": "Combining the divine term from the Baptist, the possessive from Pilate and the direct address from Thomas creates a sentence none of the three delivers. A shared invitation to look carries little information about the identity of the person presented.",
+      "counterargument": "John’s prologue and Thomas’s confession give readers a reason to hear more in Pilate’s words than Pilate intends. Dramatic irony can disclose divine kingship even through a hostile speaker. That reading can succeed without requiring Pilate to quote Isaiah or understand Jesus’ identity.",
+      "conclusion": "John provides grounds for a theological identification. The cited scenes do not reproduce the announcement in its wording, audience or setting.",
+      "key_findings": [
+        "The Baptist says whose lamb Jesus is. Pilate says whose king he is.",
+        "Thomas uses the divine title in a personal confession, outside the two cited presentations."
+      ],
+      "open_questions": [
+        "Does a sustained sequence of echoes connect the trial to Isaiah 40:9 beyond the presentation formula?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i40_is",
+        "i40_h",
+        "i40_wp",
+        "i2_scroll",
+        "ps69_john1",
+        "ps22_john19",
+        "i40_lxx",
+        "ps22_john20",
+        "i40_j36",
+        "i40_j14",
+        "i40_j23"
+      ]
+    },
+    "related_claims": [
+      "MP-209",
+      "MP-211",
+      "MP-212"
+    ],
+    "reviewed_on": "2026-12-22"
   },
   {
     "id": "MP-211",
@@ -38293,16 +38560,143 @@
         "url": "https://www.biblegateway.com/passage/?search=Revelation+22%3A12&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "unestablished_eschatological_timing",
+        "literary_shaping_of_fulfilment",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Isaiah anticipates the Lord arriving in power with recompense.",
+            "source_ids": [
+              "i40_is",
+              "i40_h"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah wording predates Revelation. No date for a completed judgement can be inferred from that sequence.",
+            "source_ids": [
+              "i2_scroll",
+              "i40_rev"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The reward motif is explicit. Jesus as judge and individual distribution according to works require the later text.",
+            "source_ids": [
+              "i40_is",
+              "i40_r12"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A public reckoning could in principle be observed. The word soon conveys urgency without specifying a final date.",
+            "source_ids": [
+              "i40_rev",
+              "dc_revelation"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Revelation gives a promise and closes with an appeal for the coming. No completed repayment is documented.",
+            "source_ids": [
+              "i40_rev"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Correspondence between two declarations does not supply an observed arrival or rewards delivered.",
+            "source_ids": [
+              "i40_is",
+              "i40_rev"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Universal proportionate recompense would be remarkable. The evidence establishes only reuse of an already repeated promise.",
+            "source_ids": [
+              "i40_parallel",
+              "i40_rev"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The Greek reward clause closely follows Isaiah. The later wording cannot count as an independent report of the event.",
+            "source_ids": [
+              "i40_lxx",
+              "i40_r12",
+              "i40_parallel"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Counting the verbal echo now while deferring the actual repayment and leaving soon unrestricted changes the success condition.",
+            "source_ids": [
+              "messianic",
+              "i40_rev"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null,
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 40:1-11",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2040%3A1-11&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 62:10-12",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2062%3A10-12&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 22:6-21",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation%2022%3A6-21&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah announces the arrival of the Lord with reward and recompense. Revelation closes with a promise to come soon and repay each person according to their work. The verbal resemblance is particularly close.",
+      "literary_historical_context": "The arm that rules in Isaiah 40:10 gathers lambs in verse 11. Justice and restoration belong to the same reassurance to Jerusalem. Isaiah 62:11 repeats the reward formula in an announcement to Zion, so Revelation has more than one possible Isaianic point of contact.",
+      "original_language": "Hebrew sekharo (his reward) and peʿullato (his work or recompense) form a parallel pair. Rashi takes the reward as prepared for the righteous. Greek Isaiah’s ho misthos autou met’ autou becomes first-person ho misthos mou met’ emou in Revelation. The latter expressly distributes repayment to each individual.",
+      "interpretation": "Revelation shifts voices between the angel, John and Jesus. The self-identification in 22:16 and the appeal to Jesus in 22:20 support hearing Jesus in verse 12. Granting that reading, the text assigns him a divine role. The identity of the speaker and the occurrence of his promised act remain separate questions.",
+      "empirical_verification": "The cited verse is a declaration of intent. It provides no recipients whose recompense can be checked and no report of a completed distribution. The repeated urgency of verses 6, 7, 12 and 20 matters for the original audience. An indefinitely postponed event is difficult to reconcile with ordinary expectations of imminence, though the text sets no calendar deadline.",
+      "logical_analysis": "An earlier announcement followed by a later promise yields evidence of transmission. Counting the promise as completion would allow the claim to succeed before anyone received a reward. A future reading remains open on its own terms, with no present evidential credit.",
+      "counterargument": "A Christian reader may distinguish the inauguration of divine rule from its final exercise. Revelation’s adoption of a divine role from Isaiah in the first person can then carry considerable theological weight. On that account final recompense still awaits demonstration, and the proposed two stages need independent justification.",
+      "conclusion": "The literary connection is strong. The catalogue supplies no documented act of judgement fulfilling the promise. The evidence also does not establish a precise deadline whose passage would settle every reading.",
+      "key_findings": [
+        "Isaiah 62:11 repeats the formula, complicating attribution to Isaiah 40 alone.",
+        "Even if Jesus speaks in Revelation 22:12, he promises the very act the catalogue needs to document."
+      ],
+      "open_questions": [
+        "What public outcome and time horizon would distinguish fulfilment from continued deferral for Revelation’s first readers?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i40_is",
+        "i40_h",
+        "i40_wp",
+        "i2_scroll",
+        "i40_rev",
+        "i40_r12",
+        "dc_revelation",
+        "i40_parallel",
+        "i40_lxx"
+      ]
+    },
+    "related_claims": [
+      "MP-210",
+      "MP-212"
+    ],
+    "reviewed_on": "2026-12-22",
     "citation_note": "The source includes a trailing period after the verse number; the link omits it."
   },
   {
@@ -38324,16 +38718,149 @@
         "url": "https://www.biblegateway.com/passage/?search=John+10%3A10-18&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The simile describes how the coming ruler will tend the flock.",
+            "source_ids": [
+              "i40_is",
+              "i40_h"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The shepherd comparison is attested before the Gospel period.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The animals and acts of care are concrete. Nothing in the comparison specifies a Messiah dying and taking his life back.",
+            "source_ids": [
+              "i40_h",
+              "ps23_john10"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Care for vulnerable people is observable, but no threshold is given for identifying a carer as the divine shepherd.",
+            "source_ids": [
+              "i40_is",
+              "ps23_john10"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John attests the life-giving interpretation. The discourse alone cannot verify the claimed effect on the flock.",
+            "source_ids": [
+              "ps23_john10"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The portraits share protection. John gives different acts of protection and adds voluntary death and renewed life.",
+            "source_ids": [
+              "i40_is",
+              "ps23_john10"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Divine and royal shepherds already occur in Israel’s literature. A caring leader fits a widely available model.",
+            "source_ids": [
+              "ps23_text",
+              "ps23_ezek34"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Multiple scriptural models could shape self-description or reporting. The shared vocabulary cannot isolate a single source.",
+            "source_ids": [
+              "i40_lxx",
+              "ps23_john10",
+              "ps23_ezek34"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue counts one discourse against several passages while using the later text to supply the life-giving mechanism.",
+            "source_ids": [
+              "messianic",
+              "ps23_text",
+              "i40_is",
+              "ps23_john10"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 40:1-11",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2040%3A1-11&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 23",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%2023&version=NRSVUE"
+        },
+        {
+          "reference": "Ezekiel 34:1-24",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel%2034%3A1-24&version=NRSVUE"
+        },
+        {
+          "reference": "John 10:1-18",
+          "url": "https://www.biblegateway.com/passage/?search=John%2010%3A1-18&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah compares God’s care to a shepherd gathering lambs, carrying them close and guiding nursing ewes. John’s Jesus contrasts himself with thieves and hired hands. He offers abundant life and willingly lays down his own life for the sheep.",
+      "literary_historical_context": "The same arm that exercises power in verse 10 carries the weakest animals in verse 11. The image answers a practical fear for a displaced community. How can the most vulnerable keep up on the journey? The shepherd adjusts his care to their needs.",
+      "original_language": "The Hebrew opens keroʿeh (like a shepherd), marking a comparison. The verb yirʿeh describes tending the flock. Greek Isaiah repeats the root in poimēn and poimanei. John turns the comparison into a first-person claim to be the good shepherd and develops the image through danger, mutual recognition and voluntary death.",
+      "interpretation": "Psalm 23 already depicts the Lord as shepherd. Ezekiel 34 condemns failed leaders, promises God’s personal search for scattered sheep and appoints one shepherd called David. The contrast with hired hands and the gathering of other sheep into one flock make Ezekiel especially relevant. John can draw on several traditions at once.",
+      "empirical_verification": "John documents how Jesus’ followers understood his death. Even granting that Jesus used this image and died voluntarily, those facts alone cannot establish that his death conferred abundant life. Isaiah gives no account of a shepherd dying and taking life back.",
+      "logical_analysis": "The strongest common feature is protection of dependent sheep. The catalogue’s word life-giver imports John’s explanation of how protection works. Conversely, John’s discourse omits Isaiah’s distinctive pairing of carried lambs and nursing mothers. MP-094 uses this same discourse for Psalm 23, so the two entries share evidence.",
+      "counterargument": "The convergence of the divine and Davidic shepherds can support a messianic reading. A shepherd who faces death for the flock could exemplify Isaiah’s tenderness more fully than a literal reenactment. That is a persuasive account of continuity in character. It still leaves several ways of embodying such care.",
+      "conclusion": "Isaiah anticipates God tending a vulnerable people. John gives that image a sacrificial meaning that Isaiah 40:11 alone does not predict.",
+      "key_findings": [
+        "Isaiah’s ruling arm also carries lambs, connecting power and tenderness.",
+        "John’s distinctive contribution is the shepherd’s voluntary death and resumption of life.",
+        "MP-094 and MP-212 rely on the same Gospel discourse."
+      ],
+      "open_questions": [
+        "Which features of John 10 distinguish a specific appeal to Isaiah 40 from the wider shepherd tradition?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i40_is",
+        "i40_h",
+        "i40_wp",
+        "i2_scroll",
+        "ps23_john10",
+        "ps23_text",
+        "ps23_ezek34",
+        "i40_lxx"
+      ]
+    },
+    "related_claims": [
+      "MP-094",
+      "MP-210",
+      "MP-211"
+    ],
+    "reviewed_on": "2026-12-22"
   },
   {
     "id": "MP-213",
