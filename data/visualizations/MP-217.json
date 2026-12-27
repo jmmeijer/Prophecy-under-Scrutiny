@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-217",
+  "figures": [
+    {
+      "id": "mp217-light-mission",
+      "section": "empirical_verification",
+      "type": "comparison",
+      "title": "Who carries the light?",
+      "caption": "Acts 13 quotes Isaiah 49:6. Paul’s letter supplies separate evidence for the mission described in Acts.",
+      "description": "The passages move from a commission in Isaiah to an identification in Luke and a missionary application in Acts. Galatians records participation in the movement.",
+      "source_ids": [
+        "i42_is",
+        "i427_i",
+        "ps22_birth_luke",
+        "ps16_acts13",
+        "i427_g"
+      ],
+      "columns": [
+        "Passage",
+        "Who is in view?",
+        "What does the passage establish?"
+      ],
+      "rows": [
+        [
+          "Isaiah 42:6–7",
+          "Servant",
+          "Light for nations alongside release from confinement"
+        ],
+        [
+          "Isaiah 49:6",
+          "Servant",
+          "Light explicitly linked to salvation beyond Israel"
+        ],
+        [
+          "Luke 2:28–32",
+          "Infant Jesus",
+          "Simeon identifies the child as light for Gentiles"
+        ],
+        [
+          "Acts 13:46–48",
+          "Paul and Barnabas",
+          "The speakers apply Isaiah 49:6 to their mission"
+        ],
+        [
+          "Galatians 2:1–14",
+          "Titus and Gentile believers",
+          "Paul describes participation and disputes over inclusion"
+        ]
+      ]
+    }
+  ]
+}

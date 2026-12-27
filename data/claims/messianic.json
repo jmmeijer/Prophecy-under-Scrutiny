@@ -39482,7 +39482,7 @@
     "source_group": "messianic",
     "source_number": 217,
     "title": "Jesus brings salvation to non-Jews",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus brings salvation to non-Jews.",
+    "source_claim_summary": "The catalogue reads the light in Isaiah 42:6 as salvation for Gentiles and identifies Jesus as that light through Simeon’s words in Luke 2:32.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -39496,23 +39496,158 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A32&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The commission looks ahead to a benefit for nations.",
+            "source_ids": [
+              "i42_is",
+              "i42_isa"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah scroll predates Luke and Paul.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The same light imagery serves more than one agent in Luke–Acts.",
+            "source_ids": [
+              "ps22_birth_luke",
+              "ps16_acts13"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Participation is observable. A saving effect has no stated public test here.",
+            "source_ids": [
+              "i42_is",
+              "i427_g"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Paul attests inclusion, while divine salvation remains beyond what his account establishes.",
+            "source_ids": [
+              "i427_g",
+              "ps22_birth_luke"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Simeon announces the infant’s role before the mission unfolds.",
+            "source_ids": [
+              "ps22_birth_luke",
+              "i42_is"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An expanding religious community can reach new ethnic groups through preaching.",
+            "source_ids": [
+              "ps16_acts13",
+              "i427_g"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Acts explicitly uses Isaiah as a reason to undertake the mission.",
+            "source_ids": [
+              "i427_i",
+              "ps16_acts13"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The list counts the same international scope again in MP-218.",
+            "source_ids": [
+              "messianic",
+              "i42_is"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 42",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2042&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 2",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+2&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 13",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+13&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "God calls the servant to be a covenant for a people and a light for nations. Holding the infant Jesus, Simeon describes salvation prepared for all peoples and pairs revelation to Gentiles with glory for Israel.",
+      "literary_historical_context": "Isaiah 42:5–9 grounds the commission in the creator’s power to bring about something new. Verse 7 pictures release from darkness and confinement. Isaiah 49:6 draws the connection to salvation more explicitly while retaining the restoration of Israel.",
+      "original_language": "Hebrew leʾor goyim means ‘as a light for nations’. The noun for salvation occurs in the parallel in Isaiah 49:6. Luke 2:30 supplies salvation and verse 32 explains what the light does for Gentiles.",
+      "interpretation": "Luke gives the image a personal referent. The USCCB cross-references at Luke 2:32 point to both Isaiah passages. In Acts 13:46–47 Paul and Barnabas take Isaiah 49:6 as a mandate for their own work. The image can describe the person proclaimed and those who proclaim him.",
+      "empirical_verification": "Galatians 2:1–14 adds evidence outside Luke–Acts. Paul describes bringing Titus, a Greek, to Jerusalem and a dispute over eating with Gentiles at Antioch. Those details establish participation across ethnic lines. They cannot verify the divine effect of that participation.",
+      "logical_analysis": "Luke records an identification at the temple. Paul documents a later mission. Even if both reports are accepted, a further argument is needed to show that Isaiah singled out Jesus as the source of salvation.",
+      "counterargument": "A representative servant could fulfil his vocation through messengers. On that reading the apostles’ use of Isaiah strengthens the continuity between Jesus and the mission. It also explains why several agents can carry the same imagery, limiting its power to identify one person in advance.",
+      "conclusion": "The historical Gentile mission gives the reading real substance. Identifying Jesus as the source of salvation still depends on Luke’s theological interpretation.",
+      "key_findings": [
+        "Isaiah 49:6 makes explicit a connection the list draws from Isaiah 42:6.",
+        "Paul independently attests Gentile participation in the movement."
+      ],
+      "open_questions": [
+        "What feature of Isaiah 42:6 would distinguish the bearer of salvation from those who announce it?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i42_is",
+        "i42_heb",
+        "i42_isa",
+        "i2_scroll",
+        "ps22_birth_luke",
+        "i427_i",
+        "ps16_acts13",
+        "i427_g",
+        "beast_luke2"
+      ]
+    },
+    "related_claims": [
+      "MP-213",
+      "MP-216",
+      "MP-218"
+    ],
+    "reviewed_on": "2026-12-27"
   },
   {
     "id": "MP-218",
     "source_group": "messianic",
     "source_number": 218,
     "title": "Worldwide reach of Jesus' compassionate mission",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Worldwide reach of Jesus' compassionate mission.",
+    "source_claim_summary": "The catalogue infers worldwide compassion from Isaiah 42:1, 6 and cites the instruction to make disciples of all nations in Matthew 28:19–20.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -39526,23 +39661,156 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+28%3A19%2C+20&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The servant’s work has an expressly international horizon.",
+            "source_ids": [
+              "i42_is"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah predates the Gospel commission.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The stated task and audience leave the motive and individual identity open.",
+            "source_ids": [
+              "i42_heb",
+              "i42_isa"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Acts of care can be investigated, but the list supplies no threshold for worldwide compassion.",
+            "source_ids": [
+              "messianic",
+              "i2_mt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Paul confirms outreach without independently establishing Jesus’ motive.",
+            "source_ids": [
+              "i427_g",
+              "dc_matthew9"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The command specifies teaching and baptism. Compassion requires an additional inference.",
+            "source_ids": [
+              "i2_mt",
+              "dc_matthew9"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Crossing ethnic boundaries is compatible with ordinary missionary aims.",
+            "source_ids": [
+              "i2_mt",
+              "i427_g"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew knows the servant passage. Specific dependence of the final command on it remains uncertain.",
+            "source_ids": [
+              "i42_mt",
+              "i2_mt"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Verses 1 and 6 repeat material used in MP-213 and MP-217.",
+            "source_ids": [
+              "messianic",
+              "i42_is"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 42",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2042&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 28",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+28&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 9",
+          "url": "https://bible.usccb.org/bible/matthew/9"
+        },
+        {
+          "reference": "Galatians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+2&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 12",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2012&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah assigns justice and light to the servant’s work among nations. Matthew ends with Jesus commissioning eleven disciples to baptize and teach across national boundaries.",
+      "literary_historical_context": "The poem’s gentleness toward the vulnerable in verses 2–3 gives the compassion reading some basis. Matthew 12:15–21 links the servant directly to Jesus in a healing scene. The catalogue instead cites the closing scene in Galilee, where authority and instruction dominate.",
+      "original_language": "Hebrew mishpat in verse 1 concerns justice. Goyim in verses 1 and 6 identifies the nations in view. Neither term specifies the servant’s emotional motivation. The fragile reed and faint wick in verse 3 offer stronger grounds for inferring care.",
+      "interpretation": "Read narrowly, the claim concerns the breadth of Jesus’ concern. A universal invitation can express that concern even before anyone acts on it. If the claim instead concerns benefits actually delivered around the world, a command alone cannot establish that outcome.",
+      "empirical_verification": "Matthew 9:36 explicitly attributes compassion to Jesus when he sees distressed crowds. Matthew 28 supplies the international scope. Paul’s account in Galatians 2 confirms that some disciples crossed ethnic boundaries. Each passage supports a different part of the argument.",
+      "logical_analysis": "A person can commission worldwide teaching for several reasons. To infer compassion, the reader combines a motive from one scene with an audience from another. That synthesis is plausible within Matthew but supplies no separate test of the servant’s identity.",
+      "counterargument": "Matthew’s final instruction includes teaching everything Jesus commanded. Readers can therefore take his care for vulnerable people as part of what disciples should extend worldwide. This strengthens the ethical reading while leaving the extent of its implementation open.",
+      "conclusion": "The commission supports universal intent. Worldwide compassion is an inference from the wider Gospel and reuses the international scope already counted in MP-217.",
+      "key_findings": [
+        "Matthew 9 names compassion. Matthew 28 names the audience.",
+        "A mandate establishes an intention even when its outcome remains open."
+      ],
+      "open_questions": [
+        "What evidence would distinguish a worldwide concern from a worldwide teaching mandate alone?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i42_is",
+        "i42_heb",
+        "i42_isa",
+        "i2_scroll",
+        "i2_mt",
+        "dc_matthew9",
+        "i427_g",
+        "i42_mt"
+      ]
+    },
+    "related_claims": [
+      "MP-213",
+      "MP-217",
+      "MP-219"
+    ],
+    "reviewed_on": "2026-12-27"
   },
   {
     "id": "MP-219",
     "source_group": "messianic",
     "source_number": 219,
     "title": "Jesus restores sight",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus restores sight.",
+    "source_claim_summary": "The catalogue pairs the opening of blind eyes in Isaiah 42:7 with the testimony and confession of the man born blind in John 9:25–38.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -39556,16 +39824,135 @@
         "url": "https://www.biblegateway.com/passage/?search=John+9%3A25-38&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The servant receives a forward-looking task of restoration.",
+            "source_ids": [
+              "i42_is",
+              "i42_isa"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah scroll predates John’s account.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Opening eyes is concrete, but the paired release language leaves the intended form of restoration open.",
+            "source_ids": [
+              "i42_heb",
+              "i427_notes"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A physical change could be examined. The text gives no particular patient or occasion for a test.",
+            "source_ids": [
+              "i42_is",
+              "i427_j"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The parents and son appear within a single surviving account here.",
+            "source_ids": [
+              "i427_j",
+              "i427_comm"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The episode fits bodily sight closely. Its relation to the wider release of captives is unresolved.",
+            "source_ids": [
+              "i42_is",
+              "i427_j"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A verified cure of congenital blindness would be striking. The cause cannot be assessed independently here.",
+            "source_ids": [
+              "i427_j"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The light and sight sequence suggests a possible echo. John gives no explicit citation of Isaiah 42 here.",
+            "source_ids": [
+              "i42_is",
+              "i427_j"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue isolates sight from release and counts the adjacent light imagery separately.",
+            "source_ids": [
+              "messianic",
+              "i42_heb"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 42",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2042&version=NRSVUE"
+        },
+        {
+          "reference": "John 9",
+          "url": "https://www.biblegateway.com/passage/?search=John+9&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah joins opening eyes to bringing prisoners out of darkness. John narrates a man gaining sight for the first time in verses 1–7. The cited verses begin during questioning and end with his recognition of Jesus.",
+      "literary_historical_context": "Isaiah 42:16–22 complicates a purely medical reading. God guides blind people, the servant himself is called blind, and the people are described as trapped and plundered. In an exilic setting, restored perception and freedom belong together. Bodily healing remains possible within that picture.",
+      "original_language": "Hebrew lifqoaḥ means ‘to open’. Its object is blind eyes. A second infinitive, lehoṣiʾ, describes bringing captives out. The parallel gives the first image a setting without deciding whether every use of blindness in the chapter has the same sense.",
+      "interpretation": "John also works on two levels. The man can see before he can identify the person speaking to him in verses 35–37. His understanding develops through questioning. In verses 39–41 the dispute turns on the confidence of those who claim to see.",
+      "empirical_verification": "Within John, the parents confirm his identity and blindness from birth while declining to explain the cure. The man reports his experience. These are distinct voices preserved by one narrator. They give the story internal support without supplying separately transmitted evidence of the event or its cause.",
+      "logical_analysis": "The specific details that make the episode unusual, including blindness from birth and washing at Siloam, come from John. Isaiah supplies neither detail. Even granting the cure, an example of opening eyes would identify one part of the task without settling who fulfils the whole commission.",
+      "counterargument": "The sequence of light in Isaiah 42:6 and sight in verse 7 closely resembles Jesus’ declaration about light before the healing in John 9:5–7. A Christian reader can see a deliberate sign of the servant’s work. A sign can embody a wider promise without establishing a unique forecast of that episode.",
+      "conclusion": "John offers a close narrative parallel. The cited testimony cannot independently verify the cure, and Isaiah leaves the patient, occasion and agent of this particular episode unspecified.",
+      "key_findings": [
+        "John 9:1–7 narrates the healing. Verses 25–38 recount testimony and recognition.",
+        "Captivity in Isaiah and judgment in John give sight a second meaning in each context."
+      ],
+      "open_questions": [
+        "Is there an independent account of this particular man and the circumstances of his gaining sight?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i42_is",
+        "i42_heb",
+        "i42_isa",
+        "i2_scroll",
+        "i427_j",
+        "i427_notes",
+        "i427_comm"
+      ]
+    },
+    "related_claims": [
+      "MP-217",
+      "MP-218"
+    ],
+    "reviewed_on": "2026-12-27"
   },
   {
     "id": "MP-220",
