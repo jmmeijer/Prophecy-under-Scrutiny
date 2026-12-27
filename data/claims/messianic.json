@@ -38881,16 +38881,140 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+12%3A18-21&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The servant will carry justice beyond Israel.",
+            "source_ids": [
+              "i42_is",
+              "i42_isa"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll predates Matthew.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "A mission is defined, but the servant is unnamed in Hebrew and identified collectively in Greek.",
+            "source_ids": [
+              "i42_heb",
+              "i42_lxx"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Justice on earth has public implications without a stated deadline or threshold.",
+            "source_ids": [
+              "i42_is"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The account reports healings and withdrawal. Divine commissioning lacks separate confirmation here.",
+            "source_ids": [
+              "i42_mt"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The scene does not show justice established among the nations.",
+            "source_ids": [
+              "i42_mt",
+              "i42_is"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The full mission would be striking. The conduct actually adduced could fit other peaceful leaders.",
+            "source_ids": [
+              "i42_mt",
+              "i42_is"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Matthew expressly interprets the episode through Isaiah.",
+            "source_ids": [
+              "i42_mt"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The four entries reuse one poem and two cite the same quotation.",
+            "source_ids": [
+              "messianic",
+              "i42_mt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 42",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2042&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 41",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2041&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 12",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2012&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah presents a chosen servant empowered to bring justice to the nations. Matthew quotes the poem after Jesus leaves a dangerous confrontation, heals his followers and asks them to keep quiet.",
+      "literary_historical_context": "The promise addresses a community facing exile and restoration. Israel is the chosen servant in 41:8–9. The blind servant of 42:19 raises a real question about whether the effective servant in 42:1 embodies an ideal Israel or acts on its behalf.",
+      "original_language": "Hebrew ʿavdi means my servant. Greek Isaiah supplies Jacob and Israel where the Hebrew has no proper name. Matthew also leaves those names out. Mishpat, justice, recurs in verses 1, 3 and 4. No title meaning redeemer appears in this unit.",
+      "interpretation": "A representative could embody Israel’s calling. Matthew makes that identification through his account of Jesus. The wording varies across the three texts, so the Greek ending alone cannot establish the precise source of the whole quotation.",
+      "empirical_verification": "Matthew supplies evidence for how Christians read Isaiah. Withdrawal and cures illustrate the manner of the mission. They cannot establish its stated endpoint, justice on earth.",
+      "logical_analysis": "The quotation explains the narrative fit and cannot count again as an independent witness to the events. The next three entries divide up the same portrait.",
+      "counterargument": "The combination of Spirit, discretion, mercy and international scope gives the Christian reading more substance than any one trait. An inaugural fulfilment could anticipate a future completion. That leaves the completion open.",
+      "conclusion": "The passage anticipates a mission. Matthew identifies Jesus as its agent, while the full outcome remains unverified.",
+      "key_findings": [
+        "Greek Isaiah names Jacob and Israel where the Hebrew leaves the servant unnamed.",
+        "Matthew’s withdrawal scene illustrates restraint. The poem’s endpoint is justice on earth."
+      ],
+      "open_questions": [
+        "What evidence would distinguish a representative of Israel from Israel personified here?"
+      ],
+      "source_ids": [
+        "i42_is",
+        "i42_prev",
+        "i42_heb",
+        "i42_lxx",
+        "i42_mt",
+        "i42_greek",
+        "i42_isa",
+        "i42_beaton",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-214",
+      "MP-215",
+      "MP-216"
+    ],
+    "reviewed_on": "2026-12-27"
   },
   {
     "id": "MP-214",
@@ -38911,16 +39035,138 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+11%3A28-30&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The negative verbs describe how the servant will act.",
+            "source_ids": [
+              "i42_heb"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The servant poem predates the reported invitation.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Public restraint gives no unique test of inward humility.",
+            "source_ids": [
+              "i42_is",
+              "i42_gent"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Habitual intimidation could count against this reading, but ordinary public speech need not.",
+            "source_ids": [
+              "i42_is",
+              "i42_mt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew reports the claim and one compatible action within the same work.",
+            "source_ids": [
+              "i42_gent",
+              "i42_mt"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The invitation concerns a teacher’s character and yoke, leaving his street conduct unspecified.",
+            "source_ids": [
+              "i42_gent",
+              "i42_is"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Gentleness can characterize many teachers.",
+            "source_ids": [
+              "i42_gent"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew knows the poem. The origin of the earlier saying remains uncertain.",
+            "source_ids": [
+              "i42_mt",
+              "i42_gent"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The list selects a character trait while the next chapter already quotes the same verse.",
+            "source_ids": [
+              "messianic",
+              "i42_mt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 42",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2042&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 12",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2012&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 11",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2011&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah describes the servant’s voice in public. Jesus invites burdened people to learn from him and describes his disposition.",
+      "literary_historical_context": "The servant quietly pursues justice. Matthew 11 contrasts the burdens of listeners with the rest offered under a teacher’s yoke. Matthew 12 then shows a response to hostility.",
+      "original_language": "The Hebrew verbs concern crying out, raising the voice and being heard outside. Matthew 11:29 describes gentleness and humility of heart. Matthew 12:19 makes the connection more concrete by mentioning quarrelling.",
+      "interpretation": "Restraint under provocation can express humility. A person can also avoid publicity for safety, especially after a plot against their life.",
+      "empirical_verification": "The invitation is a reported self-description. The departure in Matthew 12 is an example of restraint, though one incident cannot establish a settled motive.",
+      "logical_analysis": "Quiet conduct can arise from several motives. A humble teacher can also speak forcefully. The two descriptions overlap without implying each other.",
+      "counterargument": "Reading the adjacent chapters together strengthens the characterization. A ban on all public teaching would misread the image. Even the more plausible reading leaves several possible teachers.",
+      "conclusion": "Matthew portrays a gentle teacher. Isaiah does not independently specify that teacher’s inner disposition.",
+      "key_findings": [
+        "Isaiah describes public conduct. Matthew 11 describes a disposition.",
+        "Matthew 12 offers a stronger example of restraint, though the threat also explains the departure."
+      ],
+      "open_questions": [
+        "Which conduct would discriminate humility from prudent withdrawal?"
+      ],
+      "source_ids": [
+        "i42_is",
+        "i42_heb",
+        "i42_mt",
+        "i42_gent",
+        "i42_beaton",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-213",
+      "MP-215",
+      "MP-216"
+    ],
+    "reviewed_on": "2026-12-27"
   },
   {
     "id": "MP-215",
@@ -38945,16 +39191,138 @@
         "url": "https://www.biblegateway.com/passage/?search=John+4%3A1-54&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The servant’s treatment of fragile things is prospective.",
+            "source_ids": [
+              "i42_is"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The reed and wick imagery predates both Gospels.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Neither image specifies a patient, community or particular cure.",
+            "source_ids": [
+              "i42_heb",
+              "i42_sam"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Cruelty would challenge the reading, but hopelessness has no defined threshold.",
+            "source_ids": [
+              "i42_is",
+              "messianic"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The narratives attest relief and belief without documenting the proposed emotional transition.",
+            "source_ids": [
+              "i42_sam",
+              "i42_mt"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Non-destruction of the fragile does not entail the claimed restoration of hope.",
+            "source_ids": [
+              "i42_heb",
+              "messianic"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Many acts of care could illustrate the metaphors.",
+            "source_ids": [
+              "i42_is"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew quotes Isaiah. John’s stories do not establish that John used this verse.",
+            "source_ids": [
+              "i42_mt",
+              "i42_sam"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Combining two different stories with the quotation already counted in MP-213 allows considerable selection.",
+            "source_ids": [
+              "messianic",
+              "i42_mt",
+              "i42_sam"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 42",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2042&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 12",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2012&version=NRSVUE"
+        },
+        {
+          "reference": "John 4",
+          "url": "https://www.biblegateway.com/passage/?search=John%204&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah’s servant spares a damaged reed and a fading wick. Matthew recounts cures. John describes an encounter at a well and the recovery of an official’s son.",
+      "literary_historical_context": "The poem associates care for fragile things with faithful justice. In John 4 the woman becomes a witness in her town. The second episode concerns a father afraid his child will die.",
+      "original_language": "Hebrew keḥah describes the dim wick in verse 3. The related verb yikhheh in verse 4 describes what the servant himself will avoid. He protects what is fading and does not fade himself.",
+      "interpretation": "Reading the images as people near despair is plausible. John gives no basis for diagnosing the woman as hopeless or ostracized from her marital history alone. The father’s urgent appeal offers a clearer example of vulnerability.",
+      "empirical_verification": "John reports the timing of the fever’s departure through the household’s testimony inside the story. Matthew gives a collective healing report. Neither measures prior despair or a subsequent change in hope.",
+      "logical_analysis": "Sparing something already damaged and restoring someone’s hope describe different outcomes. The catalogue moves between them without specifying how to test the change.",
+      "counterargument": "A cure can reasonably renew a parent’s hope. John also portrays new belief in two communities. Those are meaningful illustrations even if the poem never specifies these people or incidents.",
+      "conclusion": "The stories illustrate mercy. They do not establish a distinctive prediction about restoring hope to the hopeless.",
+      "key_findings": [
+        "The fading wick in verse 3 anticipates the servant’s own endurance in verse 4.",
+        "John describes belief and recovery without establishing prior hopelessness."
+      ],
+      "open_questions": [
+        "Whose prior despair and renewed hope can be documented in these accounts?"
+      ],
+      "source_ids": [
+        "i42_is",
+        "i42_heb",
+        "i42_mt",
+        "i42_sam",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-213",
+      "MP-214",
+      "MP-216"
+    ],
+    "reviewed_on": "2026-12-27"
   },
   {
     "id": "MP-216",
@@ -38975,16 +39343,139 @@
         "url": "https://www.biblegateway.com/passage/?search=John+12%3A20-26&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The poem anticipates a response beyond Israel.",
+            "source_ids": [
+              "i42_is"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Hebrew expectation predates John’s account.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The Hebrew specifies teaching but leaves the communities unnamed. The Greek shifts the object of hope.",
+            "source_ids": [
+              "i42_heb",
+              "i42_lxx"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Interest can be documented, but the expected scope and timing remain open.",
+            "source_ids": [
+              "i42_is"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John reports a request without independent confirmation of the visitors’ subsequent experience.",
+            "source_ids": [
+              "i42_gr"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "A few visitors ask to see Jesus. Their reception of teaching is left unstated.",
+            "source_ids": [
+              "i42_gr",
+              "i42_heb"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Visitors seeking a teacher at a festival need no exceptional explanation.",
+            "source_ids": [
+              "i42_gr"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John gives the request symbolic weight. Direct use of Isaiah 42:4 here is uncertain.",
+            "source_ids": [
+              "i42_gr",
+              "i42_john"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue treats a request to meet as collective expectation and separates the line from MP-213.",
+            "source_ids": [
+              "messianic",
+              "i42_gr",
+              "i42_is"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 42",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2042&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 12",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2012&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John%2012&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah ends with distant communities awaiting instruction. John describes some Greeks asking Philip for access to Jesus at a festival.",
+      "literary_historical_context": "The coastlands also appear as an audience for praise in Isaiah 42:10. In John the request introduces Jesus’ account of his approaching death and its fruit.",
+      "original_language": "Hebrew ʾiyyim denotes islands or coastlands. Letorato specifies his teaching as the object of expectation. Greek Isaiah and Matthew 12:21 instead pair ethnē, nations, with hope in his name.",
+      "interpretation": "A small group may represent a larger audience in the story. John 12:32 broadens the horizon to all people, giving the episode significance beyond a private request.",
+      "empirical_verification": "Philip and Andrew convey the request. The text proceeds to Jesus’ answer without identifying the Greeks as listeners or recording their response. An encounter remains possible.",
+      "logical_analysis": "Seeking an audience establishes interest at the level of the story. It does not show that whole communities awaited instruction. Even documented later reception would need to be distinguished from prior expectation.",
+      "counterargument": "The Greeks can function as the first sign of an international harvest, especially given the grain metaphor. That symbolic reading explains the scene’s placement while leaving the scale of the historical response unresolved.",
+      "conclusion": "The request fits a theme of wider interest. It falls short of documenting the expectation described in Isaiah.",
+      "key_findings": [
+        "The Hebrew focuses on instruction. Greek Isaiah and Matthew focus on a name.",
+        "John reports the request and leaves the visitors’ response open."
+      ],
+      "open_questions": [
+        "What independent evidence records communities awaiting this teaching before receiving it?"
+      ],
+      "source_ids": [
+        "i42_is",
+        "i42_heb",
+        "i42_lxx",
+        "i42_greek",
+        "i42_mt",
+        "i42_gr",
+        "i42_john",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-213",
+      "MP-214",
+      "MP-215"
+    ],
+    "reviewed_on": "2026-12-27"
   },
   {
     "id": "MP-217",

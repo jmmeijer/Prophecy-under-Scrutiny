@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-213",
+  "figures": [
+    {
+      "id": "mp213-servant-readings",
+      "section": "interpretation",
+      "type": "comparison",
+      "title": "Who is the servant, and what do the nations await?",
+      "caption": "Matthew introduces the passage as a quotation. Agreement in the closing line does not imply that every line follows the same Greek text.",
+      "description": "The Greek Isaiah names Israel explicitly. Matthew identifies Jesus through the story that introduces the quotation and shares the Greek ending.",
+      "source_ids": [
+        "i42_heb",
+        "i42_lxx",
+        "i42_mt",
+        "i42_greek"
+      ],
+      "columns": [
+        "Feature",
+        "Hebrew Isaiah 42:1–4",
+        "Greek Isaiah 42:1–4",
+        "Matthew 12:15–21"
+      ],
+      "rows": [
+        [
+          "Identity",
+          "Unnamed chosen servant",
+          "Jacob and Israel named",
+          "Jesus in the narrative, unnamed in the quotation"
+        ],
+        [
+          "Public conduct",
+          "No raised voice in the street",
+          "No shouting outside",
+          "Avoids quarrels and shouting"
+        ],
+        [
+          "Justice",
+          "Established on earth",
+          "Established on earth",
+          "Brought to victory"
+        ],
+        [
+          "Expectation",
+          "Coastlands await instruction",
+          "Nations hope in his name",
+          "Gentiles hope in his name"
+        ]
+      ]
+    }
+  ]
+}
