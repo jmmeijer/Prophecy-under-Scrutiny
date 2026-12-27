@@ -38926,6 +38926,7 @@
             ]
           },
           "F1": {
+            "status": "uncertain",
             "reason": "The account reports healings and withdrawal. Divine commissioning lacks separate confirmation here.",
             "source_ids": [
               "i42_mt"
@@ -39079,6 +39080,7 @@
             ]
           },
           "F1": {
+            "status": "uncertain",
             "reason": "Matthew reports the claim and one compatible action within the same work.",
             "source_ids": [
               "i42_gent",
@@ -39101,6 +39103,7 @@
             ]
           },
           "E2": {
+            "status": "uncertain",
             "reason": "Matthew knows the poem. The origin of the earlier saying remains uncertain.",
             "source_ids": [
               "i42_mt",
@@ -39233,6 +39236,7 @@
             ]
           },
           "F1": {
+            "status": "uncertain",
             "reason": "The narratives attest relief and belief without documenting the proposed emotional transition.",
             "source_ids": [
               "i42_sam",
@@ -39255,6 +39259,7 @@
             ]
           },
           "E2": {
+            "status": "uncertain",
             "reason": "Matthew quotes Isaiah. John’s stories do not establish that John used this verse.",
             "source_ids": [
               "i42_mt",
@@ -39382,6 +39387,7 @@
             ]
           },
           "F1": {
+            "status": "uncertain",
             "reason": "John reports a request without independent confirmation of the visitors’ subsequent experience.",
             "source_ids": [
               "i42_gr"
@@ -39403,6 +39409,7 @@
             ]
           },
           "E2": {
+            "status": "uncertain",
             "reason": "John gives the request symbolic weight. Direct use of Isaiah 42:4 here is uncertain.",
             "source_ids": [
               "i42_gr",
