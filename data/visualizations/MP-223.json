@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-223",
+  "figures": [
+    {
+      "id": "mp223-oath-judgment",
+      "section": "interpretation",
+      "type": "comparison",
+      "title": "Who receives homage, and who judges?",
+      "caption": "Romans 14:10 follows the NRSVUE main text. The alternative reading names Christ there. The quotation in verse 11 and the account given to God in verse 12 remain the same.",
+      "description": "Isaiah describes homage to YHWH. Paul uses that image in two settings. John and Romans 2 explain the Son’s judicial role more directly.",
+      "source_ids": [
+        "i43x_h45",
+        "ascetic_romans",
+        "i43x_p2",
+        "i2_j5",
+        "i43x_ro",
+        "i43x_rab"
+      ],
+      "columns": [
+        "Passage",
+        "Action",
+        "Who is involved?"
+      ],
+      "rows": [
+        [
+          "Isaiah 45:23",
+          "Bowing and swearing allegiance",
+          "Every knee bows to YHWH"
+        ],
+        [
+          "Romans 14:10–12",
+          "Answering for one’s conduct",
+          "Each person gives an account to God"
+        ],
+        [
+          "Philippians 2:9–11",
+          "Acknowledging lordship",
+          "Creation honours Jesus to the glory of the Father"
+        ],
+        [
+          "John 5:22–23",
+          "Entrusting judgment",
+          "The Father gives judgment to the Son"
+        ],
+        [
+          "Romans 2:16",
+          "Judging hidden thoughts",
+          "God judges through Jesus Christ"
+        ]
+      ]
+    }
+  ]
+}
