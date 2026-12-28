@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-232",
+  "figures": [
+    {
+      "id": "mp232-one-commission",
+      "section": "logical_analysis",
+      "type": "comparison",
+      "title": "How much evidence do four entries share?",
+      "caption": "MP-229 and MP-230 concern Israel. MP-231 and MP-232 describe a mission to the nations and its intended reach. A single commission can have several testable parts without supplying four independent successes.",
+      "description": "Follow each catalogue entry from its place in Isaiah 49:6 to the evidence offered. Acts 15 appears twice, and the light and salvation clauses describe the same international mission.",
+      "source_ids": [
+        "messianic",
+        "i49x_h49",
+        "ps22_birth_luke",
+        "i49b_j",
+        "ps16_acts13",
+        "i49x_a15",
+        "i49b_pew"
+      ],
+      "columns": [
+        "Claim",
+        "Role in Isaiah 49:6",
+        "What the cited evidence adds"
+      ],
+      "rows": [
+        [
+          "MP-229 · Restore Israel",
+          "The servant’s task for Jacob",
+          "Acts 3 anticipates restoration. Acts 15 invokes David’s fallen dwelling."
+        ],
+        [
+          "MP-230 · Save Israel",
+          "A reading of the benefit to Jacob",
+          "Simeon recognises the child in Luke 2. No second restoration event is described."
+        ],
+        [
+          "MP-231 · Light for Gentiles",
+          "The mission expands to the nations",
+          "John 8 describes Jesus. In Acts 13 the missionaries take up Isaiah’s commission."
+        ],
+        [
+          "MP-232 · Worldwide salvation",
+          "The intended reach of that light",
+          "Acts 15 returns to the same council as MP-229. Later population data confirm global spread."
+        ]
+      ]
+    }
+  ]
+}

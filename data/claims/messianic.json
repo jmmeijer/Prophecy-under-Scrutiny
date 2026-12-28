@@ -41626,7 +41626,7 @@
     "source_group": "messianic",
     "source_number": 230,
     "title": "Jesus brings deliverance to Israel",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus brings deliverance to Israel.",
+    "source_claim_summary": "The catalogue identifies Jesus as salvation for Israel by pairing Isaiah 49:6 with Simeon’s words over the infant in Luke 2:29–32.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -41640,23 +41640,165 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A29-32&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "overlapping_claims",
+        "selective_correspondence",
+        "retrospective_interpretation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The servant receives a forward-looking commission for Israel and beyond.",
+            "source_ids": [
+              "i49x_h49"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll predates Luke.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Israel is named, but a separate saving act beyond restoration is left unspecified.",
+            "source_ids": [
+              "i49x_h49",
+              "i427_i"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Communal return can be investigated. The alternative sense of forgiveness lacks a stated public test here.",
+            "source_ids": [
+              "i427_i",
+              "ps89roy_lk"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Paul and Luke attest the belief. Its claimed saving effect for Israel remains unverified.",
+            "source_ids": [
+              "i11_rm",
+              "ps22_birth_luke"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Simeon recognises the child and anticipates a divided response. He gives no account of a distinct completed deliverance.",
+            "source_ids": [
+              "ps22_birth_luke",
+              "i49x_h49"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Recognition in a religious proclamation can express hope without an exceptional outcome having occurred.",
+            "source_ids": [
+              "ps22_birth_luke"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Luke draws on the light imagery also found in Isaiah 42. The wording is evidence of interpretation, with no independent confirmation of the effect.",
+            "source_ids": [
+              "ps22_birth_luke",
+              "i42_is",
+              "i49b_tab"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The claim shares Israel’s restoration with MP-229 and Simeon’s speech with MP-217.",
+            "source_ids": [
+              "messianic",
+              "i49x_h49",
+              "ps22_birth_luke"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://mechon-mamre.org/p/pt/pt1049.htm"
+        },
+        {
+          "reference": "Luke 2",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+2&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+1&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 3",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+3&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 15",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+15&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 42",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2042&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah assigns the servant the recovery of Jacob’s tribes and then widens the mission to the nations. Simeon sees God’s salvation in the child he holds. He pairs revelation for Gentiles with glory for Israel.",
+      "literary_historical_context": "The servant bears Israel’s name in verse 3 and is commissioned to bring Jacob back in verses 5–6. The return and recovery of land pictured in verses 8–12 give that work a public dimension. Luke places Simeon among people awaiting Israel’s consolation. Anna speaks to others still hoping for Jerusalem’s redemption in Luke 2:38.",
+      "original_language": "Hebrew yeshuʿati means ‘my salvation’. God speaks of his own saving work. The verb lihyot means ‘to be’, rendered in the NET as the servant bringing deliverance. The phrase about salvation comes in the line extending the mission to the ends of the earth. The preceding line describes Israel’s restoration. The catalogue joins those lines to formulate a title for the servant.",
+      "interpretation": "Luke 2:30–32 gives a genuine basis for the Christian reading. The child embodies salvation prepared for all peoples, and Israel is explicitly included. Glory for Israel can express the honour of seeing its promises realised. It does not specify which changes in Israel’s circumstances have already occurred.",
+      "empirical_verification": "Romans 15:8–9 gives evidence outside Luke’s account that Christians understood Jesus as serving the circumcised and confirming ancestral promises. Luke 1:77 links salvation with forgiveness, and Acts 3:26 describes turning from wrongdoing. These establish how Jesus’ followers understood the benefit. The temple scene alone cannot demonstrate its extent among Israel’s people.",
+      "logical_analysis": "Two readings need different tests. If deliverance means Israel’s restoration, MP-229 already assesses the same outcome. If it means forgiveness, the list needs to show why that is the specific result Isaiah 49:6 predicts and how receipt of it could be verified. The change of wording alone adds no independent event.",
+      "counterargument": "A reader can understand Simeon’s recognition as the arrival of the person through whom salvation will come. His warning about opposition and divided responses in Luke 2:34–35 makes immediate acceptance by everyone an unfair requirement. This reading explains how the child can embody hope before the wider work unfolds.",
+      "conclusion": "Luke identifies the child with God’s salvation and includes Israel in its scope. The catalogue has not established a separate prediction fulfilled in addition to the restoration assessed in MP-229.",
+      "key_findings": [
+        "Simeon includes Israel while distinguishing its glory from the revelation given to Gentiles.",
+        "The catalogue uses the same song in MP-217 and draws twice on the restoration of Jacob in MP-229–230."
+      ],
+      "open_questions": [
+        "What outcome for Israel would establish MP-230 independently of MP-229?"
+      ],
+      "source_ids": [
+        "i49x_h49",
+        "ps22_birth_luke",
+        "ps89roy_lk",
+        "i49x_a3",
+        "i11_rm",
+        "i42_is",
+        "i427_i",
+        "i49b_net",
+        "i49b_tab",
+        "i49x_yod",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-217",
+      "MP-228",
+      "MP-229",
+      "MP-231",
+      "MP-232"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-231",
     "source_group": "messianic",
     "source_number": 231,
     "title": "Jesus illuminates the non-Jewish world",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus illuminates the non-Jewish world.",
+    "source_claim_summary": "The catalogue calls Jesus the light of the Gentiles, joining Jesus’ declaration in John 8:12 to the quotation of Isaiah 49:6 by Paul and Barnabas in Acts 13:47.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -41674,23 +41816,181 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+13%3A47&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "overlapping_claims",
+        "retrospective_interpretation",
+        "potential_self_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The servant’s mission expressly extends beyond Israel.",
+            "source_ids": [
+              "i49x_h49"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah predates the early Christian mission.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The audience is clear, but the light image can describe work shared by several agents.",
+            "source_ids": [
+              "i49x_h49",
+              "ps16_acts13",
+              "i49b_n"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Outreach is observable. No degree of illumination or deadline defines success.",
+            "source_ids": [
+              "i49x_h49",
+              "i49b_j"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Paul’s letters independently document the Gentile mission attributed to Christ’s work through the messengers.",
+            "source_ids": [
+              "i11_rm",
+              "i427_g"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Neither a self-description nor the missionaries’ application establishes Jesus as the uniquely intended servant.",
+            "source_ids": [
+              "i49b_j",
+              "ps16_acts13",
+              "i49x_h49"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A community committed to taking its message to outsiders can attract followers through ordinary preaching.",
+            "source_ids": [
+              "ps16_acts13",
+              "i11_rm"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Acts gives the scripture itself as a reason the missionaries undertake the work.",
+            "source_ids": [
+              "ps16_acts13",
+              "i49b_tab"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The list separates light from its purpose in MP-232 and reuses the motif from MP-217.",
+            "source_ids": [
+              "messianic",
+              "i49x_h49",
+              "i42_is"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://mechon-mamre.org/p/pt/pt1049.htm"
+        },
+        {
+          "reference": "John 8",
+          "url": "https://www.biblegateway.com/passage/?search=John+8&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 13",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+13&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 2",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+2&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+1&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 26",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+26&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 15",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+15&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+2&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 42",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2042&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Jesus describes himself as light for the world in John. In Acts, Paul and Barnabas use Isaiah to explain why they are taking their message to Gentiles. The two passages differ in both speaker and purpose.",
+      "literary_historical_context": "Isaiah 49:6 extends a task already directed toward Jacob. The servant is to benefit people beyond Israel. In Pisidian Antioch, Acts 13:44–49 places the quotation in a dispute over who will hear the message. The narrative reports Gentile rejoicing and regional spread immediately afterwards.",
+      "original_language": "The Hebrew expression leʾor goyim links light with nations, as in Isaiah 42:6. Isaiah addresses a singular servant. In Acts the quoted address remains singular, but the introduction says the Lord has commanded ‘us’. John’s wider term ‘world’ includes Gentiles without isolating them as the audience.",
+      "interpretation": "Read within Luke–Acts, the shift has a rationale. Simeon associates light with Jesus in Luke 2:32. Acts 1:8 commissions witnesses to travel widely. In Acts 26:23 Paul attributes the proclamation of light to the risen Messiah himself. Jesus and his messengers can participate in the same mission without occupying identical roles.",
+      "empirical_verification": "Galatians 2 records disputes about Gentile participation. Romans 15:18–19 is particularly relevant because Paul credits Christ with what happened through his own preaching. These letters independently support the existence of the outreach and Paul’s understanding of agency. They do not independently confirm the exact speech in Antioch.",
+      "logical_analysis": "The quotation is strong evidence that the author of Acts understood Isaiah as a mandate. A mandate can help produce the conduct later cited as its fulfilment. John provides a direct claim about Jesus, while Acts supplies the direct quotation. Combining the two still requires an argument for identifying Isaiah’s servant uniquely with Jesus.",
+      "counterargument": "Brian Tabb argues that the missionaries extend the servant’s work. Michael Lyons traces a precedent in Isaiah’s movement from one servant to a community of servants. This explains the plural application without displacing Jesus. It also shows why the quotation alone cannot single out one historical agent.",
+      "conclusion": "Outreach to Gentiles is well attested, and the shared mission reading makes good sense of Luke–Acts. The catalogue does not establish a uniquely identifying prediction fulfilled independently of the scriptural mandate.",
+      "key_findings": [
+        "John supplies Jesus’ self-description. Paul and Barnabas apply the explicit quotation to their own mission.",
+        "Paul’s letters support real Gentile outreach and show that he understood Christ to work through him."
+      ],
+      "open_questions": [
+        "What evidence would distinguish a uniquely predicted agent from participants consciously following the same commission?"
+      ],
+      "source_ids": [
+        "i49x_h49",
+        "i49b_j",
+        "ps16_acts13",
+        "ps22_birth_luke",
+        "ps68_acts",
+        "i49b_n",
+        "i11_rm",
+        "i427_g",
+        "i42_is",
+        "i427_i",
+        "i49b_tab",
+        "i49b_ly",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-217",
+      "MP-218",
+      "MP-229",
+      "MP-230",
+      "MP-232"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-232",
     "source_group": "messianic",
     "source_number": 232,
     "title": "Jesus' salvation extends across the world",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' salvation extends across the world.",
+    "source_claim_summary": "The catalogue treats the worldwide reach of salvation in Isaiah 49:6 as fulfilled in Jesus and cites the Jerusalem debate over Gentile inclusion in Acts 15:7–18.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -41704,16 +42004,171 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+15%3A7-18&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "overlapping_claims",
+        "selective_correspondence",
+        "potential_self_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The commission envisages salvation extending to distant peoples.",
+            "source_ids": [
+              "i49x_h49"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll predates Acts and Paul’s travels.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The geographic horizon is unusually broad, but the wording does not uniquely identify a movement or define the effect to be measured.",
+            "source_ids": [
+              "i49x_h49",
+              "i49b_net"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Geographical distribution is testable. A saving effect and a deadline are unspecified.",
+            "source_ids": [
+              "i49x_h49",
+              "i49b_pew"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Paul documents early expansion and demographic research independently confirms later global presence.",
+            "source_ids": [
+              "i11_rm",
+              "i49b_pew"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The council addresses inclusion. Geographic reach alone does not establish that the specific divine benefit was conferred.",
+            "source_ids": [
+              "i49x_a15",
+              "i49b_pew",
+              "i49x_h49"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Global spread is striking, but neither a fixed time horizon nor a suitable comparison class permits a reliable probability estimate.",
+            "source_ids": [
+              "i49x_h49",
+              "i49b_pew"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The actors cite Isaiah as a mandate and undertake deliberate expansion.",
+            "source_ids": [
+              "ps16_acts13",
+              "ps68_acts",
+              "i49b_tab"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same purpose clause completes MP-231 and the catalogue reuses James’s speech from MP-229.",
+            "source_ids": [
+              "messianic",
+              "i49x_h49",
+              "i49x_a15"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://mechon-mamre.org/p/pt/pt1049.htm"
+        },
+        {
+          "reference": "Acts 15",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+15&version=NRSVUE"
+        },
+        {
+          "reference": "Amos 9",
+          "url": "https://www.biblegateway.com/passage/?search=Amos+9&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 13",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+13&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+1&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+2&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 15",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+15&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 24",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+24&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah presents light for the nations as the means by which God’s salvation reaches distant peoples. Acts 15 asks whether Gentile converts must undergo circumcision and keep the law of Moses. The scope of eligibility and the geographical reach of the message are related but distinct.",
+      "literary_historical_context": "Isaiah 49:1 addresses distant peoples before verse 6 states the servant’s wider purpose. In Acts 15 Peter argues that Jewish and Gentile believers depend on the same grace. Paul and Barnabas report their mission. James appeals to the rebuilding of David’s fallen dwelling to explain Gentile inclusion.",
+      "original_language": "The Hebrew ʿad qetseh haʾarets expresses distance to the earth’s extremity. It need not mean that every individual will be saved. The final phrase gives the horizon of the preceding light image. The NET translation stresses the servant bringing deliverance, while the NRSVUE foregrounds the reach of God’s salvation.",
+      "interpretation": "James’s main quotation follows Amos 9:11–12 in a form close to the Greek tradition. The Hebrew describes possession of the remnant of Edom. Acts speaks of other peoples seeking the Lord. As Glenny argues, Davidic restoration can supply the basis for admitting Gentiles as Gentiles. Acts 13:47 offers a more direct appeal to Isaiah 49:6 than the catalogue’s Acts 15 citation.",
+      "empirical_verification": "Galatians 2 confirms Gentile participation. Romans 15:18–24 distinguishes Paul’s reported work as far as Illyricum from his planned journey to Spain. For the later outcome, Pew Research Center estimates about 2.3 billion Christians in 2020 across all six of its world regions. That is substantial independent evidence of global diffusion. Religious affiliation cannot measure whether people received divine salvation.",
+      "logical_analysis": "A modest claim about worldwide presence passes a geographical test. An argument for predictive fulfilment must also explain why Isaiah’s commission identifies this movement and whether worldwide presence adequately represents the promised benefit. The two questions persist even if every region has Christian communities.",
+      "counterargument": "The strongest Christian case understands the promise as making salvation available across ethnic boundaries. Luke 24:47 and Acts 1:8 give that mission a programme, Acts 15 removes a barrier, and later history shows extraordinary reach. A programme can succeed through sustained effort. Its success is historically significant while remaining partly dependent on the directive that inspired it.",
+      "conclusion": "The international spread of Christianity is demonstrable. Acts 15 supports inclusion, and later evidence supports geographic reach. Establishing divine salvation through Jesus as a distinct, independently predicted outcome requires a further step.",
+      "key_findings": [
+        "Acts 15 addresses who may participate. Later demographic evidence addresses where Christianity spread.",
+        "MP-231 names the means and MP-232 its intended reach. The same mission supplies evidence for both."
+      ],
+      "open_questions": [
+        "What observable outcome beyond worldwide Christian affiliation would establish the saving effect claimed here?"
+      ],
+      "source_ids": [
+        "i49x_h49",
+        "i49x_a15",
+        "i49x_am",
+        "ps16_acts13",
+        "ps68_acts",
+        "i427_g",
+        "i11_rm",
+        "ps22_luke24",
+        "i427_i",
+        "i49b_net",
+        "i49x_gl",
+        "i49b_tab",
+        "i49b_pew",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-217",
+      "MP-218",
+      "MP-229",
+      "MP-230",
+      "MP-231"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-233",
