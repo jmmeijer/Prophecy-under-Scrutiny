@@ -39959,7 +39959,7 @@
     "source_group": "messianic",
     "source_number": 220,
     "title": "Salvation exclusively through Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Salvation exclusively through Jesus.",
+    "source_claim_summary": "The catalogue pairs YHWH’s exclusive claim to save in Isaiah 43:11 with Peter’s declaration that salvation is available only in Jesus’ name in Acts 4:12.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -39973,23 +39973,145 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+4%3A12&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "YHWH identifies himself and appeals to rescue already experienced.",
+            "source_ids": [
+              "i43x_h43"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll places the passage before Acts.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No future individual, occasion or means of recognition is specified.",
+            "source_ids": [
+              "i43x_h43"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The verse gives no test that could distinguish a future claimant from another agent of rescue.",
+            "source_ids": [
+              "i43x_h43",
+              "i43x_jud"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Acts reports a healing. Exclusive saving efficacy cannot be established from the case.",
+            "source_ids": [
+              "ps118_acts"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The declaration in Acts concerns the name given to humanity. Isaiah supplies no forecast of that naming.",
+            "source_ids": [
+              "ps118_acts",
+              "i43x_h43"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Applying deliverance language to a divinely appointed agent has biblical precedents.",
+            "source_ids": [
+              "i43x_jud"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Acts quotes the rejected stone in verse 11. Direct use of Isaiah 43:11 in verse 12 remains uncertain.",
+            "source_ids": [
+              "ps118_acts",
+              "i43x_h43"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue reuses exclusive divine salvation in the adjacent Isaiah 45 argument.",
+            "source_ids": [
+              "messianic",
+              "i43x_h45",
+              "i43x_h43"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 43",
+          "url": "https://mechon-mamre.org/p/pt/pt1043.htm"
+        },
+        {
+          "reference": "Acts 4",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+4&version=NRSVUE"
+        },
+        {
+          "reference": "Judges 3",
+          "url": "https://mechon-mamre.org/p/pt/pt0703.htm"
+        },
+        {
+          "reference": "Isaiah 45",
+          "url": "https://mechon-mamre.org/p/pt/pt1045.htm"
+        }
+      ],
+      "text_summary": "Isaiah asks Israel to testify to who has saved it. Acts presents Peter answering a council’s question about the power or name by which a man was healed. He moves from that individual case to a claim about salvation for everyone.",
+      "literary_historical_context": "In Isaiah 43:8–13 the nations are invited to produce witnesses. Israel is YHWH’s witness because it has experienced deliverance. Verse 12 looks back to what YHWH announced and did. The later promise concerning Babylon in verse 14 illustrates the kind of rescue in view.",
+      "original_language": "The emphatic Hebrew ʾanokhi ʾanokhi introduces YHWH’s self-identification. Moshiaʿ means a saviour or deliverer. Judges 3:9 and 15 uses the same noun for Othniel and Ehud, both raised up by YHWH. English translations can obscure the connection by switching between ‘saviour’ and ‘deliverer’.",
+      "interpretation": "The comparison with Judges matters because the biblical writers can credit God with rescue while naming a human agent. Isaiah excludes a rival deity. In Acts 4:10–12 God raises Jesus and gives humanity one saving name. That formulation leaves room for a distinction between the source of salvation and the means God provides.",
+      "empirical_verification": "Acts reports a healed man standing with the apostles and opponents who concede a striking sign in verses 14–16. Even accepting that report, one recovery cannot establish that no other route to salvation exists. The opponents’ remarks also reach us through the same narrator.",
+      "logical_analysis": "The parallel can support an argument about how early Christians understood Jesus. It becomes circular as proof of prediction if one first assumes that every declaration by YHWH describes Jesus, then counts that identification as evidence that Isaiah predicted him. The short catalogue entry supplies no separate argument for that step.",
+      "counterargument": "The strongest Christian case rests on the exclusivity of both statements. Acts gives Jesus a unique place quite unlike the succession of local rescuers in Judges. A reader may see Jesus as sharing the divine identity. Even granting that reading, Isaiah 43:11 remains a declaration about its speaker, with no future identification event specified.",
+      "conclusion": "Acts makes an exclusive claim about Jesus. Isaiah’s assertion about YHWH supplies a theological parallel but no independent prediction of Jesus’ identity.",
+      "key_findings": [
+        "Judges applies the same Hebrew term to two human deliverers appointed by YHWH.",
+        "The exclusivity of Acts 4:12 goes beyond the claim that one man was healed."
+      ],
+      "open_questions": [
+        "What in Isaiah 43:11 would tell a reader in advance to expect a future bearer of the saving name?"
+      ],
+      "source_ids": [
+        "i43x_h43",
+        "ps118_acts",
+        "i43x_jud",
+        "i43x_h45",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-217",
+      "MP-222"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-221",
     "source_group": "messianic",
     "source_number": 221,
     "title": "Jesus sends the divine Spirit",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus sends the divine Spirit.",
+    "source_claim_summary": "The catalogue reads YHWH’s promise to pour out his Spirit on Israel’s descendants as a prediction that Jesus would send the Spirit to his disciples.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -40003,23 +40125,156 @@
         "url": "https://www.biblegateway.com/passage/?search=John+16%3A7%2C+13&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "God promises renewal for Jacob’s descendants.",
+            "source_ids": [
+              "i43x_h44"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The promise predates the Christian accounts.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The recipients and gift are specified. The timing and proposed intermediary remain open.",
+            "source_ids": [
+              "i43x_h44"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Allegiance to Israel can be observed, but no threshold or deadline defines the promised renewal.",
+            "source_ids": [
+              "i43x_h44"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Paul attests an experience understood as reception of the Spirit. Its divine cause remains uncertain.",
+            "source_ids": [
+              "i43x_ga",
+              "final_john20"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "A gift to disciples fits part of the promise. Its relation to the renewal of Jacob’s descendants requires interpretation.",
+            "source_ids": [
+              "i43x_h44",
+              "final_john20"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "The breadth of the original promise makes the distinctiveness of this particular experience difficult to assess.",
+            "source_ids": [
+              "i43x_h44",
+              "i43x_ga"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Acts explicitly uses Joel. Specific dependence of John’s promise on Isaiah 44 remains unclear.",
+            "source_ids": [
+              "ps110_acts",
+              "i43x_j16"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The pairing selects the shared gift without a prior rule for identifying the sender and recipients.",
+            "source_ids": [
+              "messianic",
+              "i43x_h44",
+              "i43x_j16"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 44",
+          "url": "https://mechon-mamre.org/p/pt/pt1044.htm"
+        },
+        {
+          "reference": "John 16",
+          "url": "https://bible.usccb.org/bible/john/16"
+        },
+        {
+          "reference": "John 14",
+          "url": "https://bible.usccb.org/bible/john/14"
+        },
+        {
+          "reference": "John 20",
+          "url": "https://bible.usccb.org/bible/john/20"
+        },
+        {
+          "reference": "Acts 2",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+2&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 3",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+3&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah promises water for dry land and God’s Spirit for the descendants of Jacob. John 16:7 promises the Advocate after Jesus leaves. Verse 13 describes how the Spirit will guide the disciples.",
+      "literary_historical_context": "Isaiah 44:1–5 addresses Jacob and Israel by name. Their descendants flourish like growth beside flowing water. Verse 5 pictures people declaring allegiance to YHWH and identifying with Israel. Renewal across generations gives the promise its shape.",
+      "original_language": "The Hebrew pairs ruḥi, ‘my spirit’, with ‘my blessing’ and zarʿekha, ‘your offspring’, with ‘your descendants’. The first person belongs to the God who formed Jacob in verse 2. In John 16 the speaker is Jesus and the immediate audience is the grieving disciples.",
+      "interpretation": "John 14:16, 26 presents the Father giving the Advocate at Jesus’ request and sending the Spirit in his name. In John 16:7 Jesus sends the Advocate. John can describe one gift from both perspectives. Isaiah leaves the role of an intermediary unspecified.",
+      "empirical_verification": "The cited farewell speech is itself a promise. John 20:21–22 goes further by depicting Jesus breathing on the disciples. Acts 2:16–21 explicitly invokes Joel at Pentecost, and verse 33 describes Jesus receiving the promised Spirit from the Father and pouring it out. Paul independently appeals to what the Galatians experienced in Galatians 3:2–5. His letter supports early belief in reception of the Spirit, while leaving its supernatural cause beyond independent verification.",
+      "logical_analysis": "The disciples could belong to the people addressed in Isaiah. Membership alone cannot establish that their experience fulfils the collective promise. The argument must explain why this group and occasion represent the renewal of Jacob’s descendants and how the earlier passage identifies Jesus as sender.",
+      "counterargument": "A Christian reading can see the disciples as the beginning of Israel’s renewal, later extended to Gentiles. Acts 2:33 supplies a mechanism for mediation, and Galatians 3:14 links Gentile participation to Abraham’s blessing. This is a coherent reading across several texts. The catalogue’s two verses in John leave those connections unstated.",
+      "conclusion": "Isaiah genuinely promises a future gift. John identifies Jesus as sender, while the link to Isaiah’s particular recipients and the identification of Jesus in advance remain unestablished.",
+      "key_findings": [
+        "John 16 promises the gift. John 20 depicts Jesus giving it.",
+        "Acts 2 identifies Joel as the prophetic explanation for Pentecost and describes Jesus as receiving and pouring out the Spirit."
+      ],
+      "open_questions": [
+        "What would distinguish fulfilment of Isaiah’s collective promise from another experience of the Spirit within Israel?"
+      ],
+      "source_ids": [
+        "i43x_h44",
+        "i43x_j16",
+        "i43x_j14",
+        "final_john20",
+        "ps110_acts",
+        "i43x_ga",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-220",
+      "MP-222"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-222",
     "source_group": "messianic",
     "source_number": 222,
     "title": "Jesus as sovereign and deliverer",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus as sovereign and deliverer.",
+    "source_claim_summary": "The catalogue connects Isaiah 45:21–25 with the titles Lord and Saviour applied to Jesus in Philippians 3:20 and Titus 2:13.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -40037,23 +40292,151 @@
         "url": "https://www.biblegateway.com/passage/?search=Titus+2%3A13&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oath looks forward to universal homage, though the saving title itself describes YHWH in the present.",
+            "source_ids": [
+              "i43x_h45"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah text predates the letters.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The scope is universal. The oath names no future human recipient of homage.",
+            "source_ids": [
+              "i43x_h45"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "The response has a stated scope but no deadline or agreed way to observe its cosmic extension.",
+            "source_ids": [
+              "i43x_h45",
+              "i43x_p2"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Both cited passages express expectation without documenting the universal event.",
+            "source_ids": [
+              "i43x_p3",
+              "i43x_ti"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The titles match Christian usage. The bowing and acknowledgement of all are not shown.",
+            "source_ids": [
+              "i43x_h45",
+              "i43x_p3",
+              "i43x_ti"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Writers using Israel’s scriptures have a ready source for these titles and images.",
+            "source_ids": [
+              "i43x_h45",
+              "i43x_p2",
+              "i43x_rab"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The most specific correspondence draws directly on Isaiah’s wording. The cited titles alone cannot supply an independent event.",
+            "source_ids": [
+              "i43x_p2",
+              "i43x_rab",
+              "i43x_p3"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same oath underlies MP-223, and exclusive salvation recurs in MP-220.",
+            "source_ids": [
+              "messianic",
+              "i43x_h45"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 45",
+          "url": "https://mechon-mamre.org/p/pt/pt1045.htm"
+        },
+        {
+          "reference": "Philippians 3",
+          "url": "https://www.biblegateway.com/passage/?search=Philippians+3&version=NRSVUE"
+        },
+        {
+          "reference": "Titus 2",
+          "url": "https://bible.usccb.org/bible/titus/2"
+        },
+        {
+          "reference": "Philippians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Philippians+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "YHWH summons the ends of the earth to seek salvation and swears that all will acknowledge him. Philippians describes believers awaiting Jesus as Lord and Saviour. Titus looks forward to a glorious appearance.",
+      "literary_historical_context": "Isaiah 45:1 names Cyrus as YHWH’s anointed. Verses 4–6 distinguish the ruler called by name from the God who calls him. In verses 20–25 the audience widens to survivors from the nations. The contrast is between powerless idols and the God who can save. Cyrus is neither the speaker nor the recipient of universal homage.",
+      "original_language": "Isaiah 45:21 describes YHWH as a righteous God and saviour. In Titus 2:13 the NET translators argue that one Greek article governs both personal titles, making Jesus the referent of both God and Saviour. The USCCB also records a translation distinguishing God from Jesus. Granting the single-referent reading gives the claim its strongest form.",
+      "interpretation": "Philippians 2:9–11 provides a much closer parallel than the cited 3:20. The knees and tongues of Isaiah 45:23 reappear as creation acknowledges Jesus as Lord, to the Father’s glory. Magnus Rabel argues that this homage can include reluctant submission. Universal acknowledgement therefore need not entail salvation for everyone.",
+      "empirical_verification": "Philippians 3:20–21 describes an expectation that Jesus will transform believers’ bodies. Titus 2:11–14 distinguishes grace already manifested from the appearance still awaited. Both attest how Christians understood Jesus. Neither reports the nations universally acknowledging him.",
+      "logical_analysis": "An author’s application of divine language to Jesus is evidence for that author’s theology. To use it as independent evidence of prediction requires showing how Isaiah identifies Jesus before the later application and what happened to satisfy the oath. Repeating the titles answers neither question.",
+      "counterargument": "The combination of monotheism in Isaiah, divine titles in Titus and cosmic homage in Philippians makes a substantial case that early Christians placed Jesus within the worship due to God. A reading based on exaltation can also point to God bestowing the name in Philippians 2:9. Either way, the argument for Jesus’ status is stronger than the argument for a completed prediction.",
+      "conclusion": "Isaiah anticipates universal acknowledgement of YHWH. Christian texts apply that imagery to Jesus and express an expectation whose universal scope remains undemonstrated.",
+      "key_findings": [
+        "Philippians 2 echoes Isaiah’s oath more closely than the catalogue’s Philippians 3 citation.",
+        "Even reading Titus as calling Jesus God leaves the fulfilment of the oath a separate question."
+      ],
+      "open_questions": [
+        "What evidence would demonstrate the universal acknowledgement anticipated in Isaiah 45:23?"
+      ],
+      "source_ids": [
+        "i43x_h45",
+        "i43x_p3",
+        "i43x_ti",
+        "i43x_p2",
+        "i43x_net",
+        "i43x_rab",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-220",
+      "MP-223"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-223",
     "source_group": "messianic",
     "source_number": 223,
     "title": "Jesus exercises judgment",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus exercises judgment.",
+    "source_claim_summary": "The catalogue treats the universal bowing in Isaiah 45:23 as a prediction that Jesus would judge, citing John 5:22 and Romans 14:11.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -40071,16 +40454,155 @@
         "url": "https://www.biblegateway.com/passage/?search=Romans+14%3A11&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "conflation_of_passages",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "textual_variant"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oath anticipates a universal response in a setting of vindication and shame.",
+            "source_ids": [
+              "i43x_h45",
+              "i43x_rab"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah’s oath predates Paul and John.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The speaker specifies homage to himself without identifying a future judicial appointee.",
+            "source_ids": [
+              "i43x_h45"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Universal accountability has no stated date and the delegation of authority has no separate public test here.",
+            "source_ids": [
+              "i43x_h45",
+              "i2_j5"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The attribution of authority is attested. The divine act of conferring it is not independently observable.",
+            "source_ids": [
+              "i2_j5",
+              "i43x_ro"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Judicial authority in John and accountability in Romans do not show every knee bowing.",
+            "source_ids": [
+              "i43x_h45",
+              "i2_j5",
+              "ascetic_romans"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Linking universal homage with judgment is a natural reading of the surrounding judicial scene.",
+            "source_ids": [
+              "i43x_h45",
+              "i43x_rab"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Romans explicitly quotes the earlier text as the basis of its exhortation.",
+            "source_ids": [
+              "ascetic_romans",
+              "i43x_h45"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The list extracts verse 23 from MP-222 and supplies the judge’s identity from another book.",
+            "source_ids": [
+              "messianic",
+              "i2_j5",
+              "i43x_h45"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 45",
+          "url": "https://mechon-mamre.org/p/pt/pt1045.htm"
+        },
+        {
+          "reference": "John 5",
+          "url": "https://www.biblegateway.com/passage/?search=John+5&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 14",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+14&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 2",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+2&version=NRSVUE"
+        },
+        {
+          "reference": "2 Corinthians 5",
+          "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+5&version=NRSVUE"
+        },
+        {
+          "reference": "Philippians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Philippians+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah records YHWH’s oath that every knee will bow to him. John describes the Father entrusting judgment to the Son. In Romans, Paul cites the oath to challenge believers who judge one another.",
+      "literary_historical_context": "Isaiah 45:20–25 has a judicial setting. The nations must present their case. Opponents face shame while Israel receives vindication. This context makes a judgment reading plausible. Verse 23 itself describes the response of those who bow and swear allegiance. It supplies no account of a judge receiving authority.",
+      "original_language": "Hebrew li means ‘to me’, referring to the speaker YHWH. Tishshavaʿ describes swearing an oath. Romans 14:11 uses the language of acknowledgement before God. At verse 10 the NRSVUE prints God’s judgment seat and records Christ as a variant. Verse 11 names God in the quotation. Verse 12 has a separate variant. The NRSVUE states that each person is accountable and footnotes the addition ‘to God’. The NET includes those words in its main text. Neither variant changes the quotation itself.",
+      "interpretation": "Paul has just called Christ Lord of the dead and the living in Romans 14:9. Romans 2:16 describes God judging through Jesus, and 2 Corinthians 5:10 speaks of Christ’s judgment seat. These passages make a mediated judgment reading possible even with ‘God’ in Romans 14:10. John 5:22–23 adds the claim that the Son should receive honour equal to the Father’s.",
+      "empirical_verification": "The letters and Gospel establish that Christians attributed judicial authority to Jesus. Romans 14 anticipates an accounting that includes Paul himself. John 5:28–29 likewise anticipates a future resurrection. Neither passage reports the completion of that universal judgment.",
+      "logical_analysis": "The catalogue combines three propositions. Isaiah predicts homage to YHWH. Romans invokes it to explain accountability. John assigns judgment to the Son. A reader can connect them, but the person receiving homage and the person administering judgment are distinct roles until a further argument connects them.",
+      "counterargument": "The strongest case combines John’s equal honour with Philippians 2:9–11, where the Isaiah imagery centres on Jesus. This gives the connection more substance than a shared title alone. Accepting that theological synthesis still leaves open whether the oath independently predicted the appointment of Jesus as judge.",
+      "conclusion": "Judgment belongs to the context of Isaiah’s oath, and Christian sources clearly assign judgment to Jesus. The catalogue counts a later explanation of how God judges as though Isaiah had specified that arrangement in advance.",
+      "key_findings": [
+        "The variant in Romans 14:10 does not affect the wording of Isaiah’s oath in verse 11.",
+        "Romans 2:16 explicitly explains how Paul can speak of God judging through Christ."
+      ],
+      "open_questions": [
+        "What in Isaiah 45:23 identifies the recipient of homage as a future judge commissioned by another?"
+      ],
+      "source_ids": [
+        "i43x_h45",
+        "i2_j5",
+        "ascetic_romans",
+        "i43x_ro",
+        "i43x_co",
+        "i43x_p2",
+        "i43x_rab",
+        "messianic",
+        "i2_scroll",
+        "i43x_romnet"
+      ]
+    },
+    "related_claims": [
+      "MP-222",
+      "MP-220"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-224",
