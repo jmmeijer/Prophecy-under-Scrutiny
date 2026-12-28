@@ -7,7 +7,7 @@
       "section": "interpretation",
       "type": "comparison",
       "title": "Who receives homage, and who judges?",
-      "caption": "Romans 14:10 follows the NRSVUE main text. The alternative reading names Christ there. The quotation in verse 11 and the account given to God in verse 12 remain the same.",
+      "caption": "Romans 14 has two separate variants. In verse 10 the NRSVUE reads God’s judgment seat and footnotes Christ. In verse 12 it footnotes ‘to God’, which the NET includes. Verse 11 names God in both translations.",
       "description": "Isaiah describes homage to YHWH. Paul uses that image in two settings. John and Romans 2 explain the Son’s judicial role more directly.",
       "source_ids": [
         "i43x_h45",
@@ -15,7 +15,8 @@
         "i43x_p2",
         "i2_j5",
         "i43x_ro",
-        "i43x_rab"
+        "i43x_rab",
+        "i43x_romnet"
       ],
       "columns": [
         "Passage",
@@ -31,7 +32,7 @@
         [
           "Romans 14:10–12",
           "Answering for one’s conduct",
-          "Each person gives an account to God"
+          "Every tongue praises God and each person is accountable"
         ],
         [
           "Philippians 2:9–11",
