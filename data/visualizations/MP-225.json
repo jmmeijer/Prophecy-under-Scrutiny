@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-225",
+  "figures": [
+    {
+      "id": "mp225-first-last",
+      "section": "interpretation",
+      "type": "comparison",
+      "title": "Who speaks in Revelation 1?",
+      "caption": "The catalogue stops at verse 17. Verse 18 identifies the speaker through his death and renewed life. Revelation 2:8 repeats that combination.",
+      "description": "Compare the explicit identification in verse 8 with the clues in verses 17–18. The final row shows how the titles converge later in the book.",
+      "source_ids": [
+        "i46x_h48",
+        "ps89roy_rev1",
+        "i46x_r2",
+        "i46x_r22",
+        "i46x_bau"
+      ],
+      "columns": [
+        "Passage",
+        "Title",
+        "Speaker or identifying clue"
+      ],
+      "rows": [
+        [
+          "Isaiah 48:12–13",
+          "First and Last",
+          "The creator addresses Israel"
+        ],
+        [
+          "Revelation 1:8",
+          "Alpha and Omega",
+          "The Lord God, the Almighty"
+        ],
+        [
+          "Revelation 1:17–18",
+          "First and Last",
+          "The living one who died"
+        ],
+        [
+          "Revelation 2:8",
+          "First and Last",
+          "The one who died and came to life"
+        ],
+        [
+          "Revelation 22:12–16",
+          "Both titles plus Beginning and End",
+          "Bauckham reads Christ as speaker. Jesus names himself in verse 16."
+        ]
+      ]
+    }
+  ]
+}
