@@ -42177,7 +42177,7 @@
     "source_group": "messianic",
     "source_number": 233,
     "title": "Jesus rejected by his own nation",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus rejected by his own nation.",
+    "source_claim_summary": "The catalogue describes the servant as despised by the nation. It cites John’s prologue, an accusation against Jesus and the demand for his crucifixion to identify that nation with Jesus’ own people.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -42199,23 +42199,164 @@
         "url": "https://www.biblegateway.com/passage/?search=John+19%3A14-15&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "scope_expansion",
+        "selective_correspondence",
+        "retrospective_interpretation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The oracle promises a reversal. Whether the opening description itself predicts a future rejection is uncertain.",
+            "source_ids": [
+              "i49x_h49",
+              "i427_i"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll predates John.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The hostile group is ambiguous and no individual is named as its target.",
+            "source_ids": [
+              "i50x_net49",
+              "i49x_h49"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The catalogue gives no threshold for treating opposition by some as rejection by a nation.",
+            "source_ids": [
+              "messianic",
+              "pass_j19"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Opposition is credible, but the national attribution exceeds the evidence for particular groups.",
+            "source_ids": [
+              "i50x_rom",
+              "i49b_j",
+              "pass_j19"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The examples do not identify the nation in Isaiah or document the promised royal homage.",
+            "source_ids": [
+              "i49x_h49",
+              "pass_j19"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A disputed religious teacher can encounter opposition from local authorities.",
+            "source_ids": [
+              "i49b_j",
+              "pass_j19"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John presents a sustained rejection theme. Direct dependence on this verse remains unclear.",
+            "source_ids": [
+              "ps69_john1",
+              "i49x_h49"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "All three citations come from John and select opposition while omitting the reversal.",
+            "source_ids": [
+              "messianic",
+              "ps69_john1",
+              "i49b_j",
+              "pass_j19"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://mechon-mamre.org/p/pt/pt1049.htm"
+        },
+        {
+          "reference": "John 1",
+          "url": "https://www.biblegateway.com/passage/?search=John+1&version=NRSVUE"
+        },
+        {
+          "reference": "John 8",
+          "url": "https://www.biblegateway.com/passage/?search=John+8&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 11",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+11&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah addresses someone held in contempt and serving rulers. The promised reversal comes when kings rise and princes bow. John describes rejection by Jesus’ own people, then gives scenes of opposition and acceptance.",
+      "literary_historical_context": "The servant bears Israel’s name in verse 3 and works for Israel’s restoration in verses 5–6. The address in verse 7 widens the scene to rulers responding to God’s choice. An individual facing rejection at home is possible. The humiliation of Israel among foreign powers also makes sense of the international setting.",
+      "original_language": "Hebrew goy is singular and has no possessive meaning ‘his own’. The KJV renders it as the nation. The NET notes explain why some translators read it collectively or adopt a plural in light of the surrounding rulers. They also distinguish a Qumran reading behind the first description of contempt from a change of vocalisation in the next phrase. Neither decision identifies the nation as the servant’s compatriots.",
+      "interpretation": "John 1:11 moves from what belongs to the Word to the people who fail to receive him. Verse 12 immediately acknowledges those who do receive him. John 8:48–49 records an insult in a dispute. John 19:15 specifically assigns the answer about Caesar to the chief priests. These scenes illustrate the prologue’s theme, with different speakers and settings.",
+      "empirical_verification": "Paul acknowledges opposition while identifying himself as an Israelite in Romans 11:1–5. He rejects the inference that God has abandoned Israel. This supplies evidence outside John for a mixed response. Neither writer gives a count of the population or a mandate to attribute the conduct of particular leaders to all Jews.",
+      "logical_analysis": "The direction of the prediction matters. The verse introduces its addressee through his low status and explicitly looks ahead to recognition by rulers. Evidence of rejection alone tests only the opening description. The cited scenes leave the promised reversal unexamined.",
+      "counterargument": "A Christian reader can understand the leaders as representing the nation in John’s drama without requiring every Israelite to reject Jesus. That is a stronger reading than a claim of unanimous rejection. It still needs a reason to identify the people in Isaiah with those representatives and an account of the royal response.",
+      "conclusion": "John portrays serious opposition to Jesus. Isaiah’s wording leaves the identity of those showing contempt open, and the catalogue omits the future reversal that gives the verse its point.",
+      "key_findings": [
+        "The singular Hebrew noun does not specify the servant’s own nation.",
+        "The clearest future action in the verse is honour shown by rulers."
+      ],
+      "open_questions": [
+        "What identifies the people showing contempt, and which events would establish the promised response of kings and princes?"
+      ],
+      "source_ids": [
+        "i49x_h49",
+        "ps69_john1",
+        "i49b_j",
+        "pass_j19",
+        "i50x_rom",
+        "i427_i",
+        "i50x_kj",
+        "i50x_net49",
+        "i50x_netj",
+        "i49x_yod",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-157",
+      "MP-228",
+      "MP-248",
+      "MP-345"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-234",
     "source_group": "messianic",
     "source_number": 234,
     "title": "Darkened sky during Jesus' humiliation",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Darkened sky during Jesus' humiliation.",
+    "source_claim_summary": "The catalogue places the darkening of the heavens in Isaiah 50:3 at the servant’s humiliation and cites the darkness around Jesus’ death in Luke 23:44–45.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -42229,23 +42370,171 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+23%3A44%2C+45&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "conflation_of_passages",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "God illustrates his power to deliver. The verse never places a darkening at a future humiliation.",
+            "source_ids": [
+              "i50x_h50",
+              "i50x_i50u"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah text predates the Passion narratives.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The time, duration and crucifixion context come from the Gospels.",
+            "source_ids": [
+              "i50x_h50",
+              "ps22_luke23"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A bright sky during an execution would not contradict the claim of divine power in verses 1–3.",
+            "source_ids": [
+              "i50x_h50"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The Synoptic reports agree, but literary dependence and disputed external testimony limit independent verification.",
+            "source_ids": [
+              "ps22_mark15_full",
+              "ps22_matt",
+              "ps22_luke23",
+              "messiah_intro",
+              "ps22_craig",
+              "ps22_carrier"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The shared image leaves the timing and relation to the suffering servant unsupported.",
+            "source_ids": [
+              "i50x_h50",
+              "ps22_luke23"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Darkness and mourning already occur together in prophetic imagery. The catalogue supplies no prior basis for assessing the particular coincidence.",
+            "source_ids": [
+              "ps22_amos",
+              "i50x_h50"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "A scriptural background is plausible. Specific dependence on Isaiah 50:3 remains uncertain.",
+            "source_ids": [
+              "ps22_amos",
+              "i50x_ex",
+              "ps22_luke23"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-078 and MP-234 both appeal to the same period of darkness.",
+            "source_ids": [
+              "messianic",
+              "ps22_luke23",
+              "ps22_mark15_full",
+              "ps22_matt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 50",
+          "url": "https://mechon-mamre.org/p/pt/pt1050.htm"
+        },
+        {
+          "reference": "Luke 23",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+23&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Exodus 10",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+10&version=NRSVUE"
+        },
+        {
+          "reference": "Amos 8",
+          "url": "https://www.biblegateway.com/passage/?search=Amos+8&version=NRSVUE"
+        }
+      ],
+      "text_summary": "God pictures the sky dressed in black and wrapped in sackcloth. Luke places darkness over the land from about noon until three in the afternoon while Jesus is on the cross. The timing relative to a person’s humiliation comes from the catalogue’s reading.",
+      "literary_historical_context": "Isaiah 50:1–3 responds to a complaint about abandonment. God asks whether he has lost the power to rescue, then describes drying the sea, turning rivers into desert and clothing the heavens. The commissioned speaker begins in verse 4 and describes abuse in verse 6. The sequence of verses gives no time interval between the images and the abuse.",
+      "original_language": "The Hebrew verb ʾalbish pictures God clothing the heavens. Sackcloth evokes mourning. Luke describes failing sunlight. The NET notes discuss a variant in Luke 23:45 and explain why the Greek can describe a failure of light without specifying an eclipse. No particular physical cause is needed to evaluate the proposed link.",
+      "interpretation": "The change of speaker is visible in the grammar. In verse 3 the speaker dresses the heavens. In verse 4 the speaker receives instruction from the Lord. One can connect the passages through the theme of divine power amid suffering. Nothing in verse 3 says that the sky will darken when the servant is struck.",
+      "empirical_verification": "Mark 15:33, Matthew 27:45 and Luke 23:44 agree on the interval. On the common view that Matthew and Luke use Mark, these accounts cannot simply be counted as three independent observations. William Lane Craig cautions against expecting Josephus to record a local episode. Richard Carrier questions whether the surviving report about Thallus connects an observation to this crucifixion independently of later interpretation. The event’s extent and cause remain uncertain.",
+      "logical_analysis": "Grant the entire interval in Luke for the sake of argument. Isaiah 50:3 still supplies no hour, duration, execution or synchronising phrase. Amos 8:9–10 gives a closer parallel for noon and mourning, while Exodus 10 provides an earlier darkness motif. Neither comparison establishes which passage, if any, shaped Luke’s description.",
+      "counterargument": "The strongest Christian case reads creation as mourning the humiliation of the obedient servant in the following lines. That interpretation makes good use of sackcloth and the proximity of the scenes. It explains a symbolic association more readily than a forecast whose timing could be recognised beforehand.",
+      "conclusion": "Isaiah supplies an actual image of darkness, a closer parallel than the day and night language assessed in MP-078. Both entries depend on the same reported event. The link to the servant’s humiliation remains unestablished.",
+      "key_findings": [
+        "The sky is clothed in verse 3. The servant describes mistreatment in verse 6.",
+        "Even independent confirmation of the darkness would leave its timing relative to the servant unstated in Isaiah."
+      ],
+      "open_questions": [
+        "What phrase in Isaiah places the darkening of the sky at the moment of the servant’s abuse?"
+      ],
+      "source_ids": [
+        "i50x_h50",
+        "ps22_luke23",
+        "ps22_mark15_full",
+        "ps22_matt",
+        "i50x_ex",
+        "ps22_amos",
+        "i50x_i50u",
+        "i50x_netlk",
+        "messiah_intro",
+        "ps22_craig",
+        "ps22_carrier",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-078",
+      "MP-235",
+      "MP-236",
+      "MP-237"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-235",
     "source_group": "messianic",
     "source_number": 235,
     "title": "Jesus instructs and comforts the exhausted",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus instructs and comforts the exhausted.",
+    "source_claim_summary": "The catalogue identifies the speaker in Isaiah 50:4 as Jesus, combining the crowd’s response to his authority in Matthew 7:29 with his invitation to burdened people in Matthew 11:28–29.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -42263,23 +42552,158 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+11%3A28%2C+29&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The speaker describes a gift already received and a recurring morning practice.",
+            "source_ids": [
+              "i50x_h50"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah predates Matthew.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The audience is recognisable, but neither a particular teacher nor a distinctive occasion is specified.",
+            "source_ids": [
+              "i50x_h50"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "An invitation can be documented. The effect of sustaining the weary has no stated measure.",
+            "source_ids": [
+              "i50x_m11",
+              "i50x_h50"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Matthew and Mark support Jesus’ teaching activity. Matthew explicitly portrays an invitation addressed to burdened hearers.",
+            "source_ids": [
+              "ps78_mt7",
+              "i50x_m11",
+              "ps78_mark1"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Matthew closely matches the audience and purpose, while the speaker’s daily formation and the effect on listeners remain uncertain.",
+            "source_ids": [
+              "i50x_h50",
+              "i50x_m11"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A call to find relief through instruction has a close Jewish wisdom parallel.",
+            "source_ids": [
+              "i50x_sir",
+              "i50x_u11"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "A thematic echo is possible. The cited scenes give no explicit attribution to Isaiah 50.",
+            "source_ids": [
+              "i50x_m11",
+              "i50x_h50"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The list combines authority in one scene with an invitation in another and omits the learner’s daily discipline.",
+            "source_ids": [
+              "messianic",
+              "ps78_mt7",
+              "i50x_m11",
+              "i50x_h50"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 50",
+          "url": "https://mechon-mamre.org/p/pt/pt1050.htm"
+        },
+        {
+          "reference": "Matthew 7",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+7&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 11",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+11&version=NRSVUE"
+        },
+        {
+          "reference": "Sirach 51",
+          "url": "https://www.biblegateway.com/passage/?search=Sirach+51&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 1",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah’s speaker credits God with teaching him how to address exhausted people. Matthew reports amazement at Jesus’ authority after the Sermon on the Mount. Later Jesus offers rest to burdened listeners and invites them to learn from him.",
+      "literary_historical_context": "Isaiah contrasts the lack of response to God’s call in verse 2 with someone who listens each morning in verse 4. The speaker’s readiness to hear explains his ability to speak. Verses 5–9 develop the cost of remaining faithful when others resist him.",
+      "original_language": "The Hebrew limmudim occurs twice, linking the speaker’s tongue with the listening habits of pupils. The rare verb often rendered ‘sustain’ is uncertain. The NET notes discuss helping the weary and a proposed reading meaning to answer them. Both preserve the weary audience. Neither makes an advanced educational credential the point.",
+      "interpretation": "Matthew 7:28–29 contrasts Jesus’ authority with the teaching of the scribes. Matthew 11:25–30 connects his invitation with knowledge received from the Father. A revealing shift occurs between the texts. Isaiah describes the speaker as a pupil, while Matthew invites the weary to become Jesus’ pupils.",
+      "empirical_verification": "Mark 1:21–22 also presents Jesus as an authoritative teacher. Matthew 11 offers direct evidence for how this Gospel portrays his appeal to burdened people. It gives an invitation and a promise of rest without reporting the experience of particular hearers in that scene.",
+      "logical_analysis": "Sirach 51:23–27 also invites people into instruction, links learning to a yoke and describes the benefit of finding serenity. The USCCB notes the parallel with Matthew. This offers a comparison within Jewish wisdom teaching without requiring that Matthew copied Sirach or ruling out an Isaiah echo.",
+      "counterargument": "The invitation to the weary is a closer match than the general fact that Jesus taught. Including Matthew 11:27 also supplies a link between divine disclosure and instruction. A Christian reader can recognise the servant’s pattern here, although more than one teacher could exemplify it.",
+      "conclusion": "Matthew gives a close thematic parallel to Isaiah’s concern for the weary. Isaiah describes a speaker’s existing practice without giving a distinctive forecast of Jesus’ ministry.",
+      "key_findings": [
+        "The same Hebrew expression connects speaking and listening in Isaiah.",
+        "Matthew’s combination of learning, a yoke and relief also has a parallel in Sirach."
+      ],
+      "open_questions": [
+        "Which features would distinguish this speaker from other teachers who offer relief through instruction?"
+      ],
+      "source_ids": [
+        "i50x_h50",
+        "ps78_mt7",
+        "i50x_m11",
+        "i50x_sir",
+        "ps78_mark1",
+        "i50x_i50u",
+        "i50x_net50",
+        "i50x_u11",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-226",
+      "MP-234",
+      "MP-236"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-236",
     "source_group": "messianic",
     "source_number": 236,
     "title": "Jesus submits voluntarily to God's will",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus submits voluntarily to God's will.",
+    "source_claim_summary": "The catalogue reads the servant’s refusal to rebel in Isaiah 50:5 as a prediction of Jesus accepting the Father’s will in Matthew 26:39.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -42293,16 +42717,153 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A39&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The speaker reports his response to instruction already received.",
+            "source_ids": [
+              "i50x_h50"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll predates the Christian accounts.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No prayer, cup, garden or specific individual is named.",
+            "source_ids": [
+              "i50x_h50",
+              "ps69b_mt26"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Conduct may express acceptance, but the speaker’s inner decision is difficult to test independently.",
+            "source_ids": [
+              "i50x_h50",
+              "ps69b_mt26"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The obedience tradition is well attested. The precise exchange and inner intention are less accessible.",
+            "source_ids": [
+              "i43x_p2",
+              "pass_mk14",
+              "ps69b_mt26",
+              "ps23_john10"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Acceptance under pressure fits the pattern. The source supplies no specific prayer or occasion against which to check the scene.",
+            "source_ids": [
+              "i50x_h50",
+              "ps69b_mt26"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Obedience despite hardship is a broad description of fidelity to a calling.",
+            "source_ids": [
+              "i50x_h50",
+              "i50x_i50u"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew closely follows Mark. The later abuse scene may echo Isaiah, while a direct link between the prayer and verse 5 remains unclear.",
+            "source_ids": [
+              "messiah_intro",
+              "i50x_u26",
+              "pass_mk14"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue separates one response and its consequences into adjacent claims.",
+            "source_ids": [
+              "messianic",
+              "i50x_h50"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 50",
+          "url": "https://mechon-mamre.org/p/pt/pt1050.htm"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14&version=NRSVUE"
+        },
+        {
+          "reference": "Philippians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Philippians+2&version=NRSVUE"
+        },
+        {
+          "reference": "John 10",
+          "url": "https://www.biblegateway.com/passage/?search=John+10&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The servant says that God opened his ear and that he did not resist or turn back. In Gethsemane Jesus asks whether the cup can pass from him and gives priority to the Father’s will.",
+      "literary_historical_context": "The listening in verse 4 leads to acceptance of the commission in verse 5. Verse 6 gives that decision a physical cost. The speaker endures beating and disgrace and trusts God to vindicate him in verses 7–9. The poem gives no location or words of a prayer.",
+      "original_language": "The Hebrew expression for opening the ear continues the imagery of instruction. Lo mariti denies rebellion and lo nesugoti denies retreat. The language concerns the speaker’s response. It says nothing about whether the speaker initially wished to avoid pain.",
+      "interpretation": "Matthew’s first prayer holds two desires together. Jesus wants the ordeal to pass if possible and still accepts the Father’s decision. The second prayer in verse 42 develops the same resolve. Asking for an alternative is compatible with voluntary obedience. Reading the request as rebellion would impose a condition absent from Isaiah.",
+      "empirical_verification": "Mark 14:32–42 preserves a closely related scene. Matthew’s use of Mark limits the independence of their wording. Jesus steps away and repeatedly finds the disciples asleep, leaving the transmission of the precise words uncertain. That does not prove nobody heard any prayer. Philippians 2:8 independently attests an early interpretation of Jesus’ death as obedience. John 10:17–18 also presents voluntary self-giving.",
+      "logical_analysis": "These sources support the importance of obedience in Christian accounts of Jesus. They differ in what they establish. A general confession of obedience cannot confirm the exact words of a private prayer. Even accepting the prayer as reported leaves the question of whether Isaiah predicted it.",
+      "counterargument": "The strongest comparison follows both narratives beyond a single verse. A willing response leads into mistreatment, and the USCCB notes an echo of Isaiah 50:6 in Matthew 26:67. That sequence gives the servant reading substance. It also ties this claim to the abuse claims in MP-237–239, which require separate checks of their specific details.",
+      "conclusion": "Matthew portrays a willing choice despite anguish. The sequence fits a Christian reading of Isaiah’s servant, while the verse supplies no distinctive advance description of Gethsemane.",
+      "key_findings": [
+        "The servant denies rebellion. A prior wish to escape suffering is compatible with obedience.",
+        "Philippians supports the early belief that Jesus obeyed to the point of death, without recording the garden prayer."
+      ],
+      "open_questions": [
+        "What would identify Gethsemane in advance rather than any costly acceptance of a divine commission?"
+      ],
+      "source_ids": [
+        "i50x_h50",
+        "ps69b_mt26",
+        "pass_mk14",
+        "i43x_p2",
+        "ps23_john10",
+        "i50x_i50u",
+        "i50x_u26",
+        "messiah_intro",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-235",
+      "MP-237",
+      "MP-238",
+      "MP-239"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-237",

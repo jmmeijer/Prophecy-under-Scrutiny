@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-233",
+  "figures": [
+    {
+      "id": "mp233-rejection",
+      "section": "interpretation",
+      "type": "comparison",
+      "title": "Who rejects whom?",
+      "caption": "The catalogue brings together a summary and two scenes from John. None of the three citations describes the response of kings and princes that closes Isaiah 49:7.",
+      "description": "The comparison separates Isaiah’s addressee from John’s groups of speakers and shows how the scope of each claim differs.",
+      "source_ids": [
+        "i49x_h49",
+        "i427_i",
+        "i50x_net49",
+        "i50x_kj",
+        "ps69_john1",
+        "i49b_j",
+        "pass_j19"
+      ],
+      "columns": [
+        "Passage",
+        "Who responds?",
+        "What is described?"
+      ],
+      "rows": [
+        [
+          "Isaiah 49:7, opening",
+          "A nation or nations, depending on the reading",
+          "Contempt for the person addressed. No possessive specifies his own nation."
+        ],
+        [
+          "Isaiah 49:7, close",
+          "Kings and princes",
+          "Rulers rise and bow in recognition."
+        ],
+        [
+          "John 1:11–12",
+          "His own people, then those who receive him",
+          "A broad statement of rejection alongside belief."
+        ],
+        [
+          "John 8:48–49",
+          "Participants in a dispute",
+          "An insult and Jesus’ response."
+        ],
+        [
+          "John 19:14–15",
+          "People before Pilate, then the chief priests",
+          "A demand for crucifixion. The priests declare loyalty to Caesar."
+        ]
+      ]
+    }
+  ]
+}
