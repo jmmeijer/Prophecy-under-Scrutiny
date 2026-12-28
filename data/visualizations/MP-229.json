@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-229",
+  "figures": [
+    {
+      "id": "mp229-restoration",
+      "section": "empirical_verification",
+      "type": "comparison",
+      "title": "What has been restored?",
+      "caption": "The invitation to the nations expands the task in Isaiah 49:6. The evidence for that mission answers a different question from the evidence for the return of Jacob’s tribes.",
+      "description": "Isaiah sets a goal. Peter distinguishes a present blessing from a future hope. James uses Amos to explain a development among Gentiles.",
+      "source_ids": [
+        "i49x_h49",
+        "i49x_a3",
+        "i49x_a15",
+        "i49x_am",
+        "i49x_gl",
+        "i427_g"
+      ],
+      "columns": [
+        "Passage",
+        "What is in view?",
+        "What does the passage establish?"
+      ],
+      "rows": [
+        [
+          "Isaiah 49:6, 8–12",
+          "Jacob’s tribes, land and return",
+          "The servant receives a task. The poem pictures people coming home."
+        ],
+        [
+          "Acts 3:26",
+          "Turning from wrongdoing",
+          "Peter describes a blessing offered first to his Israelite audience."
+        ],
+        [
+          "Acts 3:19–21",
+          "Universal restoration",
+          "Peter still looks ahead to its time."
+        ],
+        [
+          "Acts 15:13–19",
+          "David’s fallen dwelling",
+          "James uses Amos to explain why Gentiles may join."
+        ],
+        [
+          "Galatians 2:1–14",
+          "Shared meals and circumcision",
+          "Paul attests Gentile participation and disputes about its terms."
+        ]
+      ]
+    }
+  ]
+}

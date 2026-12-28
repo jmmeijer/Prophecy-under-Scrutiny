@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-228",
+  "figures": [
+    {
+      "id": "mp228-israel",
+      "section": "interpretation",
+      "type": "comparison",
+      "title": "How can Israel restore Israel?",
+      "caption": "Verse 3 gives the servant a name. Verses 5–6 give the servant a task. Each reading must account for both.",
+      "description": "The first column identifies a possible speaker. The next two show how each reading handles Israel as the servant and as the people being restored.",
+      "source_ids": [
+        "i46x_i44",
+        "i49x_h49",
+        "i49x_lim",
+        "i49x_yod",
+        "ps89roy_lk",
+        "i43x_p2"
+      ],
+      "columns": [
+        "Possible speaker",
+        "Why “Israel” in verse 3?",
+        "Who helps whom in verses 5–6?"
+      ],
+      "rows": [
+        [
+          "The nation as a whole",
+          "Isaiah 44 also calls Israel a servant formed in the womb.",
+          "The people would help restore themselves. The distinction between the two roles needs explaining."
+        ],
+        [
+          "A group within Israel",
+          "Part of the community speaks for the people.",
+          "A faithful group helps the wider nation return. The group is unnamed."
+        ],
+        [
+          "A prophet",
+          "One speaker bears the people’s calling.",
+          "The prophet calls fellow Israelites back to God."
+        ],
+        [
+          "A representative Messiah",
+          "The ruler embodies Israel’s mission.",
+          "The ruler restores his people. Identifying him as Jesus requires a further argument."
+        ]
+      ]
+    }
+  ]
+}

@@ -40958,7 +40958,7 @@
     "source_group": "messianic",
     "source_number": 226,
     "title": "Jesus commissioned to instruct",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus commissioned to instruct.",
+    "source_claim_summary": "The catalogue connects the sending and teaching language in Isaiah 48:16–17 with Nicodemus recognising Jesus as a teacher from God in John 3:2.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -40972,23 +40972,142 @@
         "url": "https://www.biblegateway.com/passage/?search=John+3%3A2&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "conflation_of_passages",
+        "non_distinctive_prediction",
+        "retrospective_interpretation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The messenger describes being sent already. YHWH describes his ongoing instruction.",
+            "source_ids": [
+              "i46x_h48"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll predates both Gospel accounts.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Teaching and commissioning fit many prophetic figures. No identifying occasion is given.",
+            "source_ids": [
+              "i46x_h48",
+              "i49x_lim"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The address to Israel gives no separate test of a future teacher’s credentials.",
+            "source_ids": [
+              "i46x_h48"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Mark and John support the modest historical claim that Jesus taught. Divine authorization is a further inference.",
+            "source_ids": [
+              "ps78_mark1",
+              "i49x_j"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Teaching activity does not establish that Jesus is the speaker in Isaiah or that the two roles coincide.",
+            "source_ids": [
+              "i46x_h48",
+              "i49x_j"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Even Nicodemus is called a teacher within the same chapter.",
+            "source_ids": [
+              "i49x_j"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John shares commissioning language without an explicit appeal to Isaiah 48. Specific dependence remains unclear.",
+            "source_ids": [
+              "i49x_j",
+              "i46x_h48"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Combining adjoining roles after identifying a candidate gives no prior rule for selecting that teacher.",
+            "source_ids": [
+              "messianic",
+              "i46x_h48"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 48",
+          "url": "https://mechon-mamre.org/p/pt/pt1048.htm"
+        },
+        {
+          "reference": "John 3",
+          "url": "https://www.biblegateway.com/passage/?search=John+3&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 1",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Someone says the Lord has sent him at the end of verse 16. Verse 17 introduces a speech in which YHWH identifies himself as Israel’s teacher. Nicodemus addresses Jesus as a teacher whose signs indicate that God is with him.",
+      "literary_historical_context": "Verses 12–15 present the creator directing events involving Babylon. The change to a commissioned voice at the end of verse 16 is abrupt. Verse 17 opens with a messenger formula introducing YHWH’s words. Verses 18–20 address Israel’s failure to heed instruction and call for departure from Babylon.",
+      "original_language": "Hebrew shelaḥani means ‘has sent me’. Ogden and Sterk discuss whether the spirit participates in sending or accompanies the one sent. In verse 17 melammedkha, ‘the one teaching you’, describes YHWH, who also guides Israel. The grammatical uncertainty about the spirit does not extend to the named teacher in verse 17.",
+      "interpretation": "The messenger can teach by delivering the words of the God who teaches. Bo Lim sees a prophetic speaker emerging here before the servant speech in chapter 49. A Christian reading may see the Son speaking of his mission. Neither the first-person pronoun nor the reference to the spirit alone decides among those readings.",
+      "empirical_verification": "Mark 1:21–22 depicts Jesus teaching publicly. John 3:2 gives Nicodemus’ assessment of his authority. In the same conversation Jesus calls Nicodemus a teacher of Israel in verse 10. The role is historically plausible and hardly unique. Recognition by a character in John cannot independently verify heavenly commissioning.",
+      "logical_analysis": "The catalogue draws the sending from one clause and teaching from the next. To obtain a prediction about Jesus the reader must identify the messenger, explain how he shares the teaching role and establish a future reference. John’s description alone cannot supply all three steps.",
+      "counterargument": "John 3:34 strengthens the comparison by joining divine sending, speech and Spirit. A reader who understands Jesus as the definitive messenger of divine instruction has a coherent connection. That combination also fits an ordinary prophetic commission, and John does not identify this exchange as a fulfilment of Isaiah 48.",
+      "conclusion": "Jesus’ teaching is well attested. Isaiah identifies YHWH as the teacher and leaves the commissioned voice disputed. A specific forecast of Jesus remains unestablished.",
+      "key_findings": [
+        "The identity of the messenger in verse 16 is disputed. Verse 17 explicitly names the teacher.",
+        "John 3 applies teaching language to Jesus and Nicodemus in the same conversation."
+      ],
+      "open_questions": [
+        "What in the passage would identify the commissioned speaker as a future Messiah rather than a prophet addressing Israel?"
+      ],
+      "source_ids": [
+        "i46x_h48",
+        "i49x_j",
+        "ps78_mark1",
+        "i49x_og",
+        "i49x_lim",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-225",
+      "MP-227"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-227",
     "source_group": "messianic",
     "source_number": 227,
     "title": "Jesus' human vocation begins before birth",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' human vocation begins before birth.",
+    "source_claim_summary": "The catalogue takes the servant’s call from the womb as evidence of Jesus’ humanity and cites Matthew 1:18. A narrower question is whether Matthew reports the same prenatal calling.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -41002,23 +41121,159 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A18&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The servant recalls a call already received.",
+            "source_ids": [
+              "i49x_h49"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah text predates Matthew.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No personal name matching Matthew’s child is supplied. The servant is called Israel.",
+            "source_ids": [
+              "i49x_h49",
+              "i7_mt"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Human birth is observable, but the passage gives no independent way to test this alleged divine call.",
+            "source_ids": [
+              "i49x_h49"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Galatians 4:4 and Matthew both attest human birth. The reality of a divine call is a separate question.",
+            "source_ids": [
+              "i7_mt",
+              "i49x_g4"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Pregnancy alone does not establish a divine calling. The later naming scene leaves the Israel identification unresolved.",
+            "source_ids": [
+              "i7_mt",
+              "i49x_h49"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Birth is ordinary and even prenatal appointment has other scriptural examples.",
+            "source_ids": [
+              "i49x_jer",
+              "ps69_gal1"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew explicitly interprets the birth through another passage. Dependence on Isaiah 49 is uncertain.",
+            "source_ids": [
+              "i7_mt",
+              "i49x_h49"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Verses 1 and 5 recall the same vocation, counted twice in the list.",
+            "source_ids": [
+              "messianic",
+              "i49x_h49"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://mechon-mamre.org/p/pt/pt1049.htm"
+        },
+        {
+          "reference": "Isaiah 44",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+44&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+1&version=NRSVUE"
+        },
+        {
+          "reference": "Jeremiah 1",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+1&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 1",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+1&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 4",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+4&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The servant recalls being called and named from the womb. Matthew 1:18 describes Mary’s pregnancy before she and Joseph lived together. The naming instruction and explanation of the child’s mission follow in verses 20–21.",
+      "literary_historical_context": "Isaiah 49 opens with an appeal to distant peoples. The speaker describes his mouth as a weapon, recalls being hidden for service and reports what God called him in verse 3. The birth language introduces a vocation that has already met discouragement by verse 4.",
+      "original_language": "Hebrew mibbeten means ‘from the womb’. The parallel reference to the mother accompanies language about naming. The emphasis falls on when the call began. Isaiah 44:1–2 describes God forming Jacob and Israel in the womb, showing that the image can also express the origins of a people.",
+      "interpretation": "An individual prophet can speak this way. Jeremiah 1:5 describes appointment before birth. Paul likewise describes being set apart before birth in Galatians 1:15–16. If the servant embodies Israel, the same imagery can join a personal vocation to the history of the nation.",
+      "empirical_verification": "Paul describes God’s Son as born of a woman in Galatians 4:4, supporting the basic humanity claim independently of Matthew’s infancy story. Verse 18 concerns the pregnancy and its attributed cause. Verses 20–21 add a dream in which Joseph is told the name and saving task. Matthew’s explicit fulfilment citation in verses 22–23 concerns the Immanuel passage. No independent prenatal record of the call is offered.",
+      "logical_analysis": "Human birth has little power to single out an individual. Calling and naming before birth give the comparison more substance, but they are different claims. Matthew gives the name Jesus. Isaiah 49:1 does not supply that name, and the designation in verse 3 is Israel.",
+      "counterargument": "A reader can see Matthew’s naming scene as the beginning of a life that embodies Israel’s mission. The correspondence improves when the whole scene is read. It still requires a representative reading of Israel and a reason to prefer this case over other prenatal commissions.",
+      "conclusion": "The catalogue’s humanity claim fits Matthew broadly. The more specific parallel concerns a vocation announced before birth, a pattern shared with other biblical figures and repeated in MP-228.",
+      "key_findings": [
+        "Matthew 1:18 reports pregnancy. The instruction about name and purpose comes in verse 21.",
+        "Isaiah also uses womb imagery for Israel collectively, while Jeremiah and Paul describe personal calls."
+      ],
+      "open_questions": [
+        "What makes an early calling distinctive of Jesus when the same pattern describes other servants?"
+      ],
+      "source_ids": [
+        "i49x_h49",
+        "i46x_i44",
+        "i7_mt",
+        "i49x_jer",
+        "ps69_gal1",
+        "i49x_yod",
+        "i49x_lim",
+        "messianic",
+        "i2_scroll",
+        "i49x_g4"
+      ]
+    },
+    "related_claims": [
+      "MP-001",
+      "MP-228",
+      "MP-229"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-228",
     "source_group": "messianic",
     "source_number": 228,
     "title": "Jesus appointed as servant before birth",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus appointed as servant before birth.",
+    "source_claim_summary": "The catalogue links the servant’s formation from the womb in Isaiah 49:5 to the birth announcement in Luke 1:31 and the servant role in Philippians 2:7.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -41036,23 +41291,159 @@
         "url": "https://www.biblegateway.com/passage/?search=Philippians+2%3A7&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "conflation_of_passages",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The speaker looks back on being formed for service. The mission ahead is considered separately in MP-229.",
+            "source_ids": [
+              "i49x_h49"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah predates Luke and Philippians.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The task is specific to Jacob, but the servant’s identity accommodates multiple readings.",
+            "source_ids": [
+              "i49x_h49",
+              "i49x_lim",
+              "i49x_yod"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "The effects of restoration could be assessed. Prenatal appointment itself is difficult to observe.",
+            "source_ids": [
+              "i49x_h49"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The sources attest a birth tradition and a belief about Christ’s status, leaving prenatal divine appointment unverified.",
+            "source_ids": [
+              "ps89roy_lk",
+              "i43x_p2"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Neither citation combines appointment from the womb with the stated purpose of bringing Jacob back.",
+            "source_ids": [
+              "ps89roy_lk",
+              "i43x_p2",
+              "i49x_h49"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Birth and service are broad features once separated from the specified task.",
+            "source_ids": [
+              "ps89roy_lk",
+              "i43x_p2"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Neither passage explicitly cites Isaiah 49:5. A specific literary connection is possible but uncertain.",
+            "source_ids": [
+              "ps89roy_lk",
+              "i43x_p2",
+              "i49x_h49"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue repeats the calling in verse 1 and divides its purpose into a further claim in verse 6.",
+            "source_ids": [
+              "messianic",
+              "i49x_h49"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://mechon-mamre.org/p/pt/pt1049.htm"
+        },
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 44",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+44&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+1&version=NRSVUE"
+        },
+        {
+          "reference": "Philippians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Philippians+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah joins formation for service to the task of bringing Jacob back to God. Luke announces a child who will rule over Jacob’s house. Philippians describes Christ assuming the low status of a slave and obeying to the point of death.",
+      "literary_historical_context": "In verse 3 God addresses the servant as Israel. In verses 5–6 the servant has a mission to Israel. Simply equating the servant with the whole nation in exactly the same sense at each point leaves that distinction unexplained. Removing the name Israel loses the text’s clearest clue to the speaker’s identity.",
+      "original_language": "Hebrew ʿeved describes service to a master. Here the purpose is specified by the words about bringing Jacob back. Verse 5 preserves a reading difficulty. The written loʾ can yield a negative, reflected in the KJV, while the traditional reading lo means ‘to him’, favoured by Ibn Ezra and reflected in the NRSVUE. Verse 6 makes restoration a task on either reading.",
+      "interpretation": "Isaiah 44:1–2 supports a collective reading. One part of Israel could speak for the people and serve the wider community. Bo Lim sees a prophetic individual. Christine Roy Yoder draws attention to the tension between the national name and the personal mission. An individual who represents Israel can bear its name and work for its renewal. That possibility does not by itself identify the individual.",
+      "empirical_verification": "Luke 1:31 gives a name and a coming birth. Verses 32–33 add David’s throne and rule over Jacob. Philippians 2:5–8 presents humility as a model for the community. Its language of slave status concerns Christ’s self-humbling and does not date a commission to the womb. Neither source independently verifies the divine appointment described in Isaiah.",
+      "logical_analysis": "The comparison combines the timing from Luke with the status from Philippians. Their conjunction still leaves the purpose clause to be tested. A royal promise and an example of humility do not by themselves document Jacob’s return.",
+      "counterargument": "The strongest Christian case gives Jesus a representative role. A Davidic ruler can embody his people, and a ruler who accepts low status can serve them. Luke’s reference to Jacob strengthens the link. Evidence of how that ruler actually restores the people must still be examined in MP-229.",
+      "conclusion": "The identification is coherent on a representative reading. The two citations do not establish that Isaiah singled out Jesus for a prenatal commission to restore Israel.",
+      "key_findings": [
+        "Israel is both the servant’s designation and the community the servant must help.",
+        "The variant in verse 5 affects the gathering clause. Verse 6 preserves the task of restoration."
+      ],
+      "open_questions": [
+        "What evidence would distinguish a representative Messiah from a prophetic individual or a faithful group within Israel?"
+      ],
+      "source_ids": [
+        "i49x_h49",
+        "i427_i",
+        "i46x_i44",
+        "ps89roy_lk",
+        "i43x_p2",
+        "i49x_lim",
+        "i49x_yod",
+        "i49x_ib",
+        "i49x_kj",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-227",
+      "MP-229",
+      "MP-213"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-229",
     "source_group": "messianic",
     "source_number": 229,
     "title": "Jesus restores Israel",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus restores Israel.",
+    "source_claim_summary": "The catalogue reads the restoration of Jacob’s tribes in Isaiah 49:6 as a task fulfilled by Jesus and cites Peter’s appeal in Acts 3 and James’s speech in Acts 15.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -41070,16 +41461,165 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+15%3A16-17&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "overlapping_claims",
+        "unestablished_eschatological_timing"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The commission explicitly looks ahead to restoring Jacob’s tribes.",
+            "source_ids": [
+              "i49x_h49"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah text predates the speeches recorded in Acts.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "The beneficiary and goal are unusually clear even though the servant’s identity is debated.",
+            "source_ids": [
+              "i49x_h49",
+              "i49x_yod"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Return and communal renewal have observable aspects, but no deadline or criterion for completion is fixed.",
+            "source_ids": [
+              "i49x_h49",
+              "ps68_acts"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Evidence supports Gentile participation and a call to repentance. The extent of Israel’s restoration remains uncertain.",
+            "source_ids": [
+              "i427_g",
+              "i49x_a3",
+              "i49x_a15"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The speeches describe an anticipated restoration and a decision about Gentiles without demonstrating the return of Israel’s tribes.",
+            "source_ids": [
+              "i49x_a3",
+              "i49x_a15",
+              "i49x_h49"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The narrower evidence of conversion and shared fellowship can arise through ordinary missionary activity.",
+            "source_ids": [
+              "i427_g",
+              "ps16_acts13"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Acts openly uses prophecy to explain the mission and appeals to Amos in the council speech.",
+            "source_ids": [
+              "ps16_acts13",
+              "i49x_a15",
+              "i49x_am",
+              "i49x_gl"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Four catalogue entries share verse 6. The same speech in Acts 15 recurs in MP-232.",
+            "source_ids": [
+              "messianic",
+              "i49x_h49",
+              "i49x_a15"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://mechon-mamre.org/p/pt/pt1049.htm"
+        },
+        {
+          "reference": "Acts 3",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+3&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 15",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+15&version=NRSVUE"
+        },
+        {
+          "reference": "Amos 9",
+          "url": "https://www.biblegateway.com/passage/?search=Amos+9&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+1&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 13",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+13&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah joins restoring Jacob’s tribes with bringing light to the nations. Peter urges his hearers to turn back and looks ahead to restoration. James appeals to the rebuilding of David’s fallen dwelling to explain the inclusion of Gentiles.",
+      "literary_historical_context": "Isaiah 49:6 expands the earlier task. The mission to Israel is too small on its own, so the nations are added. Verses 8–12 describe land, inheritance, prisoners coming out and people returning from afar. Zion’s complaint and the return of her children in verses 14–22 give the promise a communal dimension.",
+      "original_language": "The Hebrew pairs raising up the tribes of Jacob with bringing back those preserved from Israel. These are parallel descriptions of a people. In Acts 15 the key scriptural wording comes from Amos 9:11–12. Hebrew Amos speaks of possessing the remnant of Edom. The Greek tradition behind Acts pictures the rest of humanity seeking the Lord. Glenny explains why the latter wording bears directly on the Gentile question.",
+      "interpretation": "Acts 3:13 and 26 call Jesus God’s servant and describe a present blessing for Israel in turning people from wrongdoing. That is a closer link than the catalogue’s excerpt alone suggests. Yet verses 19–21 still look ahead to a time of restoration. Acts 1:6–8 leaves the timing of the kingdom question with the Father and redirects the disciples to witness.",
+      "empirical_verification": "In Acts 15 the reported development is Gentile participation. Paul’s own account of Titus and disputes over table fellowship in Galatians 2 independently supports that development without establishing that both narratives describe the same meeting. Neither account documents the gathering of Jacob’s tribes. Acts 13:47 explicitly invokes the light for the nations in a missionary setting.",
+      "logical_analysis": "The issue is what counts as restoration. Repentance among some Israelites supports a beginning in one sense. A restored Davidic reign is another claim. The return of a dispersed people is a third. The catalogue needs an argument showing how the evidence for the first two satisfies Isaiah’s language about the third.",
+      "counterargument": "W. Edward Glenny reads James as presupposing that Jesus already reigns as David’s heir, making Gentile inclusion a consequence of restored Davidic rule. Combined with Acts 3:26, that makes a serious case for restoration already underway. A beginning is compatible with future completion. It cannot independently establish completion.",
+      "conclusion": "Isaiah gives a genuine forward-looking task. Acts supports an early Christian claim that renewal had begun, but the cited speeches leave the full restoration of Israel undemonstrated.",
+      "key_findings": [
+        "Peter speaks of present repentance and future restoration. James applies Amos to Gentile inclusion.",
+        "MP-229–232 divide one commission. Evidence for the international mission cannot simply be counted again as proof of Israel’s restoration."
+      ],
+      "open_questions": [
+        "What observable change would establish that Jacob’s tribes had been restored, and how much of that change do the cited accounts document?"
+      ],
+      "source_ids": [
+        "i49x_h49",
+        "i49x_a3",
+        "i49x_a15",
+        "i49x_am",
+        "ps68_acts",
+        "ps16_acts13",
+        "i427_g",
+        "i49x_gl",
+        "i49x_yod",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-228",
+      "MP-217",
+      "MP-230",
+      "MP-231",
+      "MP-232"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-230",
