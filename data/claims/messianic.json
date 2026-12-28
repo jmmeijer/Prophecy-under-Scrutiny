@@ -40609,7 +40609,7 @@
     "source_group": "messianic",
     "source_number": 224,
     "title": "Jesus announces events in advance",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus announces events in advance.",
+    "source_claim_summary": "The catalogue pairs God’s ability to announce events in Isaiah 46:9–10 with Jesus telling his disciples in John 13:19 that he is warning them before an event occurs.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -40623,23 +40623,167 @@
         "url": "https://www.biblegateway.com/passage/?search=John+13%3A19&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Isaiah describes the speaker’s ability and announces his own plans. It does not forecast a later person announcing betrayal.",
+            "source_ids": [
+              "i46x_h46"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll places this text before the Gospel accounts.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No distinctive warning, addressee or future messenger is specified in the proposed prediction.",
+            "source_ids": [
+              "i46x_h46",
+              "ps41_john"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A failed warning at supper would not test Isaiah’s stated purpose concerning Zion.",
+            "source_ids": [
+              "i46x_h46"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Two narratives attest the warning tradition. Its precise content and timing lack a pre-arrest record here.",
+            "source_ids": [
+              "pass_mk14",
+              "ps41_john",
+              "ps69b_jn18"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Anticipating betrayal illustrates foresight without demonstrating the divine power to accomplish the announced plan.",
+            "source_ids": [
+              "i46x_h46",
+              "ps41_john"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The catalogue requires only advance notice. Someone familiar with the group could anticipate disloyalty.",
+            "source_ids": [
+              "messianic",
+              "ps41_john"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John expressly invokes a psalm. An Isaiah echo is plausible, but dependence on Isaiah 46 specifically is uncertain.",
+            "source_ids": [
+              "ps41_text",
+              "ps41_john",
+              "i46x_ham"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same betrayal scene supports MP-112. Its reuse provides no second independent incident.",
+            "source_ids": [
+              "messianic",
+              "ps41_text",
+              "ps41_john"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 46",
+          "url": "https://mechon-mamre.org/p/pt/pt1046.htm"
+        },
+        {
+          "reference": "Isaiah 48",
+          "url": "https://mechon-mamre.org/p/pt/pt1048.htm"
+        },
+        {
+          "reference": "Isaiah 43",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+43&version=NRSVUE"
+        },
+        {
+          "reference": "John 13",
+          "url": "https://www.biblegateway.com/passage/?search=John+13&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 41",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+41&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14&version=NRSVUE"
+        },
+        {
+          "reference": "John 18",
+          "url": "https://www.biblegateway.com/passage/?search=John+18&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah’s God announces what he intends to do and promises to carry it out. At supper in John, Jesus explains why he is giving advance warning. He wants the disciples to recognise who he is when the betrayal happens.",
+      "literary_historical_context": "Isaiah 46 opens with a reversal. Animals carry the images of Bel and Nebo, while Israel’s God says he has carried his people from birth. Verses 9–13 develop that contrast through action. God calls a figure from the east to execute his purpose and promises deliverance for Zion. The argument concerns his power to make his plan succeed.",
+      "original_language": "Hebrew maggid, ‘declaring’, describes the speaker identified in verse 9. The next clause joins announcement to resolve and action. John’s Greek egō eimi can be rendered ‘I am he’. The NET note discusses whether a predicate is implied. Isaiah 43:10 brings belief and recognition of the speaker together, giving the phrase a plausible scriptural resonance without making its grammar decisive.",
+      "interpretation": "John 13:18 explicitly invokes the bread and heel imagery of Psalm 41:9. Verse 19 explains the warning’s purpose. Verses 21–26 identify betrayal by a disciple and indicate Judas by the morsel. James Hamilton connects verse 19 to Isaiah 46:10 and especially 48:5, where prior announcement prevents Israel from crediting an idol. John similarly makes recognition depend on remembering an earlier announcement.",
+      "empirical_verification": "Mark 14:17–21 also places a betrayal warning at supper. Both Mark 14:43–46 and John 18:2–5 depict Judas arriving with the arresting party. This supports a shared tradition of warning and betrayal. Neither narrative supplies a record of the warning demonstrably made before the arrest. Mark also lacks John’s particular explanation about belief in the speaker.",
+      "logical_analysis": "Two predictions would need separate evidence. Did Jesus anticipate betrayal? The narratives say he did, though foreseeing disloyalty in one’s own circle could involve ordinary knowledge. Did Isaiah predict that a future Messiah would issue that warning? Isaiah gives no such scene or identification rule. Even a verified warning would leave the second question open.",
+      "counterargument": "The strongest Christian reading draws on the combination of advance disclosure and recognition of divine identity. Jesus takes a role associated with Israel’s God, and John gives the reader grounds to recognise the parallel. That reading can explain why John tells the story this way. It does not turn God’s description of his own activity into a forecast of the supper.",
+      "conclusion": "John portrays Jesus as anticipating betrayal. Isaiah’s speaker announces and accomplishes his own purpose. The connection is meaningful for interpreting John but does not independently establish a messianic prediction.",
+      "key_findings": [
+        "The explicit scriptural appeal at supper concerns Psalm 41. Isaiah supplies a possible further echo.",
+        "A warning within the Gospel and an earlier prediction of the person giving that warning are separate claims."
+      ],
+      "open_questions": [
+        "What evidence predating the arrest would establish the content and timing of Jesus’ warning?"
+      ],
+      "source_ids": [
+        "i46x_h46",
+        "i46x_h48",
+        "i46x_i43",
+        "ps41_john",
+        "ps41_text",
+        "pass_mk14",
+        "ps69b_jn18",
+        "i46x_ham",
+        "i46x_net",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-112",
+      "MP-118",
+      "MP-225"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-225",
     "source_group": "messianic",
     "source_number": 225,
     "title": "Jesus identified as existing before and after all",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus identified as existing before and after all.",
+    "source_claim_summary": "The catalogue identifies Jesus with the title First and Last in Isaiah 48:12, citing the Baptist’s testimony in John 1:30 and two declarations in Revelation 1.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -40657,16 +40801,157 @@
         "url": "https://www.biblegateway.com/passage/?search=Revelation+1%3A8%2C+17&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "conflation_of_passages",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The creator identifies himself in the present. The verse does not announce a future conferral of the title.",
+            "source_ids": [
+              "i46x_h48",
+              "i46x_i44"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll predates both Christian writings.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The title is distinctive, but it identifies Isaiah’s speaker without giving criteria for recognising another bearer.",
+            "source_ids": [
+              "i46x_h48"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "An author’s use of a title can be checked. The verse sets no future test of a person’s eternal existence.",
+            "source_ids": [
+              "i46x_h48",
+              "ps89roy_rev1"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The attribution is explicit in the vision. The underlying eternal status cannot be independently established from the account.",
+            "source_ids": [
+              "ps89roy_rev1",
+              "i46x_r2"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The wording corresponds closely in Revelation. Isaiah gives no future event involving a title bearer that the vision completes.",
+            "source_ids": [
+              "i46x_h48",
+              "ps89roy_rev1",
+              "i46x_r2"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A writer drawing on Isaiah can deliberately reuse a distinctive divine title.",
+            "source_ids": [
+              "i46x_i44",
+              "i46x_h48",
+              "i46x_bau"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The repeated pairing of divine titles in Revelation gives a literary explanation for the match.",
+            "source_ids": [
+              "ps89roy_rev1",
+              "i46x_r22",
+              "i46x_bau"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The list combines the Baptist’s comparison with two distinct declarations and revisits the eternal existence claim of MP-144.",
+            "source_ids": [
+              "messianic",
+              "ps69_john1",
+              "ps89roy_rev1"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 48",
+          "url": "https://mechon-mamre.org/p/pt/pt1048.htm"
+        },
+        {
+          "reference": "Isaiah 44",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+44&version=NRSVUE"
+        },
+        {
+          "reference": "John 1",
+          "url": "https://www.biblegateway.com/passage/?search=John+1&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 1",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+1&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 2",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+2&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 22",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+22&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Israel’s creator calls himself first and last. John the Baptist says that someone coming after him ranks ahead of him because he was before him. Revelation gives the title First and Last to a figure who describes having died and returned to life.",
+      "literary_historical_context": "Isaiah 48:1–11 challenges Israel to remember earlier announcements and the danger of crediting idols. In verses 12–15 the speaker grounds his authority in founding the earth, stretching out the heavens and directing events involving Babylon. Isaiah 44:6 uses the same pair of titles to exclude rival gods. Both passages identify the God addressing Israel.",
+      "original_language": "Hebrew ʾani riʾshon and ʾani ʾaḥaron are first-person statements, ‘I am first’ and ‘I am last’. The repeated pronoun keeps the focus on the speaker. John 1:30 compares Jesus with the Baptist. Its language of precedence has a narrower scope than the paired extremes in Isaiah.",
+      "interpretation": "John 1:1–3, 14–15 gives the comparison a strong pre-existence reading by identifying the Word present at creation with the one who became flesh. The Baptist’s saying alone gives no equivalent of ‘last’. Revelation 1:8 names the Lord God as speaker. The greeting in 1:4–5 distinguishes the one described by the same temporal formula from Jesus Christ. In 1:17–18 the speaker recalls his own death. Revelation 2:8 confirms that this title belongs to the risen Jesus.",
+      "empirical_verification": "The texts establish that a Christian visionary account attributes this title to Jesus. The reference to death and renewed life helps identify the speaker within the vision. It gives no independent observation of existence before creation or of sovereignty over the end of history.",
+      "logical_analysis": "The catalogue’s exact title matters. Revelation really does apply it to Jesus. One can establish that literary fact without assuming Jesus is divine. Circularity enters only if the reader first identifies Isaiah’s speaker as Jesus on theological grounds and then uses the resulting identification as independent proof that Isaiah predicted Jesus.",
+      "counterargument": "Richard Bauckham argues that Revelation 22:13 deliberately joins Alpha and Omega, First and Last, and Beginning and End. On his reading Christ speaks there, sharing titles used of God. This is stronger evidence for a claim about divine identity than John 1:30 alone. Even if the speaker transition in Revelation 22 is disputed, Revelation 2:8 makes the application of First and Last to the risen Jesus clear.",
+      "conclusion": "Revelation makes a strong identification through a shared divine title. Isaiah 48:12 describes the creator speaking to Israel and supplies no forecast that a later figure will bear the title.",
+      "key_findings": [
+        "Revelation 1:8 identifies the Lord God. The speaker in 1:17–18 recalls dying, as does the figure in 2:8.",
+        "The text supports the attribution of the title to Jesus more directly than the claim of predictive fulfilment."
+      ],
+      "open_questions": [
+        "What feature of Isaiah 48:12 would lead a reader to expect a later recipient of the title before encountering Revelation?"
+      ],
+      "source_ids": [
+        "i46x_h48",
+        "i46x_i44",
+        "ps69_john1",
+        "ps89roy_rev1",
+        "i46x_r2",
+        "i46x_r22",
+        "i46x_bau",
+        "messianic",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-144",
+      "MP-149",
+      "MP-220",
+      "MP-224"
+    ],
+    "reviewed_on": "2026-12-28"
   },
   {
     "id": "MP-226",
