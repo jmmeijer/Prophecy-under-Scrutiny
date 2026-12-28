@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-226",
+  "figures": [
+    {
+      "id": "mp226-teacher",
+      "section": "interpretation",
+      "type": "comparison",
+      "title": "Who is sent, and who teaches?",
+      "caption": "A messenger may teach on God’s behalf. The link depends on identifying the unnamed messenger and explaining his relationship to the speaker in verse 17.",
+      "description": "The final clause of verse 16 changes the perspective. The next verse names YHWH. John gives the assessment of a visitor to Jesus.",
+      "source_ids": [
+        "i46x_h48",
+        "i49x_og",
+        "i49x_lim",
+        "i49x_j"
+      ],
+      "columns": [
+        "Passage",
+        "Who speaks?",
+        "What is said?"
+      ],
+      "rows": [
+        [
+          "Isaiah 48:16, closing line",
+          "An unnamed messenger",
+          "The Lord has sent me. The role of the spirit is debated."
+        ],
+        [
+          "Isaiah 48:17",
+          "YHWH, introduced by a messenger formula",
+          "I teach and guide Israel."
+        ],
+        [
+          "John 3:2",
+          "Nicodemus addressing Jesus",
+          "Your signs persuade us that you teach with God’s authority."
+        ]
+      ]
+    }
+  ]
+}
