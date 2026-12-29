@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-248",
+  "figures": [
+    {
+      "id": "mp248-voices",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Which response counts as rejection?",
+      "caption": "The catalogue assigns the two parts of Isaiah 53:3 to separate episodes. Each episode could also illustrate the other label.",
+      "description": "The table compares the immediate actors and what can be inferred from each episode, with Matthew’s earlier crowds as a check on scope.",
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "ps91_luke",
+        "s53_mt21",
+        "ps69b_mt27"
+      ],
+      "columns": [
+        "Scene",
+        "What the group does",
+        "What it establishes"
+      ],
+      "rows": [
+        [
+          "Luke 4:22–30 · MP-247",
+          "Local hearers praise Jesus, then drive him out.",
+          "Rage and expulsion show public rejection. The precise attitude of contempt is inferred."
+        ],
+        [
+          "Matthew 21:11, 45–46",
+          "Crowds regard Jesus as a prophet. Officials fear their reaction.",
+          "Matthew also reports popular esteem. He does not say these are the same people later before Pilate."
+        ],
+        [
+          "Matthew 27:20–26 · MP-248",
+          "A persuaded crowd chooses Barabbas. Pilate orders the handover.",
+          "The choice shows rejection by those present. It cannot measure a whole people’s attitude."
+        ]
+      ]
+    }
+  ]
+}
