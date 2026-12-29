@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-256",
+  "figures": [
+    {
+      "id": "mp256-scope",
+      "section": "logical_analysis",
+      "type": "comparison",
+      "title": "Who is included, and who acts?",
+      "caption": "MP-256 and MP-257 draw on the same clause. The letters make different parts of the proposed fulfilment explicit.",
+      "description": "Compare the scope of each passage with the action it attributes to God or Jesus.",
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "ps23_isa53",
+        "apostasy_1john",
+        "cluster_john",
+        "ps69_gal1"
+      ],
+      "columns": [
+        "Passage",
+        "Whose sins?",
+        "Who acts?"
+      ],
+      "rows": [
+        [
+          "Isaiah 53:6",
+          "Everyone speaking in the confession",
+          "The Lord brings their guilt upon the servant."
+        ],
+        [
+          "1 John 2:1–2",
+          "The community and explicitly the whole world",
+          "Jesus advocates and provides atonement."
+        ],
+        [
+          "1 John 4:9–10",
+          "The writer and those addressed",
+          "God sends the Son out of love."
+        ],
+        [
+          "Galatians 1:3–4",
+          "Paul says our sins without defining an outer limit.",
+          "Christ gives himself to rescue us in keeping with God’s will."
+        ]
+      ]
+    }
+  ]
+}
