@@ -47896,7 +47896,7 @@
     "source_group": "messianic",
     "source_number": 265,
     "title": "Jesus buried in a wealthy person's tomb",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus buried in a wealthy person's tomb.",
+    "source_claim_summary": "The catalogue reads Isaiah 53:9 as predicting burial in a rich man’s grave. It cites Matthew 27:57, which introduces Joseph of Arimathea. Verse 60 supplies the detail about his tomb.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -47910,16 +47910,172 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A57&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "retrospective_interpretation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "Verse 9 describes the servant’s treatment. Its function as a prediction of a later reversal of burial plans is unclear.",
+            "source_ids": [
+              "ps23_isa53",
+              "s53_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Hebrew passage predates Jesus. Its temporal priority leaves the disputed relationship between the lines unresolved.",
+            "source_ids": [
+              "i2_scroll",
+              "s53_h"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "A grave and a wealthy figure are present, but ownership and a transition from one plan to another depend on interpretation.",
+            "source_ids": [
+              "s53_h",
+              "s53_net",
+              "s534_g"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "Reliable evidence of burial solely in an ordinary grave for executed prisoners with no wealthy owner would count against the proposal.",
+            "source_ids": [
+              "messianic",
+              "ps35_trial"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Burial is well supported. The specific kind of tomb remains uncertain, though a costly rock-cut grave would favour wealthy ownership.",
+            "source_ids": [
+              "ps22_1cor15",
+              "ps109_mark",
+              "s539_mag",
+              "ps35_trial"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Matthew fits the rich owner reading closely. It gives no initial grave assignment among the wicked, and the contrast in Isaiah is disputed.",
+            "source_ids": [
+              "ps109_matt",
+              "s53_h",
+              "s53_net"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A transfer from a condemned person’s assigned grave to a wealthy household’s tomb would be distinctive. Neither an initial assignment nor the frequency of such transfers is established.",
+            "source_ids": [
+              "ps35_trial",
+              "ps109_matt",
+              "s539_mag"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Mark already describes a rock-cut tomb. Matthew’s added detail may echo Isaiah, while the other Gospels do not explicitly identify the owner.",
+            "source_ids": [
+              "ps109_mark",
+              "messiah_intro",
+              "s53_mt",
+              "ps22_luke23",
+              "ps88_jn"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The entry isolates the wealthy figure. Using the execution scene to supply the companion grave clause changes which event is being compared.",
+            "source_ids": [
+              "messianic",
+              "ps23_isa53",
+              "ps109_matt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 23",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+23&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew describes exactly the arrangement the catalogue has in mind. Joseph is rich and places Jesus in his own new tomb. Two questions remain. Does Isaiah specify a change from a criminal’s grave to a wealthy person’s tomb? How securely can we establish the kind of burial Jesus received?",
+      "literary_historical_context": "The servant is cut off from the living in verse 8. Verse 9 places the wicked and the rich in adjacent lines, then stresses the servant’s innocence. If the lines contrast, an honourable burial can signal a reversal of disgrace. If they run in parallel, the point may be that an innocent sufferer was treated as if he belonged among wrongdoers. The identity of the servant remains open. Isaiah 49:3 names Israel as servant, while 49:5–6 gives the servant a mission to Israel.",
+      "original_language": "The first Hebrew line pairs qivro (his grave) with reshaʿim (wicked people, plural). The second pairs ʿashir (rich, singular) with bemotav, a difficult plural form literally referring to his deaths. The NET notes discuss a possible correction to a singular form. The singular rich person makes an individual reading possible. The text gives no explicit verb for a change of burial plans and no possessive connecting the grave to the rich person. Greek Isaiah uses a plural for the rich and speaks of an exchange, with the wicked given in return for burial and the rich for death. It offers little support for identifying a single tomb owner.",
+      "interpretation": "The NET translation develops a contrast between an assigned burial among criminals and the actual outcome in a rich man’s tomb. The note acknowledges uncertainty. The NRSVUE instead places the grave with the wicked and the tomb with the rich side by side. Rashi takes the wealthy figure as a ruler who can impose death. That reading illustrates how the rich person could be an oppressor rather than a benefactor. None of these alternatives requires deleting the reference to wealth.",
+      "empirical_verification": "Paul passes on a burial tradition in 1 Corinthians 15:3–4 without naming Joseph or describing a grave. Mark 15:42–47 identifies Joseph as a respected council member and describes a rock-cut tomb. Matthew 27:57 calls him wealthy and verse 60 identifies the new tomb as his. Luke 23:50–53 describes an unused rock-cut tomb. John 19:38–42 gives proximity and time pressure as reasons for using a new garden tomb. The other accounts leave ownership open.\n\nJodi Magness explains that cutting a Jerusalem burial cave into bedrock was expensive. If Mark preserves the type of grave accurately, a wealthy family’s ownership is a reasonable inference even without Matthew’s description of Joseph. The St Andrews discussion considers another possibility. Joseph may have overseen burials for the authorities and used a simple grave. Archaeological evidence that crucified people could receive burial establishes feasibility, not the location or owner of Jesus’ grave.",
+      "logical_analysis": "The catalogue needs a wealthy owner, whoever that owner was. Mark’s account and the cost of rock cutting therefore matter even if Joseph merely had access. The remaining uncertainty is whether the specific tomb description is historical. Matthew draws extensively on Mark. The USCCB note on Matthew 27:57–61 suggests that Isaiah may have influenced the description of Joseph as rich. The passage contains no explicit fulfilment formula. An allusion could shape the telling of a real burial, and verbal agreement alone cannot establish invention.",
+      "counterargument": "The strongest case combines an unusual reversal in Isaiah, a prominent councillor in Mark, the expense of the tomb and Matthew’s explicit ownership detail. This is a more specific correspondence than burial alone. But Matthew 27:38 places two rebels beside Jesus at crucifixion. It never says a grave was assigned to him with them. Moving the first half of Isaiah’s burial language to the execution solves a different problem. The proposed change of grave still needs evidence.",
+      "conclusion": "Matthew supplies a close narrative match to a defensible reading of Isaiah. A wealthy owner is plausible if the rock-cut tomb tradition is reliable. The precise burial arrangement remains uncertain, as does the proposed contrast in Isaiah. Predictive fulfilment is therefore not demonstrated.",
+      "key_findings": [
+        "Verse 57 establishes Joseph’s wealth within Matthew’s account. Verse 60 identifies the tomb as his.",
+        "The expense of a rock-cut tomb supports a wealthy owner even if the owner was someone else.",
+        "Crucifixion beside two rebels supplies no record of an intended burial beside them."
+      ],
+      "open_questions": [
+        "What evidence independent of Matthew could establish the type of grave used and whether anyone initially assigned Jesus a different burial?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "ps35_trial",
+        "ps22_1cor15",
+        "s534_g",
+        "i49x_h49",
+        "ps109_matt",
+        "ps109_mark",
+        "ps22_luke23",
+        "ps88_jn",
+        "s53_mt",
+        "s539_mag",
+        "messiah_intro",
+        "s53_r"
+      ]
+    },
+    "related_claims": [
+      "MP-263",
+      "MP-266",
+      "MP-267",
+      "MP-277"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-266",
