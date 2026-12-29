@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-244",
+  "figures": [
+    {
+      "id": "mp244-servant",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "One Hebrew verb, two catalogue entries",
+      "caption": "Both readings retain the kings’ silence. The difference concerns the verb before “many nations” and what the reader must supply.",
+      "description": "The comparison shows the evidence for each translation and the further inference required to reach the catalogue claim.",
+      "source_ids": [
+        "messianic",
+        "i527_h",
+        "sv_net",
+        "sv_gen",
+        "sv_lxx",
+        "ps23_isa53",
+        "pass_heb9"
+      ],
+      "columns": [
+        "Reading",
+        "Why consider it?",
+        "What remains to establish?"
+      ],
+      "rows": [
+        [
+          "MP-243 · Startle",
+          "Shock in verse 14, silent kings in verse 15 and the Greek rendering all support wonder.",
+          "The proposed Hebrew sense is disputed. Was the cause a message from the servant or news about him?"
+        ],
+        [
+          "MP-244 · Sprinkle",
+          "The Hebrew root has familiar ritual uses. Isaiah 53:10 supplies a sacrificial context.",
+          "The syntax is unusual. What liquid is used, and why should it be the servant’s own blood?"
+        ]
+      ]
+    }
+  ]
+}

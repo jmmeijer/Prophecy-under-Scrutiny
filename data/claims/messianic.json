@@ -43572,7 +43572,7 @@
     "source_group": "messianic",
     "source_number": 241,
     "title": "God raises and glorifies the servant Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: God raises and glorifies the servant Jesus.",
+    "source_claim_summary": "The catalogue identifies the exaltation of God’s servant with Jesus’ ascent, heavenly authority and vindication after death.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -43594,23 +43594,191 @@
         "url": "https://www.biblegateway.com/passage/?search=Philippians+2%3A5-9&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "God announces the servant’s future elevation, and the final award explains what that vindication involves.",
+            "source_ids": [
+              "i527_h",
+              "ps23_isa53",
+              "sv_us"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll establishes the priority of the poem over the Christian accounts.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The reversal is specific, but neither a unique identity nor the manner of elevation follows from the language of height.",
+            "source_ids": [
+              "i527_h",
+              "i42_prev",
+              "i427_i",
+              "sv_rashi",
+              "sv_tj"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Permanent disgrace would challenge the promise. A claim of hidden heavenly authority is much harder to test than public recognition by rulers.",
+            "source_ids": [
+              "i527_i",
+              "ps97_eph"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Early testimony supports belief in resurrection and exaltation. The witnesses in Acts lose sight of Jesus before any enthronement.",
+            "source_ids": [
+              "ps22_1cor15",
+              "ps24_acts",
+              "ps97_eph"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Philippians closely matches the reversal. How offspring and long life fit a resurrected individual remains interpretive.",
+            "source_ids": [
+              "ps24_phil",
+              "ps23_isa53"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Honour following apparent death is striking. The force of that detail depends on whether death and renewed life refer to an individual or a community.",
+            "source_ids": [
+              "ps23_isa53",
+              "sv_us"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Acts explicitly interprets the poem through Jesus. That shows access to the pattern without proving that it generated the reported experiences.",
+            "source_ids": [
+              "sv_acts8",
+              "ps22_1cor15"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Choosing the ascent from Acts and authority from Ephesians treats different aspects of later belief as if the opening had specified both.",
+            "source_ids": [
+              "messianic",
+              "ps24_acts",
+              "ps97_eph",
+              "i527_h"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 52",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 41",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2041&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%201&version=NRSVUE"
+        },
+        {
+          "reference": "Ephesians 1",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians+1&version=NRSVUE"
+        },
+        {
+          "reference": "Philippians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Philippians%202&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 8",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+8&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The poem opens with God announcing the servant’s success and extraordinary elevation. Its closing lines give the servant a share of the spoils after he has surrendered his life. Christians see the same reversal in Jesus’ death and exaltation.",
+      "literary_historical_context": "Read across the chapter break. Isaiah 52:13–15 previews the reversal. In 53:1–6 a group revises its judgment about someone it once despised. Verses 7–9 describe injustice, death and burial. Verses 10–12 speak of offspring, long life and reward. The opening announces the outcome before the poem recounts the humiliation. A chronological reading that places exaltation before suffering would miss that structure.",
+      "original_language": "The Hebrew ʿavdi means my servant. Yaskil can describe acting wisely or succeeding. Three expressions of height then intensify the promise of honour. The language permits an extraordinary elevation in status. It supplies neither a point of departure nor a destination in the sky. The title Messiah does not occur in this verse.",
+      "interpretation": "Isaiah 41:8–9 calls Israel God’s servant. In 49:3 the servant bears the name Israel, yet in 49:5–6 the servant must restore Israel. A faithful group representing the nation can account for both roles. So can an individual embodying Israel’s calling. The singular portrayal, innocence and burial in 53:7–9 give an individual reading real force. A collective reading can explain how a people thought finished could live on and see descendants. Both readings must account for the difference between the servant and the speakers who admit their mistake. The poem never labels those speakers unambiguously.\n\nJewish interpretations also differ. Rashi identifies the servant with the righteous within Jacob. Targum Jonathan presents a victorious Messiah and reshapes the distribution of suffering, as Houtman explains. These witnesses illustrate interpretive possibilities. Neither establishes what readers before Jesus expected.",
+      "empirical_verification": "Acts 1:8–11 depicts witnesses seeing Jesus rise until a cloud obscures him. Ephesians 1:19–22 describes divine action and authority beyond what those witnesses could see. Philippians 2:5–9 presents the reversal as a model of humility. First Corinthians 15:3–8 records an early tradition of death, burial, resurrection and appearances. These texts establish early Christian conviction. They do not give several independent observations of enthronement in heaven.",
+      "logical_analysis": "The argument requires two judgments. Who does Isaiah describe, and what happened to Jesus? Granting a resurrection for the sake of argument strengthens the parallel with renewed life after death. It still leaves the identification of the servant open. Conversely, accepting a messianic servant would leave the historical case for Jesus’ exaltation to be made.",
+      "counterargument": "The strongest Christian case draws on the whole sequence. Philippians joins service, obedience to death and exceptional honour. Acts 8:32–35 explicitly moves from Isaiah’s account of the servant’s humiliation to Jesus. The apparent death followed by continuing life in Isaiah 53 is more striking than a generic promise of success. Yet the same passage speaks of seeing offspring and living long. Reading these as spiritual descendants and resurrection is possible, but those meanings need an argument independent of the proposed match.",
+      "conclusion": "Isaiah clearly anticipates vindication. The Christian reading explains a substantial pattern across the poem. The opening does not uniquely predict Jesus’ ascent or independently establish his heavenly rule.",
+      "key_findings": [
+        "The poem begins with the outcome and then explains the reversal.",
+        "Isaiah both names Israel as servant and gives the servant a mission to Israel.",
+        "Seeing someone depart and establishing his authority in heaven are different evidential claims."
+      ],
+      "open_questions": [
+        "Who speaks in Isaiah 53:1–6, and how would that identification affect the candidates for the servant?",
+        "Which reading best explains death, offspring and prolonged life together?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i527_h",
+        "i2_scroll",
+        "i527_i",
+        "ps23_isa53",
+        "i42_prev",
+        "i427_i",
+        "ps24_acts",
+        "ps97_eph",
+        "ps24_phil",
+        "sv_acts8",
+        "ps22_1cor15",
+        "sv_us",
+        "sv_rashi",
+        "sv_tj"
+      ]
+    },
+    "related_claims": [
+      "MP-228",
+      "MP-229",
+      "MP-242",
+      "MP-243",
+      "MP-244",
+      "MP-245",
+      "MP-273"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-242",
     "source_group": "messianic",
     "source_number": 242,
     "title": "Jesus suffers shocking mistreatment",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus suffers shocking mistreatment.",
+    "source_claim_summary": "The catalogue reads the shock at the servant’s appearance as a prediction of the abuse Jesus anticipates in Luke and experiences in Matthew.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -43628,23 +43796,182 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A67%2C+68&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The shock serves as the first half of a comparison. Its relation to the promised future reversal does not by itself date the humiliation.",
+            "source_ids": [
+              "i527_h",
+              "sv_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The poem predates the Passion accounts even though the interpretation of a rare word remains disputed.",
+            "source_ids": [
+              "i2_scroll",
+              "sv_gen"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The verse evokes an extreme visual impression but leaves the cause, location and assailants unstated.",
+            "source_ids": [
+              "i527_h",
+              "sv_net"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "An ordinary appearance after the assault would challenge a literal reading. Poetic degradation has no equally sharp threshold.",
+            "source_ids": [
+              "i527_i",
+              "ps23_isa53"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The broad claim of serious physical abuse is credible from the hearing and Roman punishment accounts, allowing for Matthew’s dependence on Mark.",
+            "source_ids": [
+              "ps69b_mt26",
+              "pass_mk14",
+              "messiah_intro",
+              "ps69b_mt27",
+              "pass_j19"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The reports support violence but leave the degree of visible damage and the reason for spectators’ shock unresolved.",
+            "source_ids": [
+              "ps100_luke",
+              "ps69b_mt26",
+              "pass_j19",
+              "i527_i"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Violence is foreseeable in a flogging and execution. The exceptional visible effect that would make the comparison rarer lacks confirmation.",
+            "source_ids": [
+              "sv_us",
+              "i506_jn",
+              "ps69b_mt27"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Luke explicitly frames the ordeal through prophecy. That leaves open how scripture influenced the details, especially since this verse is never named.",
+            "source_ids": [
+              "ps100_luke",
+              "ps69b_mt26"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue reuses the assault from MP-238 and shifts attention from the spectators to the attackers.",
+            "source_ids": [
+              "messianic",
+              "i527_h",
+              "ps69b_mt26"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 52",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 18",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+18&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The verse describes what onlookers saw and how they reacted. The catalogue instead names a proposed cause of that sight. Brutal treatment could explain a shocking appearance, but the two claims require different evidence.",
+      "literary_historical_context": "Verse 14 interrupts the promise of honour with a reminder of how people regarded the servant. The comparison continues in verse 15 with the reaction of nations and kings. The return to appearance in 53:2–3 links the first impression to the speakers’ later admission that they misjudged the sufferer.",
+      "original_language": "The Hebrew shifts from addressing “you” to describing his appearance and form. The NRSVUE prints a third-person reading in the opening line and flags the alternative. The usual reading of mishḥat conveys disfigurement. Peter Gentry argues instead for exceptional anointing, connecting the word with a priestly reading of verse 15. The pairing of appearance and form, the shock and the later description of rejection make disfigurement a coherent reading even without deciding the cause.",
+      "interpretation": "If the language expresses extreme humiliation poetically, the abuse in Matthew fits well. If the language is used to claim that Jesus became almost unrecognisable, an account of his appearance or of people reacting to it becomes important. The test should stay the same when assessing both specificity and fulfilment.",
+      "empirical_verification": "Luke 18:31–34 presents a private prediction to the twelve. It supplies no observation of Jesus after the beating. Matthew 26:67–68 reports spit, blows, slaps and mockery. The attackers challenge Jesus to identify who struck him. That challenge concerns his prophetic ability. It gives no indication that they could no longer recognise him.\n\nThe wider Passion narratives add flogging and blows to the head. Mark 14:65 parallels the hearing scene. John 19:1–5 even depicts Jesus being shown to a crowd wearing a crown and robe. None of these accounts describes the degree of disfigurement or reports astonishment specifically at the damage to his appearance.",
+      "logical_analysis": "The historical case for violence is stronger than the case for its precise visible effect. The absence of a description leaves the extent of injury open. It cannot establish that Jesus looked unharmed. Nor should the same blows already assessed under Isaiah 50:6 count as additional witnesses here.",
+      "counterargument": "The cumulative argument deserves weight. A flogged prisoner struck on the head and displayed in mock regalia could plausibly shock a crowd. Poetry need not function as a medical report. On that reading the correspondence is credible, but the claim loses the unusually precise physical detail sometimes inferred from the verse.",
+      "conclusion": "Severe mistreatment is credible. The cited accounts leave the servant’s distinctive appearance and the spectators’ reaction unverified.",
+      "key_findings": [
+        "Luke reports a forecast. Matthew reports an assault. Neither describes its visible aftermath.",
+        "A poetic reading fits public humiliation more readily than a literal claim about facial damage."
+      ],
+      "open_questions": [
+        "What evidence connects the crowd’s response specifically to Jesus’ appearance after the assault?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i527_h",
+        "i2_scroll",
+        "i527_i",
+        "ps23_isa53",
+        "ps100_luke",
+        "ps69b_mt26",
+        "ps69b_mt27",
+        "pass_mk14",
+        "pass_j19",
+        "sv_net",
+        "sv_gen",
+        "messiah_intro",
+        "sv_us",
+        "i506_jn"
+      ]
+    },
+    "related_claims": [
+      "MP-237",
+      "MP-238",
+      "MP-239",
+      "MP-241",
+      "MP-243",
+      "MP-246",
+      "MP-258"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-243",
     "source_group": "messianic",
     "source_number": 243,
     "title": "Nations astonished by the servant's message",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Nations astonished by the servant's message.",
+    "source_claim_summary": "The catalogue takes Isaiah 52:15 to predict international astonishment at the servant’s message. It repeats the two references printed for MP-242.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -43662,23 +43989,166 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A67%2C+68&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "source_factual_errors",
+        "translation_dependency",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The passage looks ahead to nations and kings encountering something beyond what they had heard.",
+            "source_ids": [
+              "i527_h",
+              "sv_lxx"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The closing lines about rulers and understanding belong to a pre-Christian poem.",
+            "source_ids": [
+              "i2_scroll",
+              "i527_h"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Kings and nations are specified. The cause of their response and the identity of the speaker delivering news remain open.",
+            "source_ids": [
+              "i527_i",
+              "sv_net",
+              "sv_lxx"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "One can test whether the cited scenes contain the response. No named rulers or deadline constrain an appeal to later history.",
+            "source_ids": [
+              "i527_i",
+              "messianic"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Neither cited passage documents astonished nations. Paul reports Gentile outreach without attesting this royal reaction.",
+            "source_ids": [
+              "ps100_luke",
+              "ps69b_mt26",
+              "i11_rm"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The twelve fail to understand and the mockers demand an answer. Neither group supplies the rulers who become silent and understand.",
+            "source_ids": [
+              "ps100_luke",
+              "ps69b_mt26",
+              "i527_i"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A reversal before rulers would be striking. Reaching previously uninformed hearers is expected in a mission aimed at them.",
+            "source_ids": [
+              "i527_i",
+              "i11_rm"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Paul explicitly uses the passage to explain where he seeks to preach. His mission strategy cannot serve as a blind test of the text.",
+            "source_ids": [
+              "i11_rm"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same citations serve two claims and the next entry uses a rival interpretation of the same Hebrew verb.",
+            "source_ids": [
+              "messianic",
+              "sv_net",
+              "sv_gen"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 52",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 18",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+18&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 15",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah pictures kings falling silent as they grasp something previously unknown. Luke describes twelve disciples failing to understand. Matthew describes people striking Jesus and demanding an answer. Neither cited scene records the claimed international reaction.",
+      "literary_historical_context": "On the astonishment reading, the comparison links two audiences. Many recoil at the servant’s appearance in verse 14. Nations and kings then encounter a reversal that defeats their expectations. The question about belief in 53:1 continues the theme of unexpected news. The text does not explicitly identify the speakers of that question as the kings.",
+      "original_language": "The Hebrew yazzeh is disputed. The NET notes explain why some infer a causative sense of making people leap in surprise. The Greek translation uses thaumasontai, with many nations as the subject. They will marvel at him. This is ancient evidence for a reading centred on wonder, even though it cannot settle the Hebrew derivation. The final lines in either case concern seeing and understanding.",
+      "interpretation": "The catalogue adds a further step by attributing the astonishment to a message delivered by the servant. Kings could instead be reacting to news about him or to his unexpected vindication. Isaiah gives no speech by the servant in these lines. That distinction matters when comparing Jesus preaching with other people preaching about Jesus.",
+      "empirical_verification": "The repeated references were checked against the catalogue. In Luke 18:31–34 the Gentiles are prospective agents of violence. The people hearing the prediction are the twelve, who fail to grasp it. In Matthew 26:67–68 the mockers speak rather than fall silent. These are different audiences from Isaiah’s kings. Their conduct cannot disprove a later response elsewhere.\n\nRomans 15:18–21 offers a much stronger link. Paul reports work among Gentiles and quotes the closing lines of Isaiah 52:15 to explain his choice of places where Christ was unknown. He quotes the part about seeing and understanding. He leaves out the disputed verb and the kings.",
+      "logical_analysis": "Paul provides evidence that someone acted on this text and reported reaching new audiences. His choice of mission field helps explain the correspondence. A report of successful outreach cannot by itself document rulers silenced by the servant’s reversal.",
+      "counterargument": "A Christian reader can understand the growth of a movement centred on an executed man as precisely the unexpected reversal Isaiah envisages. Paul gives that reading an early textual basis. Even then, conversion, hearing news and being astonished are different responses. The cited scenes establish none of them for a group of nations.",
+      "conclusion": "The astonishment reading has genuine textual support. The catalogue’s two references miss the claimed audience and response. Paul supplies a closer application without documenting the full scene.",
+      "key_findings": [
+        "The references are repeated in the source list itself. The reason for the repetition is unknown.",
+        "Paul quotes the end of the verse, leaving the choice between startle and sprinkle open."
+      ],
+      "open_questions": [
+        "Which account independently describes rulers responding to news of the servant in the manner Isaiah depicts?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i527_h",
+        "i2_scroll",
+        "i527_i",
+        "ps23_isa53",
+        "ps100_luke",
+        "ps69b_mt26",
+        "i11_rm",
+        "sv_lxx",
+        "sv_net",
+        "sv_gen"
+      ]
+    },
+    "related_claims": [
+      "MP-231",
+      "MP-232",
+      "MP-241",
+      "MP-242",
+      "MP-244",
+      "MP-245"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-244",
     "source_group": "messianic",
     "source_number": 244,
     "title": "Jesus' blood purifies peoples",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' blood purifies peoples.",
+    "source_claim_summary": "The catalogue reads the disputed verb in Isaiah 52:15 as sprinkling and identifies the substance as the servant’s own shed blood, applied to nations.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -43696,16 +44166,183 @@
         "url": "https://www.biblegateway.com/passage/?search=Revelation+1%3A5&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "textual_variant",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "A future impact on nations is clear. Whether that impact is a rite of purification depends on a disputed verb.",
+            "source_ids": [
+              "i527_h",
+              "sv_net",
+              "sv_gen"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The poem predates Jesus. Its age does not decide the meaning of the verb or supply the missing liquid.",
+            "source_ids": [
+              "i2_scroll",
+              "i527_h"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Even granting sprinkling, the verse leaves the material and its source unstated. Ritual usage includes oil as well as blood.",
+            "source_ids": [
+              "i527_h",
+              "sv_lev4",
+              "sv_lev14"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The proposed fulfilment concerns removal of guilt. The cited texts provide no independent way to identify a failed purification.",
+            "source_ids": [
+              "pass_heb9",
+              "ps89roy_rev1"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The writings attest a belief in redemption through blood. The efficacy of that sacrifice cannot be verified from these affirmations alone.",
+            "source_ids": [
+              "pass_heb9",
+              "ps89roy_rev1",
+              "ps7217_rev"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Hebrews connects Jesus to sprinkled blood and Revelation extends redemption across nations. The full match relies on combining distinct images and selecting a translation.",
+            "source_ids": [
+              "sv_h12",
+              "ps7217_rev",
+              "sv_rev",
+              "sv_net"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A servant sprinkling nations with his own blood would be unusual. The most distinctive details come from the proposed interpretation.",
+            "source_ids": [
+              "i527_h",
+              "ps23_isa53",
+              "sv_gen"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Shared sacrificial language can explain the links without requiring direct quotation of Isaiah 52:15. The documents offer theological interpretations of the death.",
+            "source_ids": [
+              "pass_heb9",
+              "sv_h12",
+              "ps89roy_rev1"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Counting both alternatives as successes rewards switching translations. The Greek rendering supplies wonder without a rite.",
+            "source_ids": [
+              "messianic",
+              "sv_lxx",
+              "sv_net",
+              "sv_gen"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 52",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Leviticus 4",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+4&version=NRSVUE"
+        },
+        {
+          "reference": "Leviticus 14",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+14&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 9",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+9&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 12",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+12&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 1",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+1&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 5",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+5&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue makes three moves. It chooses the translation sprinkle, supplies blood as the liquid and identifies that blood as the servant’s own. Each move has a different basis. Only the first is a direct translation question.",
+      "literary_historical_context": "Two contexts matter. The immediate scene moves from astonished spectators to silent kings, favouring a response of wonder. The wider poem describes bearing others’ wrongdoing and uses the language of a guilt offering in 53:10. That gives a sacrificial reading more support than verse 15 would have in isolation.",
+      "original_language": "The Hebrew has one verb, yazzeh, followed by many nations. Sprinkling is a familiar use of the Hebrew root. The NET translators object that the recipient normally follows a preposition, which is absent here. Peter Gentry counters that poetry allows a direct object and that context can supply the liquid. He appeals to Leviticus 4:6, 17 and challenges the proposed connection between leaping and emotional surprise.\n\nThe analogy has limits. Leviticus 4 names blood and locates the action before a curtain. In 14:7 the preceding ritual supplies the liquid, and 14:16 also describes sprinkling oil. Even if Gentry is right about the verb, the act by itself cannot identify the substance. Greek Isaiah takes the nations as marvelling at the servant.",
+      "interpretation": "On a priestly reading the servant acts on behalf of others. To reach the catalogue’s claim he must also supply the sacrificial blood. Isaiah 53:10–12 connects his life and death with the good of others. Hebrews makes the combination of priest and self-offering explicit. That is a coherent theological connection, but the phrase his blood is absent from Isaiah 52:15.",
+      "empirical_verification": "In Hebrews 9:13 the explicit reference to sprinkling concerns the ashes of a heifer. Verse 14 argues from ritual cleansing to the power of Christ’s blood to cleanse conscience. Hebrews 12:24 provides a closer verbal link by speaking of sprinkled blood. Revelation 1:5 describes what Jesus did for the worshipping community. The NET textual note favours lysanti, meaning freed, over lousanti, meaning washed. Even the latter would describe washing without specifying sprinkling.\n\nRevelation 5:9 strengthens the international dimension by describing people drawn from every nation through the Lamb’s blood. This is a song in a vision. It attests the community’s understanding of redemption. It cannot independently measure the removal of guilt.",
+      "logical_analysis": "The two catalogue entries count two proposed fulfilments from one disputed word. A reader may see both purification and astonishment in the wider passage. The kings’ silence can still express wonder under the sprinkling reading. But that gives one scene with several implications. It does not supply two independent translations or two independently verified events.",
+      "counterargument": "The strongest case combines a familiar Hebrew ritual verb, the offering in Isaiah 53, the self-offering in Hebrews and the international community of Revelation. That case deserves assessment even if the verb remains unsettled. Grant every link and the texts still explain the meaning Christians assign to Jesus’ death. Establishing that his blood actually removed guilt across nations would require a separate basis for evaluating that effect.",
+      "conclusion": "Sprinkling is a defensible translation. The identity of the liquid, the servant as its source and the actual purification of peoples require additional arguments. The claim remains unestablished even on the translation most favourable to it.",
+      "key_findings": [
+        "One disputed verb supplies two catalogue entries. The kings’ silence remains under either reading.",
+        "Hebrews 12:24 and Revelation 5:9 strengthen different parts of the Christian case.",
+        "The variant in Revelation 1:5 concerns release or washing. Neither wording specifically describes sprinkling nations."
+      ],
+      "open_questions": [
+        "What evidence within Isaiah would identify the ritual agent and victim as the same person?",
+        "How could one test the claimed removal of guilt separately from belief in it?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i527_h",
+        "i2_scroll",
+        "i527_i",
+        "ps23_isa53",
+        "sv_lev4",
+        "sv_lev14",
+        "pass_heb9",
+        "sv_h12",
+        "ps89roy_rev1",
+        "ps7217_rev",
+        "sv_net",
+        "sv_gen",
+        "sv_rev",
+        "sv_lxx"
+      ]
+    },
+    "related_claims": [
+      "MP-241",
+      "MP-242",
+      "MP-243",
+      "MP-253",
+      "MP-256",
+      "MP-273"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-245",
