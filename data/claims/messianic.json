@@ -48082,7 +48082,7 @@
     "source_group": "messianic",
     "source_number": 266,
     "title": "Jesus innocent of wrongdoing and violence",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus innocent of wrongdoing and violence.",
+    "source_claim_summary": "The catalogue links the servant’s innocence and absence of violence to a fellow prisoner’s statement in Luke 23:41 and Pilate’s finding in John 18:38.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -48100,23 +48100,185 @@
         "url": "https://www.biblegateway.com/passage/?search=John+18%3A38&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The line explains why the servant’s treatment was undeserved. A forecast of a later defendant’s conduct remains uncertain.",
+            "source_ids": [
+              "ps23_isa53",
+              "i49x_h49"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Hebrew denial of violence predates the Gospel scenes.",
+            "source_ids": [
+              "i2_scroll",
+              "s53_h"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Violent wrongdoing is a meaningful constraint. The intended scope ranges from the injustice at issue to the servant’s wider conduct.",
+            "source_ids": [
+              "s539_ham",
+              "s534_g",
+              "ps23_isa53"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A well-attested act of deliberate wrongful violence would count against the broad claim. A charge alone would be insufficient.",
+            "source_ids": [
+              "messianic",
+              "s53_h"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The accounts attest a portrayal of innocence and refusal of armed defence. The evidence cannot establish the complete history of conduct claimed.",
+            "source_ids": [
+              "ps22_luke23",
+              "ps69b_jn18",
+              "ps35_trial"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The declarations fit undeserved suffering, but the temple action requires a judgment about what constitutes wrongful force.",
+            "source_ids": [
+              "ps69_mark11",
+              "ps69_john2",
+              "s539_ab"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A general claim of unjust treatment supplies few identifying details about a particular defendant.",
+            "source_ids": [
+              "ps23_isa53",
+              "ps35_trial"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Luke’s repeated innocence motif and John’s structured hearing limit confidence in the speeches as independent historical testimony. Direct use of this verse is uncertain.",
+            "source_ids": [
+              "ps35_trial",
+              "ps109_mark",
+              "ps69b_jn18"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Two favourable statements are selected while the wider conduct question and the adjacent denial of deceit are treated separately.",
+            "source_ids": [
+              "messianic",
+              "ps69_mark11",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 23",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+23&version=NRSVUE"
+        },
+        {
+          "reference": "John 18",
+          "url": "https://www.biblegateway.com/passage/?search=John+18&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 11",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+11&version=NRSVUE"
+        },
+        {
+          "reference": "John 2",
+          "url": "https://www.biblegateway.com/passage/?search=John+2&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 2",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Luke’s fellow prisoner thinks Jesus does not deserve his sentence. John’s Pilate finds no case against him. How far do those judgments support the catalogue’s additional claim that Jesus had done no violence?",
+      "literary_historical_context": "Isaiah 53:8–9 places the servant among people treated as criminals and then denies wrongdoing in conduct and speech. The contrast makes the treatment appear undeserved. A representative suffering for a community could fit this description, as could a personified Israel in light of Isaiah 49:3. The line itself names no defendant or charge.",
+      "original_language": "Hebrew ḥāmās can denote violence, wrongful injury or injustice. Greek Isaiah uses anomia, lawlessness. First Peter 2:22 uses hamartia, sin. The movement from violent wrongdoing to a wider moral category matters. Someone can use force without incurring a particular criminal charge. Conversely, someone can commit injustice without striking anyone.",
+      "interpretation": "The strongest reading in context asks whether the servant had committed a wrong that warranted his treatment. A wider reading asks whether he ever inflicted wrongful harm. The catalogue pairs innocence with nonviolence, so a finding about the prosecution can support part of the claim without deciding the wider question.",
+      "empirical_verification": "Luke 23:39–43 contrasts two condemned men. One rebukes the other and distinguishes their punishment from Jesus’ undeserved fate. Luke also gives Pilate repeated declarations of innocence in verses 4, 14 and 22. Mark 15:32 and Matthew 27:44 describe the other crucified men mocking Jesus. A later change of mind could reconcile these scenes, but none narrates that sequence. The distinctive speech in Luke lacks confirmation from those parallels.\n\nJohn 18:33–38 concerns kingship and a possible challenge to Roman authority. Jesus describes a kingdom whose servants do not fight to prevent his arrest. Earlier, Peter has struck a man and Jesus has ordered him to put the sword away. That is concrete evidence within John for refusing armed defence. Pilate’s assessment concerns the case before him. Neither speaker surveys Jesus’ entire life.",
+      "logical_analysis": "The temple action is the strongest test of an absolute ban on force. Mark 11:15–17 describes expelling buyers and sellers, overturning tables and blocking traffic. John 2:15 adds a whip and livestock. Even if the whip was used only to move animals, overturning tables remains forceful. To show a violation of the narrower Hebrew claim one would still have to establish wrongful harm. Disrupting commerce does not by itself establish an assault on a person.",
+      "counterargument": "Andy Alexis-Baker argues from the Greek that the whip was not used on people. A prophetic protest against perceived abuse could fit both that reading and the refusal of armed defence. Conversely, calling the action prophetic does not settle whether the coercion was justified. The accounts support disruption but never expressly say that Jesus struck a person with the whip. Neither a proven assault nor a lifetime free of wrongdoing follows.",
+      "conclusion": "Luke and John strongly portray the sentence as undeserved. The cited judgments provide limited evidence for a lifetime claim about violence. The temple episode complicates an absolute reading without establishing wrongful assault. Predictive fulfilment remains unverified.",
+      "key_findings": [
+        "A verdict on the charges and a judgment about every use of force have different scopes.",
+        "Luke alone among the Synoptic accounts gives a condemned man this defence of Jesus.",
+        "The temple accounts describe forceful disruption. The target of the whip matters for an allegation of assault."
+      ],
+      "open_questions": [
+        "Does the catalogue require absence of all coercion, absence of wrongful harm or innocence of the charge that led to execution?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "s534_g",
+        "ps23_pet2",
+        "ps22_luke23",
+        "ps69b_jn18",
+        "ps109_mark",
+        "ps109_matt",
+        "ps35_trial",
+        "ps69_mark11",
+        "ps69_john2",
+        "s539_ham",
+        "s539_ab",
+        "i49x_h49"
+      ]
+    },
+    "related_claims": [
+      "MP-124",
+      "MP-258",
+      "MP-259",
+      "MP-262",
+      "MP-265",
+      "MP-267"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-267",
     "source_group": "messianic",
     "source_number": 267,
-    "title": "Jesus speaks truthfully",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus speaks truthfully.",
+    "title": "Jesus speaks without deceit",
+    "source_claim_summary": "The catalogue identifies the servant’s absence of deceit with the description of Jesus in 1 Peter 2:22.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -48130,16 +48292,154 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Peter+2%3A22&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The denial of deceit helps explain unjust suffering. Its intent to predict a specific future speaker remains uncertain.",
+            "source_ids": [
+              "ps23_isa53"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Hebrew clause predates the Christian application in the letter.",
+            "source_ids": [
+              "i2_scroll",
+              "s53_h"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The conduct is identifiable, but the servant and the range of speech covered are left open.",
+            "source_ids": [
+              "s539_mir",
+              "ps23_isa53"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "One securely established instance of intentional deception could defeat the unrestricted claim. The disputed wording and intention in John require care.",
+            "source_ids": [
+              "ps69_john7",
+              "s539_j7"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "First Peter affirms the trait without documenting a lifetime of speech. John 7 leaves the speaker’s intention unresolved.",
+            "source_ids": [
+              "ps23_pet2",
+              "ps69_john7"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The literary correspondence is close. Whether all relevant conduct conforms to the description remains uncertain.",
+            "source_ids": [
+              "s534_g",
+              "s539_pet",
+              "ps69_john7"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A lifetime free of deception would be demanding. The frequency of such conduct cannot be inferred from an exemplary portrait.",
+            "source_ids": [
+              "ps23_pet2",
+              "s539_mir"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "First Peter adapts Isaiah’s paired clauses and surrounding imagery. The wording is dependent evidence for this match.",
+            "source_ids": [
+              "s534_g",
+              "s539_pet",
+              "ps23_pet2"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The list separates one paired description and cites the adaptation without testing the difficult exchange in John.",
+            "source_ids": [
+              "messianic",
+              "ps23_isa53",
+              "ps69_john7"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 2",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+2&version=NRSVUE"
+        },
+        {
+          "reference": "John 7",
+          "url": "https://www.biblegateway.com/passage/?search=John+7&version=NRSVUE"
+        },
+        {
+          "reference": "John 18",
+          "url": "https://www.biblegateway.com/passage/?search=John+18&version=NRSVUE"
+        }
+      ],
+      "text_summary": "First Peter describes Jesus in the language of Isaiah. The verbal match is unusually close. Its value depends on whether the letter independently documents Jesus’ speech or uses the servant’s words to teach readers how to respond to mistreatment.",
+      "literary_historical_context": "Isaiah pairs conduct and speech in a single description of undeserved suffering. First Peter 2:18–25 addresses enslaved people facing unjust treatment. The author presents Christ as their example, describes his refusal to answer abuse with abuse and continues with Isaiah’s images of wounds and wandering sheep. That setting explains the choice of this particular line.",
+      "original_language": "Hebrew mirmah denotes deceit. Greek Isaiah has dolon, the object of an implied verb carried over from the preceding clause. First Peter uses the same noun in the nominative, dolos, with a passive verb meaning was found. The letter also changes the first clause from lawlessness to sin. The two clauses remain in Isaiah’s order, with the mouth image intact. This is a close adaptation rather than an independent verbal coincidence.",
+      "interpretation": "The catalogue concerns deceit. An honest mistake would not establish deception. A deliberately misleading statement could do so even if technically true. First Peter’s next sentence emphasises conduct under abuse, but verse 22 states the claim broadly enough to warrant testing a difficult conversation outside the Passion.",
+      "empirical_verification": "John 7:1–14 supplies a serious test. Jesus’ brothers urge him to display his works publicly. In the NRSVUE he declines to go to the festival, remains in Galilee, then goes privately after they leave. He teaches publicly midway through the festival. A listener could reasonably take the initial denial to mean he would stay away altogether. The later private journey makes that reading difficult to dismiss.\n\nThe NET textual note reports that most manuscripts, including early witnesses, read oupō (not yet). That reading allows a later departure directly. The editors prefer ouk (not), in part because a copyist could have eased the tension with verse 10. A proposed copying motive is an inference. The two readings should be assessed separately.",
+      "logical_analysis": "On the harder reading, the brothers’ demand for publicity and Jesus’ explanation about timing support a refusal to join their proposed trip. The words of refusal do not expressly say with you or publicly. If Jesus already planned to go and meant his brothers to believe he would stay home, the statement would be deceptive. A decision made later or a refusal limited to their proposal would yield a different result. John gives no direct access to his intention at the moment of speaking.",
+      "counterargument": "The letter could both quote Isaiah and preserve a sincere judgment grounded in remembered conduct. John 18:20–23 also portrays Jesus inviting scrutiny of his public teaching. These considerations support a tradition of openness. First Peter supplies no independent account of the festival conversation or a survey of Jesus’ statements. Its use of Isaiah explains the exact wording even if the underlying judgment was historically sound.",
+      "conclusion": "First Peter securely documents a Christian application of Isaiah 53:9. The verbal agreement follows from the author’s use of the passage. John 7 raises a genuine difficulty but cannot establish intent to mislead. The available evidence establishes neither a lifetime absence of deceit nor a decisive counterexample.",
+      "key_findings": [
+        "First Peter adapts both halves of Isaiah 53:9 and continues drawing on the poem.",
+        "The manuscript variant in John 7:8 changes the strength of the apparent conflict.",
+        "A misleading impression and a demonstrated intention to deceive are separate findings."
+      ],
+      "open_questions": [
+        "What evidence could distinguish a refusal of the proposed public journey from a deliberate attempt to conceal an existing plan?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "s534_g",
+        "ps23_pet2",
+        "s539_mir",
+        "s539_pet",
+        "ps69_john7",
+        "s539_j7",
+        "ps69b_jn18"
+      ]
+    },
+    "related_claims": [
+      "MP-123",
+      "MP-255",
+      "MP-259",
+      "MP-265",
+      "MP-266",
+      "MP-281"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-268",
