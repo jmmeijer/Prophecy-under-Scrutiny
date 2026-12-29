@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-270",
+  "figures": [
+    {
+      "id": "mp270-life",
+      "section": "logical_analysis",
+      "type": "comparison",
+      "title": "Who lives long, and for how long?",
+      "caption": "Isaiah pairs offspring with length of days. Romans 6:9 makes a stronger claim about duration. Job illustrates how long life can include a natural death.",
+      "description": "Compare the recipients of the promise and the duration specified in Hebrew and Greek Isaiah, Job and Romans.",
+      "source_ids": [
+        "s53_h",
+        "s534_g",
+        "s5310_job",
+        "s5310_rom",
+        "s53_net"
+      ],
+      "columns": [
+        "Passage",
+        "Who is in view?",
+        "What is said about life?"
+      ],
+      "rows": [
+        [
+          "Hebrew Isaiah 53:10",
+          "The servant sees offspring.",
+          "His days are prolonged. No endpoint is specified."
+        ],
+        [
+          "Greek Isaiah 53:10 (Swete)",
+          "The speakers see offspring.",
+          "Long life describes the offspring."
+        ],
+        [
+          "Job 42:16–17",
+          "Job sees four generations.",
+          "He lives another 140 years and dies."
+        ],
+        [
+          "Romans 6:9",
+          "Christ, raised from the dead",
+          "Paul explicitly excludes another death. The verse does not mention offspring."
+        ]
+      ]
+    }
+  ]
+}
