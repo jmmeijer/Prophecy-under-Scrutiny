@@ -49164,8 +49164,8 @@
     "id": "MP-272",
     "source_group": "messianic",
     "source_number": 272,
-    "title": "Jesus' suffering satisfies God's purpose",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' suffering satisfies God's purpose.",
+    "title": "God is fully satisfied with Jesus’ suffering",
+    "source_claim_summary": "The catalogue takes God to be the one fully satisfied with the servant’s suffering and cites Jesus’ words in John 12:27.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -49179,23 +49179,145 @@
         "url": "https://www.biblegateway.com/passage/?search=John+12%3A27&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "Satisfaction is anticipated, but a prediction about God’s own response is uncertain.",
+            "source_ids": [
+              "ps23_isa53",
+              "s53_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Both the Hebrew passage and early evidence for the light reading predate the Gospel.",
+            "source_ids": [
+              "i2_scroll",
+              "sv_gen"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The verbs do not name God as subject or specify the suffering as the object of his satisfaction.",
+            "source_ids": [
+              "s53_h",
+              "s534_g"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The catalogue supplies no observable test for the degree of divine satisfaction.",
+            "source_ids": [
+              "messianic",
+              "pass_j12"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The reported dialogue concerns purpose and glory. God’s complete satisfaction remains unverified.",
+            "source_ids": [
+              "pass_j12"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Jesus’ acceptance of the hour does not express the Father’s assessment of the completed suffering.",
+            "source_ids": [
+              "pass_j12",
+              "ps23_isa53"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "The distinctiveness of a divine assessment cannot be estimated from the reported prayer.",
+            "source_ids": [
+              "pass_j12"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John knows the song and cites verse 1 nearby. Direct borrowing of verse 11 in the prayer is uncertain.",
+            "source_ids": [
+              "pass_j12",
+              "ps23_isa53"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The entry counts the successful purpose again while shifting satisfaction from the servant to God.",
+            "source_ids": [
+              "messianic",
+              "s53_net"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John+12&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Who finds satisfaction, and what brings it about? The servant seeing the fruit of his suffering and God accepting that suffering are compatible ideas. The first does not establish the second.",
+      "literary_historical_context": "Verse 10 distinguishes what the Lord intends from what the servant receives. The servant sees offspring and enjoys prolonged days. The next line returns to seeing after anguish. The words my servant later in verse 11 make the divine voice clear there. A speaker describing someone else can use the third person throughout.",
+      "original_language": "The Hebrew verbs yirʾeh and yisbaʿ mean he will see and he will be satisfied. Neither names its subject. The Masoretic text leaves the object of seeing unstated. Peter Gentry favours the reading with light attested in several Qumran witnesses. Greek Isaiah also has light, with God showing it to the sufferer. That reading gives the servant something to see after anguish. It does not describe the Father inspecting a payment.",
+      "interpretation": "The continuity with the servant seeing offspring favours the servant as the one satisfied. The NRSVUE and NET both connect satisfaction to his knowledge in their main readings. The phrase about knowledge can also introduce the next clause about making many righteous. Either division allows the servant to experience satisfaction. Rashi takes the language in the ordinary sense of enjoying the fruit of one’s labour.",
+      "empirical_verification": "John 12:23–26 compares a death that benefits others to a grain producing fruit. In verse 27 Jesus voices distress and accepts the approaching hour. In verse 28 he asks the Father to glorify his name. The heavenly reply affirms past and future glorification. Even if that reply is accepted as reported, it comes before the death and does not declare that the suffering has fully satisfied God.",
+      "logical_analysis": "The catalogue needs a bridge from Jesus accepting a task to God judging its outcome sufficient. Acceptance by the agent and approval by the one who commissioned the work answer different questions. John’s explicit appeal to Isaiah 53:1 in 12:37–38 concerns unbelief. It cannot automatically be extended to every clause of the song.",
+      "counterargument": "The strongest Christian case draws on the whole sequence. The Lord’s purpose succeeds in verse 10, the servant benefits many in verse 11 and God rewards him in verse 12. John’s images of fruit and glory fit that account. The sequence supports divine approval as a theological inference. It gives less support to making God the subject of the satisfaction verb or treating the suffering itself as what satisfies him.",
+      "conclusion": "The servant is the more likely subject. Divine approval is a plausible inference from the surrounding poem. The cited prayer does not demonstrate the catalogue’s stronger claim about God’s complete satisfaction.",
+      "key_findings": [
+        "The text distinguishes the servant’s experience from the Lord’s purpose.",
+        "John 12:28 addresses glory. The catalogue cites verse 27, where Jesus describes his own response."
+      ],
+      "open_questions": [
+        "What signals a change of subject from the servant who sees offspring to God at the next occurrence of the verb see?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "s534_g",
+        "pass_j12",
+        "sv_gen",
+        "s53_r"
+      ]
+    },
+    "related_claims": [
+      "MP-245",
+      "MP-268",
+      "MP-270",
+      "MP-271",
+      "MP-273"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-273",
     "source_group": "messianic",
     "source_number": 273,
-    "title": "Servant Jesus makes people righteous",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Servant Jesus makes people righteous.",
+    "title": "God’s servant justifies people",
+    "source_claim_summary": "The catalogue identifies the servant’s work of justification with Paul’s account of Jesus’ death and obedience in Romans 5:8–9 and 18–19.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -49209,23 +49331,154 @@
         "url": "https://www.biblegateway.com/passage/?search=Romans+5%3A8-9%2C+18-19&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "On the main Hebrew reading the servant is expected to secure a benefit for many. The identification with Jesus is a further step.",
+            "source_ids": [
+              "ps23_isa53",
+              "s53_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The servant passage predates Paul’s letter.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The judicial language constrains the theme, but the beneficiary and nature of the judgment vary across readings.",
+            "source_ids": [
+              "s534_g",
+              "s53_r",
+              "s53_net"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The cited verses provide no independent way to test a change of standing before God.",
+            "source_ids": [
+              "pass_rom5"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The execution is historically supported. The acquittal of beneficiaries is Paul’s interpretation of its effect.",
+            "source_ids": [
+              "ps35_trial",
+              "pass_rom5"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The one-to-many relationship corresponds closely under a legal reading. The Greek construction puts the servant in a different role.",
+            "source_ids": [
+              "ps23_isa53",
+              "s534_g",
+              "pass_rom5"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "The combined motifs narrow the comparison. Their rarity as an actual saving event cannot be established.",
+            "source_ids": [
+              "pass_rom5",
+              "ps23_isa53"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Paul’s Adam comparison supplies a distinct argument. The extent of his reliance on the servant passage remains unclear.",
+            "source_ids": [
+              "pass_rom5",
+              "s53_h"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The list counts justification separately from the bearing of guilt that helps explain it in the same line.",
+            "source_ids": [
+              "messianic",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 5",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+5&version=NRSVUE"
+        }
+      ],
+      "text_summary": "One righteous servant benefits many. Paul likewise explains how one person’s obedience can benefit many. The central question is what kind of change each writer attributes to that person.",
+      "literary_historical_context": "Verse 9 denies violence and deceit. Verse 11 links righteousness with bearing others’ iniquities. The contrast between an innocent sufferer and those who benefit gives a judicial reading real force. The servant’s identity still requires interpretation. Isaiah 49:3 names Israel, while verses 5–6 give the servant a mission to restore Israel. A representative can embody the group and also act for it.",
+      "original_language": "The Hebrew verb yatsdiq can describe declaring someone in the right, vindicating a person or leading people into righteousness. The NET notes favour acquittal because the servant carries others’ sins. The phrase about knowledge may explain how the servant acts or complete the preceding description of satisfaction. Greek Isaiah takes a different direction. The righteous person who serves many is himself the object of justification. The many are those he serves.",
+      "interpretation": "The direction of the action matters. On the NRSVUE reading the servant makes many righteous. On the Greek reading the righteous servant receives vindication. Rashi takes the servant as a judge who renders just decisions for litigants. These readings differ on whether guilty people acquire a new standing, an innocent person is vindicated or a community receives justice.",
+      "empirical_verification": "Romans 5:8–9 says that Christ died for sinners and that the community has already been justified by his blood. Verses 18–19 contrast the effects of Adam’s trespass and Christ’s obedience. Verse 18 speaks of all, verse 19 of the many, and verse 17 describes recipients of grace. Paul offers a reasoned explanation of the community’s standing before God. Historical evidence for an execution cannot measure that standing.",
+      "logical_analysis": "The correspondence is strongest under the acquittal reading. One person’s action benefits others in a judicial setting, and the surrounding passages connect that benefit to wrongdoing. But Paul’s argument depends on a contrast with Adam that the servant poem does not supply. The resemblance alone cannot decide whether Paul is interpreting Isaiah or drawing on related ideas.",
+      "counterargument": "The convergence of one obedient person, many beneficiaries and the treatment of sin is more specific than a shared word for righteousness. A Christian reading can reasonably see the poem behind Paul’s argument even without an explicit quotation. That strengthens the case for continuity of interpretation. It also makes Paul’s formulation less useful as an independent test of the prediction.",
+      "conclusion": "This is a substantial conceptual match under a defensible Hebrew reading. The competing readings and the absence of independent evidence for a change in standing before God leave predictive fulfilment unverified.",
+      "key_findings": [
+        "Greek Isaiah makes the righteous servant the recipient of vindication.",
+        "Romans 5 explains justification through the contrast between Adam and Christ.",
+        "The strongest correspondence depends on reading the servant as securing acquittal for others."
+      ],
+      "open_questions": [
+        "What evidence would distinguish a declaration of innocence from a change in conduct as the intended benefit for the many?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "s534_g",
+        "pass_rom5",
+        "s53_r",
+        "i49x_h49",
+        "ps35_trial"
+      ]
+    },
+    "related_claims": [
+      "MP-229",
+      "MP-253",
+      "MP-269",
+      "MP-271",
+      "MP-272",
+      "MP-274"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-274",
     "source_group": "messianic",
     "source_number": 274,
-    "title": "Jesus carries the sins of humanity",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus carries the sins of humanity.",
+    "title": "Jesus bears the sins of all humanity",
+    "source_claim_summary": "The catalogue extends the servant’s bearing of iniquities to all humanity and cites Hebrews 9:28.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -49239,16 +49492,154 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+9%3A28&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The servant’s bearing of others’ iniquities is presented as an expected action on the forward-looking reading of verse 11.",
+            "source_ids": [
+              "ps23_isa53",
+              "s53_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Hebrew wording predates the Christian application.",
+            "source_ids": [
+              "i2_scroll",
+              "s53_h"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The action and its relation to the many are explicit. The boundary of that group is open.",
+            "source_ids": [
+              "s53_h",
+              "s534_g"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The scope of guilt removed by a heavenly offering has no independent observational test in the passage.",
+            "source_ids": [
+              "pass_heb9"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The death is supported historically. The claim that it carried every person’s sins cannot be verified from an execution report.",
+            "source_ids": [
+              "ps35_trial",
+              "pass_heb9"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Sin-bearing matches directly. Hebrews 2 supports breadth while the cited line says many.",
+            "source_ids": [
+              "pass_heb9",
+              "ps22_heb2",
+              "ps23_isa53"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A universal transfer would be distinctive if established. A scriptural description of it cannot establish its frequency.",
+            "source_ids": [
+              "pass_heb9",
+              "s534_g"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The close Greek echo of verse 12 makes the wording of Hebrews poor independent evidence for the predicted result.",
+            "source_ids": [
+              "s534_g",
+              "s5311_heb"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue repeats the scope claim from MP-256 and MP-264 and counts the adjacent sin-bearing clause again in MP-278.",
+            "source_ids": [
+              "messianic",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 2",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+2&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 9",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+9&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The claim has two parts. The servant bears other people’s sins, and those people include every human being. Hebrews 9:28 explicitly affirms the first. Its description of the beneficiaries requires a closer look.",
+      "literary_historical_context": "The final clause of verse 11 refers back to the people just mentioned. Verse 12 repeats the theme and adds intercession. The catalogue returns to that line in MP-278. Two appearances of the same motif in the poem strengthen its importance without supplying two historical events.",
+      "original_language": "The Hebrew suffix in ʿavonotam means their. The verb yisbol conveys carrying a burden. The pronoun points back to the many. Greek Isaiah 53:11 likewise speaks of their sins. Verse 12 brings together the words for sins, many and bearing that appear in Hebrews 9:28. The different verb forms fit the different sentences. The closest verbal parallel to the catalogue’s citation is therefore in the next verse.",
+      "interpretation": "The context of suffering and reparation supports a representative bearing of guilt. Rashi compares the responsibility borne by priests for the sanctuary. That analogy allows a role on behalf of others without requiring that the servant endure each person’s precise sentence. Neither approach determines the number of people covered.",
+      "empirical_verification": "Hebrews 9:24–28 contrasts repeated priestly entry with Christ’s single offering. The author describes a future appearance for the salvation of those awaiting him. That final group need not be identical in scope to those whose sins he bears. The historical death and the author’s explanation of heavenly priestly action require different evidence. The latter is not independently observed in the passage.",
+      "logical_analysis": "The frequency of the offering and its reach are separate questions. Once answers how often. Many describes the beneficiaries without specifying an outer boundary. Treating many as necessarily fewer than all would also overstate the evidence. A contrast between one representative and a multitude can include everyone.",
+      "counterargument": "Hebrews 2:9 gives the catalogue its strongest support within the same writing. It describes Jesus tasting death for everyone. Isaiah 49:6 also extends salvation to the ends of the earth. These passages make a worldwide reading plausible. A further argument must show that tasting death for everyone and bearing every person’s guilt have precisely the same reach and that Isaiah 53:11 already specifies it.",
+      "conclusion": "Sin-bearing is explicit in the poem and in Hebrews. Universal scope has support elsewhere in Hebrews, but the cited line leaves it open. The verbal echo and the theological interpretation do not independently verify the effect of Jesus’ death.",
+      "key_findings": [
+        "The closest Greek wording to Hebrews 9:28 occurs in Isaiah 53:12.",
+        "Many permits a universal reading without requiring it.",
+        "Hebrews 2:9 is stronger evidence for universal scope than the catalogue’s citation."
+      ],
+      "open_questions": [
+        "Does Hebrews use tasting death for everyone and bearing the sins of many for exactly the same group?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "s534_g",
+        "pass_heb9",
+        "ps22_heb2",
+        "s5311_heb",
+        "i49x_h49",
+        "s53_r",
+        "ps35_trial"
+      ]
+    },
+    "related_claims": [
+      "MP-253",
+      "MP-256",
+      "MP-257",
+      "MP-264",
+      "MP-269",
+      "MP-273",
+      "MP-278"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-275",
