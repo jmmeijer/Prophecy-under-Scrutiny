@@ -168,7 +168,7 @@ try {
             assert.equal(await page.locator('.collection-entry').count(),3);
           }
           if(name==='calibration-252'||name==='interim-252'){
-            assert.ok(!entry.overflow,'Report overflow');
+            assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Report overflow');
             const detail=page.locator('main article.calibration details').first();
             await detail.locator('summary').click();
             assert.ok(await detail.evaluate(el=>el.open));
