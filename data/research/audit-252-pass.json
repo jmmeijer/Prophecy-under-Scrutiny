@@ -1,0 +1,199 @@
+{
+  "protocol": "56d3d477a95099601e8bf3ece669055ccf3aa21e",
+  "order": "P1 P2 P3 P4 F1 F2 E1 E2 E3",
+  "legend": "I = interpretive extension, N in the second position = not demonstrated, P = partial, N in the third position = not established",
+  "grades": [
+    {
+      "slot": 1,
+      "scores": "++++??-?-",
+      "labels": "INN",
+      "reason": "Judah’s sceptre gives the blessing a real dynastic horizon. Luke places Judah in Joseph’s line, but the link to Jesus is qualified in 3:23 and descent alone would not demonstrate continuing rule."
+    },
+    {
+      "slot": 2,
+      "scores": "-+--??---",
+      "labels": "INN",
+      "reason": "Matthew connects the children’s acclamation to the psalm expressly. The psalm praises God’s use of infants against enemies. A temple acclamation is a possible application, with the quotation shaping its telling."
+    },
+    {
+      "slot": 3,
+      "scores": "?+++---?-",
+      "labels": "INN",
+      "reason": "A royal designation is much more specific than general wisdom. The neighbours marvel at wisdom without calling Jesus Counsellor. Whether the birth announcement looks forward from its speaker’s own time is less clear."
+    },
+    {
+      "slot": 4,
+      "scores": "-+--?--?-",
+      "labels": "INN",
+      "reason": "The letter supplies exactly the intermediary Job longs for. Job is lamenting the lack of an arbiter in his dispute, and the letter asserts a theological role rather than documenting an arbitration."
+    },
+    {
+      "slot": 5,
+      "scores": "-+--+?-?-",
+      "labels": "INN",
+      "reason": "Crucifixion gives strong grounds for agony. Mark reports a cry using the psalm’s opening, while the detailed bodily imagery in the cited lines remains unverified. A lament can describe pain without forecasting Calvary."
+    },
+    {
+      "slot": 6,
+      "scores": "++++?--?-",
+      "labels": "INN",
+      "reason": "Chronicles describes one of David’s sons building the house. Matthew’s title supports a dynastic reading but neither a later descendant nor a healing acclamation identifies that immediate builder."
+    },
+    {
+      "slot": 7,
+      "scores": "?+??---?-",
+      "labels": "INN",
+      "reason": "Seeing God after bodily destruction makes a resurrection reading plausible. Job seeks his own vindication. John describes future resurrection in general and offers no observation of Job rising."
+    },
+    {
+      "slot": 8,
+      "scores": "++++??-?-",
+      "labels": "INN",
+      "reason": "The promise includes physical descent and a dynasty. Matthew attests Davidic identity through Joseph’s family while distinguishing Joseph from Mary’s childbearing. The genealogy alone leaves biological continuity unresolved."
+    },
+    {
+      "slot": 9,
+      "scores": "++???--?-",
+      "labels": "INN",
+      "reason": "Simeon identifies the child with salvation, a close echo of the servant’s mission. His declaration of hope does not document the gathering of Israel described in the oracle."
+    },
+    {
+      "slot": 10,
+      "scores": "-+???+?--",
+      "labels": "INN",
+      "reason": "The taunt is unusually close at the narrative level. Matthew’s wording echoes the very psalm being tested. The lament supplies no clear future setting and the echo cannot authenticate the exact speech."
+    },
+    {
+      "slot": 11,
+      "scores": "-+--??-?-",
+      "labels": "INN",
+      "reason": "Luke and Acts call Jesus holy. The song celebrates the holiness of the God who delivered Israel. Shared attribution supplies no forecast of a distinct person or independent test of holiness."
+    },
+    {
+      "slot": 12,
+      "scores": "++??---?-",
+      "labels": "INN",
+      "reason": "The oracle expects nations to seek instruction at Zion. The Samaritan woman expects revelation from Messiah. An expectation voiced by one hearer does not show nations coming to learn."
+    },
+    {
+      "slot": 13,
+      "scores": "-+--+?---",
+      "labels": "INN",
+      "reason": "Thirst is credible in an execution and John explicitly frames the saying through scripture. The psalm’s dry mouth fits the ordeal, but the speaker’s distress supplies no distinctive future target."
+    },
+    {
+      "slot": 14,
+      "scores": "-+--+?-?-",
+      "labels": "INN",
+      "reason": "The tax trap and arrest plot fit deliberate entrapment. Mark 12 also preserves the tax dispute. The lament’s snares fit a wide range of threats and give no unique test of these incidents."
+    },
+    {
+      "slot": 15,
+      "scores": "++++????-",
+      "labels": "INN",
+      "reason": "Jesse is a concrete family marker. Luke traces the line through David to Jesse, yet the biological link through Joseph is unresolved. Actual ancestry is outside a narrator’s control even though its reporting is not."
+    },
+    {
+      "slot": 16,
+      "scores": "?+???+?--",
+      "labels": "INN",
+      "reason": "Acts expressly claims escape from decay in two speeches. The source can express hope of deliverance from the grave. Two applications in one work cannot independently verify the body’s condition."
+    },
+    {
+      "slot": 17,
+      "scores": "-+--+--?-",
+      "labels": "INN",
+      "reason": "The temple setting fits Jesus’ visit, but the greeting blesses an arrival at a functioning sanctuary. It gives no destruction deadline and does not identify a final visitor."
+    },
+    {
+      "slot": 18,
+      "scores": "-+--??---",
+      "labels": "INN",
+      "reason": "The temple action in John and Mark 11 supports zeal as a plausible motive. John attributes the scriptural connection to the disciples’ recollection. Neither the inner motive nor a forecast follows from the quotation alone."
+    },
+    {
+      "slot": 19,
+      "scores": "-+--+?-?-",
+      "labels": "INN",
+      "reason": "Humiliation during execution fits extreme isolation and pain. The psalm describes anguish extending from youth and leaves the speaker in darkness. The selected ordeal does not establish that whole portrait."
+    },
+    {
+      "slot": 20,
+      "scores": "?+--?--?-",
+      "labels": "INN",
+      "reason": "The royal warning offers refuge and blessing. John promises life through belief. The object of refuge and the equation of blessing with eternal life need additional argument."
+    },
+    {
+      "slot": 21,
+      "scores": "++?++??--",
+      "labels": "IPN",
+      "reason": "The named region and the tradition of public preaching there in Mark 1 support a geographical correspondence. Matthew explicitly applies Isaiah. The oracle promises regional relief without specifying the start of an itinerant ministry."
+    },
+    {
+      "slot": 22,
+      "scores": "-++???---",
+      "labels": "INN",
+      "reason": "Greek Isaiah gives a close parallel to slaps. The Hebrew speaks of plucking and Matthew specifies the face with the spitting. The difference matters to any precise match."
+    },
+    {
+      "slot": 23,
+      "scores": "-+--+--?-",
+      "labels": "INN",
+      "reason": "Luke relates a birth and the surrounding scene assigns saving significance. The psalmist recalls reliance on God from birth. Being sustained as a child is different from being born to save."
+    },
+    {
+      "slot": 24,
+      "scores": "-+???+---",
+      "labels": "INN",
+      "reason": "Head shaking and mockery fit the narrative closely. Matthew’s nearby rescue taunt also draws on the psalm, so the precise gesture is difficult to verify apart from the literary pattern."
+    },
+    {
+      "slot": 25,
+      "scores": "-+--?--?-",
+      "labels": "INN",
+      "reason": "Fruitfulness links the two images. The psalm prays for abundant grain under a king while John explains fruitful death through a single seed. No dying seed is required by the prayer."
+    },
+    {
+      "slot": 26,
+      "scores": "++++?--?-",
+      "labels": "INN",
+      "reason": "The named office and its transfer are concrete. Revelation deliberately reuses the key imagery. Authority over a royal household does not specify universal authority or a change of recipient to Jesus."
+    },
+    {
+      "slot": 27,
+      "scores": "-+--??-?-",
+      "labels": "INN",
+      "reason": "Flight is plausible and leaves Jesus alone. The psalm’s acquaintances recoil from a neighbour in distress. Fear during an arrest is a different possible cause, and Mark already invokes scattered sheep."
+    },
+    {
+      "slot": 28,
+      "scores": "-+--?--?-",
+      "labels": "INN",
+      "reason": "Hebrews explicitly invokes Melchizedek’s order. Genesis reports a priest blessing Abram without announcing a successor. The claim to heavenly office cannot be checked by the narrative of the meeting."
+    },
+    {
+      "slot": 29,
+      "scores": "++??+??--",
+      "labels": "IPN",
+      "reason": "The mission reaches Gentiles in Acts, a substantive match in audience. Paul and Barnabas apply the commission to themselves. John’s universal light saying does not independently identify the sole agent or show worldwide deliverance."
+    },
+    {
+      "slot": 30,
+      "scores": "-+--?----",
+      "labels": "INN",
+      "reason": "Paul makes the identification explicit. Exodus recounts water for a thirsty community. The later spiritual identification supplies both the proposed referent and the evidence for it."
+    },
+    {
+      "slot": 31,
+      "scores": "-+--?--?-",
+      "labels": "INN",
+      "reason": "A calling before birth fits a prophetic vocation. Matthew 1:18 concerns conception. The nearby naming instruction supports a vocation, but the cited verse alone does not establish the speaker’s identity."
+    },
+    {
+      "slot": 32,
+      "scores": "-+--+?-?-",
+      "labels": "INN",
+      "reason": "Luke announces a mission to vulnerable people and describes healings. The psalm praises God for restoration and care. Luke’s reading draws from Isaiah and the shared theme supplies no distinct future identity."
+    }
+  ]
+}
