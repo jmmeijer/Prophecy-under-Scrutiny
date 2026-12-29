@@ -167,15 +167,6 @@ try {
             assert.ok(search.y+search.height<=viewport.height+1,'Homepage search must be in the first viewport');
             assert.equal(await page.locator('.collection-entry').count(),3);
           }
-          if(name==='calibration-252'||name==='interim-252'){
-            assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Report overflow');
-            const detail=page.locator('main article.calibration details').first();
-            await detail.locator('summary').click();
-            assert.ok(await detail.evaluate(el=>el.open));
-            assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Expanded report overflow');
-            await detail.locator('summary').click();
-            await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
-          }
           if(name==='research'){
             assert.deepEqual(await page.locator('[data-report]').evaluateAll(rows=>rows.map(row=>row.dataset.report)),[
               'research/messianic-interim-252/','research/messianic-interim-197/','research/messianic-interim-156/',
@@ -227,6 +218,15 @@ try {
           const expectedOrder=['Skip to content','Prophecy Under Scrutiny home',...(navigation.compact?[themeLabel,...destinations]:[...destinations,themeLabel])];
           assert.deepEqual(entry.keyboard.slice(0,7).map(x=>x.label),expectedOrder,'Header keyboard order');
           assert.ok(entry.keyboard.slice(0,7).every(x=>x.inViewport&&x.outline==='solid 2px'),'Header keyboard focus missing or obscured');
+          if(name==='calibration-252'||name==='interim-252'){
+            assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Report overflow');
+            const detail=page.locator('main article.calibration details').first();
+            await detail.locator('summary').click();
+            assert.ok(await detail.evaluate(el=>el.open));
+            assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Expanded report overflow');
+            await detail.locator('summary').click();
+            await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+          }
           if(name==='relationships'){
             assert.ok(!entry.overflow,'Relationship explorer overflow');
             assert.equal(entry.contrast.distinctFlags,0,'Relationship explorer contrast warning');
