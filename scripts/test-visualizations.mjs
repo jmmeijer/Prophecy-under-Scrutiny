@@ -76,9 +76,11 @@ try{
     await page.goto(base+'research/');
     const researchClaims=(await readClaims()).claims;
     const researchAssessed=researchClaims.filter(c=>c.research_status==='draft'||c.research_status==='reviewed');
-    assert.equal(await page.locator('[data-report]').count(),4);
+    assert.equal(await page.locator('[data-report]').count(),5);
+    assert.equal(await page.locator('[data-report]').first().getAttribute('data-report'),'research/messianic-interim-252/');
+    assert.equal(await page.locator('section[aria-labelledby="audit-reports"] a[href$="research/audit-252/"]').count(),1);
     assert.equal(await page.locator('main a[href*="/claims/MP-"],main a[href*="/claims/LD-"],main a[href*="/claims/FT-"]').count(),0,'Research duplicates individual inventory');
-    assert.deepEqual(await page.locator('[data-report] time').evaluateAll(els=>els.map(e=>e.dateTime)),['2026-12-20','2026-12-17','2026-12-12','2026-12-09']);
+    assert.deepEqual(await page.locator('[data-report] time').evaluateAll(els=>els.map(e=>e.dateTime)),['2026-12-29','2026-12-20','2026-12-17','2026-12-12','2026-12-09']);
     for(const s of ['draft','reviewed','not_reviewed']){
       const link=page.locator('[data-total-status="'+s+'"]');
       assert.equal(Number(await link.getAttribute('data-count')),researchClaims.filter(c=>c.research_status===s).length);

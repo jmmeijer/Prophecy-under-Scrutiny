@@ -35,6 +35,20 @@ const referenceNumbers = new Map(references.map(([id], index) => [id, index + 1]
       <section id="fairness"><h2>Rules of fair evaluation</h2>{standard.rules.map(r=><div class="standard-rule"><h3>{r.title}</h3><p>{r.text}</p></div>)}<h3>Examples from the research</h3>{standard.examples.map(e=><div class="standard-rule"><h4><a href={sitePath('claims/'+e.claim_id+'/')}>{e.title}</a></h4><p>{e.text}</p></div>)}</section>
       <section id="foundations"><h2>Intellectual foundations</h2><p>{standard.attribution.intro}</p><h3>Paulogia's attributed checklist <sup class="standard-citations">[{standard.attribution.source_ids.map((id,i)=><>{i>0&&', '}<a href={'#source-'+id} aria-label={'Reference '+referenceNumbers.get(id)+': '+registry[id].title}>{referenceNumbers.get(id)}</a></>)}]</sup></h3><ol>{standard.attribution.checklist.map(item=><li>{item}</li>)}</ol><p class="research-note">{standard.attribution.note}</p>
       <h3>Christian scholarly and apologetic criteria <sup class="standard-citations">[{standard.attribution.christian_source_ids.map((id,i)=><>{i>0&&', '}<a href={'#source-'+id} aria-label={'Reference '+referenceNumbers.get(id)+': '+registry[id].title}>{referenceNumbers.get(id)}</a></>)}]</sup></h3><p>{standard.attribution.christian}</p></section>
+      <section id="calibration">
+        <h2>Calibration notes for standard 1.2.0</h2>
+        <p>29 December 2026 · <a href={sitePath('research/audit-252/')}>Audit 01</a> found repeated differences in the scope of the event being assessed. These notes clarify how to document decisions. The published tests, historical versions and prior verdicts remain unchanged.</p>
+        <h3>Define the event before assigning a rating</h3>
+        <p>Write the minimum claim and list its material conditions. Separate the event, its date, the actor, motive and theological interpretation. Record which elements the earlier text actually requires. For MP-177, preaching in Galilee establishes location. It still leaves the first location of the ministry open.</p>
+        <h3>Keep occurrence and correspondence separate</h3>
+        <p>For F1 identify what historical evidence supports and what remains uncertain. For F2 name the level of comparison. A complete narrative parallel can coexist with uncertainty about what happened. When a claim requires both, record the missing element in the conclusion. A quotation confirms interpretation. Assess the independence of the report separately under E2.</p>
+        <h3>Distinguish uncertainty from a failed condition</h3>
+        <p>Use uncertainty when the evidence cannot decide between live readings. Explain the specific mismatch or unmet requirement for a negative rating. Absence of independent evidence alone does not establish that an event failed to occur.</p>
+        <h3>Document partial matches</h3>
+        <p>Identify the material component supported, the evidence for it and the gap. A shared word alone is insufficient. Assign the three headline judgments individually. Never inherit them from the preceding record. A full historical match would still leave the origin of the information open.</p>
+        <h3>Before adopting a new version</h3>
+        <p>Have an independent reader compare MP-177 and MP-231 with MP-251 and a close narrative match such as MP-088. Record both readings and the resolution. A change to a threshold requires a versioned amendment. No such decision has been made from this repeat pass.</p>
+      </section>
       <section id="workflow" class="prose"><Methodology /></section>
       <section id="references"><h2>References</h2><p class="fineprint">The numbered citations above refer to this shared list of sources.</p><ol class="reference-list standard-references">{references.map(([id,s])=><li id={'source-'+id}><a href={s.url}>{s.title}</a><span class="reference-role">{s.role}</span><p>{s.note}</p></li>)}</ol></section>
     </article>

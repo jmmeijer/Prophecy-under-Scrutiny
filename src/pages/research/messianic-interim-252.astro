@@ -1,0 +1,64 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {sitePath} from '../../lib/paths';
+import '../../styles/calibration.css';
+import audit from '../../../data/research/audit-252.json';
+import report from '../../../data/research/messianic-interim-252.json';
+import {getIssue} from '../../lib/issues';
+const {rows,criteria}=audit;
+const count=(j:number,c:string,set=rows)=>set.filter(r=>r.scores[j]===c).length;
+const pct=(n:number,d=252)=>(100*n/d).toFixed(1)+'%';
+const link=(id:string)=>sitePath('claims/'+id+'/');
+const before=report.prior;
+const trend=[...before,{n:252,positive:criteria.map((_,j)=>count(j,'+'))}];
+const issues=[...new Set(rows.flatMap(r=>r.issues))].map(id=>({id,label:getIssue(id).label,n:rows.filter(r=>r.issues.includes(id)).length})).sort((a,b)=>b.n-a.n||a.label.localeCompare(b.label));
+const repeats=[...new Set(rows.map(r=>r.ref))].map(ref=>({ref,group:rows.filter(r=>r.ref===ref)})).filter(r=>r.group.length>1).sort((a,b)=>b.group.length-a.group.length);
+const statuses=[['+','Satisfied'],['?','Uncertain'],['-','Not satisfied']];
+---
+<BaseLayout title="Fourth interim synthesis · 252 messianic claims" description="A frozen analysis through Isaiah 53:4, with comparisons, evidence clusters and a repeatability audit.">
+<article class="calibration">
+<p class="eyebrow">Fourth interim synthesis · Draft · 29 December 2026</p>
+<h1>{report.title}</h1>
+<p class="lead">The strongest links do different jobs. A text can look forward, a Gospel can closely follow it, and an event can be historically credible. No draft establishes all three together as a fulfilled prediction.</p>
+<div class="numbers"><span><b>252 / 356</b>Drafted · {pct(252,356)} coverage</span><span><b>1 / 252</b>Partial correspondence</span><span><b>0 / 252</b>Demonstrated fulfilments</span></div>
+<p>MP-001 through MP-252 end at Isaiah 53:4. All 252 remain drafts. No entry has completed formal review. The 104 remaining entries are excluded from every outcome rate. This report does not assess the rest of Isaiah 53.</p>
+<nav aria-label="Report sections"><a href="#growth">Earlier reports</a><a href="#criteria">Nine criteria</a><a href="#cases">Case studies</a><a href="#overlap">Overlap</a><a href="#reliability">Research reliability</a><a href="#limits">Limits</a></nav>
+<section id="growth"><h2>What changed since the last report?</h2>
+<p>The 55 additions all come from Isaiah. Of these, 27 meet the predictive intent criterion and 13 meet the occurrence criterion. The share of prospective texts rose with the change in material. That shift cannot tell us how the unexamined claims will perform.</p>
+<table><caption>Positive ratings as a share of each snapshot. P1 tests intent, F1 occurrence and F2 full correspondence.</caption><thead><tr><th>Drafts</th><th>P1</th><th>F1</th><th>F2</th></tr></thead><tbody>
+{trend.map(t=><tr><th scope="row">{t.n===252?'252 · here':<a href={sitePath('research/messianic-interim-'+String(t.n).padStart(3,'0')+'/')}>{t.n} drafts</a>}</th>{[0,4,5].map(i=><td>{t.positive[i]}<br/><small>{pct(t.positive[i],t.n)}</small></td>)}</tr>)}
+</tbody></table>
+<p class="meta">The 156-case report included MP-177–188 ahead of sequence. Each link opens the original snapshot. The rows overlap and must not be added together.</p></section>
+<section id="criteria"><h2>Where does the evidence run out?</h2>
+<p>Temporal priority is the most common positive finding. A text can predate an event while its proposed application appears later. Only five drafts pass all four prediction tests. Four concern ancestry and one concerns Eliakim’s office.</p>
+<p>{rows.filter(r=>r.scores.startsWith('++++')).map(r=><a style="margin-right:1em" href={link(r.id)}>{r.id}</a>)}</p>
+<table><caption>All 252 ratings per row. The three columns partition each criterion separately.</caption><thead><tr><th>Criterion</th><th>Satisfied</th><th>Uncertain</th><th>Not satisfied</th></tr></thead><tbody>
+{criteria.map((c,i)=><tr><th scope="row"><a href={sitePath('methodology/#criterion-'+c.id)}>{c.id}</a> {c.title}</th>{statuses.map(([s])=><td>{count(i,s)}<span aria-hidden="true" class="rail"><i style={'width:'+pct(count(i,s))}></i></span></td>)}</tr>)}
+</tbody></table>
+<p>Only MP-231 and MP-232 score positively on both P1 and F1. They concern the same verse. Neither establishes the complete correspondence required by F2. These are separate questions, not a weighted score.</p>
+<details><summary>Inspect all 252 frozen scorecards</summary><p>Each row gives the nine ratings in table order. + means satisfied, ? uncertain and − not satisfied. Links open the current claim.</p>
+{rows.map(r=><p class="meta"><a href={link(r.id)}>{r.id} · {r.title}</a><br/>{criteria.map((c,j)=><span style="display:inline-block;margin-right:.65em">{c.id} {r.scores[j]}</span>)}</p>)}</details></section>
+<section id="cases"><h2>Six cases that test the distinctions</h2>
+{report.cases.map(c=><section id={c.id}><h3><a href={link(c.id)}>{c.id}</a> · {c.title}</h3><p>{c.body}</p><p class="meta">{c.passages.map(p=><a style="margin-right:1em" href={p.url}>{p.reference}</a>)}</p></section>)}
+</section>
+<section id="overlap"><h2>How much evidence is shared?</h2>
+<p>The 252 rows contain 209 distinct citation strings. The 43 extra uses of repeated strings do not measure inflation directly. One verse can contain several propositions, and different references can describe a single episode. Even 209 would be an unreliable count of independent predictions.</p>
+<details><summary>Explore {repeats.length} repeated citation groups</summary>{repeats.map(({ref,group})=><p><strong>{ref}</strong><br/>{group.map(r=><a style="margin-right:1em" href={link(r.id)}>{r.id}</a>)}</p>)}</details>
+<h3>A family tree is not a series of independent tests</h3>
+<p>Ordinary descent from David through the recorded family line would already imply descent from Jesse and Judah. Counting those ancestors again cannot multiply the evidence for the narrowest claim. Conversely, uncertainty about a biological link does not prove that the ancestry was impossible.</p>
+<h3>Recurring issues</h3>
+<p>Issue flags record the analyst’s judgments. Multiple flags can apply to one row. The overlap flag also covers shared events and arguments beyond identical references.</p>
+<table><caption>Five most frequent flags</caption><thead><tr><th>Issue</th><th>Drafts</th><th>Share</th></tr></thead><tbody>{issues.slice(0,5).map(x=><tr><th scope="row">{x.label}</th><td>{x.n}</td><td>{pct(x.n)}<span class="rail" aria-hidden="true"><i style={'width:'+pct(x.n)}></i></span></td></tr>)}</tbody></table>
+</section>
+<section id="reliability"><h2>Research reliability</h2>
+<p>A masked repeat by the same assistant agreed on 30 of 32 fulfilment classifications but just 15 of 32 occurrence ratings and 17 of 32 correspondence ratings. All 32 cases changed on at least one underlying rating. Only ten were unrestricted random draws. Prior familiarity and repeated passages limit what these results can tell us.</p>
+<table><caption>Sensitivity to replacing just the sampled classifications</caption><thead><tr><th>Outcome</th><th>Frozen</th><th>Scenario</th></tr></thead><tbody><tr><th>Demonstrated</th><td>0</td><td>0</td></tr><tr><th>Partial</th><td>1</td><td>3</td></tr><tr><th>Not demonstrated</th><td>251</td><td>249</td></tr></tbody></table>
+<aside><strong>No reclassifications were adopted.</strong> MP-177 and MP-231 are candidates for adjudication. The main count is unchanged in this scenario, while the amount of partial support is sensitive to the unit of analysis. <a href={sitePath('research/audit-252/')}>Read the full audit, transition tables and individual disagreements</a>.</aside>
+</section>
+<section id="limits"><h2>What can we conclude?</h2>
+<p>The strongest Christian argument can be cumulative. A community may recognise a larger pattern of humiliation, deliverance and vindication across several texts. That reading deserves to be tested at the level of a whole passage. Repeated use of a familiar text can also shape how later authors describe an event. Neither a quotation nor a resemblance alone establishes invention.</p>
+<p>The frozen drafts classify all 252 applications as interpretive extensions and find supernatural evidential value unestablished in all 252. The uniformity of those labels warrants scrutiny. A future reader could accept a historical match while still disputing its cause. Lack of demonstration does not mean that all 252 claims were falsified.</p>
+<h3>Sources and boundaries</h3>
+<p>These figures use the <a href={'https://github.com/jmmeijer/Prophecy-under-Scrutiny/tree/'+report.basis_commit}>fixed research baseline</a> at standard {report.evaluation_version}. The <a href="https://github.com/jmmeijer/Prophecy-under-Scrutiny/blob/main/data/research/audit-252.json">frozen scorecards</a> supply the counts. Passage links use the catalogue references. The individual claim pages can change as the research develops.</p>
+<p><a href={sitePath('research/')}>All research reports</a> · <a href={sitePath('methodology/#calibration')}>Scoring clarifications</a></p></section>
+</article></BaseLayout>
