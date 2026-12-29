@@ -45093,7 +45093,7 @@
     "source_group": "messianic",
     "source_number": 249,
     "title": "Jesus experiences deep grief",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus experiences deep grief.",
+    "source_claim_summary": "The catalogue connects the servant’s experience of pain and sickness with Jesus’ grief in Gethsemane, tears over Jerusalem and sympathy as high priest.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -45115,23 +45115,164 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+4%3A15&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The group remembers the sufferer from the standpoint of its later change of mind. The verse does not announce a discrete future bereavement or prayer.",
+            "source_ids": [
+              "ps23_isa53"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The description predates the Christian narratives.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Pain and illness describe a condition without identifying an occasion, city or individual.",
+            "source_ids": [
+              "s53_h",
+              "s53_net"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A sustained portrait of someone untouched by suffering would conflict with the description. No single absent episode could exclude the proposed match.",
+            "source_ids": [
+              "ps23_isa53"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The accounts make serious distress credible even if the precise garden wording and circumstances remain less secure.",
+            "source_ids": [
+              "ps69b_mt26",
+              "pass_mk14",
+              "ps118_lk19"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Grief fits the language of pain. The citations do not establish the paired illness imagery or the observers’ reassessment.",
+            "source_ids": [
+              "s53_h",
+              "ps69b_mt26",
+              "ps118_lk19",
+              "ps69_heb4"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Distress in the face of violent death or loss is readily intelligible without a distinctive prediction.",
+            "source_ids": [
+              "pass_mk14",
+              "ps118_lk19"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew shares Mark’s account. The passages do not quote this verse, so direct shaping by Isaiah remains uncertain.",
+            "source_ids": [
+              "messiah_intro",
+              "ps69b_mt26",
+              "pass_mk14"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "One garden saying serves both MP-126 and MP-249. The list also separates the pain from the avoidance described alongside it.",
+            "source_ids": [
+              "messianic",
+              "ps69b_mt26",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 19",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+19&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 4",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+4&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The servant is known for suffering. The three citations concern anguish at approaching death, grief over a city and the capacity to sympathise. The first is the clearest evidence for the narrow claim that Jesus felt profound sorrow.",
+      "literary_historical_context": "The witnesses in Isaiah 53:3 describe someone they shunned. Verse 4 repeats the language of pain and sickness with a change of ownership. What looked like his affliction turns out, in their account, to be theirs. That reversal gives the description a more specific role than a general observation about sadness.",
+      "original_language": "The Hebrew pairs makhʾovot, pains, with ḥoli, sickness. Both recur in verse 4 with possessive endings. Emotional pain can belong in this description. Rendering the pair entirely in terms of sorrow obscures why a reader might also picture bodily illness. The NET notes connect the imagery with the avoidance of a sick person.",
+      "interpretation": "Matthew 26:37–38 places the grief before Jesus goes farther to pray. He tells three companions how he feels. The privacy of his later prayer therefore poses a different historical question. Luke 19:41–44 directs his tears toward the destruction awaiting Jerusalem. Hebrews 4:14–16 encourages readers to seek help from a high priest familiar with testing. Sympathy there is a capacity, not a third episode of weeping.",
+      "empirical_verification": "Mark 14:33–34 already gives the garden setting and the declaration of grief. Matthew’s use of Mark makes the accounts closely related. Luke’s scene has another occasion and object. It supports a broader portrayal of Jesus as grieving without independently confirming the garden speech. Neither scene establishes that onlookers shunned Jesus because of illness.",
+      "logical_analysis": "The catalogue’s limited claim about deep grief has textual support in the Gospels. What has not been demonstrated is that a specific episode was foretold. MP-126 already uses Matthew 26:38 for Psalm 69. Reusing the same report adds a scriptural comparison without adding a witness.",
+      "counterargument": "Jesus’ tears over the fate of others make a stronger comparison with the servant than the simple fact that he suffered. The link becomes stronger still if Hebrews is read as explaining solidarity with human weakness. Even so, the city’s threatened destruction remains ahead in Luke. Grieving over a calamity and bearing it for those threatened are different claims.",
+      "conclusion": "The accounts give good reason to credit profound grief. The distinctive connection between the servant’s affliction and the witnesses’ own suffering remains unresolved by these citations.",
+      "key_findings": [
+        "Matthew describes a statement to companions before the more private prayer.",
+        "The same Hebrew terms connect the sufferer in verse 3 with the speakers in verse 4.",
+        "Hebrews describes sympathy rather than another occasion of grief."
+      ],
+      "open_questions": [
+        "What would connect a particular episode of sorrow to the observers’ reversal in verse 4?"
+      ],
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "i2_scroll",
+        "ps23_isa53",
+        "ps69b_mt26",
+        "pass_mk14",
+        "ps118_lk19",
+        "ps69_heb4",
+        "s53_net",
+        "messiah_intro"
+      ]
+    },
+    "related_claims": [
+      "MP-126",
+      "MP-236",
+      "MP-247",
+      "MP-248",
+      "MP-250",
+      "MP-251"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-250",
     "source_group": "messianic",
     "source_number": 250,
     "title": "Followers avoid association with Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Followers avoid association with Jesus.",
+    "source_claim_summary": "The catalogue understands the hidden face in Isaiah 53:3 as people concealing their association with Jesus and cites flight at his arrest.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -45145,16 +45286,142 @@
         "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A50-52&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "semantic_equivocation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The image belongs to the group’s retrospective judgment. No arrest or future flight is announced.",
+            "source_ids": [
+              "ps23_isa53"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The image predates the Gospel account.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The Hebrew does not specify followers concealing a relationship from arresting officers. Even the direction of concealment varies by rendering.",
+            "source_ids": [
+              "s53_h",
+              "s53_net",
+              "s53_r"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Remaining openly beside Jesus would challenge the flight example. Flight alone cannot distinguish the competing motives.",
+            "source_ids": [
+              "pass_mk14"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Desertion is plausible, but the accounts do not verify that those running away intended to hide a connection.",
+            "source_ids": [
+              "pass_mk14",
+              "ps69b_mt26"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Physical escape under threat supplies neither the observers’ low estimate of the servant nor an explicit denial of acquaintance in verses 50–52.",
+            "source_ids": [
+              "ps23_isa53",
+              "pass_mk14"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Armed seizure provides an immediate reason for bystanders or associates to escape.",
+            "source_ids": [
+              "pass_mk14"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Mark explicitly frames scattering through a shepherd text. The extent of any influence from Isaiah 53 is unknown. Matthew is a related account.",
+            "source_ids": [
+              "pass_mk14",
+              "ps69b_mt26",
+              "messiah_intro"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-098 uses the same flight, and the catalogue passes over the later scene that directly describes denial.",
+            "source_ids": [
+              "messianic",
+              "pass_mk14"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah evokes a hidden face. Mark describes people running away. The catalogue joins the images by supplying a motive, the wish to conceal a relationship. Mark’s later account of Peter offers a closer test of that motive.",
+      "literary_historical_context": "The speakers recall the low value they assigned to the servant in his suffering. On the collective reading discussed at MP-245, nations could recoil from a humiliated people. On an individual reading, observers could avoid a suffering neighbour. Neither requires that they were previously the servant’s followers.",
+      "original_language": "The Hebrew image of hiding a face leaves room for different accounts of who turns away. The NET notes take observers to be hiding their faces from the sufferer. Rashi’s accompanying translation depicts the sufferer hiding his face from them. Even the first reading concerns looking away or shunning. Concealing a prior connection from a third party adds a further relationship.",
+      "interpretation": "Mark 14:50 reports desertion. Verses 51–52 then introduce a young man still following who escapes when seized, leaving his garment behind. His immediate danger is explicit. Mark gives no account of his feelings about Jesus. The escape makes sense even if the man held Jesus in high regard.",
+      "empirical_verification": "In Mark 14:27 Jesus has already invoked a struck shepherd and scattered sheep. Verse 49 again refers to scripture without naming Isaiah. Matthew 26:56 shares the flight report, but omits the young man. Mark 14:54 has Peter following at a distance. In verses 66–72 he explicitly denies association when challenged. That later scene is stronger evidence for the catalogue’s wording, although it concerns one follower and is outside the citation.",
+      "logical_analysis": "An observer can shun someone without ever knowing him. A friend can flee arrest while remaining loyal to the person arrested. Even a denial under pressure does not establish contempt. MP-098 uses the same flight for Psalm 31, so it cannot count as a second observation of the event.",
+      "counterargument": "The servant’s social isolation is the strongest common feature. Flight leaves Jesus isolated whether the disciples act from shame, fear or self-preservation. That comparison survives uncertainty over motives. It supports a broader analogy than the particular claim that people hid their connection to him.",
+      "conclusion": "Mark reports abandonment. The proposed motive is unverified, and Isaiah’s image does not specify companions fleeing a seizure.",
+      "key_findings": [
+        "The person being avoided and the relationship being concealed are different objects of attention.",
+        "Peter’s denial is a closer comparison than the unnamed young man’s escape."
+      ],
+      "open_questions": [
+        "What evidence would distinguish fear of capture from shame about association in the cited scene?"
+      ],
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "i2_scroll",
+        "ps23_isa53",
+        "pass_mk14",
+        "ps69b_mt26",
+        "s53_net",
+        "s53_r",
+        "messiah_intro"
+      ]
+    },
+    "related_claims": [
+      "MP-98",
+      "MP-245",
+      "MP-247",
+      "MP-248",
+      "MP-249"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-251",
