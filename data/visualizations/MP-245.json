@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-245",
+  "figures": [
+    {
+      "id": "mp245-voices",
+      "type": "comparison",
+      "section": "literary_historical_context",
+      "title": "Who is called the servant?",
+      "caption": "The book names more than one servant. The switch from a single speaker to a group in chapter 53 raises a separate question about who is telling the story.",
+      "description": "The rows distinguish direct names, descriptions of prophetic work and the later testimony of observers.",
+      "source_ids": [
+        "s53_i20",
+        "i42_prev",
+        "i46x_i44",
+        "i49x_i48",
+        "i427_i",
+        "s53_i50",
+        "i527_i",
+        "ps23_isa53",
+        "s53_g",
+        "s53_rt",
+        "s53_net",
+        "s53_r"
+      ],
+      "columns": [
+        "Passage",
+        "What the text identifies",
+        "What still needs explaining"
+      ],
+      "rows": [
+        [
+          "20:3",
+          "God names Isaiah as his servant.",
+          "The sign concerns Egypt and Cush. Does the same person appear in the later poems?"
+        ],
+        [
+          "41:8–9, 44:1–2, 21 and 48:20",
+          "God’s servant is Jacob or Israel.",
+          "A singular servant can represent a people. Which later passages keep this sense?"
+        ],
+        [
+          "49:1–6",
+          "The speaker is called Israel and sent to restore Jacob.",
+          "How does the servant represent a people while also serving them?"
+        ],
+        [
+          "50:4–10",
+          "A speaker listens, teaches and suffers. Verse 10 refers to the servant’s voice.",
+          "This fits a prophet’s work. The prophet’s name is absent."
+        ],
+        [
+          "52:13–15",
+          "God introduces his servant. Kings fall silent.",
+          "The servant is unnamed. Will those kings speak next?"
+        ],
+        [
+          "53:1–6",
+          "A group recalls misjudging the sufferer.",
+          "Are these the nations reassessing Israel or members of Israel reassessing a representative?"
+        ]
+      ]
+    }
+  ]
+}

@@ -43730,7 +43730,7 @@
       "text_summary": "The poem opens with God announcing the servant’s success and extraordinary elevation. Its closing lines give the servant a share of the spoils after he has surrendered his life. Christians see the same reversal in Jesus’ death and exaltation.",
       "literary_historical_context": "Read across the chapter break. Isaiah 52:13–15 previews the reversal. In 53:1–6 a group revises its judgment about someone it once despised. Verses 7–9 describe injustice, death and burial. Verses 10–12 speak of offspring, long life and reward. The opening announces the outcome before the poem recounts the humiliation. A chronological reading that places exaltation before suffering would miss that structure.",
       "original_language": "The Hebrew ʿavdi means my servant. Yaskil can describe acting wisely or succeeding. Three expressions of height then intensify the promise of honour. The language permits an extraordinary elevation in status. It supplies neither a point of departure nor a destination in the sky. The title Messiah does not occur in this verse.",
-      "interpretation": "Isaiah 41:8–9 calls Israel God’s servant. In 49:3 the servant bears the name Israel, yet in 49:5–6 the servant must restore Israel. A faithful group representing the nation can account for both roles. So can an individual embodying Israel’s calling. The singular portrayal, innocence and burial in 53:7–9 give an individual reading real force. A collective reading can explain how a people thought finished could live on and see descendants. Both readings must account for the difference between the servant and the speakers who admit their mistake. The poem never labels those speakers unambiguously.\n\nJewish interpretations also differ. Rashi identifies the servant with the righteous within Jacob. Targum Jonathan presents a victorious Messiah and reshapes the distribution of suffering, as Houtman explains. These witnesses illustrate interpretive possibilities. Neither establishes what readers before Jesus expected.",
+      "interpretation": "Isaiah 41:8–9 calls Israel God’s servant. In 49:3 the servant bears the name Israel, yet in 49:5–6 the servant must restore Israel. A faithful group representing the nation can account for both roles. So can an individual embodying Israel’s calling. The singular portrayal, innocence and burial in 53:7–9 give an individual reading real force. A collective reading can explain how a people thought finished could live on and see descendants. Both readings must account for the difference between the servant and the speakers who admit their mistake. The poem never labels those speakers unambiguously.\n\nThe book also names a prophet as servant. In Isaiah 20:3 God calls Isaiah his servant while explaining a sign concerning Egypt and Cush. In 44:1–2, 21 and 48:20 the servant is expressly Jacob or Israel. These are local identifications. The title alone cannot carry either name into 52:13.\n\nThe case for hearing the prophet himself in 49:1–6 and 50:4–9 rests on the first-person descriptions of a call, a trained tongue, a message and persecution. Gaiser points to the prophet’s own experience behind these passages. Routledge questions whether a single prophet accounts for the international mission and proposes a broader role culminating in Christ. Isaiah 49:3 names Israel, but neither poem names the prophet, and 52:13 leaves the servant unnamed. MP-245 traces the change from the servant speaking to a group speaking about him.\n\nJewish interpretations also differ. Rashi identifies the servant with the righteous within Jacob. Targum Jonathan presents a victorious Messiah and reshapes the distribution of suffering, as Houtman explains. These witnesses illustrate interpretive possibilities. Neither establishes what readers before Jesus expected.",
       "empirical_verification": "Acts 1:8–11 depicts witnesses seeing Jesus rise until a cloud obscures him. Ephesians 1:19–22 describes divine action and authority beyond what those witnesses could see. Philippians 2:5–9 presents the reversal as a model of humility. First Corinthians 15:3–8 records an early tradition of death, burial, resurrection and appearances. These texts establish early Christian conviction. They do not give several independent observations of enthronement in heaven.",
       "logical_analysis": "The argument requires two judgments. Who does Isaiah describe, and what happened to Jesus? Granting a resurrection for the sake of argument strengthens the parallel with renewed life after death. It still leaves the identification of the servant open. Conversely, accepting a messianic servant would leave the historical case for Jesus’ exaltation to be made.",
       "counterargument": "The strongest Christian case draws on the whole sequence. Philippians joins service, obedience to death and exceptional honour. Acts 8:32–35 explicitly moves from Isaiah’s account of the servant’s humiliation to Jesus. The apparent death followed by continuing life in Isaiah 53 is more striking than a generic promise of success. Yet the same passage speaks of seeing offspring and living long. Reading these as spiritual descendants and resurrection is possible, but those meanings need an argument independent of the proposed match.",
@@ -43759,7 +43759,13 @@
         "ps22_1cor15",
         "sv_us",
         "sv_rashi",
-        "sv_tj"
+        "sv_tj",
+        "s53_i20",
+        "i46x_i44",
+        "i49x_i48",
+        "s53_i50",
+        "s53_g",
+        "s53_rt"
       ]
     },
     "related_claims": [
@@ -43769,7 +43775,8 @@
       "MP-243",
       "MP-244",
       "MP-245",
-      "MP-273"
+      "MP-273",
+      "MP-235"
     ],
     "reviewed_on": "2026-12-29"
   },
@@ -44349,7 +44356,7 @@
     "source_group": "messianic",
     "source_number": 245,
     "title": "Jesus' own people fail to believe",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' own people fail to believe.",
+    "source_claim_summary": "The catalogue reads Isaiah’s question about belief as a prediction that Jesus’ own people would disbelieve him and cites John’s explicit fulfilment formula.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -44363,23 +44370,206 @@
         "url": "https://www.biblegateway.com/passage/?search=John+12%3A37-38&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "scope_expansion",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The question fits a retrospective confession within a vision of reversal. It need not predict a later audience’s reaction to a preacher.",
+            "source_ids": [
+              "i527_i",
+              "ps23_isa53",
+              "s53_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The poem is preserved in the pre-Christian Great Isaiah Scroll.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Neither the possessive our nor the preceding references to kings identify the unbelievers as the servant’s own people.",
+            "source_ids": [
+              "s53_h",
+              "s53_net",
+              "s53_r"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Universal acceptance would challenge the claim, but the catalogue leaves the proportion and period of unbelief undefined.",
+            "source_ids": [
+              "messianic",
+              "pass_j12"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The limited claim that some people disbelieved is credible. John distinguishes responses and Paul also acknowledges limited acceptance of the message.",
+            "source_ids": [
+              "pass_j12",
+              "i527_r"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "John applies the question directly, but his mixed audience cannot settle whether Isaiah’s speakers are nations, Israel or heralds.",
+            "source_ids": [
+              "pass_j12",
+              "s53_net",
+              "s53_r"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A mixture of acceptance and refusal offers little discrimination among challenged prophetic figures.",
+            "source_ids": [
+              "s53_i50",
+              "pass_j12"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The author expressly uses two Isaianic passages to explain the response. His interpretation cannot independently establish their original referent.",
+            "source_ids": [
+              "pass_j12",
+              "i6_text",
+              "s53_john"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue narrows the speakers without resolving the alternatives and repeats the national rejection theme already raised at MP-233.",
+            "source_ids": [
+              "messianic",
+              "i427_i",
+              "s53_r",
+              "s53_net"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 52",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 20",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+20&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 41",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2041&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 44",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+44&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 48",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+48&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 50",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+50&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John+12&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 6",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+6&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 10",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+10&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah asks who believed a report and who recognised the Lord’s power. John explicitly applies the question to unbelief despite Jesus’ signs. The catalogue adds a relationship between the servant and the unbelievers by calling them his own people.",
+      "literary_historical_context": "The speaker changes at the chapter boundary. God introduces his servant in 52:13. Nations and kings encounter something unexpected in 52:15. A group then speaks in the first person plural and admits in 53:3–6 that it misjudged the sufferer. Before deciding who failed to believe, we need to ask who is speaking and whether the group heard the news or proclaimed it.\n\nThe earlier servant texts help distinguish those roles. Isaiah 20:3 names Isaiah in a sign about Egypt and Cush. Isaiah 41:8–9, 44:1–2, 21 and 48:20 name Israel or Jacob. Hayes argues that the exile helps explain Israel’s portrayal as a single sufferer. In 49:1–6 a first-person speaker bears the name Israel and has a mission to restore Jacob. In 50:4–9 a trained speaker endures abuse, and verse 10 calls for obedience to the servant’s voice. These passages make a prophetic voice plausible without proving that the historical Isaiah narrates all the songs.",
+      "original_language": "The suffix in shemuʿatenu means our. The report can be the news we heard or the message we delivered. The NET notes favour news just received. The question about the Lord’s arm recalls the display of divine power before the nations in 52:10. Neither half of 53:1 specifies the servant’s ethnic relationship to the hearers.",
+      "interpretation": "Rashi hears the nations reacting to the reversal of Israel’s fortunes. The kings in 52:15 make that transition plausible. On this reading outsiders reassess Israel. The NET notes instead propose a prophet speaking for Israel as the community confesses its error. In that reading Israel can be distinguished from a faithful representative. A prophet voicing the confession is a different proposal from a prophet being the sufferer about whom others confess.\n\nThe prophetic reading gains force from the first-person accounts of calling and opposition discussed at MP-228 and MP-235. If the servant is the prophet, the first-person plural in chapter 53 requires another voice, perhaps people reassessing the prophet after his suffering. A further question is whether one prophet’s career explains the worldwide significance of the servant. A representative reading can connect the individual and national language, but it still needs evidence to identify a specific representative.",
+      "empirical_verification": "John 12:37–41 combines Isaiah 53:1 with Isaiah 6:10. The first quotation frames failure to believe. The second explains inability to believe through hardening. Verse 42 immediately reports belief even among many authorities who feared public confession. John thus distinguishes disbelief from concealed belief. Romans 10:16 also uses the question for a mixed response to preaching. It supplies another Christian application rather than a second observation of John’s audience.",
+      "logical_analysis": "John’s explicit citation makes the interpretive link exceptionally secure. It also shows how the author selected a scriptural explanation for the response he reports. That does not imply invented opposition. The inference needing separate support is that Isaiah had already identified the hearers as the future Messiah’s compatriots.",
+      "counterargument": "John offers a cumulative case. He links Jesus being lifted up with the manner of his death in 12:32–33, then joins the servant passage to Isaiah’s vision of glory in 12:41. The combination makes sense of glory hidden in humiliation. It is stronger than an isolated verbal resemblance. It remains John’s identification of the figure, and the alternative speakers in Isaiah still matter.",
+      "conclusion": "John deliberately reads Jesus through Isaiah. Some unbelief is credible, but the earlier question leaves the speakers and audience open. It cannot establish a prediction of rejection by Jesus’ people as a whole.",
+      "key_findings": [
+        "Isaiah explicitly calls both the prophet and Jacob servants in different settings.",
+        "The nations reporting surprise and Israel confessing error yield different identities for the servant.",
+        "John distinguishes people who did not believe from people who believed privately."
+      ],
+      "open_questions": [
+        "What identifies the speakers of 53:1 independently of the identity proposed for the servant?",
+        "If the report is news received by the speakers, whose prior unbelief does the question describe?"
+      ],
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "i2_scroll",
+        "i527_i",
+        "ps23_isa53",
+        "s53_i20",
+        "i42_prev",
+        "i46x_i44",
+        "i49x_i48",
+        "i427_i",
+        "s53_i50",
+        "pass_j12",
+        "i6_text",
+        "i527_r",
+        "s53_g",
+        "s53_rt",
+        "s53_hayes",
+        "sv_us",
+        "s53_net",
+        "s53_r",
+        "s53_john"
+      ]
+    },
+    "related_claims": [
+      "MP-213",
+      "MP-228",
+      "MP-229",
+      "MP-233",
+      "MP-235",
+      "MP-241",
+      "MP-243",
+      "MP-248"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-246",
     "source_group": "messianic",
     "source_number": 246,
     "title": "Jesus appears as an ordinary human",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus appears as an ordinary human.",
+    "source_claim_summary": "The catalogue links the servant’s lack of outward appeal to Christ taking human likeness in Philippians 2:6–8.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -44393,23 +44583,163 @@
         "url": "https://www.biblegateway.com/passage/?search=Philippians+2%3A6-8&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "semantic_equivocation",
+        "non_distinctive_prediction",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The speakers recall the servant’s beginnings and their own reaction. The poem does not explicitly forecast a future individual’s looks.",
+            "source_ids": [
+              "ps23_isa53",
+              "s53_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Isaiah passage predates Philippians.",
+            "source_ids": [
+              "i2_scroll",
+              "ps24_phil"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Lack of splendour or attraction leaves a wide range of possible appearances and statuses.",
+            "source_ids": [
+              "s53_h",
+              "s53_net"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "An admiring description by the relevant observers would count against the stronger reading. The speakers and the standard of appeal remain unclear.",
+            "source_ids": [
+              "ps23_isa53"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Human likeness is explicit. Neither Philippians nor the hometown account establishes how striking Jesus looked.",
+            "source_ids": [
+              "ps24_phil",
+              "s53_mk6"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The Greek account of becoming human and serving does not supply the visual appraisal in the Hebrew poem.",
+            "source_ids": [
+              "s53_gr",
+              "s53_h",
+              "ps24_phil"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Human appearance is expected for a human teacher. The narrower absence of appeal remains undocumented.",
+            "source_ids": [
+              "messianic",
+              "ps24_phil",
+              "s53_mk6"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Philippians does not quote verse 2. A wider servant pattern is plausible, but its source cannot be established from the shared vocabulary of form.",
+            "source_ids": [
+              "ps24_phil",
+              "i527_i",
+              "s53_gr"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The claim moves between low status and ordinary looks while drawing again on the passage used for exaltation.",
+            "source_ids": [
+              "messianic",
+              "ps24_phil",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 52",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Philippians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Philippians%202&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 6",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+6&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 44",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+44&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah’s observers remember seeing little to admire. Philippians describes Christ taking a slave’s role and living as a human being. The word ordinary can refer to an unremarkable appearance, low status or simply being human. Those claims call for different evidence.",
+      "literary_historical_context": "The shoot growing in dry soil evokes an unpromising beginning. The observers explain why they overlooked someone whose significance they now recognise. Their judgment continues in verse 3. On the reading of Jacob as a single figure in Isaiah 44, the image can describe a people with little outward prestige. On an individual reading it can describe an unimpressive person. Neither requires a portrait of average physical features.",
+      "original_language": "Hebrew toʾar concerns form, hadar suggests splendour and marʾeh concerns appearance. The lines end with the observers’ lack of desire. In Philippians 2:7–8, morphē goes with the role of a slave, homoiōma with likeness to humans and schēma with being found in human guise. These Greek expressions do not rate physical attractiveness.",
+      "interpretation": "Someone could be visibly human and exceptionally impressive. Someone else could look unremarkable and hold considerable power. The comparison becomes closer if the claim concerns the absence of conspicuous rank. Philippians contrasts the highest status with service and obedience to death. That interpretation deserves consideration separately from the catalogue’s claim about looks.",
+      "empirical_verification": "Mark 6:2–3 portrays neighbours identifying Jesus by his trade and family. Their familiarity makes his wisdom surprising. It gives social background rather than a description of his features. Philippians uses the story to commend humility in 2:1–5. Neither source supplies the observers’ assessment of physical appeal needed for the stronger claim.",
+      "logical_analysis": "MP-242 considered the shocking appearance in 52:14. An initially unremarkable person could later be disfigured. That reconciliation is possible, but the poem gives no before-and-after portrait with a date of injury. Its opening already previews the outcome before the speakers look back.",
+      "counterargument": "The most persuasive Christian comparison follows Philippians through verse 9. Low standing gives way to exaltation, as in the wider servant poem. That strengthens MP-241’s thematic parallel. It cannot turn human likeness into an independent description of how attractive Jesus looked.",
+      "conclusion": "The texts share a theme of lowliness. The cited passage leaves Jesus’ physical appeal unknown, and a prediction of ordinary humanity alone would identify very little.",
+      "key_findings": [
+        "The observers assess appeal. Philippians describes human likeness and servitude.",
+        "The humiliation and exaltation pattern is stronger than the proposed physical description."
+      ],
+      "open_questions": [
+        "What evidence about Jesus’ appearance could distinguish plain features from humble social circumstances?"
+      ],
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "i2_scroll",
+        "i527_i",
+        "ps23_isa53",
+        "ps24_phil",
+        "s53_mk6",
+        "i46x_i44",
+        "s53_r",
+        "s53_net",
+        "s53_gr"
+      ]
+    },
+    "related_claims": [
+      "MP-241",
+      "MP-242",
+      "MP-245",
+      "MP-247"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-247",
     "source_group": "messianic",
     "source_number": 247,
     "title": "Jesus subjected to contempt",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus subjected to contempt.",
+    "source_claim_summary": "The catalogue links the contempt described in Isaiah 53:3 with the attempt to drive Jesus over a cliff in Luke 4:28–29.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -44423,23 +44753,165 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+4%3A28-29&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The group looks back on its own contempt. The passage gives no explicit forecast of a hometown conflict.",
+            "source_ids": [
+              "ps23_isa53",
+              "s53_h"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The description of contempt is older than the Gospel narratives.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The repeated term identifies a social attitude without specifying a synagogue, hometown or attack.",
+            "source_ids": [
+              "s53_h",
+              "ps91_luke"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Consistent public honour would challenge the comparison. The verse leaves open whose judgment and what period count.",
+            "source_ids": [
+              "ps23_isa53",
+              "ps91_luke"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The related accounts support a tradition of dishonour. Only Luke among them includes the attempted killing, and the precise attitude is inferred.",
+            "source_ids": [
+              "ps91_luke",
+              "s53_mk6",
+              "s53_mt13",
+              "s53_lk"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Public expulsion fits rejection. Rage alone cannot establish the low estimate confessed by Isaiah’s speakers.",
+            "source_ids": [
+              "s53_h",
+              "ps91_luke"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The hometown saying itself treats prophetic dishonour as familiar. Isaiah 50 supplies another instance of a speaker enduring shame.",
+            "source_ids": [
+              "ps91_luke",
+              "s53_i50"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Luke shapes the episode around a prophetic reading and earlier prophets. Direct dependence on Isaiah 53:3 remains unproved.",
+            "source_ids": [
+              "ps91_luke",
+              "s53_lk"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The list separates contempt and rejection while selecting a scene that can equally illustrate both.",
+            "source_ids": [
+              "messianic",
+              "ps91_luke",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 50",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+50&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 4",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+4&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 6",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+6&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 13",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+13&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The speakers in Isaiah twice describe the servant as despised and admit how little they valued him. Luke describes a synagogue audience moving from admiration to fury. The question is what that fury tells us about contempt.",
+      "literary_historical_context": "Isaiah 50:4–9 already depicts a speaker taught by God who faces public shame. In 53:3 the viewpoint changes. The people who once looked away now recount their own failure to appreciate the sufferer. On a prophetic reading this can describe a community reassessing a rejected messenger. On Rashi’s collective reading the nations reassess Jacob.",
+      "original_language": "The repeated Hebrew nivzeh describes someone held in contempt. The closing admission that the speakers gave him no weight explains the attitude. Luke 4:28 explicitly describes rage. A person can be furious with someone taken very seriously. The link to dishonour is stronger in the surrounding saying about a prophet’s reception at home.",
+      "interpretation": "Luke 4:16–22 begins with a reading from Isaiah and a declaration of fulfilment. The reading concerns good news, release and restoration of sight. It is not Isaiah 53:3. Jesus then mentions local expectations and recalls Elijah helping a widow in Sidon and Elisha healing Naaman the Syrian. Luke places the outburst immediately after those examples. The scene itself invites comparison with earlier prophets who challenged their audiences.",
+      "empirical_verification": "Mark 6:1–6 and Matthew 13:53–58 describe offence, familiarity with Jesus’ family and lack of honour. Neither describes a cliff. The USCCB notes explain Luke’s placement of the episode at the beginning of the ministry and its reference to deeds in Capernaum before Luke narrates the ministry there. Under that account of Luke’s use of Mark, the parallels preserve a shared tradition of resistance. They do not independently corroborate the attempt to kill Jesus.",
+      "logical_analysis": "Expulsion is a public repudiation, so there is genuine overlap with being dishonoured. Isaiah gives no town, provocation or means of attack. The detail that might distinguish Nazareth from other confrontations comes from Luke. The synagogue audience also never makes the retrospective admission voiced in Isaiah.",
+      "counterargument": "Jesus’ own saying about a prophet being unwelcome at home gives the Christian comparison more force than a bare equation of anger with contempt. It also names a recurring pattern. A pattern familiar from other prophets is a plausible way of understanding Jesus’ experience, but it does little to single him out in advance.",
+      "conclusion": "Luke depicts public dishonour and hostility. The parallel with a rejected prophetic figure is credible. The specific confrontation at Nazareth cannot be recovered from Isaiah’s description.",
+      "key_findings": [
+        "Luke’s explicit fulfilment statement concerns a different Isaiah reading.",
+        "The hometown tradition supports dishonour more directly than the word rage does.",
+        "The cliff episode is absent from both close parallels."
+      ],
+      "open_questions": [
+        "What would distinguish this incident from other cases of a community dishonouring its own messenger?"
+      ],
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "i2_scroll",
+        "ps23_isa53",
+        "s53_i50",
+        "ps91_luke",
+        "s53_mk6",
+        "s53_mt13",
+        "s53_r",
+        "s53_g",
+        "s53_lk"
+      ]
+    },
+    "related_claims": [
+      "MP-235",
+      "MP-237",
+      "MP-245",
+      "MP-248",
+      "MP-249",
+      "MP-250"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-248",
     "source_group": "messianic",
     "source_number": 248,
     "title": "People reject Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: People reject Jesus.",
+    "source_claim_summary": "The catalogue connects social rejection in Isaiah 53:3 with the crowd choosing Barabbas and demanding Jesus’ crucifixion in Matthew 27:21–23.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -44453,16 +44925,168 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A21-23&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The speakers recount exclusion as part of their changed judgment. A future choice of prisoners is not announced.",
+            "source_ids": [
+              "ps23_isa53"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The poem predates the traditions about Pilate and Barabbas.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Neither isolation nor transience identifies a trial, rival prisoner or decision maker.",
+            "source_ids": [
+              "s53_h",
+              "s53_net"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Evidence against a prisoner choice would challenge the proposed example, but many other episodes could still fit the general language.",
+            "source_ids": [
+              "messianic",
+              "ps69b_mt27",
+              "ps91_luke"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Multiple Gospels report the choice. Literary dependence and limited external evidence for the custom leave its precise circumstances uncertain.",
+            "source_ids": [
+              "ps69b_mt27",
+              "ps69b_mk15",
+              "ps69b_jn18",
+              "messiah_intro",
+              "s53_mt"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The demand to crucify Jesus shows repudiation. The surrounding images of avoidance and later reassessment have no clear counterpart in that crowd.",
+            "source_ids": [
+              "ps23_isa53",
+              "ps69b_mt27"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Rejection is broad. The unusual detail of an alternative prisoner appears only on the proposed fulfilment side.",
+            "source_ids": [
+              "s53_h",
+              "ps69b_mt27"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew shares the episode with Mark. No direct citation in the scene establishes whether Isaiah shaped its presentation.",
+            "source_ids": [
+              "messiah_intro",
+              "ps69b_mt27",
+              "ps69b_mk15"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Selecting different incidents for neighbouring descriptions of social disdain does not make the descriptions independent predictions.",
+            "source_ids": [
+              "messianic",
+              "ps23_isa53",
+              "ps91_luke",
+              "ps69b_mt27"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+21&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "John 18",
+          "url": "https://www.biblegateway.com/passage/?search=John+18&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew depicts a concrete choice against Jesus. Isaiah describes a sufferer held in low esteem and avoided by others. The choice illustrates rejection in an ordinary sense. Whether Isaiah specifies this episode is a further question.",
+      "literary_historical_context": "The poem places contempt alongside pain, sickness and people turning away. The speakers then admit that they misread the sufferer’s condition. Isaiah 49:7 already brings rejection and later recognition by rulers together. A collective servant could suffer exclusion among nations. An individual messenger could be shunned within a community. Neither reading requires a prisoner release.",
+      "original_language": "The phrase ḥadal ʾishim is difficult. The NET notes discuss two possibilities. The servant may lack human company, or the expression may describe him as a transient. The neighbouring image of hidden faces supports social distance. Even the translation rejected leaves the manner of rejection open. The Hebrew contains no choice between prisoners.",
+      "interpretation": "Matthew 27:20 identifies chief priests and elders persuading a particular crowd. Pilate offers the choice and orders the handover in verse 26. Earlier crowds call Jesus a prophet in 21:11, and officials fear popular support for him in 21:46. Matthew does not identify those groups as the same individuals. The account gives no basis for treating a crowd before Pilate as a vote by an entire people.",
+      "empirical_verification": "Mark 15:6–15 gives a closely related account. John 18:38–40 also names Barabbas. Matthew’s use of Mark limits a simple count of witnesses. The USCCB note on Matthew 27:15–26 reports no direct attestation outside the Gospels for the festival custom and records scholarly disagreement. A regular privilege and an individual discretionary release are separate historical questions. Uncertainty about the former cannot exclude the latter.",
+      "logical_analysis": "Even accepting the episode in full, the crowd’s demand illustrates a form of rejection supplied by the later narrative. It does not confirm the more particular image of people avoiding a sick or suffering figure. Nor does Matthew show this crowd subsequently confessing that it misjudged him.",
+      "counterargument": "The strongest comparison follows Matthew’s account through Pilate’s question about what wrong Jesus has done. The crowd repeats its demand. That scene evokes the wider poem’s innocent sufferer more closely than a generic case of unpopularity. It still leaves the choice of Barabbas, the Roman hearing and the identity of the speakers outside the wording of Isaiah 53:3.",
+      "conclusion": "Matthew gives a clear example of rejection. The prisoner choice remains historically debated, and even a fully historical episode would illustrate a broad pattern shared with MP-247.",
+      "key_findings": [
+        "Matthew distinguishes the crowd, its persuaders and the official who hands Jesus over.",
+        "The historicity of a recurring release custom and that of a particular release are separate questions.",
+        "Contempt and rejection belong to one description of how the speakers treated the servant."
+      ],
+      "open_questions": [
+        "What distinguishes this crowd from the other groups that reject or avoid Jesus when only the wording of Isaiah 53:3 is available?"
+      ],
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "i2_scroll",
+        "ps23_isa53",
+        "i427_i",
+        "s53_mt21",
+        "ps69b_mt27",
+        "ps69b_mk15",
+        "ps69b_jn18",
+        "s53_r",
+        "s53_net",
+        "ps91_luke",
+        "messiah_intro",
+        "s53_mt"
+      ]
+    },
+    "related_claims": [
+      "MP-233",
+      "MP-245",
+      "MP-247",
+      "MP-249",
+      "MP-250",
+      "MP-258"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-249",
