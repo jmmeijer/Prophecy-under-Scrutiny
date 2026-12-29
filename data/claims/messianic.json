@@ -42870,7 +42870,7 @@
     "source_group": "messianic",
     "source_number": 237,
     "title": "Jesus' back struck during punishment",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' back struck during punishment.",
+    "source_claim_summary": "The catalogue links the servant offering his back to attackers with the flogging ordered by Pilate in Matthew 27:26.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -42884,23 +42884,159 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A26&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The speaker recounts endurance and looks ahead to vindication. The blows belong to the account of endurance.",
+            "source_ids": [
+              "i50x_h50"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll places the poem before Jesus. This dating concerns the Hebrew passage and does not settle every translation choice.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The body part is precise, but no person, tribunal or occasion identifies this particular flogging.",
+            "source_ids": [
+              "i50x_h50",
+              "i506_lxx"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "On a literal reading, proof that the prisoner escaped all blows to his back would exclude the proposed match.",
+            "source_ids": [
+              "i50x_h50"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The accounts agree on flogging despite differences in timing, and the penalty fits Roman practice.",
+            "source_ids": [
+              "ps69b_mt27",
+              "ps69b_mk15",
+              "pass_j19",
+              "i506_jn"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The location is plausible but unstated. Pilate’s action alone cannot establish the servant’s voluntary posture.",
+            "source_ids": [
+              "p129_g",
+              "i50x_h50",
+              "ps69b_mt26"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Flogging adds little surprise once Roman crucifixion is known.",
+            "source_ids": [
+              "i506_jn"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew follows Mark closely. The historical setting supports the event even though the accounts cannot simply be counted as independent.",
+            "source_ids": [
+              "messiah_intro",
+              "ps69b_mk15",
+              "ps69b_mt27",
+              "pass_j19"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "One punishment supplies the comparison for both Psalm 129 and Isaiah 50, while one verse supplies three catalogue entries.",
+            "source_ids": [
+              "messianic",
+              "p129_t",
+              "i50x_h50"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 50",
+          "url": "https://mechon-mamre.org/p/pt/pt1050.htm"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah names the back and the people striking it. Matthew names the punishment and the official responsible. The reader supplies the connection between the two descriptions.",
+      "literary_historical_context": "The speaker listens to God, accepts the commission and bears its cost. In verses 7–9 he expects God to vindicate him against his opponents. The expectation looks forward to help, while the speaker recounts the blows as part of his defence.",
+      "original_language": "Hebrew gevi means my back. The participle lemakkim refers to those striking him. Greek Isaiah specifies lashes (mastigas). Matthew uses phragellōsas for flogging, without an anatomical term for the back.",
+      "interpretation": "The Greek reading strengthens the comparison by specifying a form of punishment. It also brings out a difference in agency. Isaiah describes what the speaker offers. Matthew 27:26 describes what Pilate has done to Jesus. The willingness inferred from Gethsemane belongs to the wider narrative.",
+      "empirical_verification": "Mark 15:15 and Matthew place the flogging at the handover for crucifixion. John 19:1 places it while Pilate is still considering the case. The timing varies, but the accounts agree on flogging. The USCCB note on John 19:1 explains its ordinary connection with Roman crucifixion.",
+      "logical_analysis": "The back is a plausible location. Requiring Matthew to repeat that word would set too high a bar for historical plausibility. Counting it as a separately documented wound would go beyond his report. MP-161 also uses this same flogging to interpret Psalm 129.",
+      "counterargument": "The case gains strength when the lashes, slaps and spitting in Greek Isaiah are read together. Matthew contains all three. Yet the list draws on different episodes and rearranges their order. Isaiah gives no timetable, so that difference limits a claim of precise sequence without disproving the broader parallel.",
+      "conclusion": "The flogging is historically credible. Identifying the speaker in Isaiah as a future prisoner under Pilate still requires a retrospective reading.",
+      "key_findings": [
+        "The Greek rendering makes the comparison with flogging more specific.",
+        "MP-161 and MP-237 draw on a single reported punishment."
+      ],
+      "open_questions": [
+        "What evidence before the Passion would identify the speaker with a Messiah facing Roman punishment?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i50x_h50",
+        "i2_scroll",
+        "ps69b_mt27",
+        "ps69b_mk15",
+        "pass_j19",
+        "i506_lxx",
+        "i506_jn",
+        "p129_g",
+        "ps69b_mt26",
+        "messiah_intro",
+        "p129_t"
+      ]
+    },
+    "related_claims": [
+      "MP-161",
+      "MP-236",
+      "MP-238",
+      "MP-239"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-238",
     "source_group": "messianic",
     "source_number": 238,
     "title": "Jesus struck in the face",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus struck in the face.",
+    "source_claim_summary": "The catalogue identifies the treatment of the servant’s cheeks with blows to Jesus’ cheeks in Matthew 26:67.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -42914,23 +43050,158 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A67&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The cheek is part of the speaker’s account of his own mistreatment. No later hearing is announced.",
+            "source_ids": [
+              "i50x_h50"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll places the poem before Jesus. This dating concerns the Hebrew passage and does not settle every translation choice.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Both versions identify cheeks, but choosing between plucking and slapping changes the test.",
+            "source_ids": [
+              "i50x_h50",
+              "i506_lxx"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "Once the reading is fixed, an account excluding plucking would defeat the Hebrew comparison even if it confirmed slaps.",
+            "source_ids": [
+              "i50x_h50",
+              "i506_lxx"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew reports slaps, but the precise target lacks separate confirmation. Mark shares the episode and John describes different assailants in a later scene.",
+            "source_ids": [
+              "ps69b_mt26",
+              "pass_mk14",
+              "messiah_intro",
+              "pass_j19"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Matthew’s slaps fit Greek Isaiah. The report does not establish the distinct act described by the Hebrew.",
+            "source_ids": [
+              "i50x_h50",
+              "i506_lxx",
+              "i506_gr"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The more distinctive act of plucking drops out when any facial blow is accepted.",
+            "source_ids": [
+              "i50x_h50",
+              "i506_gr"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Related Greek terms and a shared cluster of insults make literary influence plausible. They cannot establish invention or independent transmission.",
+            "source_ids": [
+              "i506_lxx",
+              "i506_gr",
+              "i506_mt"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Presenting the cheek blow without explaining the choice of Greek wording hides how the result changes across readings.",
+            "source_ids": [
+              "messianic",
+              "i50x_h50",
+              "i506_lxx"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 50",
+          "url": "https://mechon-mamre.org/p/pt/pt1050.htm"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue describes a blow to the cheeks. Hebrew Isaiah describes plucking, Greek Isaiah describes slaps, and Matthew reports blows and slaps alongside spitting in Jesus’ face.",
+      "literary_historical_context": "Isaiah pairs each exposed body part with an indignity. The progression from back to cheeks to face makes the humiliation personal. The speaker then explains how confidence in God enables him to set his face like flint. Matthew places the assault after the council’s verdict and before Peter’s denials.",
+      "original_language": "Hebrew lemortim means those who pluck. Hair is understood from the cheeks, and the verse contains no separate noun for beard. Greek Isaiah has rhapismata, slaps. Matthew’s erapisan (ἐράπισαν) belongs to the same word family. His explicit reference to the face goes with the spitting. He supplies no separate word for cheeks.",
+      "interpretation": "The distinction matters in both directions. A reader of Greek Isaiah can find slapping in the source itself. A reader following the Hebrew has a more specific question to ask. Did anyone pull out facial hair? Matthew gives no answer.",
+      "empirical_verification": "Mark 14:65 also reports blows and spitting. Matthew shares much of Mark’s narrative and specifies the face as the target of spit. John 19:3 describes blows by soldiers in a different setting. Moving those soldiers into the earlier hearing would erase a distinction the accounts preserve.",
+      "logical_analysis": "A slap can plausibly land on a cheek. That inference cannot turn a slap into plucking. Silence about plucking leaves the act unconfirmed and does not establish that it never happened.",
+      "counterargument": "The strongest Christian reading starts with Greek Isaiah. The related vocabulary and combination of slaps with spitting give a substantial basis for reading the scene through the servant poem. That very closeness also raises the possibility that scripture influenced how the scene was told. Shared words alone cannot decide the history of the assault.",
+      "conclusion": "Slapping is a close parallel in Greek. The Hebrew detail of plucking remains unverified, and neither reading identifies the hearing in advance.",
+      "key_findings": [
+        "The Greek rendering supplies a genuine basis for the catalogue’s wording.",
+        "Matthew explicitly connects the face with spitting. A slap on the cheek is inferred."
+      ],
+      "open_questions": [
+        "Is there an independent report of facial hair being pulled during this hearing?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i50x_h50",
+        "i2_scroll",
+        "ps69b_mt26",
+        "pass_mk14",
+        "pass_j19",
+        "i506_lxx",
+        "messiah_intro",
+        "i506_gr",
+        "i506_mt"
+      ]
+    },
+    "related_claims": [
+      "MP-236",
+      "MP-237",
+      "MP-239"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-239",
     "source_group": "messianic",
     "source_number": 239,
     "title": "Jesus subjected to spitting",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus subjected to spitting.",
+    "source_claim_summary": "The catalogue connects the spitting in Isaiah 50:6 with soldiers spitting on Jesus in Matthew 27:30.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -42944,16 +43215,157 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A30&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The speaker describes enduring shame as part of his own commission. No future group of soldiers is identified.",
+            "source_ids": [
+              "i50x_h50"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll places the poem before Jesus. This dating concerns the Hebrew passage and does not settle every translation choice.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The gesture is concrete. The verse leaves the occasion and perpetrators open, allowing either scene to be selected.",
+            "source_ids": [
+              "i50x_h50",
+              "ps69b_mt26",
+              "ps69b_mt27"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A reliable exclusion of spitting during the soldiers’ mockery would defeat the cited match even if an earlier incident occurred.",
+            "source_ids": [
+              "messianic",
+              "ps69b_mt27"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Mark and Matthew explicitly report the soldiers’ act, but their literary relationship limits independent verification.",
+            "source_ids": [
+              "ps69b_mk15",
+              "ps69b_mt27",
+              "messiah_intro"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The act matches. The cited verse leaves the face and the servant’s deliberate response unspecified.",
+            "source_ids": [
+              "i50x_h50",
+              "ps69b_mt27"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The gesture fits the surrounding insults without identifying a unique victim or form of execution.",
+            "source_ids": [
+              "ps69b_mt27",
+              "i50x_h50"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "A possible scriptural echo and dependence on Mark complicate assessment of how the detail reached Matthew.",
+            "source_ids": [
+              "i506_mt",
+              "messiah_intro",
+              "ps69b_mk15"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The list divides one verse into three entries and can draw from two episodes for a single gesture.",
+            "source_ids": [
+              "messianic",
+              "ps69b_mt26",
+              "ps69b_mt27",
+              "i506_gr",
+              "i506_lxx",
+              "pass_mk14"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 50",
+          "url": "https://mechon-mamre.org/p/pt/pt1050.htm"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew twice describes people spitting on Jesus. The catalogue cites the soldiers’ mockery. The earlier account after the hearing explicitly mentions the face.",
+      "literary_historical_context": "The servant refuses to hide his face from public contempt and trusts God to clear his name. In Matthew 27:27–31 soldiers stage a mock coronation. The robe, crown, reed and kneeling turn a claim to kingship into a taunt. Isaiah mentions none of those royal props.",
+      "original_language": "Hebrew roq denotes spit. Greek Isaiah uses emptysmatōn for acts of spitting. In Matthew 26:67 the verb eneptysan is followed by a phrase naming the face. Matthew 27:30 identifies Jesus as the target without specifying where the spit landed. The head in that sentence is the target of the reed.",
+      "interpretation": "The cited verse is accurate for the narrow claim that someone spat on Jesus. Matthew 26:67 offers a closer verbal parallel to Isaiah. Neither passage explicitly describes Jesus deciding to leave his face exposed.",
+      "empirical_verification": "Mark 14:65 and 15:19 already distinguish two episodes. Matthew preserves that distinction. Two incidents within one narrative and their parallels in a related Gospel cannot be treated as four independent attestations. The USCCB note on Matthew 27:30 flags a possible allusion to Isaiah in both scenes.",
+      "logical_analysis": "Spitting is the clearest shared action across both readings of Isaiah. It is also an intelligible way to humiliate a captive. The surrounding mock coronation gives the soldiers a narrative motive for contempt without requiring them to know the poem.",
+      "counterargument": "The cumulative case is stronger than an isolated comparison of spit. Greek Isaiah combines lashes, slaps and spitting in one verse. The Passion story includes that cluster. But the details travel together in a shared literary tradition, and a writer could recognise the servant pattern in remembered abuse. An allusion and a historical event can coexist.",
+      "conclusion": "Matthew reports the act the catalogue names. The report supports a literary parallel while leaving the predictive intent and independent confirmation of the detail unresolved.",
+      "key_findings": [
+        "Matthew 27:30 supports spitting on Jesus. Matthew 26:67 specifies the face.",
+        "Both episodes already appear in Mark. Repetition adds no independent witness."
+      ],
+      "open_questions": [
+        "What evidence independent of the shared narrative would confirm the soldiers’ specific gesture?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i50x_h50",
+        "i2_scroll",
+        "ps69b_mt27",
+        "ps69b_mt26",
+        "ps69b_mk15",
+        "pass_mk14",
+        "messiah_intro",
+        "i506_mt",
+        "i506_gr",
+        "i506_lxx"
+      ]
+    },
+    "related_claims": [
+      "MP-236",
+      "MP-237",
+      "MP-238"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-240",

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-238",
+  "figures": [
+    {
+      "id": "mp238-cheeks",
+      "section": "interpretation",
+      "type": "comparison",
+      "title": "What happened to the servant’s cheeks?",
+      "caption": "The catalogue draws three claims from one verse. The middle comparison changes most when the reader moves from Hebrew to Greek.",
+      "description": "Each row compares one detail of Isaiah 50:6 with the passage cited in Matthew. The hearing precedes the flogging and the soldiers’ mockery.",
+      "source_ids": [
+        "messianic",
+        "i50x_h50",
+        "i506_lxx",
+        "ps69b_mt26",
+        "i506_gr",
+        "ps69b_mt27",
+        "p129_g"
+      ],
+      "columns": [
+        "Detail",
+        "Hebrew Isaiah",
+        "Greek Isaiah",
+        "Matthew"
+      ],
+      "rows": [
+        [
+          "Back · MP-237",
+          "Blows to the back",
+          "Lashes on the back",
+          "27:26 · Pilate has Jesus flogged. The location is implicit."
+        ],
+        [
+          "Cheeks · MP-238",
+          "Plucking hair from cheeks",
+          "Slaps to cheeks",
+          "26:67 · Blows and slaps after the hearing. No plucking is reported."
+        ],
+        [
+          "Face · MP-239",
+          "Face exposed to shame and spit",
+          "Face exposed to shame and spitting",
+          "27:30 · Soldiers spit on Jesus. The earlier scene in 26:67 specifies the face."
+        ]
+      ]
+    }
+  ]
+}
