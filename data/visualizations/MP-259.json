@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-259",
+  "figures": [
+    {
+      "id": "mp259-silence",
+      "section": "logical_analysis",
+      "type": "comparison",
+      "title": "Which questions went unanswered?",
+      "caption": "The catalogue cites Matthew 27:12–14. The preceding verse and the exchanges in John show why the question matters as much as the silence.",
+      "description": "Compare the questions put to Jesus and the responses reported in each scene. The rows group parallel texts without assuming one continuous transcript.",
+      "source_ids": [
+        "messianic",
+        "ps109_matt",
+        "ps109_mark",
+        "ps69b_jn18",
+        "ps88_jn"
+      ],
+      "columns": [
+        "Passage",
+        "Question or charge",
+        "Reported response"
+      ],
+      "rows": [
+        [
+          "Matthew 27:11 · Mark 15:2",
+          "Pilate asks about kingship.",
+          "Jesus replies briefly."
+        ],
+        [
+          "Matthew 27:12–14 · Mark 15:3–5",
+          "The priests accuse Jesus. Pilate asks about the charges.",
+          "Jesus gives no further answer in this exchange."
+        ],
+        [
+          "John 18:33–38",
+          "Pilate asks what Jesus has done and whether he is king.",
+          "Jesus explains the nature of his kingdom."
+        ],
+        [
+          "John 19:9–11",
+          "Pilate asks about Jesus’ origin, then asserts his authority.",
+          "Jesus leaves the first question unanswered and responds to the second."
+        ]
+      ]
+    }
+  ]
+}
