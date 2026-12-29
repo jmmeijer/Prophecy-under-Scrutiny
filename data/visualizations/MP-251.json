@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-251",
+  "figures": [
+    {
+      "id": "mp251-burden",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "What does the servant carry?",
+      "caption": "Matthew quotes the first half of the verse. MP-252 examines the speakers’ judgment in the second half.",
+      "description": "The Hebrew poem, Greek Isaiah and Matthew differ in how they describe the burden and what happens to it.",
+      "source_ids": [
+        "s53_h",
+        "s534_g",
+        "s534_mt",
+        "ps89_storm_mt",
+        "ps23_isa53"
+      ],
+      "columns": [
+        "Text",
+        "Burden",
+        "What the passage does with it"
+      ],
+      "rows": [
+        [
+          "Hebrew Isaiah 53:3–4",
+          "Sickness and pain",
+          "The observers recognise their own afflictions in the sufferer’s burden."
+        ],
+        [
+          "Greek Isaiah 53:4",
+          "Sins in the first clause",
+          "The servant bears sins and suffers on behalf of others."
+        ],
+        [
+          "Matthew 8:16–17",
+          "Infirmities and diseases",
+          "The author applies the quotation to people Jesus heals that evening."
+        ]
+      ]
+    }
+  ]
+}

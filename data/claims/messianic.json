@@ -45428,7 +45428,7 @@
     "source_group": "messianic",
     "source_number": 251,
     "title": "Jesus heals the sick",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus heals the sick.",
+    "source_claim_summary": "The catalogue takes the first half of Isaiah 53:4 to anticipate a healing ministry and cites Matthew’s explicit application to Jesus curing sick people.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -45442,23 +45442,173 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+8%3A16-17&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The speakers correct their understanding of suffering. Whether this anticipates a future ministry of healing is unresolved.",
+            "source_ids": [
+              "ps23_isa53",
+              "s53_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The passage predates the reported ministry.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Disease and pain are specific objects of the verbs. The means of bearing them and the identity of the bearer are open.",
+            "source_ids": [
+              "s53_h",
+              "ps23_isa53"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "For the catalogue’s concrete proposal, evidence that Jesus never ministered to sick people would count against it.",
+            "source_ids": [
+              "messianic",
+              "ps89_storm_mt"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "At the stated level of a healing ministry, the Gospel traditions support activity and reputation as a healer. This does not certify individual medical outcomes.",
+            "source_ids": [
+              "ps78_mark1",
+              "ps89_storm_mt",
+              "i35_mt11",
+              "i35_stanton"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Matthew reports relief of illness and quotes Isaiah. Curing sufferers is a plausible application, but taking on their burden has other readings.",
+            "source_ids": [
+              "s53_h",
+              "s534_g",
+              "s534_mt",
+              "ps89_storm_mt",
+              "s53_r"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A sustained healing ministry narrows the proposed match. Its distinctiveness depends on whether the text specifies that activity at all.",
+            "source_ids": [
+              "s53_h",
+              "i35_is",
+              "ps89_storm_mt"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Mark preserves a parallel account without the quotation. Matthew explicitly interprets the event through Isaiah and shares material with Mark.",
+            "source_ids": [
+              "messiah_intro",
+              "ps78_mark1",
+              "ps89_storm_mt"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue counts the healing tradition again after MP-208 and separates two parts of one recognition in verse 4.",
+            "source_ids": [
+              "messianic",
+              "ps23_isa53",
+              "i35_mt11"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 8",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+8&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 1",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+1&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 35",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+35&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 11:2–19",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+11%3A2-19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew explicitly applies Isaiah 53:4 to healings during Jesus’ ministry. That is a close connection in subject matter. The remaining question is whether bearing other people’s illnesses in Isaiah specifically describes curing them.",
+      "literary_historical_context": "The witnesses who dismissed the sufferer in verse 3 now recognise their own illnesses and pains in what he bore. Their judgment of him changes within verse 4. In Matthew 8:14–17 a fever leaves Peter’s mother-in-law and Jesus treats people brought to him that evening. Here the narrative follows the people relieved of suffering. It does not show Jesus contracting their conditions.",
+      "original_language": "Hebrew ḥolayenu and makhʾovenu refer to our sicknesses and pains. The verbs nasaʾ and saval describe taking up and carrying a burden. Greek Isaiah uses hamartias, sins, in its first clause. Matthew’s Greek uses astheneias and nosous, infirmities and diseases. His focus on bodily suffering therefore has a real basis in the Hebrew. The verse does not explicitly say how the burden is lifted.",
+      "interpretation": "Under a collective reading the nations may recognise what Israel endured on their account. If the speakers represent Israel, they may instead recognise a burden borne by a representative. Neither identification by itself decides whether the servant suffers alongside others, bears a burden in their place or removes it by curing them. Matthew chooses the last application here. He quotes only the first half of verse 4.",
+      "empirical_verification": "Mark 1:29–34 already tells of a fever followed by an evening of healing without quoting this verse. Mark reports many healed. Matthew says all the sick in that scene were cured. Their literary relationship limits independent counting, yet the comparison gives reason to distinguish a healing tradition from Matthew’s explicit interpretation of it. The broader evidence considered at MP-208 supports Jesus’ reputation and activity as a healer more readily than verification of each cure.",
+      "logical_analysis": "The catalogue asks for a healing ministry. Requiring a separate demonstration of the mechanism of every cure would inflate that test. There is substantial support for the activity it names. The unresolved step runs in the other direction. Would a reader of Isaiah alone expect the servant to relieve illness by curing other people? The shift from suffering to treatment needs an argument.",
+      "counterargument": "The Hebrew disease vocabulary and Matthew’s attention to comprehensive relief support a positive case. A person can carry a burden away from someone without acquiring it. Rikk Watts proposes that Matthew sees the healings as the beginning of relief from Israel’s covenant curses. This explains why Matthew can use the passage before the Passion. It still leaves room for more than one account of how the servant bears suffering.",
+      "conclusion": "Partial correspondence is warranted. The subject matter and reported ministry match materially, and Matthew expressly connects them. Isaiah does not clearly specify a healer’s activity in advance. The correspondence does not establish predictive fulfilment or supernatural foreknowledge.",
+      "key_findings": [
+        "Matthew’s disease language is closer to the Hebrew here than the Greek Isaiah wording about sins.",
+        "Mark reports the healing scene without the fulfilment quotation.",
+        "The claim concerns a ministry. Verifying every cure is a separate question."
+      ],
+      "open_questions": [
+        "What in the poem distinguishes someone who cures illnesses from someone who suffers on behalf of others?"
+      ],
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "i2_scroll",
+        "ps23_isa53",
+        "ps89_storm_mt",
+        "ps78_mark1",
+        "i35_is",
+        "i35_mt11",
+        "s534_w",
+        "s53_net",
+        "i35_stanton",
+        "s534_g",
+        "s534_mt",
+        "s53_r",
+        "messiah_intro"
+      ]
+    },
+    "related_claims": [
+      "MP-033",
+      "MP-208",
+      "MP-245",
+      "MP-249",
+      "MP-252",
+      "MP-255"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-252",
     "source_group": "messianic",
     "source_number": 252,
     "title": "Jesus regarded as under divine condemnation",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus regarded as under divine condemnation.",
+    "source_claim_summary": "The catalogue interprets the witnesses’ judgment in Isaiah 53:4 as a prediction that observers would consider Jesus cursed by God. It cites the council’s verdict and mockery at the cross.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -45476,16 +45626,167 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A41-43&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The group reports a former belief about the sufferer. Its words do not independently specify a future trial.",
+            "source_ids": [
+              "ps23_isa53",
+              "s53_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The poem predates the Passion narratives.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The text explicitly describes perceived divine action. The particular accusation, sentence and legal curse are unspecified.",
+            "source_ids": [
+              "s53_h",
+              "curse_deut"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Direct statements about divine punishment could test the proposal. Inferring an unspoken motive from mockery leaves multiple explanations.",
+            "source_ids": [
+              "ps69b_mt27"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The accounts attest a verdict and taunts. The speakers’ belief in an active divine curse must be inferred.",
+            "source_ids": [
+              "ps69b_mt26",
+              "ps69b_mt27",
+              "ps69b_mk15"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The absence of rescue fits perceived disfavour, but the attributed divine blow and later reassessment remain unresolved.",
+            "source_ids": [
+              "ps23_isa53",
+              "ps69b_mt27"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Questioning divine support follows readily from a challenge to claimed divine sonship during an execution.",
+            "source_ids": [
+              "ps69b_mt27",
+              "ps22_text"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew’s wording echoes Psalm 22. The relationship to Isaiah 53:4 is less direct.",
+            "source_ids": [
+              "i506_mt",
+              "ps22_text",
+              "ps69b_mk15"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same taunt serves the Psalm 22 comparison, while the curse terminology draws further support from a separate Pauline interpretation.",
+            "source_ids": [
+              "messianic",
+              "ps69b_mt27",
+              "curse_gal"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 22",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22&version=NRSVUE"
+        },
+        {
+          "reference": "Deuteronomy 21:22–23",
+          "url": "https://www.biblegateway.com/passage/?interface=print&search=Deuteronomy+21%3A22-23&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 3:10–14",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+3%3A10-14%2CGalatians+3%3A23-29&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The speakers once attributed the servant’s suffering to a blow from God. In Matthew the council considers Jesus deserving of death and mockers challenge God to rescue him. A human verdict, a taunt about divine favour and a claim that God imposed a curse need to be distinguished.",
+      "literary_historical_context": "The word we carries over from the confession of low esteem in verse 3. The servant bore what belonged to the speakers, yet they read his suffering as evidence against him. Verse 5 redirects attention to their wrongdoing. Since verse 10 also speaks of divine agency, the correction need not deny every role for God. It can correct the assumption that the sufferer deserved punishment for his own conduct.",
+      "original_language": "The Hebrew phrase mukkeh ʾelohim describes someone struck by God. The verb of reckoning places that description inside the group’s judgment. The catalogue’s word cursed introduces the language of a different text, Deuteronomy 21:22–23. A divine blow and a curse can be related without being interchangeable terms.",
+      "interpretation": "Matthew 26:65–66 links the decision to a charge of blasphemy. A religious verdict makes belief in divine disapproval plausible. In 27:41–43 the mockers challenge Jesus’ claim to be God’s Son by demanding rescue. That is the stronger citation. Denying that God will save someone still leaves open whether the speakers think God actively struck him.",
+      "empirical_verification": "Mark 15:31–32 shares the mockery about saving others and coming down from the cross. Matthew’s added appeal to divine rescue closely follows Psalm 22:8, as discussed at MP-080. This gives the wording a literary explanation and limits its value as independent access to the mockers’ private beliefs. Matthew 27:54 then records a positive confession from the centurion and his companions. They are different witnesses from the mockers.",
+      "logical_analysis": "Galatians 3:13 links Jesus’ death with the curse in Deuteronomy. Paul describes a curse borne on behalf of others. Projecting his explanation into the minds of the council would reverse the direction of the evidence. MP-046 treats that legal and theological connection separately.",
+      "counterargument": "A guilty verdict for blasphemy together with public humiliation and the absence of rescue could readily lead opponents to regard Jesus as under divine judgment. The parallel does not require the exact word curse to be spoken. The difficulty is that neither passage clearly attributes the punishment to God on the opponents’ lips, and the same opponents do not later confess their earlier mistake in these scenes.",
+      "conclusion": "The mockery supports an inference of perceived divine disfavour. The stronger claim that the observers attributed Jesus’ suffering to a divine curse remains unresolved. Paul’s own interpretation cannot establish what those observers thought.",
+      "key_findings": [
+        "Isaiah reports an assessment that the speakers later reconsider.",
+        "The rescue taunt has a close parallel in Psalm 22.",
+        "Paul’s explanation of a curse borne for others belongs to a different speaker and argument."
+      ],
+      "open_questions": [
+        "What evidence distinguishes an opponent who doubts divine rescue from one who thinks God actively imposed the punishment?"
+      ],
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "i2_scroll",
+        "ps23_isa53",
+        "ps69b_mt26",
+        "ps69b_mt27",
+        "ps69b_mk15",
+        "ps22_text",
+        "curse_deut",
+        "curse_gal",
+        "s53_r",
+        "s53_net",
+        "i506_mt"
+      ]
+    },
+    "related_claims": [
+      "MP-046",
+      "MP-080",
+      "MP-245",
+      "MP-248",
+      "MP-251",
+      "MP-253"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-253",
