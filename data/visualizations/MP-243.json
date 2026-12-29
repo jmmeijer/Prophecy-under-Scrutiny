@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-243",
+  "figures": [
+    {
+      "id": "mp243-servant",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Who hears and who understands?",
+      "caption": "The two catalogue citations also appear under MP-242. Romans provides a direct quotation of the final lines, but leaves the disputed opening verb out.",
+      "description": "The table compares the audience and response in Isaiah, both cited Gospel scenes and Paul’s account of his mission.",
+      "source_ids": [
+        "messianic",
+        "i527_i",
+        "ps100_luke",
+        "ps69b_mt26",
+        "i11_rm"
+      ],
+      "columns": [
+        "Passage",
+        "Audience",
+        "Response"
+      ],
+      "rows": [
+        [
+          "Isaiah 52:15",
+          "Nations and kings",
+          "Kings fall silent and understand something new."
+        ],
+        [
+          "Luke 18:31–34",
+          "The twelve",
+          "The disciples fail to understand. Gentiles figure in the prediction as assailants."
+        ],
+        [
+          "Matthew 26:67–68",
+          "Jesus’ attackers",
+          "They mock Jesus and demand that he identify the person who struck him."
+        ],
+        [
+          "Romans 15:18–21",
+          "People previously unreached by Paul’s message about Christ",
+          "Paul explains his mission to new audiences. He records no response by kings here."
+        ]
+      ]
+    }
+  ]
+}

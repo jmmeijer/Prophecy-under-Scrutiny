@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-241",
+  "figures": [
+    {
+      "id": "mp241-servant",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Who can speak for Israel?",
+      "caption": "The same evidence puts pressure on more than one reading. An individual may represent a community, so the two columns can overlap.",
+      "description": "Four passages test how a collective servant and an individual representative could each fit the text.",
+      "source_ids": [
+        "i42_prev",
+        "i427_i",
+        "ps23_isa53",
+        "sv_us",
+        "sv_rashi",
+        "ps24_phil"
+      ],
+      "columns": [
+        "Text",
+        "Israel or a faithful group",
+        "An individual representative"
+      ],
+      "rows": [
+        [
+          "41:8–9 and 49:3 · Named Israel",
+          "The name fits directly.",
+          "The person would bear the name of the people represented."
+        ],
+        [
+          "49:5–6 · Restoring Israel",
+          "A faithful group could restore the wider nation. Why is it singled out?",
+          "A person can have a mission to the nation whose name he bears."
+        ],
+        [
+          "53:7–9 · Death and burial",
+          "The reading needs a reason to portray collective disaster as one innocent person’s death.",
+          "The language readily describes an individual victim. It gives no personal name."
+        ],
+        [
+          "53:10–12 · Life and reward",
+          "Descendants and national survival fit a continuing community.",
+          "How does the dead person live on and see offspring? The Christian reading appeals to resurrection and a new community."
+        ]
+      ]
+    }
+  ]
+}
