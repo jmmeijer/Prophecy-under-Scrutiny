@@ -47537,7 +47537,7 @@
     "source_group": "messianic",
     "source_number": 263,
     "title": "Execution of Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Execution of Jesus.",
+    "source_claim_summary": "The catalogue says the servant would be killed. It cites Matthew 27:35, which reports the crucifixion of Jesus.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -47551,23 +47551,176 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A35&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The poem combines a description of suffering with anticipated vindication. The temporal standpoint of the account of death remains open.",
+            "source_ids": [
+              "ps23_isa53"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll attests the passage before Jesus’ execution.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Being killed is a concrete outcome. The text leaves the identity, date and means open, and exile is an alternative reading.",
+            "source_ids": [
+              "s53_h",
+              "s53_r",
+              "s534_g"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "Evidence of survival of the proposed execution or death from an unrelated natural cause would defeat this match.",
+            "source_ids": [
+              "messianic",
+              "ps109_matt"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Paul’s received tradition, the Passion narratives and the later Roman notice support death by execution under Pilate.",
+            "source_ids": [
+              "ps22_1cor15",
+              "ps109_matt",
+              "ps35_trial",
+              "pass_tac"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Death matches closely on the individual reading. The prior identification of the servant with Jesus remains uncertain.",
+            "source_ids": [
+              "ps23_isa53",
+              "i49x_h49",
+              "ps109_matt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Being killed narrows the possibilities but does little to distinguish one victim of lethal injustice from others.",
+            "source_ids": [
+              "messianic",
+              "s53_h",
+              "ps35_trial"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The execution is robustly attested. Paul interprets it through scripture and Matthew uses Mark. The independence of the full correspondence is harder to establish.",
+            "source_ids": [
+              "ps22_1cor15",
+              "messiah_intro",
+              "ps35_trial"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The entry isolates death from its surrounding conditions and reuses the event in the next claim about its purpose.",
+            "source_ids": [
+              "messianic",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 8",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+8&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Was the servant killed, and does that description identify Jesus in advance? The evidence for a violent death is strong both in the poem and in the historical record of Jesus. The identification requires a further argument.",
+      "literary_historical_context": "Verse 7 pictures an animal led to slaughter. Verse 8 describes forcible removal from the land of the living. The grave in verse 9 and the surrender of life to death in verse 12 make a literal death the most natural reading of the sequence. Verse 10 complicates it by speaking of offspring and prolonged life. The poem leaves the relationship between death and subsequent vindication to be explained.",
+      "original_language": "Hebrew nigzar means cut off. The phrase that follows, meʾerets ḥayyim, locates the loss in the realm of living people. The NET notes contrast that realm with the world of the dead. Greek Isaiah goes further at the end of the verse by saying that the servant was led to death. Acts 8:32–33 quotes the loss of life but stops before that last Greek clause.",
+      "interpretation": "Rashi reads the land as Israel and the removal as exile. Isaiah 49:3 gives this collective reading a basis by naming Israel as servant. A people can experience devastation and later restoration. This reading must account for the concentrated language of slaughter, grave and death. An individual reading explains those images more directly, although the individual could be a representative of Israel. The poem supplies no personal name, execution method or date.",
+      "empirical_verification": "Matthew 27:35 places Jesus on the cross and describes the division of clothing. Verse 50 explicitly reports his death. Mark 15:37 has a parallel account, and Matthew’s use of Mark limits their independence. In 1 Corinthians 15:3–4 Paul passes on an earlier tradition of death and burial. Tacitus later associates the execution with Pilate. The origin of his information is uncertain. Taken together, the evidence gives strong historical grounds for accepting the execution without depending on the exact details of the hearing.",
+      "logical_analysis": "The catalogue asks whether the person was killed. Crucifixion satisfies that description, but the choice of a particular method in Matthew cannot add precision to Isaiah. The outcome could have been different even after arrest and judgment. That gives the death claim real content while leaving many possible victims.",
+      "counterargument": "The strongest Christian argument is cumulative. A sufferer treated unjustly, killed despite innocence and subsequently vindicated offers a closer fit than death alone. Acts 8:34–35 explicitly applies the passage to Jesus. The cumulative case deserves testing as a whole, including the later statements about offspring and prolonged life. Counting its parts separately cannot turn the one execution into multiple independent events.",
+      "conclusion": "Partial correspondence. The servant’s death is a strong reading, and Jesus’ execution is well established. What remains unresolved is whether the poem predicts the death of this particular future figure. The historical finding does not depend on accepting an atoning purpose.",
+      "key_findings": [
+        "Matthew 27:35 describes crucifixion. Verse 50 supplies the explicit report of death.",
+        "The grave and the closing reference to death favour a literal reading over exile alone.",
+        "The catalogue claims killing. Isaiah leaves the method unspecified."
+      ],
+      "open_questions": [
+        "Which features could have identified the victim before the event, and how should the subsequent promise of prolonged life affect that identification?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "ps35_trial",
+        "ps22_1cor15",
+        "s534_g",
+        "i49x_h49",
+        "s53_r",
+        "ps109_matt",
+        "ps109_mark",
+        "messiah_intro",
+        "sv_acts8",
+        "pass_tac"
+      ]
+    },
+    "related_claims": [
+      "MP-258",
+      "MP-261",
+      "MP-262",
+      "MP-264",
+      "MP-265",
+      "MP-270",
+      "MP-276"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-264",
     "source_group": "messianic",
     "source_number": 264,
     "title": "Jesus' death atones for the world's wrongdoing",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' death atones for the world's wrongdoing.",
+    "source_claim_summary": "The catalogue reads Isaiah 53:8 as predicting a death for the sins of the entire world. It appeals to the scope of atonement in 1 John 2:2.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -47581,16 +47734,157 @@
         "url": "https://www.biblegateway.com/passage/?search=1+John+2%3A2&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The text explains suffering in relation to others’ wrongdoing. Whether it anticipates a future universal act of atonement remains open.",
+            "source_ids": [
+              "ps23_isa53",
+              "i49x_h49"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The passage predates Jesus. The early variant affects the possessive without introducing an explicit worldwide claim.",
+            "source_ids": [
+              "i2_scroll",
+              "s53_net"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The group is related to a speaker or servant. Its extent and the precise effect of the suffering remain unsettled.",
+            "source_ids": [
+              "s53_h",
+              "s53_net",
+              "s534_g"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No observable feature of the death would distinguish atonement for one community from atonement for humanity.",
+            "source_ids": [
+              "ps35_trial",
+              "apostasy_1john"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The death and an early saving interpretation are attested. The worldwide effect is the disputed occurrence.",
+            "source_ids": [
+              "ps35_trial",
+              "ps22_1cor15",
+              "apostasy_1john"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "First John supplies the required breadth. Whether that breadth belongs to the people in Isaiah 53:8 remains uncertain.",
+            "source_ids": [
+              "apostasy_1john",
+              "s53_h",
+              "i49x_h49"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Universal atonement would be distinctive if established. A later assertion of its scope does not permit estimating the rarity of the effect.",
+            "source_ids": [
+              "apostasy_1john"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Paul explicitly appeals to scripture. First John does not identify this line as its source, and neither witness independently tests the reach of atonement.",
+            "source_ids": [
+              "ps22_1cor15",
+              "apostasy_1john"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The entry reuses the death in MP-263 and the same appeal to 1 John 2:2 already counted in MP-256.",
+            "source_ids": [
+              "messianic",
+              "apostasy_1john"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "1 John 2",
+          "url": "https://www.biblegateway.com/passage/?search=1+John+2&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah connects the servant’s suffering with the wrongdoing of a people. First John explicitly extends the benefit of Jesus’ death beyond the author’s community. Does the earlier line make the same claim about whom the death benefits?",
+      "literary_historical_context": "The speakers in verses 4–6 confess their own wrongdoing. Verse 8 shifts to a people described by a singular possessive. Verses 10–12 bring in an offering, the bearing of iniquities and intercession for transgressors. These later lines give a reading of suffering on behalf of others considerable support. The size of the group remains a separate question.",
+      "original_language": "The Masoretic wording is ʿammi, my people. The NET translators prefer ʿammo, his people, a reading they report in the Great Isaiah Scroll (1QIsaᵃ). The first raises the question of who is speaking. The second relates the people to the servant. Greek Isaiah retains my people and explicitly links their wrongs to his being led to death. Neither possessive defines the group as all humanity. The variant changes the relationship under discussion without settling its extent.",
+      "interpretation": "A person may suffer because others act unjustly, or suffer on their behalf so they receive a benefit. Both can be true. The injustice and innocence in verses 8–9 support the first possibility. The offering and sin-bearing in verses 10–12 strengthen the second. Even granting both, the move from one people to the world needs an argument. On a collective reading, Rashi relates the harm to the righteous among the people. An individual representative could also suffer for a community.",
+      "empirical_verification": "First John 2:1–2 describes Jesus as advocate and expands the scope of atonement beyond the writer’s group to the whole world. Paul already transmits a tradition that links Christ’s death with the community’s sins in 1 Corinthians 15:3–4. This is early evidence of a saving interpretation. The historical evidence for execution cannot distinguish a benefit limited to one people from a worldwide benefit.",
+      "logical_analysis": "Grant the historical conclusion of MP-263 in full. The same death would be observed if Jesus died solely as a victim of injustice, if his death atoned for one community or if it atoned for everyone. First John tells us which scope the author affirms. It provides no independent way to measure that effect. The catalogue need not claim every person is ultimately forgiven for this question to arise.",
+      "counterargument": "Isaiah 49:6 takes salvation to the ends of the earth. Combined with the many who benefit in 53:11–12, that mission gives the universal interpretation a basis within Isaiah itself. Many need not exclude anyone. Yet a worldwide mission and bearing the guilt of every individual are distinct propositions. Acts 8:32–35 identifies Jesus through the passage but ends its quotation before the disputed reference to the people.",
+      "conclusion": "Atonement for the world is explicit in the cited letter. A death connected to others’ wrongdoing is strongly supported in the poem. The scope of the earlier claim and the effect attributed to the execution remain unverified. MP-256 already uses the same verse in 1 John to establish worldwide scope.",
+      "key_findings": [
+        "The difference between my people and his people changes the referent without specifying the whole world.",
+        "A cause of suffering, an atoning benefit and the reach of that benefit require separate evidence.",
+        "MP-256 and MP-264 draw their universal language from the same New Testament verse."
+      ],
+      "open_questions": [
+        "What connects the worldwide mission of Isaiah 49:6 specifically to the extent of sin-bearing in Isaiah 53:8?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "ps35_trial",
+        "ps22_1cor15",
+        "s534_g",
+        "i49x_h49",
+        "apostasy_1john",
+        "s53_r",
+        "sv_acts8"
+      ]
+    },
+    "related_claims": [
+      "MP-253",
+      "MP-256",
+      "MP-257",
+      "MP-260",
+      "MP-263",
+      "MP-269",
+      "MP-274",
+      "MP-276"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-265",
