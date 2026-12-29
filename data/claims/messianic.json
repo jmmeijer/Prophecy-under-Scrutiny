@@ -43374,7 +43374,7 @@
     "source_group": "messianic",
     "source_number": 240,
     "title": "Jesus announces good news on mountains",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus announces good news on mountains.",
+    "source_claim_summary": "The catalogue takes the herald on the mountains in Isaiah 52:7 as a prediction that Jesus would announce good news on mountains. It cites three scenes in Matthew.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -43396,16 +43396,176 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+28%3A16&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The poem anticipates restoration and pictures the arrival of news. It leaves open whether the messenger represents a discrete future individual.",
+            "source_ids": [
+              "i527_i",
+              "i527_c"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll establishes that the passage predates Jesus. Its date alone cannot establish a prior identification of the herald.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Zion and the substance of the news are explicit. The mountains do not locate a particular sermon or identify a Galilean teacher.",
+            "source_ids": [
+              "i527_h",
+              "i527_m5"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "The literal claim requires Jesus to announce good news in a mountain setting. Evidence that he never did so would defeat it even if he healed people there.",
+            "source_ids": [
+              "messianic",
+              "i527_m15"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew locates teaching on a mountain. Luke preserves related sayings on level ground, and Mark’s ministry summary supplies no location that confirms this particular sermon.",
+            "source_ids": [
+              "i527_m5",
+              "i11_l6",
+              "ps78_mark1"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The Beatitudes come closest, but none of the three scenes depicts a herald bringing news of God’s return to the watching city.",
+            "source_ids": [
+              "i527_i",
+              "i527_m5",
+              "i527_m15",
+              "i2_mt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Nahum uses the same combination of mountains, a messenger and news of peace for Judah. The image can serve more than one deliverance.",
+            "source_ids": [
+              "i527_n",
+              "i527_h"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew gives mountains a recurring role. None of the three scenes directly quotes this verse, so the influence of Isaiah on the reported locations remains unclear.",
+            "source_ids": [
+              "i527_m5",
+              "i527_m15",
+              "i2_mt"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "A consistent test must count both the setting and the announcement. Applying it to all three references weakens the case from the healing scene in particular.",
+            "source_ids": [
+              "messianic",
+              "i527_m5",
+              "i527_m15",
+              "i2_mt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 52",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 4",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+4&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 5",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+5&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 15",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+15&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 28",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+28&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 10",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+10&version=NRSVUE"
+        },
+        {
+          "reference": "Nahum 1",
+          "url": "https://www.biblegateway.com/passage/?search=Nahum+1&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 6",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+6&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 1",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah celebrates the sight of a messenger bringing Zion news of peace, salvation and the reign of her God. Matthew describes a teacher addressing disciples, a healer receiving crowds and a risen Jesus sending the eleven out to teach.",
+      "literary_historical_context": "The city is the audience. Isaiah 52 opens with captive Jerusalem shaking off the dust. In verses 7–10 the watchmen see the Lord returning, the ruins of Jerusalem break into song and the nations see the deliverance. Verses 11–12 call for departure under divine protection. Read against the Babylonian exile, the messenger’s feet are welcome because of what the approaching news means for the city. The servant enters the next unit at 52:13. Proximity alone does not identify him with the herald.",
+      "original_language": "The Hebrew phrase ʿal heharim places the feet on the mountains. Mevasser is a singular participle describing someone bringing news. The phrase ʾomer le-Tsiyyon identifies Zion as the addressee. The image works for a courier crossing the hills to reach a city. It does not require the courier to stop on a summit and deliver a sermon.",
+      "interpretation": "Matthew 5 offers the strongest comparison. The catalogue prints 5:12, where Jesus encourages persecuted listeners with the prospect of heavenly reward. Verses 1–2 place the teaching on a mountain, and verses 3 and 10 promise the kingdom of heaven. Matthew 4:23 has just characterised the ministry as proclaiming the good news of the kingdom. The link survives a contextual reading even though verse 12 alone gives no location.\n\nMatthew 15:29 introduces a healing scene. The crowd praises God in verse 31. In verse 32 Jesus speaks to the disciples about feeding the crowd. Matthew 28:16 describes the eleven going to a mountain. In verses 18–20 Jesus declares his authority and sends them to make disciples of all nations. Here the distinction between the sender and those sent matters.",
+      "empirical_verification": "Mark 1:14–15 also presents Jesus proclaiming God’s kingdom in Galilee. It offers no confirmation of a mountain address. Luke 6:12–23 places the choice of the twelve after prayer on a mountain, then describes Jesus descending to a level place before similar blessings. A level place could lie on a slope, and a teacher could repeat sayings. Luke therefore neither rules out Matthew’s setting nor independently fixes the speech there.",
+      "logical_analysis": "Two tests give different results. If the question is whether Matthew portrays Jesus announcing hope on a mountain, the Beatitudes provide a good example. If the question is whether the passage identifies Jesus in advance, the destination and news must also count. Nahum 1:15 uses almost the same image to announce relief to Judah. Mountains and good news alone cannot distinguish the proposed fulfilment.",
+      "counterargument": "Joseph Benson reads release from Babylon and messianic redemption together. Matthew’s movement from kingdom preaching to a mission among all nations fits that wider reading, especially alongside Isaiah 52:10. Romans 10:14–15 gives direct evidence of early Christian reuse. Paul speaks of messengers in the plural and omits the mountains as he explains why preachers must be sent. That supports a Christian application while leaving open who fills the role. In Matthew 28 the disciples themselves are plausible candidates.",
+      "conclusion": "Matthew gives a credible literary parallel in the Beatitudes. The other citations add mountain settings, but they do not establish that Isaiah singled out Jesus as the herald to Zion.",
+      "key_findings": [
+        "Matthew 5:12 belongs to a mountain sermon. The setting is established in 5:1–2.",
+        "The other citations introduce healing and a commission. Neither cited verse records a proclamation.",
+        "Paul applies the herald image to people sent to preach and leaves out the mountains."
+      ],
+      "open_questions": [
+        "What evidence predating Jesus would distinguish a Messiah preaching on a mountain from a messenger bringing news across the hills to Zion?"
+      ],
+      "source_ids": [
+        "i527_i",
+        "ps91_matt",
+        "i527_m5",
+        "i527_m15",
+        "i2_mt",
+        "i527_r",
+        "i527_n",
+        "i11_l6",
+        "ps78_mark1",
+        "messianic",
+        "i527_h",
+        "i527_b",
+        "i527_c",
+        "i2_scroll"
+      ]
+    },
+    "related_claims": [
+      "MP-177",
+      "MP-241"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-241",

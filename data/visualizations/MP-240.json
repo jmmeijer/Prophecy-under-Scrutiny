@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-240",
+  "figures": [
+    {
+      "id": "mp240-mountains",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Where is the good news in each scene?",
+      "description": "The middle column isolates the cited verse. The last column follows the scene to identify the speaker, audience and message.",
+      "caption": "Isaiah’s messenger brings Zion news of God’s reign. Matthew 5 comes closest to combining a mountain setting with an announcement of the kingdom.",
+      "source_ids": [
+        "messianic",
+        "i527_i",
+        "i527_m5",
+        "i527_m15",
+        "i2_mt"
+      ],
+      "columns": [
+        "Passage",
+        "What the verse describes",
+        "What the surrounding scene adds"
+      ],
+      "rows": [
+        [
+          "Isaiah 52:7",
+          "A herald on the mountains announces peace and salvation to Zion.",
+          "Watchmen see the Lord return. Jerusalem celebrates deliverance (vv. 8–10)."
+        ],
+        [
+          "Matthew 5:12",
+          "Jesus promises heavenly reward to persecuted listeners.",
+          "Jesus teaches on a mountain (vv. 1–2) and promises the kingdom (vv. 3, 10)."
+        ],
+        [
+          "Matthew 15:29",
+          "Jesus goes up a mountain and sits down.",
+          "Jesus heals the sick. The crowd praises God. Jesus discusses food with his disciples (vv. 30–32)."
+        ],
+        [
+          "Matthew 28:16",
+          "The eleven arrive at a mountain in Galilee.",
+          "Jesus declares his authority and commissions the eleven to teach all nations (vv. 18–20)."
+        ]
+      ]
+    }
+  ]
+}
