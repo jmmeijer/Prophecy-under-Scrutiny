@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-267",
+  "figures": [
+    {
+      "id": "mp267-wording",
+      "section": "original_language",
+      "type": "comparison",
+      "title": "How does 1 Peter adapt Isaiah?",
+      "caption": "The descriptions keep the same order. The first term shifts in meaning while the second retains the image of deceit in the mouth. The cells summarise the wording.",
+      "description": "Compare the denial of wrongful conduct and deceptive speech across Hebrew Isaiah, Greek Isaiah and 1 Peter.",
+      "source_ids": [
+        "s53_h",
+        "s534_g",
+        "s539_pet",
+        "ps23_pet2",
+        "s539_mir"
+      ],
+      "columns": [
+        "Text",
+        "Conduct",
+        "Speech"
+      ],
+      "rows": [
+        [
+          "Hebrew Isaiah 53:9",
+          "No violence or wrongful harm (ḥāmās)",
+          "No deceit (mirmah) in his mouth"
+        ],
+        [
+          "Greek Isaiah 53:9",
+          "No lawlessness (anomia)",
+          "No deceit (dolon) in his mouth"
+        ],
+        [
+          "1 Peter 2:22",
+          "No sin (hamartia)",
+          "No deceit (dolos) was found in his mouth"
+        ]
+      ]
+    }
+  ]
+}
