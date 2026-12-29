@@ -46620,7 +46620,7 @@
     "source_group": "messianic",
     "source_number": 258,
     "title": "Jesus experiences oppression and mistreatment",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus experiences oppression and mistreatment.",
+    "source_claim_summary": "The catalogue links the servant’s oppression and affliction to the soldiers’ treatment of Jesus in Matthew 27:27–31.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -46634,23 +46634,166 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A27-31&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The poem describes suffering before vindication. Its application to a future Roman prisoner is uncertain.",
+            "source_ids": [
+              "ps23_isa53"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll predates the Roman proceedings.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The clause supplies no occasion, perpetrator or distinctive form of abuse.",
+            "source_ids": [
+              "s53_h",
+              "s53_net"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "Reliable evidence of humane treatment throughout Roman custody would count against the proposed incident.",
+            "source_ids": [
+              "messianic",
+              "ps109_matt"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Physical abuse is credible across the Passion accounts even allowing for Matthew’s dependence on Mark. This judgment concerns abuse in broad terms.",
+            "source_ids": [
+              "ps109_matt",
+              "ps109_mark",
+              "ps88_jn",
+              "messiah_intro"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The abuse fits the passive reading. The servant’s identity and the precise response to mistreatment remain open.",
+            "source_ids": [
+              "s53_net",
+              "i49x_h49",
+              "ps109_matt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Mistreatment of a condemned prisoner requires no unusual detail anticipated by this clause.",
+            "source_ids": [
+              "s53_h",
+              "ps109_mark"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Mark and Matthew share a narrative. John offers a different sequence, with the independence of individual details unresolved.",
+            "source_ids": [
+              "messiah_intro",
+              "ps109_mark",
+              "ps88_jn"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same blows and insults recur in the catalogue under several passages. Counting the opening clause separately obscures that overlap.",
+            "source_ids": [
+              "messianic",
+              "ps109_matt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew describes soldiers dressing Jesus as a mock king, spitting on him and striking him. Physical mistreatment is a substantial point of agreement with the opening of Isaiah 53:7. How much of the scene could a reader have anticipated from that line?",
+      "literary_historical_context": "In verse 6 the speakers confess their own wandering. Verse 7 turns to what the servant endured and how he responded. Verse 8 connects his removal with injustice. The contrast between the many who went their own way and the one led away gives the animal images a function within the poem. The opening clause supplies no Roman setting or royal costume.",
+      "original_language": "Hebrew niggas describes being pressed or oppressed. The NET notes give two readings of the next form, naʿaneh. The passive reading describes affliction. A reflexive reading brings out the servant’s humility under pressure. Both allow coercion. Only the second makes the servant’s chosen response prominent from the start.",
+      "interpretation": "The catalogue takes the subject to be an individual Messiah. The portrayal of one sufferer distinguished from the speakers supports an individual reading. Yet Isaiah 49:3 names Israel as servant and 49:5–6 also gives the servant a mission to restore Israel. A representative figure can hold those roles together. Rashi takes the suffering collectively, leaving room for a people to describe repeated persecution in a single voice.",
+      "empirical_verification": "Matthew 27:27–31 and Mark 15:16–20 share a sequence of mock coronation, abuse and removal for crucifixion. Matthew’s extensive use of Mark makes the parallels poor evidence for two independent reports. John 19:1–5 also describes a crown, a robe and blows, placing the display before Pilate’s final handover. The broad fact of physical abuse is credible even with uncertainty about sequence and detail. Tacitus supports execution under Pilate but supplies no account of the soldiers’ conduct.",
+      "logical_analysis": "Apply the same threshold as MP-242. Serious violence can be credible while the degree of disfigurement remains unknown. Here the catalogue asks only for oppression and affliction. That lower threshold is easier to meet and less useful for identifying one victim. The specific crown and reed belong to the Gospel account and cannot increase the precision of the earlier line.",
+      "counterargument": "The strongest case combines mistreatment with silence and an unjust death. That sequence narrows the comparison considerably. It also requires reading beyond the first clause and testing whether the accounts establish the particular response described. Matthew reports the silence in an earlier exchange with Pilate. He gives no account of what Jesus said during the soldiers’ abuse.",
+      "conclusion": "Partial correspondence. The mistreatment is credible and fits the poem. Whether the poem anticipates Jesus remains unresolved, and the soldiers’ actions add little independent evidence beyond the abuse already considered under Isaiah 50 and 52.",
+      "key_findings": [
+        "The broad historical claim requires less evidence than the disfigurement assessed in MP-242.",
+        "Matthew places the silence and the soldiers’ blows in different scenes."
+      ],
+      "open_questions": [
+        "What feature of the opening clause would distinguish this incident from the mistreatment of another prisoner?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "i49x_h49",
+        "s53_r",
+        "ps109_matt",
+        "ps109_mark",
+        "ps88_jn",
+        "messiah_intro",
+        "pass_tac"
+      ]
+    },
+    "related_claims": [
+      "MP-237",
+      "MP-238",
+      "MP-239",
+      "MP-242",
+      "MP-259",
+      "MP-260",
+      "MP-261"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-259",
     "source_group": "messianic",
     "source_number": 259,
     "title": "Jesus refrains from defending himself",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus refrains from defending himself.",
+    "source_claim_summary": "The catalogue identifies the servant’s silence with Jesus leaving accusations unanswered in Matthew 27:12–14.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -46664,23 +46807,172 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A12-14&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The poem portrays a sufferer’s response. Its function as a prediction of a particular hearing remains uncertain.",
+            "source_ids": [
+              "ps23_isa53"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The wording predates the hearing and its Gospel accounts.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Silence is observable, but the passage leaves the occasion and duration unspecified.",
+            "source_ids": [
+              "s53_h",
+              "s534_g"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A reliable account of a rebuttal to these same accusations at this point would count against the narrow claim.",
+            "source_ids": [
+              "ps109_matt",
+              "messianic"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew and Mark describe the exchange. Their relationship and the different questions in John limit historical confirmation.",
+            "source_ids": [
+              "ps109_matt",
+              "ps109_mark",
+              "messiah_intro",
+              "ps88_jn"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The local match is close. Whether the repeated silence denotes this limited refusal to answer remains open.",
+            "source_ids": [
+              "s53_h",
+              "ps109_matt",
+              "ps69b_jn18"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Pilate’s surprise suggests an unusual response within the story. The frequency of comparable refusals is unknown.",
+            "source_ids": [
+              "ps109_mark"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Acts shows Christian use of the passage. Literary dependence between the Gospels further limits confirmation without proving invention.",
+            "source_ids": [
+              "sv_acts8",
+              "messiah_intro",
+              "ps109_mark"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue pairs an earlier silence with a later assault and counts the comparison illustrating silence as another prediction.",
+            "source_ids": [
+              "messianic",
+              "ps109_matt",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "John 18",
+          "url": "https://www.biblegateway.com/passage/?search=John+18&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 8",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+8&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew directly reports silence in response to accusations. One verse earlier Jesus answers Pilate. The distinction matters because the catalogue specifies accusers, and a refusal to rebut charges can coexist with speech.",
+      "literary_historical_context": "Isaiah repeats the description of the closed mouth around two comparisons. One animal is led away to be killed, the other stands before shearers. Verse 8 introduces the miscarriage of justice. That setting makes a hearing plausible, although the poem never identifies a particular question, accuser or judge.",
+      "original_language": "The repeated Hebrew lo yiftach piv describes the servant keeping his mouth closed. The Greek translation similarly repeats the verb for opening the mouth and describes the lamb as voiceless. Neither wording expressly limits the silence to a legal defence. That narrower sense comes from aligning the image with the hearing.",
+      "interpretation": "Three readings make different demands. Total silence would exclude any reply. Silence before accusers would allow an answer to a judge followed by no response to the charges. A refusal to retaliate could include a verbal protest. The middle reading best represents the catalogue. It would be unfair to reject it because Jesus speaks at another point, or to rescue it by counting any nonviolent speech as silence.",
+      "empirical_verification": "Matthew 27:11–14 and Mark 15:2–5 show Jesus answering about kingship and leaving the accusations unanswered. Matthew 26:62–64 gives a similar alternation at the earlier hearing. Matthew’s use of Mark limits the number of independent witnesses to the Roman exchange. John 18:19–23 depicts Jesus challenging a blow and asking for testimony to any wrong. In 18:33–38 he explains his kingship. In 19:9–11 he declines one question and answers the next. The external report of execution under Pilate cannot verify the dialogue.",
+      "logical_analysis": "The public accusations in Matthew and the private exchange in John 18 need not describe the same moment. John therefore cannot disprove a pause reported by Matthew. Conversely, John’s one unanswered question concerns Jesus’ origin. It cannot serve as separate confirmation of silence about the charges.",
+      "counterargument": "Mark’s report of Pilate’s surprise gives the silence a clear narrative setting, and Acts 8:32–35 explicitly connects the passage to Jesus through Philip. These are good reasons to take the Christian reading seriously. Acts also shows that early Christians had a ready scriptural model for interpreting Jesus’ conduct. That leaves open whether the episode was remembered, shaped in transmission or both. The parallel alone cannot establish invention.",
+      "conclusion": "Matthew fits the limited claim of unanswered accusations closely. The historical exchange remains uncertain, and complete silence would conflict with Matthew’s own account. The proposed predictive fulfilment is not demonstrated.",
+      "key_findings": [
+        "A reply about kingship is compatible with silence about subsequent charges.",
+        "John records both speech and silence. The unanswered question in John differs from Matthew’s."
+      ],
+      "open_questions": [
+        "Is there independent testimony to the specific charges Jesus left unanswered before Pilate?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "s534_g",
+        "ps69b_mt26",
+        "ps109_matt",
+        "ps109_mark",
+        "ps69b_jn18",
+        "ps88_jn",
+        "messiah_intro",
+        "sv_acts8",
+        "pass_tac"
+      ]
+    },
+    "related_claims": [
+      "MP-258",
+      "MP-260",
+      "MP-261"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-260",
     "source_group": "messianic",
     "source_number": 260,
     "title": "Jesus identified as a lamb for sacrifice",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus identified as a lamb for sacrifice.",
+    "source_claim_summary": "The catalogue treats the animal comparison in Isaiah 53:7 as a prediction of a sacrificial lamb, citing John 1:29 and 1 Peter 1:18–19.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -46698,16 +46990,171 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Peter+1%3A18-19&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The poem offers a comparison within a larger account of suffering and vindication. Its intent to predict a specific sacrifice remains open.",
+            "source_ids": [
+              "ps23_isa53",
+              "s53_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Hebrew comparison is attested before the Christian texts.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The two images specify silent submission but leave the purpose of slaughter open.",
+            "source_ids": [
+              "s53_h",
+              "s53_net",
+              "mp_isaac_sacrifice"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The later use of a title can be checked. The cited texts provide no observational test of the saving effect attributed to the death.",
+            "source_ids": [
+              "ps90_john",
+              "pass_1pet"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Execution and Christian sacrificial interpretation are attested. Whether the death effected redemption cannot be established from those facts.",
+            "source_ids": [
+              "pass_tac",
+              "ps90_john",
+              "pass_1pet"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Lamb imagery corresponds, but the sacrificial function requires additional lines and the later description adds ritual qualifications.",
+            "source_ids": [
+              "s534_g",
+              "ps23_isa53",
+              "pass_ex",
+              "pass_1pet"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Several scriptural settings supply animal imagery. Its later use is a weak discriminator among possible sources.",
+            "source_ids": [
+              "pass_ex",
+              "mp_isaac_sacrifice",
+              "ps23_isa53"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "First Peter uses other servant motifs and Acts explicitly interprets this passage. The exact source of John’s imagery remains debated.",
+            "source_ids": [
+              "ps23_pet2",
+              "sv_acts8",
+              "mp_isaac_sacrifice"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue separates imagery, offering and sin-bearing while reusing the Christian lamb comparison across different passages.",
+            "source_ids": [
+              "messianic",
+              "ps23_isa53",
+              "pass_1pet"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Exodus 12",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+12&version=NRSVUE"
+        },
+        {
+          "reference": "John 1",
+          "url": "https://www.biblegateway.com/passage/?search=John+1&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 1",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+1&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 2",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+2&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 8",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+8&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The poem compares a silent sufferer to two animals. John calls Jesus the Lamb of God, and 1 Peter compares his blood to that of a spotless lamb. The question is whether Isaiah’s comparison itself identifies a sacrificial role.",
+      "literary_historical_context": "In verse 6 the speakers are wandering sheep. In verse 7 a single animal is led away while another stands silent before shearers. The contrast is between wandering and submission. A reading of the whole poem must also account for the offering in verse 10 and the bearing of others’ sins in verses 11–12. Those lines give the sacrificial interpretation greater force than the slaughter image has on its own.",
+      "original_language": "Hebrew seh denotes an animal of the flock and rachel a ewe. The term tevach means slaughter and can describe killing an animal for food. In the Greek version it is a probaton (sheep) that goes to slaughter and an amnos (lamb) that stands before the shearer. Acts 8:32 follows that order. The noun amnos also appears in John 1:29 and 1 Peter 1:19. The shared Greek noun thus occurs in the shearing half of the comparison, where the animal survives.",
+      "interpretation": "The repeated reference to silence explains what the images have in common. Shearing requires no sacrifice. Slaughter can be sacrificial, but verse 7 names no altar, priest or rite. The NET notes and the St Andrews Encyclopaedia discussion both stress the ordinary setting available for this comparison. That reading can coexist with sacrificial associations elsewhere in the poem.",
+      "empirical_verification": "John 1:29 attributes a worldwide sin-removing role to Jesus in the Baptist’s testimony. First Peter 1:18–19 contrasts silver and gold with the blood that ransoms believers from an inherited way of life. The unblemished animal also recalls Exodus 12:5. First Peter 2:22–25 draws several motifs from Isaiah 53, including innocence, wounds and wandering sheep. These texts establish Christian use of the imagery. Evidence of execution under Pilate cannot decide what that death accomplished.",
+      "logical_analysis": "If the question is whether Christians described Jesus in lamb imagery, both citations answer it directly. The predictive claim requires an earlier text that independently specifies the sacrificial role. Combining the lamb of verse 7 with the offering of verse 10 and the sins of verse 12 produces a coherent reading, but the catalogue then counts the components separately. The same Christian comparison already supports claims about Isaac and Passover.",
+      "counterargument": "The strongest argument for Isaiah as a source is the combination of lamb imagery and removal of sin in John, reinforced by the concentration of servant language in 1 Peter 2. Acts 8:32–35 makes Christian identification of this very passage explicit. Passover imagery need not exclude an Isaiah allusion. Even if both authors deliberately drew on Isaiah, their choice of language would show reception of the poem without independently establishing its predictive intent.",
+      "conclusion": "A sacrificial reading of the whole poem is plausible. Verse 7 most directly illustrates silence under pressure. The later use of lamb imagery is well documented, while a distinct prediction and fulfilment of Jesus’ sacrificial role remain unestablished.",
+      "key_findings": [
+        "In Greek the word shared with John and 1 Peter describes the animal being shorn.",
+        "The wider sacrificial argument depends on nearby lines that the catalogue counts again."
+      ],
+      "open_questions": [
+        "What evidence predating Jesus connects this specific shearing and slaughter comparison with a Messiah whose death removes sin?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "s534_g",
+        "ps90_john",
+        "pass_1pet",
+        "pass_greek",
+        "ps23_pet2",
+        "sv_acts8",
+        "mp_isaac_sacrifice",
+        "pass_ex",
+        "pass_tac"
+      ]
+    },
+    "related_claims": [
+      "MP-012",
+      "MP-024",
+      "MP-026",
+      "MP-253",
+      "MP-256",
+      "MP-258",
+      "MP-259",
+      "MP-269",
+      "MP-274"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-261",
