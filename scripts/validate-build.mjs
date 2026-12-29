@@ -375,3 +375,8 @@ for(const size of [156,197]){
     }
   }
 }
+
+const calibrationPage=await Deno.readTextFile(new URL('../dist/research/audit-252/index.html',import.meta.url));
+assert.ok(researchIndex.includes('research/audit-252/'));
+assert.equal((calibrationPage.match(/<details id="MP-/g)??[]).length,32);
+assert.ok(calibrationPage.includes('223 / 288')&&calibrationPage.includes('MP-231'));

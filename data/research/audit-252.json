@@ -1,0 +1,5435 @@
+{
+  "version": "1.0",
+  "date": "2026-12-29",
+  "baseline": "33bdbcf43b0bdb9bd4b38fa5d1e9c50a6eb02128",
+  "protocol": "56d3d477a95099601e8bf3ece669055ccf3aa21e",
+  "locked": "4236989675daf76e1eb4fe391ed97f9d5abe9cb1",
+  "standard": "1.2.0",
+  "criteria": [
+    {
+      "id": "P1",
+      "title": "Predictive intent and context"
+    },
+    {
+      "id": "P2",
+      "title": "Demonstrable temporal priority"
+    },
+    {
+      "id": "P3",
+      "title": "Specificity and constrained meaning"
+    },
+    {
+      "id": "P4",
+      "title": "Testability and failure conditions"
+    },
+    {
+      "id": "F1",
+      "title": "Actual, documented occurrence"
+    },
+    {
+      "id": "F2",
+      "title": "Complete and accurate correspondence"
+    },
+    {
+      "id": "E1",
+      "title": "Risk and distinctiveness"
+    },
+    {
+      "id": "E2",
+      "title": "Causal independence and reporting independence"
+    },
+    {
+      "id": "E3",
+      "title": "Robustness against hindsight and selection bias"
+    }
+  ],
+  "sample": [
+    {
+      "slot": 1,
+      "id": "MP-018",
+      "stratum": "Prediction",
+      "passages": [
+        {
+          "reference": "Genesis 49:10",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A10&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3:33",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A33&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The text predicts Judah's royal prominence and provides independent ancient evidence of a Davidic messianic reading in 4Q252. This supports a prospective lineage expectation without assuming Jesus is the referent.",
+        "Genesis is pre-Christian, independently of the precise date of the patriarchal speech. 4Q252's discussion provides additional evidence of ancient royal-messianic reception; its manuscript is commonly dated palaeographically to the latter first century BCE, although a broader date range is also published. This does not date the claimant's specific 70 CE, sent-one or Christian readings before Jesus.",
+        "Under the independently attested Davidic-messianic reading, descent from Judah is a bounded lineage requirement. It is not a uniquely identifying description and does not specify Jesus.",
+        "Given the royal-messianic interpretation, a demonstrably non-Judahite claimant would not meet this lineage condition; reliable genealogical evidence could test it. This is separate from verifying overall messianic status.",
+        "Luke and Matthew attribute Judahite descent through Joseph but the lineage is not independently verified; genealogical divergence and virgin-conception claims complicate biological verification.",
+        "Both genealogies match the lineage condition at the level of their reported ancestry. Actual descent and satisfaction of the wider royal expectation are not established.",
+        "Judahite descent is a broad group characteristic; even a genuine match alone carries limited distinctive weight.",
+        "Direct dependence on Genesis 49:10 is not demonstrated in Luke 3:33. Patriarchal names are inherited scriptural material and no independent verification of the full genealogy is available.",
+        "Ancient royal ideology, a shared lineage tradition and selection among Judahite candidates provide ordinary explanations. Independent evidence for a specifically Jesus-identifying outcome is lacking."
+      ],
+      "note": "Biological descent is unresolved. The genealogy supplies an assertion, and treating missing verification as a negative event goes too far."
+    },
+    {
+      "slot": 2,
+      "id": "MP-069",
+      "stratum": "Open questions",
+      "passages": [
+        {
+          "reference": "Psalm 8:2",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+8%3A2&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21:16",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+21%3A16&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "Psalm 8 praises the Lord's strength and majesty; it does not announce a future temple incident or a Messiah's reception.",
+        "Psalm 8 belongs to pre-Christian Jewish scripture and its Greek translation tradition precedes Christianity; exact manuscript collation and composition dating were not undertaken.",
+        "Children or infants are mentioned, but no future individual, temple, occasion, messianic title or date is specified.",
+        "The hymn's description of divine action does not establish a bounded future event with independent success and failure conditions.",
+        "Matthew reports children acclaiming Jesus; the particular scene is not independently corroborated by the sources examined. This is insufficient to establish the incident independently, not evidence that it did not occur.",
+        "The narrative matches the motif of praise by children in the Greek version, but the psalm addresses God, not a specified future individual, and does not forecast the temple event.",
+        "Children joining a public acclamation is an ordinary possibility, and no unusually specific prospective details constrain the proposed match.",
+        "Matthew explicitly quotes the earlier Greek scripture. The report's literary independence is therefore limited; it is unknown whether historical participants knew or acted on the verse.",
+        "Retrospective selection of a suitable hymn and its Greek rendering can explain the correspondence without a prior prediction; the Christian typological interpretation explicitly allows such application."
+      ],
+      "note": "The scope of F2 depends on whether one tests acclamation alone or its original role in silencing opponents."
+    },
+    {
+      "slot": 3,
+      "id": "MP-182",
+      "stratum": "Open questions",
+      "passages": [
+        {
+          "reference": "Isaiah 9:6",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+9%3A6&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 13:54",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+13%3A54&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "Royal counsel or extraordinary planning belongs to a royal oracle; an anticipated teaching episode or a distinct title for the child is not settled.",
+        "Pre-Christian Isaiah witnesses establish textual priority to Matthew's alleged event; they do not establish its interpretation.",
+        "No concrete advice, audience, naming event or independently constrained distinctive manifestation is specified by the proposed reading.",
+        "Any favorable impression of a teacher's wisdom could be counted, absent a predefined threshold for royal counsel.",
+        "The Gospel reports wisdom and astonishment; Mark's parallel does not independently verify the precise response or deeds.",
+        "Matthew's wisdom and deeds are compatible with excellent counsel but do not confer the title or demonstrate royal planning.",
+        "Esteemed teachers and rulers commonly receive praise for wisdom; no unusual prospective marker is specified.",
+        "Related Gospel accounts and possible retrospective association limit independence; direct dependence on this Isaiah title is not established.",
+        "The neighboring Wonder claim and MP-113 reuse related praise motifs; compound or separate epithets remain correlated."
+      ],
+      "note": "The repeat tested use of a title. The draft tested evidence of counsel. Wisdom alone cannot settle either proposition."
+    },
+    {
+      "slot": 4,
+      "id": "MP-059",
+      "stratum": "Weak controls",
+      "passages": [
+        {
+          "reference": "Job 9:32-33",
+          "url": "https://www.biblegateway.com/passage/?search=Job+9%3A32-33&version=NRSVUE"
+        },
+        {
+          "reference": "1 Timothy 2:5",
+          "url": "https://www.biblegateway.com/passage/?search=1+Timothy+2%3A5&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "Job laments the absence of an arbiter in his own dispute with God; the speech neither promises nor predicts a future messianic mediator.",
+        "The underlying wisdom text is pre-Christian, although its precise composition date and the historicity of the dialogue are uncertain.",
+        "No named future agent, time, place, or identifying conditions occur; the stated concern is a fair hearing for Job.",
+        "An expression of need provides no prospective conditions for identifying a successful fulfilment or disconfirmation.",
+        "1 Timothy asserts Jesus' unique mediatorial role; it does not independently establish supernatural reconciliation or a judicial intervention in Job's case.",
+        "The roles overlap broadly but differ in function: arbitration of a dispute versus mediation associated with ransom for humanity.",
+        "A general desire for an intermediary does not uniquely identify Jesus or a specific future event.",
+        "Thematic analogy and later canonical reading are plausible explanations for the association; independent verification is not provided.",
+        "No independent evidence distinguishes supernatural foreknowledge from retrospective Christological application."
+      ],
+      "note": "Distinguish the fact that a role is asserted from whether a mediator acts between God and humanity."
+    },
+    {
+      "slot": 5,
+      "id": "MP-084",
+      "stratum": "Occurrence",
+      "passages": [
+        {
+          "reference": "Psalm 22:14, 15",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22%3A14%2C+15&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15:34-37",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A34-37&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The bodily images express present suffering in a lament, not an explicit future prediction.",
+        "The psalm belongs to pre-Christian Jewish scripture and its Greek translation tradition precedes the Gospels. Exact earliest witnesses to this individual wording were not independently collated.",
+        "The text conveys severe distress but does not specify Calvary, crucifixion, date or future individual.",
+        "Physical distress in a specified execution could be tested; the psalm lacks that bounded future identification.",
+        "Jesus' execution by crucifixion is historically well supported, and severe suffering is an ordinary consequence. This does not independently establish the exact cry, sensations or medical condition.",
+        "Severe distress broadly corresponds. Mark reports cries, sour wine and death, not every bodily detail of the psalm; literal versus metaphorical conditions must be distinguished.",
+        "Agony is expected in a brutal execution and in many other circumstances; no distinctive outcome is specified.",
+        "Mark explicitly reproduces Psalm 22:1 in this scene. Combs identifies broader literary arrangement. Historical suffering is compatible with scriptural narrative shaping; the report is not independent confirmation of a predictive reading.",
+        "The same two verses are split across MP-083–085 and the cry is already used in MP-077. Treating each motif as independent evidence ignores shared text and event."
+      ],
+      "note": "Agony is credible. The scriptural cry raises a reporting question distinct from the physical ordeal."
+    },
+    {
+      "slot": 6,
+      "id": "MP-056",
+      "stratum": "Prediction",
+      "passages": [
+        {
+          "reference": "1 Chronicles 17:11",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+17%3A11&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:1",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A1&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 9:27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+9%3A27&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+        "The covenant texts and the Jewish reception represented by 4Q174 precede Christianity; the precise compositional layers and actual historical date of Nathan's speech remain separate and unresolved.",
+        "Davidic biological ancestry is a bounded lineage condition under the messianic reading, although it does not uniquely identify Jesus. The original promise is more narrowly about a direct son.",
+        "Biological ancestry is in principle testable with reliable genealogical or genetic evidence; a demonstrably non-Davidic candidate would fail. Legal lineage is a different condition.",
+        "The genealogies and early Christian lineage assertions are not independent verification of biological descent; the virgin conception and divergent lines complicate establishing the claimed outcome.",
+        "Matthew's title and acclamation fit a Davidic identity at the level of assertion; neither shows that Jesus was David's direct son or independently verifies biological descent.",
+        "Even genuine descent from David would be a shared ancestry property, not an unusual outcome uniquely identifying Jesus.",
+        "The genealogies share inherited biblical ancestry and literary-theological aims. Their divergence and lack of independent corroboration prevent treating them as independent biological verification.",
+        "The original Solomon context, later Jewish messianic reception, Christian reinterpretation and overlapping source accounts offer ordinary explanations for the correspondence. No independent evidence establishes the specifically Jesus-identifying fulfillment as supernatural foreknowledge. The Psalm 110 riddle (MP-151/153) further shows why the messianic title and its interpretation cannot serve as independent genealogical verification; it is not proof of non-descent."
+      ],
+      "note": "Chronicles’ immediate son and a later dynastic heir give different tests. Apply the direct and extended readings separately."
+    },
+    {
+      "slot": 7,
+      "id": "MP-060",
+      "stratum": "Wording",
+      "passages": [
+        {
+          "reference": "Job 19:23-27",
+          "url": "https://www.biblegateway.com/passage/?search=Job+19%3A23-27&version=NRSVUE"
+        },
+        {
+          "reference": "John 5:24-29",
+          "url": "https://www.biblegateway.com/passage/?search=John+5%3A24-29&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "Job voices confidence in personal vindication and seeing God; bodily resurrection is disputed and no future Messiah is identified.",
+        "The underlying wisdom text and ancient Jewish Greek translation precede Christianity; the exact wording and chronology of reception are distinct from the later Vulgate.",
+        "No time or circumstances for a messianic or general resurrection are specified; the speaker concerns himself.",
+        "The ambiguous language permits multiple outcomes, including vindication within the narrative; no prospective disconfirmation conditions are specified.",
+        "John describes present spiritual life and announces future emergence from tombs; it does not document the general resurrection or Job rising.",
+        "A first-person hope of vindication is not equivalent to a general resurrection teaching; even a bodily reading does not establish the stated event occurred.",
+        "A broad expectation of seeing God or resurrection does not uniquely predict Jesus or distinguish his teaching from another teacher's affirmation.",
+        "Narrative resolution, translation differences and canonical reception provide plausible alternative explanations of the correspondence.",
+        "A later announcement of a future event does not independently verify the earlier expectation or establish divine foreknowledge."
+      ],
+      "note": "Keep Job’s personal hope separate from a forecast of general resurrection. Textual ambiguity warrants consideration before a negative rating."
+    },
+    {
+      "slot": 8,
+      "id": "MP-051",
+      "stratum": "Prediction",
+      "passages": [
+        {
+          "reference": "2 Samuel 7:12",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+7%3A12&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:1",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A1&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The oracle makes a prospective dynastic promise within its narrative. 4Q174 supplies evidence of a pre-Christian future Davidic-messianic reception. This satisfies the existence of a prospective expectation under that reading, not a demonstration of original Jesus-specific intent; Solomon is the immediate named referent.",
+        "The covenant texts and the Jewish reception represented by 4Q174 precede Christianity; the precise compositional layers and actual historical date of Nathan's speech remain separate and unresolved.",
+        "Davidic biological ancestry is a bounded lineage condition under the messianic reading, although it does not uniquely identify Jesus. The original promise is more narrowly about a direct son.",
+        "Biological ancestry is in principle testable with reliable genealogical or genetic evidence; a demonstrably non-Davidic candidate would fail. Legal lineage is a different condition.",
+        "The genealogies and early Christian lineage assertions are not independent verification of biological descent; the virgin conception and divergent lines complicate establishing the claimed outcome.",
+        "Matthew reports the correct broad ancestry category, but the cited assertion and Joseph's genealogical line do not establish the physical descent promised in the oracle.",
+        "Even genuine descent from David would be a shared ancestry property, not an unusual outcome uniquely identifying Jesus.",
+        "The genealogies share inherited biblical ancestry and literary-theological aims. Their divergence and lack of independent corroboration prevent treating them as independent biological verification.",
+        "The original Solomon context, later Jewish messianic reception, Christian reinterpretation and overlapping source accounts offer ordinary explanations for the correspondence. No independent evidence establishes the specifically Jesus-identifying fulfillment as supernatural foreknowledge. The Psalm 110 riddle (MP-151/153) further shows why the messianic title and its interpretation cannot serve as independent genealogical verification; it is not proof of non-descent."
+      ],
+      "note": "The same genealogy cannot independently verify descent. That limitation alone need not imply the descent was absent."
+    },
+    {
+      "slot": 9,
+      "id": "MP-230",
+      "stratum": "Random",
+      "passages": [
+        {
+          "reference": "Isaiah 49:6",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49%3A6&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 2:29-32",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A29-32&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The servant receives a forward-looking commission for Israel and beyond.",
+        "The Great Isaiah Scroll predates Luke.",
+        "Israel is named, but a separate saving act beyond restoration is left unspecified.",
+        "Communal return can be investigated. The alternative sense of forgiveness lacks a stated public test here.",
+        "Paul and Luke attest the belief. Its claimed saving effect for Israel remains unverified.",
+        "Simeon recognises the child and anticipates a divided response. He gives no account of a distinct completed deliverance.",
+        "Recognition in a religious proclamation can express hope without an exceptional outcome having occurred.",
+        "Luke draws on the light imagery also found in Isaiah 42. The wording is evidence of interpretation, with no independent confirmation of the effect.",
+        "The claim shares Israel’s restoration with MP-229 and Simeon’s speech with MP-217."
+      ],
+      "note": "The proclamation may reflect Isaiah even though the influence on the reported event is unclear."
+    },
+    {
+      "slot": 10,
+      "id": "MP-080",
+      "stratum": "Open questions",
+      "passages": [
+        {
+          "reference": "Psalm 22:8",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22%3A8&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27:43",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A43&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The verse presents the lamenter's opponents' taunt in the current distress narrative, not explicitly a future prediction about Jesus.",
+        "The psalm and its Greek translation tradition precede Christianity; the precise manuscript history of this verse was not independently reconstructed.",
+        "The taunt is identifiable, but its original text does not specify a future Messiah, crucifixion or who would utter it. Matthew adds a sonship claim not expressed in the psalm's taunt.",
+        "An independently specified future utterance could be tested historically, but the prior text does not establish a future speaker, target or setting.",
+        "Matthew explicitly reports the taunt. Mark reports related mockery but not this exact added wording. Independent confirmation of the specific utterance is not established.",
+        "The trust-and-rescue motif corresponds closely; Matthew modifies the phrasing and introduces explicit divine sonship. Exact historical correspondence cannot be verified.",
+        "Taunting someone over failed expectations of rescue is not an unusually constrained outcome. Precise verbal similarity is expected if the known psalm is quoted or adapted.",
+        "The verbal correspondence and Matthew's expansion of Mark's mockery support scriptural shaping of the report. Intentional quotation by historical opponents is also possible; neither possibility establishes independent predictive evidence.",
+        "The claim shares the passage and episode with MP-079. The sonship/rescue motif also appears in Wisdom 2; retrospective identification and multiple related scriptural motifs prevent treating the verbal match as independent proof."
+      ],
+      "note": "A close narrative match does not require independent authentication at F2. It does require stating whether the added sonship clause is material."
+    },
+    {
+      "slot": 11,
+      "id": "MP-029",
+      "stratum": "Random",
+      "passages": [
+        {
+          "reference": "Exodus 15:11",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+15%3A11&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:35",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A35&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 4:27",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+4%3A27&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The passage praises God in a victory song; it does not anticipate a future holy Messiah.",
+        "The pre-Christian Pentateuch predates the NT narrative.",
+        "Holiness is not uniquely messianic and no future person or event is specified.",
+        "The source gives no prospective test of a future person's holiness.",
+        "Luke–Acts attests theological attribution, not independent verification of absolute holiness.",
+        "The shared attribute is present, but there is no predicted event; Acts explicitly quotes Psalm 2 in its context.",
+        "Holiness is a recurrent religious descriptor, not a distinctive forecast.",
+        "The later theological descriptions are evident; dependence on this particular Exodus verse is not demonstrated.",
+        "Retrospective association of religious attributes accounts for the match without foreknowledge."
+      ],
+      "note": "Both Christian passages attribute holiness. Neither independently measures the property, and the song addresses God."
+    },
+    {
+      "slot": 12,
+      "id": "MP-167",
+      "stratum": "Random",
+      "passages": [
+        {
+          "reference": "Isaiah 2:3",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+2%3A3&version=NRSVUE"
+        },
+        {
+          "reference": "John 4:25",
+          "url": "https://www.biblegateway.com/passage/?search=John+4%3A25&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The vision explicitly places a collective movement toward Zion and instruction in days to come.",
+        "The Israel Museum dates the Great Isaiah Scroll to about 125 BCE. The vision predates John.",
+        "The mountain, source of instruction, peoples and intended change in conduct provide real constraints. The teacher is the God of Jacob. Jesus is not named.",
+        "Participation by nations and resulting practices are observable. The oracle sets no closing date for the vision.",
+        "The speaker in John 4:25 expresses an expectation. Later verses narrate teaching and belief among Samaritans, without showing instruction of all nations from Zion.",
+        "The scope of what a teacher will explain differs from the extent of his audience. The journey and collective transformation are missing from the cited episode.",
+        "Worldwide instruction linked to a particular sanctuary would be distinctive. Local recognition of a teacher does not establish that result.",
+        "John offers no direct Isaiah 2 quotation here. Missionary activity can deliberately implement a scriptural ideal, limiting its independence as a test.",
+        "The selection omits the surrounding movement of nations and its peaceful outcome, assigned separately to MP-168. Both belong to one vision."
+      ],
+      "note": "The nations and Zion constrain the scene. The identity of a particular teacher remains open."
+    },
+    {
+      "slot": 13,
+      "id": "MP-085",
+      "stratum": "Wording",
+      "passages": [
+        {
+          "reference": "Psalm 22:15",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22%3A15&version=NRSVUE"
+        },
+        {
+          "reference": "John 19:28",
+          "url": "https://www.biblegateway.com/passage/?search=John+19%3A28&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The dry tongue and loss of strength or dry mouth express the lamenter's current distress, without an explicit future prediction.",
+        "The psalm belongs to pre-Christian Jewish scripture and its Greek translation tradition precedes the Gospels. Exact earliest witnesses to this individual wording were not independently collated.",
+        "Dryness and thirst are identifiable motifs, but the psalm provides no future individual, execution context or unique circumstances.",
+        "Thirst in a specified future individual could be tested, but the source does not identify such an event or person.",
+        "John explicitly reports Jesus' thirst statement and sour wine; thirst in these circumstances is plausible. Exact words and the associated incident lack independent verification here.",
+        "The dry tongue is consistent with thirst, but John does not report that precise physical detail. Psalm 69:21 more specifically parallels thirst plus sour wine; the exact scriptural referent of John's formula is debated.",
+        "Thirst is a common physiological response to severe distress and deprivation. The source does not constrain the occurrence in a distinctive way.",
+        "John explicitly explains Jesus' statement in terms of scriptural accomplishment. A deliberate historical statement and literary shaping are both possible; independent reporting is not established. Tabb favors Psalm 69 over Psalm 22 as the particular intertext.",
+        "The catalogue divides Psalm 22:15 between agony and thirst, and later MP-127 claims the vinegar episode using Psalm 69:21. These overlap in the passion motif; selection of Psalm 22 is not uniquely justified."
+      ],
+      "note": "Physical thirst is easier to establish than the exact saying or why John selected it."
+    },
+    {
+      "slot": 14,
+      "id": "MP-105",
+      "stratum": "Open questions",
+      "passages": [
+        {
+          "reference": "Psalm 38:12",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+38%3A12&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14:1",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A1&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 22:15",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+22%3A15&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The passage describes existing distress in an individual prayer, not a future messianic event. The psalm complains about hostile people already threatening the speaker. Mark's lethal plan and Matthew's unsuccessful verbal test are distinct narrative episodes, not one independently corroborated event.",
+        "Psalm 38 belongs to the pre-Christian Psalter; exact composition date and original occasion are uncertain. Priority of the text is distinct from priority of the Christian interpretation.",
+        "No future Messiah, particular opponent, arrest strategy, tax question or timing is specified.",
+        "No prospective messianic subject or bounded success and failure conditions are established. No future Messiah, particular opponent, arrest strategy, tax question or timing is specified.",
+        "The narratives make opposition plausible, but private deliberations, motives and exact words are not independently verified here. Mark and Matthew are not automatically independent witnesses.",
+        "Mark reports a covert arrest-and-kill plan, and Matthew describes a politically charged tax question intended as a verbal trap. The psalm complains about hostile people already threatening the speaker. Mark's lethal plan and Matthew's unsuccessful verbal test are distinct narrative episodes, not one independently corroborated event.",
+        "Attempts to undermine or harm a controversial figure are ordinary possibilities, without a distinctive predicted mechanism.",
+        "The generic resemblance does not establish direct literary borrowing; actual opposition and retrospective selection are compatible explanations.",
+        "All four catalogue entries select motifs from one lament while leaving its first-person guilt outside the proposed match. The passages may have distinct narrative parallels, but cannot be treated as four independent prior predictions. The psalm complains about hostile people already threatening the speaker. Mark's lethal plan and Matthew's unsuccessful verbal test are distinct narrative episodes, not one independently corroborated event."
+      ],
+      "note": "The repeat credits the ordinary plausibility of a trap. The draft requires stronger evidence for the specific plot."
+    },
+    {
+      "slot": 15,
+      "id": "MP-190",
+      "stratum": "Prediction",
+      "passages": [
+        {
+          "reference": "Isaiah 11:1",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11%3A1&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3:23, 32",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A23%2C+32&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "Isaiah looks ahead to renewed leadership from Jesse’s family and describes how the ruler will govern.",
+        "The Great Isaiah Scroll establishes the passage before the Christian accounts. The date of the commentary is a separate question.",
+        "Naming Jesse limits the family in view, even though it leaves the generation and individual open.",
+        "A claim of biological descent could in principle be checked against family records. The availability of adequate records is a separate issue.",
+        "Paul attests the belief. Luke and Matthew trace different paternal lines to Joseph and leave the biological link to Jesus unresolved.",
+        "Both lists reach Jesse through David. Whether Joseph’s household affiliation establishes the kind of descent claimed remains unclear.",
+        "Ancestry is fixed at birth, but the prophecy leaves many potential descendants and no deadline for their appearance.",
+        "Paul provides testimony beyond the two lists. He gives no chain of descent that would allow an independent check of either one.",
+        "The family criterion is visible in Isaiah itself. A Jewish commentary also explicitly reads the passage in Davidic terms."
+      ],
+      "note": "A concrete family condition supports specificity. Overlap with Davidic descent complicates counting it again."
+    },
+    {
+      "slot": 16,
+      "id": "MP-072",
+      "stratum": "Random",
+      "passages": [
+        {
+          "reference": "Psalm 16:10",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+16%3A10&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 2:31",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A31&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 13:35",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+13%3A35&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The psalm expects divine preservation; whether this extends beyond death is disputed. Specific resurrection intent is not established.",
+        "Psalm 16 belongs to pre-Christian Jewish scripture and its Greek translation tradition precedes Christianity; exact manuscript collation remains open.",
+        "No named future Messiah, death followed by preservation, or duration is specified. The faithful one is grammatically parallel to the speaker.",
+        "Bodily decay after an identified death could in principle be tested, but the original text does not constrain the referent or specify whether death occurs.",
+        "Acts reports resurrection and absence of corruption in speeches; the cited evidence does not independently establish the physical condition of the body.",
+        "The Greek wording fits the Christian claim if its event and referent are granted; the Hebrew preservation reading and physical outcome remain unresolved.",
+        "An extraordinary verified resurrection would be distinctive; the prior wording does not uniquely predict it rather than ordinary survival.",
+        "Acts explicitly quotes the psalm, so wording correspondence is not independent. Event independence is unestablished, not disproved.",
+        "The catalogue splits preservation and resurrection into two claims from the same passage. David's eventual death does not exclude temporary deliverance."
+      ],
+      "note": "Acts affirms lack of decay. The repeat gives the Greek reading more weight than the Hebrew possibility of escape from death."
+    },
+    {
+      "slot": 17,
+      "id": "MP-159",
+      "stratum": "Occurrence",
+      "passages": [
+        {
+          "reference": "Psalm 118:26",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+118%3A26&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21:12-15",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+21%3A12-15&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The house supplies the place from which the speakers bless worshippers. No destruction or deadline is announced.",
+        "The Greek text already locates the blessing at the Lord’s house before the time of Jesus. Priority applies to this wording alone.",
+        "The line names neither the Second Temple nor its destruction and does not specify which visit or visitor will be decisive.",
+        "On the conventional identification with the Second Temple, an arrival only after 70 CE would fail the catalogue’s timing test. That test is clear once the assumption is supplied.",
+        "The evidence supports the limited historical claim of Jesus’ presence in the Jerusalem temple before its destruction. This judgment does not extend to every healing or spoken detail.",
+        "The chronological condition fits. Matthew does not narrate the quoted blessing being given by a group inside the temple to the arriving party. Whether the psalm refers to that visit remains unresolved.",
+        "A pilgrim visiting the functioning sanctuary necessarily arrives while it stands. Many visitors satisfy this condition.",
+        "The chronology of destruction can be checked separately. Matthew’s placement of the temple scene beside a scriptural welcome cannot independently establish a predictive connection.",
+        "MP-158 and MP-159 separate the greeting and an inferred timing condition within a single line and narrative sequence. The second use provides no independent prediction."
+      ],
+      "note": "A temple visit is testable. The proposed deadline is absent from the greeting, a separate question about predictive content."
+    },
+    {
+      "slot": 18,
+      "id": "MP-124",
+      "stratum": "Occurrence",
+      "passages": [
+        {
+          "reference": "Psalm 69:9",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+69%3A9&version=NRSVUE"
+        },
+        {
+          "reference": "John 2:17",
+          "url": "https://www.biblegateway.com/passage/?search=John+2%3A17&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The verse describes the lamenter's existing circumstances in a first-person prayer; a future Jesus-specific oracle is not independently established.",
+        "The psalm belongs to the pre-Christian Psalter; exact composition date and earliest verse-specific witness are not established in this review.",
+        "Zeal is described without a future messianic identity, specific intervention, location detail beyond God's house or temporal boundary.",
+        "A temple action can be observed, but the psalm does not set independent future conditions or an observable measure of zeal.",
+        "Credit the historically well-supported core temple intervention as the observable behavior; exact intention, chronology and supernatural interpretation remain uncertain.",
+        "Explicit thematic correspondence, but the prior lament does not specify a future intervention. John uses a future verb unlike the usual Hebrew/Greek readings; the origin of the variant is uncertain.",
+        "Religious zeal and protest are familiar patterns; no distinctive advance specification of this event appears.",
+        "John explicitly quotes the psalm; interpretation is not independent of scripture. A future Greek variant is reported, so the evangelist's authorship of the tense change is uncertain. Event causation or deliberate fulfillment is not established.",
+        "The later future-tense quotation and alternative motives or chronology must be distinguished from the original lament; thematic correspondence alone is not robust prediction."
+      ],
+      "note": "The repeat tests inner zeal. The draft credits the public action. Recording both would avoid a forced choice."
+    },
+    {
+      "slot": 19,
+      "id": "MP-137",
+      "stratum": "Random",
+      "passages": [
+        {
+          "reference": "Psalm 88",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+88&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27:26-50",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A26-50&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "Present and past personal complaint with pleas for deliverance; no independently established prediction of a future messiah's crucifixion.",
+        "The psalm's pre-Christian literary setting is well supported; the scholarship considers pre-exilic through post-exilic settings. No independently dated verse-specific manuscript or exact composition date was established.",
+        "The psalm contains distress and impending death but no specified crucifixion, future individual, location or distinctive event sequence.",
+        "A specific execution is testable in principle; the claimant supplies no independently justified success and failure conditions for the whole lament.",
+        "The core event of Jesus's suffering and execution is historically well supported; this does not verify every detail or divine causation.",
+        "General suffering motifs match, but ongoing distress from youth, isolation and the petition's context do not establish complete correspondence with the cited death narrative.",
+        "Severe suffering, social isolation and death anxiety are recurring human experiences; the poem supplies no distinctive execution conditions.",
+        "Matthew invokes Psalm 22 and biblical lament motifs; direct dependence on Psalm 88 is not established, nor is deliberate enactment or fabrication.",
+        "Whole-psalm claim selects shared motifs and does not resolve other material content; overlaps MP-138, MP-077, MP-078 and MP-148."
+      ],
+      "note": "The scope of the comparison changes if the psalm’s whole lifetime of suffering is required."
+    },
+    {
+      "slot": 20,
+      "id": "MP-068",
+      "stratum": "Weak controls",
+      "passages": [
+        {
+          "reference": "Psalm 2:12",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+2%3A12&version=NRSVUE"
+        },
+        {
+          "reference": "John 20:31",
+          "url": "https://www.biblegateway.com/passage/?search=John+20%3A31&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The ending warns rulers and blesses those taking refuge; it does not specifically predict that faith in a future Messiah will confer eternal life.",
+        "Psalm 2 belongs to pre-Christian Jewish scripture, with its opening attested in pre-Christian Qumran reception; the date of the underlying poem and the date of the proposed specific Christian interpretation must be distinguished.",
+        "The referent of the pronoun and the difficult homage clause admit differing readings; eternal life, timing, and a specific future agent are not stated.",
+        "A general blessing is not a prospective test of a specified future grant of eternal life.",
+        "John's statement describes its persuasive purpose and promised life in Jesus' name, not independently documented eternal life.",
+        "Seeking protection from royal or divine anger is not equivalent to the Johannine promise of life in Jesus' name.",
+        "Seeking protection through loyalty or trust is a widespread religious theme, not a uniquely identifying prediction.",
+        "The canonical thematic connection is plausible, but direct dependence of John 20:31 on Psalm 2:12 is not established; neither text independently verifies the supernatural outcome.",
+        "A later promise of life cannot itself verify a prior promise of protection, and the claimed eternal-life meaning is supplied retrospectively."
+      ],
+      "note": "A future warning to rulers need not anticipate the promise in John. Distinguish the warning from the blessing."
+    },
+    {
+      "slot": 21,
+      "id": "MP-177",
+      "stratum": "Random",
+      "passages": [
+        {
+          "reference": "Isaiah 9:1, 2",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+9%3A1%2C+2&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 4:12-17",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+4%3A12-17&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "Isaiah 8:19–9:7 is a prophetic reversal of regional humiliation, with relief, military victory and royal government as its content. A prospective reading is well justified for the broader oracle; the specific prediction of a future preacher beginning his ministry there is not expressed. The Hebrew completed-action verbs alone neither prove past occurrence nor rule out anticipation.",
+        "The pre-Christian Isaiah textual tradition predates Jesus. The Assyrian annexation is independently supported by ancient inscriptions summarized by ORACC, but neither establishes the exact composition date of this oracle nor an earlier interpretation predicting the start of Jesus' ministry.",
+        "The geographic terms constrain the region, which is a genuine specificity. Yet the text does not specify a preacher, a first public act, Capernaum, the Baptist's arrest, or an identifiable ministry. A ministry beginning in the region is a materially narrower and different event than relief of its people. Matthew's sea and tribal language adapts the geography.",
+        "Ending occupation or military oppression and restoring royal rule are observable in principle. A defined first public ministry is also testable in principle, but the catalogue supplies no independently justified definition of ministry or textual reason why light should denote this particular beginning. A narrower Galilean phase, spiritual illumination and a first public act cannot be used interchangeably.",
+        "The broad historical proposition that Jesus preached in Galilee is well supported, and the original assessment correctly acknowledged that. The catalogue's stronger proposition about where the entire ministry began remains uncertain: Matthew and Mark describe a post-arrest Galilean phase; John depicts Cana and Judean activity before imprisonment. John may allow Galilee as the location of an earlier public sign, but does not independently establish a first preaching event there. No contemporary independent record of the precise inaugural event was retrieved.",
+        "There is genuine geographic and literary correspondence, including an explicit quotation in Matthew. The political restoration described by Isaiah is not demonstrated by preaching alone, and the precise beginning of the ministry is not established by Matthew's narrative sequence when compared with John. The quoted place names do not prove that the two historical geographies are identical.",
+        "A regional location is more discriminating than a generic virtue, but it does not identify a unique person or imply a ministry. Preaching in one's home region is an ordinary plausible course. The original, more distinctive collective deliverance and enduring just rule are not established by this alleged event.",
+        "Matthew explicitly reuses Isaiah and his account adds a scriptural framing to the Galilean ministry known from Mark. Textual dependence of the quotation is certain; Markan priority is a standard historical model, not an independently proven compositional history here. The exact quotation form is neither identical to MT nor to the standard LXX text, and does not establish whether Matthew composed all changes himself. Literary adaptation does not prove that the actual location was invented or intentionally selected by Jesus to fulfill prophecy.",
+        "The source selects two verses from a connected royal oracle and substitutes a ministry for the collective relief explained by the surrounding verses. It also risks narrowing the beginning to one Galilean phase only after the Johannine chronology is considered. Matthew's explicit theological framing and selective quotation supply a non-supernatural explanation of correspondence, without requiring the actual Galilean activity to be fictional. The same oracle supports eleven other catalogue entries; their shared source and correlated outcomes preclude an assumption of independence."
+      ],
+      "note": "Credit the shared region. The repeat overstates F1 if the question concerns the very first act of ministry. Keep the chronology open."
+    },
+    {
+      "slot": 22,
+      "id": "MP-238",
+      "stratum": "Wording",
+      "passages": [
+        {
+          "reference": "Isaiah 50:6",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+50%3A6&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26:67",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A67&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The cheek is part of the speaker’s account of his own mistreatment. No later hearing is announced.",
+        "The Great Isaiah Scroll places the poem before Jesus. This dating concerns the Hebrew passage and does not settle every translation choice.",
+        "Both versions identify cheeks, but choosing between plucking and slapping changes the test.",
+        "Once the reading is fixed, an account excluding plucking would defeat the Hebrew comparison even if it confirmed slaps.",
+        "Matthew reports slaps, but the precise target lacks separate confirmation. Mark shares the episode and John describes different assailants in a later scene.",
+        "Matthew’s slaps fit Greek Isaiah. The report does not establish the distinct act described by the Hebrew.",
+        "The more distinctive act of plucking drops out when any facial blow is accepted.",
+        "Related Greek terms and a shared cluster of insults make literary influence plausible. They cannot establish invention or independent transmission.",
+        "Presenting the cheek blow without explaining the choice of Greek wording hides how the result changes across readings."
+      ],
+      "note": "Translation choice changes what could count as an exact match. Fix the text before scoring specificity."
+    },
+    {
+      "slot": 23,
+      "id": "MP-081",
+      "stratum": "Random",
+      "passages": [
+        {
+          "reference": "Psalm 22:9-10",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22%3A9-10&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 2:7",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A7&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The speaker recalls divine protection since birth as a ground for trusting God in present distress. The verses do not independently announce a future birth or a saviour's mission.",
+        "Psalm 22 belongs to pre-Christian Jewish scripture and its Greek translation tradition precedes Luke. Independent collation of the exact wording's earliest witnesses was not undertaken.",
+        "The verses specify the speaker's dependence on God from birth, not a future child identified as saviour. They specify no unique birth circumstances or salvific outcome.",
+        "Being born is observable, but the prior text does not constrain a future referent or outcome for a saviour claim. Divine protection and salvation from sin require separately defined evidence.",
+        "Jesus' birth is an ordinary and historically plausible event; Luke attests the birth and announces the child's salvific identity. The specific birth circumstances and divine commission are not independently verified here.",
+        "Luke 2:7 reports a birth but does not state that the child saves others; verse 11 supplies the title. Even taking that title into account, the psalm's speaker is the recipient of divine protection, not explicitly the saviour of others.",
+        "Birth and the religious interpretation of care from infancy are familiar and non-exclusive. Psalm 71:5–6 uses comparable imagery of dependence on God from the womb.",
+        "Luke does not explicitly cite Psalm 22:9–10 here. General scriptural shaping of the infancy narrative is well supported, but direct dependence on these verses is not established; the salvific identification is theologically interpreted.",
+        "The proposed identification is supplied retrospectively by the catalogue, and it switches from receiving protection to being a saviour. A reading of lifelong trust accounts for the original passage without the Jesus-specific identification."
+      ],
+      "note": "Crediting an ordinary birth does not establish a saving office. The first-pass F1 rating is too broad for the full claim."
+    },
+    {
+      "slot": 24,
+      "id": "MP-079",
+      "stratum": "Random",
+      "passages": [
+        {
+          "reference": "Psalm 22:7",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22%3A7&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27:39-44",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A39-44&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The verse describes the lamenter's existing humiliation, not explicitly a future person or event. A later Christological interpretation is possible but predictive intent is not independently established.",
+        "Psalm 22 and its Greek translation tradition predate the passion narratives. Exact manuscript dating of the individual words was not collated here.",
+        "Mockery, a lip gesture and head-shaking are concrete details, but no future referent, execution setting or distinctive timing is stated.",
+        "The gestures could in principle be observed and the claim about a specified person tested. The psalm does not itself specify that future person or occasion.",
+        "Mark and Matthew attest head-shaking and verbal ridicule. Their literary relationship and the absence of independent confirmation of the individual gestures leave their historical occurrence uncertain.",
+        "Head-shaking and mockery closely correspond at the narrative level. The specific lip gesture is not separately described in the cited Matthew passage; historical verification is incomplete.",
+        "Head-shaking was a conventional gesture of derision, illustrated by Psalm 109:25 and Lamentations 2:15. It is not a uniquely identifying detail.",
+        "The Greek lexical overlap and the wider pattern of Psalm 22 motifs provide evidence of scriptural shaping of the report. Actual historical mockery remains possible; independent reporting of the details is not established.",
+        "The same mocking episode and adjacent lament supply MP-080 and form part of the shared passion motif sequence. Counting the correspondences separately as independent predictions would overstate the evidence."
+      ],
+      "note": "The repeat credits head shaking and mockery, but the original correctly flags that the separate lip gesture remains uncertain."
+    },
+    {
+      "slot": 25,
+      "id": "MP-130",
+      "stratum": "Weak controls",
+      "passages": [
+        {
+          "reference": "Psalm 72:16",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+72%3A16&version=NRSVUE"
+        },
+        {
+          "reference": "John 12:24-25",
+          "url": "https://www.biblegateway.com/passage/?search=John+12%3A24-25&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The verse wishes for agricultural abundance and flourishing people under the ideal king. No independently supported prediction of a messiah's death is present.",
+        "Pre-Christian origin of the royal psalm is well supported by its literary history; precise dates of individual layers and earliest verse-specific manuscript evidence remain uncertain.",
+        "The psalm describes grain on mountain tops and fruitfulness, not a single grain falling, dying or a future person's death.",
+        "Agricultural yield is testable in principle; the psalm supplies no independently justified future test about Jesus' death or its spiritual consequences.",
+        "Jesus' execution is historically well supported; the criterion credits that basic event, not the exact reported saying or supernatural significance.",
+        "John's grain falls and dies to produce fruit; the psalm describes existing or desired abundant grain. Only the broad grain/fruitfulness motif overlaps.",
+        "Grain growth and fruitfulness are familiar agricultural observations. The royal prayer does not supply a distinctive prospective death prediction.",
+        "John's metaphor is a theological application of agricultural imagery; no direct dependence on Psalm 72:16 or deliberate staging of death is established.",
+        "The claim imports falling and dying from the Gospel and treats a shared image as a specific forecast; the royal agricultural context is not accounted for."
+      ],
+      "note": "The spoken illustration and a death producing spiritual fruit require different evidence."
+    },
+    {
+      "slot": 26,
+      "id": "MP-199",
+      "stratum": "Prediction",
+      "passages": [
+        {
+          "reference": "Isaiah 22:22",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+22%3A22&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 3:7",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+3%3A7&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The oracle announces a real change of office and identifies the incoming official by name.",
+        "The written oracle predates Revelation. The scroll alone cannot date its composition relative to Eliakim’s appointment.",
+        "The outgoing steward, successor, office and emblem sharply constrain the original announcement. That precision points to Eliakim.",
+        "Retention of office by Shebna without the announced transfer would count against the immediate reading. This tests the transfer in Judah.",
+        "The title is documented in Revelation. The letter supplies no separately observable transfer of universal governing authority to Jesus.",
+        "The key and the power to open and shut recur. The cited letter does not recount Jesus taking over Shebna’s office or receiving every governing power.",
+        "The paired actions form a striking verbal match. Their value as a risky forecast of a second appointment depends on a prior warrant for that second application.",
+        "The later portrait draws on the distinctive words of the earlier oracle. The verbal match and the portrayal cannot serve as separate attestations of an appointment.",
+        "The catalogue extends authority over a royal household to all government while setting aside the name of the appointed official."
+      ],
+      "note": "A familiar key symbol does not resolve who receives which office. Literary reuse and actual appointment are separate."
+    },
+    {
+      "slot": 27,
+      "id": "MP-098",
+      "stratum": "Weak controls",
+      "passages": [
+        {
+          "reference": "Psalm 31:11",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+31%3A11&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14:50",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A50&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The verse complains of existing social rejection and avoidance, within a first-person lament; it is not framed as a forecast of another person's arrest.",
+        "The ancient Psalter precedes Christianity. The exact date and occasion of this individual lament are uncertain; temporal priority does not establish a prior Jesus-specific interpretation.",
+        "Acquaintances and people encountering the speaker are not specified as a future Messiah's disciples. No arrest, location, time or distinctive trigger is forecast.",
+        "Flight is observable, but the psalm does not establish a future referent or a prospective event and failure condition.",
+        "Mark and Matthew report the disciples' flight; the literary parallel does not automatically provide independent witnesses. The event is plausible but the exact occurrence and scope are not independently established in this review.",
+        "The shared theme of flight is real, but the psalm depicts avoidance of a distressed individual by people seeing him in public, while Mark depicts abandonment during arrest. No original future messianic conditions are established.",
+        "Avoidance of a stigmatized person or flight from danger are ordinary reactions; the passage does not specify a risky or distinctive future outcome.",
+        "Mark explicitly invokes Zechariah 13:7 and scriptural fulfilment. The narrative may be shaped by scripture, but direct dependence on Psalm 31:11 or actual deliberate enactment is not demonstrated.",
+        "The identification selects a reusable lament motif after the event. The explicit alternative scriptural reference, surrounding verses and shared Passion evidence must be counted; no exclusive prediction is established."
+      ],
+      "note": "The motive behind running away remains uncertain. A thematic match can coexist with uncertainty about its cause."
+    },
+    {
+      "slot": 28,
+      "id": "MP-008",
+      "stratum": "Random",
+      "passages": [
+        {
+          "reference": "Genesis 14:18",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+14%3A18&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 6:20",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+6%3A20&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "Genesis describes Melchizedek already serving as priest; it does not predict another priest. Psalm 110 supplies a separate oracle.",
+        "Genesis is a pre-Christian text; its priority does not establish that the specific later typological interpretation existed before Jesus.",
+        "No future recipient, date, duration, heavenly office or identifying condition appears in Genesis 14:18.",
+        "The claimed heavenly priesthood lacks independently specified observational success and failure conditions in the cited narrative.",
+        "Hebrews asserts a heavenly and permanent priesthood, not independently verified performance of that office.",
+        "Even granting Hebrews' theology, Genesis specifies no future priesthood to match; Psalm 110's wording is not part of the cited Genesis verse.",
+        "A royal priest provides a distinctive literary model but no specified future outcome or independently identifiable individual.",
+        "Hebrews explicitly invokes Melchizedek and quotes Psalm 110; this establishes literary dependence rather than independent evidence of supernatural fulfilment.",
+        "Retrospective interpretation of an existing priest-king and Psalm 110 accounts for the connection; narrative silence does not establish immortality."
+      ],
+      "note": "The text of Hebrews is available to verify a belief, while priestly status is a separate theological judgment."
+    },
+    {
+      "slot": 29,
+      "id": "MP-231",
+      "stratum": "Occurrence",
+      "passages": [
+        {
+          "reference": "Isaiah 49:6",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49%3A6&version=NRSVUE"
+        },
+        {
+          "reference": "John 8:12",
+          "url": "https://www.biblegateway.com/passage/?search=John+8%3A12&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 13:47",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+13%3A47&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The servant’s mission expressly extends beyond Israel.",
+        "Isaiah predates the early Christian mission.",
+        "The audience is clear, but the light image can describe work shared by several agents.",
+        "Outreach is observable. No degree of illumination or deadline defines success.",
+        "Paul’s letters independently document the Gentile mission attributed to Christ’s work through the messengers.",
+        "Neither a self-description nor the missionaries’ application establishes Jesus as the uniquely intended servant.",
+        "A community committed to taking its message to outsiders can attract followers through ordinary preaching.",
+        "Acts gives the scripture itself as a reason the missionaries undertake the work.",
+        "The list separates light from its purpose in MP-232 and reuses the motif from MP-217."
+      ],
+      "note": "Credit Gentile outreach while leaving agency contested. The speakers applying the commission are missionaries."
+    },
+    {
+      "slot": 30,
+      "id": "MP-030",
+      "stratum": "Random",
+      "passages": [
+        {
+          "reference": "Exodus 17:6",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+17%3A6&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 10:4",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+10%3A4&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The only immediate future instruction concerns water at Horeb; there is no future messianic forecast.",
+        "The Pentateuch predates Paul's first-century letter; priority of the text is established.",
+        "Neither a future Messiah nor accompanying spiritual rock is specified by the source passage.",
+        "No prospective criterion distinguishes a future Christological fulfilment from alternative readings.",
+        "Paul's interpretation is documented, but the asserted preexistent presence is not independently verified.",
+        "A later theological identification is not occurrence of an independently specified messianic event.",
+        "A rock metaphor and divine provision are available to an interpreter of earlier Scripture, not a risky prior forecast.",
+        "Paul explicitly retells the wilderness episode, so the textual correspondence is not independent; the particular mobile-well source remains uncertain.",
+        "Retrospective exegesis and disputed inherited traditions provide alternatives; assuming the identification to prove the prediction begs the question."
+      ],
+      "note": "Paul’s identification is clear. Whether a spiritual agent accompanied Israel cannot be inferred merely from that assertion."
+    },
+    {
+      "slot": 31,
+      "id": "MP-227",
+      "stratum": "Occurrence",
+      "passages": [
+        {
+          "reference": "Isaiah 49:1",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49%3A1&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1:18",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A18&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The servant recalls a call already received.",
+        "The Isaiah text predates Matthew.",
+        "No personal name matching Matthew’s child is supplied. The servant is called Israel.",
+        "Human birth is observable, but the passage gives no independent way to test this alleged divine call.",
+        "Galatians 4:4 and Matthew both attest human birth. The reality of a divine call is a separate question.",
+        "Pregnancy alone does not establish a divine calling. The later naming scene leaves the Israel identification unresolved.",
+        "Birth is ordinary and even prenatal appointment has other scriptural examples.",
+        "Matthew explicitly interprets the birth through another passage. Dependence on Isaiah 49 is uncertain.",
+        "Verses 1 and 5 recall the same vocation, counted twice in the list."
+      ],
+      "note": "The repeat tests a prenatal vocation. The original credits human birth. Compare both against the actual scope of the catalogue."
+    },
+    {
+      "slot": 32,
+      "id": "MP-163",
+      "stratum": "Wording",
+      "passages": [
+        {
+          "reference": "Psalm 147:3, 6",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+147%3A3%2C+6&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 4:18",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+4%3A18&version=NRSVUE"
+        }
+      ],
+      "priorReasons": [
+        "The hymn praises the Lord’s care for a scattered people. The cited verses do not announce a future human ministry.",
+        "The Greek Psalter predates Luke and already contains the healing expression. This does not establish a prior messianic reading.",
+        "Healing distress and sustaining vulnerable people describe a broad field of activity. The poem identifies the Lord and gives no distinctive earthly ministry or time.",
+        "A mission statement can be compared with subsequent conduct. The catalogue gives no advance threshold for the scope of restoration or reversal required by verse 6.",
+        "Luke portrays proclamation and healing, but the cited verse is a reading in a synagogue. It cannot itself verify a full ministry or divine agency.",
+        "The longer reading strengthens a verbal correspondence with verse 3. Neither form of the speech reports both the lifting of the oppressed and the humbling of the wicked in verse 6.",
+        "Care for the vulnerable is a recurring scriptural theme. Isaiah supplies the same vocabulary and mission directly.",
+        "Luke expressly reads Isaiah. The link to Psalm 147 is thematic, and an expanded reading may reflect further alignment to Isaiah. Direct dependence on this psalm remains unproven.",
+        "Choosing the longer text and the positive half of verse 6 increases the apparent match. The catalogue also uses the Nazareth discourse in MP-289."
+      ],
+      "note": "Ministry to people in distress is supported in Luke. The psalm’s portrayal of divine restoration has wider scope."
+    }
+  ],
+  "rows": [
+    {
+      "id": "MP-001",
+      "title": "Virgin birth of Jesus",
+      "ref": "Genesis 3:15",
+      "issues": [
+        "contextual_misinterpretation",
+        "internal_counterexample",
+        "unsupported_necessity_claim",
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-002",
+      "title": "Defeat of Satan",
+      "ref": "Genesis 3:15",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "causal_attribution_not_established",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "unestablished_eschatological_timing"
+      ],
+      "scores": "?+----??-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-003",
+      "title": "Crucifixion wounds to Jesus' heels",
+      "ref": "Genesis 3:15",
+      "issues": [
+        "conflation_of_feasibility_and_fulfilment",
+        "selective_correspondence",
+        "speculative_identification",
+        "causal_attribution_not_established",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "scores": "?+-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-004",
+      "title": "Enoch as a type of Jesus' ascension",
+      "ref": "Genesis 5:24",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "internal_counterexample",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "scores": "-+-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-005",
+      "title": "Shem's God as his descendant",
+      "ref": "Genesis 9:26, 27",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "unsupported_necessity_claim",
+        "internal_counterexample",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-006",
+      "title": "Abraham's descendant brings blessing to every nation",
+      "ref": "Genesis 12:3",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-007",
+      "title": "Abraham's promised offspring identified with Christ",
+      "ref": "Genesis 12:7",
+      "issues": [
+        "contextual_misinterpretation",
+        "unsupported_necessity_claim",
+        "internal_counterexample",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-008",
+      "title": "Jesus' priesthood patterned on Melchizedek",
+      "ref": "Genesis 14:18",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-009",
+      "title": "Messianic kingship of righteousness and peace",
+      "ref": "Genesis 14:18",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-010",
+      "title": "Bread and wine anticipate the Lord's Supper",
+      "ref": "Genesis 14:18",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-011",
+      "title": "Descent through Isaac",
+      "ref": "Genesis 17:19",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-012",
+      "title": "Jesus as God's sacrificial lamb",
+      "ref": "Genesis 22:8",
+      "issues": [
+        "contextual_misinterpretation",
+        "internal_counterexample",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-013",
+      "title": "Universal blessing through Isaac's offspring",
+      "ref": "Genesis 22:18",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "?+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-014",
+      "title": "Redeemer from Isaac's lineage",
+      "ref": "Genesis 26:2-5",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-015",
+      "title": "Jesus as the connection between earth and heaven",
+      "ref": "Genesis 28:12",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "speculative_identification",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-016",
+      "title": "Descent through Jacob",
+      "ref": "Genesis 28:14",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "retrospective_interpretation"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-017",
+      "title": "Timing of the Messiah's arrival",
+      "ref": "Genesis 49:10",
+      "issues": [
+        "translation_dependency",
+        "semantic_equivocation",
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "undefined_measurement"
+      ],
+      "scores": "?+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-018",
+      "title": "Descent from Judah",
+      "ref": "Genesis 49:10",
+      "issues": [
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "scores": "++++-?-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-019",
+      "title": "Shiloh interpreted as the one commissioned by God",
+      "ref": "Genesis 49:10",
+      "issues": [
+        "translation_dependency",
+        "etymological_fallacy",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "?+-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-020",
+      "title": "Messiah arrives before Judah loses its identity",
+      "ref": "Genesis 49:10",
+      "issues": [
+        "semantic_equivocation",
+        "undefined_measurement",
+        "unsupported_necessity_claim",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-021",
+      "title": "Peoples become obedient to the Messiah",
+      "ref": "Genesis 49:10",
+      "issues": [
+        "speculative_identification",
+        "undefined_measurement",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "++??--??-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-022",
+      "title": "Jesus identified with the divine self-designation",
+      "ref": "Exodus 3:13-15",
+      "issues": [
+        "contextual_misinterpretation",
+        "semantic_equivocation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-023",
+      "title": "Presentation of Jesus four days before Passover",
+      "ref": "Exodus 12:3-6",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "temporal_selection_bias",
+        "overlapping_claims"
+      ],
+      "scores": "-+--??-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-024",
+      "title": "Jesus as an unblemished sacrifice",
+      "ref": "Exodus 12:5",
+      "issues": [
+        "semantic_equivocation",
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-025",
+      "title": "Deliverance from divine wrath through Jesus' blood",
+      "ref": "Exodus 12:13",
+      "issues": [
+        "contextual_misinterpretation",
+        "scope_expansion",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation",
+        "causal_attribution_not_established",
+        "overlapping_claims"
+      ],
+      "scores": "-+-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-026",
+      "title": "Passover as a type of Christ",
+      "ref": "Exodus 12:21-27",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-027",
+      "title": "Jesus' bones remain intact at crucifixion",
+      "ref": "Exodus 12:46",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-028",
+      "title": "Exaltation of Jesus linked to Yeshua",
+      "ref": "Exodus 15:2",
+      "issues": [
+        "contextual_misinterpretation",
+        "semantic_equivocation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-029",
+      "title": "Jesus' holiness",
+      "ref": "Exodus 15:11",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-030",
+      "title": "Wilderness rock identified with Christ",
+      "ref": "Exodus 17:6",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "literary_shaping_of_fulfilment",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-031",
+      "title": "Jesus' merciful character",
+      "ref": "Exodus 33:19",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "speculative_identification"
+      ],
+      "scores": "-+-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-032",
+      "title": "Christ's death as a pleasing offering to God",
+      "ref": "Leviticus 1:2-9",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-033",
+      "title": "Healing of leprosy as a sign to priests",
+      "ref": "Leviticus 14:11",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "causal_attribution_not_established",
+        "potential_self_fulfilment"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-034",
+      "title": "Atonement ritual as a type of Jesus' unique sacrifice",
+      "ref": "Leviticus 16:15-17",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-035",
+      "title": "Jesus suffers outside the settlement",
+      "ref": "Leviticus 16:27",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-036",
+      "title": "Life and redemption through sacrificial blood",
+      "ref": "Leviticus 17:11",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-037",
+      "title": "Atonement by Jesus' blood",
+      "ref": "Leviticus 17:11",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "overlapping_claims",
+        "internal_counterexample",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-038",
+      "title": "Drink offering linked to Jesus' invitation to the thirsty",
+      "ref": "Leviticus 23:36-37",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "non_distinctive_prediction"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-039",
+      "title": "No broken bones at Jesus' death",
+      "ref": "Numbers 9:12",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-040",
+      "title": "Raised serpent as a type of crucifixion",
+      "ref": "Numbers 21:9",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-041",
+      "title": "Messianic arrival at a later time",
+      "ref": "Numbers 24:17",
+      "issues": [
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "undefined_measurement",
+        "unestablished_eschatological_timing"
+      ],
+      "scores": "++-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-042",
+      "title": "Jesus identified as the expected prophet",
+      "ref": "Deuteronomy 18:15",
+      "issues": [
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "retrospective_interpretation"
+      ],
+      "scores": "++-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-043",
+      "title": "Belief in Moses linked to belief in Jesus",
+      "ref": "Deuteronomy 18:15-16",
+      "issues": [
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "retrospective_interpretation",
+        "unsupported_necessity_claim"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-044",
+      "title": "Jesus speaks God's message as his envoy",
+      "ref": "Deuteronomy 18:18",
+      "issues": [
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "++-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-045",
+      "title": "Accountability for rejecting Jesus' message",
+      "ref": "Deuteronomy 18:19",
+      "issues": [
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "undefined_measurement"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-046",
+      "title": "Crucifixion associated with a curse",
+      "ref": "Deuteronomy 21:23",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-047",
+      "title": "Commander figure identified with the agent of salvation",
+      "ref": "Joshua 5:14-15",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "translation_dependency",
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-048",
+      "title": "Family redemption as a type of Christ's redemption",
+      "ref": "Ruth 4:4-10",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-049",
+      "title": "Jesus as the reliable priest",
+      "ref": "1 Samuel 2:35",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "scope_expansion",
+        "unverifiable_supernatural_causation",
+        "literary_shaping_of_fulfilment"
+      ],
+      "scores": "-+-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-050",
+      "title": "Jesus as God's consecrated monarch",
+      "ref": "1 Samuel 2:10",
+      "issues": [
+        "contextual_misinterpretation",
+        "semantic_equivocation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-051",
+      "title": "Descent from King David",
+      "ref": "2 Samuel 7:12",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "speculative_identification"
+      ],
+      "scores": "++++-?---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-052",
+      "title": "Perpetual messianic kingdom",
+      "ref": "2 Samuel 7:13",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "semantic_equivocation",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "+++?-----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-053",
+      "title": "Jesus' divine sonship",
+      "ref": "2 Samuel 7:14",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "semantic_equivocation",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "++-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-054",
+      "title": "Continuation of David's dynasty forever",
+      "ref": "2 Samuel 7:16",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "semantic_equivocation",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "+++?-----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-055",
+      "title": "Elijah's departure as a type of Jesus' ascension",
+      "ref": "2 Kings 2:11",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment",
+        "internal_counterexample",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-056",
+      "title": "Davidic descent of Jesus",
+      "ref": "1 Chronicles 17:11",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "speculative_identification"
+      ],
+      "scores": "++++-?---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-057",
+      "title": "Permanent rule on David's throne",
+      "ref": "1 Chronicles 17:12-13",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "semantic_equivocation",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "+++?-?---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-058",
+      "title": "Father-son relationship between God and Jesus",
+      "ref": "1 Chronicles 17:13",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "semantic_equivocation",
+        "unverifiable_supernatural_causation",
+        "literary_shaping_of_fulfilment"
+      ],
+      "scores": "++---?---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-059",
+      "title": "Jesus as intermediary between humanity and God",
+      "ref": "Job 9:32-33",
+      "issues": [
+        "contextual_misinterpretation",
+        "semantic_equivocation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-060",
+      "title": "Anticipation of resurrection",
+      "ref": "Job 19:23-27",
+      "issues": [
+        "translation_dependency",
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "unestablished_eschatological_timing",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-061",
+      "title": "Rulers oppose the Messiah",
+      "ref": "Psalm 2:1-3",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "?+--??---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-062",
+      "title": "Jesus bears the messianic designation",
+      "ref": "Psalm 2:2",
+      "issues": [
+        "contextual_misinterpretation",
+        "internal_counterexample",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "begging_the_question",
+        "overlapping_claims"
+      ],
+      "scores": "-+--+----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-063",
+      "title": "Jesus' moral and spiritual holiness",
+      "ref": "Psalm 2:6",
+      "issues": [
+        "contextual_misinterpretation",
+        "semantic_equivocation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-064",
+      "title": "Jesus bears the royal title",
+      "ref": "Psalm 2:6",
+      "issues": [
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "semantic_equivocation",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+?+?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-065",
+      "title": "God identifies Jesus as his beloved child",
+      "ref": "Psalm 2:7",
+      "issues": [
+        "contextual_misinterpretation",
+        "semantic_equivocation",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-066",
+      "title": "Jesus' death and rising anticipated",
+      "ref": "Psalm 2:7, 8",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-067",
+      "title": "Messiah exercises coercive rule over the nations",
+      "ref": "Psalm 2:8, 9",
+      "issues": [
+        "unfulfilled_prediction",
+        "unestablished_eschatological_timing",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "scope_expansion",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "+++?--?--",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-068",
+      "title": "Eternal life through trust in Jesus",
+      "ref": "Psalm 2:12",
+      "issues": [
+        "contextual_misinterpretation",
+        "translation_dependency",
+        "semantic_equivocation",
+        "scope_expansion",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "scores": "-+-----?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-069",
+      "title": "Children acclaim Jesus",
+      "ref": "Psalm 8:2",
+      "issues": [
+        "contextual_misinterpretation",
+        "translation_dependency",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "non_distinctive_prediction"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-070",
+      "title": "Jesus' abasement followed by glorification",
+      "ref": "Psalm 8:5, 6",
+      "issues": [
+        "contextual_misinterpretation",
+        "translation_dependency",
+        "semantic_equivocation",
+        "scope_expansion",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation",
+        "selective_correspondence"
+      ],
+      "scores": "-+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-071",
+      "title": "Jesus as just judge of humanity",
+      "ref": "Psalm 9:7-10",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "translation_dependency",
+        "semantic_equivocation",
+        "possibility_actuality_conflation",
+        "unfulfilled_prediction",
+        "non_distinctive_prediction",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "scores": "?+-------",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-072",
+      "title": "Jesus' body does not decay",
+      "ref": "Psalm 16:10",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "semantic_equivocation",
+        "translation_dependency"
+      ],
+      "scores": "?+-???---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-073",
+      "title": "Rising from death",
+      "ref": "Psalm 16:9-11",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "semantic_equivocation"
+      ],
+      "scores": "?+-???-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-074",
+      "title": "Jesus' return to life",
+      "ref": "Psalm 17:15",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "semantic_equivocation"
+      ],
+      "scores": "?+-???-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-075",
+      "title": "Davidic deliverance through Jesus",
+      "ref": "Psalm 18:2-3",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "semantic_equivocation",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-076",
+      "title": "Abandonment of Jesus on account of human sin",
+      "ref": "Psalm 22:1",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "causal_attribution_not_established",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-077",
+      "title": "Jesus' cry of abandonment",
+      "ref": "Psalm 22:1",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "scores": "-+-???---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-078",
+      "title": "Three-hour darkness at the crucifixion",
+      "ref": "Psalm 22:2",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "semantic_equivocation",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-079",
+      "title": "Mocking gestures directed at Jesus",
+      "ref": "Psalm 22:7",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "literary_shaping_of_fulfilment",
+        "non_distinctive_prediction",
+        "selective_correspondence"
+      ],
+      "scores": "-+-???---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-080",
+      "title": "Mockery of Jesus' reliance on God for rescue",
+      "ref": "Psalm 22:8",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "literary_shaping_of_fulfilment",
+        "non_distinctive_prediction"
+      ],
+      "scores": "-+-???---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-081",
+      "title": "Birth of Jesus as saviour",
+      "ref": "Psalm 22:9-10",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "semantic_equivocation",
+        "non_distinctive_prediction",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-082",
+      "title": "Opponents seek Jesus' execution",
+      "ref": "Psalm 22:12-13",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "scores": "-+-???-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-083",
+      "title": "Blood flowing from Jesus' pierced side",
+      "ref": "Psalm 22:14",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "semantic_equivocation",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-084",
+      "title": "Jesus' distress on the cross",
+      "ref": "Psalm 22:14, 15",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "literary_shaping_of_fulfilment"
+      ],
+      "scores": "-+-?+?---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-085",
+      "title": "Thirst during crucifixion",
+      "ref": "Psalm 22:15",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "literary_shaping_of_fulfilment",
+        "translation_dependency"
+      ],
+      "scores": "-+-???---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-086",
+      "title": "Piercing of Jesus' limbs",
+      "ref": "Psalm 22:16",
+      "issues": [
+        "textual_variant",
+        "translation_dependency",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "scores": "-??-??-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-087",
+      "title": "Public exposure of Jesus at execution",
+      "ref": "Psalm 22:17, 18",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "literary_shaping_of_fulfilment"
+      ],
+      "scores": "-+--??-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-088",
+      "title": "Distribution of Jesus' clothing",
+      "ref": "Psalm 22:18",
+      "issues": [
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "literary_shaping_of_fulfilment"
+      ],
+      "scores": "-+?-?+-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-089",
+      "title": "Jesus entrusts his life to God",
+      "ref": "Psalm 22:20, 21",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence"
+      ],
+      "scores": "-+--??-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-090",
+      "title": "Satan's power harms the redeemer",
+      "ref": "Psalm 22:20, 21",
+      "issues": [
+        "conflation_of_passages",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-091",
+      "title": "Jesus' rising announced",
+      "ref": "Psalm 22:22",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-092",
+      "title": "Jesus' authority over all peoples",
+      "ref": "Psalm 22:27-28",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "?+-?---?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-093",
+      "title": "Jesus' final declaration of completion",
+      "ref": "Psalm 22:31",
+      "issues": [
+        "contextual_misinterpretation",
+        "semantic_equivocation",
+        "retrospective_interpretation",
+        "potential_self_fulfilment",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-094",
+      "title": "Jesus as shepherd of believers",
+      "ref": "Psalm 23:1",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-095",
+      "title": "Jesus' ascent and glorification",
+      "ref": "Psalm 24:3",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "semantic_equivocation",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-096",
+      "title": "Jesus raised from death",
+      "ref": "Psalm 30:3",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-097",
+      "title": "Jesus entrusts his spirit to the Father",
+      "ref": "Psalm 31:5",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "potential_self_fulfilment",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-098",
+      "title": "Jesus abandoned by associates",
+      "ref": "Psalm 31:11",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "literary_shaping_of_fulfilment"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-099",
+      "title": "Plot to execute Jesus",
+      "ref": "Psalm 31:13",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-100",
+      "title": "Taunts about divine deliverance",
+      "ref": "Psalm 31:14, 15",
+      "issues": [
+        "contextual_misinterpretation",
+        "conflation_of_passages",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-101",
+      "title": "Preservation of Jesus' bones",
+      "ref": "Psalm 34:20",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment",
+        "scope_expansion",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-102",
+      "title": "False testimony against Jesus",
+      "ref": "Psalm 35:11",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-103",
+      "title": "Unjustified hostility to Jesus",
+      "ref": "Psalm 35:19",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-104",
+      "title": "Jesus' companions watch at a distance",
+      "ref": "Psalm 38:11",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-105",
+      "title": "Opponents attempt to trap Jesus",
+      "ref": "Psalm 38:12",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-106",
+      "title": "Jesus does not answer his accusers",
+      "ref": "Psalm 38:12-13",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-107",
+      "title": "Jesus performs beneficial deeds",
+      "ref": "Psalm 38:20",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-108",
+      "title": "Joy associated with Jesus' resurrection",
+      "ref": "Psalm 40:2-5",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-109",
+      "title": "Jesus willingly carries out God's purpose",
+      "ref": "Psalm 40:6-8",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence",
+        "textual_variant",
+        "literary_shaping_of_fulfilment"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-110",
+      "title": "Jesus preaches righteousness to Israel",
+      "ref": "Psalm 40:9",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-111",
+      "title": "Jesus faces adversaries at his arrest",
+      "ref": "Psalm 40:14",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-112",
+      "title": "Jesus is betrayed by a close companion",
+      "ref": "Psalm 41:9",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-113",
+      "title": "Gracious teaching of Jesus",
+      "ref": "Psalm 45:2",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-114",
+      "title": "Jesus addressed as God",
+      "ref": "Psalm 45:6",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-115",
+      "title": "Spirit anoints Jesus",
+      "ref": "Psalm 45:7",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-116",
+      "title": "Jesus identified as the anointed saviour",
+      "ref": "Psalm 45:7, 8",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-117",
+      "title": "Enduring fame of Jesus' name",
+      "ref": "Psalm 45:17",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "overlapping_claims",
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "potential_self_fulfilment",
+        "undefined_measurement"
+      ],
+      "scores": "?+-?+----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-118",
+      "title": "Betrayal by a trusted associate",
+      "ref": "Psalm 55:12-14",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "conflation_of_passages"
+      ],
+      "scores": "-+--+--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-119",
+      "title": "Death of Judas without repentance",
+      "ref": "Psalm 55:15",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence",
+        "semantic_equivocation",
+        "argument_from_silence",
+        "translation_dependency",
+        "unresolved_theological_tension"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-120",
+      "title": "Christ bestows gifts on people",
+      "ref": "Psalm 68:18",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-121",
+      "title": "Jesus rises to heaven",
+      "ref": "Psalm 68:18",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation",
+        "textual_variant"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-122",
+      "title": "Jesus is hated without justification",
+      "ref": "Psalm 69:4",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "subjective_moral_standard",
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-123",
+      "title": "Alienation from Jesus' own people and family",
+      "ref": "Psalm 69:8",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "scope_expansion",
+        "non_distinctive_prediction",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-124",
+      "title": "Jesus' zeal for the temple",
+      "ref": "Psalm 69:9",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "textual_variant"
+      ],
+      "scores": "-+--+----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-125",
+      "title": "Jesus' emotional suffering before execution",
+      "ref": "Psalm 69:14-20",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-126",
+      "title": "Jesus expresses profound sorrow",
+      "ref": "Psalm 69:20",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-127",
+      "title": "Sour drink offered to Jesus",
+      "ref": "Psalm 69:21",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "source_factual_errors",
+        "conflation_of_passages",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-128",
+      "title": "Jesus' suffering attributed to God's purpose",
+      "ref": "Psalm 69:26",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "scope_expansion",
+        "unverifiable_supernatural_causation",
+        "causal_attribution_not_established",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-129",
+      "title": "Distinguished visitors pay homage to Jesus",
+      "ref": "Psalm 72:10, 11",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "scope_expansion",
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "speculative_identification"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-130",
+      "title": "Grain imagery linked to Jesus' death",
+      "ref": "Psalm 72:16",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "unwarranted_analogy_extension",
+        "selective_correspondence",
+        "non_distinctive_prediction"
+      ],
+      "scores": "-+--+--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-131",
+      "title": "Spiritual offspring through belief in Jesus",
+      "ref": "Psalm 72:17",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-132",
+      "title": "Blessing of all peoples through Jesus",
+      "ref": "Psalm 72:17",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "translation_dependency",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-+--??---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-133",
+      "title": "All nations acclaim Jesus",
+      "ref": "Psalm 72:17",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "scope_expansion",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-134",
+      "title": "Jesus teaches by means of parables",
+      "ref": "Psalm 78:1-2",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "scores": "-+--+----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-135",
+      "title": "Jesus teaches divine wisdom authoritatively",
+      "ref": "Psalm 78:2",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "scope_expansion",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-136",
+      "title": "Jesus at God's right side",
+      "ref": "Psalm 80:17",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "possibility_actuality_conflation",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-137",
+      "title": "Jesus' ordeal and humiliation at crucifixion",
+      "ref": "Psalm 88",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "scores": "-+--+--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-138",
+      "title": "Acquaintances witness Jesus' death from afar",
+      "ref": "Psalm 88:8",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-139",
+      "title": "Jesus stills a storm",
+      "ref": "Psalm 89:9",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "causal_attribution_not_established",
+        "non_distinctive_prediction"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-140",
+      "title": "Jesus' status as firstborn",
+      "ref": "Psalm 89:27",
+      "issues": [
+        "overlapping_claims",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "literary_shaping_of_fulfilment"
+      ],
+      "scores": "+++?-?---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-141",
+      "title": "Jesus' supremacy over earthly monarchs",
+      "ref": "Psalm 89:27",
+      "issues": [
+        "overlapping_claims",
+        "selective_correspondence",
+        "possibility_actuality_conflation",
+        "equivocation_on_authority",
+        "unestablished_eschatological_timing"
+      ],
+      "scores": "+++?-----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-142",
+      "title": "Enduring Davidic throne and dynasty",
+      "ref": "Psalm 89:35-37",
+      "issues": [
+        "overlapping_claims",
+        "selective_correspondence",
+        "internal_counterexample",
+        "unfulfilled_prediction",
+        "possibility_actuality_conflation",
+        "unresolved_theological_tension"
+      ],
+      "scores": "+++?-----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-143",
+      "title": "Jesus' fidelity",
+      "ref": "Psalm 89:36-37",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-144",
+      "title": "Jesus' eternal existence",
+      "ref": "Psalm 90:2",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "conflation_of_passages",
+        "semantic_equivocation",
+        "speculative_identification",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-?--??-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-145",
+      "title": "Psalm applied to Jesus during his temptation",
+      "ref": "Psalm 91:11, 12",
+      "issues": [
+        "retrospective_interpretation",
+        "contextual_misinterpretation",
+        "literary_shaping_of_fulfilment",
+        "non_distinctive_prediction",
+        "possibility_actuality_conflation",
+        "selective_correspondence"
+      ],
+      "scores": "-+-??----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-146",
+      "title": "Jesus' elevation above other powers",
+      "ref": "Psalm 97:9",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "semantic_equivocation",
+        "circular_reasoning",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-147",
+      "title": "Jesus' goodness",
+      "ref": "Psalm 100:5",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "speculative_identification",
+        "circular_reasoning",
+        "textual_variant",
+        "semantic_equivocation"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-148",
+      "title": "Jesus' anguish and disgrace at execution",
+      "ref": "Psalm 102:1-11",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims",
+        "speculative_identification"
+      ],
+      "scores": "-+--+--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-149",
+      "title": "The Son exists before creation",
+      "ref": "Psalm 102:25-27",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "textual_variant",
+        "translation_dependency",
+        "speculative_identification",
+        "circular_reasoning",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "scores": "-?--??---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-150",
+      "title": "Jesus subjected to mockery",
+      "ref": "Psalm 109:25",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "literary_shaping_of_fulfilment"
+      ],
+      "scores": "-+-???---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-151",
+      "title": "Jesus as David's descendant",
+      "ref": "Psalm 110:1",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "-+-+?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-152",
+      "title": "Jesus enthroned beside God",
+      "ref": "Psalm 110:1",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "textual_variant",
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "++-???---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-153",
+      "title": "David addresses his descendant as lord",
+      "ref": "Psalm 110:1",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "translation_dependency",
+        "speculative_identification",
+        "overlapping_claims",
+        "circular_reasoning"
+      ],
+      "scores": "-+-???---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-154",
+      "title": "Jesus as a priest in the order of Melchizedek",
+      "ref": "Psalm 110:4",
+      "issues": [
+        "translation_dependency",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "scores": "++--??---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-155",
+      "title": "Jesus' compassion and graciousness",
+      "ref": "Psalm 112:4",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "non_distinctive_prediction",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-156",
+      "title": "Jesus survives death through resurrection",
+      "ref": "Psalm 118:17, 18",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-157",
+      "title": "Rejected Jesus becomes foundational",
+      "ref": "Psalm 118:22, 23",
+      "issues": [
+        "retrospective_interpretation",
+        "speculative_identification",
+        "contextual_misinterpretation"
+      ],
+      "scores": "-+-???---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-158",
+      "title": "Israel welcomes Jesus as the blessed visitor",
+      "ref": "Psalm 118:26",
+      "issues": [
+        "retrospective_interpretation",
+        "speculative_identification",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "scores": "-+-???---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-159",
+      "title": "Arrival before the temple's destruction",
+      "ref": "Psalm 118:26",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "scores": "-+-++?-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-160",
+      "title": "Davidic offspring occupies the throne",
+      "ref": "Psalm 132:11",
+      "issues": [
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "scores": "++-+??---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-161",
+      "title": "Jesus undergoes whipping",
+      "ref": "Psalm 129:3",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "-+--+--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-162",
+      "title": "Rulers marvel at David's descendant",
+      "ref": "Psalm 138:1-6",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "?+-??--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-163",
+      "title": "Jesus' ministry to the afflicted",
+      "ref": "Psalm 147:3, 6",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "translation_dependency",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-164",
+      "title": "Jesus sends God's Spirit",
+      "ref": "Proverbs 1:23",
+      "issues": [
+        "translation_dependency",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-165",
+      "title": "Messiah appointed before creation",
+      "ref": "Proverbs 8:23",
+      "issues": [
+        "speculative_identification",
+        "retrospective_interpretation",
+        "translation_dependency",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "-?--??-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-166",
+      "title": "Jesus' attractive and gracious character",
+      "ref": "Song of Solomon 5:16",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "retrospective_interpretation",
+        "selective_correspondence"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-167",
+      "title": "Jesus instructs the peoples",
+      "ref": "Isaiah 2:3",
+      "issues": [
+        "semantic_equivocation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "speculative_identification"
+      ],
+      "scores": "+++?---?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-168",
+      "title": "Jesus arbitrates between nations",
+      "ref": "Isaiah 2:4",
+      "issues": [
+        "semantic_equivocation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "unfulfilled_prediction",
+        "unestablished_eschatological_timing"
+      ],
+      "scores": "+++?---?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-169",
+      "title": "Isaiah's vision understood as Jesus' glory",
+      "ref": "Isaiah 6:1",
+      "issues": [
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+--??---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-170",
+      "title": "Jesus commissioned by God",
+      "ref": "Isaiah 6:8",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "scores": "-+-??--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-171",
+      "title": "Parables not understood by their audience",
+      "ref": "Isaiah 6:9-10",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "translation_dependency",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "scores": "++-???---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-172",
+      "title": "Audience fails to recognize Christ or heed him",
+      "ref": "Isaiah 6:9-12",
+      "issues": [
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "scores": "++-??----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-173",
+      "title": "Birth to a virgin",
+      "ref": "Isaiah 7:14",
+      "issues": [
+        "translation_dependency",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "++-??-??-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-174",
+      "title": "Jesus identified with Immanuel and divine presence",
+      "ref": "Isaiah 7:14",
+      "issues": [
+        "speculative_identification",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "++????---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-175",
+      "title": "Immanuel applied to Jesus",
+      "ref": "Isaiah 8:8",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "scores": "-+-?+----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-176",
+      "title": "Jesus as an obstacle over which people stumble",
+      "ref": "Isaiah 8:14",
+      "issues": [
+        "speculative_identification",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "scores": "++-???---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-177",
+      "title": "Beginning of Jesus' ministry in Galilee",
+      "ref": "Isaiah 9:1, 2",
+      "issues": [
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "contextual_misinterpretation",
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence",
+        "semantic_equivocation",
+        "selective_scripture_use",
+        "non_distinctive_prediction",
+        "internal_counterexample"
+      ],
+      "scores": "?+-??----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-178",
+      "title": "Jesus' human birth",
+      "ref": "Isaiah 9:6",
+      "issues": [
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "semantic_equivocation"
+      ],
+      "scores": "?+--+--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-179",
+      "title": "The gifted son interpreted as divine",
+      "ref": "Isaiah 9:6",
+      "issues": [
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "contextual_misinterpretation",
+        "textual_variant",
+        "semantic_equivocation",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "?+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-180",
+      "title": "Jesus' powerful manifestation as God's Son",
+      "ref": "Isaiah 9:6",
+      "issues": [
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "contextual_misinterpretation",
+        "semantic_equivocation",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "?+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-181",
+      "title": "Jesus bears a title associated with wonder",
+      "ref": "Isaiah 9:6",
+      "issues": [
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "contextual_misinterpretation",
+        "non_distinctive_prediction",
+        "translation_dependency",
+        "semantic_equivocation"
+      ],
+      "scores": "?+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-182",
+      "title": "Jesus bears the title of adviser",
+      "ref": "Isaiah 9:6",
+      "issues": [
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "contextual_misinterpretation",
+        "translation_dependency",
+        "semantic_equivocation",
+        "non_distinctive_prediction"
+      ],
+      "scores": "?+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-183",
+      "title": "Jesus identified as the powerful deity",
+      "ref": "Isaiah 9:6",
+      "issues": [
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "contextual_misinterpretation",
+        "translation_dependency",
+        "semantic_equivocation",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "?+?-?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-184",
+      "title": "Jesus associated with eternal fatherhood",
+      "ref": "Isaiah 9:6",
+      "issues": [
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "contextual_misinterpretation",
+        "translation_dependency",
+        "semantic_equivocation",
+        "unresolved_theological_tension"
+      ],
+      "scores": "?+?-?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-185",
+      "title": "Jesus associated with the royal title of peace",
+      "ref": "Isaiah 9:6",
+      "issues": [
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence",
+        "semantic_equivocation",
+        "unfulfilled_prediction",
+        "unestablished_eschatological_timing"
+      ],
+      "scores": "+++?-----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-186",
+      "title": "Succession to David's throne",
+      "ref": "Isaiah 9:7",
+      "issues": [
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence",
+        "unfulfilled_prediction",
+        "possibility_actuality_conflation",
+        "equivocation_on_authority"
+      ],
+      "scores": "+++?-----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-187",
+      "title": "Jesus exercises justice",
+      "ref": "Isaiah 9:7",
+      "issues": [
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence",
+        "subjective_moral_standard",
+        "unfulfilled_prediction",
+        "semantic_equivocation"
+      ],
+      "scores": "++???----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-188",
+      "title": "Unending government of Jesus",
+      "ref": "Isaiah 9:7",
+      "issues": [
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence",
+        "unfulfilled_prediction",
+        "possibility_actuality_conflation",
+        "unestablished_eschatological_timing"
+      ],
+      "scores": "+++?-----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-189",
+      "title": "Branch terminology linked to Nazareth",
+      "ref": "Isaiah 11:1",
+      "issues": [
+        "translation_dependency",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "scores": "-+-?+--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-190",
+      "title": "Jesus descended from Jesse",
+      "ref": "Isaiah 11:1",
+      "issues": [
+        "overlapping_claims",
+        "selective_correspondence",
+        "speculative_identification"
+      ],
+      "scores": "++++????+",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-191",
+      "title": "Spirit consecrates Jesus",
+      "ref": "Isaiah 11:2",
+      "issues": [
+        "overlapping_claims",
+        "unverifiable_supernatural_causation",
+        "retrospective_interpretation"
+      ],
+      "scores": "++?-??-??",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-192",
+      "title": "Jesus possesses wisdom and understanding",
+      "ref": "Isaiah 11:2",
+      "issues": [
+        "overlapping_claims",
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "undefined_measurement"
+      ],
+      "scores": "++-??--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-193",
+      "title": "Jesus perceives unspoken thoughts",
+      "ref": "Isaiah 11:3",
+      "issues": [
+        "scope_expansion",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "?+-??--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-194",
+      "title": "Jesus judges justly",
+      "ref": "Isaiah 11:4",
+      "issues": [
+        "scope_expansion",
+        "overlapping_claims",
+        "unestablished_eschatological_timing"
+      ],
+      "scores": "+++?---?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-195",
+      "title": "Jesus executes judgment through his spoken word",
+      "ref": "Isaiah 11:4",
+      "issues": [
+        "literary_shaping_of_fulfilment",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "++??-??--",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-196",
+      "title": "Jesus' justice and reliability",
+      "ref": "Isaiah 11:5",
+      "issues": [
+        "non_distinctive_prediction",
+        "overlapping_claims",
+        "literary_shaping_of_fulfilment"
+      ],
+      "scores": "++????---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-197",
+      "title": "Non-Jews seek Jesus",
+      "ref": "Isaiah 11:10",
+      "issues": [
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "scores": "++???--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-198",
+      "title": "Salvation language linked to the name Jesus",
+      "ref": "Isaiah 12:2",
+      "issues": [
+        "etymological_fallacy",
+        "retrospective_interpretation",
+        "contextual_misinterpretation"
+      ],
+      "scores": "-+--+--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-199",
+      "title": "Jesus receives governing authority",
+      "ref": "Isaiah 22:22",
+      "issues": [
+        "scope_expansion",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment"
+      ],
+      "scores": "++++?-?--",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-200",
+      "title": "Death overcome by resurrection",
+      "ref": "Isaiah 25:8",
+      "issues": [
+        "unestablished_eschatological_timing",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "++??--???",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-201",
+      "title": "Jesus' power to raise the dead",
+      "ref": "Isaiah 26:19",
+      "issues": [
+        "speculative_identification",
+        "selective_correspondence",
+        "causal_attribution_not_established",
+        "overlapping_claims"
+      ],
+      "scores": "++??????-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-202",
+      "title": "Jesus identified as the valued foundation stone",
+      "ref": "Isaiah 28:16",
+      "issues": [
+        "conflation_of_passages",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "speculative_identification"
+      ],
+      "scores": "?+--+?--?",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-203",
+      "title": "Christ as a reliable foundation",
+      "ref": "Isaiah 28:16",
+      "issues": [
+        "overlapping_claims",
+        "retrospective_interpretation",
+        "non_distinctive_prediction"
+      ],
+      "scores": "?+--+?-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-204",
+      "title": "Jesus exposes insincere religious observance",
+      "ref": "Isaiah 29:13",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "non_distinctive_prediction"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-205",
+      "title": "Divine message overturns human wisdom",
+      "ref": "Isaiah 29:14",
+      "issues": [
+        "retrospective_interpretation",
+        "scope_expansion",
+        "non_distinctive_prediction",
+        "undefined_measurement",
+        "selective_correspondence"
+      ],
+      "scores": "++--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-206",
+      "title": "Jesus as a place of refuge",
+      "ref": "Isaiah 32:2",
+      "issues": [
+        "contextual_misinterpretation",
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "retrospective_interpretation"
+      ],
+      "scores": "++-??--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-207",
+      "title": "Jesus comes to rescue people",
+      "ref": "Isaiah 35:4",
+      "issues": [
+        "contextual_misinterpretation",
+        "selective_correspondence",
+        "semantic_equivocation",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "scores": "++--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-208",
+      "title": "Miraculous healings in Jesus' ministry",
+      "ref": "Isaiah 35:5-6",
+      "issues": [
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence",
+        "causal_attribution_not_established",
+        "overlapping_claims"
+      ],
+      "scores": "++??????-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-209",
+      "title": "Messenger prepares for Jesus' arrival",
+      "ref": "Isaiah 40:3, 4",
+      "issues": [
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment",
+        "potential_self_fulfilment",
+        "overlapping_claims"
+      ],
+      "scores": "++-??----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-210",
+      "title": "Presentation of Jesus identified with presentation of God",
+      "ref": "Isaiah 40:9",
+      "issues": [
+        "selective_correspondence",
+        "conflation_of_passages",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "++-?---?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-211",
+      "title": "Jesus comes with recompense",
+      "ref": "Isaiah 40:10.",
+      "issues": [
+        "unestablished_eschatological_timing",
+        "literary_shaping_of_fulfilment",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "++??--?--",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-212",
+      "title": "Jesus cares for and gives life to his flock",
+      "ref": "Isaiah 40:11",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "++-??--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-213",
+      "title": "Jesus as God's persevering servant and redeemer",
+      "ref": "Isaiah 42:1-4",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "++-??----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-214",
+      "title": "Jesus' gentleness and humility",
+      "ref": "Isaiah 42:2",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "++-??--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-215",
+      "title": "Jesus offers hope to the vulnerable",
+      "ref": "Isaiah 42:3",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "++-??--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-216",
+      "title": "Peoples await Jesus' instruction",
+      "ref": "Isaiah 42:4",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "++???--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-217",
+      "title": "Jesus brings salvation to non-Jews",
+      "ref": "Isaiah 42:6",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "++-??----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-218",
+      "title": "Worldwide reach of Jesus' compassionate mission",
+      "ref": "Isaiah 42:1, 6",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "++-??--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-219",
+      "title": "Jesus restores sight",
+      "ref": "Isaiah 42:7",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "++??????-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-220",
+      "title": "Salvation exclusively through Jesus",
+      "ref": "Isaiah 43:11",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-221",
+      "title": "Jesus sends the divine Spirit",
+      "ref": "Isaiah 44:3",
+      "issues": [
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "++??????-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-222",
+      "title": "Jesus as sovereign and deliverer",
+      "ref": "Isaiah 45:21-25",
+      "issues": [
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "++??-----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-223",
+      "title": "Jesus exercises judgment",
+      "ref": "Isaiah 45:23",
+      "issues": [
+        "conflation_of_passages",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "textual_variant"
+      ],
+      "scores": "++-??----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-224",
+      "title": "Jesus announces events in advance",
+      "ref": "Isaiah 46:9, 10",
+      "issues": [
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-225",
+      "title": "Jesus identified as existing before and after all",
+      "ref": "Isaiah 48:12",
+      "issues": [
+        "retrospective_interpretation",
+        "conflation_of_passages",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-226",
+      "title": "Jesus commissioned to instruct",
+      "ref": "Isaiah 48:16, 17",
+      "issues": [
+        "conflation_of_passages",
+        "non_distinctive_prediction",
+        "retrospective_interpretation"
+      ],
+      "scores": "-+--+--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-227",
+      "title": "Jesus' human vocation begins before birth",
+      "ref": "Isaiah 49:1",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "-+--+--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-228",
+      "title": "Jesus appointed as servant before birth",
+      "ref": "Isaiah 49:5",
+      "issues": [
+        "conflation_of_passages",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "-+-??--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-229",
+      "title": "Jesus restores Israel",
+      "ref": "Isaiah 49:6",
+      "issues": [
+        "selective_correspondence",
+        "overlapping_claims",
+        "unestablished_eschatological_timing"
+      ],
+      "scores": "+++??----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-230",
+      "title": "Jesus brings deliverance to Israel",
+      "ref": "Isaiah 49:6",
+      "issues": [
+        "overlapping_claims",
+        "selective_correspondence",
+        "retrospective_interpretation"
+      ],
+      "scores": "++???----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-231",
+      "title": "Jesus illuminates the non-Jewish world",
+      "ref": "Isaiah 49:6",
+      "issues": [
+        "overlapping_claims",
+        "retrospective_interpretation",
+        "potential_self_fulfilment"
+      ],
+      "scores": "++??+----",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-232",
+      "title": "Jesus' salvation extends across the world",
+      "ref": "Isaiah 49:6",
+      "issues": [
+        "overlapping_claims",
+        "selective_correspondence",
+        "potential_self_fulfilment"
+      ],
+      "scores": "++??+-?--",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-233",
+      "title": "Jesus rejected by his own nation",
+      "ref": "Isaiah 49:7",
+      "issues": [
+        "translation_dependency",
+        "scope_expansion",
+        "selective_correspondence",
+        "retrospective_interpretation"
+      ],
+      "scores": "?+--?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-234",
+      "title": "Darkened sky during Jesus' humiliation",
+      "ref": "Isaiah 50:3",
+      "issues": [
+        "conflation_of_passages",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+--?-??-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-235",
+      "title": "Jesus instructs and comforts the exhausted",
+      "ref": "Isaiah 50:4",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation"
+      ],
+      "scores": "-+-?+?-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-236",
+      "title": "Jesus submits voluntarily to God's will",
+      "ref": "Isaiah 50:5",
+      "issues": [
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+-???-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-237",
+      "title": "Jesus' back struck during punishment",
+      "ref": "Isaiah 50:6",
+      "issues": [
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+-++?-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-238",
+      "title": "Jesus struck in the face",
+      "ref": "Isaiah 50:6",
+      "issues": [
+        "translation_dependency",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+?+?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-239",
+      "title": "Jesus subjected to spitting",
+      "ref": "Isaiah 50:6",
+      "issues": [
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "-+?+??-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-240",
+      "title": "Jesus announces good news on mountains",
+      "ref": "Isaiah 52:7",
+      "issues": [
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "non_distinctive_prediction"
+      ],
+      "scores": "?+-+?--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-241",
+      "title": "God raises and glorifies the servant Jesus",
+      "ref": "Isaiah 52:13",
+      "issues": [
+        "speculative_identification",
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "++-?????-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-242",
+      "title": "Jesus suffers shocking mistreatment",
+      "ref": "Isaiah 52:14",
+      "issues": [
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "?+??+?-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-243",
+      "title": "Nations astonished by the servant's message",
+      "ref": "Isaiah 52:15",
+      "issues": [
+        "source_factual_errors",
+        "translation_dependency",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "++??--?--",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-244",
+      "title": "Jesus' blood purifies peoples",
+      "ref": "Isaiah 52:15",
+      "issues": [
+        "translation_dependency",
+        "textual_variant",
+        "overlapping_claims",
+        "unverifiable_supernatural_causation"
+      ],
+      "scores": "?+--????-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-245",
+      "title": "Jesus' own people fail to believe",
+      "ref": "Isaiah 53:1",
+      "issues": [
+        "speculative_identification",
+        "scope_expansion",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "?+-?+?---",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-246",
+      "title": "Jesus appears as an ordinary human",
+      "ref": "Isaiah 53:2",
+      "issues": [
+        "semantic_equivocation",
+        "non_distinctive_prediction",
+        "selective_correspondence"
+      ],
+      "scores": "?+-??--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-247",
+      "title": "Jesus subjected to contempt",
+      "ref": "Isaiah 53:3",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "?+-???-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-248",
+      "title": "People reject Jesus",
+      "ref": "Isaiah 53:3",
+      "issues": [
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "scores": "?+-???-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-249",
+      "title": "Jesus experiences deep grief",
+      "ref": "Isaiah 53:3",
+      "issues": [
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "scores": "?+-?+?-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-250",
+      "title": "Followers avoid association with Jesus",
+      "ref": "Isaiah 53:3",
+      "issues": [
+        "semantic_equivocation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "scores": "?+-??--?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-251",
+      "title": "Jesus heals the sick",
+      "ref": "Isaiah 53:4",
+      "issues": [
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "?+-++???-",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ]
+    },
+    {
+      "id": "MP-252",
+      "title": "Jesus regarded as under divine condemnation",
+      "ref": "Isaiah 53:4",
+      "issues": [
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "scores": "?+????-?-",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ]
+    }
+  ]
+}

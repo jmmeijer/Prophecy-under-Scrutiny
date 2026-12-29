@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {sitePath} from '../../lib/paths';
+import '../../styles/calibration.css';
+import audit from '../../../data/research/audit-252.json';
+import pass from '../../../data/research/audit-252-pass.json';
+const git='https://github.com/jmmeijer/Prophecy-under-Scrutiny/';
+const names:Record<string,string>={'+':'Satisfied','?':'Uncertain','-':'Not satisfied'};
+const codes=['-','?','+'];
+const sample=audit.sample.map(k=>({...k, row:audit.rows.find(r=>r.id===k.id)!, grade:pass.grades.find(g=>g.slot===k.slot)!}));
+const random=sample.filter(s=>s.stratum==='Random');
+const match=(set:typeof sample,i:number)=>set.filter(s=>s.row.scores[i]===s.grade.scores[i]).length;
+const matrix=(a:string,b:string)=>sample.reduce((n,x)=>n+[...x.row.scores].filter((v,i)=>v===a&&x.grade.scores[i]===b).length,0);
+const pct=(n:number,d:number)=>(n/d*100).toFixed(1)+'%';
+const partial=(x:typeof sample[number])=>x.grade.labels[1]==='P';
+---
+<BaseLayout title="Calibration audit · First 252 claims" description="A masked second reading of 32 claims compares published draft classifications with repeat judgments.">
+<article class="calibration">
+<p class="eyebrow">Methodology · Calibration audit 01 · 29 December 2026</p>
+<h1>How stable are the judgments?</h1>
+<p class="lead">Thirty of 32 fulfilment labels survived a second reading. Every case changed on at least one of the nine underlying questions.</p>
+<div class="numbers"><span><b>30 / 32</b>Same fulfilment label</span><span><b>223 / 288</b>Same criterion rating</span><span><b>0 / 32</b>All nine identical</span></div>
+<aside><strong>Same reviewer, limited masking.</strong> The assistant had already seen the distribution and worked on several cases. The scoring sheet concealed previous scores, reasoning, IDs and sampling groups. Familiar passages were still recognisable. This measures repeatability under those conditions. Independent review is outstanding.</aside>
+<nav aria-label="Audit sections"><a href="#design">Design</a><a href="#agreement">Agreement</a><a href="#changes">Disagreements</a><a href="#cases">32 case records</a><a href="#protocol">Reproduce</a></nav>
+<section id="design"><h2>Why repeat the assessment?</h2>
+<p>The first 248 drafts had identical overall classifications. Earlier drafting reused a previous record’s headline fields. That creates a risk of anchoring even when individual reasons differ. The frozen set adds four drafts, including one partial match. No prior verdict has been overwritten.</p>
+<p>The draw started with 10 random controls. The other 22 deliberately favour informative edge cases. The draws are disjoint, in the order shown. A case eligible twice keeps its first group. The reviewer used the cited passages in context and checked selected parallels. This narrower repeat pass did not reproduce every historical or manuscript investigation.</p>
+<table><caption>Unchanged ratings by selection group</caption><thead><tr><th>Group</th><th>Cases</th><th>Fulfilment</th><th>Criteria</th></tr></thead><tbody>
+{['Random','Prediction','Occurrence','Wording','Weak controls','Open questions'].map(group=>{const set=sample.filter(s=>s.stratum===group);return <tr><th scope="row">{group}</th><td>{set.length}</td><td>{set.filter(x=>!partial(x)).length}/{set.length}</td><td>{audit.criteria.reduce((n,_,i)=>n+match(set,i),0)}/{9*set.length}</td></tr>})}
+</tbody></table>
+<p class="meta">Prediction selects four positive prediction ratings. Occurrence selects positive F1 or F2. Wording uses translation or variant flags. Weak controls require negative P1, P3 and F2. Open questions fill remaining places from uncertain P1, F1 or F2. The random ten alone give 9/10 unchanged fulfilment labels and 70/90 matching ratings. Ten cases are too few to estimate catalogue-wide reliability precisely.</p></section>
+<section id="agreement"><h2>Where agreement breaks down</h2>
+<p>The assessment was least stable when separating what happened (F1) from what matched (F2). Agreement on chronology (P2) says little about whether a particular interpretation predates Jesus.</p>
+<table><caption>Exact matches, with uncertainty retained as a distinct answer</caption><thead><tr><th>Criterion</th><th>All 32</th><th>Random 10</th><th>All %</th></tr></thead><tbody>
+{audit.criteria.map((c,i)=><tr><th scope="row"><a href={sitePath('methodology/#criterion-'+c.id)}>{c.id}</a> {c.title}</th><td>{match(sample,i)}/32</td><td>{match(random,i)}/10</td><td>{pct(match(sample,i),32)}<span aria-hidden="true" class="rail"><i style={'width:'+pct(match(sample,i),32)}></i></span></td></tr>)}
+</tbody></table>
+<h3>Which way did ratings move?</h3>
+<table><caption>Original rating down the left, repeat across the top. Shading marks agreement.</caption><thead><tr><th>Original ↓</th>{codes.map(c=><th>{names[c]}</th>)}</tr></thead><tbody>{codes.map(a=><tr><th scope="row">{names[a]}</th>{codes.map(b=><td class:list={{hit:a===b}}>{matrix(a,b)}</td>)}</tr>)}</tbody></table>
+<p>Of 65 changes, 38 moved from not satisfied to uncertain. Across the 288 pairs, uncertainty rose from 57 to 82 and satisfied ratings from 61 to 67. Two changes went directly from negative to positive and two in reverse. This pattern warrants checking whether insufficient evidence sometimes became a negative finding. It cannot establish which reading was correct or the cause of the shift.</p>
+<table><caption>Fulfilment transitions. All 32 originals were in one category.</caption><thead><tr><th>Original ↓</th><th>Not demonstrated</th><th>Partial</th><th>Fulfilled</th></tr></thead><tbody><tr><th>Not demonstrated</th><td class="hit">30</td><td>2</td><td>0</td></tr><tr><th>Partial</th><td>0</td><td class="hit">0</td><td>0</td></tr><tr><th>Fulfilled</th><td>0</td><td>0</td><td class="hit">0</td></tr></tbody></table>
+<p>Textual support stayed at interpretive extension in 32/32 pairs. Evidential value stayed at not established in 32/32. All 288 criterion pairs and 96 label pairs were present. Simply retaining the dominant fulfilment label would agree with every original in this sample. High agreement alone cannot establish accuracy. The draw missed MP-251, the only original partial result.</p></section>
+<section id="changes"><h2>Two proposed partial matches</h2>
+<p><a href="#MP-177">MP-177 · Galilee</a> has a real geographic overlap. The original tested where the ministry began. The repeat gave credit for activity in Galilee. Mark 1:14–15 supports the location, while the precise first act remains open.</p>
+<p><a href="#MP-231">MP-231 · Light to the nations</a> has a real overlap in audience. Acts 13:47 applies the commission to Paul and Barnabas. That makes a Christian mission to Gentiles visible while leaving the servant’s identity contested.</p>
+<aside><strong>Sensitivity check.</strong> Substituting these two repeat labels alone would move partial correspondence from 1 to 3 of 252 and not demonstrated from 251 to 249. Demonstrated fulfilments stay at zero. This is a scenario, not an extrapolation or an approved reclassification.</aside>
+<h3>A correction can run either way</h3>
+<p>MP-018 treats missing lineage verification more cautiously on repeat. Conversely, the repeat credits ordinary birth in MP-081 without establishing the claimed saving role. In MP-079 it credits head shaking without accounting for the lip gesture. A second reading can introduce errors of its own.</p></section>
+<section id="cases"><h2>Inspect the 32 comparisons</h2>
+<p>Each record shows the locked repeat reasoning, both sets of ratings and a later comparison. The displayed passages are the catalogue citations. The linked claim pages can evolve. The snapshot below preserves the earlier reasoning.</p>
+{sample.map(x=><details id={x.id}><summary>{x.id} · {x.row.title}<small>{x.stratum} · Slot {x.slot} · {partial(x)?'Proposed partial match':'Fulfilment unchanged'} · {[...x.grade.scores].filter((v,i)=>v!==x.row.scores[i]).length} ratings changed</small></summary>
+<p>{x.passages.map(p=><a style="margin-right:1em" href={p.url}>{p.reference}</a>)}</p>
+<p><strong>Masked reading.</strong> {x.grade.reason}</p>
+<p><strong>After comparison.</strong> {x.note}</p>
+<table><caption>Shading marks changed repeat ratings</caption><thead><tr><th>Question</th><th>Original</th><th>Repeat</th></tr></thead><tbody>{audit.criteria.map((c,i)=><tr><th scope="row">{c.id}</th><td>{names[x.row.scores[i]]}</td><td class:list={{hit:x.row.scores[i]!==x.grade.scores[i]}}>{names[x.grade.scores[i]]}</td></tr>)}</tbody></table>
+<h3>Original reasons for the differences</h3>
+{audit.criteria.map((c,i)=>x.row.scores[i]!==x.grade.scores[i]&&<p><b>{c.id}</b> {x.priorReasons[i]}</p>)}
+<p><a href={sitePath('claims/'+x.id+'/')}>Read the current claim and sources</a></p></details>)}</section>
+<section id="protocol"><h2>Reproduce the comparison</h2>
+<p>The <a href={git+'tree/'+audit.baseline}>baseline tree</a> fixes all 252 drafts and their sources at standard 1.2.0. The <a href={git+'blob/'+audit.protocol+'/research/audit-252-protocol.md'}>protocol</a> and <a href={git+'blob/'+audit.protocol+'/scripts/draw-audit-252.mjs'}>selection script</a> precede the <a href={git+'blob/'+audit.locked+'/data/research/audit-252-pass.json'}>locked pass</a>. Compare its slots with the <a href={git+'blob/main/data/research/audit-252.json'}>key and original ratings</a>.</p>
+<p>Additional checks included <a href="https://www.biblegateway.com/passage/?search=Mark+1%2C11%2C12&amp;version=NRSVUE">Mark 1, 11 and 12</a>, <a href="https://bible.usccb.org/bible/matthew/27">the note on Matthew 27:43</a> and <a href="https://biblehub.com/sepd/isaiah/50.htm">Greek Isaiah 50</a>. The same reviewer selected the interpretation of each score. Repeated passages and linked claims reduce independence. A second reader should include positive controls, particularly MP-251, before changing the standard.</p>
+<p><a href={sitePath('methodology/#evaluation-standard')}>Evaluation standard</a> · <a href={sitePath('research/')}>Research index</a></p></section>
+</article></BaseLayout>

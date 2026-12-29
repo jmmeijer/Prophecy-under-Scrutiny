@@ -1,0 +1,23 @@
+.calibration{max-width:54rem;margin-inline:auto;line-height:1.65;overflow-wrap:anywhere}
+.calibration h1{font-size:clamp(2rem,5vw,3.55rem);line-height:1.06;margin:.4em 0}
+.calibration h2{margin:2em 0 .45em;font-size:clamp(1.45rem,3vw,2rem);line-height:1.18}
+.calibration h3{margin:1.4em 0 .4em}
+.calibration p{max-width:72ch;margin:.7em 0 1em}
+.calibration nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:1.6rem 0}
+.calibration .numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(13rem,100%),1fr));border-block:1px solid var(--line);margin:1.4rem 0;gap:1em;padding:1.2rem 0;font-size:.95rem}
+.calibration .numbers b{display:block;font-size:2rem;line-height:1.2;font-variant-numeric:tabular-nums}
+.calibration table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:clamp(.8rem,2vw,1rem);line-height:1.35;font-variant-numeric:tabular-nums}
+.calibration :is(th,td){text-align:right;padding:.64rem .28rem;border-bottom:1px solid var(--line);vertical-align:middle}
+.calibration th:first-child{text-align:left;width:37%}
+.calibration caption{text-align:left;margin:.6em 0;font-size:.94rem}
+.calibration .hit{background:var(--review-bg);color:var(--review-text);font-weight:bold}
+.calibration .rail{display:block;margin:.4rem 0;height:.4rem;background:var(--soft)}
+.calibration .rail i{display:block;height:100%;background:var(--figure-observed)}
+.calibration details{border-top:1px solid var(--line);padding:.25rem 0}
+.calibration summary{padding:.75rem .1rem;cursor:pointer;font-weight:bold}
+.calibration summary small{display:block;font-weight:400}
+.calibration aside{background:var(--soft);padding:1rem 1.15rem;border-inline-start:4px solid var(--figure-observed);margin:1.25rem 0}
+.calibration .meta{font-size:.92rem}
+.calibration :is(section,details){scroll-margin-top:2rem}
+.calibration a{ text-decoration:underline;text-underline-offset:.18em }
+@media(max-width:480px){.calibration th:first-child{width:34%}.calibration th,.calibration td{padding:.6rem .18rem}.calibration .numbers{grid-template-columns:1fr 1fr}.calibration .numbers b{font-size:1.55rem}}

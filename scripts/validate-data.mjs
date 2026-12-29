@@ -48,3 +48,5 @@ await validateStandard(data);
 
 const {validateIssues}=await import('./validate-issues.mjs');
 await validateIssues(data);
+
+await import('./validate-audit-252.mjs');
