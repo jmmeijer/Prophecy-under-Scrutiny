@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-265",
+  "figures": [
+    {
+      "id": "mp265-burial",
+      "section": "empirical_verification",
+      "type": "comparison",
+      "title": "Who owned the tomb?",
+      "caption": "Only Matthew explicitly connects Joseph’s wealth with ownership. A rock-cut tomb gives indirect evidence of means because excavating one was expensive.",
+      "description": "Compare the information about Joseph, the burial place and ownership in Paul and the four Gospels. An omitted detail leaves the question open.",
+      "source_ids": [
+        "ps22_1cor15",
+        "ps109_mark",
+        "ps109_matt",
+        "ps22_luke23",
+        "ps88_jn",
+        "s539_mag"
+      ],
+      "columns": [
+        "Account",
+        "Joseph of Arimathea",
+        "Burial place and owner"
+      ],
+      "rows": [
+        [
+          "1 Corinthians 15:3–4",
+          "No mention of Joseph",
+          "Burial reported. No location or owner given."
+        ],
+        [
+          "Mark 15:42–47",
+          "Respected council member",
+          "Rock-cut tomb. Owner unspecified."
+        ],
+        [
+          "Matthew 27:57–61",
+          "Rich disciple",
+          "Joseph’s own new rock-cut tomb."
+        ],
+        [
+          "Luke 23:50–56",
+          "Council member who dissented",
+          "Unused rock-cut tomb. Owner unspecified."
+        ],
+        [
+          "John 19:38–42",
+          "Secret disciple joined by Nicodemus",
+          "Nearby unused garden tomb. Owner unspecified."
+        ]
+      ]
+    }
+  ]
+}
