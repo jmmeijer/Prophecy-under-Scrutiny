@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-262",
+  "figures": [
+    {
+      "id": "mp262-judgment",
+      "section": "logical_analysis",
+      "type": "comparison",
+      "title": "Does Isaiah describe two stages?",
+      "caption": "MP-261 and MP-262 divide one clause. The first three readings follow the alternatives discussed in the NET notes. The final row shows how Acts presents the Greek wording.",
+      "description": "Compare different readings of Isaiah 53:8 with what each requires us to establish about Jesus. These are alternative interpretations of one line.",
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "s53_net",
+        "ps23_isa53",
+        "s534_g",
+        "sv_acts8",
+        "ps69b_jn18",
+        "ps69b_mt26",
+        "ps22_luke23"
+      ],
+      "columns": [
+        "Reading",
+        "What to check",
+        "Evidence in the accounts"
+      ],
+      "rows": [
+        [
+          "After arrest and judgment",
+          "Did custody precede a decision?",
+          "John 18:12–24 describes custody and inquiry. Luke 23:24–25 reports a later Roman verdict."
+        ],
+        [
+          "Through an unjust decision",
+          "What made the ruling unjust?",
+          "Matthew 26:59–66 describes a search for false testimony before the council’s declaration."
+        ],
+        [
+          "Without proper process",
+          "Was the prisoner denied procedural protection?",
+          "John 18:21–23 shows Jesus calling for witnesses and receiving a blow. The scene leaves the full procedure unclear."
+        ],
+        [
+          "Justice taken away",
+          "What did the servant lose?",
+          "Acts 8:33–35 links the denial of justice to Jesus without naming a tribunal."
+        ]
+      ]
+    }
+  ]
+}

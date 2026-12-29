@@ -47161,7 +47161,7 @@
     "source_group": "messianic",
     "source_number": 261,
     "title": "Jesus detained and mistreated",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus detained and mistreated.",
+    "source_claim_summary": "The catalogue reads Isaiah 53:8 as predicting confinement and persecution. It points to the arrest, hearings and abuse in Matthew 26:47–75 and 27:1–31.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -47179,23 +47179,178 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A1-31&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The poem links removal to suffering and death. Whether it announces a future arrest is uncertain.",
+            "source_ids": [
+              "ps23_isa53",
+              "s53_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Hebrew passage is attested before the reported arrest.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Custody is a concrete possibility, though other readings specify injustice without a distinct period of detention.",
+            "source_ids": [
+              "s53_h",
+              "s53_net"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "An account establishing that Jesus remained free and suffered no coercion before execution would count against this proposal.",
+            "source_ids": [
+              "messianic",
+              "ps109_matt"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The accounts support seizure, restraint and abuse despite differences about the first destination and Matthew’s use of Mark.",
+            "source_ids": [
+              "ps69b_mt26",
+              "ps109_matt",
+              "ps69b_jn18",
+              "messiah_intro",
+              "ps35_trial"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Custody fits one reading closely. The function of the two nouns and the identity of the servant remain disputed.",
+            "source_ids": [
+              "s53_net",
+              "s53_r",
+              "ps109_matt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The treatment of Jesus son of Ananias provides a concrete parallel to custody, handover and violence.",
+            "source_ids": [
+              "ps35_trial"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The broad event is credible, but the Synoptic parallels share material and the independence of individual details is unclear.",
+            "source_ids": [
+              "pass_mk14",
+              "messiah_intro",
+              "ps69b_jn18"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The entry repeats mistreatment from verse 7 and divides a disputed phrase into separate claims of detention and judgment.",
+            "source_ids": [
+              "messianic",
+              "s53_net",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14&version=NRSVUE"
+        },
+        {
+          "reference": "John 18",
+          "url": "https://www.biblegateway.com/passage/?search=John+18&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew reports that Jesus was seized, held, bound and beaten. The question is whether Isaiah describes a period of confinement followed by judgment, or describes the injustice of the servant’s removal in a single phrase.",
+      "literary_historical_context": "The servant endures oppression in verse 7. Verse 8 describes his removal and then his being cut off from the land of the living. Verse 9 turns to burial. This sequence gives a reading that leads to death considerable force. The references to binding, a particular place of custody and a change of authorities all come from Matthew.",
+      "original_language": "The Hebrew opening, meʿotser umimmishpat luqqaḥ, uses the preposition min twice with a single passive verb. The NET notes explain three possibilities. A temporal reading places removal after arrest and judgment. An instrumental reading takes the two nouns together as a coercive judicial decision. A third reading describes removal without the protection of proper procedure. Only the first straightforwardly supplies two successive stages. The NRSVUE expresses the second idea as a perversion of justice.",
+      "interpretation": "The arrest reading gives the catalogue its strongest case. Even here, custody need not mean a prison term. Rashi takes confinement seriously but reads the removal as release from suffering at the hands of the nations. That fits his collective reading of Israel as servant, a designation found in Isaiah 49:3. It has to explain the death and burial language in the surrounding lines. Conversely, an individual reading must still explain how the sufferer is identified with Jesus.",
+      "empirical_verification": "Matthew 26:47–57 reports seizure and transfer to Caiaphas. Verses 67–68 describe blows and ridicule. In 27:1–2 Jesus is bound and handed to Pilate, and 27:26–31 adds flogging and soldiers’ abuse. Mark 14 parallels the arrest, although Matthew draws extensively on Mark. John 18:12–24 also reports binding and a blow, placing Annas first. John 19:1–3 describes further violence. These accounts support custody and mistreatment without establishing a stay in a prison cell.",
+      "logical_analysis": "The St Andrews discussion compares another first-century case reported by Josephus. Jesus son of Ananias was arrested, handed to a Roman governor, flogged and released. The different outcome matters. Custody and violence could occur without execution, so they merit examination in their own right. They also occurred in another case and offer limited help in identifying this particular prisoner.",
+      "counterargument": "The sequence from arrest through judgment to death is more discriminating than custody alone. That strengthens the cumulative case under the temporal reading. It also makes the proposed sequence depend on a disputed translation and on the next two catalogue entries. Under the injustice reading the violence still fits, but the verse supplies no separate prediction of confinement.",
+      "conclusion": "Partial correspondence. The evidence supports coerced custody and abuse. Isaiah can be read that way, but the opening phrase may instead describe how the servant was removed. The persecution component also repeats much of MP-258.",
+      "key_findings": [
+        "Binding and transfer establish custody without requiring a prison sentence.",
+        "The two Hebrew nouns can describe one unjust decision. Counting two predicted stages depends on a translation choice."
+      ],
+      "open_questions": [
+        "What evidence would favour a sequence of arrest and judgment over a single description of unjust removal?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "ps35_trial",
+        "ps69b_jn18",
+        "ps69b_mt26",
+        "ps109_matt",
+        "i49x_h49",
+        "s53_r",
+        "pass_mk14",
+        "ps88_jn",
+        "messiah_intro"
+      ]
+    },
+    "related_claims": [
+      "MP-237",
+      "MP-239",
+      "MP-242",
+      "MP-258",
+      "MP-259",
+      "MP-262",
+      "MP-263"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-262",
     "source_group": "messianic",
     "source_number": 262,
-    "title": "Jesus undergoes judicial examination",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus undergoes judicial examination.",
+    "title": "Jesus is judged",
+    "source_claim_summary": "The catalogue says the servant would be judged and cites John 18:13–22. The cited inquiry and the later decision to crucify Jesus need separate assessment.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -47209,16 +47364,173 @@
         "url": "https://www.biblegateway.com/passage/?search=John+18%3A13-22&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "retrospective_interpretation",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The account of injustice could describe an earlier experience of the servant. A forecast of a particular tribunal is uncertain.",
+            "source_ids": [
+              "ps23_isa53",
+              "s534_g"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Hebrew passage predates the proceedings under Pilate.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The verse concerns judgment or its denial. The authority, procedure and kind of decision are unspecified.",
+            "source_ids": [
+              "s53_h",
+              "s53_net",
+              "s534_g"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "Reliable evidence of execution without any decision by an authority would undermine the broad claim. A verdict in the cited exchange can be checked directly.",
+            "source_ids": [
+              "messianic",
+              "ps69b_jn18"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "A Roman decision to execute Jesus is historically credible. This assessment excludes a formal verdict by Annas or a reconstructed council transcript.",
+            "source_ids": [
+              "ps35_trial",
+              "ps88_jn",
+              "ps22_luke23",
+              "pass_tac"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The later decision fits one reading, but John 18:13–22 contains no ruling and a judgment alone does not demonstrate denial of justice.",
+            "source_ids": [
+              "ps69b_jn18",
+              "ps88_jn",
+              "sv_acts8"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A decision by the governing authority is an expected feature of a Roman execution. The verse supplies no distinctive procedure.",
+            "source_ids": [
+              "ps35_trial",
+              "ps109_matt"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The execution has external support. Christian use of the passage and uncertainty about the hearing limit independent verification of the precise match.",
+            "source_ids": [
+              "pass_tac",
+              "sv_acts8",
+              "ps35_trial"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The entry splits a disputed clause and points to questioning where a decision must be supplied from other passages.",
+            "source_ids": [
+              "messianic",
+              "s53_net",
+              "ps69b_jn18",
+              "ps22_luke23"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "John 18",
+          "url": "https://www.biblegateway.com/passage/?search=John+18&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+27&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 23",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+23&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 8",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+8&version=NRSVUE"
+        }
+      ],
+      "text_summary": "John describes a question about Jesus’ teaching, a reply and a blow. Does this show that a judgment was rendered? The answer depends both on what counts as judgment and on where the reader stops in John’s account.",
+      "literary_historical_context": "The servant’s silence in Isaiah 53:7 gives way to his removal in verse 8. The next line connects that removal with loss of life. Under one reading, judgment precedes removal. Under another, the speaker protests the way justice failed. Merely showing that someone asked questions would be a weak test of either reading.",
+      "original_language": "Hebrew mishpat can refer here to a legal decision or to justice. In the Hebrew clause the servant is taken away. In Greek Isaiah 53:8 the grammatical subject of the first verb is hē krisis autou, his judgment or justice. That is what is taken away in his humiliation. Acts 8:33 follows this wording, which the NRSVUE understands as a denial of justice. A hearing can take place and still deny someone justice.",
+      "interpretation": "The catalogue’s wording allows a broad sense of being subjected to judgment. On that reading, questioning by an authority can form part of the process. A decision about guilt or punishment is a stronger requirement. On the injustice reading, even a recorded verdict would leave a further question about how the decision was reached.",
+      "empirical_verification": "John 18:13–14 introduces Annas and recalls earlier advice from Caiaphas. Verses 15–18 follow Peter. In verses 19–22 the high priest questions Jesus about his disciples and teaching, Jesus appeals to his hearers and a guard strikes him. The next two verses record a challenge to produce evidence and a transfer from Annas to Caiaphas. John gives no verdict in this exchange and leaves the meeting with Caiaphas undescribed.\n\nMatthew 26:59–66 instead depicts a council declaring Jesus deserving of death. A formal council trial is historically disputed. The Roman decision has stronger support. Matthew 27:26 and John 19:13–16 report the handover for crucifixion, while Luke 23:24–25 explicitly calls Pilate’s decision a verdict. The St Andrews historical discussion finds a brief hearing before Pilate likely but cautions against reconstructing the exchange in detail. Tacitus supports execution under Pilate, without giving a trial transcript.",
+      "logical_analysis": "A guard’s blow is evidence of abuse within the narrative. It is neither an official sentence nor proof that a particular tribunal convicted Jesus. The distinction also works in the other direction. The absence of a verdict from the cited inquiry does not erase the later Roman decision. Evidence from that later scene strengthens the historical case while exposing a weakness in the catalogue’s choice of citation.",
+      "counterargument": "The strongest Christian reading combines the search for false testimony in Matthew, the violence in John and Pilate’s authorization of execution. Together these fit the theme of justice denied. Acts 8:32–35 explicitly starts from this passage to proclaim Jesus. That is strong evidence for Christian interpretation. It does not show that the poem specified an inquiry before Annas, or that the stages in different Gospel accounts formed a single documented sequence.",
+      "conclusion": "Partial correspondence. Jesus faced a Roman decision leading to execution. The catalogue’s cited verses document questioning without a verdict. The broader evidence makes judgment credible but leaves the precise process and the identification of Isaiah’s servant unresolved.",
+      "key_findings": [
+        "The citation stops before the transfer to Caiaphas. John supplies no ruling in the cited exchange.",
+        "A likely Roman decision and a disputed formal council trial carry different historical weight.",
+        "The Greek wording quoted in Acts brings the loss of justice into focus."
+      ],
+      "open_questions": [
+        "What evidence would distinguish a formal council verdict from a preliminary inquiry before referral to Pilate?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "ps35_trial",
+        "ps69b_jn18",
+        "ps69b_mt26",
+        "ps109_matt",
+        "s534_g",
+        "sv_acts8",
+        "ps88_jn",
+        "ps22_luke23",
+        "pass_tac"
+      ]
+    },
+    "related_claims": [
+      "MP-258",
+      "MP-259",
+      "MP-261",
+      "MP-263",
+      "MP-264"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-263",
