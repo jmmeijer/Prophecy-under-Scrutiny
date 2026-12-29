@@ -46281,7 +46281,7 @@
     "source_group": "messianic",
     "source_number": 256,
     "title": "Jesus bears the wrongdoing of all people",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus bears the wrongdoing of all people.",
+    "source_claim_summary": "The catalogue reads Isaiah 53:6 as a prediction that Jesus would bear the sins of all humanity, citing 1 John 2:2 and 4:10.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -46299,23 +46299,163 @@
         "url": "https://www.biblegateway.com/passage/?search=1+John+4%3A10&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The speakers reassess earlier suffering within a poem that also looks ahead to vindication. A forecast of universal expiation is less clear.",
+            "source_ids": [
+              "ps23_isa53",
+              "sv_us"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll places the poem before Jesus and the letter.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The repeated pronoun specifies the whole group but leaves its membership and the servant’s identity open.",
+            "source_ids": [
+              "s53_h",
+              "s53_r"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The letter gives no test that could distinguish universal coverage of sin from a narrower benefit.",
+            "source_ids": [
+              "apostasy_1john",
+              "cluster_john"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The execution is historically supported. The reach of its proposed atoning effect remains inaccessible to that evidence.",
+            "source_ids": [
+              "pass_tac",
+              "apostasy_1john"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The worldwide language fits a broad reading. The identities and the extent of the effect remain unresolved.",
+            "source_ids": [
+              "i49x_h49",
+              "apostasy_1john",
+              "s53_h"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Universal sin-bearing would be distinctive if independently established. The breadth of a later teaching is a different observation.",
+            "source_ids": [
+              "apostasy_1john"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "One writer supplies both applications. Neither passage explicitly quotes verse 6 or independently measures the benefit.",
+            "source_ids": [
+              "apostasy_1john",
+              "cluster_john"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue reads the wider scope back into the pronoun and counts the divine purpose behind the same act again.",
+            "source_ids": [
+              "messianic",
+              "s53_h"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 52",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "1 John 2",
+          "url": "https://www.biblegateway.com/passage/?search=1+John+2&version=NRSVUE"
+        },
+        {
+          "reference": "1 John 4",
+          "url": "https://www.biblegateway.com/passage/?search=1+John+4&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Who is included when the speakers confess that everyone went astray? Isaiah repeats the same expression at both ends of the verse. First John explicitly distinguishes the writer’s community from the wider world.",
+      "literary_historical_context": "The kings and nations of Isaiah 52:15 are possible speakers of the confession that follows. Rashi takes the nations to be acknowledging their guilt in relation to Israel. If Israelites are speaking, a prophetic representative could instead suffer on behalf of his people. Isaiah 49:3 names the servant Israel, yet 49:5–6 gives him a mission to bring Jacob back. A representative can embody the group and still act for it.",
+      "original_language": "Hebrew kullanu means all of us. Its first occurrence gathers the wandering sheep together, the intervening clause distributes responsibility to each person, and its final occurrence gathers their guilt together. No member of the speaking group gets an exemption. The expression leaves the boundary of that group open. The Greek translation begins with pantes (all) and ends with our sins.",
+      "interpretation": "First John 2:1–2 reassures readers who sin that Jesus advocates for them. The writer explicitly extends expiation beyond the immediate community to the whole world. In 4:9–11 the emphasis shifts to God’s initiative as a reason for mutual love. Verse 14 again gives the Son a worldwide role. A worldwide provision for sin and the actual forgiveness of every individual are distinct claims. The catalogue need only defend the former here.",
+      "empirical_verification": "The two citations document what one writer taught about Jesus. The historical evidence for execution under Pilate would look the same if the benefit extended to a single community or to everyone.",
+      "logical_analysis": "Try reading the confession as spoken by the nations about Israel. The admission of fault by every speaker still makes sense, as does a benefit extending across national borders. That reading can account for the breadth of the language without identifying Jesus. Conversely, even granting Jesus as the servant leaves the boundaries of the speaking group to be argued.",
+      "counterargument": "Isaiah 49:6 extends salvation to the ends of the earth, 52:15 brings in many nations, and 53:12 describes the servant bearing the sin of many. Together these give a global reading real support. But the geographical reach of salvation does not settle whether every individual’s guilt is in view. Nor does many by itself exclude everyone.",
+      "conclusion": "First John clearly reaches beyond its own readers. Isaiah 53:6 includes everyone making the confession. Identifying that group with humanity and Jesus with its sin-bearer remains an interpretation whose effect cannot be independently checked.",
+      "key_findings": [
+        "The repeated all includes each speaker. Identifying the speakers determines how far it reaches.",
+        "First John 2:2 makes the wider scope explicit. Both citations come from the same letter."
+      ],
+      "open_questions": [
+        "What establishes that the voices in Isaiah 53:1–6 speak for every human being, including the servant’s own community?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "s53_r",
+        "i2_scroll",
+        "s534_g",
+        "i49x_h49",
+        "pass_tac",
+        "sv_us",
+        "apostasy_1john",
+        "cluster_john",
+        "ps69_gal1"
+      ]
+    },
+    "related_claims": [
+      "MP-229",
+      "MP-232",
+      "MP-253",
+      "MP-255",
+      "MP-257",
+      "MP-274"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-257",
     "source_group": "messianic",
     "source_number": 257,
     "title": "Jesus bears human sin in accordance with God's purpose",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus bears human sin in accordance with God's purpose.",
+    "source_claim_summary": "The catalogue says God intended Jesus to bear the sins of all humanity and cites Galatians 1:4. This adds divine purpose to the universal scope claimed in MP-256.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -46329,16 +46469,151 @@
         "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A4&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The confession explains divine action in the suffering. The poem’s forward-looking elements leave open whether this clause predicts a later death.",
+            "source_ids": [
+              "ps23_isa53"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The manuscript evidence predates Paul and the death he interprets.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The Lord is clearly the agent, but the affected community and the servant remain open to more than one identification.",
+            "source_ids": [
+              "s53_h",
+              "i49x_h49"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No observable feature of the execution distinguishes this intention of God from other proposed purposes.",
+            "source_ids": [
+              "ps69_gal1",
+              "pass_tac"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Paul attests belief in divine purpose. Historical support for the execution cannot confirm that purpose.",
+            "source_ids": [
+              "ps69_gal1",
+              "pass_tac"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Divine agency corresponds well. The specific rescue Paul describes and the universal scope required by the list are not equivalent.",
+            "source_ids": [
+              "s534_g",
+              "ps69_gal1",
+              "messianic"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "The conjunction of divine action and suffering for others is substantial, but its rarity as an actual divine intervention cannot be estimated from the letter.",
+            "source_ids": [
+              "ps23_isa53",
+              "ps69_gal1"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Paul does not explicitly cite this line. Neither direct borrowing nor an independent observation of divine intent follows from the parallel.",
+            "source_ids": [
+              "ps69_gal1",
+              "s534_g"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The entry repeats the beneficiaries and event of MP-256 and draws on the purpose developed again in MP-268.",
+            "source_ids": [
+              "messianic",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 1",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+1&version=NRSVUE"
+        },
+        {
+          "reference": "1 John 2",
+          "url": "https://www.biblegateway.com/passage/?search=1+John+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah makes the Lord the agent in the final clause. Paul says Jesus gave himself in keeping with the Father’s will. These texts agree on divine initiative. What exactly did God intend, and for whom?",
+      "literary_historical_context": "The speakers have revised their diagnosis of the servant’s suffering. In verse 4 they thought God had struck him. By verse 6 they still see God at work, but now their own guilt is central. Verses 10–12 develop the theme through an offering, vindication, sin-bearing and intercession. Identifying the servant remains a separate question, as Isaiah 49 shows by calling the servant Israel and assigning him a task toward Israel.",
+      "original_language": "The Hebrew hiphgia is a causative form of the root p-g-ʿ. The Lord causes the group’s iniquity to meet or strike the servant. The NET notes develop the image of guilt attacking him. The Greek translator reverses the direction of the image. The Lord hands the servant over to our sins (paredōken auton tais hamartiais hēmōn). Both versions give God an active role, but the Greek wording makes it especially difficult to insist that the sentence describes only a legal transfer.",
+      "interpretation": "Rashi reads the line through intercession. God accepts the servant’s prayer concerning the nations’ guilt. Verse 12 does use the same root for intercession, which gives this proposal a foothold. The syntax differs, however. In verse 12 the servant intercedes for transgressors. In verse 6 the Lord acts and the iniquity is marked as a direct object. The reading in which guilt falls on the servant better accounts for that construction. It still leaves room to ask how bearing guilt helps the speakers.",
+      "empirical_verification": "Galatians 1:1–5 is a greeting to several churches. Paul attributes voluntary self-giving to Christ and the purpose of rescue from the present evil age to the Father’s will. This is direct evidence of Paul’s understanding of the death. An account of the execution under Pilate cannot establish what God intended by it.",
+      "logical_analysis": "The two catalogue entries can come apart. God could intend a servant to suffer for a particular community. That would satisfy the divine agency component while leaving universal scope unproved. Paul’s first-person plural is compatible with a wider application, but he gives no equivalent here to the explicit expansion in 1 John 2:2.",
+      "counterargument": "The Christian case is strongest when verse 6 is read with verses 10–12. God acts, the servant gives his life and others benefit. Paul likewise combines the Father’s will with the Son’s willing action. This convergence deserves weight even without an explicit quotation. Yet the purpose Paul spells out is liberation from the present age. That can accompany a transfer of guilt without defining the precise mechanism or identifying every beneficiary.",
+      "conclusion": "Divine agency is explicit in Isaiah, and Paul explicitly connects Jesus’ self-giving with God’s will. The additional claims that Isaiah designated Jesus and that God thereby dealt with every human being’s sin remain unverified.",
+      "key_findings": [
+        "The Hebrew and Greek differ over what is handed over or made to strike. Both retain God as agent.",
+        "Galatians 1:4 states a purpose of rescue. The catalogue also imports the universal scope of MP-256."
+      ],
+      "open_questions": [
+        "What evidence would distinguish a specific divine intention behind this execution from a sincere interpretation of it after the event?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "s53_r",
+        "i2_scroll",
+        "s534_g",
+        "i49x_h49",
+        "pass_tac",
+        "ps69_gal1",
+        "apostasy_1john"
+      ]
+    },
+    "related_claims": [
+      "MP-229",
+      "MP-253",
+      "MP-256",
+      "MP-268",
+      "MP-269",
+      "MP-272",
+      "MP-274"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-258",
