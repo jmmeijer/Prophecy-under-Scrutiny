@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-264",
+  "figures": [
+    {
+      "id": "mp264-scope",
+      "section": "logical_analysis",
+      "type": "comparison",
+      "title": "What does each passage establish?",
+      "caption": "MP-263 and MP-264 concern one execution. MP-256 and MP-264 both appeal to 1 John 2:2 for the extent of atonement.",
+      "description": "Compare the death, its interpretation and the people included in each account. The catalogue uses the final passage twice.",
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "s53_net",
+        "ps109_matt",
+        "ps22_1cor15",
+        "apostasy_1john"
+      ],
+      "columns": [
+        "Passage",
+        "Death and its meaning",
+        "Whose sins?"
+      ],
+      "rows": [
+        [
+          "Isaiah 53:8",
+          "The servant’s removal is linked to wrongdoing.",
+          "My people in the Masoretic text, his people in the reading preferred by the NET translators."
+        ],
+        [
+          "Matthew 27:35, 50",
+          "Crucifixion and death are reported.",
+          "Neither verse specifies whose sins are addressed."
+        ],
+        [
+          "1 Corinthians 15:3–4",
+          "Paul passes on a saving interpretation of the death.",
+          "Our sins, without defining the outer limit here."
+        ],
+        [
+          "1 John 2:1–2",
+          "Jesus is described as advocate and atoning sacrifice.",
+          "The writer extends the scope to the whole world."
+        ]
+      ]
+    }
+  ]
+}
