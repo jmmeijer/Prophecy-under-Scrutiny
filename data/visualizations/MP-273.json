@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-273",
+  "figures": [
+    {
+      "id": "mp273-verdict",
+      "section": "original_language",
+      "type": "comparison",
+      "title": "Who receives the verdict?",
+      "caption": "The readings differ over who acts and who benefits. The comparison follows the main NRSVUE rendering of Hebrew Isaiah and the Greek text printed by Swete.",
+      "description": "Compare the roles of the servant and the many in three readings of Isaiah and in Paul’s argument.",
+      "source_ids": [
+        "ps23_isa53",
+        "s534_g",
+        "s53_r",
+        "pass_rom5",
+        "s53_net"
+      ],
+      "columns": [
+        "Reading",
+        "Role of the servant or Christ",
+        "Who benefits?"
+      ],
+      "rows": [
+        [
+          "Hebrew Isaiah 53:11 (NRSVUE)",
+          "The righteous servant makes others righteous.",
+          "The many receive the benefit."
+        ],
+        [
+          "Greek Isaiah 53:11",
+          "The righteous one serves many and receives vindication.",
+          "The servant receives the verdict. The many receive his service."
+        ],
+        [
+          "Rashi on Isaiah 53:11",
+          "The servant judges disputes fairly.",
+          "Those who bring cases receive justice."
+        ],
+        [
+          "Romans 5:18–19",
+          "Christ’s obedience reverses the pattern of Adam’s disobedience.",
+          "Paul speaks of all in verse 18 and the many in verse 19."
+        ]
+      ]
+    }
+  ]
+}
