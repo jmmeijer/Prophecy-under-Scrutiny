@@ -48446,7 +48446,7 @@
     "source_group": "messianic",
     "source_number": 268,
     "title": "God intends Jesus' death for humanity",
-    "source_claim_summary": "The source interprets this passage as referring to the following: God intends Jesus' death for humanity.",
+    "source_claim_summary": "The catalogue says God intended Jesus to die for humanity. It cites Jesus’ response to Peter during the arrest in John 18:11.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -48460,23 +48460,167 @@
         "url": "https://www.biblegateway.com/passage/?search=John+18%3A11&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The poem explains suffering as purposeful. Whether the opening forecasts a particular later death remains open.",
+            "source_ids": [
+              "ps23_isa53",
+              "s5310_tip"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Hebrew passage predates the arrest and execution.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Divine action is clear in both versions, but the action differs and neither specifies the full set of beneficiaries.",
+            "source_ids": [
+              "s53_h",
+              "s534_g"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No observed feature of an execution discriminates between the proposed divine intention and a belief about that intention.",
+            "source_ids": [
+              "ps35_trial",
+              "ps69b_jn18"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The death and a saving interpretation are attested. The Father’s purpose remains beyond those observations.",
+            "source_ids": [
+              "ps35_trial",
+              "ps22_1cor15"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "John connects the Father’s command to death for others. The cup itself leaves the extent of that benefit unspecified.",
+            "source_ids": [
+              "ps69b_jn18",
+              "ps23_john10",
+              "judah_john11"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A specific divine plan would be consequential, but the sources cannot establish how distinctive the proposed cause was.",
+            "source_ids": [
+              "ps23_isa53",
+              "ps69b_jn18"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The passages in John reinforce one another within one account. Paul supplies a tradition of belief without independent access to divine intent.",
+            "source_ids": [
+              "ps23_john10",
+              "judah_john11",
+              "ps22_1cor15"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The entry repeats the intention and worldwide scope from MP-257 and isolates the first half of a statement about one purpose.",
+            "source_ids": [
+              "messianic",
+              "s53_h"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "John 10",
+          "url": "https://www.biblegateway.com/passage/?search=John+10&version=NRSVUE"
+        },
+        {
+          "reference": "John 11",
+          "url": "https://www.biblegateway.com/passage/?search=John+11&version=NRSVUE"
+        },
+        {
+          "reference": "John 18",
+          "url": "https://www.biblegateway.com/passage/?search=John+18&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The poem gives the Lord a purpose in the servant’s suffering. John portrays Jesus accepting a cup from his Father. The catalogue adds two further claims about that cup. It means death, and the intended beneficiaries are all humanity.",
+      "literary_historical_context": "The speakers first describe their mistaken assessment of the servant in verses 4–6. After the account of his removal and burial, verse 10 returns to divine agency. The language of purpose at the start of the verse recurs at the end. The intervening promises of descendants and long life matter for understanding what God intends to accomplish.",
+      "original_language": "Hebrew ḥafets describes what the Lord wills, with the related noun ḥefets naming the purpose that succeeds. A purpose involving suffering does not by itself imply enjoyment of pain. Greek Isaiah takes a strikingly different approach. The Lord wishes to cleanse the servant of his wound. That version puts divine action on the side of restoration in the opening line.",
+      "interpretation": "The Hebrew language of crushing is stronger evidence for divine initiative than a reading in which the servant simply suffers an accident. Death is a reasonable inference from the grave in verse 9 and the surrender of life in verse 12. The opening clause does not identify the servant by name or define everyone whose sins are addressed. The wider argument for benefit to others draws on verses 5–6 and 11–12.",
+      "empirical_verification": "In John 18:10–11 Peter has wounded a man. Jesus tells him to put the sword away and accepts the cup his Father gives. John 10:15–18 supplies a much closer link between the Father’s command and voluntary death for the sheep. In John 11:49–52 the narrator extends the benefit beyond the nation to the gathering of God’s scattered children. Those passages support a coherent reading within John. They are parts of one Gospel. Paul also reports an early tradition of death for sins in 1 Corinthians 15:3.",
+      "logical_analysis": "The execution, Jesus’ willingness to face it and God’s intention are different historical questions. Even a verbatim record of the arrest could establish what Jesus said about his vocation without revealing the Father’s purpose independently. The cup saying does not specify the scope of the benefit.",
+      "counterargument": "Read with the rest of Isaiah 53, the pairing of divine initiative and voluntary surrender is a substantial point of agreement with John. The Christian case need not rest on the cup alone. Yet moving from the sheep and scattered children to every human being requires the wider scope argument already assessed in MP-256 and MP-264.",
+      "conclusion": "Divine purpose is a genuine theme of the Hebrew poem. John presents Jesus as accepting that purpose. Neither the arrest scene nor the historical fact of execution establishes that God intended this death for every human being.",
+      "key_findings": [
+        "The cup expresses acceptance. Other passages in John explain whom the death is meant to benefit.",
+        "The Hebrew and Greek openings give different accounts of divine action."
+      ],
+      "open_questions": [
+        "What establishes the scope of the cup saying independently of the wider theology of John?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "s534_g",
+        "s5310_tip",
+        "ps69b_jn18",
+        "ps23_john10",
+        "judah_john11",
+        "ps22_1cor15",
+        "ps35_trial",
+        "sv_gen"
+      ]
+    },
+    "related_claims": [
+      "MP-253",
+      "MP-256",
+      "MP-257",
+      "MP-263",
+      "MP-264",
+      "MP-269",
+      "MP-271",
+      "MP-272"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-269",
     "source_group": "messianic",
     "source_number": 269,
     "title": "Jesus as an atoning offering",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus as an atoning offering.",
+    "source_claim_summary": "The catalogue identifies the servant’s offering with Jesus giving his life as a ransom in Matthew 20:28 and bearing a curse in Galatians 3:13.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -48494,23 +48638,171 @@
         "url": "https://www.biblegateway.com/passage/?search=Galatians+3%3A13&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The conditional statement may describe how restoration follows suffering. Its use as a forecast of a later sacrifice remains uncertain.",
+            "source_ids": [
+              "s53_net",
+              "ps23_isa53"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The offering language predates the Christian texts.",
+            "source_ids": [
+              "i2_scroll",
+              "s53_h"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The ritual term has specific content. The grammatical subject and what is presented remain disputed.",
+            "source_ids": [
+              "s5310_lev",
+              "s53_net",
+              "sv_gen"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The success of a figurative reparation offering has no independent observable failure condition in the cited passages.",
+            "source_ids": [
+              "s5310_mt",
+              "mp_ab_gal"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Execution and interpretations of redemption are documented. The discharge of guilt by this death is not independently observable.",
+            "source_ids": [
+              "ps35_trial",
+              "mp_ab_gal"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "One life benefiting many fits the wider poem. Ransom and curse do not settle the contested role of the offering.",
+            "source_ids": [
+              "ps23_isa53",
+              "s5310_mt",
+              "mp_ab_gal"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "The precise ritual category could constrain the match. The cited images broaden the possible applications.",
+            "source_ids": [
+              "s5310_lev",
+              "s5310_mt",
+              "mp_ab_gal"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew may echo the poem. Paul argues from another scriptural passage. Neither supplies an independent test of sacrificial efficacy.",
+            "source_ids": [
+              "s5310_mt",
+              "mp_ab_gal"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue reuses the curse already counted in MP-046 and separates the offering from the surrounding account of suffering.",
+            "source_ids": [
+              "messianic",
+              "mp_ab_gal",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Leviticus 5",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+5&version=NRSVUE"
+        },
+        {
+          "reference": "Leviticus 14",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+14&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 20",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+20&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 3",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+3&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah uses a specific term for reparation. Does the servant offer his own life, or does he make an offering? The answer affects how closely the ransom in Matthew and the curse in Galatians correspond.",
+      "literary_historical_context": "The offering stands between the report of suffering and the promises of restored life. The next lines describe the servant bearing others’ iniquities. The final verse brings death, bearing sin and intercession together. That wider context makes self-offering a serious possibility even though the grammar of verse 10 is difficult.",
+      "original_language": "The noun ʾasham can designate a guilt or reparation offering. Leviticus 5:14–16 illustrates its connection with repairing a breach through restitution and an animal offering. The Hebrew verb tasim can mean you make or she makes. In the first construction someone makes the servant’s life the offering. In the second, the grammatically feminine noun nefesh, life or self, can be the subject. The servant then makes an offering, whose identity requires interpretation. Greek Isaiah addresses a plural audience with a condition about offering for sin.",
+      "interpretation": "Peter Gentry argues that the servant can be both priest and offering. The NET notes explore a different possibility. In Leviticus 14:12–13 a priest presents a guilt offering in the cleansing of someone recovering from disease. The imagery could describe restoration after suffering. That reading explains the transition to renewed life but must account for the language of bearing others’ sins. A self-offering reading explains that connection more directly but must establish what the servant offers.",
+      "empirical_verification": "Matthew 20:25–28 contrasts domination with service. The Son of Man gives his life as a ransom for many. Galatians 3:10–14 argues that Christ redeems people from the law’s curse by taking it upon himself. Paul expressly appeals to the law concerning a person hung on a tree. Neither cited passage names the Levitical reparation rite. Both document ways of explaining the benefit of Jesus’ death.",
+      "logical_analysis": "Ransom answers the question of release. Curse-bearing addresses exposure to a sanction. Reparation addresses how a breach is put right. One death can carry all three meanings within a theology, but evidence for one mechanism cannot automatically verify the others. Nor would a poetic application require Jesus to reproduce the physical ritual in Leviticus.",
+      "counterargument": "The strongest link is the combination of one life voluntarily given and many people benefiting. Matthew’s language can plausibly evoke the servant poem without repeating its technical noun. Even if that allusion is deliberate, it shows how the death was interpreted. It cannot independently establish the result of the offering.",
+      "conclusion": "Isaiah supplies real grounds for a sacrificial reading. The particular role of the servant is disputed, and the two citations use related but distinct images. The execution is historically accessible. Its efficacy as a reparation offering remains unverified.",
+      "key_findings": [
+        "The grammatical choice changes whether the servant’s life is the offering or the servant makes one.",
+        "The cited texts explain release and the bearing of a curse. Neither directly identifies the reparation rite."
+      ],
+      "open_questions": [
+        "Which interpretation best explains both the conditional offering and the bearing of other people’s sins in verses 11–12?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "s534_g",
+        "s5310_tip",
+        "s5310_lev",
+        "sv_lev14",
+        "s5310_mt",
+        "mp_ab_gal",
+        "sv_gen",
+        "s53_r",
+        "ps35_trial"
+      ]
+    },
+    "related_claims": [
+      "MP-032",
+      "MP-034",
+      "MP-037",
+      "MP-046",
+      "MP-253",
+      "MP-260",
+      "MP-268",
+      "MP-274"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-270",
     "source_group": "messianic",
     "source_number": 270,
     "title": "Jesus raised to immortal life",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus raised to immortal life.",
+    "source_claim_summary": "The catalogue reads the servant’s prolonged days as a prediction of resurrection followed by everlasting life and cites Romans 6:9.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -48524,23 +48816,183 @@
         "url": "https://www.biblegateway.com/passage/?search=Romans+6%3A9&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The promise looks forward to vindication. Whether it anticipates a dead individual returning to life remains disputed.",
+            "source_ids": [
+              "ps23_isa53",
+              "sv_gen",
+              "s5310_tip"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Hebrew promise predates Paul’s teaching.",
+            "source_ids": [
+              "i2_scroll",
+              "s53_h"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The promise specifies descendants and extended life. The proposed mechanism, duration and identity of the descendants are unresolved.",
+            "source_ids": [
+              "s53_h",
+              "s534_g",
+              "s5310_job"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A documented subsequent death would count against immortality. A finite series of appearances cannot establish that death will never recur.",
+            "source_ids": [
+              "s5310_rom",
+              "ps22_1cor15"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Early reports of appearances and a conviction of resurrection are documented. The continuing immortal state is not independently established.",
+            "source_ids": [
+              "ps22_1cor15",
+              "s5310_rom"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Romans supplies the catalogue’s two assertions. It leaves the offspring unaddressed and gives a stronger duration than the Hebrew states.",
+            "source_ids": [
+              "s5310_rom",
+              "s53_h",
+              "ps22_heb2"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Resurrection would be highly distinctive. Ordinary long life and collective restoration provide less restrictive readings of the promise.",
+            "source_ids": [
+              "sv_gen",
+              "s5310_job",
+              "i49x_h49"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Paul reports a received tradition and personal experience but also interprets the event through scripture. The two letters share one author.",
+            "source_ids": [
+              "ps22_1cor15",
+              "s5310_rom"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The entry omits the linked offspring clause and counts the resurrection again alongside earlier claims about the same event.",
+            "source_ids": [
+              "messianic",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 54",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+54&version=NRSVUE"
+        },
+        {
+          "reference": "Job 42",
+          "url": "https://www.biblegateway.com/passage/?search=Job+42&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 6",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+6&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 2",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "How can a servant who has died and been buried live long enough to see descendants? That is the strongest argument for renewed life in the poem. The catalogue goes a step further by claiming that the servant will never die again.",
+      "literary_historical_context": "Verse 8 describes removal from the land of the living, verse 9 a grave, verse 10 offspring and long life, and verse 12 a life surrendered to death. The order matters. Verse 12 returns to the death after the promise, so the poem need not be a straight chronological narrative. Even so, a literal individual death and a subsequent personal reward create a real tension that any reading must explain.",
+      "original_language": "Hebrew yirʾeh zeraʿ means he will see offspring. Yaʾarikh yamim expresses length of days. Neither phrase specifies an endless duration. Job 42:16–17 provides a useful control. Job sees several generations and enjoys many years, then dies. Greek Isaiah takes a different route. In the Swete text the speaker’s group sees long-lived offspring. The adjective for long life qualifies the offspring, changing who receives the longevity.",
+      "interpretation": "Peter Gentry takes the death seriously and reads the servant’s vindication beyond the grave as resurrection. This makes sense if the same individual dies and later experiences the promised benefits. Ogden and Sterk caution that translating the promise as a return to life resolves a difficulty the Hebrew itself leaves open. A collective reading has another option. Israel, called servant in Isaiah 49:3, can endure devastation and live on in new generations. Rashi reads the earlier cutting off as exile. That proposal must still explain the poem’s repeated death language, which MP-263 found stronger on a literal reading.",
+      "empirical_verification": "Romans 6:8–11 explicitly teaches that the risen Christ will never die again. Paul draws a lesson about the lives of the baptized. In 1 Corinthians 15:3–8 he transmits reports of appearances and includes his own experience. Later in the chapter he describes imperishable resurrection. These are important early sources for belief in resurrection and reported encounters. Repeating Paul’s conclusion in two letters does not yield two independent observations of immortality.",
+      "logical_analysis": "Three questions should be kept separate. Did the servant survive or return to life? Does his life continue without end? Whom does he see as offspring? Even granting resurrection would not by itself establish immortality. Nor does Romans 6:9 identify descendants. A literal family reading has no documented fulfilment in the cited material. That absence does not prove Jesus had no children.",
+      "counterargument": "Isaiah 54:1–3 immediately pictures a desolate woman with a growing family. Hebrews 2:10–13 pictures Jesus among people given by God as children, while also calling them siblings. These provide a basis for a community reading of offspring. Hebrews does not identify those children as the seed of Isaiah 53:10. If offspring is figurative while the death and renewed life are literal, the change in sense needs its own justification. The adjacent image of Zion supplies one possible reason.",
+      "conclusion": "A literal death followed by personal vindication makes resurrection a defensible inference. Isaiah does not specify immortality, and the linked promise of offspring remains unresolved. Romans 6:9 explicitly affirms the Christian conclusion without demonstrating the full correspondence.",
+      "key_findings": [
+        "The resurrection argument gains force from the preceding death and grave.",
+        "Long life can end in death, as Job 42 illustrates.",
+        "The same line promises offspring. Romans 6:9 gives no identification of them."
+      ],
+      "open_questions": [
+        "What warrants treating the servant’s offspring as a community while taking his death and renewed life individually?",
+        "What in the earlier text would distinguish a prolonged life from an immortal one?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "s534_g",
+        "s5310_tip",
+        "s5310_rom",
+        "s5310_job",
+        "s5310_is",
+        "ps22_1cor15",
+        "ps22_heb2",
+        "sv_gen",
+        "i49x_h49",
+        "s53_r",
+        "ps35_trial"
+      ]
+    },
+    "related_claims": [
+      "MP-060",
+      "MP-096",
+      "MP-156",
+      "MP-200",
+      "MP-263",
+      "MP-269",
+      "MP-271",
+      "MP-275"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-271",
     "source_group": "messianic",
     "source_number": 271,
-    "title": "Jesus' mission succeeds",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' mission succeeds.",
+    "title": "Jesus prospers in his work",
+    "source_claim_summary": "The catalogue says the servant would prosper and cites Jesus’ prayer in John 17:1–5. The citation suggests success in carrying out a commission.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -48554,16 +49006,159 @@
         "url": "https://www.biblegateway.com/passage/?search=John+17%3A1-5&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The closing clause looks ahead to the success of the Lord’s purpose through the servant. This does not identify Jesus in advance.",
+            "source_ids": [
+              "s53_h",
+              "s5310_tip"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The promise of success predates the prayer attributed to Jesus.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The surrounding poem constrains the purpose more than the catalogue’s broad language does, but supplies no precise threshold for success.",
+            "source_ids": [
+              "i527_i",
+              "ps23_isa53",
+              "messianic"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Failure to transmit the teaching could be investigated. The saving effect has no comparable independent measure in the citation.",
+            "source_ids": [
+              "ps69b_jn17",
+              "ps23_isa53"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "A later community received the message. Whether the Lord’s intended saving outcome occurred remains unresolved.",
+            "source_ids": [
+              "ps22_1cor15",
+              "ps69b_jn17"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The prayer fits commissioned work, but the outcome in Isaiah reaches beyond a completed teaching ministry.",
+            "source_ids": [
+              "ps23_isa53",
+              "ps69b_jn17"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A general assertion of successful work can accommodate many outcomes unless the result is fixed in advance.",
+            "source_ids": [
+              "messianic",
+              "s5310_tip"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The prayer and final declaration share a Gospel. Paul supports reception of the message without verifying the full purpose.",
+            "source_ids": [
+              "ps69b_jn17",
+              "ps69b_jn19",
+              "ps22_1cor15"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The entry separates the outcome from the purpose in MP-268 and the benefits assessed in the following claims.",
+            "source_ids": [
+              "messianic",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 52",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "John 17",
+          "url": "https://www.biblegateway.com/passage/?search=John+17&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "What succeeds in Isaiah 53:10? The catalogue puts the focus on the servant. The Hebrew gives the principal role to the Lord’s purpose. John’s prayer makes successful completion of assigned work the fairest comparison.",
+      "literary_historical_context": "Isaiah 52:13 opens the poem with the servant’s success and exaltation. In 53:10 the Lord’s purpose frames the suffering and its outcome. Verses 11–12 associate that outcome with the many who benefit, the bearing of wrongdoing and the servant’s reward. An interpretation based on personal wealth would miss the direction of both the poem and the citation.",
+      "original_language": "In the closing words, ḥefets YHWH is the subject of yitslaḥ, will succeed. Beyado means in his hand and usually indicates agency here. Ogden and Sterk discuss whose hand is meant. Most versions they survey understand the purpose to be accomplished through the servant. The earlier reference to what the Lord wills ties the outcome to the opening clause.",
+      "interpretation": "The first test is to specify success before looking for a match. If success means delivering a message to followers, their reception is relevant. If it means making many righteous through suffering, evidence that the message spread is insufficient. The second test is closer to the outcome described immediately after verse 10. The poem gives no numerical target or date for measuring either result.",
+      "empirical_verification": "In John 17:1–5 Jesus describes the assigned work as complete while asking for glorification. The prayer precedes arrest and execution. Verses 6–8 give a concrete sense in which work is already complete. The disciples have received the teaching. Verses 20–23 look ahead to later believers and pray for unity. John 19:28–30 returns to completion at death. Paul’s transmission of a message to Corinth independently supports the existence of communities receiving it beyond the first disciples.",
+      "logical_analysis": "A completed teaching ministry is compatible with a further purpose still to be realised. Evidence for the former cannot automatically verify the latter. The existence of a Christian community in Corinth confirms transmission of a message. It does not show whether anyone was made righteous by the servant’s suffering.",
+      "counterargument": "The prayer may anticipate the completion of a single mission so certain that Jesus speaks of it as accomplished. Its movement from suffering to glory and benefit for others has a real affinity with the servant poem. John’s repeated language of completion strengthens this reading within the Gospel. The prayer and the death scene remain parts of a single narrative. Neither independently measures the saving result.",
+      "conclusion": "John presents Jesus as accomplishing the Father’s work. A message reaching later communities is historically supported. The catalogue’s broad wording leaves the result underspecified, and the particular divine outcome in Isaiah remains unverified.",
+      "key_findings": [
+        "The Lord’s purpose is what prospers in the final Hebrew clause.",
+        "John distinguishes work already completed from glorification requested and unity still sought.",
+        "The spread of a message and its power to make people righteous require different evidence."
+      ],
+      "open_questions": [
+        "Which outcome in Isaiah 53:11–12 should determine whether the purpose in verse 10 has succeeded?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "s53_net",
+        "i2_scroll",
+        "s534_g",
+        "s5310_tip",
+        "i527_i",
+        "ps69b_jn17",
+        "ps69b_jn19",
+        "ps22_1cor15",
+        "sv_gen"
+      ]
+    },
+    "related_claims": [
+      "MP-241",
+      "MP-268",
+      "MP-269",
+      "MP-270",
+      "MP-272",
+      "MP-273",
+      "MP-275"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-272",
