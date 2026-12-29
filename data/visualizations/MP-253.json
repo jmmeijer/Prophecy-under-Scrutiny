@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-253",
+  "figures": [
+    {
+      "id": "mp253-benefits",
+      "section": "logical_analysis",
+      "type": "comparison",
+      "title": "One act of suffering, three claims",
+      "caption": "Isaiah 53:5 links an injury to the speakers’ wrongdoing and restoration. The catalogue uses different letters to explain the link. Three explanations do not supply three independent observations.",
+      "description": "A comparison of punishment, peace and healing with the Christian texts used for each claim and the further question they raise.",
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "ps23_isa53",
+        "i43x_co",
+        "ps22_heb2",
+        "ps22_col1",
+        "ps23_pet2"
+      ],
+      "columns": [
+        "Claim",
+        "What the letter says",
+        "What needs testing"
+      ],
+      "rows": [
+        [
+          "MP-253 · Punishment",
+          "2 Corinthians 5 and Hebrews 2 describe one person dying for others.",
+          "Does the benefit require transfer of the sentence owed by others?"
+        ],
+        [
+          "MP-254 · Peace",
+          "Colossians 1 connects the cross with reconciliation on earth and in heaven.",
+          "Who is included in the poem’s word our, and what kind of peace is meant?"
+        ],
+        [
+          "MP-255 · Healing",
+          "1 Peter 2 connects the wounds with turning from sin to righteousness.",
+          "What establishes the effect beyond the author’s use of Isaiah?"
+        ]
+      ]
+    }
+  ]
+}

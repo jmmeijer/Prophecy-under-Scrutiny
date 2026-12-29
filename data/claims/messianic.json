@@ -45793,7 +45793,7 @@
     "source_group": "messianic",
     "source_number": 253,
     "title": "Jesus bears punishment for human wrongdoing",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus bears punishment for human wrongdoing.",
+    "source_claim_summary": "The catalogue identifies the servant’s chastisement with Jesus bearing the penalty for humanity’s wrongdoing, citing 2 Corinthians 5:21 and Hebrews 2:9.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -45811,23 +45811,159 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+2%3A9&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The poem anticipates vindication but the speakers here look back on the cause of suffering. A future judicial transfer remains interpretive.",
+            "source_ids": [
+              "ps23_isa53",
+              "sv_us"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The poem predates the execution and the Christian explanations of it.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The speaker group and beneficiary are closely linked, but neither a named substitute nor the full scope of humanity is fixed.",
+            "source_ids": [
+              "s53_h",
+              "s53_r"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "An execution can be investigated. The proposed discharge of others’ guilt has no separate observable failure condition in the cited texts.",
+            "source_ids": [
+              "i43x_co",
+              "ps22_heb2"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The execution is well supported. Whether it transferred liability, the operative claim, cannot be settled by historical testimony to death alone.",
+            "source_ids": [
+              "pass_tac",
+              "i43x_co"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Punishment benefiting others fits the Christian reading. The identities, scope and exact mechanism remain contested.",
+            "source_ids": [
+              "s53_net",
+              "sv_gen",
+              "s53_r",
+              "i43x_co"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "An innocent person bearing another’s precise sentence would be distinctive. Establishing that description is the contested step.",
+            "source_ids": [
+              "ps23_isa53",
+              "sv_gen"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Paul and Hebrews supply different explanations of the benefit. The cited lines do not independently verify the effect or demonstrate direct copying of this verse.",
+            "source_ids": [
+              "i43x_co",
+              "ps22_heb2"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue counts one suffering and two results in three rows. The proposed judicial mechanism draws further support from adjacent verses.",
+            "source_ids": [
+              "messianic",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "2 Corinthians 5",
+          "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+5&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 2",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The witnesses connect their wrongdoing with the servant’s wounds and their well-being with his chastisement. The question is whether Jesus’ execution discharged a penalty owed by humanity. The historical event and its proposed effect require separate judgments.",
+      "literary_historical_context": "The witnesses have changed their minds. In verse 4 they had treated the sufferer as someone God struck. Verse 5 brings their own offences into the explanation. Verse 6 adds divine agency, verses 8–9 describe injustice and innocence, and verses 10–12 connect the servant’s life with an offering and the bearing of sins. A reading that reduces the lines to an unfortunate accident leaves much of the poem unexplained.",
+      "original_language": "The Hebrew preposition min in the phrases about transgressions and iniquities can indicate cause. Being wounded because of someone’s wrongdoing can describe a victim of that wrongdoing as well as a substitute. The noun musar adds the harder question of discipline or punishment. The result is the speakers’ welfare. That combination gives a penal reading more support than the preposition alone.",
+      "interpretation": "Three propositions need separate arguments. The wrongs of others caused the suffering. The suffering benefited them. The sufferer endured the very sentence they owed. The first two do not logically entail the third. For example, a community might recognise the wrong it inflicted on an innocent person and change because of that recognition. That account still owes an explanation of the punishment, offering and divine action in the rest of the poem.\n\nThe identity of the speakers affects the scope. Rashi takes the nations to be speaking about Israel and still understands the suffering to benefit others. A prophet or faithful representative could also suffer for a community. The Christian reading identifies the servant with Jesus and extends the beneficiaries to humanity. The plural our does not decide among these groups.",
+      "empirical_verification": "Execution under Pilate is historically well supported. The external notice discussed in the commentary on Tacitus does not address the transfer of punishment. In 2 Corinthians 5:14–21 Paul presents one death on behalf of all, participation in that death, reconciliation and a reversal involving sin and righteousness. Hebrews 2:9 says Jesus tasted death for everyone. Verses 14–15 also describe release from fear through victory over death. Both writings attest a saving interpretation. Neither supplies an observation of whose penalty was discharged.",
+      "logical_analysis": "The proposed fulfilment requires more than the death of a person Christians considered innocent. Even if the poem teaches substitution, identifying the substitute and demonstrating the effect of this particular execution remain further steps. Conversely, difficulty verifying a transfer does not erase the poem’s language of suffering for others.",
+      "counterargument": "Peter Gentry argues for penal substitution from the cumulative force of the poem. The contrast between an innocent servant and guilty beneficiaries, the punishment that benefits them, the action of God in verse 6 and the offering in verse 10 form the strongest case. Paul’s exchange language fits it well. Yet Hebrews also explains the benefit through shared mortality and liberation. Those accounts can coexist, so identifying one theme does not establish that it exhausts the others.",
+      "conclusion": "The text gives substantial support to suffering on behalf of others. The narrower claim that Jesus paid a judicial penalty owed by all humanity remains unverified. The other entries drawn from this verse describe consequences of the same suffering.",
+      "key_findings": [
+        "Causation, benefit and transfer of a sentence are distinct propositions.",
+        "A collective reading can retain a benefit to others. That feature alone does not identify the servant.",
+        "The execution is better attested historically than its proposed effect on guilt."
+      ],
+      "open_questions": [
+        "What would distinguish the transfer of an exact penalty from suffering that benefits others through a different mechanism?"
+      ],
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "i2_scroll",
+        "ps23_isa53",
+        "i43x_co",
+        "ps22_heb2",
+        "sv_us",
+        "s53_r",
+        "pass_tac",
+        "s53_net",
+        "sv_gen",
+        "ps22_col1",
+        "ps23_pet2"
+      ]
+    },
+    "related_claims": [
+      "MP-241",
+      "MP-245",
+      "MP-252",
+      "MP-254",
+      "MP-255",
+      "MP-256",
+      "MP-257"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-254",
     "source_group": "messianic",
     "source_number": 254,
     "title": "Jesus' death reconciles humanity with God",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' death reconciles humanity with God.",
+    "source_claim_summary": "The catalogue interprets the peace in Isaiah 53:5 as reconciliation between humanity and God through Jesus’ sacrifice and cites Colossians 1:20.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -45841,23 +45977,149 @@
         "url": "https://www.biblegateway.com/passage/?search=Colossians+1%3A20&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "scope_expansion",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The witnesses explain a benefit in retrospect within a poem of promised vindication. A distinct future act of cosmic reconciliation is not specified.",
+            "source_ids": [
+              "ps23_isa53"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The wording about peace predates Colossians.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The connection between the servant’s cost and the speakers’ welfare is specific. The scope of the group and nature of peace remain open.",
+            "source_ids": [
+              "s53_h",
+              "s53_net",
+              "s53_r"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The claim concerns standing before God, for which the citation supplies no independently measurable failure condition.",
+            "source_ids": [
+              "ps22_col1"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "A belief in reconciliation is directly documented. The changed divine relationship is not independently observable.",
+            "source_ids": [
+              "ps22_col1",
+              "i43x_co"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Peace through suffering corresponds closely. The extension to heaven and earth and identification with the cross come from Colossians.",
+            "source_ids": [
+              "ps23_isa53",
+              "ps22_col1"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Costly peace connected with wrongdoing is meaningful. The comparison depends on which form of restoration is meant.",
+            "source_ids": [
+              "s53_net",
+              "ps22_col1"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The letter offers a theological explanation without expressly quoting this line. Dependence and independent occurrence are separate questions.",
+            "source_ids": [
+              "ps22_col1",
+              "i43x_co"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Peace and healing describe connected benefits of the same chastisement. The catalogue separates them without new independent evidence for the event.",
+            "source_ids": [
+              "messianic",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Colossians 1",
+          "url": "https://www.biblegateway.com/passage/?search=Colossians+1&version=NRSVUE"
+        },
+        {
+          "reference": "2 Corinthians 5",
+          "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+5&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah connects the servant’s chastisement with the speakers’ well-being. Colossians connects the cross with peace and reconciliation to God. The proposed match depends on who receives peace, what is restored and how the restoration can be known.",
+      "literary_historical_context": "The witnesses place their own transgressions alongside the servant’s wounds. The next line describes healing. In context peace addresses damage connected with wrongdoing. A purely political reading would need to explain that moral setting. A strictly individual reading would need to explain why an entire group speaks together.",
+      "original_language": "The Hebrew phrase musar shelomenu joins discipline or punishment with our shalom. The NET notes read the second noun as the result, peace secured through chastisement. Shalom can describe welfare or wholeness. The first-person plural identifies the beneficiaries relative to the voices in the poem. The phrase does not spell out two estranged parties.",
+      "interpretation": "Colossians 1:15–20 sets peace within an account of creation. The scope extends to things on earth and in heaven. Verses 21–23 then turn to readers formerly hostile in mind and describe their reconciliation through death, together with a call to remain steadfast. The passage gives real support to the catalogue’s description of Christian belief. The language of all things does not by itself settle the final status of every person.",
+      "empirical_verification": "A letter can bear witness to a community understanding its changed life as reconciliation. Second Corinthians 5:18–20 also presents reconciliation as God’s work and an appeal that people are to receive. These are substantial witnesses to the belief. Neither provides an independent observation of a changed standing before God. Continued human conflict would not disprove that more specific theological claim either.",
+      "logical_analysis": "If the speakers are nations reflecting on Israel, the benefit can have an international scope without identifying Jesus. If they represent Israel reassessing a sufferer, their confession can concern their own restoration. The wider reach in Colossians requires a further identification of the servant and an extension of the group.",
+      "counterargument": "The uncommon combination of suffering, wrongdoing and restored peace gives the Christian comparison more force than a shared word. Read with the offering in verse 10, reconciliation to God is a plausible theological account of the benefit. The argument still needs to show why the beneficiary group and historical agent should be those in Colossians.",
+      "conclusion": "Colossians clearly teaches reconciliation through the cross. The proposed fulfilment concerns whether that reconciliation occurred through the predicted servant. The close theological correspondence does not independently establish that effect.",
+      "key_findings": [
+        "Colossians moves from creation to a particular community.",
+        "The meaning of our in Isaiah depends on the unidentified speakers.",
+        "This is one benefit of the suffering assessed in MP-253."
+      ],
+      "open_questions": [
+        "What would identify the speakers’ welfare specifically as the restoration of humanity’s relationship with God?"
+      ],
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "i2_scroll",
+        "ps23_isa53",
+        "ps22_col1",
+        "i43x_co",
+        "s53_net",
+        "s53_r"
+      ]
+    },
+    "related_claims": [
+      "MP-245",
+      "MP-251",
+      "MP-253",
+      "MP-255",
+      "MP-256"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-255",
     "source_group": "messianic",
     "source_number": 255,
     "title": "Jesus' suffering heals people spiritually",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' suffering heals people spiritually.",
+    "source_claim_summary": "The catalogue understands healing through the servant’s wounds as healing from sin through Jesus’ sacrifice and cites 1 Peter 2:24.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -45871,16 +46133,148 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Peter+2%3A24&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The group speaks of healing already experienced within the poem. The wider promise of vindication does not independently date a future act of forgiveness.",
+            "source_ids": [
+              "ps23_isa53"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The healing language predates the letter.",
+            "source_ids": [
+              "i2_scroll",
+              "s53_h"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The injury and benefit are connected, but the kind of healing and the beneficiary group require interpretation.",
+            "source_ids": [
+              "s53_h",
+              "s53_net",
+              "s53_r"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Conduct can be investigated. Changed behaviour alone cannot settle release from guilt, which the catalogue includes in its spiritual reading.",
+            "source_ids": [
+              "ps23_pet2",
+              "messianic"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The letter attests changed allegiance and claims healing. Independent evidence for the claimed spiritual cause remains unavailable here.",
+            "source_ids": [
+              "ps23_pet2"
+            ]
+          },
+          "F2": {
+            "status": "satisfied",
+            "reason": "At the textual level the letter directly attributes healing to Christ’s wounds and connects it to sins and righteousness. The occurrence of the effect is assessed separately under F1.",
+            "source_ids": [
+              "s534_g",
+              "ps23_isa53",
+              "ps23_pet2"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "The link between another’s wound and moral healing is striking. The cited wording comes through direct use of the poem.",
+            "source_ids": [
+              "ps23_isa53",
+              "ps23_pet2"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The author reuses several consecutive images from Isaiah. The resulting wording is not an independent account of the effect.",
+            "source_ids": [
+              "s534_g",
+              "ps23_pet2"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "This is a third use of verse 5. Treating the connected benefits as independent successes would overstate the evidence.",
+            "source_ids": [
+              "messianic",
+              "ps23_isa53",
+              "ps89_storm_mt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 2",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+2&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 8",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+8&version=NRSVUE"
+        }
+      ],
+      "text_summary": "First Peter explicitly connects Jesus’ wounds with healing and turns immediately to the return of wandering sheep. The application to sin is particularly clear. The question is whether the effect attributed to the cross can be verified separately from the author’s use of Isaiah.",
+      "literary_historical_context": "Isaiah 53:3–4 speaks of pain and illness. Verse 5 brings in wrongdoing, peace and healing. Verse 6 compares the speakers with wandering sheep. Bodily language can therefore express a moral or communal restoration without losing its connection to actual suffering. The speakers have come to recognise their role in what happened.",
+      "original_language": "The Hebrew links the servant’s wound to healing for the speakers. Greek Isaiah says hēmeis iathēmen, we were healed. First Peter moves from our sins to addressing the readers as you in the healing clause. That shift gives the ancient confession a new audience. The words describing sin and living rightly supply the interpretation of healing in the letter.",
+      "interpretation": "First Peter 2:18–25 addresses enslaved people facing unjust treatment. The author presents Christ as both an example who refused retaliation and someone who bore sins. Reducing the passage to an example alone would omit the second claim. Reading it only as a transaction would miss the intended change in the readers’ conduct.",
+      "empirical_verification": "The text documents an early Christian understanding of Jesus’ suffering and an appeal to live differently. Verse 25 describes the readers as having returned to their shepherd. That is evidence of how the author understood their allegiance. The letter supplies no comparison that could isolate the effect of Jesus’ wounds on individual behaviour, much less determine whether guilt was removed before God.",
+      "logical_analysis": "Matthew 8:16–17 applies the preceding verse to relief from illness. First Peter applies the wound and healing language to sin and righteousness. Both uses can belong to a larger theology of restoration. A physical cure, a change in conduct and forgiveness remain separate outcomes. Evidence for one cannot simply be carried over to the others.",
+      "counterargument": "The strongest case rests on a sequence rather than a single phrase. Innocence, silence under abuse, bearing sins, healing and wandering sheep appear together in 1 Peter. This makes deliberate engagement with the servant poem highly persuasive. The same sequence explains why the letter’s language fits the poem so well even if the historical connection is being interpreted retrospectively.",
+      "conclusion": "The spiritual reading is well grounded in 1 Peter and plausible in Isaiah’s moral context. Direct textual correspondence is satisfied at the level of the letter’s claim. Whether Jesus’ suffering produced the stated release from sin remains independently unverified.",
+      "key_findings": [
+        "First Peter explicitly links healing with a turn from sin toward righteousness.",
+        "The shift from our to you applies the servant poem to the letter’s audience.",
+        "A clear quotation settles literary engagement more readily than spiritual efficacy."
+      ],
+      "open_questions": [
+        "Which evidence could distinguish a community’s confession of healing from an independently established removal of guilt?"
+      ],
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "i2_scroll",
+        "ps23_isa53",
+        "ps23_pet2",
+        "ps89_storm_mt",
+        "s53_net",
+        "s53_r",
+        "s534_g"
+      ]
+    },
+    "related_claims": [
+      "MP-245",
+      "MP-249",
+      "MP-251",
+      "MP-253",
+      "MP-254",
+      "MP-256",
+      "MP-258"
+    ],
+    "reviewed_on": "2026-12-29"
   },
   {
     "id": "MP-256",
