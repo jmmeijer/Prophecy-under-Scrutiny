@@ -1,0 +1,154 @@
+{
+  "title": "What 252 messianic claims show",
+  "slug": "messianic-interim-252",
+  "status": "draft",
+  "date": "2026-12-29",
+  "basis_commit": "33bdbcf43b0bdb9bd4b38fa5d1e9c50a6eb02128",
+  "evaluation_version": "1.2.0",
+  "prior": [
+    {
+      "n": 96,
+      "positive": [
+        13,
+        95,
+        7,
+        4,
+        2,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "n": 156,
+      "positive": [
+        20,
+        154,
+        13,
+        4,
+        9,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "n": 197,
+      "positive": [
+        37,
+        193,
+        17,
+        8,
+        14,
+        1,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "scope": {
+    "total": 356,
+    "drafts": 252,
+    "reviewed": 0,
+    "remaining": 104
+  },
+  "cases": [
+    {
+      "id": "MP-177",
+      "title": "A region and a starting point",
+      "body": "Matthew places Jesus in the region named by Isaiah. The geography is a material fit. Establishing his first public activity there is a narrower historical test. The second reading proposed partial correspondence while the initial draft left the start unresolved.",
+      "passages": [
+        {
+          "reference": "Isaiah 9:1, 2",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+9%3A1%2C+2&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 4:12-17",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+4%3A12-17&version=NRSVUE"
+        }
+      ]
+    },
+    {
+      "id": "MP-208",
+      "title": "A healing reputation and specific cures",
+      "body": "The earlier assessment credits a healing reputation and pre-Christian expectations of restoration. The proposed fulfilment also asks about specific changes in bodily impairments. A general reputation cannot verify each outcome.",
+      "passages": [
+        {
+          "reference": "Isaiah 35:5-6",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+35%3A5-6&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 11:2-6",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+11%3A2-6&version=NRSVUE"
+        }
+      ]
+    },
+    {
+      "id": "MP-251",
+      "title": "Bearing illness and treating it",
+      "body": "Matthew quotes Isaiah directly in his healing narrative. The Hebrew vocabulary gives the comparison substance. The draft credits partial correspondence because a healing ministry is supported while the movement from bearing illness to curing it needs interpretation.",
+      "passages": [
+        {
+          "reference": "Isaiah 53:4",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53%3A4&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 8:16-17",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+8%3A16-17&version=NRSVUE"
+        }
+      ]
+    },
+    {
+      "id": "MP-088",
+      "title": "A close narrative match",
+      "body": "John describes both division of garments and casting lots. This is the one positive F2 rating. The draft treats independent verification as uncertain and reads the psalm as lament, illustrating why narrative fit and predictive success can separate.",
+      "passages": [
+        {
+          "reference": "Psalm 22:18",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22%3A18&version=NRSVUE"
+        },
+        {
+          "reference": "John 19:23, 24",
+          "url": "https://www.biblegateway.com/passage/?search=John+19%3A23%2C+24&version=NRSVUE"
+        }
+      ]
+    },
+    {
+      "id": "MP-231",
+      "title": "Who carries out the mission?",
+      "body": "Outreach to Gentiles fits the audience named in Isaiah 49:6. In Acts, Paul and Barnabas apply the commission to themselves. The second reading proposed partial correspondence for reach. The draft asks whether that identifies Jesus as the servant.",
+      "passages": [
+        {
+          "reference": "Isaiah 49:6",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49%3A6&version=NRSVUE"
+        },
+        {
+          "reference": "John 8:12",
+          "url": "https://www.biblegateway.com/passage/?search=John+8%3A12&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 13:47",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+13%3A47&version=NRSVUE"
+        }
+      ]
+    },
+    {
+      "id": "MP-232",
+      "title": "Reach and salvation",
+      "body": "The spread of a movement can be studied historically. Whether people received divine salvation through it is a separate proposition. This entry and MP-231 share Isaiah 49:6 and cannot be treated as independent tests of the same missionary expansion.",
+      "passages": [
+        {
+          "reference": "Isaiah 49:6",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49%3A6&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 15:7-18",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+15%3A7-18&version=NRSVUE"
+        }
+      ]
+    }
+  ]
+}

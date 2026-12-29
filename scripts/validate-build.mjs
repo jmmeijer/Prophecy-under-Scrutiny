@@ -380,3 +380,21 @@ const calibrationPage=await Deno.readTextFile(new URL('../dist/research/audit-25
 assert.ok(researchIndex.includes('research/audit-252/'));
 assert.equal((calibrationPage.match(/<details id="MP-/g)??[]).length,32);
 assert.ok(calibrationPage.includes('223 / 288')&&calibrationPage.includes('MP-231'));
+
+const fourth=JSON.parse(await Deno.readTextFile(new URL('../data/research/messianic-interim-252.json',import.meta.url)));
+const frozen252=JSON.parse(await Deno.readTextFile(new URL('../data/research/audit-252.json',import.meta.url)));
+const fourthHtml=await Deno.readTextFile(new URL('../dist/research/messianic-interim-252/index.html',import.meta.url));
+assert.equal(fourth.basis_commit,frozen252.baseline);
+assert.equal(fourth.evaluation_version,frozen252.standard);
+assert.equal(frozen252.rows.length,fourth.scope.drafts);
+assert.equal(new Set(frozen252.rows.map(r=>r.ref)).size,209);
+assert.deepEqual(frozen252.criteria.map((_,j)=>frozen252.rows.filter(r=>r.scores[j]==='+').length),[64,248,19,14,27,1,0,0,1]);
+assert.deepEqual(frozen252.rows.filter(r=>r.scores[0]==='+'&&r.scores[4]==='+').map(r=>r.id),['MP-231','MP-232']);
+assert.deepEqual(frozen252.rows.filter(r=>r.scores.startsWith('++++')).map(r=>r.id),['MP-018','MP-051','MP-056','MP-190','MP-199']);
+assert.equal(frozen252.rows.filter(r=>r.labels[1]==='not_demonstrated').length,251);
+assert.deepEqual([0,4].map(i=>frozen252.rows.slice(197).filter(r=>r.scores[i]==='+').length),[27,13]);
+assert.ok(researchIndex.includes('research/messianic-interim-252/')&&calibrationPage.includes('research/messianic-interim-252/'));
+assert.ok(fourthHtml.includes('research/audit-252/')&&fourthHtml.includes(fourth.basis_commit));
+for(const c of fourth.cases)assert.ok(fourthHtml.includes('id="'+c.id+'"'));
+for(const row of frozen252.rows)assert.ok(fourthHtml.includes('claims/'+row.id+'/'));
+assert.ok(methodology.includes('id="calibration"'));
