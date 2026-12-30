@@ -51202,8 +51202,8 @@
     "id": "MP-284",
     "source_group": "messianic",
     "source_number": 284,
-    "title": "Jesus acts as advocate before God",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus acts as advocate before God.",
+    "title": "Jesus as intercessor between humanity and God",
+    "source_claim_summary": "The catalogue reads Isaiah 59:16 as predicting a mediator and cites Jesus’ promise to acknowledge his followers before his Father.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -51217,23 +51217,159 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+10%3A32&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "semantic_equivocation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The absence of an intervener sets up God’s response. The clause gives no undertaking to appoint a mediator.",
+            "source_ids": [
+              "i59_h",
+              "i59_n"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah 59 is attested before the Gospel tradition.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The text identifies the missing role without specifying a future holder or a plea before God.",
+            "source_ids": [
+              "i59_h",
+              "i59_owens"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The promised acknowledgement before the Father has no public test in the cited saying.",
+            "source_ids": [
+              "i59_mt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew attests the promise. It supplies no witness to the heavenly response.",
+            "source_ids": [
+              "i59_mt"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "A missing intervener and a speaker promising recognition have different functions. A request on another’s behalf is absent from the cited saying.",
+            "source_ids": [
+              "i59_h",
+              "i59_mt",
+              "i59_mtgr"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Recognition of loyal followers is too broad a similarity to identify a particular mediator.",
+            "source_ids": [
+              "i59_mt"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew gives no explicit citation here. The proposed correspondence depends on how the reader connects the roles.",
+            "source_ids": [
+              "i59_mt",
+              "i59_h"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-279 counts intercession already and MP-285 draws a second claim from the same divine response.",
+            "source_ids": [
+              "messianic",
+              "s5312_rom",
+              "i59_h"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 59",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+59&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 63",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+63&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 10",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+10&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 8",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+8&version=NRSVUE"
+        }
+      ],
+      "text_summary": "God sees injustice and finds nobody willing or able to intervene. His own arm wins the victory. In Matthew, Jesus promises to acknowledge those who acknowledge him publicly and warns that he will deny those who deny him.",
+      "literary_historical_context": "Isaiah 59:14–15 pictures justice driven back and truth stumbling in the public square. Even people who shun evil become prey. The absence of an intervener explains why God enters the conflict armed for judgment. Matthew addresses disciples who risk hostility when they speak openly.",
+      "original_language": "The Hebrew participle mapgîaʿ follows ʾên, marking absence. The same root occurs in the plea for offenders in Isaiah 53:12. Here the warrior setting favours someone stepping in to right a wrong. Even the narrower rendering intercessor leaves the negative intact. Matthew repeats forms of homologeō for reciprocal acknowledgement.",
+      "interpretation": "An advocate might acknowledge someone as belonging to him. That could help the person before a judge. Matthew 10:32 gives no words of petition, and verse 33 makes the response conditional on the disciple’s own conduct. Romans 8:34 offers clearer language of intercession.",
+      "empirical_verification": "Matthew records a promise about what Jesus will do before the Father. A disciple’s public testimony might be witnessed. The corresponding heavenly acknowledgement cannot be verified by observing that testimony.",
+      "logical_analysis": "If everyone in a town refuses to defend a victim and the judge acts personally, the absence of a defender explains the judge’s intervention. It does not by itself predict the appointment of a lawyer. Identifying Jesus as the way God intervenes requires another premise.",
+      "counterargument": "A Christian reader can connect the missing helper with the servant who pleads for offenders in Isaiah 53 and with Christ’s advocacy in Romans. Sanhedrin 98a also gives verse 16 a messianic application. In one argument, universal guilt describes the generation in which the son of David could come. That reading uses the crisis as a sign without identifying the absent helper as a promised mediator.",
+      "conclusion": "Isaiah explains why God intervenes personally. Matthew gives Jesus a role before the Father. Connecting those roles is possible within a wider theology, but the absence reported in verse 16 supplies no promise of a future intercessor.",
+      "key_findings": [
+        "The negative governs the disputed role.",
+        "God’s own action answers the crisis.",
+        "Matthew promises reciprocal acknowledgement, while Romans explicitly describes advocacy."
+      ],
+      "open_questions": [
+        "Where does Isaiah 59 identify the agent of God’s victory as someone who will plead with God?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i59_h",
+        "i59_n",
+        "i2_scroll",
+        "i59_owens",
+        "i59_mt",
+        "i59_mtgr",
+        "s5312_rom",
+        "i59_paga",
+        "s53_h",
+        "i59_63",
+        "i59_san"
+      ]
+    },
+    "related_claims": [
+      "MP-279",
+      "MP-285",
+      "MP-286"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-285",
     "source_group": "messianic",
     "source_number": 285,
-    "title": "Jesus comes to rescue humanity",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus comes to rescue humanity.",
+    "title": "Jesus comes to provide salvation",
+    "source_claim_summary": "The catalogue connects the victory won by God’s own arm in Isaiah 59:16 with Jesus’ promise of eternal life and resurrection in John 6:40.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -51247,23 +51383,167 @@
         "url": "https://www.biblegateway.com/passage/?search=John+6%3A40&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "selective_correspondence",
+        "unestablished_eschatological_timing",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The warrior scene leads into anticipated repayment and redemption. The passage gives a forward expectation of rescue.",
+            "source_ids": [
+              "i59_n",
+              "i59_owens"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The passage circulated before the Christian texts.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "God’s victory has a setting and opponents. Resurrection through a sent Son is unspecified.",
+            "source_ids": [
+              "i59_h",
+              "i59_jn"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Judgment and relief from oppression have observable dimensions. The cited last day has no independently fixed date here.",
+            "source_ids": [
+              "i59_n",
+              "i59_jn"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John reports an undertaking to raise believers. Its fulfilment on the last day remains outstanding.",
+            "source_ids": [
+              "i59_jn"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Divine rescue connects the texts, but the stated outcomes and the roles of the agents differ.",
+            "source_ids": [
+              "i59_63",
+              "i59_jn"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A general promise of rescue fits multiple settings. The more distinctive resurrection promise occurs on the proposed fulfilment side.",
+            "source_ids": [
+              "i59_h",
+              "i59_jn"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John uses Isaiah’s arm imagery elsewhere. Direct dependence of this particular discourse on Isaiah 59 remains unclear.",
+            "source_ids": [
+              "pass_j12",
+              "ps23_isa53",
+              "i59_jn"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-284 uses the same scene and MP-286 singles out the redeemer at its close. These claims share an identification of God’s action with Jesus.",
+            "source_ids": [
+              "messianic",
+              "i59_h"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 52",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 59",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+59&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 63",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+63&version=NRSVUE"
+        },
+        {
+          "reference": "John 6",
+          "url": "https://www.biblegateway.com/passage/?search=John+6&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John+12&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah pictures God acting because no helper appears. John presents the Son as sent by the Father to give believers eternal life and raise them on the last day.",
+      "literary_historical_context": "The opening challenge in Isaiah 59 asks whether God’s hand has become too short to save. The intervening confession locates the problem in violence, dishonesty and injustice. Verse 16 answers the opening question. God can still act, and verses 17–20 describe judgment on opponents and redemption for Zion.",
+      "original_language": "In the Hebrew, the arm is the subject of the verb for saving or winning victory. The pronoun lô means for him. God secures his own victory, with his righteousness sustaining him in the parallel line. Isaiah 63:5 repeats the arm image in the first person when the warrior finds no helper.",
+      "interpretation": "Reading the arm as God’s effective power accounts for both lines without introducing a second figure. John 6:38–40 explicitly distinguishes sender and sent. It also names the beneficiaries and the outcome. Those who believe in the Son receive life and are to be raised.",
+      "empirical_verification": "John supplies evidence for the Christian promise of life. The general resurrection of believers remains future within the saying. Neither its occurrence nor the act of judging the oppressors in Isaiah is documented by the discourse.",
+      "logical_analysis": "A victory over injustice might be understood as part of a larger defeat of evil and death. The narrower question is whether Isaiah’s description would lead a reader to expect resurrection through faith in a sent Son. The passage gives no such condition or timetable.",
+      "counterargument": "John himself offers a stronger bridge elsewhere. John 12:37–41 reads the failure to believe Jesus’ signs through Isaiah 53:1 and its question about the revelation of God’s arm. A Christian reader therefore has a reason to associate the image with Jesus. Extending that association to Isaiah 59 and specifying the victory as resurrection are two additional steps.",
+      "conclusion": "Isaiah anticipates effective divine rescue. John gives that hope a possible Christian application. The cited promise leaves the identity of the arm and the fulfilment of the last-day resurrection unestablished.",
+      "key_findings": [
+        "The opening hand and the victorious arm address God’s power to save.",
+        "Isaiah 63 repeats the image in a scene of judgment.",
+        "John 12 offers a stronger link to the arm imagery than John 6 alone."
+      ],
+      "open_questions": [
+        "What would distinguish the arm as a personal agent from the warrior’s own power in Isaiah 59 and 63?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i59_n",
+        "i59_owens",
+        "i2_scroll",
+        "i59_h",
+        "i59_jn",
+        "i59_63",
+        "pass_j12",
+        "ps23_isa53",
+        "apostasy_john",
+        "i527_i"
+      ]
+    },
+    "related_claims": [
+      "MP-230",
+      "MP-232",
+      "MP-245",
+      "MP-276",
+      "MP-284",
+      "MP-286"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-286",
     "source_group": "messianic",
     "source_number": 286,
-    "title": "Jesus comes as Zion's deliverer",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus comes as Zion's deliverer.",
+    "title": "Jesus comes to Zion as redeemer",
+    "source_claim_summary": "The catalogue takes Anna’s response to the child Jesus in Jerusalem as fulfilment of the redeemer’s promised arrival in Isaiah 59:20.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -51277,16 +51557,163 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A38&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle anticipates a redeemer’s coming and follows it with a covenant assurance.",
+            "source_ids": [
+              "i59_h",
+              "i59_n"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah’s promise predates the infancy account.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Zion and the beneficiaries are specified. The title can refer to God, while a messianic reading also has precedent.",
+            "source_ids": [
+              "i59_h",
+              "i43x_h43",
+              "i59_san"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A journey is open to historical inquiry. Arrival in the capacity of redeemer needs evidence beyond presence in the city.",
+            "source_ids": [
+              "ps22_birth_luke",
+              "i59_h"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke narrates the visit and the recognition together. The cited material offers no independent confirmation of Anna’s response.",
+            "source_ids": [
+              "ps22_birth_luke",
+              "beast_luke2"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Jerusalem and hope for redemption fit. Luke does not explicitly connect this visit to the people turning from rebellion in Jacob.",
+            "source_ids": [
+              "i59_h",
+              "ps22_birth_luke"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A family arriving for a religious observance is a weak discriminator. The distinctive role is what remains to be established.",
+            "source_ids": [
+              "ps22_birth_luke"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Luke’s wider narrative develops Israel’s redemption. No direct quotation here establishes dependence on this particular verse or independence from that hope.",
+            "source_ids": [
+              "ps22_birth_luke",
+              "ps22_luke24"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-285 already draws on this rescue scene, and MP-229–230 also identify Jesus with Israel’s restoration.",
+            "source_ids": [
+              "messianic",
+              "i59_n"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 43",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+43&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 59",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+59&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 60",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+60&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 2",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+2&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 24",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+24&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 11",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+11&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah promises the arrival of a redeemer for Zion and identifies people in Jacob who turn from wrongdoing. Luke describes parents bringing Jesus to Jerusalem. Anna praises God and speaks about the child to people awaiting Jerusalem’s redemption.",
+      "literary_historical_context": "After God arms himself and confronts injustice, the poem turns to Zion, Jacob and an enduring covenant of spirit and words. Isaiah 43:14 already calls Israel’s God its redeemer. The title can therefore continue the account of divine action. An agent acting for God is also possible. Sanhedrin 98a later reads the passage in connection with the son of David.",
+      "original_language": "In Hebrew the gōʾēl comes to Zion and to people turning from rebellion. Greek Isaiah has a deliverer coming for Zion’s sake who turns ungodliness away from Jacob. Romans 11:26 retains the deliverer’s action but changes the direction to from Zion. Luke 2:38 names the hoped-for redemption without quoting the oracle or recording Anna’s exact words.",
+      "interpretation": "Luke gives the claim more support than a coincidence of place. Simeon expects the Messiah and identifies the child with God’s salvation. Anna then addresses people with a related hope. Luke depicts recognition of the person through whom that hope will be realised.",
+      "empirical_verification": "The presentation and Anna’s response belong to the same account. They cannot independently confirm each other. A visit to Jerusalem for religious observance would also be expected of families with no messianic role. The identity of the visitor does most of the evidential work.",
+      "logical_analysis": "The catalogue claims an arrival in a particular capacity. It would be excessive to require the whole work of redemption on the day of arrival. But showing that a child reached Jerusalem establishes only the location. The reason for identifying him as redeemer still needs support beyond the narrative’s own interpretation.",
+      "counterargument": "Luke 24:21 returns to the hope of redeeming Israel, and verses 46–47 connect Jesus’ suffering and resurrection with repentance and forgiveness beginning in Jerusalem. Romans 11:25–27 explicitly reuses Isaiah in discussing Israel’s salvation. A reading centred on Christ has Pauline parallels, though Michael Wolter argues that God himself is the deliverer there. Neither reading dates the oracle’s fulfilment to the temple visit.",
+      "conclusion": "Luke gives a meaningful partial match in location and messianic expectation. The account does not independently establish that the visitor was Isaiah’s redeemer. Paul’s use of the text concerns Israel’s salvation and cannot corroborate Anna’s encounter.",
+      "key_findings": [
+        "Simeon supplies an explicit messianic context for Anna’s response.",
+        "The Hebrew and Greek differ over who turns from wrongdoing or removes it.",
+        "Romans draws on Isaiah without identifying the temple visit as fulfilment."
+      ],
+      "open_questions": [
+        "What evidence would distinguish the redeemer’s promised arrival from an earlier visit by someone later recognised as redeemer?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i59_h",
+        "i59_n",
+        "i2_scroll",
+        "i43x_h43",
+        "i59_san",
+        "ps22_birth_luke",
+        "beast_luke2",
+        "ps22_luke24",
+        "ps72_isa60",
+        "i59_g",
+        "i50x_rom",
+        "i59_rom",
+        "i59_wolter",
+        "i59_zion"
+      ]
+    },
+    "related_claims": [
+      "MP-229",
+      "MP-230",
+      "MP-279",
+      "MP-284",
+      "MP-285",
+      "MP-287"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-287",
