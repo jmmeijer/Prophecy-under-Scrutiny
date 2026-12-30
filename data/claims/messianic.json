@@ -49645,8 +49645,8 @@
     "id": "MP-275",
     "source_group": "messianic",
     "source_number": 275,
-    "title": "Jesus elevated by God following his sacrifice",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus elevated by God following his sacrifice.",
+    "title": "God exalts Jesus because of his sacrifice",
+    "source_claim_summary": "The catalogue reads the servant’s reward as God granting Jesus authority because he sacrificed himself.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -49660,23 +49660,165 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+28%3A18&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The speaker promises a future share of victory to the servant.",
+            "source_ids": [
+              "ps23_isa53",
+              "s53_h"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll places the poem before Jesus.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The reward has stated grounds, but the imagery leaves its precise form open.",
+            "source_ids": [
+              "s53_h",
+              "i527_i"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The text supplies no public test for the cause of heavenly authority.",
+            "source_ids": [
+              "i2_mt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The execution is historically supported. The divine grant is reported within a resurrection account.",
+            "source_ids": [
+              "ps35_trial",
+              "i2_mt"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Philippians matches the causal pattern while the identification of spoil with universal rule remains interpretive.",
+            "source_ids": [
+              "i43x_p2",
+              "ps23_isa53"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A universal grant would be exceptional, but the observable pattern of honour after rejection is much broader.",
+            "source_ids": [
+              "sv_us",
+              "i2_mt"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew need not depend directly on Isaiah here. Neither Christian account independently tests God’s motive.",
+            "source_ids": [
+              "i2_mt",
+              "i43x_p2"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-241 uses the opening of the same poem for exaltation. Counting both obscures their shared reversal.",
+            "source_ids": [
+              "messianic",
+              "i527_i",
+              "ps23_isa53"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 52",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 11",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+11&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 28",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+28&version=NRSVUE"
+        },
+        {
+          "reference": "Philippians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Philippians+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah explains why the servant will share in victory. Matthew’s risen Jesus announces his authority and commissions the disciples. Does the announcement also explain why he received that authority?",
+      "literary_historical_context": "Exaltation frames the poem. The opening announcement in Isaiah 52:13 becomes a picture of dividing spoils in 53:12. The reversal answers the onlookers who mistook suffering for evidence of divine rejection. Isaiah 49:3–6 both names Israel and gives the servant a mission to restore Israel. A representative figure is plausible, but the poem leaves the historical identity open.",
+      "original_language": "The Hebrew repeats the root ḥlq. The speaker allocates a share to the servant, who in turn divides spoil. Taḥat ʾasher introduces the grounds for the reward, including his surrender to death and identification with offenders. Matthew’s Greek edothē means “was given.” The passive reports a grant without specifying its grounds.",
+      "interpretation": "Reading the victory as a metaphor for vindication fits the poem. Identifying that victory with jurisdiction over heaven and earth requires a further inference. Matthew 28:18–20 explains what follows from the grant. The disciples are to teach all nations.",
+      "empirical_verification": "Reports of execution can establish the humiliation side of the reversal. The commission documents a claim to authority. Neither an execution nor the subsequent spread of a movement can establish the scope of a heavenly grant or God’s reason for making it.",
+      "logical_analysis": "The timing of a declaration need not date the grant. Already in Matthew 11:27 Jesus describes his Father handing everything over to him. That passage concerns knowledge of the Father, so a new stage of authority remains possible. The later setting alone cannot establish that sacrifice caused the grant.",
+      "counterargument": "Philippians 2:8–11 supplies the strongest bridge. Paul explicitly connects obedience through death on a cross with God’s decision to exalt Jesus. Together with the opening of Isaiah’s poem this gives the Christian reading a coherent rationale, even if Matthew never quotes the verse. Paul witnesses to that interpretation without independently observing the divine decision.",
+      "conclusion": "The causal connection is real in Isaiah and has a close counterpart in Philippians. Matthew attests the resulting authority as a claim. Its identification with the servant’s reward remains unverified.",
+      "key_findings": [
+        "Isaiah gives reasons for the reward.",
+        "Matthew 28 draws consequences from authority already granted.",
+        "Philippians 2 states the causal link more directly."
+      ],
+      "open_questions": [
+        "How does the grant in Matthew 28 differ from the earlier handover in Matthew 11?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "i2_scroll",
+        "i427_i",
+        "sv_us",
+        "ps35_trial",
+        "i527_i",
+        "i42_gent",
+        "i2_mt",
+        "i43x_p2",
+        "s5312_mt"
+      ]
+    },
+    "related_claims": [
+      "MP-241",
+      "MP-268",
+      "MP-270",
+      "MP-276"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-276",
     "source_group": "messianic",
     "source_number": 276,
-    "title": "Jesus surrenders his life for others",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus surrenders his life for others.",
+    "title": "Jesus gives his life to save humanity",
+    "source_claim_summary": "The catalogue takes the servant’s surrender to death as a prediction that Jesus would voluntarily die to save humankind.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -49690,16 +49832,165 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+23%3A46&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The surrender explains a promised reward retrospectively. The whole scene could be envisioned in advance.",
+            "source_ids": [
+              "s53_h",
+              "sv_us"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The servant text is attested before the crucifixion.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Death on behalf of others has textual support. The identity and universal scope remain open.",
+            "source_ids": [
+              "ps23_isa53",
+              "i427_i"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A death can be tested historically, but the prayer gives no observable test of salvation for humanity.",
+            "source_ids": [
+              "ps69b_lk23"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The execution is well supported. The exact prayer and saving purpose have different evidential limits.",
+            "source_ids": [
+              "ps35_trial",
+              "ps69b_lk23"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Luke’s broader account supports self-giving and worldwide proclamation. The cited words express trust.",
+            "source_ids": [
+              "s5312_meal",
+              "ps69b_lk23",
+              "ps22_luke24"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A saving death would be distinctive. A prayer drawn from an existing lament is less discriminating.",
+            "source_ids": [
+              "ps31_text",
+              "ps69b_lk23"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Luke explicitly invokes Isaiah 53:12 earlier and frames the death with a psalm. The account cannot serve as a blind comparison.",
+            "source_ids": [
+              "s5312_meal",
+              "ps31_text",
+              "ps69b_lk23"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-097 already uses this prayer and MP-274 and MP-278 assess the reach of sin-bearing in this same passage.",
+            "source_ids": [
+              "messianic",
+              "ps23_isa53",
+              "ps69b_lk23"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 31",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+31&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 22",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+22&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 23",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+23&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 24",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+24&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The servant gives himself up to death and bears the sin of many. Luke describes Jesus entrusting his spirit to the Father as he dies. The catalogue adds a purpose and a scope to that final prayer.",
+      "literary_historical_context": "The closing explanation looks back at the suffering that warrants the servant’s reward. Earlier speakers have already attributed their healing to his wounds. The servant of Isaiah 49 bears Israel’s name and serves Israel and the nations. That wider horizon makes a representative reading possible without settling whom the final song describes.",
+      "original_language": "The Hebrew heʿerah describes pouring out or emptying, with his life as the object. The active wording gives the servant agency even though others oppress him in verse 7. Luke’s paratithemai expresses entrusting something for safekeeping. The hands and spirit echo Psalm 31:5, where an endangered speaker asks for deliverance.",
+      "interpretation": "A person facing forced execution can still accept death willingly. The prayer in Luke fits that possibility. The same prayer could express trust without any intention to die for others. Its wording alone cannot distinguish the two explanations.",
+      "empirical_verification": "Jesus’ execution has historical support. The exact final words are harder to establish. A familiar prayer could genuinely have been spoken or could have shaped the telling. Even an exact transcript would leave the claimed saving effect beyond historical observation.",
+      "logical_analysis": "Three questions require separate evidence. Did Jesus face death willingly? Did he understand it as benefiting others? Did it accomplish salvation for humanity? Luke’s prayer bears most directly on the first. Isaiah’s many can include a broad group without specifying every human being.",
+      "counterargument": "Luke’s wider narrative strengthens the case for purpose. At the meal Jesus describes giving his body for his listeners, although some witnesses lack part or all of Luke 22:19b–20. In 22:37 he explicitly applies the neighbouring clause about offenders to himself. Luke 24:46–47 connects suffering and resurrection with forgiveness proclaimed to all nations. A worldwide proclamation still leaves the efficacy of the death a theological question.",
+      "conclusion": "Luke presents a trusting death within a larger account of salvation. The cited prayer echoes a psalm, and the wider story provides the saving interpretation. Neither independently verifies a prediction of salvation for humanity.",
+      "key_findings": [
+        "Isaiah credits the servant with agency under oppression.",
+        "The final prayer echoes Psalm 31:5.",
+        "Luke’s meal and commission supply the wider saving context."
+      ],
+      "open_questions": [
+        "How much of the case for voluntary self-offering survives on the shorter reading of Luke 22:19–20?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps23_isa53",
+        "s53_h",
+        "i2_scroll",
+        "i427_i",
+        "sv_us",
+        "ps35_trial",
+        "ps31_text",
+        "ps22_ps31_reception",
+        "ps69b_lk23",
+        "s5312_lk",
+        "s5312_meal",
+        "ps22_luke24"
+      ]
+    },
+    "related_claims": [
+      "MP-097",
+      "MP-256",
+      "MP-264",
+      "MP-268",
+      "MP-274",
+      "MP-275",
+      "MP-277",
+      "MP-278"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-277",
