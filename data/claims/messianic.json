@@ -54051,8 +54051,8 @@
     "id": "MP-300",
     "source_group": "messianic",
     "source_number": 300,
-    "title": "Jesus as the stone destroying other kingdoms",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus as the stone destroying other kingdoms.",
+    "title": "Is Jesus the stone that brings kingdoms to an end?",
+    "source_claim_summary": "The catalogue identifies Jesus with the stone in Daniel 2:44–45 and cites the warning about a crushing stone in Matthew 21:44 as fulfilment.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -54066,16 +54066,175 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+21%3A44&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "selective_correspondence",
+        "textual_variant",
+        "unfulfilled_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Daniel presents the dream as a revelation about future rule and interprets the stone’s impact as the end of a succession of kingdoms.",
+            "source_ids": [
+              "d2_us",
+              "d2_text"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Even a reconstruction that places revision of the court tale under Antiochus IV puts the kingdom expectation before Jesus. This establishes priority for the expectation, without dating a Jesus-specific reading to that period.",
+            "source_ids": [
+              "d2_segal",
+              "d2_us",
+              "d2_chase"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "The object of the blow, the setting under the final rulers and the lasting replacement of their power constrain the prediction. The exact imperial sequence and the identity of a personal agent remain disputed.",
+            "source_ids": [
+              "d2_text",
+              "d2_us",
+              "d2_chase"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A claim that imperial government ended in a particular reign can be checked against subsequent rulers. A transfer of invisible authority would require a separate test.",
+            "source_ids": [
+              "d2_text",
+              "d2_rome",
+              "d2_parry"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Matthew records a warning. The succession of Roman emperors continues through the first and second centuries CE. Neither source documents Jesus bringing the represented kingdoms to an end.",
+            "source_ids": [
+              "ps118_mt",
+              "d2_rome"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The saying concerns people who encounter the stone. It supplies no account of the whole statue disappearing or an enduring kingdom replacing its constituent powers.",
+            "source_ids": [
+              "d2_text",
+              "ps118_mt",
+              "ps110_luke"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Permanent replacement of the imperial order would be highly distinctive. The demonstrated resemblance is much narrower and draws on imagery already available in Scripture.",
+            "source_ids": [
+              "d2_text",
+              "ps7217_ps118",
+              "d2_lanier"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The parable explicitly invokes Psalm 118. Even a deliberate echo of Greek Daniel would establish access to a scriptural image, without independently documenting the outcome.",
+            "source_ids": [
+              "ps118_mt",
+              "ps7217_ps118",
+              "d2_lanier"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The proposed match depends on selecting the crushing motif. Restoring the target, timing and result leaves a gap under both major identifications of the fourth kingdom.",
+            "source_ids": [
+              "d2_us",
+              "d2_chase",
+              "d2_text",
+              "ps118_mt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Daniel 2",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%202&version=NRSVUE"
+        },
+        {
+          "reference": "Daniel 7",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%207&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 118",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20118&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 8",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%208&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2021&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 20",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2020&version=NRSVUE"
+        }
+      ],
+      "text_summary": "A stone strikes the statue’s feet. All its materials disintegrate together, the wind clears the debris and the stone becomes a mountain filling the earth. Daniel explains what replaces the kingdoms. Matthew reports what will happen to people who encounter a stone. Does the second passage describe the first event?",
+      "literary_historical_context": "Daniel 2 is a court tale set in Babylon. The king’s experts cannot disclose the dream, but Daniel credits the God who appoints and removes kings with revealing it. Michael Segal sees an older tale revised during the persecution under Antiochus IV. This distinction matters for dating the account of successive empires. Even on that later reconstruction, the expectation of God’s kingdom predates Jesus. The historical question here concerns the final transition, not how many earlier empires the author could foresee.",
+      "original_language": "In the Aramaic of Daniel 2:44, God establishes a malkû (kingdom). That kingdom breaks the others and endures. Verse 45 recalls the stone to explain the same action. A real verbal link strengthens the proposed Gospel allusion. Both Greek versions of Daniel 2:44 compared by Gregory Lanier use likmēsei, a verb for winnowing or scattering, also rendered as crushing in Matthew 21:44 and Luke 20:18. Daniel’s chaff makes the image vivid. The objects of the verb differ, however. Daniel names kingdoms, while the Gospel warning concerns whoever comes under the stone.",
+      "interpretation": "Daniel calls Nebuchadnezzar the golden head and immediately moves from the king to the kingdom that follows him (2:37–39). This gives a reader grounds to associate the final kingdom with a ruler who embodies it. Rashi, writing centuries after Jesus, also understands verse 44 messianically. That reading illustrates the difference between expecting a Messiah’s kingdom and identifying Jesus as its king. In Matthew, the tenants kill the owner’s son. Jesus then quotes Psalm 118:22–23 about the rejected stone. The reversal fits the rejected son, and the warning recalls both stumbling in Isaiah 8:14–15 and destruction in Daniel. The chief priests and Pharisees recognize themselves as the targets (21:45). There is also a difference in the direction of transfer. Daniel 2:44 rules out handing the enduring kingdom to another people. Matthew 21:43 warns that the kingdom will pass from the addressees to a people who produce fruit. These can concern different stages or different parties, but they describe different actions.",
+      "empirical_verification": "Which rulers were in power when the kingdom began? The USCCB notes distinguish Media from Persia and place the divided feet among Alexander’s successors. Their rival dynasties and marriage alliances give the iron and clay a concrete setting. Jesus’ ministry comes after that setting. Mitchell Chase combines Media and Persia and counts Rome fourth. This places Jesus within the proposed period. It also permits a historical check. Rome still governed under Vespasian after the destruction of Jerusalem in 70 CE, and under Trajan in 98–117. The fall of Jerusalem demonstrates Rome’s capacity to exercise power. It cannot by itself document the end of that power.",
+      "logical_analysis": "The manuscript question can be tested both ways. Sinaiticus and Vaticanus include Matthew 21:44. Bezae and minuscule 33 omit it. Lanier argues from the available space in the fragmentary papyrus P104 that it probably lacked the verse and that scribes brought Matthew into line with Luke. The extensive support for inclusion and the fit between kingdom and stone in verses 43–44 give reasons to take originality seriously. Retain the verse and the result is a warning with a future consequence. Omit it and Luke 20:18 still preserves that warning. Neither reading turns the warning into a report of an empire’s collapse.",
+      "counterargument": "Jason Thomas Parry puts the transition in 69–70 CE. He associates the brittle rulers with Galba, Otho and Vitellius and the strong ruler with Vespasian. On his account, Christ received ultimate sovereignty even while Rome continued to govern. This answers the objection from imperial continuity on theological terms. The succession of emperors alone cannot establish that heavenly transfer. A second reading, represented by Johannes Oecolampadius, distinguishes Christ’s initial spiritual reign from its public completion at judgment. Daniel dates the establishment of the kingdom to the days of those kings without specifying the duration of every stage. Yet the dream portrays the blow and disappearance of the statue before the mountain fills the earth. A reading that postpones the decisive overthrow still awaits evidence of that outcome.",
+      "conclusion": "Daniel predicts a lasting kingdom that ends the rule represented by the statue. A messianic interpretation is plausible, and Matthew may deliberately evoke Daniel. Even granting both points and accepting verse 44 as original, the cited saying does not establish that Jesus accomplished the overthrow.",
+      "key_findings": [
+        "Daniel interprets the stone’s action through the kingdom God establishes.",
+        "The Roman reading fits the period of Jesus’ ministry more readily than the Hellenistic reading.",
+        "The manuscript dispute affects the attribution of the saying to Matthew. The gap in evidence for fulfilment remains either way."
+      ],
+      "open_questions": [
+        "What observable change would distinguish the proposed transfer of sovereignty in 70 CE from a change of emperor within a continuing empire?",
+        "What evidence would identify the stone specifically with Jesus before the Gospel application?"
+      ],
+      "source_ids": [
+        "messianic",
+        "d2_text",
+        "d2_us",
+        "d2_ar",
+        "d2_segal",
+        "d2_chase",
+        "d2_rashi",
+        "d2_lanier",
+        "d2_rome",
+        "d2_parry",
+        "d2_two",
+        "ps118_mt",
+        "ps110_luke",
+        "ps7217_ps118",
+        "i7_eight",
+        "beast_daniel7"
+      ]
+    },
+    "related_claims": [
+      "MP-067",
+      "MP-157",
+      "MP-176",
+      "MP-202",
+      "MP-302",
+      "MP-303"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-301",
