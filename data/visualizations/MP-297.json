@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-297",
+  "figures": [
+    {
+      "id": "mp297-david-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "What changes between Jeremiah’s two promises?",
+      "caption": "Compare the changes in the oracle with the evidence the catalogue supplies for each entry.",
+      "description": "The city and priesthood gain prominence while the cited genealogy stays the same.",
+      "source_ids": [
+        "jer23_h",
+        "jer33_h",
+        "jer23_w",
+        "messianic",
+        "i11_lk"
+      ],
+      "columns": [
+        "Feature",
+        "Jeremiah 23:5–6",
+        "Jeremiah 33:14–18"
+      ],
+      "rows": [
+        [
+          "David’s future",
+          "A king reigns wisely.",
+          "A shoot brings justice. The throne continues."
+        ],
+        [
+          "Who receives the name?",
+          "The king",
+          "Jerusalem"
+        ],
+        [
+          "Priestly service",
+          "Unmentioned in these verses",
+          "Levitical offerings continue."
+        ],
+        [
+          "Catalogue evidence",
+          "MP-293 cites Luke 3:23–31.",
+          "MP-297 cites Luke 3:23–31."
+        ]
+      ]
+    }
+  ]
+}

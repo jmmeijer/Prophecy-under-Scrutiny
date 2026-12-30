@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-298",
+  "figures": [
+    {
+      "id": "mp298-david-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Which part of Ezekiel’s picture does each Gospel address?",
+      "caption": "Matthew supplies the catalogue’s citation. John provides a separate comparison for the shepherd’s work.",
+      "description": "The first two rows concern actions. The final row tests the inference about family.",
+      "source_ids": [
+        "ez34_he",
+        "dc_matthew",
+        "judah_john10",
+        "ez34_carson"
+      ],
+      "columns": [
+        "Question",
+        "Ezekiel 34",
+        "Gospel comparison"
+      ],
+      "rows": [
+        [
+          "Who seeks the flock?",
+          "God searches for scattered sheep (11–16).",
+          "Jesus brings other sheep into one flock (John 10:16)."
+        ],
+        [
+          "Who cares for them?",
+          "David feeds the sheep (23–24).",
+          "The good shepherd gives his life for them (John 10:11)."
+        ],
+        [
+          "What about ancestry?",
+          "The shepherd bears David’s name.",
+          "Matthew calls Jesus son of David (1:1) and traces Joseph’s line (1:6–16)."
+        ]
+      ]
+    }
+  ]
+}

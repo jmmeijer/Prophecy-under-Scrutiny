@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-299",
+  "figures": [
+    {
+      "id": "mp299-david-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "How far does the parallel with Luke extend?",
+      "caption": "Read the announcement against the explanation of the two sticks. Each row asks what the cited scene actually reports.",
+      "description": "Luke shares the royal expectation and language of permanence. The scene does not narrate national reunification or trace the family line.",
+      "source_ids": [
+        "ez37_he",
+        "dc_luke1",
+        "i11_lk"
+      ],
+      "columns": [
+        "Question",
+        "Ezekiel 37:15–28",
+        "Luke 1:31–33"
+      ],
+      "rows": [
+        [
+          "Which people?",
+          "Judah and Joseph become one nation.",
+          "The house of Jacob is named."
+        ],
+        [
+          "Which ruler?",
+          "David is king and shepherd.",
+          "Jesus is to receive his ancestor David’s throne."
+        ],
+        [
+          "What lasts?",
+          "Residence in the land, leadership and sanctuary",
+          "The reign and kingdom"
+        ],
+        [
+          "What family evidence?",
+          "No pedigree is supplied.",
+          "The relationship is asserted. Joseph’s line appears later in Luke 3."
+        ]
+      ]
+    }
+  ]
+}
