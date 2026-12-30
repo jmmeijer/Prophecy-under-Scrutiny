@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-283",
+  "figures": [
+    {
+      "id": "mp283-isaiah55",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Who receives the promise in Isaiah 55?",
+      "caption": "The two readings diverge over whether the speaker turns to Israel or turns to the royal figure in verse 5.",
+      "description": "Both readings start with a group. One takes David as a precedent for Israel. The other sees a king who represents the group.",
+      "source_ids": [
+        "i55_h",
+        "i55_cam",
+        "i55_dek"
+      ],
+      "columns": [
+        "Hebrew address",
+        "David as precedent",
+        "Future royal figure"
+      ],
+      "rows": [
+        [
+          "Verse 3 · you (plural)",
+          "Listeners share David’s benefits.",
+          "Listeners receive benefits through a Davidic ruler."
+        ],
+        [
+          "Verse 4 · him",
+          "David once bore witness and led peoples.",
+          "A Davidic king receives the international role."
+        ],
+        [
+          "Verse 5 · you (singular)",
+          "Nations approach Israel as a people.",
+          "Nations approach the king."
+        ],
+        [
+          "Verse 6 · you (plural)",
+          "The wider audience is urged to seek God.",
+          "The wider audience is urged to seek God."
+        ]
+      ]
+    }
+  ]
+}

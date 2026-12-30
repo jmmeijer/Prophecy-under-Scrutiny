@@ -50531,7 +50531,7 @@
     "source_group": "messianic",
     "source_number": 280,
     "title": "God raises Jesus from death",
-    "source_claim_summary": "The source interprets this passage as referring to the following: God raises Jesus from death.",
+    "source_claim_summary": "The catalogue treats the Davidic covenant in Isaiah 55:3 as a prediction of Jesus’ resurrection, citing the speech attributed to Paul in Acts 13.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -50545,23 +50545,168 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+13%3A34&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "unsupported_necessity_claim",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "God promises a covenant to the audience. That forward commitment is clear even though its proposed mechanism is disputed.",
+            "source_ids": [
+              "i55_h"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Great Isaiah Scroll predates the Christian proclamation.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The verse identifies the promised benefit without describing a death, a resurrection or a person who must rise.",
+            "source_ids": [
+              "i55_h"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A mortal successor or a community could receive the benefits even if no king rose. The promise supplies no test requiring resurrection.",
+            "source_ids": [
+              "is179_samuel",
+              "i55_dek"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Early appearance traditions support early resurrection belief. Their interpretation as a permanent bodily return remains disputed.",
+            "source_ids": [
+              "ps22_1cor15",
+              "ps16_acts13"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Acts expressly applies the promise to Jesus but draws the decay contrast from a second passage.",
+            "source_ids": [
+              "ps16_acts13",
+              "ps16_text",
+              "i55_acts"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Permanent resurrection would be distinctive. An enduring covenant does little to select that outcome over other forms of continuity.",
+            "source_ids": [
+              "i55_h",
+              "is179_samuel"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The speech explicitly combines the Greek texts to explain the resurrection it has already proclaimed.",
+            "source_ids": [
+              "i55_g",
+              "i55_acts",
+              "ps16_acts13"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-072 uses the same argument about David’s decay and MP-270 counts Jesus’ return to lasting life.",
+            "source_ids": [
+              "messianic",
+              "ps16_acts13"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "2 Samuel 7",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+7&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 16",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+16&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 54",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+54&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 55",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+55&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 13",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+13&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "God invites thirsty people to listen and live. He offers them a lasting covenant grounded in the commitments associated with David. In Acts, Paul cites that promise to explain why the risen Jesus will never return to decay.",
+      "literary_historical_context": "Isaiah 54:10 assures afflicted Zion of enduring kindness. Chapter 55 opens the invitation to people who cannot pay. The listeners receive the covenant. David enters as the royal precedent, and the next verses extend the horizon to other peoples.",
+      "original_language": "The Hebrew lakhem addresses multiple recipients. The life in verse 3 belongs to those who listen. The Greek rendering of the Davidic benefits uses hosia, holy things. Acts 13:34–35 links that plural to hosion, the holy one in the quotation from Psalm 16. The shared Greek root helps explain the sequence.",
+      "interpretation": "Read the speech in order. Acts 13:30 announces the resurrection, verses 31–32 appeal to witnesses and promise, and verses 34–37 explain its lasting significance. Isaiah supplies the reliability of the promise. The psalm introduces decay. The speaker distinguishes Jesus from David, who died and decayed.",
+      "empirical_verification": "First Corinthians 15 preserves early testimony to appearances and belief that Jesus rose. Its evidential weight for the event is a separate question from whether a reader of Isaiah could have anticipated a death followed by permanent resurrection.",
+      "logical_analysis": "An enduring promise can survive the death of a king through descendants, as in 2 Samuel 7, or through a community sharing David’s benefits. Neither route requires a single immortal recipient. Even granting the resurrection would leave that inference to be argued.",
+      "counterargument": "If Jesus is the final Davidic heir and personally guarantees the benefits forever, his permanent victory over death explains how an executed king can still deliver them. Acts offers a coherent answer to that problem. The premise that one final king must personally remain alive comes from the wider reading.",
+      "conclusion": "Acts explicitly connects Isaiah with resurrection. Isaiah promises lasting benefits to its listeners without specifying the death or return to life of their guarantor. MP-072 evaluates the separate claim about decay.",
+      "key_findings": [
+        "The invitation to live addresses the listeners.",
+        "Acts links two passages through related Greek words.",
+        "Permanence of a covenant allows more than one means of continuity."
+      ],
+      "open_questions": [
+        "What would rule out fulfilment of the covenant through successive generations?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i55_h",
+        "i2_scroll",
+        "is179_samuel",
+        "i55_dek",
+        "ps22_1cor15",
+        "ps16_acts13",
+        "ps16_text",
+        "i55_acts",
+        "i55_g",
+        "s5310_is",
+        "i55_cam"
+      ]
+    },
+    "related_claims": [
+      "MP-054",
+      "MP-072",
+      "MP-142",
+      "MP-270",
+      "MP-281",
+      "MP-282",
+      "MP-283"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-281",
     "source_group": "messianic",
     "source_number": 281,
-    "title": "Jesus testifies to the truth",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus testifies to the truth.",
+    "title": "Jesus as a witness to the peoples",
+    "source_claim_summary": "The catalogue identifies Isaiah’s witness with Jesus, citing his explanation to Pilate that he came to testify to the truth.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -50575,23 +50720,155 @@
         "url": "https://www.biblegateway.com/passage/?search=John+18%3A37&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The appointment can recall David’s past role or portray a future king as already appointed.",
+            "source_ids": [
+              "i55_h",
+              "i55_cam"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah 55 circulated before the trial narratives.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Witness to peoples is a defined role, but the content of the testimony and the intended historical figure remain open.",
+            "source_ids": [
+              "i55_h",
+              "i55_dek"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Public testimony could be documented. Treating a whole career as testimony makes the proposed match harder to exclude.",
+            "source_ids": [
+              "i55_cam",
+              "ps69b_jn18"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Mark supports the kingship question. The explanation about truth depends on John in this comparison.",
+            "source_ids": [
+              "ps22_mark15_full",
+              "ps69b_jn18"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "John joins kingship and testimony but gives no explicit identification with Isaiah’s witness to peoples.",
+            "source_ids": [
+              "i55_h",
+              "is9_j18"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Speaking about truth is common to many teachers. The more distinctive international appointment is less clearly matched.",
+            "source_ids": [
+              "i55_h",
+              "is9_j18"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John gives no explicit Isaiah citation here. The related Greek terms alone cannot establish borrowing or independent recollection.",
+            "source_ids": [
+              "i55_g",
+              "is9_j18"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-282 takes the other titles of this same appointee as a separate success.",
+            "source_ids": [
+              "messianic",
+              "i55_h"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 43",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+43&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 55",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+55&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "John 18",
+          "url": "https://www.biblegateway.com/passage/?search=John+18&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah places a witness before peoples and immediately describes his authority over them. In John, Pilate asks Jesus about kingship. Jesus explains his mission in terms of testimony and the response of those who hear him.",
+      "literary_historical_context": "David is the last person named before the pronoun in verse 4. On one reading his public career showed other peoples what Israel’s God could do. Israel itself serves as God’s witness in Isaiah 43. A future king representing Israel offers another way to connect these roles.",
+      "original_language": "Hebrew ʿēd identifies a witness and leʾummim names the peoples. Greek Isaiah uses martyrion, testimony or evidence. John uses the related verb martyrēsō with truth as the object. Isaiah specifies the audience while John specifies what the testimony concerns.",
+      "interpretation": "The scene has more in common with Isaiah than a single word. John also connects witness with kingship. Yet Jesus’ reference to everyone who belongs to the truth describes those who listen, leaving open how he exercises the international commission of verse 4.",
+      "empirical_verification": "Mark 15:2 also reports a question about kingship. It supplies no parallel for the explanation about truth. The comparison supports a common trial theme more securely than the precise words in John. One Roman official can be a foreign hearer without standing for multiple nations.",
+      "logical_analysis": "A witness could address many peoples, or a king’s career could itself serve as evidence to them. Testifying to truth before Pilate fits one aspect of the first reading. Either reading still requires an argument connecting the witness to David and his public authority.",
+      "counterargument": "A defender can read the Roman governor as a representative of foreign power and Jesus’ world mission as extending well beyond this hearing. John 18:36–37 makes that royal interpretation plausible. The scene alone cannot decide between a renewed Davidic office and an analogy with David.",
+      "conclusion": "John presents Jesus as a royal witness. That is a meaningful partial correspondence. The international role and the identification of Isaiah’s witness with Jesus remain open.",
+      "key_findings": [
+        "Both texts place testimony alongside kingship.",
+        "Isaiah names the audience and John names the subject.",
+        "The next catalogue entry divides the same appointment into another claim."
+      ],
+      "open_questions": [
+        "What would distinguish testimony before a foreign official from a commission to peoples?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i55_h",
+        "i55_cam",
+        "i2_scroll",
+        "i55_dek",
+        "ps69b_jn18",
+        "ps22_mark15_full",
+        "is9_j18",
+        "i55_g",
+        "i46x_i43"
+      ]
+    },
+    "related_claims": [
+      "MP-057",
+      "MP-280",
+      "MP-282",
+      "MP-283"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-282",
     "source_group": "messianic",
     "source_number": 282,
-    "title": "Jesus leads and commands",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus leads and commands.",
+    "title": "Jesus as leader and commander of peoples",
+    "source_claim_summary": "The catalogue identifies the leader and commander in Isaiah 55:4 with the figure who leads others to salvation in Hebrews 2:10.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -50605,23 +50882,157 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+2%3A10&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "semantic_equivocation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The office can describe David retrospectively or anticipate another ruler in his likeness.",
+            "source_ids": [
+              "i55_cam",
+              "i55_h"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The office is described in a pre-Christian text.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Command over peoples is more concrete than leadership alone. The text leaves the identity of a future holder uncertain.",
+            "source_ids": [
+              "i55_h"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A claim of exercised public authority can be tested by looking for commands and responses among the peoples in question.",
+            "source_ids": [
+              "i55_h"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Hebrews attests belief in Jesus as pioneer. Actual command of nations is outside the evidence offered in verse 10.",
+            "source_ids": [
+              "ps22_heb2"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The wider chapter includes dominion and honour, while the cited role concerns leading others to salvation.",
+            "source_ids": [
+              "ps8_heb",
+              "mp047_greek",
+              "i55_g"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Leadership in the broad sense needed to match both passages fits many figures.",
+            "source_ids": [
+              "i55_h",
+              "mp047_heb"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Hebrews explicitly engages Psalm 8. Its different title gives little basis for deciding a specific dependence on Isaiah 55.",
+            "source_ids": [
+              "ps8_heb",
+              "i55_g",
+              "mp047_greek"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The source divides one appointment with MP-281 and reuses the fulfilment citation from MP-047.",
+            "source_ids": [
+              "messianic",
+              "mp047_heb",
+              "i55_h"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "2 Samuel 7",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+7&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 8",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+8&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 55",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+55&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 2",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah describes the authority of the witness over peoples. Hebrews describes how God brings many children to glory through a pioneer who shares their suffering.",
+      "literary_historical_context": "The Davidic setting matters. In 2 Samuel 7:8 God recalls taking David from the pasture to govern Israel. Isaiah widens the horizon to peoples. Hebrews develops its argument from Psalm 8, asking how human dominion relates to Jesus’ humiliation and honour.",
+      "original_language": "Hebrew nāgîd denotes a leader and meṣawweh one who commands. Greek Isaiah pairs archonta with prostassonta. Hebrews uses archēgon, a leader or pioneer, qualified by the salvation of those who follow. English captain can suggest a military office more strongly than this context requires.",
+      "interpretation": "The pioneer goes where others will follow. In Hebrews 2:10–18 that means suffering, sharing mortality and overcoming the fear of death. A ruler issuing orders to peoples exercises authority in a different way. The two roles can coexist in one person, but one does not entail the other.",
+      "empirical_verification": "Hebrews tells us how Christians understood Jesus’ leadership. The passage gives no example of nations carrying out his commands. Verse 8 itself acknowledges a gap between the sweeping language of dominion and what observers can presently see.",
+      "logical_analysis": "If a person could lead others through suffering without ever governing nations, then the evidence in verse 10 would fit someone who lacked the second part of Isaiah’s office. MP-047 encounters the same problem when the same Greek title is used to identify Joshua’s commander.",
+      "counterargument": "The strongest case includes verses 5–9. The coming world, dominion and Jesus’ crown give the pioneer a royal dimension. A Christian reading can see suffering as his path to rule and await its full manifestation. That reading leaves the command of peoples as a further expectation.",
+      "conclusion": "Hebrews supports a genuine leadership analogy. It does not show that the pioneer of salvation has exercised the command over peoples described alongside witness in Isaiah.",
+      "key_findings": [
+        "Isaiah assigns both titles to one figure.",
+        "Hebrews develops Psalm 8 and describes leadership through suffering.",
+        "The same verse in Hebrews also supports MP-047 in the catalogue."
+      ],
+      "open_questions": [
+        "What evidence would demonstrate command of peoples beyond leadership within a community of believers?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i55_cam",
+        "i55_h",
+        "i2_scroll",
+        "ps22_heb2",
+        "ps8_heb",
+        "mp047_greek",
+        "i55_g",
+        "mp047_heb",
+        "dc_samuel",
+        "i55_dek"
+      ]
+    },
+    "related_claims": [
+      "MP-047",
+      "MP-057",
+      "MP-280",
+      "MP-281",
+      "MP-283"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-283",
     "source_group": "messianic",
     "source_number": 283,
-    "title": "Jesus glorified by God",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus glorified by God.",
+    "title": "God glorifies Jesus",
+    "source_claim_summary": "The catalogue identifies the person or people honoured by God in Isaiah 55:5 with Jesus, whom Peter describes as God’s glorified servant in Acts 3.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -50635,16 +51046,157 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+3%3A13&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The response of unfamiliar peoples is anticipated, with divine honour given as its reason.",
+            "source_ids": [
+              "i55_h",
+              "i55_g"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah’s expectation predates Acts.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "International response narrows the picture, but singular address can refer to Israel or a ruler.",
+            "source_ids": [
+              "i55_cam",
+              "i55_dek"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "The movement of outsiders can be investigated. Their response alone cannot establish divine honour as the cause.",
+            "source_ids": [
+              "i55_h",
+              "ps16_acts13"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Acts records belief in vindication and reports Gentile reception. The divine act is harder to assess independently.",
+            "source_ids": [
+              "mp_ab_acts",
+              "ps16_acts13"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The Greek verb matches, but the Jerusalem speech leaves the international response and identity of Isaiah’s recipient unresolved.",
+            "source_ids": [
+              "i55_g",
+              "mp_ab_acts"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Divine honour alone recurs across Isaiah. The more distinctive response of unfamiliar nations is missing from the cited verse.",
+            "source_ids": [
+              "i527_i",
+              "i55_h",
+              "mp_ab_acts"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The servant and glory pairing suggests scriptural influence from Isaiah 52. Direct reliance on Isaiah 55 remains uncertain.",
+            "source_ids": [
+              "i55_brown",
+              "mp_ab_acts"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-241 and MP-275 already count God’s vindication of Jesus. This citation isolates the same honour from its proposed public consequence.",
+            "source_ids": [
+              "messianic",
+              "i527_i",
+              "mp_ab_acts"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 52",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 54",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+54&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 55",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+55&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 3",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+3&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 13",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+13&version=NRSVUE"
+        }
+      ],
+      "text_summary": "In Isaiah, unfamiliar nations hurry to an addressee whom God has honoured. In Acts, Peter contrasts the rejection of Jesus with God’s vindication of him in a speech following a healing.",
+      "literary_historical_context": "Verse 3 addresses a group. Verse 4 speaks about David or a Davidic figure in the third person. Verse 5 speaks directly to a singular recipient before verse 6 resumes plural commands. A people addressed as a unit can inherit an international role once associated with its king. A direct address to the king is also possible.",
+      "original_language": "The Hebrew peʾarḵa marks a masculine singular recipient of honour. Greek Isaiah uses edoxasen se, he glorified you. Acts 3:13 uses the same verb with Jesus as the object. Greek Isaiah 52:13 also pairs glorification with the designation servant, a closer combination of terms.",
+      "interpretation": "The Hebrew depicts the recipient calling an unfamiliar nation. Greek Isaiah instead depicts unfamiliar nations calling upon the recipient. Both portray a response across national boundaries. In either version the honour explains that response, which disappears from view when only the last clause is compared.",
+      "empirical_verification": "Acts 3 attests the proclamation of Jesus’ vindication to an audience in Jerusalem. Acts 13:46–48 later describes Gentiles welcoming the message. Such reception supports the spread of the movement. Its divine cause and the identity of Isaiah’s addressee require further evidence.",
+      "logical_analysis": "The catalogue changes the second person into a third-person reference to the Messiah. That resolves the main interpretive question before the comparison begins. If Israel is addressed, the same words could describe renewed national standing without predicting an individual resurrection.",
+      "counterargument": "Acts 3:25–26 looks beyond Israel to the blessing of all families through Abraham. Read together with the Gentile response in Acts 13, this supports a wider Christian pattern of vindication drawing outsiders. An echo of Isaiah 52 does not exclude Isaiah 55. It does weaken the case for treating this particular verb as a unique pointer to verse 5.",
+      "conclusion": "Acts clearly attributes glory to Jesus. Isaiah’s addressee remains disputed, and the cited speech alone cannot establish that unfamiliar nations turned to that recipient because God had bestowed honour.",
+      "key_findings": [
+        "The shift from him to you leaves the recipient open.",
+        "Both versions of Isaiah connect honour with a response from nations.",
+        "Isaiah 52:13 offers a closer parallel to the servant language in Acts."
+      ],
+      "open_questions": [
+        "Which features of the address in verse 5 favour a king over Israel as a collective recipient?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i55_h",
+        "i55_g",
+        "i2_scroll",
+        "i55_cam",
+        "i55_dek",
+        "ps16_acts13",
+        "mp_ab_acts",
+        "i527_i",
+        "i55_brown",
+        "s5310_is"
+      ]
+    },
+    "related_claims": [
+      "MP-241",
+      "MP-275",
+      "MP-280",
+      "MP-281",
+      "MP-282",
+      "MP-287"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-284",
