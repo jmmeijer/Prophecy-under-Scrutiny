@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-292",
+  "figures": [
+    {
+      "id": "mp292-jeremiah-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Who is speaking about a plot?",
+      "caption": "The catalogue combines a threat, a report and a parable. Matthew also records a response to the parable outside the story.",
+      "description": "Jeremiah describes a threat against himself. John reports danger to Jesus. In Matthew, fictional tenants plan murder while the leaders outside the story seek an arrest.",
+      "source_ids": [
+        "jer11_net",
+        "ps69_john7",
+        "ps118_mt",
+        "messianic"
+      ],
+      "columns": [
+        "Passage",
+        "Speaker or setting",
+        "What the passage establishes"
+      ],
+      "rows": [
+        [
+          "Jeremiah 11:19 · note",
+          "Jeremiah looks back.",
+          "He was unaware of the scheme."
+        ],
+        [
+          "Jeremiah 11:21 · table",
+          "Men of Anathoth threaten Jeremiah.",
+          "His safety depends on ending his preaching."
+        ],
+        [
+          "John 7:1",
+          "The narrator explains Jesus’ movements.",
+          "Jesus avoids Judea because of a threat to his life."
+        ],
+        [
+          "Matthew 21:38",
+          "Tenants in Jesus’ parable",
+          "They plan to kill the heir for his inheritance."
+        ],
+        [
+          "Matthew 21:45–46",
+          "Leaders listening to Jesus",
+          "They recognise the criticism and want to arrest him."
+        ]
+      ]
+    }
+  ]
+}

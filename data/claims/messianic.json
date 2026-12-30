@@ -52598,8 +52598,8 @@
     "id": "MP-292",
     "source_group": "messianic",
     "source_number": 292,
-    "title": "Plot against Jesus' life",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Plot against Jesus' life.",
+    "title": "A plot against Jesus’ life",
+    "source_claim_summary": "The catalogue links the threat against Jeremiah to John’s account of danger in Judea and the tenants’ plan to kill the heir in Matthew. Its accompanying note argues that Jeremiah’s experience foreshadows Jesus.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -52617,24 +52617,173 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+21%3A38&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The scheme has already been disclosed. The coming judgment concerns Anathoth.",
+            "source_ids": [
+              "jer11_net",
+              "jer11_gr"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The plot belongs to the pre-Christian Jeremiah tradition preserved in the Greek account as well.",
+            "source_ids": [
+              "jer_pre",
+              "jer11_gr"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The threat is specific to the prophet’s circumstances and supplies no identifying feature for another target.",
+            "source_ids": [
+              "jer11_net"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A plan to kill is historically investigable. The proposed recurrence has no stated limits on which details must recur.",
+            "source_ids": [
+              "messianic",
+              "jer11_net"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Several Gospel accounts support serious hostile planning. This judgment concerns the broad threat, not a verbatim reconstruction of a meeting.",
+            "source_ids": [
+              "ps31_plot_mk",
+              "ps31_plot_jn",
+              "ps35_trial"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Hostile intent corresponds. The particular ultimatum is missing and the second citation supplies a parable.",
+            "source_ids": [
+              "jer11_net",
+              "ps69_john7",
+              "ps118_mt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A silencing attempt is a recurring danger for controversial messengers, as the succession of servants in the parable illustrates.",
+            "source_ids": [
+              "ps118_mt"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Neither cited passage expressly quotes Jeremiah 11. The analogy is supplied by the catalogue, and the precise independence of the accounts is unclear.",
+            "source_ids": [
+              "messianic",
+              "ps69_john7",
+              "ps118_mt"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-099 already counts the same hostile planning against Jesus through a different lament.",
+            "source_ids": [
+              "messianic",
+              "ps31_plot_jn",
+              "ps31_plot_mk"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null,
-    "citation_note": "The table cites Jeremiah 11:21; the linked explanatory note quotes Jeremiah 11:19. Both require investigation."
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Jeremiah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+11&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Daniel 9",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel+9&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+21&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+14&version=NRSVUE"
+        },
+        {
+          "reference": "John 7",
+          "url": "https://www.biblegateway.com/passage/?search=John+7&version=NRSVUE"
+        },
+        {
+          "reference": "John 11",
+          "url": "https://www.biblegateway.com/passage/?search=John+11&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The table cites Jeremiah 11:21, where men of Anathoth threaten the prophet. The linked explanation quotes verse 19, where Jeremiah recalls discovering their plan. John describes an actual threat within his narrative. Matthew 21:38 gives the words of characters in a parable.",
+      "literary_historical_context": "The passage moves from disclosure of the plot in verse 18 to Jeremiah’s appeal for judgment in verse 20. The men want him to stop prophesying in God’s name. The forward announcement in verses 22–23 concerns the fate of the people threatening him. The prophet’s own death is their intention, not the announced outcome.",
+      "original_language": "The first person in verse 19 matters. The speaker compares his earlier ignorance to a docile lamb led to slaughter. In verse 21 the threat addresses the prophet directly. Greek Jeremiah likewise names Anathoth. The change of voice identifies the plotters and their demand without introducing a second victim.",
+      "interpretation": "The catalogue acknowledges that Jeremiah was threatened. Its case rests on a pattern of rejected messengers. Matthew’s story gives that pattern real force. The tenants attack successive servants before killing the son. In verses 45–46 the leaders recognise the criticism and want to arrest Jesus. Their reaction and the tenants’ dialogue belong to different levels of the story.",
+      "empirical_verification": "John 7:1 explains why Jesus avoids Judea. The mixed responses in verses 12, 20 and 25 caution against attributing the hostility to an entire people. Mark 14:1–2 and John 11:45–53 give stronger narrative evidence of planning by particular leaders. They do not establish the specific Anathoth ultimatum in Jesus’ case.",
+      "logical_analysis": "A scheme to kill someone can exist even if it fails. The proposed match therefore deserves assessment at the level of intent. At that level both figures face danger, but the comparison leaves behind the named group, the conditional demand for silence and Jeremiah’s initial ignorance.",
+      "counterargument": "The note links the lamb and the threat of being cut off to Isaiah 53. It also appeals to Daniel, where the wording it quotes occurs in 9:26 in the KJV, one verse before the reference supplied. These connections can support a Christian reading of shared suffering. Even if the other texts refer to Jesus, a further argument is needed to show that Jeremiah’s recollection predicts a second plot.",
+      "conclusion": "The evidence supports a parallel between threatened messengers. John reports murderous intent and Matthew dramatises rejection. Neither establishes that the threat from Anathoth was a prediction about Jesus.",
+      "key_findings": [
+        "The catalogue itself argues for typology.",
+        "Jeremiah reports an existing plot and predicts judgment on the plotters.",
+        "Matthew 21:38 is the tenants’ dialogue. The leaders’ reaction follows in verses 45–46."
+      ],
+      "open_questions": [
+        "What feature of the threat would have identified a second victim before the Gospel accounts were known?"
+      ],
+      "source_ids": [
+        "messianic",
+        "jer11_net",
+        "jer11_gr",
+        "jer_pre",
+        "ps31_plot_mk",
+        "ps31_plot_jn",
+        "ps35_trial",
+        "ps69_john7",
+        "ps118_mt",
+        "ps23_isa53",
+        "jer11_dan",
+        "messiah_entry_matthew"
+      ]
+    },
+    "related_claims": [
+      "MP-099",
+      "MP-260",
+      "MP-263",
+      "MP-308"
+    ],
+    "reviewed_on": "2026-12-30",
+    "citation_note": "The table cites Jeremiah 11:21. Its linked note quotes verse 19 and argues for typology. The note’s Daniel 9:27 quotation is from Daniel 9:26 in the KJV."
   },
   {
     "id": "MP-293",
     "source_group": "messianic",
     "source_number": 293,
-    "title": "Jesus from David's lineage",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus from David's lineage.",
+    "title": "Jesus as a descendant of David",
+    "source_claim_summary": "The catalogue identifies Jesus with the future Davidic ruler in Jeremiah 23:5–6 and cites the genealogy in Luke 3:23–31 for his ancestry.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -52648,23 +52797,184 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A23-31&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The passage explicitly looks ahead to the appointment and reign of a king.",
+            "source_ids": [
+              "jer23_h",
+              "jer23_us"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Davidic shoot and royal rule belong to both the Hebrew and Greek Jeremiah traditions before the Gospel genealogies.",
+            "source_ids": [
+              "jer_pre",
+              "jer23_g",
+              "jer23_h"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "David’s dynasty is specified. The catalogue’s ancestry component is clear even though the oracle names no individual descendant.",
+            "source_ids": [
+              "jer23_us",
+              "jer23_h"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A documented family line could test descent. The difficulty of recovering records affects confidence in the evidence.",
+            "source_ids": [
+              "dc_matthew",
+              "i11_lk"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Paul gives early support for the claim. The conflicting paternal sequences and qualified paternity prevent verification of the route.",
+            "source_ids": [
+              "ps2b_rom",
+              "dc_matthew",
+              "i11_lk"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Luke reaches David through Joseph. That supports the claimed family association while leaving the kind of descent disputed.",
+            "source_ids": [
+              "mp_shem_luke",
+              "is9_lk1"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Davidic ancestry restricts the pool but does not single out one descendant. The governing achievements narrow it further.",
+            "source_ids": [
+              "jer23_h",
+              "dc_matthew",
+              "i11_lk"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Paul’s statement predates the Gospel lists. The extent of independent family information behind the shared claim remains unclear.",
+            "source_ids": [
+              "ps2b_rom",
+              "dc_luke_genealogy",
+              "dc_matthew"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-051 and MP-056 already test Davidic descent. MP-297 cites the same verses in Luke for the related oracle in Jeremiah 33.",
+            "source_ids": [
+              "messianic",
+              "mp_shem_luke",
+              "jer23_w"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Jeremiah 22",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+22&version=NRSVUE"
+        },
+        {
+          "reference": "Jeremiah 23",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+23&version=NRSVUE"
+        },
+        {
+          "reference": "Jeremiah 33",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+33&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+1&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+1&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+3&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 1",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Jeremiah promises a king from David’s house who will govern justly. Luke traces a line from Joseph back through Nathan to David, qualifying the relationship between Jesus and Joseph at the outset.",
+      "literary_historical_context": "Jeremiah 22 condemns royal injustice and denies successful rule in Judah to Jeconiah’s offspring. Chapter 23 turns from shepherds who scattered the flock to a promise of gathering and good government. Renewing David’s house need not restore every branch of that house. The passage gives a genuine royal expectation against which a candidate can be tested.",
+      "original_language": "The image ṣemaḥ ṣaddîq, a righteous shoot, suggests new growth for David. The next clause specifies kingship. Luke’s parenthesis hōs enomizeto, as was supposed, qualifies Jesus’ identification as Joseph’s son. The subsequent list names Joseph and Heli. It never labels Heli as Mary’s father.",
+      "interpretation": "The catalogue isolates descent. It is fair to test that narrower question without requiring proof of every achievement of the king. Two senses matter here. Acknowledged membership in David’s house can carry dynastic significance. Physical descent is a claim about biological ancestry. Evidence for one need not settle the other.",
+      "empirical_verification": "Romans 1:3 is important early evidence that Christians claimed Davidic descent in human terms. It supplies no intervening genealogy. Matthew connects David to Joseph through Solomon and names Jacob as Joseph’s father. Luke goes through Nathan and names Heli. Both accounts connect Joseph to David, but they do not independently confirm the same chain of fathers.",
+      "logical_analysis": "The different sons of David alone would present no problem if two parental lines were identified. The difficulty is that both lists name Joseph, while the conception accounts give no ordinary biological link through him. Matthew also includes Jeconiah. The restriction in Jeremiah 22 concerns successful rule in Judah, so it cannot by itself disprove descent.",
+      "counterargument": "Joseph’s acceptance of the child can support family membership. Friedeman contests Levin’s objections to Jewish adoption. Even if adoption was available, its implications for this succession require argument. A maternal reading or a distinction between legal and biological fathers could reconcile parts of the lists. Luke does not specify either solution. Paul’s earlier claim deserves weight without supplying those missing links.",
+      "conclusion": "Jeremiah clearly anticipates a Davidic king. Jesus’ Davidic identity has early attestation, but the cited genealogy leaves the biological route unresolved. Failure to establish the line does not establish that Jesus lacked Davidic ancestry.",
+      "key_findings": [
+        "Jeremiah supplies an explicit future royal expectation.",
+        "Paul attests the descent claim before the Gospel lists.",
+        "Both lists name Joseph and disagree on the preceding generation."
+      ],
+      "open_questions": [
+        "What independent evidence could identify the maternal line or establish how Joseph’s paternity conveyed dynastic standing?"
+      ],
+      "source_ids": [
+        "messianic",
+        "jer23_h",
+        "jer23_us",
+        "jer_pre",
+        "jer23_g",
+        "dc_matthew",
+        "i11_lk",
+        "ps2b_rom",
+        "mp_shem_luke",
+        "is9_lk1",
+        "dc_luke_genealogy",
+        "jer23_w",
+        "dc_jeremiah",
+        "dc_levin",
+        "dc_friedeman",
+        "dc_guignard",
+        "dc_marian",
+        "jer33_h"
+      ]
+    },
+    "related_claims": [
+      "MP-051",
+      "MP-056",
+      "MP-142",
+      "MP-186",
+      "MP-294",
+      "MP-297",
+      "MP-298",
+      "MP-299"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-294",
     "source_group": "messianic",
     "source_number": 294,
-    "title": "Messiah understood as divine and human",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Messiah understood as divine and human.",
+    "title": "Does the Davidic king’s name identify him as both God and man?",
+    "source_claim_summary": "The catalogue reads Jeremiah’s royal name as a prediction of divine and human identity in one Messiah. It appeals to Jesus’ acceptance of the title Lord and to the confession in 1 Timothy 3:16.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -52682,16 +52992,168 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Timothy+3%3A16&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "semantic_equivocation",
+        "textual_variant",
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "A future king and a name for his reign are expressly anticipated.",
+            "source_ids": [
+              "jer23_h"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The royal naming tradition predates the Christian texts, though Hebrew and Greek differ in its formulation.",
+            "source_ids": [
+              "jer_pre",
+              "jer23_h",
+              "jer23_g"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The formula can name a city as well as a ruler. It does not specify the union of humanity and deity in one person.",
+            "source_ids": [
+              "jer23_h",
+              "jer33_h",
+              "jer23_w"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Titles and confessions can be documented. They supply no independent observational test for a person’s divine nature.",
+            "source_ids": [
+              "ps41_john",
+              "is9_tim"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The cited texts support early claims about Jesus’ authority and manifestation. The divine identity asserted by the catalogue remains a theological inference.",
+            "source_ids": [
+              "ps41_john",
+              "i7_tim"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "John’s wider theology supports the interpretation. The immediate lesson in service and the disputed wording in Timothy leave the proposed match indirect.",
+            "source_ids": [
+              "is9_j1",
+              "ps40_j20",
+              "ps41_john",
+              "i7_tim"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The same naming formula occurs with another bearer. Its use alone has limited power to identify a divine individual.",
+            "source_ids": [
+              "jer23_h",
+              "jer33_h"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Neither cited passage expressly invokes Jeremiah’s royal name. The absence of a quotation cannot establish independent verification of divinity.",
+            "source_ids": [
+              "ps41_john",
+              "is9_tim"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The claim reuses MP-293’s ruler and the incarnation inference and Timothy passage already considered in MP-179.",
+            "source_ids": [
+              "messianic",
+              "jer23_h",
+              "is9_tim"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Jeremiah 23",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+23&version=NRSVUE"
+        },
+        {
+          "reference": "Jeremiah 33",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+33&version=NRSVUE"
+        },
+        {
+          "reference": "John 1",
+          "url": "https://www.biblegateway.com/passage/?search=John+1&version=NRSVUE"
+        },
+        {
+          "reference": "John 13",
+          "url": "https://www.biblegateway.com/passage/?search=John+13&version=NRSVUE"
+        },
+        {
+          "reference": "John 20",
+          "url": "https://www.biblegateway.com/passage/?search=John+20&version=NRSVUE"
+        },
+        {
+          "reference": "1 Timothy 3",
+          "url": "https://www.biblegateway.com/passage/?search=1+Timothy+3&version=NRSVUE"
+        }
+      ],
+      "text_summary": "A king from David’s line will practise justice. His name declares that the Lord is our righteousness. Jesus accepts the titles Teacher and Lord while washing his disciples’ feet. First Timothy speaks of manifestation in flesh.",
+      "literary_historical_context": "The failed shepherds in Jeremiah 23 make justice the central question. The name echoes Zedekiah’s name and contrasts the promise of justice with failed royal practice. In the Hebrew form of Jeremiah 33:15–16 the shoot again acts justly, but Jerusalem bears the corresponding name. This parallel belongs to a section absent from the shorter Greek edition.",
+      "original_language": "Hebrew YHWH ṣidqēnû can form a sentence in which the divine name is the subject and our righteousness the predicate. The whole sentence can name a king while making a claim about God. In Swete’s Greek Jeremiah 23:6 the Lord names the king Iōsedek. This reading makes the distinction between the one naming and the one named particularly clear.",
+      "interpretation": "Jeremiah 33 provides a useful test. If bearing the formula alone established that the bearer was God, the same reasoning would apply to Jerusalem. A city can embody the justice God gives. A king could likewise administer it. The comparison leaves open a stronger claim about the king if independent grounds can be given.",
+      "empirical_verification": "John 13:13–15 uses the authority of the teacher and lord to explain why disciples should serve one another. The Greek title kyrios is intelligible in that relationship. In 1 Timothy 3:16 the NET notes and Metzger favour hos, who, over the reading theos, God, found in much of the later tradition. The relative pronoun can refer to Christ, but it does not explicitly name God as the subject.",
+      "logical_analysis": "Three propositions need separate support. The ruler is Davidic. His name invokes Israel’s God. The ruler personally shares the divine identity. The first two do not entail the third. Even an explicit later confession of incarnation would still leave the original function of the royal name to be established.",
+      "counterargument": "Jamieson-Fausset-Brown argues that the king’s humanity follows from Davidic descent and his deity from the power to justify, which belongs to God. John 1:1–14 and 20:28 offer stronger support for divine identity than the foot washing alone. Yet Jeremiah describes public justice and safety. Treating the king as personally justifying sinners requires a further step. Bava Batra 75b also applies the name to the Messiah within a wider discussion of sharing God’s name.",
+      "conclusion": "The Davidic ruler and the divine name are both present. The name can express what God accomplishes through the ruler. The catalogue’s two-nature conclusion is a possible Christian synthesis whose distinctive premise remains unproven from Jeremiah.",
+      "key_findings": [
+        "The Hebrew parallel gives Jerusalem the same formula.",
+        "Greek Jeremiah distinguishes the Lord who names from the king named.",
+        "The textual variant in 1 Timothy affects the explicitness of the cited confession."
+      ],
+      "open_questions": [
+        "What feature of the king’s task would require personal divine identity rather than delegated authority?"
+      ],
+      "source_ids": [
+        "messianic",
+        "jer23_h",
+        "jer_pre",
+        "jer23_g",
+        "jer33_h",
+        "jer23_w",
+        "ps41_john",
+        "is9_tim",
+        "i7_tim",
+        "is9_j1",
+        "ps40_j20",
+        "jer23_us",
+        "jer23_bb",
+        "jer23_jfb",
+        "is179_metzger"
+      ]
+    },
+    "related_claims": [
+      "MP-179",
+      "MP-180",
+      "MP-186",
+      "MP-293",
+      "MP-297"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-295",

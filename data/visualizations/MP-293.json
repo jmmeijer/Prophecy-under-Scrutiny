@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-293",
+  "figures": [
+    {
+      "id": "mp293-jeremiah-comparison",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Two routes from David to Joseph",
+      "caption": "Only selected relationships are shown. Each Gospel includes many generations between David’s son and Joseph’s father.",
+      "description": "Matthew traces the line through Solomon and Jacob. Luke names Nathan and Heli. Both name Joseph and qualify his connection to Jesus.",
+      "source_ids": [
+        "dc_matthew",
+        "i11_lk",
+        "is9_lk1",
+        "ps2b_rom"
+      ],
+      "columns": [
+        "Question",
+        "Matthew 1",
+        "Luke 1 and 3"
+      ],
+      "rows": [
+        [
+          "Which son of David?",
+          "Solomon",
+          "Nathan"
+        ],
+        [
+          "Who precedes Joseph as father?",
+          "Jacob",
+          "Heli"
+        ],
+        [
+          "How is Jesus connected?",
+          "Joseph is Mary’s husband. Mary gives birth to Jesus.",
+          "Joseph is the supposed father. Luke 1 attributes conception to the Holy Spirit."
+        ],
+        [
+          "Is Mary’s descent from David traced here?",
+          "No maternal sequence is given.",
+          "The list names Joseph. A maternal reading needs another premise."
+        ]
+      ]
+    }
+  ]
+}
