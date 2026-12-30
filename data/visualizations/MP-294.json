@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-294",
+  "figures": [
+    {
+      "id": "mp294-jeremiah-comparison",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Who bears the name, and who gives it?",
+      "caption": "Jeremiah 33:14–26 is absent from the shorter Greek edition. The city comparison uses the Hebrew tradition.",
+      "description": "The Hebrew formula about God’s righteousness names a ruler in chapter 23 and Jerusalem in chapter 33. Greek chapter 23 shows the Lord giving the ruler a personal name.",
+      "source_ids": [
+        "jer23_h",
+        "jer23_g",
+        "jer33_h",
+        "jer23_w"
+      ],
+      "columns": [
+        "Text",
+        "Bearer",
+        "How the name works"
+      ],
+      "rows": [
+        [
+          "Jeremiah 23:6 · Hebrew",
+          "Davidic king",
+          "The name declares that the Lord is our righteousness."
+        ],
+        [
+          "Jeremiah 33:16 · Hebrew",
+          "Jerusalem",
+          "The same formula applies to the city living in safety."
+        ],
+        [
+          "Jeremiah 23:6 · Greek",
+          "Davidic king",
+          "The Lord gives the king the name Iōsedek."
+        ]
+      ]
+    }
+  ]
+}
