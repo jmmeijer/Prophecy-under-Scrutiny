@@ -51719,8 +51719,8 @@
     "id": "MP-287",
     "source_group": "messianic",
     "source_number": 287,
-    "title": "Jesus brings light to non-Jewish peoples",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus brings light to non-Jewish peoples.",
+    "title": "Jesus brings light to the nations",
+    "source_claim_summary": "The catalogue identifies the light attracting nations in Isaiah 60 with the risen Messiah’s proclamation to Israel and the Gentiles in Acts 26:23.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -51734,23 +51734,167 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+26%3A23&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The vision anticipates the movement of nations and kings towards Zion.",
+            "source_ids": [
+              "ps72_isa60"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah 60 predates the mission reported in Acts.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The city and returning peoples are identifiable. A particular risen herald is absent from the description.",
+            "source_ids": [
+              "i60_h",
+              "i60_z"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "Return of dispersed families and reconstruction of a city provide public checks on a restoration claim.",
+            "source_ids": [
+              "ps72_isa60"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Paul’s own account supports the historical outreach to Gentiles, considered separately from its heavenly authorization.",
+            "source_ids": [
+              "i11_rm"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The speech describes light proclaimed to peoples. The passage cited as prediction describes peoples coming to illuminated Zion.",
+            "source_ids": [
+              "i49b_n",
+              "ps72_isa60"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A shared light image has limited identifying force across several passages about the nations.",
+            "source_ids": [
+              "i42_is",
+              "i427_i",
+              "ps72_isa60"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Acts explicitly uses a scriptural mission mandate. The language of the proclamation therefore cannot serve as an independent match to that tradition.",
+            "source_ids": [
+              "ps16_acts13",
+              "i49b_n",
+              "i49b_tab"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-231 already counts the same outreach through a closely related passage.",
+            "source_ids": [
+              "messianic",
+              "i427_i",
+              "i49b_n"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 42",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+42&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 60",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+60&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 13",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+13&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 26",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+26&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 15",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "God’s glory rises over a city. Nations approach its light and kings come to its brightness. In Paul’s defence before Agrippa, the Messiah suffers, rises and announces light to Israel and the Gentiles.",
+      "literary_historical_context": "Isaiah supplies clues to the addressee. Her children return from abroad, foreigners rebuild her walls, and verse 14 names her Zion. The nations bring resources into a city recovering from devastation. Verse 19 identifies the Lord as her enduring light.",
+      "original_language": "The Hebrew commands qûmî and ʾôrî address a feminine singular listener. The image of a mother gathering her children explains that grammar. In verse 3 the nations move towards her light. Acts makes the Messiah the herald who announces light to two audiences.",
+      "interpretation": "The comparison turns on direction and agency. A city illuminated by God can draw outsiders. A messenger can carry a proclamation out to them. These images can belong to a larger story without describing the same event.",
+      "empirical_verification": "Paul’s account of his ministry in Romans 15 supports substantial outreach among Gentiles. Acts 26:18 gives Paul himself a commission to turn people from darkness to light. Neither report documents the arrival of kings and the dispersed children of Zion at a restored city.",
+      "logical_analysis": "Acts 26:22 appeals broadly to Moses and the prophets. It does not name Isaiah 60. Isaiah 49:6 gives a servant the light-bearing role and Acts 13:47 explicitly invokes that passage for the missionaries. That makes MP-231 especially important when weighing this entry.",
+      "counterargument": "On a shared mission reading, the Messiah’s followers carry his light, drawing nations to the God of Israel. A spiritual gathering could begin before the city’s full restoration. The international reach of the movement supports that proposal, though it leaves the identification of the illuminated city with the Messiah’s work dependent on the wider reading.",
+      "conclusion": "The Gentile mission is historically credible. Isaiah’s vision centres on Zion receiving glory and drawing peoples. The cited speech does not demonstrate that this restoration occurred through Jesus.",
+      "key_findings": [
+        "Zion receives the light and attracts the nations.",
+        "Acts distinguishes the Messiah’s proclamation from Paul’s commission.",
+        "Isaiah 49 supplies a closer servant parallel."
+      ],
+      "open_questions": [
+        "What would show that Gentile outreach fulfilled the city’s restoration as described in Isaiah 60?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps72_isa60",
+        "i2_scroll",
+        "i60_h",
+        "i60_z",
+        "i11_rm",
+        "i49b_n",
+        "i42_is",
+        "i427_i",
+        "ps16_acts13",
+        "i49b_tab",
+        "i49b_ly"
+      ]
+    },
+    "related_claims": [
+      "MP-217",
+      "MP-231",
+      "MP-232",
+      "MP-283",
+      "MP-286",
+      "MP-288"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-288",
     "source_group": "messianic",
     "source_number": 288,
-    "title": "God's Spirit rests on Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: God's Spirit rests on Jesus.",
+    "title": "God’s Spirit rests on Jesus",
+    "source_claim_summary": "The catalogue treats the anointed speaker of Isaiah 61:1 as a prediction of the Spirit descending on Jesus at his baptism in Matthew 3.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -51764,23 +51908,176 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+3%3A16-17&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The speaker describes an anointing already received. A projected future speaker is possible within the restoration vision.",
+            "source_ids": [
+              "i61_h",
+              "i61_voice"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The commission predates the baptism accounts.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The task is detailed, but baptism, the dove and the recipient’s name are absent.",
+            "source_ids": [
+              "i61_h",
+              "ps45_mt3"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The descent of God’s Spirit cannot be tested by confirming the water baptism.",
+            "source_ids": [
+              "ps45_mt3"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The narratives attest a vision. The supernatural anointing remains beyond independent confirmation.",
+            "source_ids": [
+              "ps78_mark1",
+              "ps45_mt3"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Spirit empowerment fits closely. The particular identification depends on reading Matthew alongside Luke and Acts.",
+            "source_ids": [
+              "ps45_mt3",
+              "ps45_luke4",
+              "ps38_acts"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The Spirit equips several types of leaders in Israel’s traditions. The baptism details that would narrow the match are unspecified.",
+            "source_ids": [
+              "i61_voice",
+              "i42_is"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew uses Isaiah 42 explicitly elsewhere. The baptism scene alone cannot establish direct reliance on Isaiah 61 or independent confirmation of its application.",
+            "source_ids": [
+              "i42_mt",
+              "ps45_mt3"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-115 and MP-191 already use the baptism to argue for anointing. The next entries share the commission.",
+            "source_ids": [
+              "messianic",
+              "ps45_mt3",
+              "i61_h"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 42",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+42&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 60",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+60&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 61",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+61&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 1",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+1&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 3",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+3&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 12",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+12&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 4",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+4&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 10",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+10&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah’s speaker credits God’s Spirit and anointing for a commission to bring good news. Matthew describes Jesus seeing the Spirit descend like a dove after baptism. A voice identifies him as the beloved Son.",
+      "literary_historical_context": "The speaker steps into a vision of Zion’s renewal. The work includes comforting mourners and announcing release, followed by the rebuilding of ruined places. A prophetic herald fits the speaking role. The combination of anointing, leadership and restoration also allows a royal interpretation.",
+      "original_language": "Hebrew māšaḥ is a verb describing what God has done to the speaker. It shares a root with the noun meaning anointed one. The verb itself supplies neither a royal title nor a future date. Matthew describes descent of the Spirit. Acts 10:38 supplies the explicit language of anointing Jesus with the Spirit.",
+      "interpretation": "The question is how to recognise this particular commission. Isaiah 42:1 also joins divine approval with the gift of the Spirit. Matthew quotes that servant passage in chapter 12. The baptism language therefore has a strong parallel within Matthew’s own use of Isaiah beyond chapter 61.",
+      "empirical_verification": "Mark 1 and Matthew 3 both place the scene at baptism and report the vision from Jesus’ perspective. Even a well-attested baptism would not establish what the Spirit did. The narratives give no separate account by a bystander identifying Isaiah 61 as the meaning of the event.",
+      "logical_analysis": "A dove and a heavenly voice make Matthew’s scene memorable. Isaiah 61 specifies neither. The predictive comparison rests on the broader combination of Spirit and mission that the next three entries unpack.",
+      "counterargument": "The strongest Christian case spans several scenes. Acts 10:37–38 places anointing in the account of the ministry following John’s baptism, and Luke 4 applies the speaker’s commission to Jesus. Together these make the identification intelligible. Their agreement on a theological interpretation cannot independently verify the divine act.",
+      "conclusion": "Matthew depicts the expected feature of Spirit empowerment. The claim that Isaiah forecast this particular recipient and event remains unverified.",
+      "key_findings": [
+        "The speaker reports an existing commission.",
+        "Acts makes the link between Spirit and anointing explicit.",
+        "Other servant and royal texts also inform the baptism reading."
+      ],
+      "open_questions": [
+        "What identifies the baptism specifically with this commission rather than another Spirit tradition?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i61_h",
+        "i61_voice",
+        "i2_scroll",
+        "ps45_mt3",
+        "ps78_mark1",
+        "ps45_luke4",
+        "ps38_acts",
+        "i42_is",
+        "i42_mt",
+        "ps72_isa60",
+        "p147_i"
+      ]
+    },
+    "related_claims": [
+      "MP-115",
+      "MP-191",
+      "MP-213",
+      "MP-289",
+      "MP-290",
+      "MP-291"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-289",
     "source_group": "messianic",
     "source_number": 289,
-    "title": "Jesus announces glad tidings",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus announces glad tidings.",
+    "title": "Jesus proclaims good news to the poor",
+    "source_claim_summary": "The catalogue identifies Jesus as the anointed herald of Isaiah 61:1 on the basis of his reading and declaration of fulfilment at Nazareth.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -51794,23 +52091,183 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+4%3A16-21&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "potential_self_fulfilment",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The commission is voiced in the first person. Earlier Jewish reception supports an expected restoration without resolving the original speaker’s time.",
+            "source_ids": [
+              "i61_h",
+              "i35_collins",
+              "i35_bas"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah and the relevant Jewish reception precede Luke.",
+            "source_ids": [
+              "i2_scroll",
+              "i35_iaa",
+              "i35_collins"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The task and audience are identifiable. The wording leaves room for more than one herald.",
+            "source_ids": [
+              "i61_h",
+              "i61_voice"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "Whether the proposed person preached and addressed disadvantaged people is a historical question.",
+            "source_ids": [
+              "i35_mt11",
+              "i35_lk7"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The general activity has support beyond the Nazareth scene, even though the exact reading remains less secure.",
+            "source_ids": [
+              "ps78_mark1",
+              "i35_mt11",
+              "i35_lk7"
+            ]
+          },
+          "F2": {
+            "status": "satisfied",
+            "reason": "At the level of the listed task, the proclamation and its intended audience agree directly. This judgment does not extend to every promise in the chapter.",
+            "source_ids": [
+              "p147_i",
+              "ps45_luke4",
+              "i35_lk7"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A preacher familiar with Isaiah could adopt the stated mission deliberately.",
+            "source_ids": [
+              "ps45_luke4"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The narrative stages a reading of the very scripture being tested and applies it explicitly.",
+            "source_ids": [
+              "ps45_luke4",
+              "i61_net"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The herald’s anointing, message, release and year of favour belong to one commission in MP-288–291.",
+            "source_ids": [
+              "messianic",
+              "i61_h"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 58",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+58&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 61",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+61&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 1",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+1&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 6",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+6&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 11",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+11&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 4",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+4&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 7",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+7&version=NRSVUE"
+        }
+      ],
+      "text_summary": "In Luke, Jesus reads about a Spirit-led mission to poor and captive people. He then declares the scripture fulfilled that day in the hearing of those present. That is an unusually explicit claim of fulfilment.",
+      "literary_historical_context": "The herald addresses a community mourning Zion’s losses. Luke places the synagogue scene near the beginning of the ministry. On the common reading that Luke reworked Mark 6, the hometown rejection now previews the ministry as a whole. Mark reports teaching and offence there without specifying this reading.",
+      "original_language": "The Hebrew ʿănāwîm can describe humble or afflicted people. Greek Isaiah uses ptōchoi, poor people. Luke follows Greek Isaiah in mentioning sight for the blind and also draws on Isaiah 58:6 for release of the oppressed. Some manuscripts add healing the brokenhearted, a clause present in Greek Isaiah 61. The shorter reading is preferred in the NET notes.",
+      "interpretation": "The words about fulfilment give the act of speaking real weight. Announcing good news is itself part of the commission. A person can fulfil that task by addressing the intended audience even while the promised restoration remains incomplete.",
+      "empirical_verification": "Mark 1 supports Jesus’ public proclamation more generally. The reply to John’s messengers in Matthew 11 and Luke 7 specifically includes good news for the poor. These related traditions strengthen the ministry comparison without providing separate transcripts of the Nazareth reading.",
+      "logical_analysis": "Someone who knows a commission can deliberately undertake it. That makes performance plausible while weakening its value as a test of foreknowledge. The combined reading shows how Luke presents the mission. It cannot tell us whether Jesus, an earlier tradition or Luke first joined the passages.",
+      "counterargument": "The Qumran text 4Q521 also associates good news for the poor with extraordinary restoration in a messianic setting. The Lord’s agency and the role of an anointed figure require care. This is substantial evidence that such expectations existed before Luke, even though it leaves the herald’s identity open.",
+      "conclusion": "Public proclamation to the disadvantaged is a credible partial match. Luke explicitly claims fulfilment, and an earlier Jewish parallel supports the expectation. Those points leave the precise synagogue speech and a uniquely predictive identification unresolved.",
+      "key_findings": [
+        "Luke explicitly claims present fulfilment.",
+        "The reading combines material from Isaiah 61 and 58.",
+        "A Jewish restoration tradition already connected good news for the poor with extraordinary works."
+      ],
+      "open_questions": [
+        "How much of the proclamation can be established independently of Luke’s account of the synagogue reading?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i61_h",
+        "i35_collins",
+        "i35_bas",
+        "i2_scroll",
+        "i35_iaa",
+        "i61_voice",
+        "i35_mt11",
+        "i35_lk7",
+        "ps78_mark1",
+        "p147_i",
+        "ps45_luke4",
+        "i61_net",
+        "p147_j",
+        "i61_g",
+        "i61_g58",
+        "p147_net",
+        "s53_lk",
+        "is182_mark6",
+        "i35_evans"
+      ]
+    },
+    "related_claims": [
+      "MP-163",
+      "MP-208",
+      "MP-240",
+      "MP-288",
+      "MP-290",
+      "MP-291"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-290",
     "source_group": "messianic",
     "source_number": 290,
-    "title": "Jesus liberates people from slavery to sin",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus liberates people from slavery to sin.",
+    "title": "Jesus frees people from slavery to sin",
+    "source_claim_summary": "The catalogue interprets the captives in Isaiah 61:1 as people enslaved to sin and cites the Son’s offer of freedom in John 8.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -51824,23 +52281,161 @@
         "url": "https://www.biblegateway.com/passage/?search=John+8%3A31-36&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "semantic_equivocation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The herald announces release as a commissioned task. Its application to a future liberation from sin remains open.",
+            "source_ids": [
+              "i61_h",
+              "i61_11q"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The wording of Isaiah predates John’s account.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Captivity is explicit but sin as the master and the Son as liberator enter through the proposed fulfilment.",
+            "source_ids": [
+              "i61_h",
+              "i49b_j"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Changes of conduct could be observed. The text gives no independent diagnostic for release from sin by the Son.",
+            "source_ids": [
+              "i49b_j"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John describes the offer without documenting a beneficiary’s enduring change or its cause.",
+            "source_ids": [
+              "i49b_j"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The freedom theme is substantial and has a Jewish moral parallel. The two texts differ over the stated bondage and the herald’s role.",
+            "source_ids": [
+              "i61_h",
+              "i49b_j",
+              "i61_11q"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Freedom is a broad image and its application to wrongdoing was available in another Jewish tradition.",
+            "source_ids": [
+              "i61_11study",
+              "i49b_j"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John does not explicitly cite this oracle. Shared imagery establishes neither direct dependence nor independent verification of the result.",
+            "source_ids": [
+              "i61_g",
+              "i49b_j"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The release belongs to the same proclamation already counted in MP-289 and dated to a time of favour in MP-291.",
+            "source_ids": [
+              "messianic",
+              "i61_h"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Leviticus 25",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+25&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 58",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+58&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 61",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+61&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 4",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+4&version=NRSVUE"
+        },
+        {
+          "reference": "John 8",
+          "url": "https://www.biblegateway.com/passage/?search=John+8&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah’s speaker announces liberty to captives. In John, a dispute about Abrahamic descent and freedom leads Jesus to identify wrongdoing as a form of slavery and the Son as the one who can set people free.",
+      "literary_historical_context": "Zion’s mourners and ruined towns give captivity a public setting. Leviticus 25:10 connects release with a return to family and property. Isaiah 58:6 imagines the breaking of oppressive bonds. These associations give release a social dimension even if the image also carries moral meaning.",
+      "original_language": "Hebrew dərôr is the liberty proclaimed in Isaiah 61 and Leviticus 25. Greek Isaiah uses aphesis, release. John builds his case with the language of a slave, a son and setting free. Verse 34 explicitly introduces sin as the master. Isaiah 61:1 leaves the captor unnamed.",
+      "interpretation": "John’s household analogy matters. The son has a lasting place in the house that a slave lacks. His authority to grant freedom answers the appeal to ancestry. John supplies a rationale for the liberator’s authority that is absent from the announcement in Isaiah.",
+      "empirical_verification": "The dialogue records a promise and a description of discipleship. It gives no case history by which to assess the lasting release of a particular person. A change in behaviour might be observed without determining whether the Son removed sin’s mastery.",
+      "logical_analysis": "The catalogue changes both the object and the task. Captivity becomes bondage to sin, and announcing release becomes effecting it. A herald can announce an amnesty granted by someone else. Evidence for the announcement alone cannot establish that the speaker personally secured freedom.",
+      "counterargument": "A Jewish precedent makes the moral reading more than a modern analogy. The fragmentary 11Q13 from Qumran interprets Jubilee release in connection with the burden of iniquities and Melchizedek. Details depend on reconstruction. This supports a link between liberty and wrongdoing without proving that John drew on the scroll or that Isaiah uniquely foresaw Jesus.",
+      "conclusion": "John clearly teaches freedom from sin. An earlier Jewish interpretation supports that kind of extension of release language. Neither the identity of the liberator nor the claimed effect follows from the cited announcement alone.",
+      "key_findings": [
+        "Isaiah’s herald announces liberty.",
+        "John explicitly names sin as the enslaving power.",
+        "11Q13 connects release and iniquity in a different Jewish interpretation."
+      ],
+      "open_questions": [
+        "What evidence would distinguish release from captivity, forgiveness of guilt and freedom from continuing sin?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i61_h",
+        "i61_11q",
+        "i2_scroll",
+        "i49b_j",
+        "i61_11study",
+        "i61_g",
+        "i61_lev",
+        "p147_i",
+        "p147_j",
+        "ps45_luke4"
+      ]
+    },
+    "related_claims": [
+      "MP-163",
+      "MP-219",
+      "MP-279",
+      "MP-288",
+      "MP-289",
+      "MP-291"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-291",
     "source_group": "messianic",
     "source_number": 291,
-    "title": "Jesus announces an era of divine favour",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus announces an era of divine favour.",
+    "title": "Jesus proclaims a time of divine favour",
+    "source_claim_summary": "The catalogue treats the year of favour in Isaiah 61:1–2 as a period of grace announced by Jesus and cites Galatians 4:4–5.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -51854,16 +52449,150 @@
         "url": "https://www.biblegateway.com/passage/?search=Galatians+4%3A4-5&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "unestablished_eschatological_timing",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The herald announces favour, but the speaker’s own historical horizon and the proposed later era must be distinguished.",
+            "source_ids": [
+              "i61_h",
+              "i61_voice"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah’s announcement predates Paul and Luke.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The proclamation is identifiable. No starting date, duration of a symbolic era or gap before vengeance is specified.",
+            "source_ids": [
+              "i61_h",
+              "i61_lev"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A public announcement is testable in principle. An era of divine favour without independent boundaries is harder to test.",
+            "source_ids": [
+              "ps45_luke4",
+              "i49x_g4"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke reports the proclamation. Paul’s account of redemption supplies no independent testimony to the synagogue wording.",
+            "source_ids": [
+              "ps45_luke4",
+              "mp_gal"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Luke closely matches the speech act. The catalogue’s cited verses concern sending and adoption, leaving the proposed period undefined.",
+            "source_ids": [
+              "mp_gal",
+              "ps45_luke4",
+              "i61_g"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A herald reading an existing promise of favour can reproduce its content deliberately.",
+            "source_ids": [
+              "ps45_luke4"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The account that supplies the closest match explicitly quotes Isaiah. Paul gives no separate report of the proclamation.",
+            "source_ids": [
+              "ps45_luke4",
+              "mp_gal"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same reading and the same commission underlie MP-289 and MP-291.",
+            "source_ids": [
+              "messianic",
+              "i61_h",
+              "ps45_luke4"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Leviticus 25",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+25&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 61",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+61&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 4",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+4&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 4",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+4&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah’s herald announces divine favour alongside a day of vengeance and comfort for mourners. Paul describes God sending the Son at the appointed time to redeem those under the law and bring them into the family as children.",
+      "literary_historical_context": "The year evokes the Jubilee’s public restoration of household and property. In Isaiah, relief for Zion’s mourners and judgment belong to the same announcement. In Galatians, the preceding comparison concerns a minor who remains under guardians until the date set by a father.",
+      "original_language": "Hebrew šənat rāṣôn describes a year of favour. The Greek wording in Isaiah 61:2 and Luke 4:19 uses a year acceptable to the Lord. Paul’s plērōma tou chronou means the fullness of time. His expression marks when the sending occurs without specifying a year or the length of an era.",
+      "interpretation": "Paul tells readers what God did and why. He gives no speech by Jesus in these verses. Luke 4:19–21 supplies precisely the act the catalogue needs. Jesus announces favour in the synagogue and applies the reading to the present.",
+      "empirical_verification": "Luke supports a tradition of proclamation. Galatians supplies earlier Christian testimony to the significance of the Son’s coming, but does not independently report what Jesus said at Nazareth. Neither source supplies dates for a distinct age of grace.",
+      "logical_analysis": "Luke’s reading ends with favour before Isaiah’s reference to vengeance. The stopping point can signal emphasis on the present offer of release. It cannot alone establish a timetable separating two advents. Nor does an excerpt imply rejection of the rest of Isaiah’s message.",
+      "counterargument": "A Christian reading can see Paul’s transition from minority to adoption as the reality proclaimed in Luke. A symbolic period also has Jewish precedent in the Jubilee interpretation of 11Q13, where favour and judgment remain associated. Such readings need no literal twelve-month ministry. The proposed duration and division of events still require separate support.",
+      "conclusion": "Galatians supports a decisive moment of redemption without reporting the claimed proclamation. Luke provides a partial match for that proclamation. A distinct historical era with defined limits remains unestablished.",
+      "key_findings": [
+        "The catalogue cites Paul’s account of sending and adoption.",
+        "Luke supplies the actual proclamation within its narrative.",
+        "The endpoint of the reading supplies no interval before judgment."
+      ],
+      "open_questions": [
+        "What independent grounds would establish a chronological break between favour and judgment?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i61_h",
+        "i61_voice",
+        "i2_scroll",
+        "i61_lev",
+        "ps45_luke4",
+        "i49x_g4",
+        "mp_gal",
+        "i61_g",
+        "i61_11year",
+        "p147_i",
+        "i61_net"
+      ]
+    },
+    "related_claims": [
+      "MP-288",
+      "MP-289",
+      "MP-290"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-292",
