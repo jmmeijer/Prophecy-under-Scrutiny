@@ -53159,8 +53159,8 @@
     "id": "MP-295",
     "source_group": "messianic",
     "source_number": 295,
-    "title": "Jesus' virginal conception",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' virginal conception.",
+    "title": "Does Jeremiah’s new thing predict a virgin birth?",
+    "source_claim_summary": "The catalogue reads the woman surrounding a man in Jeremiah 31:22 as a prediction of Mary conceiving Jesus without a human father. It cites Matthew 1:18–20.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -53174,23 +53174,157 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A18-20&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The passage anticipates restoration. The image may describe the promised reversal or illustrate it without forecasting a separate birth.",
+            "source_ids": [
+              "jer31_n",
+              "jer31_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Jeremiah’s return oracle predates Matthew. The Greek version attests the context but differs at this line, so it cannot confirm the exact Hebrew wording.",
+            "source_ids": [
+              "jer_pre",
+              "jer31_g",
+              "jer31_h"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Neither conception nor the absence of a human father is specified. The preceding virgin language addresses Israel.",
+            "source_ids": [
+              "jer31_h",
+              "jer31_net"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Even an observed pregnancy would not distinguish the proposed reading from ordinary gestation. No distinguishing condition appears in the oracle.",
+            "source_ids": [
+              "jer31_h",
+              "jer31_gill"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew and Luke attest the belief. Their accounts do not independently establish the supernatural origin of the pregnancy.",
+            "source_ids": [
+              "mp_matt_birth",
+              "mp_luke_birth"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The defining feature of Matthew’s account is missing even if surrounding is taken to describe pregnancy.",
+            "source_ids": [
+              "jer31_h",
+              "mp_matt_birth"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Virginal conception would be highly distinctive. The image used for comparison also fits ordinary pregnancy on the proposed womb reading.",
+            "source_ids": [
+              "jer31_gill",
+              "jer31_h"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew explicitly draws on Isaiah. No citation shows that Jeremiah shaped this scene, and silence about Jeremiah cannot verify the event independently.",
+            "source_ids": [
+              "i7_seven",
+              "mp_matt_birth"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-001 and MP-173 already assess the same conception. This entry adds no new evidence for its occurrence.",
+            "source_ids": [
+              "messianic",
+              "mp_matt_birth",
+              "mp_luke_birth"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Jeremiah 31",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+31&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 7",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+7&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+1&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+1&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Jeremiah calls Israel home and describes something new involving a woman and a man. Matthew reports Mary’s pregnancy before she and Joseph live together. In a dream Joseph learns that the conception is from the Holy Spirit.",
+      "literary_historical_context": "Rachel mourns her children, Ephraim expresses regret and God answers with compassion. Verse 21 tells the returning community to mark the road back to its towns. The address to virgin Israel continues as a question to a wandering daughter. Verse 23 returns to the restoration of Judah. This sequence gives the female imagery a national setting.",
+      "original_language": "Verse 21 calls Israel bĕtûlat yiśrāʾēl. Verse 22 uses a different word, nĕqēbâ, meaning female, and geber, a man. The verb tĕsôbēb evokes going around or surrounding. Its force here is disputed. In the linked Hebrew edition these are verses 20–21. Greek Jeremiah 38:22 instead speaks of deliverance for a new planting. It offers no equivalent image of a woman surrounding a man.",
+      "interpretation": "Rashi’s courtship reading pictures the woman taking the initiative, a fitting reversal for a daughter reluctant to return. The NET translators suggest protection, with the woman shielding a man. Both interpretations supply a social setting for an obscure image. Neither needs to be certain to test whether the wording specifies conception.",
+      "empirical_verification": "Matthew 1:18–25 and Luke 1:26–38 give clear evidence that Christians told of a conception without a human father. The accounts attribute knowledge of its cause to revelation. They provide no independent way to verify that cause. Matthew’s own fulfilment quotation in 1:22–23 points to Isaiah 7:14. He gives no indication there that he is interpreting Jeremiah 31.",
+      "logical_analysis": "Grant the proposed image of a womb surrounding a male child. That describes gestation whether conception involved a human father or not. To reach the catalogue’s claim one must also decide that the novelty lies in how the pregnancy began. The line supplies no such distinction.",
+      "counterargument": "John Gill argues that ordinary pregnancy would hardly merit language of divine creation and novelty. He takes the man to be the mighty Messiah enclosed in a virgin’s womb. This explains why a Christian reader might seek an exceptional conception. Yet the call for Israel to reverse course already gives novelty a possible setting, and the verse never identifies the man as the Messiah.",
+      "conclusion": "The precise image remains disputed. Even the womb interpretation leaves the manner of conception open. Matthew supplies the detail that would have made the prediction distinctive.",
+      "key_findings": [
+        "Virgin Israel is the addressee in the preceding verse.",
+        "The disputed clause uses a general term for a female.",
+        "An image of pregnancy alone cannot distinguish virginal conception."
+      ],
+      "open_questions": [
+        "What in the clause would exclude ordinary conception if the woman surrounding a man were understood as a pregnancy?"
+      ],
+      "source_ids": [
+        "messianic",
+        "jer31_n",
+        "jer31_net",
+        "jer_pre",
+        "jer31_g",
+        "jer31_h",
+        "jer31_gill",
+        "mp_matt_birth",
+        "mp_luke_birth",
+        "i7_seven",
+        "jer31_rashi"
+      ]
+    },
+    "related_claims": [
+      "MP-001",
+      "MP-173"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-296",
     "source_group": "messianic",
     "source_number": 296,
-    "title": "New covenant identified with Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: New covenant identified with Jesus.",
+    "title": "Is the Messiah himself Jeremiah’s new covenant?",
+    "source_claim_summary": "The catalogue claims that the Messiah would be the new covenant. It cites Jesus’ words about his blood at the meal in Matthew 26:28. The distinction between embodying a covenant and mediating it matters for this claim.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -53204,16 +53338,183 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A28&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "semantic_equivocation",
+        "selective_correspondence",
+        "textual_variant"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The future making of a new covenant is explicit.",
+            "source_ids": [
+              "jer31_n",
+              "jer31_g"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Both Hebrew and Greek Jeremiah preserve the promise to Israel and Judah before the Christian application.",
+            "source_ids": [
+              "jer_pre",
+              "jer31_h",
+              "jer31_g"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Parties and effects are specified. The catalogue’s identification of a person with the covenant is absent from the oracle.",
+            "source_ids": [
+              "jer31_n",
+              "jer31_riem"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "The extent of knowledge among an identifiable people is open to inquiry. Forgiveness and an unspecified future completion are harder to test.",
+            "source_ids": [
+              "jer31_n",
+              "jer31_patton"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Paul attests the early practice and its new covenant interpretation. This judgment concerns the meal tradition, not its divine efficacy.",
+            "source_ids": [
+              "mp_mel_cor"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Forgiveness and covenant language correspond closely. Mediation is explicit in Hebrews, while personal embodiment needs the additional servant reading.",
+            "source_ids": [
+              "jer31_n",
+              "levbatch_mt26",
+              "mp154_heb8",
+              "i42_is"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "The combination of internal instruction, shared knowledge and forgiveness is specific. A covenant rite alone does not establish that combination.",
+            "source_ids": [
+              "jer31_n",
+              "mp_mel_ex",
+              "mp_mel_cor"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Hebrews explicitly reasons from Jeremiah, and Matthew uses established covenant language. Their theological interpretations cannot independently confirm the predicted effects.",
+            "source_ids": [
+              "mp154_heb8",
+              "mp_mel_ex",
+              "levbatch_mt26"
+            ]
+          },
+          "E3": {
+            "status": "uncertain",
+            "reason": "The promised relationship adds a distinct question, although the meal and sacrificial interpretation recur in MP-010 and MP-036–037.",
+            "source_ids": [
+              "messianic",
+              "mp_mel_cor",
+              "levbatch_mt26"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Jeremiah 31",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+31&version=NRSVUE"
+        },
+        {
+          "reference": "Exodus 24",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+24&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 42",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+42&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 11",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+11&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 8",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+8&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 9",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+9&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 10",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+10&version=NRSVUE"
+        }
+      ],
+      "text_summary": "God promises to make a new covenant with the houses of Israel and Judah. Matthew connects Jesus’ blood with covenant and forgiveness. Hebrews quotes Jeremiah at length and describes Jesus as the mediator.",
+      "literary_historical_context": "Jeremiah 31 gathers scattered people back to their land. Verses 31–34 contrast the coming covenant with the one broken after the exodus. God will place instruction within the people, all will know God from least to greatest, and God will forgive wrongdoing. The following appeal to the order of creation underlines Israel’s continuing place in the promise.",
+      "original_language": "In the Hebrew expression bĕrît ḥădāšâ, new modifies covenant. God makes it with named communities. The Greek version preserves both houses in Jeremiah 38:31. In Matthew 26:28 many witnesses include kainēs, new. The NET editors prefer the shorter wording and suggest influence from Luke 22:20. Both forms connect the blood with the covenant.",
+      "interpretation": "The wording about covenant blood recalls Moses in Exodus 24:8. Matthew’s addition of forgiveness makes Jeremiah 31:34 an important parallel. Paul’s account in 1 Corinthians 11:25 explicitly associates the cup with the new covenant established in Jesus’ blood. Hebrews 8:6–12 quotes the promise after identifying the mediator, a role it makes explicit again in 9:15.",
+      "empirical_verification": "Paul documents an early community practice and its interpretation. That evidence is stronger for the existence of the rite than for the divine forgiveness it signifies. Jeremiah’s knowledge claim concerns everyone within the covenant community. The continued existence of teachers would be a poor test by itself. Verse 34 specifies the need to urge fellow members to know God.",
+      "logical_analysis": "A mediator can bring a relationship into effect without being identical to that relationship. Even if the catalogue means that Jesus embodies the covenant, identifying its members and assessing its effects remain separate tasks. Defining the members solely as those who already know God would make universal knowledge true by definition.",
+      "counterargument": "Isaiah 42:6 and 49:8 offer a strong basis for speaking of a person as a covenant for a people. Read together with Hebrews 10:14–18, a Christian can understand Jesus as embodying the promise through his self-offering. Matthew Patton also distinguishes a present beginning from future completion. This explains why some effects might still be awaited. It requires a link between Isaiah’s servant and Jeremiah’s covenant and leaves completion to be assessed separately.",
+      "conclusion": "Jeremiah explicitly promises a new covenant. The New Testament makes a substantial case for Jesus as its mediator. The stronger identification of the Messiah with the covenant comes from reading several texts together. The cited meal saying alone establishes neither that prediction nor the full outcome for Israel and Judah.",
+      "key_findings": [
+        "Jeremiah identifies God and the two houses as parties.",
+        "The new covenant connection survives the variant in Matthew.",
+        "Hebrews calls Jesus mediator while quoting Jeremiah’s promise."
+      ],
+      "open_questions": [
+        "How can the covenant community be identified independently of the promise that all its members will know God?"
+      ],
+      "source_ids": [
+        "messianic",
+        "jer31_n",
+        "jer31_g",
+        "jer_pre",
+        "jer31_h",
+        "jer31_riem",
+        "jer31_patton",
+        "mp_mel_cor",
+        "levbatch_mt26",
+        "mp154_heb8",
+        "i42_is",
+        "mp_mel_ex",
+        "jer31_mtnet",
+        "pass_heb9",
+        "levbatch_heb10",
+        "i427_i",
+        "s5312_meal"
+      ]
+    },
+    "related_claims": [
+      "MP-010",
+      "MP-036",
+      "MP-037",
+      "MP-154",
+      "MP-217",
+      "MP-229"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-297",

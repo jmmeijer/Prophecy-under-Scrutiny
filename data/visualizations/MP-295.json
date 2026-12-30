@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-295",
+  "figures": [
+    {
+      "id": "mp295-jeremiah-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "What could the new thing mean?",
+      "caption": "These are competing interpretations. The last row tests what follows even if the pregnancy reading is granted.",
+      "description": "Courtship and protection explain the image as a reversal of roles. Gill reads it as pregnancy. The image of carrying a child does not specify how conception occurred.",
+      "source_ids": [
+        "jer31_rashi",
+        "jer31_net",
+        "jer31_gill",
+        "jer31_h",
+        "mp_matt_birth"
+      ],
+      "columns": [
+        "Reading",
+        "What happens?",
+        "What explains the novelty?"
+      ],
+      "rows": [
+        [
+          "Courtship · Rashi",
+          "A woman seeks out a man.",
+          "She takes the initiative, like Israel turning back."
+        ],
+        [
+          "Protection · NET",
+          "A woman shields a man.",
+          "The expected roles of protector and protected are reversed."
+        ],
+        [
+          "Pregnancy · Gill",
+          "A woman carries the Messiah.",
+          "Gill locates the miracle in conception without a human father."
+        ],
+        [
+          "Test of Gill’s reading",
+          "An ordinary pregnancy also involves carrying a child.",
+          "The image alone cannot identify the cause of conception."
+        ]
+      ]
+    }
+  ]
+}

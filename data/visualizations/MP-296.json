@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-296",
+  "figures": [
+    {
+      "id": "mp296-jeremiah-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Who makes the covenant, and what role does Jesus play?",
+      "caption": "Read the subjects and verbs together. The catalogue’s proposal that a person embodies the covenant draws its closest parallel from Isaiah.",
+      "description": "Jeremiah names the parties, Matthew connects blood and forgiveness, Paul identifies the cup with the new covenant, and Hebrews names a mediator. Isaiah offers a separate servant analogy.",
+      "source_ids": [
+        "jer31_n",
+        "mp_mel_ex",
+        "levbatch_mt26",
+        "jer31_mtnet",
+        "mp_mel_cor",
+        "mp154_heb8",
+        "pass_heb9",
+        "i42_is",
+        "i427_i"
+      ],
+      "columns": [
+        "Passage",
+        "Who or what?",
+        "Role in the text"
+      ],
+      "rows": [
+        [
+          "Jeremiah 31:31–34",
+          "God, Israel and Judah",
+          "God makes the covenant with the two houses."
+        ],
+        [
+          "Exodus 24:8",
+          "Moses and the blood",
+          "Moses applies blood to the people to mark the covenant."
+        ],
+        [
+          "Matthew 26:28",
+          "Jesus’ blood",
+          "The blood is poured out for forgiveness. Manuscripts differ over the word ‘new’."
+        ],
+        [
+          "1 Corinthians 11:25",
+          "The cup",
+          "The cup represents the new covenant in Jesus’ blood."
+        ],
+        [
+          "Hebrews 8:6–12 and 9:15",
+          "Jesus",
+          "He mediates the covenant that Jeremiah describes."
+        ],
+        [
+          "Isaiah 42:6 and 49:8",
+          "The servant",
+          "God gives a person as a covenant for the people. Connecting this role to Jeremiah requires interpretation."
+        ]
+      ]
+    }
+  ]
+}
