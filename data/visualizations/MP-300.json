@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-300",
+  "figures": [
+    {
+      "id": "mp300-stone-targets",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "What does the stone do in each passage?",
+      "caption": "Matthew quotes the first passage directly. The other two offer possible echoes. The target changes with the image.",
+      "description": "A rejected stone becomes foundational, people stumble, and kingdoms are shattered. Matthew places a warning beside the quotation from the psalm.",
+      "source_ids": [
+        "ps7217_ps118",
+        "i7_eight",
+        "d2_text",
+        "ps118_mt",
+        "d2_lanier"
+      ],
+      "columns": [
+        "Passage",
+        "Image",
+        "Outcome"
+      ],
+      "rows": [
+        [
+          "Psalm 118:22–23",
+          "Builders discard a stone.",
+          "It takes the place of honour."
+        ],
+        [
+          "Isaiah 8:14–15",
+          "People stumble over a stone.",
+          "Many fall and are broken."
+        ],
+        [
+          "Daniel 2:34–35, 44–45",
+          "A stone strikes the statue’s feet.",
+          "The kingdoms give way to a lasting kingdom."
+        ],
+        [
+          "Matthew 21:42–45",
+          "People fall on a stone or it falls on them.",
+          "The leaders hear a warning directed at them."
+        ]
+      ]
+    },
+    {
+      "id": "mp300-four-kingdoms",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "Which empire occupies fourth place?",
+      "caption": "Both readings start with Babylon. Counting Media and Persia separately changes the historical setting of the final blow.",
+      "description": "The Hellenistic reading places the divided kingdom after Alexander. Combining Media and Persia moves Rome into fourth place.",
+      "source_ids": [
+        "d2_us",
+        "d2_chase",
+        "d2_rome"
+      ],
+      "columns": [
+        "Statue",
+        "Hellenistic reading",
+        "Roman reading"
+      ],
+      "rows": [
+        [
+          "Gold",
+          "Babylon",
+          "Babylon"
+        ],
+        [
+          "Silver",
+          "Media",
+          "Medo-Persia"
+        ],
+        [
+          "Bronze",
+          "Persia",
+          "Greece"
+        ],
+        [
+          "Iron and mixed feet",
+          "Greek rule and divided successor kingdoms",
+          "Rome and its divisions"
+        ],
+        [
+          "Test for the claim",
+          "The proposed setting precedes Jesus.",
+          "Jesus lives under Rome. Roman government continues."
+        ]
+      ]
+    }
+  ]
+}
