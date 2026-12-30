@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-284",
+  "figures": [
+    {
+      "id": "mp284-missing-intercessor",
+      "section": "interpretation",
+      "title": "Who steps in when no one intervenes?",
+      "caption": "Follow Isaiah’s response to the crisis, then compare the extra step needed to reach Matthew.",
+      "description": "In Isaiah, the absence of help leads to God’s own victory. Connecting this with Jesus’ acknowledgement of disciples requires identifying Jesus as the agent and recognition as intercession.",
+      "source_ids": [
+        "i59_h",
+        "i59_n",
+        "i59_owens",
+        "i59_mt"
+      ],
+      "type": "argument",
+      "nodes": [
+        {
+          "id": "crisis",
+          "type": "premise",
+          "text": "Isaiah 59:14–15 · Justice fails and those who reject evil become targets."
+        },
+        {
+          "id": "absence",
+          "type": "premise",
+          "text": "Verse 16 · God finds nobody to intervene."
+        },
+        {
+          "id": "response",
+          "type": "conclusion",
+          "text": "Verses 16–18 · God wins victory by his own arm and repays opponents."
+        },
+        {
+          "id": "bridge",
+          "type": "assumption",
+          "text": "The proposed reading identifies Jesus with God’s arm and treats acknowledgement as a form of pleading."
+        },
+        {
+          "id": "saying",
+          "type": "premise",
+          "text": "Matthew 10:32–33 · Jesus promises to acknowledge or deny people before the Father."
+        }
+      ],
+      "edges": [
+        {
+          "from": "crisis",
+          "to": "absence",
+          "type": "supports",
+          "label": "The need for help"
+        },
+        {
+          "from": "absence",
+          "to": "response",
+          "type": "supports",
+          "label": "God acts personally"
+        },
+        {
+          "from": "response",
+          "to": "bridge",
+          "type": "assumes",
+          "label": "Who acts for God?"
+        },
+        {
+          "from": "saying",
+          "to": "bridge",
+          "type": "assumes",
+          "label": "Does recognition amount to pleading?"
+        }
+      ]
+    }
+  ]
+}

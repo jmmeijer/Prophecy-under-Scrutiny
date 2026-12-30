@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-286",
+  "figures": [
+    {
+      "id": "mp286-zion-readings",
+      "section": "original_language",
+      "title": "To Zion, for Zion or from Zion?",
+      "caption": "The preposition changes twice. The shift in who acts happens between Hebrew and Greek Isaiah. Luke is shown separately as the catalogue’s proposed fulfilment.",
+      "description": "In Hebrew the people turn from rebellion. In Greek Isaiah and Romans the deliverer removes ungodliness. Luke describes people awaiting redemption in Jerusalem.",
+      "source_ids": [
+        "i59_h",
+        "i59_g",
+        "i59_rom",
+        "i50x_rom",
+        "ps22_birth_luke"
+      ],
+      "type": "comparison",
+      "columns": [
+        "Passage",
+        "Zion’s role",
+        "Who acts?"
+      ],
+      "rows": [
+        [
+          "Hebrew Isaiah 59:20",
+          "To Zion · destination",
+          "People in Jacob turn from rebellion. The redeemer comes to them."
+        ],
+        [
+          "Greek Isaiah 59:20",
+          "For Zion’s sake · beneficiary",
+          "The deliverer turns ungodliness away from Jacob."
+        ],
+        [
+          "Romans 11:26",
+          "From Zion · point of departure",
+          "The deliverer turns ungodliness away from Jacob."
+        ],
+        [
+          "Luke 2:22–38 · narrative",
+          "Jerusalem · place of presentation",
+          "Anna speaks about Jesus to people awaiting Jerusalem’s redemption."
+        ]
+      ]
+    }
+  ]
+}
