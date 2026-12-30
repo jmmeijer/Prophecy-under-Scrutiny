@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-291",
+  "figures": [
+    {
+      "id": "mp291-isaiah-comparison",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "What does each passage establish?",
+      "caption": "The catalogue cites Galatians. Luke provides the closer comparison for the act of announcing favour.",
+      "description": "Isaiah commissions a herald, Paul describes God sending the Son and Luke depicts Jesus proclaiming favour. None gives a timetable for an interval before judgment.",
+      "source_ids": [
+        "messianic",
+        "i61_h",
+        "mp_gal",
+        "ps45_luke4"
+      ],
+      "columns": [
+        "Passage",
+        "Claim supported",
+        "Question left open"
+      ],
+      "rows": [
+        [
+          "Isaiah 61:1–2",
+          "The herald announces favour and judgment.",
+          "How far apart are they, if at all?"
+        ],
+        [
+          "Galatians 4:4–5",
+          "God sends the Son for redemption and adoption.",
+          "What did Jesus announce?"
+        ],
+        [
+          "Luke 4:19–21",
+          "Jesus announces favour and claims fulfilment.",
+          "How long does the period last?"
+        ]
+      ]
+    }
+  ]
+}

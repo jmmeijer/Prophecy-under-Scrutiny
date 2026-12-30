@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-287",
+  "figures": [
+    {
+      "id": "mp287-isaiah-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Who carries the light, and who moves?",
+      "caption": "Isaiah 60 describes a gathering. Acts describes proclamation and mission. Isaiah 49 helps explain how the two images can be connected.",
+      "description": "Nations approach Zion in Isaiah 60. In Isaiah 49 a servant bears light. In Acts the risen Messiah proclaims light and Paul carries the mission to others.",
+      "source_ids": [
+        "ps72_isa60",
+        "i427_i",
+        "i49b_n",
+        "ps16_acts13"
+      ],
+      "columns": [
+        "Passage",
+        "Role",
+        "Direction"
+      ],
+      "rows": [
+        [
+          "Isaiah 60:1–5",
+          "God shines over Zion.",
+          "Nations and kings approach the city. Her children return."
+        ],
+        [
+          "Isaiah 49:6",
+          "A servant is appointed as light.",
+          "Salvation reaches distant peoples."
+        ],
+        [
+          "Acts 26:22–23",
+          "The risen Messiah proclaims light.",
+          "The message reaches Israel and Gentiles."
+        ],
+        [
+          "Acts 13:46–47 and 26:17–18",
+          "Missionaries apply the servant’s mandate.",
+          "Paul goes to the Gentiles to turn them towards light."
+        ]
+      ]
+    }
+  ]
+}

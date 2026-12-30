@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-289",
+  "figures": [
+    {
+      "id": "mp289-isaiah-comparison",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "What does Jesus read in Luke 4?",
+      "caption": "Read down the sequence in Luke. The comparison identifies textual parallels without deciding who first combined the passages.",
+      "description": "Luke follows Greek Isaiah 61, includes a release clause from Isaiah 58 and ends with favour before Isaiah’s day of vengeance. Manuscripts differ on the brokenhearted.",
+      "source_ids": [
+        "i61_h",
+        "i61_g",
+        "i61_g58",
+        "ps45_luke4",
+        "i61_net",
+        "p147_net"
+      ],
+      "columns": [
+        "Feature",
+        "Isaiah",
+        "Luke 4:18–21"
+      ],
+      "rows": [
+        [
+          "Commission",
+          "61:1 · The Spirit equips a herald.",
+          "Jesus reads the commission in the first person."
+        ],
+        [
+          "Broken hearts",
+          "61:1 · Both Hebrew and Greek include healing or binding up.",
+          "Some manuscripts include this. The NET editors prefer the shorter reading."
+        ],
+        [
+          "Sight",
+          "61:1 · Greek Isaiah explicitly mentions blind people regaining sight.",
+          "The reading follows the Greek wording here."
+        ],
+        [
+          "Oppression",
+          "58:6 · Free those who are oppressed.",
+          "This second passage adds another release clause."
+        ],
+        [
+          "Stopping point",
+          "61:2 · Favour is followed by vengeance and comfort.",
+          "The reading ends after favour. Jesus declares fulfilment that day."
+        ]
+      ]
+    }
+  ]
+}
