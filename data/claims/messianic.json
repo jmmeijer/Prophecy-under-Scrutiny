@@ -49997,7 +49997,7 @@
     "source_group": "messianic",
     "source_number": 277,
     "title": "Jesus counted among wrongdoers",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus counted among wrongdoers.",
+    "source_claim_summary": "The catalogue connects the servant’s classification with offenders to Jesus’ execution beside two men and to his own application of Isaiah in Luke.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -50015,23 +50015,169 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+22%3A37&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "textual_variant",
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The reckoning explains the reward as an accomplished humiliation, though the speaker could be looking ahead to the whole scene.",
+            "source_ids": [
+              "s53_h",
+              "sv_us"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The servant poem is attested before the Roman execution.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Classification as an offender is intelligible, but the subject and circumstances remain open.",
+            "source_ids": [
+              "s53_h",
+              "i49x_h49"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A publicly honoured death without any treatment as an offender would count against this reading.",
+            "source_ids": [
+              "s53_h"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Roman crucifixion supports treatment as a condemned offender even without certainty about the companions.",
+            "source_ids": [
+              "ps35_trial",
+              "ps22_mark15_full"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Public condemnation fits the clause closely. Neither the sentence nor the arrangement identifies the servant uniquely.",
+            "source_ids": [
+              "s53_h",
+              "pass_j19"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Most condemned prisoners would meet the classification alone. The poem gives no number or positions.",
+            "source_ids": [
+              "s53_h",
+              "ps22_mark15_full"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The Roman sentence has support apart from the quotation. Luke explicitly invokes the passage and the longer Mark reading probably borrows it.",
+            "source_ids": [
+              "ps35_trial",
+              "s5312_meal",
+              "s5312_mark"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "This is another aspect of the condemnation and execution already counted in MP-262–263.",
+            "source_ids": [
+              "messianic",
+              "ps22_mark15_full"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+15&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 22",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+22&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 23",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+23&version=NRSVUE"
+        },
+        {
+          "reference": "John 19",
+          "url": "https://www.biblegateway.com/passage/?search=John+19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah describes how people classified the servant. Mark depicts two bandits crucified alongside Jesus. In Luke, Jesus quotes Isaiah before his arrest while discussing what the disciples will need.",
+      "literary_historical_context": "Verse 9 contrasts association with the wicked in death with the servant’s lack of violence or deceit. Verse 12 returns to that reversal as God explains the reward. A representative of a disgraced people could share their reputation. An unjustly condemned individual also fits.",
+      "original_language": "The Hebrew nimnah means being counted or reckoned. The preposition with the offenders places the servant in their company or category. Luke’s elogisthē likewise expresses reckoning. Neither verb specifies a physical arrangement.",
+      "interpretation": "Mark 15:27 supplies the scene. The explicit fulfilment statement numbered 15:28 is missing from important early witnesses. The NET editors judge it a likely assimilation to Luke 22:37. Removing the quotation leaves the two companions in place.",
+      "empirical_verification": "Roman execution as a condemned person has strong historical support. John 19:18 also places Jesus between two others without calling them bandits. Agreement about position gives less information about their offences or the independence of the reports.",
+      "logical_analysis": "Imagine Jesus executed alone under the same sentence. He could still have been counted as an offender. That distinction matters because a striking detail of the narrative, one man on either side, supplies precision that Isaiah never required.",
+      "counterargument": "The contrast between innocence and public condemnation makes a closer match than death alone. Luke 22:37 even attributes the connection to Jesus before the event, and Roman authorities controlled the execution. Yet Luke’s explicit interpretation cannot independently establish when the identification arose or whether Isaiah singled out Jesus.",
+      "conclusion": "There is a credible match in how Jesus was treated. The case survives the loss of Mark 15:28, but the number and placement of the other men add no predictive specificity.",
+      "key_findings": [
+        "Mark’s scene survives without the disputed quotation.",
+        "Luke explicitly identifies Jesus with the servant’s experience.",
+        "Isaiah leaves the number of companions open."
+      ],
+      "open_questions": [
+        "What evidence could distinguish Jesus’ own prior application of Isaiah from Luke’s presentation of it?"
+      ],
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "sv_us",
+        "i2_scroll",
+        "i49x_h49",
+        "ps35_trial",
+        "ps22_mark15_full",
+        "pass_j19",
+        "s5312_meal",
+        "s5312_mark",
+        "ps23_isa53",
+        "ps69b_lk23",
+        "s534_g",
+        "s5312_reckon"
+      ]
+    },
+    "related_claims": [
+      "MP-262",
+      "MP-263",
+      "MP-265",
+      "MP-266",
+      "MP-276",
+      "MP-279"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-278",
     "source_group": "messianic",
     "source_number": 278,
-    "title": "Jesus bears the wrongdoing of humanity",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus bears the wrongdoing of humanity.",
+    "title": "Jesus bears the sins of all humanity",
+    "source_claim_summary": "The catalogue reads the servant’s bearing of the sin of many as a prediction that Jesus would carry the sins of every human being.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -50045,23 +50191,158 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Peter+2%3A24&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "scope_expansion",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The speaker presents sin-bearing as grounds for reward. The future perspective possible in verse 11 need not govern every clause of verse 12.",
+            "source_ids": [
+              "s53_h",
+              "ps23_isa53"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The servant poem predates the Christian account.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Bearing the sin of many is explicit. The identity of the bearer and the extension to everyone remain disputed.",
+            "source_ids": [
+              "s53_h"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No observation of an execution could establish whose sins were carried.",
+            "source_ids": [
+              "ps23_pet2"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Crucifixion has historical support, but the letter interprets its effect on guilt.",
+            "source_ids": [
+              "ps35_trial",
+              "ps23_pet2"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The action matches closely. “Our sins” leaves the universal qualification unresolved even though another letter makes a wider claim.",
+            "source_ids": [
+              "ps23_pet2",
+              "apostasy_1john"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Bearing everyone’s sins would be extraordinary, but its incidence cannot be assessed from professions of belief.",
+            "source_ids": [
+              "ps23_pet2"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The shared Greek verb and surrounding series of echoes show that Isaiah helped form the description.",
+            "source_ids": [
+              "s534_g",
+              "s5312_pet",
+              "ps23_pet2"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-274 uses another allusion to the same clause for the same beneficiaries and event.",
+            "source_ids": [
+              "messianic",
+              "pass_heb9",
+              "s534_g"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 2",
+          "url": "https://www.biblegateway.com/passage/?search=1+Peter+2&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 9",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+9&version=NRSVUE"
+        },
+        {
+          "reference": "1 John 2",
+          "url": "https://www.biblegateway.com/passage/?search=1+John+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Isaiah credits the servant with bearing others’ sin. First Peter applies that language to Christ’s bodily suffering and gives it a practical purpose so that readers might leave sin behind and live uprightly.",
+      "literary_historical_context": "The letter addresses enslaved household members enduring unjust treatment in 2:18–20. It presents Christ as their example, then speaks of what he did for them. Innocence, wounds and wandering sheep in verses 22–25 draw several parts of Isaiah 53 into one argument.",
+      "original_language": "Hebrew ḥeṭʾ rabbim joins a singular noun for sin with many. Greek Isaiah 53:12 and 1 Peter 2:24 share the verb anēnenken, bore. The letter uses our sins, echoing the possessive wording of Greek Isaiah 53:4 as well. That shift invites readers to see themselves among the beneficiaries.",
+      "interpretation": "The servant carries a burden belonging to others. First Peter combines that claim with a call to follow Christ. Reducing the passage to an example alone would miss the force of his acting on the readers’ behalf.",
+      "empirical_verification": "A bodily execution can be investigated. Observing the injuries would tell us nothing about whose guilt they removed. Even evidence of changed conduct among readers could show the effect of their belief without measuring a transfer of sin.",
+      "logical_analysis": "“Many” can include everyone in a given group, and “our” can include people beyond the immediate audience. Neither expression defines the group as the human race. MP-274 reaches the same universal conclusion through Hebrews 9:28, which itself echoes this verse.",
+      "counterargument": "First John 2:2 explicitly extends the scope beyond the writer’s community to the whole world. That gives the universal reading a serious basis within Christian theology. It also shows how an author can mark the wider scope expressly. Importing that qualification into both Isaiah and 1 Peter requires a further argument.",
+      "conclusion": "First Peter provides strong evidence that Christians understood Jesus through Isaiah’s servant. The catalogue’s universal scope and the claimed removal of guilt remain unverified.",
+      "key_findings": [
+        "The letter combines several clauses from Isaiah 53.",
+        "“Our” identifies beneficiaries without setting an outer limit.",
+        "MP-274 counts the same proposed achievement through Hebrews."
+      ],
+      "open_questions": [
+        "What in the servant poem itself would establish the limits of the group described as many?"
+      ],
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "ps23_isa53",
+        "i2_scroll",
+        "ps23_pet2",
+        "ps35_trial",
+        "apostasy_1john",
+        "s534_g",
+        "s5312_pet",
+        "pass_heb9",
+        "sv_us"
+      ]
+    },
+    "related_claims": [
+      "MP-253",
+      "MP-256",
+      "MP-264",
+      "MP-267",
+      "MP-274",
+      "MP-276",
+      "MP-279"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-279",
     "source_group": "messianic",
     "source_number": 279,
-    "title": "Jesus appeals to God on behalf of others",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus appeals to God on behalf of others.",
+    "title": "Jesus intercedes with God for humanity",
+    "source_claim_summary": "The catalogue connects the servant’s intercession for offenders with a prayer at the cross and the risen Christ’s advocacy, extending the benefit to humanity.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -50079,16 +50360,171 @@
         "url": "https://www.biblegateway.com/passage/?search=Romans+8%3A34&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "textual_variant",
+        "scope_expansion",
+        "unverifiable_supernatural_causation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "A continuing or anticipated plea is possible within the explanation of the reward. The poem supplies no separate timetable.",
+            "source_ids": [
+              "s53_h"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Isaiah’s servant passage circulated before Jesus.",
+            "source_ids": [
+              "i2_scroll"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The Hebrew identifies offenders as beneficiaries. The Greek ending differs and neither specifies a universal heavenly ministry.",
+            "source_ids": [
+              "s53_h",
+              "s534_g",
+              "s5312_pet"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A spoken petition is open to historical inquiry. Continuing advocacy for all humanity has no comparable observable test.",
+            "source_ids": [
+              "ps69b_lk23",
+              "s5312_rom"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The prayer has divided textual support. Paul attests a different act beyond direct historical observation.",
+            "source_ids": [
+              "s5312_lukevar",
+              "s5312_short",
+              "s5312_long",
+              "s5312_rom"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Both passages fit intercession on the Hebrew reading, with different settings and narrower explicit beneficiaries.",
+            "source_ids": [
+              "s53_h",
+              "ps69b_lk23",
+              "s5312_rom"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A victim pleading for those responsible is striking, though Luke also commends this conduct and depicts Stephen doing it.",
+            "source_ids": [
+              "i11_l6",
+              "s5312_long"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Luke knows the verse, but the prayer does not reproduce the Greek ending. Paul gives no account of this saying.",
+            "source_ids": [
+              "s5312_meal",
+              "s534_g",
+              "s5312_rom"
+            ]
+          },
+          "E3": {
+            "status": "uncertain",
+            "reason": "Pleading is distinguishable from bearing sin. The two citations support different acts and cannot corroborate a single incident.",
+            "source_ids": [
+              "messianic",
+              "ps69b_lk23",
+              "s5312_rom"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 6",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+6&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 22",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+22&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 23",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+23&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 7",
+          "url": "https://www.biblegateway.com/passage/?search=Acts+7&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 8",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+8&version=NRSVUE"
+        },
+        {
+          "reference": "1 John 2",
+          "url": "https://www.biblegateway.com/passage/?search=1+John+2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The Hebrew closing line describes the servant pleading for offenders. In the longer reading of Luke, Jesus asks the Father to forgive people involved in his death. Paul describes Christ interceding at God’s right hand.",
+      "literary_historical_context": "Isaiah repeats the word for offenders. The people with whom the servant was counted become the people for whom he pleads. Luke places the prayer amid the actions of those carrying out the execution. Romans answers a different question about who could bring a successful charge against God’s chosen people.",
+      "original_language": "Hebrew yap̄gîaʿ with a phrase meaning for offenders supports intercession. Greek Isaiah ends instead with the servant being handed over because of their sins. Paul’s entynchanei describes pleading on behalf of others. The correspondence is clearer with the Hebrew sense than with the closing Greek clause.",
+      "interpretation": "Luke 23:34a is absent from early, geographically diverse witnesses. Some scholars argue for insertion. Others point to Luke’s teaching about praying for abusers and the parallel with Stephen’s dying appeal in Acts 7:60. That fit could explain either original composition or why a later reader found the prayer appropriate.",
+      "empirical_verification": "Three questions are separable. Did Luke include the saying? Did Jesus utter it? Does he continue to intercede in heaven? A judgment on Luke’s earliest wording cannot settle the historical question. Paul attests belief in heavenly advocacy without reporting the prayer at the cross.",
+      "logical_analysis": "Even on the longer reading, “them” has an immediate setting and leaves the precise group unnamed. In Romans 8:33–34 the reference to God’s elect frames “us”. Neither passage states that every person receives the same advocacy. Dropping the disputed prayer leaves Paul’s testimony intact but removes the cited earthly example.",
+      "counterargument": "A plea for the very people mistreating an innocent sufferer is a striking enactment of the Hebrew reversal. Paul supplies a separate witness to the theme. First John 2:1–2 also places advocacy alongside expiation for the whole world. The worldwide qualification there attaches explicitly to expiation, so extending it to every act of advocacy still requires interpretation.",
+      "conclusion": "The Hebrew text offers a meaningful parallel to the longer Luke reading. Romans supports early belief in continuing intercession. The two passages describe different acts and neither establishes universal advocacy as a historical fulfilment.",
+      "key_findings": [
+        "The Hebrew and Greek endings differ materially.",
+        "The disputed words concern the prayer in Luke.",
+        "Paul describes heavenly advocacy for a specified community."
+      ],
+      "open_questions": [
+        "Can the beneficiaries of advocacy be identified with everyone covered by expiation in 1 John 2:1–2?"
+      ],
+      "source_ids": [
+        "messianic",
+        "s53_h",
+        "i2_scroll",
+        "s534_g",
+        "s5312_pet",
+        "ps69b_lk23",
+        "s5312_rom",
+        "s5312_lukevar",
+        "s5312_short",
+        "s5312_long",
+        "i11_l6",
+        "s5312_meal",
+        "ps23_isa53",
+        "sv_us",
+        "apostasy_1john"
+      ]
+    },
+    "related_claims": [
+      "MP-266",
+      "MP-276",
+      "MP-277",
+      "MP-278",
+      "MP-284"
+    ],
+    "reviewed_on": "2026-12-30"
   },
   {
     "id": "MP-280",
