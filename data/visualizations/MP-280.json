@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-280",
+  "figures": [
+    {
+      "id": "mp280-isaiah55",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "How Acts 13 builds its resurrection argument",
+      "caption": "Read down the speech to see where each part of the argument enters.",
+      "description": "Isaiah supplies the promise, Psalm 16 supplies the contrast with decay, and the speaker identifies the risen heir.",
+      "source_ids": [
+        "ps16_acts13",
+        "i55_h",
+        "i55_g",
+        "ps16_text",
+        "i55_acts"
+      ],
+      "columns": [
+        "Acts 13",
+        "Basis",
+        "Contribution"
+      ],
+      "rows": [
+        [
+          "30–32",
+          "Proclamation and witnesses",
+          "God raised Jesus. People saw him."
+        ],
+        [
+          "33",
+          "Psalm 2",
+          "The speaker applies royal sonship to Jesus."
+        ],
+        [
+          "34",
+          "Isaiah 55:3",
+          "The benefits promised to David are secure."
+        ],
+        [
+          "35",
+          "Psalm 16:10",
+          "God’s holy one will escape decay."
+        ],
+        [
+          "36–37",
+          "Comparison",
+          "David died and decayed. The speaker says Jesus escaped decay."
+        ]
+      ]
+    }
+  ]
+}
