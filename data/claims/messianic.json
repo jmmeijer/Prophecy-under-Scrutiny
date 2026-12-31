@@ -56504,8 +56504,8 @@
     "id": "MP-313",
     "source_group": "messianic",
     "source_number": 313,
-    "title": "Jesus conquers death",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus conquers death.",
+    "title": "Does Hosea summon Death or celebrate its defeat?",
+    "source_claim_summary": "The catalogue reads Hosea 13:14 as a prediction that Jesus would defeat death. It cites Paul’s challenge to Death and his thanksgiving for victory through Jesus in 1 Corinthians 15:55–57.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -56519,16 +56519,165 @@
         "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A55-57&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "unestablished_eschatological_timing",
+        "overlapping_claims",
+        "speculative_identification"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The oracle looks ahead to judgment. Whether verse 14 also promises deliverance from death depends on how its opening verbs and final line are read.",
+            "source_ids": [
+              "hos13_text",
+              "hos13_net",
+              "hos13_popko"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Both the Hebrew oracle and its Greek translation belong to the scriptural tradition available before Paul. His pairing with Isaiah is a separate interpretive step.",
+            "source_ids": [
+              "hos11_intro",
+              "hos13_lxx",
+              "hos13_popko"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Even on the promise reading God speaks of rescuing Ephraim. The verse identifies no messianic agent, resurrection sequence or occasion for the end of mortality.",
+            "source_ids": [
+              "hos13_text",
+              "hos13_versions",
+              "ps22_1cor15"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A completed transformation into imperishable life has observable implications. Paul sets it at Christ’s coming without giving a date here, so continuing mortality tests a claim of completion only.",
+            "source_ids": [
+              "ps22_1cor15",
+              "is188_cor15"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Paul reports appearances of Jesus and places the raising of those who belong to him later. The passage supplies no report that this collective transformation has occurred.",
+            "source_ids": [
+              "ps30_cor",
+              "ps22_1cor15"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Neither a report about one resurrection nor a promise of future immortality demonstrates the rescue of Ephraim or the completed defeat of death.",
+            "source_ids": [
+              "hos13_text",
+              "ps22_1cor15"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "The end of mortality would be extraordinary. Survival or restoration of a threatened people is a different outcome. The verse does not securely specify the stronger claim.",
+            "source_ids": [
+              "hos13_net",
+              "hos13_heal",
+              "i200_is"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Paul openly draws on scripture to explain the expected outcome. His matching language is evidence for his interpretation and cannot independently verify the event.",
+            "source_ids": [
+              "ps22_1cor15",
+              "hos13_popko"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The judgment reading, the missing messianic identification and Paul’s future condition all matter. MP-200 cites the adjoining line of the same argument.",
+            "source_ids": [
+              "messianic",
+              "hos13_net",
+              "i200_is",
+              "ps22_1cor15"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Hosea 11",
+          "url": "https://www.biblegateway.com/passage/?search=Hosea%2011&version=NRSVUE"
+        },
+        {
+          "reference": "Hosea 13",
+          "url": "https://www.biblegateway.com/passage/?search=Hosea%2013&version=NRSVUE"
+        },
+        {
+          "reference": "Hosea 14",
+          "url": "https://www.biblegateway.com/passage/?search=Hosea%2014&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 25",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2025&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2015&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Asking Death where its weapons are can do two opposite things. A speaker might call on Death to use them or mock Death for having lost them. Paul clearly mocks a defeated enemy. In Hosea the fate of the people hangs on which voice we hear.",
+      "literary_historical_context": "Hosea 13 addresses Ephraim, the northern kingdom. In verses 9–11 God challenges Israel to produce a king who can save it. Verses 12–13 picture guilt stored away and a child who fails to emerge at birth. After the disputed lines, compassion is withheld, an east wind dries up the water supply and Samaria faces the sword (13:14–16). This sequence favours the reading in the NET notes. God declines to intervene and calls on Death and Sheol, the realm of the dead, to do their work.",
+      "original_language": "Two separate translation decisions affect the result. First, the Hebrew verbs for ransom and redeem have no explicit question marker. The NRSVUE takes them as questions that invite a negative answer. The NIV reads promises. Second, the repeated form ʾĕhî can be read here as “where?” or “I will be.” The KJV takes the latter course, making God a threat to Death itself. The NIV keeps the questions about Death’s weapons even after promising rescue. These combinations show why simply adding or removing question marks cannot resolve the verse.",
+      "interpretation": "The Greek Hosea offers Paul a precedent for the hopeful reading. It uses future verbs for rescue, then addresses Death and Hades with questions about penalty (dikē) and sting (kentron). In the Greek text reflected by the NRSVUE, Paul addresses Death twice and asks about victory (nikos) and sting. Some Greek editions instead put sting first and address Hades second. Either way, victory links the line back to Isaiah 25:8 in verse 54 and forward to God’s gift in verse 57. Verse 56 identifies the sting with sin and connects sin’s power with the law. This is how Paul makes the two prophetic passages speak together.",
+      "empirical_verification": "Paul distinguishes three things. He passes on testimony about Jesus’ resurrection (15:3–8), describes Jesus as the first portion of a harvest whose other members rise at his coming (15:20–23), and names death as the last enemy to fall (15:26). Verses 51–54 specify when the combined saying comes true. The dead rise imperishable and the living are changed. The thanksgiving in verse 57 expresses present confidence in victory. It provides no observation that this transformation has already occurred.",
+      "logical_analysis": "Grant both the promise translation and Paul’s testimony about Jesus for the sake of argument. Rescuing a people from threatened death would still differ from removing mortality itself. And the first person raised would still differ from the whole harvest. MP-200 and MP-313 cite consecutive lines of one passage. Isaiah supplies the image of death being swallowed up, while Hosea supplies the challenge addressed to Death. Two scriptural sources give Paul two ways to express one expectation. They add no second witness to its completion.",
+      "counterargument": "The threat surrounding verse 14 does not settle everything. In Hosea 11:8–9 God draws back from destroying Ephraim, and 14:4 promises healing. An abrupt promise of rescue here is therefore plausible. Łukasz Popko (2019, pp. 499–508) also offers a defence of Paul’s wording. He traces possible connections between judgment and victory through Greek and Aramaic usage. On his proposal, Paul could reach his wording through translation and inherited interpretation. The precise route remains uncertain. Even accepting that defence, Paul quotes the challenge to Death, leaving out the opening rescue clauses and the closing line about compassion. His reading of the combined passages tells us how he understood Christ’s victory. It leaves open what Hosea’s audience could have anticipated about a Messiah.",
+      "conclusion": "The immediate setting favours a summons to judgment, though the rescue reading has ancient support. Neither reading identifies Jesus as the agent. Paul places the full defeat of death at the future transformation of those who belong to Christ. The catalogue has established a scriptural connection but has yet to demonstrate completed fulfilment.",
+      "key_findings": [
+        "The rescue clauses and the questions addressed to Death pose separate translation problems.",
+        "Paul’s wording has a plausible history in ancient translation and interpretation.",
+        "The condition for fulfilment appears one verse before the catalogue’s citation, in 1 Corinthians 15:54."
+      ],
+      "open_questions": [
+        "What evidence would distinguish a promise to spare Ephraim from a prediction that a future Messiah would abolish mortality?"
+      ],
+      "source_ids": [
+        "messianic",
+        "hos11_intro",
+        "hos11_text",
+        "i200_is",
+        "ps22_1cor15",
+        "ps30_cor",
+        "is188_cor15",
+        "hos13_text",
+        "hos13_net",
+        "hos13_versions",
+        "hos13_lxx",
+        "hos13_gr",
+        "hos13_heal",
+        "hos13_popko"
+      ]
+    },
+    "related_claims": [
+      "MP-156",
+      "MP-188",
+      "MP-200",
+      "MP-280",
+      "MP-312"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-314",

@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-313",
+  "figures": [
+    {
+      "id": "mp313-death-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Who is in danger in Hosea 13:14?",
+      "caption": "Read across each row. The NIV and KJV agree on rescue but differ on what God says to Death. Paul quotes only the challenge.",
+      "description": "The judgment reading places Ephraim in danger. The promise readings threaten Death. Paul celebrates victory at the resurrection.",
+      "source_ids": [
+        "hos13_text",
+        "hos13_net",
+        "hos13_versions",
+        "hos13_lxx",
+        "ps22_1cor15",
+        "hos13_popko"
+      ],
+      "columns": [
+        "Reading",
+        "Opening lines",
+        "Words to Death"
+      ],
+      "rows": [
+        [
+          "NRSVUE with the NET notes",
+          "Will God rescue Ephraim? The implied answer is no.",
+          "Bring out your weapons against the people."
+        ],
+        [
+          "NIV",
+          "God promises rescue.",
+          "Where are the plagues and destruction?"
+        ],
+        [
+          "KJV",
+          "God promises rescue.",
+          "God himself threatens to destroy Death and the grave."
+        ],
+        [
+          "Greek Hosea",
+          "Future verbs allow a promise.",
+          "Death and Hades are asked about penalty and sting."
+        ],
+        [
+          "1 Corinthians 15:54–57 (NRSVUE)",
+          "Paul begins with Isaiah’s image of death swallowed up.",
+          "Death is challenged twice, first about victory and then about sting."
+        ]
+      ]
+    }
+  ]
+}
