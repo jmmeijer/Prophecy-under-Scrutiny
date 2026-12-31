@@ -43,6 +43,52 @@
           "Festival crowd coming out to meet him"
         ]
       ]
+    },
+    {
+      "id": "mp324-royal-promises",
+      "type": "comparison",
+      "section": "empirical_verification",
+      "title": "What follows the royal welcome?",
+      "caption": "Verses 9–10 describe the king and his rule. The surrounding verses include promises made by God to Zion.",
+      "description": "A comparison of Zechariah 9:8–12 with the procession, Luke’s warning and the later fate of Jerusalem.",
+      "source_ids": [
+        "z9_text",
+        "ps118_lk19",
+        "ps72_jn12",
+        "judah_diaspora"
+      ],
+      "columns": [
+        "Passage",
+        "Promise or image",
+        "Evidence"
+      ],
+      "rows": [
+        [
+          "9:8",
+          "Protection against renewed oppression",
+          "Luke anticipates siege. Rome destroys Jerusalem in 70 CE."
+        ],
+        [
+          "9:9",
+          "King arrives on a donkey",
+          "John reports the mount and a royal welcome."
+        ],
+        [
+          "9:10",
+          "Chariots, warhorses and battle bows removed",
+          "The rider chooses a peaceful mount. No disarmament is reported."
+        ],
+        [
+          "9:10",
+          "Peace for the nations and far-reaching rule",
+          "A crowd acclaims Jesus. The accounts show no such exercise of power."
+        ],
+        [
+          "9:11–12",
+          "Freedom for prisoners and restoration for Zion",
+          "The six citations identify no corresponding release or restoration."
+        ]
+      ]
     }
   ]
 }
