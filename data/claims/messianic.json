@@ -61873,8 +61873,8 @@
     "id": "MP-343",
     "source_group": "messianic",
     "source_number": 343,
-    "title": "Jesus' body pierced at execution",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' body pierced at execution.",
+    "title": "Did Zechariah predict the spear wound in Jesus’ side?",
+    "source_claim_summary": "The catalogue identifies the pierced figure of Zechariah 12:10 with Jesus, citing the soldier’s action and the scriptural quotation in John 19:34–37.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -61888,23 +61888,178 @@
         "url": "https://www.biblegateway.com/passage/?search=John+19%3A34-37&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The oracle anticipates mourning. It leaves open whether the wound itself was still future for the prophet.",
+            "source_ids": [
+              "z12_text",
+              "z12_ubs"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Zechariah predates the execution and John’s account.",
+            "source_ids": [
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Piercing is concrete. The victim, weapon, location of the wound and circumstances are unspecified.",
+            "source_ids": [
+              "z12_heb",
+              "z12_text"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A wound and the public response are in principle observable and can be evaluated separately.",
+            "source_ids": [
+              "z12_text",
+              "ps22_john19"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John explicitly appeals to testimony. The disputed addition in Matthew offers no secure independent check.",
+            "source_ids": [
+              "ps22_john19",
+              "ps22_matt",
+              "z12_mtvar"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The wound matches. John does not report Jerusalem’s deliverance or the mourning of the specified families.",
+            "source_ids": [
+              "z12_text",
+              "ps22_john19"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A piercing is more specific than suffering in general. It could also occur in the military setting of the oracle.",
+            "source_ids": [
+              "z12_text"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "John explicitly cites this verse. His witness claim deserves weight but cannot independently establish how Scripture shaped the account.",
+            "source_ids": [
+              "ps22_john19",
+              "z12_jn19"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Selecting the wound alone leaves the public response untested. MP-083 also uses the same episode.",
+            "source_ids": [
+              "messianic",
+              "ps22_john19",
+              "z12_text"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 12:1-14",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2012%3A1-14&version=NRSVUE"
+        },
+        {
+          "reference": "Zechariah 13:1",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2013%3A1&version=NRSVUE"
+        },
+        {
+          "reference": "John 19:28-37",
+          "url": "https://www.biblegateway.com/passage/?search=John%2019%3A28-37&version=NRSVUE"
+        },
+        {
+          "reference": "John 20:24-29",
+          "url": "https://www.biblegateway.com/passage/?search=John%2020%3A24-29&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27:45-54",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2027%3A45-54&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15:33-45",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2015%3A33-45&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 23:44-49",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2023%3A44-49&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 1:7",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation%201%3A7&version=NRSVUE"
+        }
+      ],
+      "text_summary": "John reports that the soldiers find Jesus already dead. They leave his legs intact and one soldier pierces his side. John then cites two passages, one for the intact bones and Zechariah for looking at the pierced figure. The spear wound follows death in this account.",
+      "literary_historical_context": "Zechariah 12:2–9 describes nations attacking Jerusalem, the Lord protecting the city and the defeat he intends for its attackers. The house of David and Jerusalem’s inhabitants then receive a spirit of compassion and supplication. Grief spreads through the land, family by family. In 13:1 the same communities receive a means of cleansing.",
+      "original_language": "The Hebrew dāqārû describes a piercing. John 19:37 uses exekentēsan, which preserves that action. The familiar Greek Septuagint version of Zechariah instead describes mockery through dancing. John’s wording agrees more closely with the Hebrew verb, though his quotation omits the Hebrew first-person reference examined in MP-344.",
+      "interpretation": "The future promise concerns what the people will see and how they will grieve. From that future viewpoint the piercing has already happened. This leaves its date relative to the prophet open. The verse identifies neither a spear nor a body part, and it never specifies crucifixion or whether the wound caused death.",
+      "empirical_verification": "John 19:35 appeals to a witness, and 20:25–27 returns to the side wound. Both reports belong to one Gospel. Mark and Luke omit the thrust. Some manuscripts add a similar incident at Matthew 27:49, before Jesus dies in verse 50. The NRSVUE records it in a footnote. The textual study cited below argues for borrowing from John. That disputed reading cannot securely corroborate John’s sequence.",
+      "logical_analysis": "John’s soldier performs the piercing. Zechariah focuses on Jerusalem’s mourners. John never reports that the soldier joins them or that the city is rescued from attacking nations. Luke 23:48 offers a closer parallel to public grief when spectators beat their breasts, but Luke does not identify these spectators as the piercers or describe the families named in Zechariah.",
+      "counterargument": "A real wound could have prompted the witness or evangelist to recall Scripture. Explicit quotation alone cannot establish invention. A Christian reading can also locate the public looking and mourning at Jesus’ return, as Revelation 1:7 does. That reading separates the wound from the response and leaves the latter outside what the crucifixion account verifies.",
+      "conclusion": "Partial correspondence. Unlike the imagery examined in MP-083, Zechariah explicitly describes piercing. John reports just such an act. The identification of the victim, the historical independence of the report and the wider fulfilment remain unresolved.",
+      "key_findings": [
+        "John places the wound after death.",
+        "The Hebrew supports piercing, without specifying the side or a spear.",
+        "The promised rescue and collective mourning extend beyond John’s account."
+      ],
+      "open_questions": [
+        "What evidence independent of John would confirm the spear wound and its timing?",
+        "When and where did the communities named in Zechariah mourn the pierced figure?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z12_text",
+        "z12_clean",
+        "z12_heb",
+        "z12_lxx",
+        "z12_ubs",
+        "z12_jn19",
+        "z12_mtvar",
+        "jon_date",
+        "ps22_john19",
+        "ps22_john20",
+        "ps22_matt",
+        "ps22_mark15_full",
+        "ps22_luke23",
+        "ps89roy_rev1"
+      ]
+    },
+    "related_claims": [
+      "MP-083",
+      "MP-344",
+      "MP-345"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-344",
     "source_group": "messianic",
     "source_number": 344,
-    "title": "Jesus understood as both human and divine",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus understood as both human and divine.",
+    "title": "Does the shift from “me” to “him” predict a divine and human Messiah?",
+    "source_claim_summary": "The catalogue reads Zechariah 12:10 as predicting that the Messiah would be both God and man. It appeals to Jesus’ statement of unity with the Father in John 10:30.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -61918,23 +62073,167 @@
         "url": "https://www.biblegateway.com/passage/?search=John+10%3A30&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The oracle anticipates grief and divine intervention. It makes no express forecast about two natures.",
+            "source_ids": [
+              "z12_text",
+              "z12_heb"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Zechariah predates the Johannine writings.",
+            "source_ids": [
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Even with the first person retained, more than one relation between the Lord and victim is possible.",
+            "source_ids": [
+              "z12_net",
+              "z12_ubs"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The mourning could occur under either a representative or an incarnational reading. It cannot distinguish them.",
+            "source_ids": [
+              "z12_text",
+              "z12_ubs"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John documents belief in the divine Word becoming human. The nature of that union exceeds historical verification.",
+            "source_ids": [
+              "ps69_john1",
+              "ps22_john20"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "John 10 affirms unity in the context of protecting the flock. It never identifies the two pronouns in Zechariah as evidence of two natures.",
+            "source_ids": [
+              "ps23_john10",
+              "z12_heb"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The pronoun shift is unusual but supplies no distinctive observable test of incarnation.",
+            "source_ids": [
+              "z12_ubs"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The Gospel supplies the doctrine used to interpret the earlier passage. Its quotation omits the very shift in question.",
+            "source_ids": [
+              "ps69_john1",
+              "ps22_john19"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Alternative interpretations survive, including a messianic reading that does not require the proposed divine identity.",
+            "source_ids": [
+              "z12_suk",
+              "z12_ubs"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 12:8-14",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2012%3A8-14&version=NRSVUE"
+        },
+        {
+          "reference": "John 10:22-39",
+          "url": "https://www.biblegateway.com/passage/?search=John%2010%3A22-39&version=NRSVUE"
+        },
+        {
+          "reference": "John 17:20-23",
+          "url": "https://www.biblegateway.com/passage/?search=John%2017%3A20-23&version=NRSVUE"
+        },
+        {
+          "reference": "John 19:34-37",
+          "url": "https://www.biblegateway.com/passage/?search=John%2019%3A34-37&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:1-18",
+          "url": "https://www.biblegateway.com/passage/?search=John%201%3A1-18&version=NRSVUE"
+        },
+        {
+          "reference": "John 20:24-29",
+          "url": "https://www.biblegateway.com/passage/?search=John%2020%3A24-29&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The Lord speaks in the first person and promises to pour out a spirit on Jerusalem. In the traditional Hebrew the people look toward “me” and mourn for “him.” If the Lord himself is pierced and the victim is mourned as a human being, the catalogue has a real interpretive question to answer.",
+      "literary_historical_context": "The preceding verse promises action by the Lord against Jerusalem’s attackers. The following verses describe how deeply households grieve. The comparisons with losing an only child or a firstborn express the intensity of grief. They do not directly give the victim a family relationship or a messianic title.",
+      "original_language": "The Masoretic text reads ʾēlay, “to me,” followed later by ʿālāyw, “over him.” The NET preserves both. The NRSVUE gives a third-person object in the main text and flags the first person in a note. Clark and Hatton find weak support for changing the Hebrew. John 19:37 gives the object of the gaze without the first-person pronoun and stops before the mourning clause.",
+      "interpretation": "Even retaining the harder Hebrew leaves a choice. The NET notes take the piercing of God as pointing to the Messiah. Clark and Hatton discuss a Lord who identifies with an injured representative, or people turning to God over someone they pierced. The latter requires a particular way of connecting the clauses. Neither alternative depends on deleting “me.”",
+      "empirical_verification": "In John 10:28–30 both Jesus and the Father secure the sheep. The Greek hen is neuter and the verb is plural. The saying affirms unity while distinguishing Jesus from the Father. Opponents hear a claim to deity in verse 33. Jesus appeals to Psalm 82, calls himself God’s Son and speaks of mutual indwelling. John 17:21–23 also uses unity language for disciples, so the word alone does not determine the kind of unity.",
+      "logical_analysis": "Three questions need separate answers. Does the Lord identify with the victim? Is the victim a Messiah? Does this entail one person who is both human and divine? A later Jewish debate in Sukkah 52a illustrates the difference. One view identifies a slain Messiah son of Joseph, another the defeat of the evil inclination. The first permits a messianic reading without establishing incarnation or a pre-Christian prediction of Jesus.",
+      "counterargument": "The case gains strength from John 1:1–14, where the divine Word becomes flesh, and Thomas’s address to Jesus in 20:28. Read together, these provide a coherent Christian interpretation of the pronoun shift. They also supply the very doctrine that the earlier wording is supposed to establish independently.",
+      "conclusion": "The first-person reading deserves full weight. Even on that reading, Zechariah does not specify that a future Messiah possesses both divine and human natures. John’s theology makes that interpretation possible without making it the only reading.",
+      "key_findings": [
+        "The traditional Hebrew retains both “me” and “him.”",
+        "John 19:37 does not reproduce the pronoun shift.",
+        "Identifying a Messiah and establishing incarnation are separate steps."
+      ],
+      "open_questions": [
+        "What feature of the Hebrew excludes the Lord identifying with a wounded representative?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z12_text",
+        "z12_heb",
+        "z12_net",
+        "z12_ubs",
+        "z12_suk",
+        "z12_jn10",
+        "z12_jn19",
+        "jon_date",
+        "ps23_john10",
+        "ps69b_jn17",
+        "ps22_john19",
+        "ps69_john1",
+        "ps22_john20"
+      ]
+    },
+    "related_claims": [
+      "MP-338",
+      "MP-342",
+      "MP-343",
+      "MP-345"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-345",
     "source_group": "messianic",
     "source_number": 345,
-    "title": "Jesus rejected by his own people",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus rejected by his own people.",
+    "title": "Does mourning the pierced figure imply an earlier rejection?",
+    "source_claim_summary": "The catalogue reads rejection into Zechariah 12:10 and cites John 1:11, where the incoming Word meets resistance among his own people.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -61948,16 +62247,162 @@
         "url": "https://www.biblegateway.com/passage/?search=John+1%3A11&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims",
+        "non_distinctive_prediction"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The future response is clear. Prior rejection of a Messiah is an inference from the wound and grief.",
+            "source_ids": [
+              "z12_text",
+              "z12_ubs"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Zechariah precedes John’s account.",
+            "source_ids": [
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The text names communities that mourn without identifying a refusal to receive a Messiah as the underlying offense.",
+            "source_ids": [
+              "z12_text"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A reversal by a particular group could be tested. The catalogue leaves the extent of rejection undefined.",
+            "source_ids": [
+              "messianic",
+              "ps69_john1"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "John explicitly portrays nonacceptance and also records exceptions. The narrative claim is well documented.",
+            "source_ids": [
+              "ps69_john1"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The cited passage never links those who refuse the Word to the wound and the subsequent family mourning.",
+            "source_ids": [
+              "z12_text",
+              "ps69_john1",
+              "ps22_john19"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Encountering some opposition is common and the claim sets no threshold.",
+            "source_ids": [
+              "messianic",
+              "ps69_john1"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The identification of the two groups comes from aligning the passages. No separate evidence establishes their continuity.",
+            "source_ids": [
+              "ps69_john1",
+              "ps22_luke23"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-123 and MP-233 already use John 1:11. Reusing the prologue gives no additional instance of rejection.",
+            "source_ids": [
+              "messianic",
+              "ps69_john1"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 12:9-14",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2012%3A9-14&version=NRSVUE"
+        },
+        {
+          "reference": "Zechariah 13:1",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2013%3A1&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:9-14",
+          "url": "https://www.biblegateway.com/passage/?search=John%201%3A9-14&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:35-49",
+          "url": "https://www.biblegateway.com/passage/?search=John%201%3A35-49&version=NRSVUE"
+        },
+        {
+          "reference": "John 19:31-37",
+          "url": "https://www.biblegateway.com/passage/?search=John%2019%3A31-37&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 23:44-49",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2023%3A44-49&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 1:7",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation%201%3A7&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue claims rejection. John 1:11 clearly supplies it. The question is what Zechariah says about the pierced figure’s earlier relationship with the people who now grieve.",
+      "literary_historical_context": "The Lord protects Jerusalem and moves the house of David and the city’s inhabitants to supplication. The land mourns in separate families, including those of David, Nathan, Levi and Shimei. The next verse opens a fountain for cleansing. This movement toward grief and restoration matters for identifying the people involved.",
+      "original_language": "The Hebrew uses plural verbs for looking, piercing and mourning. Reading them with the same subject gives the case for remorse its force. In John 1:11 the neuter ta idia describes what belongs to the Word and the masculine hoi idioi identifies his own people. Their failure to receive him says nothing by itself about who wounded him.",
+      "interpretation": "If those grieving had attacked the victim, their grief could express repentance for repudiating him. Clark and Hatton also discuss a reading in which attackers inflict the wounds and Jerusalem mourns the casualties. They find difficulties with a collective victim because the next clause is singular. Even with one victim, grief establishes loss more directly than the reason for the attack.",
+      "empirical_verification": "John 1:12 immediately includes those who received the Word. Later in the chapter Andrew and Nathanael acknowledge Jesus. John 19 assigns the spear thrust to a soldier. John never says the people who failed to receive the Word in the prologue are identical with that soldier or with the families mourning in Zechariah.",
+      "logical_analysis": "The proposed reading needs a link between nonacceptance, responsibility for the wound and subsequent grief. John supplies nonacceptance in one scene and the wound in another. Assigning both to a whole people erases distinctions among the Gospel’s own participants. MP-123 and MP-233 also cite John 1:11 for different earlier passages.",
+      "counterargument": "Luke 23:48 describes spectators beating their breasts. That is relevant evidence of public distress, although Luke never says these spectators had rejected Jesus or pierced him. Revelation 1:7 places a broader response at his coming. Reading that as a future reversal leaves the promised mourning unverified by John 1:11.",
+      "conclusion": "John depicts rejection alongside acceptance. Zechariah allows a reading of remorse after violence, but the proposed identification of the rejecters, piercers and mourners remains unestablished.",
+      "key_findings": [
+        "John 1:12 qualifies the scope of verse 11.",
+        "The spear thrust is attributed to a soldier.",
+        "The cited verse gives no account of the families’ later response."
+      ],
+      "open_questions": [
+        "What connects those who refused Jesus with the households that later mourn the victim?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z12_text",
+        "z12_clean",
+        "z12_heb",
+        "z12_ubs",
+        "z12_jn1",
+        "jon_date",
+        "ps69_john1",
+        "ps22_john19",
+        "ps22_luke23",
+        "ps89roy_rev1"
+      ]
+    },
+    "related_claims": [
+      "MP-123",
+      "MP-233",
+      "MP-340",
+      "MP-343",
+      "MP-344"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-346",

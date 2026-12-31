@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-344",
+  "figures": [
+    {
+      "id": "mp344-piercing-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Who is seen and who is mourned?",
+      "caption": "The first-person wording matters most to the identity argument. John ends the quotation before the mourning clause.",
+      "description": "Comparison of the object of the gaze and the object of mourning across textual witnesses and translations.",
+      "source_ids": [
+        "z12_heb",
+        "z12_net",
+        "z12_text",
+        "z12_ubs",
+        "z12_jn19",
+        "ps22_john19"
+      ],
+      "columns": [
+        "Text",
+        "Look toward",
+        "Mourn for"
+      ],
+      "rows": [
+        [
+          "Masoretic Hebrew",
+          "Me (ʾēlay)",
+          "Him (ʿālāyw)"
+        ],
+        [
+          "NET",
+          "Me, identified with the pierced figure",
+          "Him"
+        ],
+        [
+          "NRSVUE",
+          "The pierced figure, with “me” in a note",
+          "Him"
+        ],
+        [
+          "John 19:37",
+          "The one they pierced",
+          "Clause omitted"
+        ]
+      ]
+    }
+  ]
+}
