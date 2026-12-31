@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-350",
+  "figures": [
+    {
+      "id": "mp350-journeys",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "One departure, one promise, one completed return",
+      "caption": "Acts names the mountain in verse 12. The people travelling in that verse are the disciples.",
+      "description": "The actors and movements in Zechariah and Acts distinguish the promised arrival from the journey that takes place.",
+      "source_ids": [
+        "z14_text",
+        "ps24_acts",
+        "z14_act"
+      ],
+      "columns": [
+        "Passage",
+        "Who?",
+        "What happens?"
+      ],
+      "rows": [
+        [
+          "Zechariah 14:3–4",
+          "The Lord",
+          "Will stand on the Mount of Olives as it splits"
+        ],
+        [
+          "Acts 1:9",
+          "Jesus",
+          "Goes up and disappears in a cloud"
+        ],
+        [
+          "Acts 1:11",
+          "Jesus",
+          "Will come in the same manner"
+        ],
+        [
+          "Acts 1:12",
+          "Disciples",
+          "Return from Olivet to Jerusalem"
+        ]
+      ]
+    }
+  ]
+}
