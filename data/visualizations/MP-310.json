@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-310",
+  "figures": [
+    {
+      "id": "mp310-daniel-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Which parts of Daniel 9:26–27 fit each crisis?",
+      "caption": "Compare the same features in both settings. A fit in one row does not decide the entire sequence.",
+      "description": "Both settings include a violent death followed by an attack. The earlier sanctuary was restored. The later one was destroyed.",
+      "source_ids": [
+        "d9_text",
+        "d9_us",
+        "d926_on",
+        "d926_anti",
+        "d9_mac",
+        "d926_tan",
+        "pass_chron",
+        "d926_fire",
+        "d926_city",
+        "d926_mount",
+        "d926_gap"
+      ],
+      "columns": [
+        "Feature",
+        "Seleucid crisis",
+        "Roman conquest"
+      ],
+      "rows": [
+        [
+          "Earlier death",
+          "Onias III murdered around 171 BCE",
+          "Jesus executed under Pilate, around 30 CE"
+        ],
+        [
+          "Attack on Jerusalem",
+          "Fire, plunder and demolished houses and walls",
+          "Siege and extensive demolition in 70 CE"
+        ],
+        [
+          "Sanctuary",
+          "Plundered and defiled, then restored",
+          "Burned and destroyed"
+        ],
+        [
+          "Offerings",
+          "Prohibited, then resumed at the new altar",
+          "Destruction ends sacrifice at the temple."
+        ],
+        [
+          "Timing question",
+          "The preceding 62 weeks do not map neatly onto the historical interval.",
+          "Death and destruction are separated by several decades."
+        ]
+      ]
+    }
+  ]
+}

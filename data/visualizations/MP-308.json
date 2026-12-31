@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-308",
+  "figures": [
+    {
+      "id": "mp308-daniel-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "What kind of evidence supports each death?",
+      "caption": "Separate loss of office, predictions and parables from accounts that actually describe a death.",
+      "description": "Second Maccabees distinguishes the displacement of Onias from his murder. Matthew’s Passion narrative supplies the event anticipated in earlier scenes.",
+      "source_ids": [
+        "d926_on",
+        "i28_m",
+        "ps118_mt",
+        "ps22_matt",
+        "ps30_cor",
+        "mp_tacitus"
+      ],
+      "columns": [
+        "Source",
+        "What happens?",
+        "Evidential use"
+      ],
+      "rows": [
+        [
+          "2 Maccabees 4:7–10",
+          "Jason gains the priesthood.",
+          "Onias loses office."
+        ],
+        [
+          "2 Maccabees 4:30–38",
+          "Andronicus kills Onias.",
+          "A priest dies violently."
+        ],
+        [
+          "Matthew 16:21",
+          "Jesus anticipates his death.",
+          "A prediction within the Gospel"
+        ],
+        [
+          "Matthew 21:38–39",
+          "Tenants kill an heir.",
+          "A parable about rejection"
+        ],
+        [
+          "Matthew 27 and 1 Corinthians 15",
+          "Jesus dies and is buried.",
+          "Narrative and early tradition"
+        ],
+        [
+          "Tacitus, Annals 15.44",
+          "Pilate executes Christ.",
+          "A later Roman report"
+        ]
+      ]
+    }
+  ]
+}

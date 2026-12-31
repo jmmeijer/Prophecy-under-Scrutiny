@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-309",
+  "figures": [
+    {
+      "id": "mp309-daniel-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Where does each part of the claim enter the argument?",
+      "caption": "Each row adds a different piece of information. The scope of the benefit is clearest in 1 John.",
+      "description": "Daniel names atonement and a death in separate clauses. Hebrews and 1 John explain who benefits and how.",
+      "source_ids": [
+        "d9_text",
+        "d926_net",
+        "ps22_heb2",
+        "d926_jn"
+      ],
+      "columns": [
+        "Passage",
+        "What is stated?",
+        "Who is in view?"
+      ],
+      "rows": [
+        [
+          "Daniel 9:24",
+          "Atonement is a goal of the period.",
+          "Daniel’s people and holy city"
+        ],
+        [
+          "Daniel 9:26",
+          "An anointed figure is cut off and left with nothing.",
+          "The person who suffers loss"
+        ],
+        [
+          "Hebrews 2:9",
+          "Jesus experiences death for others.",
+          "Everyone"
+        ],
+        [
+          "Hebrews 2:17",
+          "A priest makes atonement for sins.",
+          "The people"
+        ],
+        [
+          "1 John 2:2",
+          "Jesus is the atoning sacrifice.",
+          "The whole world"
+        ]
+      ]
+    }
+  ]
+}
