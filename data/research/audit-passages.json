@@ -1,0 +1,4093 @@
+{
+  "baseline": "774409614f92c8c23e2e7be24d4f0734c913edf6",
+  "date": "2027-01-01",
+  "labels": {
+    "P": "Forecast · full match unverified",
+    "D": "Disputed application · full match unverified",
+    "R": "No predictive test established",
+    "O": "Open future claim"
+  },
+  "units": [
+    {
+      "passage": "Genesis 3:14-19",
+      "type": "D",
+      "scope": "Conflict between the serpent, woman and their offspring includes blows to head and heel.",
+      "finding": "The antagonism leaves the identity of a particular descendant and a virgin conception open.",
+      "ids": [
+        "MP-001",
+        "MP-002",
+        "MP-003"
+      ]
+    },
+    {
+      "passage": "Genesis 5:21-24",
+      "type": "R",
+      "scope": "Enoch walks with God and disappears.",
+      "finding": "The account gives no schedule for another ascent.",
+      "ids": [
+        "MP-004"
+      ]
+    },
+    {
+      "passage": "Genesis 9:25-27",
+      "type": "D",
+      "scope": "Noah blesses Shem’s God in a saying about Canaan and Japheth.",
+      "finding": "The blessing does not identify God as Shem’s descendant.",
+      "ids": [
+        "MP-005"
+      ]
+    },
+    {
+      "passage": "Genesis 12:1-3",
+      "type": "P",
+      "scope": "Abram receives landward direction, nationhood and blessing extending to families of the earth.",
+      "finding": "A line of descent alone cannot establish the extent or agent of blessing.",
+      "ids": [
+        "MP-006"
+      ]
+    },
+    {
+      "passage": "Genesis 12:7",
+      "type": "P",
+      "scope": "Abram’s offspring receive the land.",
+      "finding": "Identifying one heir leaves the land grant to be shown.",
+      "ids": [
+        "MP-007"
+      ]
+    },
+    {
+      "passage": "Genesis 14:17-20",
+      "type": "R",
+      "scope": "One priest-king blesses Abram and supplies bread and wine.",
+      "finding": "The titles and meal describe one encounter. Later parallels depend on that same figure.",
+      "ids": [
+        "MP-008",
+        "MP-009",
+        "MP-010"
+      ]
+    },
+    {
+      "passage": "Genesis 17:15-21",
+      "type": "P",
+      "scope": "Sarah will bear Isaac and the covenant continues with his offspring.",
+      "finding": "Isaac is named. A specific later redeemer is not.",
+      "ids": [
+        "MP-011"
+      ]
+    },
+    {
+      "passage": "Genesis 22:1-14",
+      "type": "R",
+      "scope": "Abraham anticipates provision and a ram replaces Isaac.",
+      "finding": "The story supplies its own resolution before any later analogy.",
+      "ids": [
+        "MP-012"
+      ]
+    },
+    {
+      "passage": "Genesis 22:15-18",
+      "type": "P",
+      "scope": "Offspring multiply, possess enemies’ gates and mediate blessing.",
+      "finding": "A claim about one descendant leaves collective success and international benefit open.",
+      "ids": [
+        "MP-013"
+      ]
+    },
+    {
+      "passage": "Genesis 26:2-5",
+      "type": "P",
+      "scope": "Isaac receives land, numerous descendants and a renewed blessing.",
+      "finding": "The repetition shares Abraham’s promise. It supplies no separate identification of Jesus.",
+      "ids": [
+        "MP-014"
+      ]
+    },
+    {
+      "passage": "Genesis 28:10-13",
+      "type": "R",
+      "scope": "Jacob sees movement between heaven and earth in a dream.",
+      "finding": "Reusing the image leaves a future individual unspecified.",
+      "ids": [
+        "MP-015"
+      ]
+    },
+    {
+      "passage": "Genesis 28:13-17",
+      "type": "P",
+      "scope": "Land, widespread offspring, blessing and Jacob’s safe return belong together.",
+      "finding": "The promise includes personal and collective outcomes beyond genealogy.",
+      "ids": [
+        "MP-016"
+      ]
+    },
+    {
+      "passage": "Genesis 49:8-12",
+      "type": "D",
+      "scope": "Judah receives brothers’ homage, enduring authority, peoples’ obedience and abundance.",
+      "finding": "The disputed endpoint of the sceptre cannot by itself date a birth or establish the ruler’s identity.",
+      "ids": [
+        "MP-017",
+        "MP-018",
+        "MP-019",
+        "MP-020",
+        "MP-021"
+      ]
+    },
+    {
+      "passage": "Exodus 3:13-15",
+      "type": "R",
+      "scope": "God identifies himself to Moses for Israel.",
+      "finding": "Later first-person language requires a separate identity argument.",
+      "ids": [
+        "MP-022"
+      ]
+    },
+    {
+      "passage": "Exodus 12:1-51",
+      "type": "R",
+      "scope": "Households select, kill and eat an animal, mark doorways and remember deliverance.",
+      "finding": "Timing, blood and intact bones belong to a rite. A later death can evoke it without predicting another victim.",
+      "ids": [
+        "MP-023",
+        "MP-024",
+        "MP-025",
+        "MP-026",
+        "MP-027"
+      ]
+    },
+    {
+      "passage": "Exodus 15:1-18",
+      "type": "R",
+      "scope": "Israel sings of rescue from Pharaoh and God’s incomparable power.",
+      "finding": "Divine attributes and word associations do not supply a second exodus event.",
+      "ids": [
+        "MP-028",
+        "MP-029"
+      ]
+    },
+    {
+      "passage": "Exodus 17:1-7",
+      "type": "R",
+      "scope": "Water reaches the thirsty community through a struck rock.",
+      "finding": "Paul’s application supplies the identification with Christ.",
+      "ids": [
+        "MP-030"
+      ]
+    },
+    {
+      "passage": "Exodus 33:17-23",
+      "type": "R",
+      "scope": "Moses requests a vision and receives a declaration of divine freedom in mercy.",
+      "finding": "A later merciful act does not identify the speaker uniquely.",
+      "ids": [
+        "MP-031"
+      ]
+    },
+    {
+      "passage": "Leviticus 1:2-9",
+      "type": "R",
+      "scope": "A worshiper brings an unblemished animal and priests handle the blood and burning.",
+      "finding": "Selected sacrificial parallels leave the prescribed actors and actions distinct.",
+      "ids": [
+        "MP-032"
+      ]
+    },
+    {
+      "passage": "Leviticus 14:1-20",
+      "type": "R",
+      "scope": "A priest presents the recovering person and offerings in a purification rite.",
+      "finding": "A later encounter with disease does not reproduce this priestly role.",
+      "ids": [
+        "MP-033"
+      ]
+    },
+    {
+      "passage": "Leviticus 16:1-34",
+      "type": "R",
+      "scope": "The high priest purifies the sanctuary, sends away a goat and disposes of remains outside camp.",
+      "finding": "The blood and location come from one annual rite involving multiple animals.",
+      "ids": [
+        "MP-034",
+        "MP-035"
+      ]
+    },
+    {
+      "passage": "Leviticus 17:10-14",
+      "type": "R",
+      "scope": "The dietary prohibition links blood, life and altar atonement.",
+      "finding": "The rationale for a rule does not specify another death.",
+      "ids": [
+        "MP-036",
+        "MP-037"
+      ]
+    },
+    {
+      "passage": "Leviticus 23:33-43",
+      "type": "R",
+      "scope": "Booths includes assemblies, offerings and remembrance of wilderness life.",
+      "finding": "A festival invitation draws meaning from that setting without predicting the speaker.",
+      "ids": [
+        "MP-038"
+      ]
+    },
+    {
+      "passage": "Numbers 9:9-14",
+      "type": "R",
+      "scope": "A delayed Passover retains the intact-bone rule.",
+      "finding": "This repeats the requirement already compared in Exodus 12.",
+      "ids": [
+        "MP-039"
+      ]
+    },
+    {
+      "passage": "Numbers 21:4-9",
+      "type": "R",
+      "scope": "People bitten by snakes look at a raised bronze serpent and live.",
+      "finding": "A later analogy changes both the danger and the promised benefit.",
+      "ids": [
+        "MP-040"
+      ]
+    },
+    {
+      "passage": "Numbers 24:15-19",
+      "type": "P",
+      "scope": "A ruler from Israel strikes Moab and subdues Edom.",
+      "finding": "A celestial sign or royal title leaves the named victories unverified.",
+      "ids": [
+        "MP-041"
+      ]
+    },
+    {
+      "passage": "Deuteronomy 18:15-22",
+      "type": "D",
+      "scope": "A prophet like Moses speaks God’s words, Israel must listen and false speech is tested.",
+      "finding": "One successor and a continuing office are competing readings. Authority needs authentication.",
+      "ids": [
+        "MP-042",
+        "MP-043",
+        "MP-044",
+        "MP-045"
+      ]
+    },
+    {
+      "passage": "Deuteronomy 21:22-23",
+      "type": "R",
+      "scope": "An executed person displayed on wood must be buried that day to avoid defilement.",
+      "finding": "Application of a legal category does not predict an execution.",
+      "ids": [
+        "MP-046"
+      ]
+    },
+    {
+      "passage": "Joshua 5:13-15",
+      "type": "R",
+      "scope": "Joshua encounters an armed commander near Jericho and removes his sandals.",
+      "finding": "A later identification requires evidence beyond the encounter.",
+      "ids": [
+        "MP-047"
+      ]
+    },
+    {
+      "passage": "Ruth 4:1-12",
+      "type": "R",
+      "scope": "Boaz redeems property and preserves a family name through marriage.",
+      "finding": "Kinship obligations supply the historical setting for the analogy.",
+      "ids": [
+        "MP-048"
+      ]
+    },
+    {
+      "passage": "1 Samuel 2:27-36",
+      "type": "P",
+      "scope": "After judgment on Eli’s house a faithful priest receives an enduring house and serves before the anointed one.",
+      "finding": "The priest and the anointed figure have distinct roles. Both succession and continuity need evidence.",
+      "ids": [
+        "MP-049"
+      ]
+    },
+    {
+      "passage": "1 Samuel 2:1-10",
+      "type": "D",
+      "scope": "Hannah’s reversal song ends with judgment and strength for God’s anointed king.",
+      "finding": "The royal language leaves the king unnamed.",
+      "ids": [
+        "MP-050"
+      ]
+    },
+    {
+      "passage": "2 Samuel 7:8-17",
+      "type": "P",
+      "scope": "David’s offspring builds the sanctuary. Fatherhood, possible discipline and lasting dynasty accompany the promise.",
+      "finding": "Solomon explains the building. A later heir still needs a case for continuity of rule.",
+      "ids": [
+        "MP-051",
+        "MP-052",
+        "MP-053",
+        "MP-054"
+      ]
+    },
+    {
+      "passage": "2 Kings 2:1-18",
+      "type": "R",
+      "scope": "Elijah departs, Elisha succeeds and a search follows.",
+      "finding": "The narrative establishes succession. A second departure is a later comparison.",
+      "ids": [
+        "MP-055"
+      ]
+    },
+    {
+      "passage": "1 Chronicles 17:7-15",
+      "type": "P",
+      "scope": "David’s successor builds a house and receives enduring royal favor.",
+      "finding": "A parallel account of the dynastic promise in Samuel supplies overlapping evidence.",
+      "ids": [
+        "MP-056",
+        "MP-057",
+        "MP-058"
+      ]
+    },
+    {
+      "passage": "Job 9:25-35",
+      "type": "R",
+      "scope": "Job longs for an arbiter in his dispute with God.",
+      "finding": "The expressed need leaves an appointment unannounced.",
+      "ids": [
+        "MP-059"
+      ]
+    },
+    {
+      "passage": "Job 19:23-27",
+      "type": "D",
+      "scope": "Job hopes for a vindicator and a vision of God.",
+      "finding": "Disputed bodily language and timing leave the proposed resurrection and agent uncertain.",
+      "ids": [
+        "MP-060"
+      ]
+    },
+    {
+      "passage": "Psalm 2",
+      "type": "D",
+      "scope": "Rebellious rulers confront God’s installed king on Zion. He receives sonship, nations and power to break resistance.",
+      "finding": "Application of a title or a conspiracy leaves actual rule and submission of nations unverified.",
+      "ids": [
+        "MP-061",
+        "MP-062",
+        "MP-063",
+        "MP-064",
+        "MP-065",
+        "MP-066",
+        "MP-067",
+        "MP-068"
+      ]
+    },
+    {
+      "passage": "Psalm 8:1-2",
+      "type": "R",
+      "scope": "Children’s praise silences enemies.",
+      "finding": "A later scene of children praising someone reuses a hymn.",
+      "ids": [
+        "MP-069"
+      ]
+    },
+    {
+      "passage": "Psalm 8:3-9",
+      "type": "R",
+      "scope": "Humanity receives honor and dominion over creatures.",
+      "finding": "A representative reading needs separate grounds for restricting humanity to one individual.",
+      "ids": [
+        "MP-070"
+      ]
+    },
+    {
+      "passage": "Psalm 9:7-10",
+      "type": "R",
+      "scope": "The Lord judges justly and shelters the oppressed.",
+      "finding": "The psalm praises a continuing divine role.",
+      "ids": [
+        "MP-071"
+      ]
+    },
+    {
+      "passage": "Psalm 16:8-11",
+      "type": "D",
+      "scope": "The speaker trusts God to preserve life and grant enduring joy.",
+      "finding": "Rescue from death and resurrection after death are different readings of the same assurance.",
+      "ids": [
+        "MP-072",
+        "MP-073"
+      ]
+    },
+    {
+      "passage": "Psalm 17:13-15",
+      "type": "D",
+      "scope": "The speaker expects satisfaction on waking in God’s presence.",
+      "finding": "The time and kind of awakening remain uncertain.",
+      "ids": [
+        "MP-074"
+      ]
+    },
+    {
+      "passage": "Psalm 18:1-6",
+      "type": "R",
+      "scope": "A rescued speaker names God as protector.",
+      "finding": "The rescue supplies the metaphors used later.",
+      "ids": [
+        "MP-075"
+      ]
+    },
+    {
+      "passage": "Psalm 22",
+      "type": "R",
+      "scope": "One endangered speaker moves from abandonment and ridicule through bodily distress to answered prayer, communal praise and worldwide worship.",
+      "finding": "Clothing and mockery fit parts of the Passion narratives. Rescue, the disputed limb wording and the closing response cannot be inferred from those scenes.",
+      "ids": [
+        "MP-076",
+        "MP-077",
+        "MP-078",
+        "MP-079",
+        "MP-080",
+        "MP-081",
+        "MP-082",
+        "MP-083",
+        "MP-084",
+        "MP-085",
+        "MP-086",
+        "MP-087",
+        "MP-088",
+        "MP-089",
+        "MP-090",
+        "MP-091",
+        "MP-092",
+        "MP-093"
+      ]
+    },
+    {
+      "passage": "Psalm 23",
+      "type": "R",
+      "scope": "The Lord feeds, protects and hosts the speaker.",
+      "finding": "A later shepherd image is an analogy to the provider.",
+      "ids": [
+        "MP-094"
+      ]
+    },
+    {
+      "passage": "Psalm 24:1-10",
+      "type": "R",
+      "scope": "Worshipers need clean hands and pure hearts to ascend. The gates welcome the king of glory.",
+      "finding": "The worshiper and the entering king must be distinguished.",
+      "ids": [
+        "MP-095"
+      ]
+    },
+    {
+      "passage": "Psalm 30:1-5",
+      "type": "R",
+      "scope": "The speaker celebrates rescue from the pit.",
+      "finding": "Recovery from peril does not establish a death followed by resurrection.",
+      "ids": [
+        "MP-096"
+      ]
+    },
+    {
+      "passage": "Psalm 31",
+      "type": "R",
+      "scope": "A threatened speaker entrusts life to God amid isolation, slander and plots, then celebrates help.",
+      "finding": "A reused prayer and accounts of desertion draw on one lament.",
+      "ids": [
+        "MP-097",
+        "MP-098",
+        "MP-099",
+        "MP-100"
+      ]
+    },
+    {
+      "passage": "Psalm 34:15-22",
+      "type": "R",
+      "scope": "God protects the righteous through many troubles and guards their bones.",
+      "finding": "An intact body part alone cannot demonstrate the general assurance.",
+      "ids": [
+        "MP-101"
+      ]
+    },
+    {
+      "passage": "Psalm 35",
+      "type": "R",
+      "scope": "A petitioner faces false witnesses and hatred and asks for public vindication.",
+      "finding": "Hostility fits many conflicts. The appeal for judgment remains part of the prayer.",
+      "ids": [
+        "MP-102",
+        "MP-103"
+      ]
+    },
+    {
+      "passage": "Psalm 38",
+      "type": "R",
+      "scope": "An afflicted speaker acknowledges sin, loses companions and keeps silent before opponents.",
+      "finding": "The confession complicates identifying the whole speaker with a sinless sufferer.",
+      "ids": [
+        "MP-104",
+        "MP-105",
+        "MP-106",
+        "MP-107"
+      ]
+    },
+    {
+      "passage": "Psalm 40",
+      "type": "R",
+      "scope": "A rescued worshiper values obedience, proclaims deliverance and seeks help amid guilt and enemies.",
+      "finding": "The shifts between thanksgiving and petition limit a single biographical reading.",
+      "ids": [
+        "MP-108",
+        "MP-109",
+        "MP-110",
+        "MP-111"
+      ]
+    },
+    {
+      "passage": "Psalm 41:4-12",
+      "type": "R",
+      "scope": "A sick speaker admits sin and laments betrayal by a trusted companion.",
+      "finding": "Shared bread retains only part of the relationship and its setting.",
+      "ids": [
+        "MP-112"
+      ]
+    },
+    {
+      "passage": "Psalm 45",
+      "type": "R",
+      "scope": "A royal wedding celebrates the king’s beauty, justice, anointing, bride and future sons.",
+      "finding": "A royal address alone cannot establish that the wedding forecasts a future Messiah.",
+      "ids": [
+        "MP-113",
+        "MP-114",
+        "MP-115",
+        "MP-116",
+        "MP-117"
+      ]
+    },
+    {
+      "passage": "Psalm 55",
+      "type": "R",
+      "scope": "A companion betrays the speaker, who calls for judgment on enemies.",
+      "finding": "The plural curse gives no individual account of Judas’s death.",
+      "ids": [
+        "MP-118",
+        "MP-119"
+      ]
+    },
+    {
+      "passage": "Psalm 68:15-20",
+      "type": "R",
+      "scope": "God ascends victorious with captives and receives gifts.",
+      "finding": "Later distribution of gifts reverses the direction of transfer.",
+      "ids": [
+        "MP-120",
+        "MP-121"
+      ]
+    },
+    {
+      "passage": "Psalm 69",
+      "type": "R",
+      "scope": "A zealous petitioner endures reproach, alienation and bitter food, acknowledges folly and seeks vengeance and Zion’s restoration.",
+      "finding": "Multiple Passion echoes reuse one voice. They do not independently identify the speaker or verify restoration.",
+      "ids": [
+        "MP-122",
+        "MP-123",
+        "MP-124",
+        "MP-125",
+        "MP-126",
+        "MP-127",
+        "MP-128"
+      ]
+    },
+    {
+      "passage": "Psalm 72",
+      "type": "D",
+      "scope": "A royal prayer asks for justice for the poor, abundant crops, lasting peace, tribute and blessing across nations.",
+      "finding": "Gifts and blessing language leave the economic and political outcomes open.",
+      "ids": [
+        "MP-129",
+        "MP-130",
+        "MP-131",
+        "MP-132",
+        "MP-133"
+      ]
+    },
+    {
+      "passage": "Psalm 78:1-8",
+      "type": "R",
+      "scope": "A teacher introduces a retelling of Israel’s history for the next generation.",
+      "finding": "Teaching in parables reuses the introduction to this account.",
+      "ids": [
+        "MP-134",
+        "MP-135"
+      ]
+    },
+    {
+      "passage": "Psalm 80:14-19",
+      "type": "D",
+      "scope": "Israel asks God to strengthen his right-hand figure and restore the people.",
+      "finding": "A title cannot establish who embodies the vine or that Israel was restored.",
+      "ids": [
+        "MP-136"
+      ]
+    },
+    {
+      "passage": "Psalm 88",
+      "type": "R",
+      "scope": "An isolated sufferer prays from the edge of death and ends in darkness.",
+      "finding": "The psalm never narrates the later deliverance a resurrection reading requires.",
+      "ids": [
+        "MP-137",
+        "MP-138"
+      ]
+    },
+    {
+      "passage": "Psalm 89:5-13",
+      "type": "R",
+      "scope": "God rules the sea and subdues its waves.",
+      "finding": "A storm story evokes divine authority without creating a forecast.",
+      "ids": [
+        "MP-139"
+      ]
+    },
+    {
+      "passage": "Psalm 89:19-52",
+      "type": "P",
+      "scope": "David’s house receives priority and a lasting throne despite discipline. The psalm then laments a fallen crown.",
+      "finding": "The lament itself poses the problem of dynastic continuity.",
+      "ids": [
+        "MP-140",
+        "MP-141",
+        "MP-142",
+        "MP-143"
+      ]
+    },
+    {
+      "passage": "Psalm 90:1-6",
+      "type": "R",
+      "scope": "God’s eternity contrasts with human mortality.",
+      "finding": "The hymn supplies no future birth or identity test.",
+      "ids": [
+        "MP-144"
+      ]
+    },
+    {
+      "passage": "Psalm 91:9-16",
+      "type": "D",
+      "scope": "A protected worshiper receives angelic care, rescue and long life.",
+      "finding": "The temptation narrative quotes a promise rather than demonstrating a rescue from a fall.",
+      "ids": [
+        "MP-145"
+      ]
+    },
+    {
+      "passage": "Psalm 97",
+      "type": "R",
+      "scope": "The Lord reigns, idols are shamed and divine beings bow.",
+      "finding": "A later application of worship language depends on identifying its recipient.",
+      "ids": [
+        "MP-146"
+      ]
+    },
+    {
+      "passage": "Psalm 100",
+      "type": "R",
+      "scope": "Worshipers celebrate enduring goodness and faithfulness.",
+      "finding": "An abiding attribute supplies no dated event.",
+      "ids": [
+        "MP-147"
+      ]
+    },
+    {
+      "passage": "Psalm 102:1-11",
+      "type": "R",
+      "scope": "An afflicted person describes fading health and mockery.",
+      "finding": "Illness imagery does not specify a particular execution.",
+      "ids": [
+        "MP-148"
+      ]
+    },
+    {
+      "passage": "Psalm 102:25-28",
+      "type": "R",
+      "scope": "The maker outlasts creation and generations of servants endure.",
+      "finding": "Hebrews applies the address to the Son. That reception alone does not date his existence.",
+      "ids": [
+        "MP-149"
+      ]
+    },
+    {
+      "passage": "Psalm 109:21-31",
+      "type": "R",
+      "scope": "A poor petitioner endures ridicule and seeks vindication.",
+      "finding": "A gesture of mockery is shared with other laments.",
+      "ids": [
+        "MP-150"
+      ]
+    },
+    {
+      "passage": "Psalm 110:1-3",
+      "type": "D",
+      "scope": "The addressed lord is seated beside God until enemies are subdued, with rule extending from Zion.",
+      "finding": "An exaltation claim leaves the subjection of enemies unverified.",
+      "ids": [
+        "MP-151",
+        "MP-152",
+        "MP-153"
+      ]
+    },
+    {
+      "passage": "Psalm 110:4-7",
+      "type": "D",
+      "scope": "A sworn continuing priesthood accompanies judgment of rulers.",
+      "finding": "The oath is a distinct proposition within the royal poem. Heavenly service lacks independent verification.",
+      "ids": [
+        "MP-154"
+      ]
+    },
+    {
+      "passage": "Psalm 112",
+      "type": "R",
+      "scope": "A righteous person is generous, just and secure.",
+      "finding": "This moral portrait fits a class of people.",
+      "ids": [
+        "MP-155"
+      ]
+    },
+    {
+      "passage": "Psalm 118:14-29",
+      "type": "R",
+      "scope": "A survivor enters in thanksgiving, the rejected stone gains honor and worshipers pronounce a blessing.",
+      "finding": "The role of the speaker, stone and arriving worshiper cannot be assumed identical from later quotations.",
+      "ids": [
+        "MP-156",
+        "MP-157",
+        "MP-158",
+        "MP-159"
+      ]
+    },
+    {
+      "passage": "Psalm 132:11-18",
+      "type": "P",
+      "scope": "David’s offspring sit on his throne, with covenant fidelity required of subsequent sons and Zion blessed.",
+      "finding": "Descent alone leaves occupancy and the condition untested.",
+      "ids": [
+        "MP-160"
+      ]
+    },
+    {
+      "passage": "Psalm 129:1-4",
+      "type": "R",
+      "scope": "Israel recalls repeated oppression in plowing imagery.",
+      "finding": "The collective speaker limits a direct reading of an individual’s wounds.",
+      "ids": [
+        "MP-161"
+      ]
+    },
+    {
+      "passage": "Psalm 138",
+      "type": "D",
+      "scope": "Kings hear the Lord’s words and give thanks for his greatness.",
+      "finding": "Praise of the Lord does not identify a particular Davidic heir.",
+      "ids": [
+        "MP-162"
+      ]
+    },
+    {
+      "passage": "Psalm 147:1-6",
+      "type": "R",
+      "scope": "God gathers outcasts, heals and lifts the afflicted.",
+      "finding": "Healing parallels leave the gathering of Israel outside the comparison.",
+      "ids": [
+        "MP-163"
+      ]
+    },
+    {
+      "passage": "Proverbs 1:20-33",
+      "type": "R",
+      "scope": "Wisdom offers correction and warns those who refuse.",
+      "finding": "Identifying the personification with Jesus requires a separate premise.",
+      "ids": [
+        "MP-164"
+      ]
+    },
+    {
+      "passage": "Proverbs 8:22-31",
+      "type": "R",
+      "scope": "Wisdom speaks of her place before and during creation.",
+      "finding": "Poetic personification permits several accounts of the speaker.",
+      "ids": [
+        "MP-165"
+      ]
+    },
+    {
+      "passage": "Song of Solomon 5:10-16",
+      "type": "R",
+      "scope": "The beloved receives a physical description in a love poem.",
+      "finding": "Praise of the lover gives no predictive identification.",
+      "ids": [
+        "MP-166"
+      ]
+    },
+    {
+      "passage": "Isaiah 2:1-4",
+      "type": "P",
+      "scope": "Nations seek instruction in Zion, disputes are settled and weapons become tools as warfare ends.",
+      "finding": "Teaching or peacemaking alone leaves international disarmament unverified.",
+      "ids": [
+        "MP-167",
+        "MP-168"
+      ]
+    },
+    {
+      "passage": "Isaiah 6:1-8",
+      "type": "R",
+      "scope": "Isaiah sees the enthroned Lord, receives cleansing and volunteers.",
+      "finding": "The vision and commission concern Isaiah’s encounter.",
+      "ids": [
+        "MP-169",
+        "MP-170"
+      ]
+    },
+    {
+      "passage": "Isaiah 6:9-13",
+      "type": "P",
+      "scope": "Unresponsive hearers face devastation, depopulation and a remaining stump.",
+      "finding": "Later unbelief alone leaves the original audience and aftermath unresolved.",
+      "ids": [
+        "MP-171",
+        "MP-172"
+      ]
+    },
+    {
+      "passage": "Isaiah 7:10-17",
+      "type": "D",
+      "scope": "A child named Immanuel marks a deadline before which the two feared kings lose their lands.",
+      "finding": "A birth tradition needs to explain how the sign reassured Ahaz within that interval.",
+      "ids": [
+        "MP-173",
+        "MP-174"
+      ]
+    },
+    {
+      "passage": "Isaiah 8:5-10",
+      "type": "P",
+      "scope": "Assyrian power floods Judah up to the neck and opposing plans fail.",
+      "finding": "The name Immanuel recurs within a crisis involving Assyria.",
+      "ids": [
+        "MP-175"
+      ]
+    },
+    {
+      "passage": "Isaiah 8:11-18",
+      "type": "D",
+      "scope": "The Lord becomes both sanctuary and stumbling stone for Israel and Judah.",
+      "finding": "A metaphor for opposition cannot alone establish a new identity for the Lord.",
+      "ids": [
+        "MP-176"
+      ]
+    },
+    {
+      "passage": "Isaiah 9:1-7",
+      "type": "P",
+      "scope": "Light reaches the northern districts, oppression ends and war gear burns. A child rules David’s throne with lasting justice and peace.",
+      "finding": "Galilean preaching supports geography. Titles and a birth leave liberation, government and lasting peace unverified. Verses 1–5 and 6–7 can also be tested separately.",
+      "ids": [
+        "MP-177",
+        "MP-178",
+        "MP-179",
+        "MP-180",
+        "MP-181",
+        "MP-182",
+        "MP-183",
+        "MP-184",
+        "MP-185",
+        "MP-186",
+        "MP-187",
+        "MP-188"
+      ]
+    },
+    {
+      "passage": "Isaiah 11:1-9",
+      "type": "P",
+      "scope": "Jesse’s shoot receives the Spirit, judges for the poor, defeats wickedness and presides over a world free of harm on the holy mountain.",
+      "finding": "Ancestry and wisdom alone leave justice and security unestablished, even if the animals are figurative.",
+      "ids": [
+        "MP-189",
+        "MP-190",
+        "MP-191",
+        "MP-192",
+        "MP-193",
+        "MP-194",
+        "MP-195",
+        "MP-196"
+      ]
+    },
+    {
+      "passage": "Isaiah 11:10-16",
+      "type": "P",
+      "scope": "Nations seek Jesse’s root and a dispersed remnant returns as the divided people reunite.",
+      "finding": "Gentile interest does not establish a reunited remnant. The repeated day formula permits a separate test.",
+      "ids": [
+        "MP-197"
+      ]
+    },
+    {
+      "passage": "Isaiah 12:1-6",
+      "type": "R",
+      "scope": "A restored community gives thanks for salvation.",
+      "finding": "A song of gratitude alone does not name its later human agent.",
+      "ids": [
+        "MP-198"
+      ]
+    },
+    {
+      "passage": "Isaiah 22:15-25",
+      "type": "P",
+      "scope": "Eliakim replaces Shebna and receives authority over David’s house.",
+      "finding": "Later use of the key image does not transfer the named appointment wholesale.",
+      "ids": [
+        "MP-199"
+      ]
+    },
+    {
+      "passage": "Isaiah 25:6-9",
+      "type": "P",
+      "scope": "God hosts the peoples, ends death and removes tears and disgrace.",
+      "finding": "A single resurrection claim leaves the universal end of death open.",
+      "ids": [
+        "MP-200"
+      ]
+    },
+    {
+      "passage": "Isaiah 26:19-21",
+      "type": "D",
+      "scope": "The dead rise and the inhabitants seek shelter during judgment.",
+      "finding": "The collective language outruns an individual return to life.",
+      "ids": [
+        "MP-201"
+      ]
+    },
+    {
+      "passage": "Isaiah 28:14-22",
+      "type": "D",
+      "scope": "A secure foundation in Zion contrasts with the rulers’ false refuge swept away in judgment.",
+      "finding": "Application to a person requires identifying both the refuge and its historical setting.",
+      "ids": [
+        "MP-202",
+        "MP-203"
+      ]
+    },
+    {
+      "passage": "Isaiah 29:13-16",
+      "type": "P",
+      "scope": "Lip service and distant hearts provoke an act confounding the wise.",
+      "finding": "A later rebuke may repeat the diagnosis without demonstrating the promised reversal.",
+      "ids": [
+        "MP-204",
+        "MP-205"
+      ]
+    },
+    {
+      "passage": "Isaiah 32:1-8",
+      "type": "D",
+      "scope": "A righteous king and just officials give protection and restore discernment.",
+      "finding": "A personal refuge metaphor alone leaves public justice untested.",
+      "ids": [
+        "MP-206"
+      ]
+    },
+    {
+      "passage": "Isaiah 35:1-10",
+      "type": "P",
+      "scope": "God comes to save, disabilities are healed, wilderness blooms and the redeemed return safely to Zion.",
+      "finding": "Accounts of healing leave the return and renewal open.",
+      "ids": [
+        "MP-207",
+        "MP-208"
+      ]
+    },
+    {
+      "passage": "Isaiah 40:1-11",
+      "type": "P",
+      "scope": "A road is prepared for the Lord, his glory becomes visible and he comes with recompense to gather his flock.",
+      "finding": "The herald and shepherd images support a unified reading. John’s ministry alone cannot establish the return and gathering.",
+      "ids": [
+        "MP-209",
+        "MP-210",
+        "MP-211",
+        "MP-212"
+      ]
+    },
+    {
+      "passage": "Isaiah 42:1-9",
+      "type": "P",
+      "scope": "The empowered servant gently establishes justice, brings light to nations and frees prisoners.",
+      "finding": "Quiet conduct cannot substitute for justice reaching the coastlands. Verses 5–9 renew the address and may be distinguished.",
+      "ids": [
+        "MP-213",
+        "MP-214",
+        "MP-215",
+        "MP-216",
+        "MP-217",
+        "MP-218",
+        "MP-219"
+      ]
+    },
+    {
+      "passage": "Isaiah 43:8-13",
+      "type": "R",
+      "scope": "The Lord calls Israel to witness his exclusive saving power.",
+      "finding": "Identifying Jesus with that speaker depends on a theological link.",
+      "ids": [
+        "MP-220"
+      ]
+    },
+    {
+      "passage": "Isaiah 44:1-5",
+      "type": "P",
+      "scope": "God gives water and Spirit to Jacob’s offspring, who publicly identify with Israel.",
+      "finding": "A later outpouring must establish recipients and their renewed allegiance.",
+      "ids": [
+        "MP-221"
+      ]
+    },
+    {
+      "passage": "Isaiah 45:20-25",
+      "type": "D",
+      "scope": "The nations are summoned to the only savior and every knee will bow.",
+      "finding": "Applying the language to Jesus leaves universal allegiance to be shown.",
+      "ids": [
+        "MP-222",
+        "MP-223"
+      ]
+    },
+    {
+      "passage": "Isaiah 46:8-11",
+      "type": "R",
+      "scope": "God contrasts his ability to carry out his plans with idols and summons an agent from the east.",
+      "finding": "The statement about foreknowledge does not identify a future Messiah.",
+      "ids": [
+        "MP-224"
+      ]
+    },
+    {
+      "passage": "Isaiah 48:12-15",
+      "type": "R",
+      "scope": "The creator addresses Israel and announces action against Babylon.",
+      "finding": "A shared title cannot identify the speaker across texts.",
+      "ids": [
+        "MP-225"
+      ]
+    },
+    {
+      "passage": "Isaiah 48:16-19",
+      "type": "D",
+      "scope": "A speaker describes being sent and Israel hears a call to follow divine teaching.",
+      "finding": "The speaker transition is disputed. A teaching mission alone does not identify him.",
+      "ids": [
+        "MP-226"
+      ]
+    },
+    {
+      "passage": "Isaiah 49:1-7",
+      "type": "P",
+      "scope": "The servant called Israel restores Jacob, extends salvation abroad and receives homage from rulers after contempt.",
+      "finding": "Gentile mission has support. Restoration of Israel, the servant’s identity and the reversal before rulers remain open.",
+      "ids": [
+        "MP-227",
+        "MP-228",
+        "MP-229",
+        "MP-230",
+        "MP-231",
+        "MP-232",
+        "MP-233"
+      ]
+    },
+    {
+      "passage": "Isaiah 50:1-3",
+      "type": "R",
+      "scope": "The Lord invokes power over sea and sky in answering Zion’s complaint.",
+      "finding": "Darkness at an execution need not be the same action.",
+      "ids": [
+        "MP-234"
+      ]
+    },
+    {
+      "passage": "Isaiah 50:4-11",
+      "type": "D",
+      "scope": "An instructed speaker sustains others, endures assault and trusts God to vindicate him against accusers.",
+      "finding": "Blows and spitting resemble the Passion. The speaker and the promised vindication require separate support.",
+      "ids": [
+        "MP-235",
+        "MP-236",
+        "MP-237",
+        "MP-238",
+        "MP-239"
+      ]
+    },
+    {
+      "passage": "Isaiah 52:7-12",
+      "type": "R",
+      "scope": "A herald announces peace, Zion’s restoration and God’s reign as the people depart under protection.",
+      "finding": "A preacher on a mountain alone does not establish this announcement or return.",
+      "ids": [
+        "MP-240"
+      ]
+    },
+    {
+      "passage": "Isaiah 52:13-53:12",
+      "type": "D",
+      "scope": "The servant is exalted after rejection, violence, death and burial. The poem connects suffering for others with offspring, prolonged days, vindication and benefit to many.",
+      "finding": "Execution and abuse fit important details. Identity, the meaning of bearing guilt and the later life and offspring remain disputed. The poem crosses the chapter boundary.",
+      "ids": [
+        "MP-241",
+        "MP-242",
+        "MP-243",
+        "MP-244",
+        "MP-245",
+        "MP-246",
+        "MP-247",
+        "MP-248",
+        "MP-249",
+        "MP-250",
+        "MP-251",
+        "MP-252",
+        "MP-253",
+        "MP-254",
+        "MP-255",
+        "MP-256",
+        "MP-257",
+        "MP-258",
+        "MP-259",
+        "MP-260",
+        "MP-261",
+        "MP-262",
+        "MP-263",
+        "MP-264",
+        "MP-265",
+        "MP-266",
+        "MP-267",
+        "MP-268",
+        "MP-269",
+        "MP-270",
+        "MP-271",
+        "MP-272",
+        "MP-273",
+        "MP-274",
+        "MP-275",
+        "MP-276",
+        "MP-277",
+        "MP-278",
+        "MP-279"
+      ]
+    },
+    {
+      "passage": "Isaiah 55:1-5",
+      "type": "D",
+      "scope": "A covenant invitation invokes David’s enduring favors, witness and leadership, then nations responding to a summons.",
+      "finding": "A claim to testify before Pilate leaves the transition from David to the addressee and the nations’ response unresolved.",
+      "ids": [
+        "MP-280",
+        "MP-281",
+        "MP-282",
+        "MP-283"
+      ]
+    },
+    {
+      "passage": "Isaiah 59:14-21",
+      "type": "P",
+      "scope": "The Lord intervenes where justice fails, repays enemies and brings redemption to Zion with an enduring covenant of Spirit and words.",
+      "finding": "Presence in Jerusalem and hope for redemption do not document the reversal or its beneficiaries.",
+      "ids": [
+        "MP-284",
+        "MP-285",
+        "MP-286"
+      ]
+    },
+    {
+      "passage": "Isaiah 60:1-9",
+      "type": "P",
+      "scope": "Zion rises in light as nations, rulers, returning children and wealth converge.",
+      "finding": "Visitors to a child do not establish the city’s restoration.",
+      "ids": [
+        "MP-287"
+      ]
+    },
+    {
+      "passage": "Isaiah 61:1-4",
+      "type": "D",
+      "scope": "An anointed herald announces good news, release, favor, vengeance and comfort for Zion, followed by rebuilding.",
+      "finding": "Luke’s proclamation closely fits part of the task. The announcement and the realized release, judgment and reconstruction must be assessed separately.",
+      "ids": [
+        "MP-288",
+        "MP-289",
+        "MP-290",
+        "MP-291"
+      ]
+    },
+    {
+      "passage": "Jeremiah 11:18-23",
+      "type": "R",
+      "scope": "People in Anathoth threaten Jeremiah for prophesying and face judgment.",
+      "finding": "The text identifies the threatened prophet and his opponents.",
+      "ids": [
+        "MP-292"
+      ]
+    },
+    {
+      "passage": "Jeremiah 23:1-8",
+      "type": "P",
+      "scope": "A Davidic branch reigns justly, Judah is saved and Israel dwells securely after gathering.",
+      "finding": "Descent or a title cannot verify a safe and reunited population.",
+      "ids": [
+        "MP-293",
+        "MP-294"
+      ]
+    },
+    {
+      "passage": "Jeremiah 31:15-22",
+      "type": "D",
+      "scope": "Israel is called home amid an enigmatic saying about a woman and a man.",
+      "finding": "The disputed phrase supplies no explicit conception mechanism.",
+      "ids": [
+        "MP-295"
+      ]
+    },
+    {
+      "passage": "Jeremiah 31:31-34",
+      "type": "P",
+      "scope": "Israel and Judah receive a new covenant with internalized instruction, general knowledge of God and forgiveness.",
+      "finding": "Mediation and meal imagery do not establish these outcomes throughout both houses.",
+      "ids": [
+        "MP-296"
+      ]
+    },
+    {
+      "passage": "Jeremiah 33:14-18",
+      "type": "P",
+      "scope": "A righteous Davidic branch brings safety to Judah and Jerusalem alongside royal and priestly continuity.",
+      "finding": "Genealogy alone leaves public security and institutional continuity open.",
+      "ids": [
+        "MP-297"
+      ]
+    },
+    {
+      "passage": "Ezekiel 34:20-31",
+      "type": "P",
+      "scope": "One Davidic shepherd tends the rescued flock under a covenant of peace with security and food.",
+      "finding": "A shepherd title leaves the people’s safety and provision unverified.",
+      "ids": [
+        "MP-298"
+      ]
+    },
+    {
+      "passage": "Ezekiel 37:15-28",
+      "type": "P",
+      "scope": "Two peoples become one in their land under one Davidic king, with lasting sanctuary and covenant.",
+      "finding": "A throne announcement cannot demonstrate reunification or enduring residence.",
+      "ids": [
+        "MP-299"
+      ]
+    },
+    {
+      "passage": "Daniel 2:31-45",
+      "type": "P",
+      "scope": "A kingdom arises in the specified rulers’ time, ends rival kingdoms and endures.",
+      "finding": "Growth of a movement alone cannot demonstrate replacement of the kingdoms.",
+      "ids": [
+        "MP-300"
+      ]
+    },
+    {
+      "passage": "Daniel 7:9-27",
+      "type": "D",
+      "scope": "A humanlike figure approaches the Ancient of Days and receives lasting dominion. The interpretation gives the kingdom to the holy ones.",
+      "finding": "Heavenly exaltation language leaves universal service and the people’s rule unverified.",
+      "ids": [
+        "MP-301",
+        "MP-302",
+        "MP-303"
+      ]
+    },
+    {
+      "passage": "Daniel 9:24-27",
+      "type": "D",
+      "scope": "Seventy weeks concern the people and city, atonement and lasting righteousness, anointed figures, destruction and an end to sacrifice.",
+      "finding": "Execution before the temple fell fits one sequence. The starting point, intervals, actors and full set of outcomes remain contested.",
+      "ids": [
+        "MP-304",
+        "MP-305",
+        "MP-306",
+        "MP-307",
+        "MP-308",
+        "MP-309",
+        "MP-310"
+      ]
+    },
+    {
+      "passage": "Daniel 10:4-9",
+      "type": "R",
+      "scope": "Daniel sees a radiant figure beside the Tigris and loses strength.",
+      "finding": "Resemblance to later visions does not date a second encounter or establish identity.",
+      "ids": [
+        "MP-311"
+      ]
+    },
+    {
+      "passage": "Hosea 11:1-7",
+      "type": "R",
+      "scope": "God remembers calling Israel from Egypt and describes subsequent rebellion.",
+      "finding": "Matthew’s use of the journey is a retrospective parallel.",
+      "ids": [
+        "MP-312"
+      ]
+    },
+    {
+      "passage": "Hosea 13:12-16",
+      "type": "D",
+      "scope": "Ephraim faces death and destruction. The ransom language may be a question or promise.",
+      "finding": "The reversal of a taunt in later use cannot settle whether rescue is offered here.",
+      "ids": [
+        "MP-313"
+      ]
+    },
+    {
+      "passage": "Joel 2:28-32",
+      "type": "P",
+      "scope": "The Spirit is poured out, signs precede the day of the Lord and those calling on the Lord find escape in Zion among survivors.",
+      "finding": "An inclusive offer fits part of the text. Actual deliverance and the surrounding signs remain open.",
+      "ids": [
+        "MP-314"
+      ]
+    },
+    {
+      "passage": "Jonah 1:17-2:10",
+      "type": "R",
+      "scope": "Jonah survives confinement in a fish, prays and is released.",
+      "finding": "The comparison with burial changes the subject’s condition and requires a separate chronology.",
+      "ids": [
+        "MP-315"
+      ]
+    },
+    {
+      "passage": "Micah 5:2-6",
+      "type": "P",
+      "scope": "A ruler comes from Bethlehem, shepherds a secure people and delivers them against Assyria.",
+      "finding": "The Gospel birthplace fits one reading of origin. Birth alone cannot establish rule or the named deliverance.",
+      "ids": [
+        "MP-316",
+        "MP-317",
+        "MP-318"
+      ]
+    },
+    {
+      "passage": "Haggai 2:1-9",
+      "type": "P",
+      "scope": "The nations shake, wealth comes into the house and its greater glory accompanies peace.",
+      "finding": "A temple visit does not establish that sequence.",
+      "ids": [
+        "MP-319"
+      ]
+    },
+    {
+      "passage": "Haggai 2:20-23",
+      "type": "P",
+      "scope": "Kingdoms fall and the Lord chooses Zerubbabel as his signet.",
+      "finding": "An ancestor appearing in a genealogy does not transfer his named role.",
+      "ids": [
+        "MP-320"
+      ]
+    },
+    {
+      "passage": "Zechariah 3:6-10",
+      "type": "D",
+      "scope": "Joshua and companions serve as signs of the Branch, removal of guilt and neighborly peace.",
+      "finding": "Completing a task does not uniquely identify the Branch or demonstrate the result.",
+      "ids": [
+        "MP-321"
+      ]
+    },
+    {
+      "passage": "Zechariah 6:9-15",
+      "type": "D",
+      "scope": "A crowning sign links the Branch, temple construction, rule and peaceful counsel involving priesthood.",
+      "finding": "Disputed distribution of offices and the temple project limit a single-person identification.",
+      "ids": [
+        "MP-322"
+      ]
+    },
+    {
+      "passage": "Zechariah 9:9-10",
+      "type": "P",
+      "scope": "Zion receives her just, victorious or vindicated king on a donkey. Chariots, warhorses and battle bows disappear, peace reaches nations and rule extends across lands.",
+      "finding": "The narrated mount fits. The entry does not establish the rider’s government, disarmament or international peace.",
+      "ids": [
+        "MP-323",
+        "MP-324",
+        "MP-325",
+        "MP-326",
+        "MP-327",
+        "MP-328"
+      ]
+    },
+    {
+      "passage": "Zechariah 10:3-12",
+      "type": "D",
+      "scope": "Judah supplies leadership amid victory, restoration and the gathering of scattered people.",
+      "finding": "A cornerstone metaphor cannot establish those collective results.",
+      "ids": [
+        "MP-329"
+      ]
+    },
+    {
+      "passage": "Zechariah 11:4-17",
+      "type": "D",
+      "scope": "The shepherd tends the doomed flock, removes three shepherds in one month and withdraws care. Two broken staffs frame the payment and the rupture between Judah and Israel.",
+      "finding": "Silver and temple imagery recur in Matthew. The actors, order, month and two broken relationships remain unexplained. Verses 15–17 introduce another shepherd.",
+      "ids": [
+        "MP-330",
+        "MP-331",
+        "MP-332",
+        "MP-333",
+        "MP-334",
+        "MP-335",
+        "MP-336",
+        "MP-337",
+        "MP-338",
+        "MP-339",
+        "MP-340",
+        "MP-341",
+        "MP-342"
+      ]
+    },
+    {
+      "passage": "Zechariah 12:1-14",
+      "type": "P",
+      "scope": "Jerusalem is defended, attacking nations face defeat and households mourn the pierced figure.",
+      "finding": "John reports a wound. The victim’s identity, civic rescue and family mourning cannot be inferred from that report.",
+      "ids": [
+        "MP-343",
+        "MP-344",
+        "MP-345"
+      ]
+    },
+    {
+      "passage": "Zechariah 13:7-9",
+      "type": "P",
+      "scope": "A sword strikes the shepherd, the flock disperses, two portions perish and a third is refined into a renewed relationship.",
+      "finding": "The disciples flee at arrest. Matthew does not document the demographic outcome or an origin for the diaspora.",
+      "ids": [
+        "MP-346",
+        "MP-347",
+        "MP-348",
+        "MP-349"
+      ]
+    },
+    {
+      "passage": "Zechariah 14:1-11",
+      "type": "O",
+      "scope": "After an assault the Lord stands on Olivet, the mountain splits and the vision extends to living waters and universal rule.",
+      "finding": "Acts describes departure and promises a return. No arrival or transformation is reported.",
+      "ids": [
+        "MP-350"
+      ]
+    },
+    {
+      "passage": "Malachi 2:17-3:5",
+      "type": "P",
+      "scope": "A herald prepares the Lord’s sudden temple visitation. Levi’s descendants are refined, offerings restored and exploitation judged.",
+      "finding": "John’s preaching and the temple protest fit parts of the scene. The visit alone cannot establish reform or identify a new covenant.",
+      "ids": [
+        "MP-351",
+        "MP-352",
+        "MP-353"
+      ]
+    },
+    {
+      "passage": "Malachi 3:6-7",
+      "type": "R",
+      "scope": "God’s constancy explains Jacob’s survival and grounds a call to return.",
+      "finding": "A later confession of constancy is a theological parallel.",
+      "ids": [
+        "MP-354"
+      ]
+    },
+    {
+      "passage": "Malachi 4:1-6",
+      "type": "P",
+      "scope": "Elijah precedes the day of judgment and turns generations toward each other to avert a curse.",
+      "finding": "John’s role and response to his preaching have support. Personal identity, reciprocal restoration and the wider day remain unsettled.",
+      "ids": [
+        "MP-355",
+        "MP-356"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "MP-001",
+      "title": "Virgin birth of Jesus",
+      "source": "Genesis 3:15",
+      "target": "Galatians 4:4-5; Matthew 1:18",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-002",
+      "title": "Defeat of Satan",
+      "source": "Genesis 3:15",
+      "target": "Hebrews 2:14; 1 John 3:8",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-003",
+      "title": "Crucifixion wounds to Jesus' heels",
+      "source": "Genesis 3:15",
+      "target": "Matthew 27:35; Luke 24:39-40",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-004",
+      "title": "Enoch as a type of Jesus' ascension",
+      "source": "Genesis 5:24",
+      "target": "Mark 16:19; Revelation 12:5",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-005",
+      "title": "Shem's God as his descendant",
+      "source": "Genesis 9:26, 27",
+      "target": "Luke 3:23-36",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-006",
+      "title": "Abraham's descendant brings blessing to every nation",
+      "source": "Genesis 12:3",
+      "target": "Galatians 3:8; Acts 3:25, 26",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-007",
+      "title": "Abraham's promised offspring identified with Christ",
+      "source": "Genesis 12:7",
+      "target": "Galatians 3:16",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-008",
+      "title": "Jesus' priesthood patterned on Melchizedek",
+      "source": "Genesis 14:18",
+      "target": "Hebrews 6:20",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-009",
+      "title": "Messianic kingship of righteousness and peace",
+      "source": "Genesis 14:18",
+      "target": "Hebrews 7:2",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-010",
+      "title": "Bread and wine anticipate the Lord's Supper",
+      "source": "Genesis 14:18",
+      "target": "Matthew 26:26-29",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-011",
+      "title": "Descent through Isaac",
+      "source": "Genesis 17:19",
+      "target": "Romans 9:7",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-012",
+      "title": "Jesus as God's sacrificial lamb",
+      "source": "Genesis 22:8",
+      "target": "John 1:29",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-013",
+      "title": "Universal blessing through Isaac's offspring",
+      "source": "Genesis 22:18",
+      "target": "Galatians 3:16",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-014",
+      "title": "Redeemer from Isaac's lineage",
+      "source": "Genesis 26:2-5",
+      "target": "Hebrews 11:18",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-015",
+      "title": "Jesus as the connection between earth and heaven",
+      "source": "Genesis 28:12",
+      "target": "John 1:51",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-016",
+      "title": "Descent through Jacob",
+      "source": "Genesis 28:14",
+      "target": "Luke 3:34",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-017",
+      "title": "Timing of the Messiah's arrival",
+      "source": "Genesis 49:10",
+      "target": "Luke 2:1-7; Galatians 4:4",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-018",
+      "title": "Descent from Judah",
+      "source": "Genesis 49:10",
+      "target": "Luke 3:33",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-019",
+      "title": "Shiloh interpreted as the one commissioned by God",
+      "source": "Genesis 49:10",
+      "target": "John 17:3",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-020",
+      "title": "Messiah arrives before Judah loses its identity",
+      "source": "Genesis 49:10",
+      "target": "John 11:47-52",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-021",
+      "title": "Peoples become obedient to the Messiah",
+      "source": "Genesis 49:10",
+      "target": "John 10:16",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-022",
+      "title": "Jesus identified with the divine self-designation",
+      "source": "Exodus 3:13-15",
+      "target": "John 4:26; John 8:58",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-023",
+      "title": "Presentation of Jesus four days before Passover",
+      "source": "Exodus 12:3-6",
+      "target": "Mark 11:7-11",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-024",
+      "title": "Jesus as an unblemished sacrifice",
+      "source": "Exodus 12:5",
+      "target": "Hebrews 9:14; 1 Peter 1:19",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-025",
+      "title": "Deliverance from divine wrath through Jesus' blood",
+      "source": "Exodus 12:13",
+      "target": "Romans 5:8",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-026",
+      "title": "Passover as a type of Christ",
+      "source": "Exodus 12:21-27",
+      "target": "1 Corinthians 5:7",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-027",
+      "title": "Jesus' bones remain intact at crucifixion",
+      "source": "Exodus 12:46",
+      "target": "John 19:31-36",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-028",
+      "title": "Exaltation of Jesus linked to Yeshua",
+      "source": "Exodus 15:2",
+      "target": "Acts 7:55, 56",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-029",
+      "title": "Jesus' holiness",
+      "source": "Exodus 15:11",
+      "target": "Luke 1:35; Acts 4:27",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-030",
+      "title": "Wilderness rock identified with Christ",
+      "source": "Exodus 17:6",
+      "target": "1 Corinthians 10:4",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-031",
+      "title": "Jesus' merciful character",
+      "source": "Exodus 33:19",
+      "target": "Luke 1:72",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-032",
+      "title": "Christ's death as a pleasing offering to God",
+      "source": "Leviticus 1:2-9",
+      "target": "Ephesians 5:2",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-033",
+      "title": "Healing of leprosy as a sign to priests",
+      "source": "Leviticus 14:11",
+      "target": "Luke 5:12-14; Acts 6:7",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-034",
+      "title": "Atonement ritual as a type of Jesus' unique sacrifice",
+      "source": "Leviticus 16:15-17",
+      "target": "Hebrews 9:7-14",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-035",
+      "title": "Jesus suffers outside the settlement",
+      "source": "Leviticus 16:27",
+      "target": "Matthew 27:33; Hebrews 13:11, 12",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-036",
+      "title": "Life and redemption through sacrificial blood",
+      "source": "Leviticus 17:11",
+      "target": "Matthew 26:28; Mark 10:45",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-037",
+      "title": "Atonement by Jesus' blood",
+      "source": "Leviticus 17:11",
+      "target": "Romans 3:23-24; 1 John 1:7",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-038",
+      "title": "Drink offering linked to Jesus' invitation to the thirsty",
+      "source": "Leviticus 23:36-37",
+      "target": "John 7:37",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-039",
+      "title": "No broken bones at Jesus' death",
+      "source": "Numbers 9:12",
+      "target": "John 19:31-36",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-040",
+      "title": "Raised serpent as a type of crucifixion",
+      "source": "Numbers 21:9",
+      "target": "John 3:14-18; John 12:32",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-041",
+      "title": "Messianic arrival at a later time",
+      "source": "Numbers 24:17",
+      "target": "John 1:14; Galatians 4:4",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-042",
+      "title": "Jesus identified as the expected prophet",
+      "source": "Deuteronomy 18:15",
+      "target": "John 6:14",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-043",
+      "title": "Belief in Moses linked to belief in Jesus",
+      "source": "Deuteronomy 18:15-16",
+      "target": "John 5:45-47",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-044",
+      "title": "Jesus speaks God's message as his envoy",
+      "source": "Deuteronomy 18:18",
+      "target": "John 8:28, 29",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-045",
+      "title": "Accountability for rejecting Jesus' message",
+      "source": "Deuteronomy 18:19",
+      "target": "Acts 3:22-23",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-046",
+      "title": "Crucifixion associated with a curse",
+      "source": "Deuteronomy 21:23",
+      "target": "Galatians 3:10-13",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-047",
+      "title": "Commander figure identified with the agent of salvation",
+      "source": "Joshua 5:14-15",
+      "target": "Hebrews 2:10",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-048",
+      "title": "Family redemption as a type of Christ's redemption",
+      "source": "Ruth 4:4-10",
+      "target": "Ephesians 1:3-7",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-049",
+      "title": "Jesus as the reliable priest",
+      "source": "1 Samuel 2:35",
+      "target": "Hebrews 2:17; Hebrews 3:1-3, 6; Hebrews 7:24-25",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-050",
+      "title": "Jesus as God's consecrated monarch",
+      "source": "1 Samuel 2:10",
+      "target": "Matthew 28:18; John 12:15",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-051",
+      "title": "Descent from King David",
+      "source": "2 Samuel 7:12",
+      "target": "Matthew 1:1",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-052",
+      "title": "Perpetual messianic kingdom",
+      "source": "2 Samuel 7:13",
+      "target": "2 Peter 1:11",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-053",
+      "title": "Jesus' divine sonship",
+      "source": "2 Samuel 7:14",
+      "target": "Luke 1:32; Romans 1:3-4",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-054",
+      "title": "Continuation of David's dynasty forever",
+      "source": "2 Samuel 7:16",
+      "target": "Luke 3:31; Revelation 22:16",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-055",
+      "title": "Elijah's departure as a type of Jesus' ascension",
+      "source": "2 Kings 2:11",
+      "target": "Luke 24:51",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-056",
+      "title": "Davidic descent of Jesus",
+      "source": "1 Chronicles 17:11",
+      "target": "Matthew 1:1; Matthew 9:27",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-057",
+      "title": "Permanent rule on David's throne",
+      "source": "1 Chronicles 17:12-13",
+      "target": "Luke 1:32, 33",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-058",
+      "title": "Father-son relationship between God and Jesus",
+      "source": "1 Chronicles 17:13",
+      "target": "Hebrews 1:5",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-059",
+      "title": "Jesus as intermediary between humanity and God",
+      "source": "Job 9:32-33",
+      "target": "1 Timothy 2:5",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-060",
+      "title": "Anticipation of resurrection",
+      "source": "Job 19:23-27",
+      "target": "John 5:24-29",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-061",
+      "title": "Rulers oppose the Messiah",
+      "source": "Psalm 2:1-3",
+      "target": "Acts 4:25-28",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-062",
+      "title": "Jesus bears the messianic designation",
+      "source": "Psalm 2:2",
+      "target": "John 1:41; Acts 2:36",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-063",
+      "title": "Jesus' moral and spiritual holiness",
+      "source": "Psalm 2:6",
+      "target": "John 8:46; Revelation 3:7",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-064",
+      "title": "Jesus bears the royal title",
+      "source": "Psalm 2:6",
+      "target": "Matthew 2:2",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-065",
+      "title": "God identifies Jesus as his beloved child",
+      "source": "Psalm 2:7",
+      "target": "Matthew 3:17; Romans 1:4",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-066",
+      "title": "Jesus' death and rising anticipated",
+      "source": "Psalm 2:7, 8",
+      "target": "Acts 13:29-33",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-067",
+      "title": "Messiah exercises coercive rule over the nations",
+      "source": "Psalm 2:8, 9",
+      "target": "Revelation 2:27; Revelation 12:5; Revelation 19:15",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-068",
+      "title": "Eternal life through trust in Jesus",
+      "source": "Psalm 2:12",
+      "target": "John 20:31",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-069",
+      "title": "Children acclaim Jesus",
+      "source": "Psalm 8:2",
+      "target": "Matthew 21:16",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-070",
+      "title": "Jesus' abasement followed by glorification",
+      "source": "Psalm 8:5, 6",
+      "target": "Hebrews 2:5-9",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-071",
+      "title": "Jesus as just judge of humanity",
+      "source": "Psalm 9:7-10",
+      "target": "Acts 17:31",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-072",
+      "title": "Jesus' body does not decay",
+      "source": "Psalm 16:10",
+      "target": "Acts 2:31; Acts 13:35",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-073",
+      "title": "Rising from death",
+      "source": "Psalm 16:9-11",
+      "target": "John 20:9",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-074",
+      "title": "Jesus' return to life",
+      "source": "Psalm 17:15",
+      "target": "Luke 24:6",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-075",
+      "title": "Davidic deliverance through Jesus",
+      "source": "Psalm 18:2-3",
+      "target": "Luke 1:69-71",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-076",
+      "title": "Abandonment of Jesus on account of human sin",
+      "source": "Psalm 22:1",
+      "target": "2 Corinthians 5:21",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-077",
+      "title": "Jesus' cry of abandonment",
+      "source": "Psalm 22:1",
+      "target": "Matthew 27:46",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-078",
+      "title": "Three-hour darkness at the crucifixion",
+      "source": "Psalm 22:2",
+      "target": "Matthew 27:45",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-079",
+      "title": "Mocking gestures directed at Jesus",
+      "source": "Psalm 22:7",
+      "target": "Matthew 27:39-44",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-080",
+      "title": "Mockery of Jesus' reliance on God for rescue",
+      "source": "Psalm 22:8",
+      "target": "Matthew 27:43",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-081",
+      "title": "Birth of Jesus as saviour",
+      "source": "Psalm 22:9-10",
+      "target": "Luke 2:7",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-082",
+      "title": "Opponents seek Jesus' execution",
+      "source": "Psalm 22:12-13",
+      "target": "John 19:6",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-083",
+      "title": "Blood flowing from Jesus' pierced side",
+      "source": "Psalm 22:14",
+      "target": "John 19:34",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-084",
+      "title": "Jesus' distress on the cross",
+      "source": "Psalm 22:14, 15",
+      "target": "Mark 15:34-37",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-085",
+      "title": "Thirst during crucifixion",
+      "source": "Psalm 22:15",
+      "target": "John 19:28",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-086",
+      "title": "Piercing of Jesus' limbs",
+      "source": "Psalm 22:16",
+      "target": "John 19:34, 37; John 20:27",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-087",
+      "title": "Public exposure of Jesus at execution",
+      "source": "Psalm 22:17, 18",
+      "target": "Luke 23:34, 35",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-088",
+      "title": "Distribution of Jesus' clothing",
+      "source": "Psalm 22:18",
+      "target": "John 19:23, 24",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-089",
+      "title": "Jesus entrusts his life to God",
+      "source": "Psalm 22:20, 21",
+      "target": "Luke 23:46",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-090",
+      "title": "Satan's power harms the redeemer",
+      "source": "Psalm 22:20, 21",
+      "target": "Hebrews 2:14",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-091",
+      "title": "Jesus' rising announced",
+      "source": "Psalm 22:22",
+      "target": "John 20:17",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-092",
+      "title": "Jesus' authority over all peoples",
+      "source": "Psalm 22:27-28",
+      "target": "Colossians 1:16",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-093",
+      "title": "Jesus' final declaration of completion",
+      "source": "Psalm 22:31",
+      "target": "John 19:30; Hebrews 10:10, 12, 14, 18",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-094",
+      "title": "Jesus as shepherd of believers",
+      "source": "Psalm 23:1",
+      "target": "John 10:11; 1 Peter 2:25",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-095",
+      "title": "Jesus' ascent and glorification",
+      "source": "Psalm 24:3",
+      "target": "Acts 1:11; Philippians 2:9",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-096",
+      "title": "Jesus raised from death",
+      "source": "Psalm 30:3",
+      "target": "Acts 2:32",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-097",
+      "title": "Jesus entrusts his spirit to the Father",
+      "source": "Psalm 31:5",
+      "target": "Luke 23:46",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-098",
+      "title": "Jesus abandoned by associates",
+      "source": "Psalm 31:11",
+      "target": "Mark 14:50",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-099",
+      "title": "Plot to execute Jesus",
+      "source": "Psalm 31:13",
+      "target": "Matthew 27:1; John 11:53",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-100",
+      "title": "Taunts about divine deliverance",
+      "source": "Psalm 31:14, 15",
+      "target": "Matthew 27:43",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-101",
+      "title": "Preservation of Jesus' bones",
+      "source": "Psalm 34:20",
+      "target": "John 19:31-36",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-102",
+      "title": "False testimony against Jesus",
+      "source": "Psalm 35:11",
+      "target": "Matthew 26:59",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-103",
+      "title": "Unjustified hostility to Jesus",
+      "source": "Psalm 35:19",
+      "target": "John 15:25",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-104",
+      "title": "Jesus' companions watch at a distance",
+      "source": "Psalm 38:11",
+      "target": "Luke 23:49",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-105",
+      "title": "Opponents attempt to trap Jesus",
+      "source": "Psalm 38:12",
+      "target": "Mark 14:1; Matthew 22:15",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-106",
+      "title": "Jesus does not answer his accusers",
+      "source": "Psalm 38:12-13",
+      "target": "Matthew 27:12-14",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-107",
+      "title": "Jesus performs beneficial deeds",
+      "source": "Psalm 38:20",
+      "target": "Acts 10:38",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-108",
+      "title": "Joy associated with Jesus' resurrection",
+      "source": "Psalm 40:2-5",
+      "target": "John 20:20",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-109",
+      "title": "Jesus willingly carries out God's purpose",
+      "source": "Psalm 40:6-8",
+      "target": "John 4:34; Hebrews 10:5-10",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-110",
+      "title": "Jesus preaches righteousness to Israel",
+      "source": "Psalm 40:9",
+      "target": "Matthew 4:17",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-111",
+      "title": "Jesus faces adversaries at his arrest",
+      "source": "Psalm 40:14",
+      "target": "John 18:4-6",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-112",
+      "title": "Jesus is betrayed by a close companion",
+      "source": "Psalm 41:9",
+      "target": "John 13:18",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-113",
+      "title": "Gracious teaching of Jesus",
+      "source": "Psalm 45:2",
+      "target": "John 1:17; Luke 4:22",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-114",
+      "title": "Jesus addressed as God",
+      "source": "Psalm 45:6",
+      "target": "Hebrews 1:8",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-115",
+      "title": "Spirit anoints Jesus",
+      "source": "Psalm 45:7",
+      "target": "Matthew 3:16; Hebrews 1:9",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-116",
+      "title": "Jesus identified as the anointed saviour",
+      "source": "Psalm 45:7, 8",
+      "target": "Luke 2:11",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-117",
+      "title": "Enduring fame of Jesus' name",
+      "source": "Psalm 45:17",
+      "target": "Ephesians 1:20-21; Hebrews 1:8",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-118",
+      "title": "Betrayal by a trusted associate",
+      "source": "Psalm 55:12-14",
+      "target": "John 13:18",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-119",
+      "title": "Death of Judas without repentance",
+      "source": "Psalm 55:15",
+      "target": "Matthew 27:3-5; Acts 1:16-19",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-120",
+      "title": "Christ bestows gifts on people",
+      "source": "Psalm 68:18",
+      "target": "Ephesians 4:7-16",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-121",
+      "title": "Jesus rises to heaven",
+      "source": "Psalm 68:18",
+      "target": "Luke 24:51",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-122",
+      "title": "Jesus is hated without justification",
+      "source": "Psalm 69:4",
+      "target": "John 15:25",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-123",
+      "title": "Alienation from Jesus' own people and family",
+      "source": "Psalm 69:8",
+      "target": "John 1:11; John 7:5",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-124",
+      "title": "Jesus' zeal for the temple",
+      "source": "Psalm 69:9",
+      "target": "John 2:17",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-125",
+      "title": "Jesus' emotional suffering before execution",
+      "source": "Psalm 69:14-20",
+      "target": "Matthew 26:36-45",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-126",
+      "title": "Jesus expresses profound sorrow",
+      "source": "Psalm 69:20",
+      "target": "Matthew 26:38",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-127",
+      "title": "Sour drink offered to Jesus",
+      "source": "Psalm 69:21",
+      "target": "Matthew 27:34",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-128",
+      "title": "Jesus' suffering attributed to God's purpose",
+      "source": "Psalm 69:26",
+      "target": "John 17:4; John 18:11",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-129",
+      "title": "Distinguished visitors pay homage to Jesus",
+      "source": "Psalm 72:10, 11",
+      "target": "Matthew 2:1-11",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-130",
+      "title": "Grain imagery linked to Jesus' death",
+      "source": "Psalm 72:16",
+      "target": "John 12:24-25",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-131",
+      "title": "Spiritual offspring through belief in Jesus",
+      "source": "Psalm 72:17",
+      "target": "John 1:12, 13",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-132",
+      "title": "Blessing of all peoples through Jesus",
+      "source": "Psalm 72:17",
+      "target": "Galatians 3:8",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-133",
+      "title": "All nations acclaim Jesus",
+      "source": "Psalm 72:17",
+      "target": "John 12:13; Revelation 5:8-12",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-134",
+      "title": "Jesus teaches by means of parables",
+      "source": "Psalm 78:1-2",
+      "target": "Matthew 13:34-35",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-135",
+      "title": "Jesus teaches divine wisdom authoritatively",
+      "source": "Psalm 78:2",
+      "target": "Matthew 7:29",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-136",
+      "title": "Jesus at God's right side",
+      "source": "Psalm 80:17",
+      "target": "Mark 14:61-62",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-137",
+      "title": "Jesus' ordeal and humiliation at crucifixion",
+      "source": "Psalm 88",
+      "target": "Matthew 27:26-50",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-138",
+      "title": "Acquaintances witness Jesus' death from afar",
+      "source": "Psalm 88:8",
+      "target": "Luke 23:49",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-139",
+      "title": "Jesus stills a storm",
+      "source": "Psalm 89:9",
+      "target": "Matthew 8:26",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-140",
+      "title": "Jesus' status as firstborn",
+      "source": "Psalm 89:27",
+      "target": "Colossians 1:15, 18",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-141",
+      "title": "Jesus' supremacy over earthly monarchs",
+      "source": "Psalm 89:27",
+      "target": "Luke 1:32, 33",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-142",
+      "title": "Enduring Davidic throne and dynasty",
+      "source": "Psalm 89:35-37",
+      "target": "Luke 1:32, 33",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-143",
+      "title": "Jesus' fidelity",
+      "source": "Psalm 89:36-37",
+      "target": "Revelation 1:5; Revelation 19:11",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-144",
+      "title": "Jesus' eternal existence",
+      "source": "Psalm 90:2",
+      "target": "John 1:1",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-145",
+      "title": "Psalm applied to Jesus during his temptation",
+      "source": "Psalm 91:11, 12",
+      "target": "Luke 4:10, 11",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-146",
+      "title": "Jesus' elevation above other powers",
+      "source": "Psalm 97:9",
+      "target": "Acts 1:11; Ephesians 1:20",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-147",
+      "title": "Jesus' goodness",
+      "source": "Psalm 100:5",
+      "target": "Matthew 19:16, 17",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-148",
+      "title": "Jesus' anguish and disgrace at execution",
+      "source": "Psalm 102:1-11",
+      "target": "John 19:16-30",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-149",
+      "title": "The Son exists before creation",
+      "source": "Psalm 102:25-27",
+      "target": "Hebrews 1:10-12",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-150",
+      "title": "Jesus subjected to mockery",
+      "source": "Psalm 109:25",
+      "target": "Matthew 27:39",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-151",
+      "title": "Jesus as David's descendant",
+      "source": "Psalm 110:1",
+      "target": "Matthew 22:42-43",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-152",
+      "title": "Jesus enthroned beside God",
+      "source": "Psalm 110:1",
+      "target": "Mark 16:19",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-153",
+      "title": "David addresses his descendant as lord",
+      "source": "Psalm 110:1",
+      "target": "Matthew 22:44, 45",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-154",
+      "title": "Jesus as a priest in the order of Melchizedek",
+      "source": "Psalm 110:4",
+      "target": "Hebrews 6:20",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-155",
+      "title": "Jesus' compassion and graciousness",
+      "source": "Psalm 112:4",
+      "target": "Matthew 9:36",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-156",
+      "title": "Jesus survives death through resurrection",
+      "source": "Psalm 118:17, 18",
+      "target": "Luke 24:5-7; 1 Corinthians 15:20",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-157",
+      "title": "Rejected Jesus becomes foundational",
+      "source": "Psalm 118:22, 23",
+      "target": "Matthew 21:42, 43",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-158",
+      "title": "Israel welcomes Jesus as the blessed visitor",
+      "source": "Psalm 118:26",
+      "target": "Matthew 21:9",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-159",
+      "title": "Arrival before the temple's destruction",
+      "source": "Psalm 118:26",
+      "target": "Matthew 21:12-15",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-160",
+      "title": "Davidic offspring occupies the throne",
+      "source": "Psalm 132:11",
+      "target": "Luke 1:32; Acts 2:30",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-161",
+      "title": "Jesus undergoes whipping",
+      "source": "Psalm 129:3",
+      "target": "Matthew 27:26",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-162",
+      "title": "Rulers marvel at David's descendant",
+      "source": "Psalm 138:1-6",
+      "target": "Matthew 2:2-6",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-163",
+      "title": "Jesus' ministry to the afflicted",
+      "source": "Psalm 147:3, 6",
+      "target": "Luke 4:18",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-164",
+      "title": "Jesus sends God's Spirit",
+      "source": "Proverbs 1:23",
+      "target": "John 16:7",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-165",
+      "title": "Messiah appointed before creation",
+      "source": "Proverbs 8:23",
+      "target": "Revelation 13:8; 1 Peter 1:19-20",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-166",
+      "title": "Jesus' attractive and gracious character",
+      "source": "Song of Solomon 5:16",
+      "target": "John 1:17",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-167",
+      "title": "Jesus instructs the peoples",
+      "source": "Isaiah 2:3",
+      "target": "John 4:25",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-168",
+      "title": "Jesus arbitrates between nations",
+      "source": "Isaiah 2:4",
+      "target": "John 5:22",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-169",
+      "title": "Isaiah's vision understood as Jesus' glory",
+      "source": "Isaiah 6:1",
+      "target": "John 12:40-41",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-170",
+      "title": "Jesus commissioned by God",
+      "source": "Isaiah 6:8",
+      "target": "John 12:38-45",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-171",
+      "title": "Parables not understood by their audience",
+      "source": "Isaiah 6:9-10",
+      "target": "Matthew 13:13-15",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-172",
+      "title": "Audience fails to recognize Christ or heed him",
+      "source": "Isaiah 6:9-12",
+      "target": "Acts 28:23-29",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-173",
+      "title": "Birth to a virgin",
+      "source": "Isaiah 7:14",
+      "target": "Luke 1:35",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-174",
+      "title": "Jesus identified with Immanuel and divine presence",
+      "source": "Isaiah 7:14",
+      "target": "Matthew 1:18-23; 1 Timothy 3:16",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-175",
+      "title": "Immanuel applied to Jesus",
+      "source": "Isaiah 8:8",
+      "target": "Matthew 1:23",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-176",
+      "title": "Jesus as an obstacle over which people stumble",
+      "source": "Isaiah 8:14",
+      "target": "1 Peter 2:8",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-177",
+      "title": "Beginning of Jesus' ministry in Galilee",
+      "source": "Isaiah 9:1, 2",
+      "target": "Matthew 4:12-17",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-178",
+      "title": "Jesus' human birth",
+      "source": "Isaiah 9:6",
+      "target": "Luke 1:31",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-179",
+      "title": "The gifted son interpreted as divine",
+      "source": "Isaiah 9:6",
+      "target": "Luke 1:32; John 1:14; 1 Timothy 3:16",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-180",
+      "title": "Jesus' powerful manifestation as God's Son",
+      "source": "Isaiah 9:6",
+      "target": "Romans 1:3, 4",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-181",
+      "title": "Jesus bears a title associated with wonder",
+      "source": "Isaiah 9:6",
+      "target": "Luke 4:22",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-182",
+      "title": "Jesus bears the title of adviser",
+      "source": "Isaiah 9:6",
+      "target": "Matthew 13:54",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-183",
+      "title": "Jesus identified as the powerful deity",
+      "source": "Isaiah 9:6",
+      "target": "1 Corinthians 1:24; Titus 2:13",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-184",
+      "title": "Jesus associated with eternal fatherhood",
+      "source": "Isaiah 9:6",
+      "target": "John 8:58; John 10:30",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-185",
+      "title": "Jesus associated with the royal title of peace",
+      "source": "Isaiah 9:6",
+      "target": "John 16:33",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-186",
+      "title": "Succession to David's throne",
+      "source": "Isaiah 9:7",
+      "target": "Luke 1:32",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-187",
+      "title": "Jesus exercises justice",
+      "source": "Isaiah 9:7",
+      "target": "John 5:30",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-188",
+      "title": "Unending government of Jesus",
+      "source": "Isaiah 9:7",
+      "target": "Luke 1:33",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-189",
+      "title": "Branch terminology linked to Nazareth",
+      "source": "Isaiah 11:1",
+      "target": "Matthew 2:23",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-190",
+      "title": "Jesus descended from Jesse",
+      "source": "Isaiah 11:1",
+      "target": "Luke 3:23, 32",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-191",
+      "title": "Spirit consecrates Jesus",
+      "source": "Isaiah 11:2",
+      "target": "Matthew 3:16, 17; Acts 10:38",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-192",
+      "title": "Jesus possesses wisdom and understanding",
+      "source": "Isaiah 11:2",
+      "target": "Colossians 2:3",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-193",
+      "title": "Jesus perceives unspoken thoughts",
+      "source": "Isaiah 11:3",
+      "target": "Luke 6:8; John 2:25",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-194",
+      "title": "Jesus judges justly",
+      "source": "Isaiah 11:4",
+      "target": "Acts 17:31",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-195",
+      "title": "Jesus executes judgment through his spoken word",
+      "source": "Isaiah 11:4",
+      "target": "Revelation 2:16; Revelation 19:11, 15",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-196",
+      "title": "Jesus' justice and reliability",
+      "source": "Isaiah 11:5",
+      "target": "Revelation 19:11",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-197",
+      "title": "Non-Jews seek Jesus",
+      "source": "Isaiah 11:10",
+      "target": "John 12:18-21",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-198",
+      "title": "Salvation language linked to the name Jesus",
+      "source": "Isaiah 12:2",
+      "target": "Matthew 1:21",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-199",
+      "title": "Jesus receives governing authority",
+      "source": "Isaiah 22:22",
+      "target": "Revelation 3:7",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-200",
+      "title": "Death overcome by resurrection",
+      "source": "Isaiah 25:8",
+      "target": "1 Corinthians 15:54",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-201",
+      "title": "Jesus' power to raise the dead",
+      "source": "Isaiah 26:19",
+      "target": "Matthew 27:50-54",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-202",
+      "title": "Jesus identified as the valued foundation stone",
+      "source": "Isaiah 28:16",
+      "target": "Acts 4:11, 12",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-203",
+      "title": "Christ as a reliable foundation",
+      "source": "Isaiah 28:16",
+      "target": "1 Corinthians 3:11; Matthew 16:18",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-204",
+      "title": "Jesus exposes insincere religious observance",
+      "source": "Isaiah 29:13",
+      "target": "Matthew 15:7-9",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-205",
+      "title": "Divine message overturns human wisdom",
+      "source": "Isaiah 29:14",
+      "target": "1 Corinthians 1:18-31",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-206",
+      "title": "Jesus as a place of refuge",
+      "source": "Isaiah 32:2",
+      "target": "Matthew 23:37",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-207",
+      "title": "Jesus comes to rescue people",
+      "source": "Isaiah 35:4",
+      "target": "Matthew 1:21",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-208",
+      "title": "Miraculous healings in Jesus' ministry",
+      "source": "Isaiah 35:5-6",
+      "target": "Matthew 11:2-6",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-209",
+      "title": "Messenger prepares for Jesus' arrival",
+      "source": "Isaiah 40:3, 4",
+      "target": "John 1:23",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-210",
+      "title": "Presentation of Jesus identified with presentation of God",
+      "source": "Isaiah 40:9",
+      "target": "John 1:36; John 19:14",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-211",
+      "title": "Jesus comes with recompense",
+      "source": "Isaiah 40:10.",
+      "target": "Revelation 22:12",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-212",
+      "title": "Jesus cares for and gives life to his flock",
+      "source": "Isaiah 40:11",
+      "target": "John 10:10-18",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-213",
+      "title": "Jesus as God's persevering servant and redeemer",
+      "source": "Isaiah 42:1-4",
+      "target": "Matthew 12:18-21",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-214",
+      "title": "Jesus' gentleness and humility",
+      "source": "Isaiah 42:2",
+      "target": "Matthew 11:28-30",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-215",
+      "title": "Jesus offers hope to the vulnerable",
+      "source": "Isaiah 42:3",
+      "target": "Matthew 12:14-21; John 4:1-54",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-216",
+      "title": "Peoples await Jesus' instruction",
+      "source": "Isaiah 42:4",
+      "target": "John 12:20-26",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-217",
+      "title": "Jesus brings salvation to non-Jews",
+      "source": "Isaiah 42:6",
+      "target": "Luke 2:32",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-218",
+      "title": "Worldwide reach of Jesus' compassionate mission",
+      "source": "Isaiah 42:1, 6",
+      "target": "Matthew 28:19, 20",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-219",
+      "title": "Jesus restores sight",
+      "source": "Isaiah 42:7",
+      "target": "John 9:25-38",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-220",
+      "title": "Salvation exclusively through Jesus",
+      "source": "Isaiah 43:11",
+      "target": "Acts 4:12",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-221",
+      "title": "Jesus sends the divine Spirit",
+      "source": "Isaiah 44:3",
+      "target": "John 16:7, 13",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-222",
+      "title": "Jesus as sovereign and deliverer",
+      "source": "Isaiah 45:21-25",
+      "target": "Philippians 3:20; Titus 2:13",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-223",
+      "title": "Jesus exercises judgment",
+      "source": "Isaiah 45:23",
+      "target": "John 5:22; Romans 14:11",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-224",
+      "title": "Jesus announces events in advance",
+      "source": "Isaiah 46:9, 10",
+      "target": "John 13:19",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-225",
+      "title": "Jesus identified as existing before and after all",
+      "source": "Isaiah 48:12",
+      "target": "John 1:30; Revelation 1:8, 17",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-226",
+      "title": "Jesus commissioned to instruct",
+      "source": "Isaiah 48:16, 17",
+      "target": "John 3:2",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-227",
+      "title": "Jesus' human vocation begins before birth",
+      "source": "Isaiah 49:1",
+      "target": "Matthew 1:18",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-228",
+      "title": "Jesus appointed as servant before birth",
+      "source": "Isaiah 49:5",
+      "target": "Luke 1:31; Philippians 2:7",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-229",
+      "title": "Jesus restores Israel",
+      "source": "Isaiah 49:6",
+      "target": "Acts 3:19-21; Acts 15:16-17",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-230",
+      "title": "Jesus brings deliverance to Israel",
+      "source": "Isaiah 49:6",
+      "target": "Luke 2:29-32",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-231",
+      "title": "Jesus illuminates the non-Jewish world",
+      "source": "Isaiah 49:6",
+      "target": "John 8:12; Acts 13:47",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-232",
+      "title": "Jesus' salvation extends across the world",
+      "source": "Isaiah 49:6",
+      "target": "Acts 15:7-18",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-233",
+      "title": "Jesus rejected by his own nation",
+      "source": "Isaiah 49:7",
+      "target": "John 1:11; John 8:48-49; John 19:14-15",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-234",
+      "title": "Darkened sky during Jesus' humiliation",
+      "source": "Isaiah 50:3",
+      "target": "Luke 23:44, 45",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-235",
+      "title": "Jesus instructs and comforts the exhausted",
+      "source": "Isaiah 50:4",
+      "target": "Matthew 7:29; Matthew 11:28, 29",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-236",
+      "title": "Jesus submits voluntarily to God's will",
+      "source": "Isaiah 50:5",
+      "target": "Matthew 26:39",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-237",
+      "title": "Jesus' back struck during punishment",
+      "source": "Isaiah 50:6",
+      "target": "Matthew 27:26",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-238",
+      "title": "Jesus struck in the face",
+      "source": "Isaiah 50:6",
+      "target": "Matthew 26:67",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-239",
+      "title": "Jesus subjected to spitting",
+      "source": "Isaiah 50:6",
+      "target": "Matthew 27:30",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-240",
+      "title": "Jesus announces good news on mountains",
+      "source": "Isaiah 52:7",
+      "target": "Matthew 5:12; Matthew 15:29; Matthew 28:16",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-241",
+      "title": "God raises and glorifies the servant Jesus",
+      "source": "Isaiah 52:13",
+      "target": "Acts 1:8-11; Ephesians 1:19-22; Philippians 2:5-9",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-242",
+      "title": "Jesus suffers shocking mistreatment",
+      "source": "Isaiah 52:14",
+      "target": "Luke 18:31-34; Matthew 26:67, 68",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-243",
+      "title": "Nations astonished by the servant's message",
+      "source": "Isaiah 52:15",
+      "target": "Luke 18:31-34; Matthew 26:67, 68",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-244",
+      "title": "Jesus' blood purifies peoples",
+      "source": "Isaiah 52:15",
+      "target": "Hebrews 9:13-14; Revelation 1:5",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-245",
+      "title": "Jesus' own people fail to believe",
+      "source": "Isaiah 53:1",
+      "target": "John 12:37-38",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-246",
+      "title": "Jesus appears as an ordinary human",
+      "source": "Isaiah 53:2",
+      "target": "Philippians 2:6-8",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-247",
+      "title": "Jesus subjected to contempt",
+      "source": "Isaiah 53:3",
+      "target": "Luke 4:28-29",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-248",
+      "title": "People reject Jesus",
+      "source": "Isaiah 53:3",
+      "target": "Matthew 27:21-23",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-249",
+      "title": "Jesus experiences deep grief",
+      "source": "Isaiah 53:3",
+      "target": "Matthew 26:37-38; Luke 19:41; Hebrews 4:15",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-250",
+      "title": "Followers avoid association with Jesus",
+      "source": "Isaiah 53:3",
+      "target": "Mark 14:50-52",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-251",
+      "title": "Jesus heals the sick",
+      "source": "Isaiah 53:4",
+      "target": "Matthew 8:16-17",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-252",
+      "title": "Jesus regarded as under divine condemnation",
+      "source": "Isaiah 53:4",
+      "target": "Matthew 26:66; Matthew 27:41-43",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-253",
+      "title": "Jesus bears punishment for human wrongdoing",
+      "source": "Isaiah 53:5",
+      "target": "2 Corinthians 5:21; Hebrews 2:9",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-254",
+      "title": "Jesus' death reconciles humanity with God",
+      "source": "Isaiah 53:5",
+      "target": "Colossians 1:20",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-255",
+      "title": "Jesus' suffering heals people spiritually",
+      "source": "Isaiah 53:5",
+      "target": "1 Peter 2:24",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-256",
+      "title": "Jesus bears the wrongdoing of all people",
+      "source": "Isaiah 53:6",
+      "target": "1 John 2:2; 1 John 4:10",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-257",
+      "title": "Jesus bears human sin in accordance with God's purpose",
+      "source": "Isaiah 53:6",
+      "target": "Galatians 1:4",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-258",
+      "title": "Jesus experiences oppression and mistreatment",
+      "source": "Isaiah 53:7",
+      "target": "Matthew 27:27-31",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-259",
+      "title": "Jesus refrains from defending himself",
+      "source": "Isaiah 53:7",
+      "target": "Matthew 27:12-14",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-260",
+      "title": "Jesus identified as a lamb for sacrifice",
+      "source": "Isaiah 53:7",
+      "target": "John 1:29; 1 Peter 1:18-19",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-261",
+      "title": "Jesus detained and mistreated",
+      "source": "Isaiah 53:8",
+      "target": "Matthew 26:47-75; Matthew 27:1-31",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-262",
+      "title": "Jesus is judged",
+      "source": "Isaiah 53:8",
+      "target": "John 18:13-22",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-263",
+      "title": "Execution of Jesus",
+      "source": "Isaiah 53:8",
+      "target": "Matthew 27:35",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-264",
+      "title": "Jesus' death atones for the world's wrongdoing",
+      "source": "Isaiah 53:8",
+      "target": "1 John 2:2",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-265",
+      "title": "Jesus buried in a wealthy person's tomb",
+      "source": "Isaiah 53:9",
+      "target": "Matthew 27:57",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-266",
+      "title": "Jesus innocent of wrongdoing and violence",
+      "source": "Isaiah 53:9",
+      "target": "Luke 23:41; John 18:38",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-267",
+      "title": "Jesus speaks without deceit",
+      "source": "Isaiah 53:9",
+      "target": "1 Peter 2:22",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-268",
+      "title": "God intends Jesus' death for humanity",
+      "source": "Isaiah 53:10",
+      "target": "John 18:11",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-269",
+      "title": "Jesus as an atoning offering",
+      "source": "Isaiah 53:10",
+      "target": "Matthew 20:28; Galatians 3:13",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-270",
+      "title": "Jesus raised to immortal life",
+      "source": "Isaiah 53:10",
+      "target": "Romans 6:9",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-271",
+      "title": "Jesus prospers in his work",
+      "source": "Isaiah 53:10",
+      "target": "John 17:1-5",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-272",
+      "title": "God is fully satisfied with Jesus’ suffering",
+      "source": "Isaiah 53:11",
+      "target": "John 12:27",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-273",
+      "title": "God’s servant justifies people",
+      "source": "Isaiah 53:11",
+      "target": "Romans 5:8-9, 18-19",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-274",
+      "title": "Jesus bears the sins of all humanity",
+      "source": "Isaiah 53:11",
+      "target": "Hebrews 9:28",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-275",
+      "title": "God exalts Jesus because of his sacrifice",
+      "source": "Isaiah 53:12",
+      "target": "Matthew 28:18",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-276",
+      "title": "Jesus gives his life to save humanity",
+      "source": "Isaiah 53:12",
+      "target": "Luke 23:46",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-277",
+      "title": "Jesus counted among wrongdoers",
+      "source": "Isaiah 53:12",
+      "target": "Mark 15:27-28; Luke 22:37",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-278",
+      "title": "Jesus bears the sins of all humanity",
+      "source": "Isaiah 53:12",
+      "target": "1 Peter 2:24",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-279",
+      "title": "Jesus intercedes with God for humanity",
+      "source": "Isaiah 53:12",
+      "target": "Luke 23:34; Romans 8:34",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-280",
+      "title": "God raises Jesus from death",
+      "source": "Isaiah 55:3",
+      "target": "Acts 13:34",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-281",
+      "title": "Jesus as a witness to the peoples",
+      "source": "Isaiah 55:4",
+      "target": "John 18:37",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-282",
+      "title": "Jesus as leader and commander of peoples",
+      "source": "Isaiah 55:4",
+      "target": "Hebrews 2:10",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-283",
+      "title": "God glorifies Jesus",
+      "source": "Isaiah 55:5",
+      "target": "Acts 3:13",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-284",
+      "title": "Jesus as intercessor between humanity and God",
+      "source": "Isaiah 59:16",
+      "target": "Matthew 10:32",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-285",
+      "title": "Jesus comes to provide salvation",
+      "source": "Isaiah 59:16",
+      "target": "John 6:40",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-286",
+      "title": "Jesus comes to Zion as redeemer",
+      "source": "Isaiah 59:20",
+      "target": "Luke 2:38",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-287",
+      "title": "Jesus brings light to the nations",
+      "source": "Isaiah 60:1-3",
+      "target": "Acts 26:23",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-288",
+      "title": "God’s Spirit rests on Jesus",
+      "source": "Isaiah 61:1",
+      "target": "Matthew 3:16-17",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-289",
+      "title": "Jesus proclaims good news to the poor",
+      "source": "Isaiah 61:1",
+      "target": "Luke 4:16-21",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-290",
+      "title": "Jesus frees people from slavery to sin",
+      "source": "Isaiah 61:1",
+      "target": "John 8:31-36",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-291",
+      "title": "Jesus proclaims a time of divine favour",
+      "source": "Isaiah 61:1-2",
+      "target": "Galatians 4:4-5",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-292",
+      "title": "A plot against Jesus’ life",
+      "source": "Jeremiah 11:21",
+      "target": "John 7:1; Matthew 21:38",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-293",
+      "title": "Jesus as a descendant of David",
+      "source": "Jeremiah 23:5-6",
+      "target": "Luke 3:23-31",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-294",
+      "title": "Does the Davidic king’s name identify him as both God and man?",
+      "source": "Jeremiah 23:5-6",
+      "target": "John 13:13; 1 Timothy 3:16",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-295",
+      "title": "Does Jeremiah’s new thing predict a virgin birth?",
+      "source": "Jeremiah 31:22",
+      "target": "Matthew 1:18-20",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-296",
+      "title": "Is the Messiah himself Jeremiah’s new covenant?",
+      "source": "Jeremiah 31:31",
+      "target": "Matthew 26:28",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-297",
+      "title": "Does Jeremiah’s Branch give a second test of Davidic descent?",
+      "source": "Jeremiah 33:14-15",
+      "target": "Luke 3:23-31",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-298",
+      "title": "Who is the shepherd called David in Ezekiel 34?",
+      "source": "Ezekiel 34:23-24",
+      "target": "Matthew 1:1",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-299",
+      "title": "Does the promise of David’s throne establish Jesus’ ancestry?",
+      "source": "Ezekiel 37:24-25",
+      "target": "Luke 1:31-33",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-300",
+      "title": "Is Jesus the stone that brings kingdoms to an end?",
+      "source": "Daniel 2:44-45",
+      "target": "Matthew 21:44",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-301",
+      "title": "Does Daniel describe an ascent from earth?",
+      "source": "Daniel 7:13-14",
+      "target": "Acts 1:9-11",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-302",
+      "title": "Who receives authority in Daniel’s court?",
+      "source": "Daniel 7:13-14",
+      "target": "Ephesians 1:20-22",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-303",
+      "title": "Does Luke establish that Jesus’ reign lasts forever?",
+      "source": "Daniel 7:13-14",
+      "target": "Luke 1:31-33",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-304",
+      "title": "What would it mean for sin to end?",
+      "source": "Daniel 9:24",
+      "target": "Galatians 1:3-5",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-305",
+      "title": "Does Paul’s account of reconciliation fulfil Daniel’s atonement clause?",
+      "source": "Daniel 9:24",
+      "target": "Romans 5:10; 2 Corinthians 5:18-21",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-306",
+      "title": "Does anointing the most holy mean that Jesus would be holy?",
+      "source": "Daniel 9:24",
+      "target": "Luke 1:35",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-307",
+      "title": "Does Daniel date Jesus’ public entry into Jerusalem?",
+      "source": "Daniel 9:25",
+      "target": "John 12:12-13",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-308",
+      "title": "Who is the anointed figure cut off in Daniel 9:26?",
+      "source": "Daniel 9:26",
+      "target": "Matthew 16:21; Matthew 21:38-39",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-309",
+      "title": "Does Daniel say the anointed figure dies for the world’s sins?",
+      "source": "Daniel 9:26",
+      "target": "Hebrews 2:9",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-310",
+      "title": "Does Daniel place Jesus’ death before the temple’s destruction?",
+      "source": "Daniel 9:26",
+      "target": "Matthew 27:50-51",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-311",
+      "title": "Did Daniel see the glorified Jesus?",
+      "source": "Daniel 10:5-6",
+      "target": "Revelation 1:13-16",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-312",
+      "title": "Whom did God call out of Egypt?",
+      "source": "Hosea 11:1",
+      "target": "Matthew 2:15",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-313",
+      "title": "Does Hosea summon Death or celebrate its defeat?",
+      "source": "Hosea 13:14",
+      "target": "1 Corinthians 15:55-57",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-314",
+      "title": "Whom does Paul ask Jews and Greeks to call on?",
+      "source": "Joel 2:32",
+      "target": "Romans 10:9-13",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-315",
+      "title": "Did Jonah’s three days and three nights predict Jesus’ resurrection?",
+      "source": "Jonah 1:17",
+      "target": "Matthew 12:40; Matthew 16:4",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-316",
+      "title": "Does Micah specify where Jesus would be born?",
+      "source": "Micah 5:2",
+      "target": "Matthew 2:1-6",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-317",
+      "title": "Does Luke report that Jesus ruled Israel?",
+      "source": "Micah 5:2",
+      "target": "Luke 1:33",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-318",
+      "title": "Does Micah say the ruler has always existed?",
+      "source": "Micah 5:2",
+      "target": "John 8:58",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-319",
+      "title": "Did Haggai predict a visit by Jesus to the Second Temple?",
+      "source": "Haggai 2:6-9",
+      "target": "Luke 2:27-32",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-320",
+      "title": "Does the signet promise require a descendant of Zerubbabel?",
+      "source": "Haggai 2:23",
+      "target": "Luke 2:27-32",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-321",
+      "title": "Does completing God’s work identify Jesus as the Branch?",
+      "source": "Zechariah 3:8",
+      "target": "John 17:4",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-322",
+      "title": "Does Zechariah put a priest and a king on one throne?",
+      "source": "Zechariah 6:12-13",
+      "target": "Hebrews 8:1",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-323",
+      "title": "Who rejoices when Jesus reaches Jerusalem?",
+      "source": "Zechariah 9:9",
+      "target": "Matthew 21:8-10",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-324",
+      "title": "Did the crowd recognize Jesus as king?",
+      "source": "Zechariah 9:9",
+      "target": "John 12:12-13",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-325",
+      "title": "Does John show that Jesus judged justly?",
+      "source": "Zechariah 9:9",
+      "target": "John 5:30",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-326",
+      "title": "Does the king receive deliverance or bring salvation?",
+      "source": "Zechariah 9:9",
+      "target": "Luke 19:10",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-327",
+      "title": "Is the gentle teacher the humble king of Zechariah?",
+      "source": "Zechariah 9:9",
+      "target": "Matthew 11:29",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-328",
+      "title": "How closely does Jesus’ ride match Zechariah’s donkey?",
+      "source": "Zechariah 9:9",
+      "target": "Matthew 21:6-9",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-329",
+      "title": "Does Zechariah’s cornerstone identify Jesus?",
+      "source": "Zechariah 10:4",
+      "target": "Ephesians 2:20",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-330",
+      "title": "Does Zechariah place failed leaders at the Messiah’s arrival?",
+      "source": "Zechariah 11:4-6",
+      "target": "Matthew 23:1-4",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-331",
+      "title": "Does Zechariah blame Jerusalem’s fall on rejecting Jesus?",
+      "source": "Zechariah 11:4-6",
+      "target": "Luke 19:41-44",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-332",
+      "title": "Does Zechariah predict a choice of Caesar over Jesus?",
+      "source": "Zechariah 11:4-6",
+      "target": "John 19:13-15",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-333",
+      "title": "Does the flock represent a believing remnant?",
+      "source": "Zechariah 11:7",
+      "target": "Matthew 9:35-36",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-334",
+      "title": "Does unbelief cause the shepherd to dismiss three leaders?",
+      "source": "Zechariah 11:8",
+      "target": "Matthew 23:33",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-335",
+      "title": "Who despises the shepherd in Zechariah 11:8?",
+      "source": "Zechariah 11:8",
+      "target": "Matthew 27:20",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-336",
+      "title": "Did Jesus stop ministering to those who rejected him?",
+      "source": "Zechariah 11:9",
+      "target": "Matthew 13:10-11",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-337",
+      "title": "Did breaking Favor predict the siege of Jerusalem?",
+      "source": "Zechariah 11:10-11",
+      "target": "Luke 19:41-44",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-338",
+      "title": "Does the shepherd’s authority identify him as God?",
+      "source": "Zechariah 11:10-11",
+      "target": "John 14:7",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-339",
+      "title": "Who receives the thirty pieces of silver?",
+      "source": "Zechariah 11:12-13",
+      "target": "Matthew 26:14-15",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-340",
+      "title": "Does the payment itself signify rejection?",
+      "source": "Zechariah 11:12-13",
+      "target": "Matthew 26:14-15",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-341",
+      "title": "Where does the silver go, and why does Matthew name Jeremiah?",
+      "source": "Zechariah 11:12-13",
+      "target": "Matthew 27:3-5",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-342",
+      "title": "Whose value does the shepherd’s pay express?",
+      "source": "Zechariah 11:12-13",
+      "target": "John 12:45",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-343",
+      "title": "Did Zechariah predict the spear wound in Jesus’ side?",
+      "source": "Zechariah 12:10",
+      "target": "John 19:34-37",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-344",
+      "title": "Does the shift from “me” to “him” predict a divine and human Messiah?",
+      "source": "Zechariah 12:10",
+      "target": "John 10:30",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-345",
+      "title": "Does mourning the pierced figure imply an earlier rejection?",
+      "source": "Zechariah 12:10",
+      "target": "John 1:11",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-346",
+      "title": "Does God command the shepherd to die for humanity?",
+      "source": "Zechariah 13:7",
+      "target": "John 18:11",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-347",
+      "title": "Does the struck shepherd predict a violent death?",
+      "source": "Zechariah 13:",
+      "target": "Mark 14:27",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-348",
+      "title": "Does calling the shepherd God’s associate make him divine?",
+      "source": "Zechariah 13:7",
+      "target": "John 14:9",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-349",
+      "title": "Who scatters in Matthew, and when did the Jewish diaspora begin?",
+      "source": "Zechariah 13:7",
+      "target": "Matthew 26:31-56",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-350",
+      "title": "Who returns in Acts 1:11–12, and where do they go?",
+      "source": "Zechariah 14:4",
+      "target": "Acts 1:11-12",
+      "grade": "pending"
+    },
+    {
+      "id": "MP-351",
+      "title": "Whose way does the messenger prepare?",
+      "source": "Malachi 3:1",
+      "target": "Mark 1:1-8",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-352",
+      "title": "Did Jesus arrive suddenly at the temple?",
+      "source": "Malachi 3:1",
+      "target": "Mark 11:15-16",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-353",
+      "title": "Which covenant does Malachi’s messenger announce?",
+      "source": "Malachi 3:1",
+      "target": "Luke 4:43",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-354",
+      "title": "Does Malachi predict that Jesus will never change?",
+      "source": "Malachi 3:6",
+      "target": "Hebrews 13:8",
+      "grade": "not_demonstrated"
+    },
+    {
+      "id": "MP-355",
+      "title": "Was John the Baptist the Elijah whom Malachi promised?",
+      "source": "Malachi 4:5",
+      "target": "Matthew 3:1-3; Matthew 11:10-14; Matthew 17:11-13",
+      "grade": "partial"
+    },
+    {
+      "id": "MP-356",
+      "title": "Did John turn parents and children toward each other?",
+      "source": "Malachi 4:6",
+      "target": "Luke 1:16-17",
+      "grade": "partial"
+    }
+  ],
+  "links": [
+    {
+      "kind": "Same outcome",
+      "ids": [
+        "MP-027",
+        "MP-039",
+        "MP-101"
+      ],
+      "reason": "John’s account of intact bones is reused. Exodus and Numbers also repeat a ritual rule. Psalm 34 has a different setting."
+    },
+    {
+      "kind": "Parallel accounts",
+      "ids": [
+        "MP-051",
+        "MP-056"
+      ],
+      "reason": "Samuel and Chronicles recount the dynastic promise. Both entries use Matthew 1:1 for the same descent claim."
+    },
+    {
+      "kind": "Nested conditions",
+      "ids": [
+        "MP-018",
+        "MP-051",
+        "MP-190"
+      ],
+      "reason": "Within the stated family tree, descent from David entails descent from Jesse and Judah. The converse fails."
+    },
+    {
+      "kind": "One ministry",
+      "ids": [
+        "MP-209",
+        "MP-351",
+        "MP-355",
+        "MP-356"
+      ],
+      "reason": "The wilderness voice, herald, Elijah role and moral response can be distinguished. Each draws on John’s ministry."
+    },
+    {
+      "kind": "Same cited saying",
+      "ids": [
+        "MP-268",
+        "MP-346"
+      ],
+      "reason": "Both invoke the cup in John 18:11. The source prophecies differ, but the saying supplies only one witness."
+    },
+    {
+      "kind": "Same cited event",
+      "ids": [
+        "MP-331",
+        "MP-337"
+      ],
+      "reason": "The catalogue uses Luke 19:41–44 twice to explain the loss of protection."
+    },
+    {
+      "kind": "Same pair of references",
+      "ids": [
+        "MP-339",
+        "MP-340"
+      ],
+      "reason": "The amount and rejection are different propositions about one transaction. Each uses the identical pair of citations."
+    },
+    {
+      "kind": "Different outcomes in one oracle",
+      "ids": [
+        "MP-323",
+        "MP-324",
+        "MP-328"
+      ],
+      "reason": "Public welcome, acclamation and transport can vary independently in principle. In this account they belong to the same procession."
+    }
+  ]
+}

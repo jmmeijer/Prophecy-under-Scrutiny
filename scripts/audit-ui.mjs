@@ -20,7 +20,7 @@ const cases = [
   ['methodology','methodology/'],
   ['glossary','methodology/issues/'],
   ['research','research/'], ['sources','sources/'], ['static-sources','sources/directory/1/'], ['passages','claims/passages/?q=Psalm+22%3A16'], ['comparison','claims/compare/?left=MP-001&right=LD-001'], ['relationships','claims/relationships/?claim=LD-001&kind=passage&edge=passage%3ADaniel+12%3A4'],
-  ['classification-356','research/audit-356/'], ['calibration-252','research/audit-252/'], ['interim-252','research/messianic-interim-252/'],
+  ['passage-audit','research/audit-passages/'], ['classification-356','research/audit-356/'], ['calibration-252','research/audit-252/'], ['interim-252','research/messianic-interim-252/'],
   ['interim-197','research/messianic-interim-197/'], ['interim-156','research/messianic-interim-156/'],
   ['messianic-synthesis','research/messianic-interim-096/'], ['last-days-synthesis','research/last-days-synthesis/']
 ];
@@ -219,6 +219,20 @@ try {
           const expectedOrder=['Skip to content','Prophecy Under Scrutiny home',...(navigation.compact?[themeLabel,...destinations]:[...destinations,themeLabel])];
           assert.deepEqual(entry.keyboard.slice(0,7).map(x=>x.label),expectedOrder,'Header keyboard order');
           assert.ok(entry.keyboard.slice(0,7).every(x=>x.inViewport&&x.outline==='solid 2px'),'Header keyboard focus missing or obscured');
+          if(name==='passage-audit'){
+            const query=page.locator('#query');
+            await query.fill('mp-328');
+            const visible=page.locator('details.unit:visible');
+            assert.equal(await visible.count(),1);
+            assert.equal(await visible.getAttribute('id'),'unit-MP-323');
+            await visible.locator('summary').click();
+            assert.equal(await visible.locator('a[href*="/claims/MP-"]').count(),6);
+            assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Expanded passage overflow');
+            await visible.locator('summary').click();
+            await query.fill('');
+            assert.equal(await visible.count(),145);
+            await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+          }
           if(name==='calibration-252'||name==='interim-252'){
             assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Report overflow');
             const detail=page.locator('main article.calibration details').first();
