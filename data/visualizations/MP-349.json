@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-349",
+  "figures": [
+    {
+      "id": "mp349-shepherd-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Did dispersion begin after the arrest?",
+      "caption": "The Jewish diaspora already existed. Later captivity during the Roman war raises a separate question about causes.",
+      "description": "Four events in chronological order distinguish the movement of communities from the flight of Jesus’ disciples.",
+      "source_ids": [
+        "judah_met",
+        "geo_diaspora_before",
+        "ps69b_mt26",
+        "i2_mt",
+        "judah_diaspora"
+      ],
+      "columns": [
+        "Period",
+        "People",
+        "Event"
+      ],
+      "rows": [
+        [
+          "6th century BCE",
+          "Judean exiles",
+          "Deportations to Babylonia"
+        ],
+        [
+          "1st century BCE",
+          "Jewish captives in Rome",
+          "Pompey’s campaigns enlarge an existing community"
+        ],
+        [
+          "Night of Jesus’ arrest",
+          "Disciples",
+          "They flee and later reunite in Galilee"
+        ],
+        [
+          "War of 66–70 CE",
+          "People in Judea",
+          "Roman forces kill and take captives. The diaspora already exists."
+        ]
+      ]
+    }
+  ]
+}
