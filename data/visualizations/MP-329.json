@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-329",
+  "figures": [
+    {
+      "id": "mp329-cornerstone",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Which wording does Ephesians share?",
+      "caption": "The two Greek forms in Isaiah and Ephesians are inflections of the same adjective. This comparison can identify a verbal parallel without proving direct quotation.",
+      "description": "A comparison of the Hebrew and Greek versions of Zechariah with Greek Isaiah and Ephesians.",
+      "source_ids": [
+        "z10_he",
+        "z10_gr",
+        "z10_isa",
+        "z10_eph",
+        "is185_eph2"
+      ],
+      "columns": [
+        "Passage",
+        "Wording",
+        "Setting"
+      ],
+      "rows": [
+        [
+          "Zechariah 10:4 · Hebrew",
+          "pinnāh (corner)",
+          "Peg, battle bow and commanders"
+        ],
+        [
+          "Zechariah 10:4 · Greek",
+          "No cornerstone term",
+          "Judah prepares for battle"
+        ],
+        [
+          "Isaiah 28:16 · Greek",
+          "ἀκρογωνιαῖον",
+          "A stone set in Zion’s foundations"
+        ],
+        [
+          "Ephesians 2:20 · Greek",
+          "ἀκρογωνιαίου",
+          "Christ joins a community into a temple"
+        ]
+      ]
+    }
+  ]
+}
