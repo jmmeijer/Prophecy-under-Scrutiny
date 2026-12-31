@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-315",
+  "figures": [
+    {
+      "id": "mp315-burial-timeline",
+      "type": "timeline",
+      "section": "empirical_verification",
+      "title": "Three calendar days, but how many nights?",
+      "caption": "The weekday labels follow the traditional chronology. Start on Thursday only if the comparison includes suffering before death. The final entry marks discovery.",
+      "description": "A Friday burial allows two nights before the Sunday visit. A Thursday start includes a third night while Jesus is alive.",
+      "source_ids": [
+        "ps69b_mt26",
+        "jon_andrews",
+        "jon_waters",
+        "ps69b_mk15",
+        "ps69b_mt27",
+        "i2_mt",
+        "ps110_mark16"
+      ],
+      "events": [
+        {
+          "date": "Thursday night · alternative start",
+          "text": "Supper and Gethsemane. Counting this night includes events before Jesus dies.",
+          "source_ids": [
+            "ps69b_mt26",
+            "jon_andrews",
+            "jon_waters"
+          ]
+        },
+        {
+          "date": "Friday · day 1",
+          "text": "Jesus dies. Joseph places the body in a tomb before the Sabbath.",
+          "source_ids": [
+            "ps69b_mk15",
+            "ps69b_mt27"
+          ]
+        },
+        {
+          "date": "Friday night · night 1",
+          "text": "First night available after burial. The Sabbath begins.",
+          "source_ids": [
+            "ps69b_mk15"
+          ]
+        },
+        {
+          "date": "Saturday · day 2",
+          "text": "The authorities ask Pilate to secure the tomb until the third day.",
+          "source_ids": [
+            "ps69b_mt27"
+          ]
+        },
+        {
+          "date": "Saturday night · night 2",
+          "text": "Second night available before the women arrive.",
+          "source_ids": [
+            "i2_mt",
+            "ps110_mark16"
+          ]
+        },
+        {
+          "date": "Sunday · day 3",
+          "text": "The women find the tomb empty. The account gives no precise time for the resurrection.",
+          "source_ids": [
+            "i2_mt",
+            "ps110_mark16"
+          ]
+        }
+      ]
+    }
+  ]
+}
