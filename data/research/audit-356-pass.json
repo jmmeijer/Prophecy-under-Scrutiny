@@ -1,0 +1,271 @@
+{
+  "protocol": "0e16f1a1f5a35b4d937a1614cea1c5189f1be97d",
+  "order": "P1 P2 P3 P4 F1 F2 E1 E2 E3",
+  "reviewer": "Same assistant, familiar with previous work. Masked catalogue wording and citations only during selection, followed by contextual reading. No independent reviewer. No case establishes extraordinary predictive value on this pass.",
+  "grades": [
+    {
+      "slot": 1,
+      "grade": "P",
+      "scores": "?+?++?-?-",
+      "reason": "Luke depicts a preacher of good news and a public claim to Isaiah’s commission. The earlier speaker’s identity and the wider release remain unresolved."
+    },
+    {
+      "slot": 2,
+      "grade": "P",
+      "scores": "+++++?-?-",
+      "reason": "Execution preceded the temple’s destruction. Matthew describes a torn curtain, and the identity and week count in Daniel require separate support."
+    },
+    {
+      "slot": 3,
+      "grade": "N",
+      "scores": "?+++??-?-",
+      "reason": "Matthew supplies a Davidic title and a genealogy through Joseph. The immediate temple builder and biological link to Jesus remain problems."
+    },
+    {
+      "slot": 4,
+      "grade": "N",
+      "scores": "++++??-?-",
+      "reason": "Luke traces a Davidic line but qualifies Joseph’s paternity. The branch’s just rule remains unverified."
+    },
+    {
+      "slot": 5,
+      "grade": "P",
+      "scores": "?+?+?+?--",
+      "reason": "Matthew closely matches disposal of silver in the sanctuary at narrative level. Judas replaces the shepherd and the priests refuse the treasury."
+    },
+    {
+      "slot": 6,
+      "grade": "P",
+      "scores": "?+?++?-?-",
+      "reason": "A sword suggests lethal violence and crucifixion qualifies. Mark applies the line to flight at arrest before death."
+    },
+    {
+      "slot": 7,
+      "grade": "N",
+      "scores": "++++??-?-",
+      "reason": "The line through Nathan supports a Davidic tradition. Joseph’s qualified parentage and the missing royal restoration prevent verification."
+    },
+    {
+      "slot": 8,
+      "grade": "N",
+      "scores": "?+?+?--?-",
+      "reason": "Paul links Gentile blessing to Abraham. That supports inclusion without documenting all nations blessed through the psalm’s king."
+    },
+    {
+      "slot": 9,
+      "grade": "N",
+      "scores": "++?+?--?-",
+      "reason": "Anna speaks about the child in Jerusalem to people awaiting redemption. Their hope does not establish deliverance or the agent’s identity."
+    },
+    {
+      "slot": 10,
+      "grade": "P",
+      "scores": "++?+???--",
+      "reason": "John reports the distinctive wound and invokes Scripture. The timing after death, identity and wider mourning limit the case."
+    },
+    {
+      "slot": 11,
+      "grade": "P",
+      "scores": "?+?++?-?-",
+      "reason": "Roman abuse fits affliction. Matthew’s scene cannot settle the servant’s identity or establish the precise mockery independently."
+    },
+    {
+      "slot": 12,
+      "grade": "P",
+      "scores": "?+?++?-?-",
+      "reason": "Custody and coercive proceedings support the narrow claim. The text’s disputed account of injustice leaves individual details open."
+    },
+    {
+      "slot": 13,
+      "grade": "N",
+      "scores": "-+?-?--?-",
+      "reason": "Jesus speaks of testimony to truth. Isaiah’s reference back to David leaves no clear predictive witness identification."
+    },
+    {
+      "slot": 14,
+      "grade": "N",
+      "scores": "-+?+?----",
+      "reason": "Revelation gives Christ the key image. Eliakim’s appointment concerns a particular office, not documented universal government."
+    },
+    {
+      "slot": 15,
+      "grade": "N",
+      "scores": "-+?-?----",
+      "reason": "Matthew applies the stone saying forcefully. Quoting it during a dispute does not document subsequent vindication."
+    },
+    {
+      "slot": 16,
+      "grade": "P",
+      "scores": "++++???--",
+      "reason": "Matthew and Luke locate the birth at Bethlehem. The traditions warrant limited narrative credit while scriptural shaping, independent birthplace evidence and the ruler’s wider program remain unresolved."
+    },
+    {
+      "slot": 17,
+      "grade": "N",
+      "scores": "++?-?----",
+      "reason": "Ephesians affirms heavenly elevation. A confession cannot independently verify the heavenly scene or universal dominion."
+    },
+    {
+      "slot": 18,
+      "grade": "P",
+      "scores": "++?++?---",
+      "reason": "Paul clearly offers salvation across ethnic groups using Joel. The historical offer is observable, while deliverance and Zion’s wider scene remain open."
+    },
+    {
+      "slot": 19,
+      "grade": "P",
+      "scores": "++++++?--",
+      "reason": "A royal entry on a donkey closely matches the narrow action. Deliberate enactment is possible and the peace of verse 10 remains a separate unverified expectation."
+    },
+    {
+      "slot": 20,
+      "grade": "N",
+      "scores": "++?+?----",
+      "reason": "The meal links Jesus’ blood to covenant making. Being its mediator or sacrificial basis differs from being the covenant itself."
+    },
+    {
+      "slot": 21,
+      "grade": "N",
+      "scores": "?+?-?----",
+      "reason": "Astonishment at wisdom supports a resemblance. It does not show the royal child exercising the named office."
+    },
+    {
+      "slot": 22,
+      "grade": "P",
+      "scores": "+++++??--",
+      "reason": "Matthew explicitly assigns the role, with a precedent in Elisha. The denial in John and the remaining restoration qualify the match."
+    },
+    {
+      "slot": 23,
+      "grade": "P",
+      "scores": "++?++?-?-",
+      "reason": "A popular call to repentance has external support in Josephus. Luke announces a mission before birth and changes the second direction of family reconciliation."
+    },
+    {
+      "slot": 24,
+      "grade": "P",
+      "scores": "?+?+??---",
+      "reason": "Matthew explicitly describes a healing ministry. Carrying infirmities does not uniquely predict a healer and Matthew interprets the acts through Isaiah."
+    },
+    {
+      "slot": 25,
+      "grade": "N",
+      "scores": "?+?-?----",
+      "reason": "Betrayal is a form of repudiation. The cited payment by priests to Judas does not independently show the flock rejecting its own shepherd through wages."
+    },
+    {
+      "slot": 26,
+      "grade": "P",
+      "scores": "++?++?---",
+      "reason": "Galilean proclamation fits the location. The start of all ministry and the equation of light with preaching require additional evidence."
+    },
+    {
+      "slot": 27,
+      "grade": "P",
+      "scores": "?+?++??--",
+      "reason": "Execution among offenders gives a concrete parallel even without the disputed extra verse in Mark. The servant’s identity remains open."
+    },
+    {
+      "slot": 28,
+      "grade": "P",
+      "scores": "++++?+---",
+      "reason": "John reports a royal acclamation, a close narrative match. The crowd’s words and breadth of recognition lack secure independent confirmation."
+    },
+    {
+      "slot": 29,
+      "grade": "N",
+      "scores": "++++??-?-",
+      "reason": "Matthew preserves the Davidic designation but does not verify physical descent. Ezekiel also expects an enduring shepherd."
+    },
+    {
+      "slot": 30,
+      "grade": "P",
+      "scores": "++?++??--",
+      "reason": "John’s historical activity and precedence merit credit. Mark combines scriptural sources to identify the successor and the visitation remains unresolved."
+    },
+    {
+      "slot": 31,
+      "grade": "P",
+      "scores": "++?+??---",
+      "reason": "Matthew’s crowds welcome the entrant. The city itself asks his identity, leaving the scope of Zion’s rejoicing unclear."
+    },
+    {
+      "slot": 32,
+      "grade": "N",
+      "scores": "++?+?----",
+      "reason": "A universal light is thematically relevant. In Acts the missionaries apply the specific commission to themselves, complicating its exclusive assignment to Jesus."
+    },
+    {
+      "slot": 33,
+      "grade": "P",
+      "scores": "?+?++?-?-",
+      "reason": "A judicial process is plausible and the execution is well attested. Questioning by Annas alone does not establish a formal verdict or its justice."
+    },
+    {
+      "slot": 34,
+      "grade": "N",
+      "scores": "++++??-?-",
+      "reason": "Luke announces David’s throne, a significant royal claim. The announcement cannot independently verify descent or the enduring reign."
+    },
+    {
+      "slot": 35,
+      "grade": "N",
+      "scores": "?+?-?----",
+      "reason": "Persuading a crowd to prefer another prisoner indicates rejection. It does not by itself establish the specific mutual loathing in the shepherd scene."
+    },
+    {
+      "slot": 36,
+      "grade": "N",
+      "scores": "?+?-?----",
+      "reason": "Paul’s redemption and adoption fit a favorable era broadly. He does not report a proclamation of the specified period."
+    },
+    {
+      "slot": 37,
+      "grade": "N",
+      "scores": "?+?-?----",
+      "reason": "Hebrews directly applies the formula to Jesus. The earlier succession and temple context supports a royal son without verifying the theological identity."
+    },
+    {
+      "slot": 38,
+      "grade": "P",
+      "scores": "?+?++?-?-",
+      "reason": "The execution is historically strong and death fits being cut off from life. Predictive reference to this victim is unresolved."
+    },
+    {
+      "slot": 39,
+      "grade": "N",
+      "scores": "++++??-?-",
+      "reason": "A genealogy naming Jesse is relevant testimony. The link via Joseph remains qualified and the shoot’s rule is unverified."
+    },
+    {
+      "slot": 40,
+      "grade": "P",
+      "scores": "+++++?-?-",
+      "reason": "Execution fits removal of an anointed figure. The cited warning and parable anticipate it but do not establish Daniel’s schedule or referent."
+    },
+    {
+      "slot": 41,
+      "grade": "P",
+      "scores": "++?-??---",
+      "reason": "Matthew directly presents gentleness and lowliness. A self-description gives limited narrative credit without independently establishing a humble king."
+    },
+    {
+      "slot": 42,
+      "grade": "N",
+      "scores": "-+?-?----",
+      "reason": "Knowing the Father through Jesus supports revelation. Covenant authority does not identify a future divine Messiah uniquely."
+    },
+    {
+      "slot": 43,
+      "grade": "P",
+      "scores": "?+?+???--",
+      "reason": "The exact number and metal are significant. The recipient and purpose change and Matthew’s scriptural use limits independence."
+    },
+    {
+      "slot": 44,
+      "grade": "N",
+      "scores": "?+++??-?-",
+      "reason": "Judah appears in Luke’s lineage. Joseph’s qualified link, the sceptre’s referent and duration keep the descent claim unresolved."
+    }
+  ]
+}

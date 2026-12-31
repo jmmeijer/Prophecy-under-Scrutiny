@@ -1,0 +1,3489 @@
+{
+  "date": "2026-12-31",
+  "standard": "1.2.0",
+  "baseline": "a727d2f7f4bd5f4fd3ab531037481f4a5c88ecb5",
+  "blob": "6114d922f5f6fb2b5400f7a91cd28ce87c2e6f63",
+  "protocol": "0e16f1a1f5a35b4d937a1614cea1c5189f1be97d",
+  "locked": "8e7f8d188013fb56a044ddce88fc3344fe695427",
+  "rows": [
+    {
+      "id": "MP-001",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-----?-"
+    },
+    {
+      "id": "MP-002",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+----??-"
+    },
+    {
+      "id": "MP-003",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-----?-"
+    },
+    {
+      "id": "MP-004",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-----?-"
+    },
+    {
+      "id": "MP-005",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-006",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-007",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-008",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-009",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-010",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-011",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-012",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-----?-"
+    },
+    {
+      "id": "MP-013",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-------"
+    },
+    {
+      "id": "MP-014",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-015",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-016",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-017",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--?--?-"
+    },
+    {
+      "id": "MP-018",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++++-?-?-"
+    },
+    {
+      "id": "MP-019",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-----?-"
+    },
+    {
+      "id": "MP-020",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-----?-"
+    },
+    {
+      "id": "MP-021",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??--??-"
+    },
+    {
+      "id": "MP-022",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-----?-"
+    },
+    {
+      "id": "MP-023",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--??-?-"
+    },
+    {
+      "id": "MP-024",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-025",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-----?-"
+    },
+    {
+      "id": "MP-026",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-027",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-028",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-----?-"
+    },
+    {
+      "id": "MP-029",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-----?-"
+    },
+    {
+      "id": "MP-030",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-031",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-----?-"
+    },
+    {
+      "id": "MP-032",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-033",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-034",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-035",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-036",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-----?-"
+    },
+    {
+      "id": "MP-037",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-----?-"
+    },
+    {
+      "id": "MP-038",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-039",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-040",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-041",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-----?-"
+    },
+    {
+      "id": "MP-042",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-----?-"
+    },
+    {
+      "id": "MP-043",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-044",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-----?-"
+    },
+    {
+      "id": "MP-045",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-046",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-047",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-048",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-049",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-----?-"
+    },
+    {
+      "id": "MP-050",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-051",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++++-?---"
+    },
+    {
+      "id": "MP-052",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++?-----"
+    },
+    {
+      "id": "MP-053",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-------"
+    },
+    {
+      "id": "MP-054",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++?-----"
+    },
+    {
+      "id": "MP-055",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-056",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++++-?---"
+    },
+    {
+      "id": "MP-057",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++?-?---"
+    },
+    {
+      "id": "MP-058",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++---?---"
+    },
+    {
+      "id": "MP-059",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-060",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-061",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--??---"
+    },
+    {
+      "id": "MP-062",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--+----"
+    },
+    {
+      "id": "MP-063",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-064",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+?+?----"
+    },
+    {
+      "id": "MP-065",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-066",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-067",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++?--?--"
+    },
+    {
+      "id": "MP-068",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-----?-"
+    },
+    {
+      "id": "MP-069",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-070",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-------"
+    },
+    {
+      "id": "MP-071",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-------"
+    },
+    {
+      "id": "MP-072",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-???---"
+    },
+    {
+      "id": "MP-073",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-???-?-"
+    },
+    {
+      "id": "MP-074",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-???-?-"
+    },
+    {
+      "id": "MP-075",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-076",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-077",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-???---"
+    },
+    {
+      "id": "MP-078",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-079",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-???---"
+    },
+    {
+      "id": "MP-080",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-???---"
+    },
+    {
+      "id": "MP-081",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-082",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-???-?-"
+    },
+    {
+      "id": "MP-083",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-084",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-?+?---"
+    },
+    {
+      "id": "MP-085",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-???---"
+    },
+    {
+      "id": "MP-086",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-??-??-?-"
+    },
+    {
+      "id": "MP-087",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--??-?-"
+    },
+    {
+      "id": "MP-088",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+?-?+-?-"
+    },
+    {
+      "id": "MP-089",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--??-?-"
+    },
+    {
+      "id": "MP-090",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-091",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-092",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-?---?-"
+    },
+    {
+      "id": "MP-093",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-094",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-095",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-096",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-097",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-098",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-099",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-100",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-101",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-102",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-103",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-104",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-105",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-106",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-107",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-108",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-109",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-110",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-111",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-112",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-113",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-114",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-115",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-116",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-117",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-?+----"
+    },
+    {
+      "id": "MP-118",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--+--?-"
+    },
+    {
+      "id": "MP-119",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-120",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-121",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-122",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-123",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-124",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--+----"
+    },
+    {
+      "id": "MP-125",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-126",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-127",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-128",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-129",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-130",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--+--?-"
+    },
+    {
+      "id": "MP-131",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-132",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--??---"
+    },
+    {
+      "id": "MP-133",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-134",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--+----"
+    },
+    {
+      "id": "MP-135",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-136",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-137",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--+--?-"
+    },
+    {
+      "id": "MP-138",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-139",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-140",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++?-?---"
+    },
+    {
+      "id": "MP-141",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++?-----"
+    },
+    {
+      "id": "MP-142",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++?-----"
+    },
+    {
+      "id": "MP-143",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-144",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-?--??-?-"
+    },
+    {
+      "id": "MP-145",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-??----"
+    },
+    {
+      "id": "MP-146",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-147",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-148",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--+--?-"
+    },
+    {
+      "id": "MP-149",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-?--??---"
+    },
+    {
+      "id": "MP-150",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-???---"
+    },
+    {
+      "id": "MP-151",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-+?----"
+    },
+    {
+      "id": "MP-152",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-???---"
+    },
+    {
+      "id": "MP-153",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-???---"
+    },
+    {
+      "id": "MP-154",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++--??---"
+    },
+    {
+      "id": "MP-155",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-156",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-157",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-???---"
+    },
+    {
+      "id": "MP-158",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-???---"
+    },
+    {
+      "id": "MP-159",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-++?-?-"
+    },
+    {
+      "id": "MP-160",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-+??---"
+    },
+    {
+      "id": "MP-161",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--+--?-"
+    },
+    {
+      "id": "MP-162",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-??--?-"
+    },
+    {
+      "id": "MP-163",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-164",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-165",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-?--??-?-"
+    },
+    {
+      "id": "MP-166",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-167",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++?---?-"
+    },
+    {
+      "id": "MP-168",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++?---?-"
+    },
+    {
+      "id": "MP-169",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--??---"
+    },
+    {
+      "id": "MP-170",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-??--?-"
+    },
+    {
+      "id": "MP-171",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-???---"
+    },
+    {
+      "id": "MP-172",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-??----"
+    },
+    {
+      "id": "MP-173",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-??-??-"
+    },
+    {
+      "id": "MP-174",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++????---"
+    },
+    {
+      "id": "MP-175",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-?+----"
+    },
+    {
+      "id": "MP-176",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-???---"
+    },
+    {
+      "id": "MP-177",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-??----"
+    },
+    {
+      "id": "MP-178",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--+--?-"
+    },
+    {
+      "id": "MP-179",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--?----"
+    },
+    {
+      "id": "MP-180",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--?----"
+    },
+    {
+      "id": "MP-181",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--?--?-"
+    },
+    {
+      "id": "MP-182",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--?--?-"
+    },
+    {
+      "id": "MP-183",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?-?----"
+    },
+    {
+      "id": "MP-184",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?-?----"
+    },
+    {
+      "id": "MP-185",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++?-----"
+    },
+    {
+      "id": "MP-186",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++?-----"
+    },
+    {
+      "id": "MP-187",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++???----"
+    },
+    {
+      "id": "MP-188",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++?-----"
+    },
+    {
+      "id": "MP-189",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-?+--?-"
+    },
+    {
+      "id": "MP-190",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++++????+"
+    },
+    {
+      "id": "MP-191",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++?-??-??"
+    },
+    {
+      "id": "MP-192",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-??--?-"
+    },
+    {
+      "id": "MP-193",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-??--?-"
+    },
+    {
+      "id": "MP-194",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++?---?-"
+    },
+    {
+      "id": "MP-195",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??-??--"
+    },
+    {
+      "id": "MP-196",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++????---"
+    },
+    {
+      "id": "MP-197",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++???--?-"
+    },
+    {
+      "id": "MP-198",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--+--?-"
+    },
+    {
+      "id": "MP-199",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++++?-?--"
+    },
+    {
+      "id": "MP-200",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??--???"
+    },
+    {
+      "id": "MP-201",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??????-"
+    },
+    {
+      "id": "MP-202",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--+?--?"
+    },
+    {
+      "id": "MP-203",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--+?-?-"
+    },
+    {
+      "id": "MP-204",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-205",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++--?----"
+    },
+    {
+      "id": "MP-206",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-??--?-"
+    },
+    {
+      "id": "MP-207",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++--?--?-"
+    },
+    {
+      "id": "MP-208",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??????-"
+    },
+    {
+      "id": "MP-209",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-??----"
+    },
+    {
+      "id": "MP-210",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-?---?-"
+    },
+    {
+      "id": "MP-211",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??--?--"
+    },
+    {
+      "id": "MP-212",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-??--?-"
+    },
+    {
+      "id": "MP-213",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-??----"
+    },
+    {
+      "id": "MP-214",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-??--?-"
+    },
+    {
+      "id": "MP-215",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-??--?-"
+    },
+    {
+      "id": "MP-216",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++???--?-"
+    },
+    {
+      "id": "MP-217",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-??----"
+    },
+    {
+      "id": "MP-218",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-??--?-"
+    },
+    {
+      "id": "MP-219",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??????-"
+    },
+    {
+      "id": "MP-220",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-221",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??????-"
+    },
+    {
+      "id": "MP-222",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??-----"
+    },
+    {
+      "id": "MP-223",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-??----"
+    },
+    {
+      "id": "MP-224",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-225",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-226",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--+--?-"
+    },
+    {
+      "id": "MP-227",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--+--?-"
+    },
+    {
+      "id": "MP-228",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-??--?-"
+    },
+    {
+      "id": "MP-229",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++??----"
+    },
+    {
+      "id": "MP-230",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++???----"
+    },
+    {
+      "id": "MP-231",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??+----"
+    },
+    {
+      "id": "MP-232",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??+-?--"
+    },
+    {
+      "id": "MP-233",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--?--?-"
+    },
+    {
+      "id": "MP-234",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?-??-"
+    },
+    {
+      "id": "MP-235",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-?+?-?-"
+    },
+    {
+      "id": "MP-236",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-???-?-"
+    },
+    {
+      "id": "MP-237",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-++?-?-"
+    },
+    {
+      "id": "MP-238",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+?+?--?-"
+    },
+    {
+      "id": "MP-239",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+?+??-?-"
+    },
+    {
+      "id": "MP-240",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-+?--?-"
+    },
+    {
+      "id": "MP-241",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-?????-"
+    },
+    {
+      "id": "MP-242",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+??+?-?-"
+    },
+    {
+      "id": "MP-243",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??--?--"
+    },
+    {
+      "id": "MP-244",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--????-"
+    },
+    {
+      "id": "MP-245",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-?+?---"
+    },
+    {
+      "id": "MP-246",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-??--?-"
+    },
+    {
+      "id": "MP-247",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-???-?-"
+    },
+    {
+      "id": "MP-248",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-???-?-"
+    },
+    {
+      "id": "MP-249",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-?+?-?-"
+    },
+    {
+      "id": "MP-250",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-??--?-"
+    },
+    {
+      "id": "MP-251",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "?+-++???-"
+    },
+    {
+      "id": "MP-252",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+????-?-"
+    },
+    {
+      "id": "MP-253",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?-????-"
+    },
+    {
+      "id": "MP-254",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?-????-"
+    },
+    {
+      "id": "MP-255",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+???+?--"
+    },
+    {
+      "id": "MP-256",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?-????-"
+    },
+    {
+      "id": "MP-257",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?-????-"
+    },
+    {
+      "id": "MP-258",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "?+-++?-?-"
+    },
+    {
+      "id": "MP-259",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?+????-"
+    },
+    {
+      "id": "MP-260",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--??-?-"
+    },
+    {
+      "id": "MP-261",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "?+?++?-?-"
+    },
+    {
+      "id": "MP-262",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "?+?++?-?-"
+    },
+    {
+      "id": "MP-263",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "?+?++?-?-"
+    },
+    {
+      "id": "MP-264",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?-????-"
+    },
+    {
+      "id": "MP-265",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?+????-"
+    },
+    {
+      "id": "MP-266",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?+??-?-"
+    },
+    {
+      "id": "MP-267",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?+???--"
+    },
+    {
+      "id": "MP-268",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?-????-"
+    },
+    {
+      "id": "MP-269",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?-????-"
+    },
+    {
+      "id": "MP-270",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+??????-"
+    },
+    {
+      "id": "MP-271",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++????-?-"
+    },
+    {
+      "id": "MP-272",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--?-??-"
+    },
+    {
+      "id": "MP-273",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++?-????-"
+    },
+    {
+      "id": "MP-274",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++?-???--"
+    },
+    {
+      "id": "MP-275",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++?-????-"
+    },
+    {
+      "id": "MP-276",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?-???--"
+    },
+    {
+      "id": "MP-277",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "?+?++?-?-"
+    },
+    {
+      "id": "MP-278",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?-???--"
+    },
+    {
+      "id": "MP-279",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?-?????"
+    },
+    {
+      "id": "MP-280",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++--???--"
+    },
+    {
+      "id": "MP-281",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "?+????-?-"
+    },
+    {
+      "id": "MP-282",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?+??-?-"
+    },
+    {
+      "id": "MP-283",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++????-?-"
+    },
+    {
+      "id": "MP-284",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-285",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++????-?-"
+    },
+    {
+      "id": "MP-286",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "++????-?-"
+    },
+    {
+      "id": "MP-287",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++?++----"
+    },
+    {
+      "id": "MP-288",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?-??-?-"
+    },
+    {
+      "id": "MP-289",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "?+?+++---"
+    },
+    {
+      "id": "MP-290",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+????-?-"
+    },
+    {
+      "id": "MP-291",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "?+????---"
+    },
+    {
+      "id": "MP-292",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-?+?-?-"
+    },
+    {
+      "id": "MP-293",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++++????-"
+    },
+    {
+      "id": "MP-294",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++--??-?-"
+    },
+    {
+      "id": "MP-295",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--?--?-"
+    },
+    {
+      "id": "MP-296",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??+??-?"
+    },
+    {
+      "id": "MP-297",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++++????-"
+    },
+    {
+      "id": "MP-298",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++?+????-"
+    },
+    {
+      "id": "MP-299",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++?+????-"
+    },
+    {
+      "id": "MP-300",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++++--?--"
+    },
+    {
+      "id": "MP-301",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-??-??-"
+    },
+    {
+      "id": "MP-302",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++?????-"
+    },
+    {
+      "id": "MP-303",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "+++?--??-"
+    },
+    {
+      "id": "MP-304",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??--??-"
+    },
+    {
+      "id": "MP-305",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??????-"
+    },
+    {
+      "id": "MP-306",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-??--?-"
+    },
+    {
+      "id": "MP-307",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++?+?-??-"
+    },
+    {
+      "id": "MP-308",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "++?++???-"
+    },
+    {
+      "id": "MP-309",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?--?-"
+    },
+    {
+      "id": "MP-310",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "++?++??+-"
+    },
+    {
+      "id": "MP-311",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-312",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-??----"
+    },
+    {
+      "id": "MP-313",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-?--?--"
+    },
+    {
+      "id": "MP-314",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "++-?+?---"
+    },
+    {
+      "id": "MP-315",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-???---"
+    },
+    {
+      "id": "MP-316",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++?+????-"
+    },
+    {
+      "id": "MP-317",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++++--?--"
+    },
+    {
+      "id": "MP-318",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++--?-??-"
+    },
+    {
+      "id": "MP-319",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-?+--?-"
+    },
+    {
+      "id": "MP-320",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-??-??-"
+    },
+    {
+      "id": "MP-321",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++???--?-"
+    },
+    {
+      "id": "MP-322",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??--??-"
+    },
+    {
+      "id": "MP-323",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "++?+??---"
+    },
+    {
+      "id": "MP-324",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "++++???--"
+    },
+    {
+      "id": "MP-325",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-???-?-"
+    },
+    {
+      "id": "MP-326",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++????-?-"
+    },
+    {
+      "id": "MP-327",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "++-??+---"
+    },
+    {
+      "id": "MP-328",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "++++?+---"
+    },
+    {
+      "id": "MP-329",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-?+----"
+    },
+    {
+      "id": "MP-330",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+-???-?-"
+    },
+    {
+      "id": "MP-331",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-?+?---"
+    },
+    {
+      "id": "MP-332",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--?--?-"
+    },
+    {
+      "id": "MP-333",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+--??-?-"
+    },
+    {
+      "id": "MP-334",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?+?--?-"
+    },
+    {
+      "id": "MP-335",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "?+-??+-?-"
+    },
+    {
+      "id": "MP-336",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+?++----"
+    },
+    {
+      "id": "MP-337",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-?+?---"
+    },
+    {
+      "id": "MP-338",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-339",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "?+?+?-?--"
+    },
+    {
+      "id": "MP-340",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "?+-?+?---"
+    },
+    {
+      "id": "MP-341",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "?+?+?-?--"
+    },
+    {
+      "id": "MP-342",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-343",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "?+?+?-?--"
+    },
+    {
+      "id": "MP-344",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?----"
+    },
+    {
+      "id": "MP-345",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-?+----"
+    },
+    {
+      "id": "MP-346",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-??----"
+    },
+    {
+      "id": "MP-347",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "?+?++?-?-"
+    },
+    {
+      "id": "MP-348",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+?-?----"
+    },
+    {
+      "id": "MP-349",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "?+-??----"
+    },
+    {
+      "id": "MP-350",
+      "labels": [
+        "interpretive_extension",
+        "pending",
+        "not_established"
+      ],
+      "scores": "++??--?--"
+    },
+    {
+      "id": "MP-351",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "++?++???-"
+    },
+    {
+      "id": "MP-352",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++??+--?-"
+    },
+    {
+      "id": "MP-353",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "++-?+----"
+    },
+    {
+      "id": "MP-354",
+      "labels": [
+        "interpretive_extension",
+        "not_demonstrated",
+        "not_established"
+      ],
+      "scores": "-+--?-/--"
+    },
+    {
+      "id": "MP-355",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "++??+???-"
+    },
+    {
+      "id": "MP-356",
+      "labels": [
+        "interpretive_extension",
+        "partial",
+        "not_established"
+      ],
+      "scores": "++??+???-"
+    }
+  ],
+  "sample": [
+    {
+      "slot": 1,
+      "id": "MP-289",
+      "group": "Partial",
+      "title": "Jesus proclaims good news to the poor"
+    },
+    {
+      "slot": 2,
+      "id": "MP-310",
+      "group": "Partial",
+      "title": "Does Daniel place Jesus’ death before the temple’s destruction?"
+    },
+    {
+      "slot": 3,
+      "id": "MP-056",
+      "group": "High support",
+      "title": "Davidic descent of Jesus"
+    },
+    {
+      "slot": 4,
+      "id": "MP-297",
+      "group": "Control",
+      "title": "Does Jeremiah’s Branch give a second test of Davidic descent?"
+    },
+    {
+      "slot": 5,
+      "id": "MP-341",
+      "group": "Partial",
+      "title": "Where does the silver go, and why does Matthew name Jeremiah?"
+    },
+    {
+      "slot": 6,
+      "id": "MP-347",
+      "group": "Partial",
+      "title": "Does the struck shepherd predict a violent death?"
+    },
+    {
+      "slot": 7,
+      "id": "MP-293",
+      "group": "High support",
+      "title": "Jesus as a descendant of David"
+    },
+    {
+      "slot": 8,
+      "id": "MP-132",
+      "group": "Control",
+      "title": "Blessing of all peoples through Jesus"
+    },
+    {
+      "slot": 9,
+      "id": "MP-286",
+      "group": "Partial",
+      "title": "Jesus comes to Zion as redeemer"
+    },
+    {
+      "slot": 10,
+      "id": "MP-343",
+      "group": "Partial",
+      "title": "Did Zechariah predict the spear wound in Jesus’ side?"
+    },
+    {
+      "slot": 11,
+      "id": "MP-258",
+      "group": "Partial",
+      "title": "Jesus experiences oppression and mistreatment"
+    },
+    {
+      "slot": 12,
+      "id": "MP-261",
+      "group": "Partial",
+      "title": "Jesus detained and mistreated"
+    },
+    {
+      "slot": 13,
+      "id": "MP-281",
+      "group": "Partial",
+      "title": "Jesus as a witness to the peoples"
+    },
+    {
+      "slot": 14,
+      "id": "MP-199",
+      "group": "High support",
+      "title": "Jesus receives governing authority"
+    },
+    {
+      "slot": 15,
+      "id": "MP-157",
+      "group": "Control",
+      "title": "Rejected Jesus becomes foundational"
+    },
+    {
+      "slot": 16,
+      "id": "MP-316",
+      "group": "High support",
+      "title": "Does Micah specify where Jesus would be born?"
+    },
+    {
+      "slot": 17,
+      "id": "MP-302",
+      "group": "High support",
+      "title": "Who receives authority in Daniel’s court?"
+    },
+    {
+      "slot": 18,
+      "id": "MP-314",
+      "group": "Partial",
+      "title": "Whom does Paul ask Jews and Greeks to call on?"
+    },
+    {
+      "slot": 19,
+      "id": "MP-328",
+      "group": "Partial",
+      "title": "How closely does Jesus’ ride match Zechariah’s donkey?"
+    },
+    {
+      "slot": 20,
+      "id": "MP-296",
+      "group": "High support",
+      "title": "Is the Messiah himself Jeremiah’s new covenant?"
+    },
+    {
+      "slot": 21,
+      "id": "MP-182",
+      "group": "Control",
+      "title": "Jesus bears the title of adviser"
+    },
+    {
+      "slot": 22,
+      "id": "MP-355",
+      "group": "Partial",
+      "title": "Was John the Baptist the Elijah whom Malachi promised?"
+    },
+    {
+      "slot": 23,
+      "id": "MP-356",
+      "group": "Partial",
+      "title": "Did John turn parents and children toward each other?"
+    },
+    {
+      "slot": 24,
+      "id": "MP-251",
+      "group": "Partial",
+      "title": "Jesus heals the sick"
+    },
+    {
+      "slot": 25,
+      "id": "MP-340",
+      "group": "Partial",
+      "title": "Does the payment itself signify rejection?"
+    },
+    {
+      "slot": 26,
+      "id": "MP-177",
+      "group": "Audit 01 switch",
+      "title": "Beginning of Jesus' ministry in Galilee"
+    },
+    {
+      "slot": 27,
+      "id": "MP-277",
+      "group": "Partial",
+      "title": "Jesus counted among wrongdoers"
+    },
+    {
+      "slot": 28,
+      "id": "MP-324",
+      "group": "Partial",
+      "title": "Did the crowd recognize Jesus as king?"
+    },
+    {
+      "slot": 29,
+      "id": "MP-298",
+      "group": "High support",
+      "title": "Who is the shepherd called David in Ezekiel 34?"
+    },
+    {
+      "slot": 30,
+      "id": "MP-351",
+      "group": "Partial",
+      "title": "Whose way does the messenger prepare?"
+    },
+    {
+      "slot": 31,
+      "id": "MP-323",
+      "group": "Partial",
+      "title": "Who rejoices when Jesus reaches Jerusalem?"
+    },
+    {
+      "slot": 32,
+      "id": "MP-231",
+      "group": "Audit 01 switch",
+      "title": "Jesus illuminates the non-Jewish world"
+    },
+    {
+      "slot": 33,
+      "id": "MP-262",
+      "group": "Partial",
+      "title": "Jesus is judged"
+    },
+    {
+      "slot": 34,
+      "id": "MP-299",
+      "group": "High support",
+      "title": "Does the promise of David’s throne establish Jesus’ ancestry?"
+    },
+    {
+      "slot": 35,
+      "id": "MP-335",
+      "group": "Partial",
+      "title": "Who despises the shepherd in Zechariah 11:8?"
+    },
+    {
+      "slot": 36,
+      "id": "MP-291",
+      "group": "Partial",
+      "title": "Jesus proclaims a time of divine favour"
+    },
+    {
+      "slot": 37,
+      "id": "MP-058",
+      "group": "Control",
+      "title": "Father-son relationship between God and Jesus"
+    },
+    {
+      "slot": 38,
+      "id": "MP-263",
+      "group": "Partial",
+      "title": "Execution of Jesus"
+    },
+    {
+      "slot": 39,
+      "id": "MP-190",
+      "group": "High support",
+      "title": "Jesus descended from Jesse"
+    },
+    {
+      "slot": 40,
+      "id": "MP-308",
+      "group": "Partial",
+      "title": "Who is the anointed figure cut off in Daniel 9:26?"
+    },
+    {
+      "slot": 41,
+      "id": "MP-327",
+      "group": "Partial",
+      "title": "Is the gentle teacher the humble king of Zechariah?"
+    },
+    {
+      "slot": 42,
+      "id": "MP-338",
+      "group": "Control",
+      "title": "Does the shepherd’s authority identify him as God?"
+    },
+    {
+      "slot": 43,
+      "id": "MP-339",
+      "group": "Partial",
+      "title": "Who receives the thirty pieces of silver?"
+    },
+    {
+      "slot": 44,
+      "id": "MP-018",
+      "group": "High support",
+      "title": "Descent from Judah"
+    }
+  ],
+  "notes": {
+    "MP-177": "Repeat favors partial. Matthew locates public preaching in Galilee. It still leaves the first location across all traditions open. Both audits favor credit for the place. Keep the question of priority separate.",
+    "MP-316": "Repeat favors partial. The birth narratives agree on the town despite different plots. Shared expectations could shape both. Apply the same narrative threshold as for the thirty silver pieces in MP-339 before deciding.",
+    "MP-281": "Repeat withholds credit. The original connects kingship with testimony before a Roman official. John 18:37 supports testimony, but the international audience in Isaiah 55:4 requires an additional step. Specify whether the test is any witness or a witness to peoples.",
+    "MP-286": "Repeat withholds credit. The child is in Jerusalem, and Anna speaks to people anticipating redemption. Weigh the location separately from the accomplishment of redemption. Hope alone cannot verify the latter.",
+    "MP-340": "Repeat withholds credit. The surrounding hostility supports the original. Judas receiving a fee and a shepherd receiving wages assign the money to different actors. A general rejection and this particular transaction require separate findings.",
+    "MP-335": "Repeat withholds credit on the cited verse. Matthew 27:41–43 adds explicit ridicule outside verse 20. Retain the wider evidence and mark its source. This discrepancy may reflect the evidence boundary more than a substantive disagreement.",
+    "MP-291": "Repeat withholds credit on Galatians alone. Luke 4:19 supplies the missing proclamation. The original partial is defensible on expanded evidence. Separate the quality of the listed citation from the case as a whole."
+  }
+}
