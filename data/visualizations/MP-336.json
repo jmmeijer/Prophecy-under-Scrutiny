@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-336",
+  "figures": [
+    {
+      "id": "mp336-shepherd-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Does Matthew follow the sequence in Zechariah?",
+      "caption": "Reading the Gospel in narrative order places the alleged withdrawal before both examples of hostility. Earlier opposition remains possible.",
+      "description": "The four catalogue citations arranged in Matthew’s order, with the corresponding stage of the shepherd drama.",
+      "source_ids": [
+        "messianic",
+        "z11_text",
+        "mp155_mt",
+        "ps78_mt13",
+        "ps118_mt23",
+        "ps69b_mt27"
+      ],
+      "columns": [
+        "Matthew",
+        "Scene",
+        "Catalogue link"
+      ],
+      "rows": [
+        [
+          "9:35–36",
+          "Compassion for crowds",
+          "MP-333 · care, 11:7"
+        ],
+        [
+          "13:10–11",
+          "Different access to understanding",
+          "MP-336 · withdrawal, 11:9"
+        ],
+        [
+          "23:33",
+          "Warning of judgment",
+          "MP-334 · rejection, 11:8"
+        ],
+        [
+          "27:20",
+          "Leaders persuade the crowd",
+          "MP-335 · contempt, 11:8"
+        ]
+      ]
+    }
+  ]
+}

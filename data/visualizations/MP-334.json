@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-334",
+  "figures": [
+    {
+      "id": "mp334-shepherd-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Testing the proposed three groups",
+      "caption": "The extra Gospel passages give the leadership interpretation its strongest numerical parallel. They also show who acts against whom.",
+      "description": "A comparison of Zechariah’s removal with the denunciation and the passion predictions.",
+      "source_ids": [
+        "z11_text",
+        "ps118_mt23",
+        "i28_m",
+        "z11_lk9",
+        "z11_const"
+      ],
+      "columns": [
+        "Passage",
+        "Who acts?",
+        "What happens?"
+      ],
+      "rows": [
+        [
+          "Zechariah 11:8",
+          "Shepherd",
+          "Removes three shepherds in one month"
+        ],
+        [
+          "Matthew 23:33–34",
+          "Jesus",
+          "Warns of judgment and sends messengers"
+        ],
+        [
+          "Matthew 16:21",
+          "Elders, chief priests and scribes",
+          "Jesus anticipates suffering at their hands"
+        ],
+        [
+          "Luke 9:22",
+          "The same three groups",
+          "They reject the Son of Man"
+        ]
+      ]
+    }
+  ]
+}
