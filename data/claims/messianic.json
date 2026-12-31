@@ -58445,8 +58445,8 @@
     "id": "MP-323",
     "source_group": "messianic",
     "source_number": 323,
-    "title": "Jerusalem welcomes Jesus joyfully",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jerusalem welcomes Jesus joyfully.",
+    "title": "Who rejoices when Jesus reaches Jerusalem?",
+    "source_claim_summary": "The catalogue treats the call for Zion to rejoice as a prediction of Jesus’ reception. It cites Matthew 21:8–10, where crowds cheer and the city asks who has arrived.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -58460,23 +58460,181 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+21%3A8-10&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The announcement anticipates a royal arrival. The command to rejoice expresses the welcome it calls for.",
+            "source_ids": [
+              "z9_text",
+              "z9_he"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The commands and the king’s arrival appear in the pre-Christian Greek Twelve.",
+            "source_ids": [
+              "jon_date",
+              "z9_gr"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Zion is specific. A command gives no threshold for the size or composition of a welcoming crowd.",
+            "source_ids": [
+              "z9_he",
+              "z9_text"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A wholly silent or hostile reception would count against the catalogue’s claim of a joyful public welcome.",
+            "source_ids": [
+              "messianic",
+              "ps118_mt"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The entry accounts support a public welcome. Its scale, participants and precise words are less secure.",
+            "source_ids": [
+              "ps118_mt",
+              "ps118_lk19",
+              "ps72_jn12",
+              "z9_synopt"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The procession fits the requested joy. Matthew distinguishes its response from the city’s question.",
+            "source_ids": [
+              "ps118_mt",
+              "ps118_lk19"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Cheering is an expected feature of a procession honouring a royal claimant. The words of welcome were already available in Psalm 118.",
+            "source_ids": [
+              "ps7217_ps118",
+              "ps69_mark11"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Matthew frames the scene with a fulfilment quotation. Scriptural language also supplies the crowd’s acclamation.",
+            "source_ids": [
+              "messiah_entry_matthew",
+              "ps7217_ps118"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same procession supplies the welcome, royal address and mount. Their joint occurrence cannot be evaluated as three unrelated successes.",
+            "source_ids": [
+              "messianic",
+              "ps118_mt",
+              "ps72_jn12"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 9",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%209&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 118",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20118&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 62",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2062&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2021&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 11",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2011&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 19",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2019&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John%2012&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew describes two reactions. The people travelling with Jesus shout a welcome. On entering Jerusalem they encounter a city asking who he is. The catalogue’s claim is strongest if it means that Jesus received a joyful reception at Jerusalem.",
+      "literary_historical_context": "Zechariah 9 moves from judgment on surrounding cities to protection of God’s house. Zion hears that her king is approaching. The explanation for the celebration continues into verse 10 with the removal of weapons, peace for the nations and far-reaching dominion. These consequences matter when identifying what sort of king the poem celebrates.",
+      "original_language": "The Hebrew gîlî and hārîʿî are feminine singular imperatives addressed to the city personified as a daughter. Zion and Jerusalem are parallel names for the same audience. Commands can express an expectation, but they do not guarantee that the people addressed will respond as instructed.",
+      "interpretation": "The catalogue makes six entries from this verse. Three draw on the procession itself. The other three appeal to sayings about judgment, rescue and gentleness in other settings. Those sayings can add evidence about a proposed candidate. They do not turn one announcement into six independently issued predictions.",
+      "empirical_verification": "Matthew 21:8–11 distinguishes the crowds before and behind Jesus from the larger city in turmoil. The crowds identify him as a prophet from Nazareth. Luke 19:37 identifies the rejoicing group as disciples and soon describes Jesus weeping over Jerusalem. John 12:12–18 gives the strongest evidence of people coming out to meet him, including festival visitors who had heard about Lazarus. The group need not consist solely of travelling followers.",
+      "logical_analysis": "The catalogue says Jesus was greeted with rejoicing in Jerusalem. It would be unfair to require every resident to have joined in. Equally, a welcome from supporters cannot establish that the city recognized its promised ruler. Even Matthew’s description of turmoil allows curiosity as well as alarm.",
+      "counterargument": "A representative crowd can speak for Zion in a symbolic procession. Matthew’s use of Isaiah 62:11 and Zechariah 9:9 gives the scene precisely that literary force. His version begins with an instruction to tell Zion, leaving the crowd to express the joy. That strengthens the narrative connection while making the report harder to treat as independent of the oracle.",
+      "conclusion": "Partial correspondence. The Gospels depict a joyful welcome at Jerusalem. The extent of civic recognition is uncertain, and Zechariah’s imperative supplies no distinct forecast of crowd behaviour.",
+      "key_findings": [
+        "The welcoming procession and the questioning city are distinct in Matthew.",
+        "John includes festival visitors who come out to meet Jesus.",
+        "Three entries cite the procession and three draw on other scenes."
+      ],
+      "open_questions": [
+        "What evidence would distinguish a local civic welcome from one organized mainly by disciples and festival pilgrims?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z9_text",
+        "z9_he",
+        "z9_gr",
+        "jon_date",
+        "ps118_mt",
+        "ps118_lk19",
+        "ps72_jn12",
+        "z9_synopt",
+        "ps7217_ps118",
+        "ps69_mark11",
+        "messiah_entry_matthew",
+        "z9_isa",
+        "messiah_intro",
+        "i2_j5",
+        "i42_gent"
+      ]
+    },
+    "related_claims": [
+      "MP-069",
+      "MP-158",
+      "MP-307",
+      "MP-324",
+      "MP-325",
+      "MP-326",
+      "MP-327",
+      "MP-328"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-324",
     "source_group": "messianic",
     "source_number": 324,
-    "title": "Jesus acclaimed as monarch",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus acclaimed as monarch.",
+    "title": "Did the crowd recognize Jesus as king?",
+    "source_claim_summary": "The catalogue cites John 12:12–13 for people regarding Jesus as king. That is a narrower claim than an accession to the throne.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -58490,23 +58648,184 @@
         "url": "https://www.biblegateway.com/passage/?search=John+12%3A12-13&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The approaching person is explicitly Zion’s king.",
+            "source_ids": [
+              "z9_text"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The royal title occurs in Greek Zechariah before the Gospels.",
+            "source_ids": [
+              "jon_date",
+              "z9_gr"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "The catalogue asks about public recognition as king in a specific arrival scene. That verbal claim is clear.",
+            "source_ids": [
+              "messianic",
+              "z9_he"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A reception with no royal language or symbolism would weigh against this reading.",
+            "source_ids": [
+              "ps72_jn12",
+              "ps69_mark11"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John and Luke report explicit royal greetings. The exact wording and source relationships remain open.",
+            "source_ids": [
+              "ps72_jn12",
+              "ps118_lk19",
+              "z9_synopt"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "John’s title matches the catalogue closely. The underlying oracle describes the status of the visitor, which the greeting alone cannot establish.",
+            "source_ids": [
+              "ps72_jn12",
+              "z9_text"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "The title has political weight, though an explicitly royal procession could elicit royal language.",
+            "source_ids": [
+              "z9_sol",
+              "z9_ui"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "John explicitly interprets the event through Scripture and reports later recollection by the disciples.",
+            "source_ids": [
+              "ps72_jn12"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The acclaim overlaps the joy and mount entries. Verse 10’s promised dominion remains an additional test of the royal interpretation.",
+            "source_ids": [
+              "z9_text",
+              "messianic"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 9",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%209&version=NRSVUE"
+        },
+        {
+          "reference": "1 Kings 1",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Kings%201&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 118",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20118&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 11",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2011&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2021&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 19",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2019&version=NRSVUE"
+        },
+        {
+          "reference": "John 6",
+          "url": "https://www.biblegateway.com/passage/?search=John%206&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John%2012&version=NRSVUE"
+        },
+        {
+          "reference": "John 18",
+          "url": "https://www.biblegateway.com/passage/?search=John%2018&version=NRSVUE"
+        }
+      ],
+      "text_summary": "John reports the very title the catalogue needs. The crowd calls Jesus the king of Israel. A historical assessment should give that match its due while asking what a crowd can establish about a king.",
+      "literary_historical_context": "Ancient royal processions could signal a claim to authority. In 1 Kings 1 David orders Solomon to ride his mule. Anointing, trumpet blast, public acclamation and occupation of the throne complete the sequence. That scene helps distinguish the significance of a public ride from the evidence needed to establish accession.",
+      "original_language": "Zechariah addresses Zion with malkēḵ, “your king.” John 12:13 adds the designation “king of Israel” to a blessing familiar from Psalm 118:26. The psalm’s blessing by itself does not contain that title. The addition gives the welcome a specifically royal meaning.",
+      "interpretation": "The four accounts vary in the words they put on the crowd’s lips. Mark blesses David’s coming kingdom. Matthew invokes David’s son. Luke names the king. John names the king of Israel. These expressions converge on royal expectations without constituting four separate transcripts of an identical chant.",
+      "empirical_verification": "John 6:15 already portrays people trying to make Jesus king and Jesus withdrawing. John 18:33–37 later places his kingship under interrogation before Pilate. These episodes show why the author can take the crowd’s title seriously while questioning what sort of power the crowd expects. A public demonstration is historically plausible. The precise chant is harder to recover.",
+      "logical_analysis": "Even a politically unsuccessful claimant can receive a royal greeting. Conversely, someone could hold authority without widespread acclaim. The catalogue tests recognition. Zechariah describes a king whose rule reaches the nations. Evidence for the first is relevant but insufficient for the second.",
+      "counterargument": "The NET notes propose that the entrance fulfils verse 9 while the reign of peace in verse 10 remains future. The two verses need not describe simultaneous events. Yet the passage gives no explicit interval or second arrival. A staged interpretation can preserve the promise of future rule, but the greeting cannot verify its completion.",
+      "conclusion": "Partial correspondence. John and Luke explicitly portray recognition as king. The royal acclamation is a substantial match to the catalogue’s wording. It leaves the extent of historical recognition and the exercise of the promised rule unresolved.",
+      "key_findings": [
+        "John adds the royal title to the familiar blessing.",
+        "Mark’s reference to a kingdom differs from a direct address to a king.",
+        "The same royal demonstration underlies several entries."
+      ],
+      "open_questions": [
+        "How much of the wording can be recovered independently of the evangelists’ use of Psalm 118 and Zechariah?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z9_text",
+        "z9_he",
+        "z9_gr",
+        "jon_date",
+        "ps72_jn12",
+        "ps69_mark11",
+        "ps118_lk19",
+        "z9_synopt",
+        "z9_sol",
+        "z9_ui",
+        "ps7217_ps118",
+        "ps118_mt",
+        "z9_j6",
+        "ps69b_jn18",
+        "z9_net"
+      ]
+    },
+    "related_claims": [
+      "MP-050",
+      "MP-158",
+      "MP-186",
+      "MP-307",
+      "MP-317",
+      "MP-323",
+      "MP-328"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-325",
     "source_group": "messianic",
     "source_number": 325,
-    "title": "Jesus' commitment to justice",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' commitment to justice.",
+    "title": "Does John show that Jesus judged justly?",
+    "source_claim_summary": "The catalogue links the justice of Zion’s king to Jesus’ description of his judgment in John 5:30.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -58520,23 +58839,156 @@
         "url": "https://www.biblegateway.com/passage/?search=John+5%3A30&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "subjective_moral_standard",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Justice belongs to the portrait of a coming ruler.",
+            "source_ids": [
+              "z9_text",
+              "z9_he"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Twelve already describes the king as righteous before Jesus.",
+            "source_ids": [
+              "jon_date",
+              "z9_gr"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Justice is a widely applicable royal ideal. No particular verdict is specified.",
+            "source_ids": [
+              "z9_net",
+              "z9_text"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A demonstrably unjust decision could count against the claim, but the passage supplies no test case.",
+            "source_ids": [
+              "z9_text",
+              "i2_j5"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John reports a defense of authority without presenting an independently assessable verdict here.",
+            "source_ids": [
+              "i2_j5"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The ethical sense fits John’s language. The claim about the fairness of judgment still needs support.",
+            "source_ids": [
+              "is187_jgreek",
+              "z9_gr"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A teacher claiming divine authority has reason to affirm the justice of his decisions.",
+            "source_ids": [
+              "i2_j5"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Shared vocabulary alone establishes neither borrowing nor independent confirmation.",
+            "source_ids": [
+              "z9_gr",
+              "is187_jgreek"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same saying supports MP-187, and the catalogue divides one royal description across six entries.",
+            "source_ids": [
+              "messianic",
+              "i2_j5"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 9",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%209&version=NRSVUE"
+        },
+        {
+          "reference": "John 5:19-30",
+          "url": "https://www.biblegateway.com/passage/?search=John%205%3A19-30&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21:1-11",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2021%3A1-11&version=NRSVUE"
+        },
+        {
+          "reference": "John 12:12-16",
+          "url": "https://www.biblegateway.com/passage/?search=John%2012%3A12-16&version=NRSVUE"
+        }
+      ],
+      "text_summary": "John’s Jesus says he judges according to what he hears. He grounds the justice of his judgment in seeking the will of the one who sent him.",
+      "literary_historical_context": "Zechariah pairs the king’s standing with his deliverance or victory. The next verse describes a peace extending beyond Israel. In John the dispute concerns what the Son may do on the Sabbath and who has authority to give life and judge the dead.",
+      "original_language": "Hebrew ṣaddîq can describe a righteous ruler. The NET notes also consider his legitimate standing, and the NRSVUE renders the pair in terms of triumph and victory. Greek dikaios describes the king. In John the feminine form dikaia agrees with krisis, judgment.",
+      "interpretation": "The two Greek forms convey a real ethical connection. John makes a narrower assertion about the basis of the Son’s decisions. Neither Matthew nor John includes this pair of adjectives when quoting the oracle at the entry.",
+      "empirical_verification": "The passage gives a reason to trust Jesus if one accepts his account of his relationship with the Father. A reader testing that account needs evidence about actual decisions, the circumstances and the interests at stake.",
+      "logical_analysis": "The inference runs from conformity to the Father’s will to a just verdict. Using that verdict in turn to prove divine authorization would assume the central premise under examination.",
+      "counterargument": "A defender can reasonably argue that a king’s character is expressed precisely in how he judges. That makes John relevant even on a strictly ethical reading. What remains missing is a case by which the reader can check the assertion.",
+      "conclusion": "John attributes just judgment to Jesus. The citation alone leaves the quality of that judgment unverified and gives little basis for identifying one particular ruler.",
+      "key_findings": [
+        "The Greek terms share a root.",
+        "John explains the source of judicial authority.",
+        "MP-187 uses the same testimony."
+      ],
+      "open_questions": [
+        "Which recorded decision could be evaluated against a standard of justice specified independently of Jesus’ own authority?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z9_text",
+        "z9_he",
+        "z9_gr",
+        "jon_date",
+        "z9_net",
+        "i2_j5",
+        "is187_jgreek",
+        "z9_ags",
+        "ps72_jn12",
+        "ps118_mt"
+      ]
+    },
+    "related_claims": [
+      "MP-187",
+      "MP-324",
+      "MP-326",
+      "MP-327"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-326",
     "source_group": "messianic",
     "source_number": 326,
-    "title": "Jesus comes to deliver people",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus comes to deliver people.",
+    "title": "Does the king receive deliverance or bring salvation?",
+    "source_claim_summary": "The list reads Zechariah’s king as a savior and cites the mission of the Son of Man in Luke 19:10.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -58550,23 +59002,162 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+19%3A10&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle anticipates a king whose arrival is bound up with deliverance.",
+            "source_ids": [
+              "z9_text",
+              "z9_he"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Even the active Greek reading precedes Christianity.",
+            "source_ids": [
+              "jon_date",
+              "z9_gr"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The direction of rescue varies with the reading. The context does specify peace among nations.",
+            "source_ids": [
+              "z9_net",
+              "z9_text"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Disarmament is observable. Salvation of the lost lacks a comparable public measure here.",
+            "source_ids": [
+              "z9_text",
+              "ps118_lk19"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke narrates a changed household and reports Jesus’ interpretation of it.",
+            "source_ids": [
+              "ps118_lk19"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The Greek allows an active savior, but the episode does not establish the ruler’s victory or international peace.",
+            "source_ids": [
+              "z9_gr",
+              "ps118_lk19",
+              "z9_text"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A mission to restore outsiders is already a recurring theme in Luke.",
+            "source_ids": [
+              "ps91_luke",
+              "ps118_lk19"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The saying does not cite Zechariah. Luke also knows the royal entry tradition.",
+            "source_ids": [
+              "ps118_lk19",
+              "z9_lk"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Separating salvation from the accompanying royal program increases the apparent number of successes.",
+            "source_ids": [
+              "messianic",
+              "z9_text"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 9",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%209&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 19:1-11",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2019%3A1-11&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 19:28-44",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2019%3A28-44&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21:1-11",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2021%3A1-11&version=NRSVUE"
+        },
+        {
+          "reference": "John 12:12-16",
+          "url": "https://www.biblegateway.com/passage/?search=John%2012%3A12-16&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Luke places the saying in Jericho. At the house of Zacchaeus, Jesus declares that salvation has arrived and explains his mission to seek and save the lost.",
+      "literary_historical_context": "The crowd objects to Jesus staying with a sinner. Zacchaeus speaks of giving to the poor and repaying fraud fourfold. Jesus calls him a son of Abraham. In Zechariah, the surrounding promises concern weapons removed, peace proclaimed and prisoners released.",
+      "original_language": "The Hebrew nôšaʿ is a Niphal form of the verb for saving. A natural reading is delivered, hence victorious. The KJV’s having salvation leaves room for interpretation. The Greek Twelve uses the active participle sōzōn, saving. Luke uses the active infinitive sōsai, to save.",
+      "interpretation": "The Greek gives the active interpretation a genuine pre-Christian basis. The difference matters because a ruler delivered by God and a ruler rescuing others occupy different positions in the action.",
+      "empirical_verification": "The pledge concerning money gives the story a concrete social dimension. Luke supplies no follow-up accounting. Even documented repayments would establish restitution more directly than the deliverance of Zion’s king.",
+      "logical_analysis": "Luke himself distinguishes the two horizons. Verse 11 addresses expectations of an immediate kingdom. Near Jerusalem Jesus weeps over the city’s failure to recognize the way of peace.",
+      "counterargument": "A victorious king could extend his rescue to his subjects. A staged reading can also place worldwide peace later, as the NET notes propose. That leaves a coherent theological connection, with the wider outcome still awaiting evidence.",
+      "conclusion": "Luke illustrates what saving the lost means in his narrative. Identifying that mission with Zechariah requires decisions about both who is saved and what the rescue entails.",
+      "key_findings": [
+        "The active reading predates the Gospels.",
+        "Luke locates the saying in Jericho.",
+        "Household restoration and international peace require different evidence."
+      ],
+      "open_questions": [
+        "What links the restoration of this household specifically to the victory of Zion’s king?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z9_text",
+        "z9_he",
+        "z9_gr",
+        "jon_date",
+        "z9_net",
+        "ps118_lk19",
+        "ps91_luke",
+        "z9_lk",
+        "z9_tuell",
+        "z9_hos"
+      ]
+    },
+    "related_claims": [
+      "MP-323",
+      "MP-324",
+      "MP-325",
+      "MP-328"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-327",
     "source_group": "messianic",
     "source_number": 327,
-    "title": "Jesus' humility",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' humility.",
+    "title": "Is the gentle teacher the humble king of Zechariah?",
+    "source_claim_summary": "The catalogue connects the king’s lowliness with Jesus’ invitation to learn from him in Matthew 11:29.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -58580,23 +59171,175 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+11%3A29&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "subjective_moral_standard",
+        "non_distinctive_prediction",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Lowliness characterizes the king whose arrival Zion should celebrate.",
+            "source_ids": [
+              "z9_text",
+              "z9_he"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek translation already calls the king gentle.",
+            "source_ids": [
+              "jon_date",
+              "z9_gr"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Gentleness applies to many teachers and leaders.",
+            "source_ids": [
+              "i42_gent",
+              "z9_gr"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Conduct can challenge the description, but inner motives are difficult to recover.",
+            "source_ids": [
+              "i42_gent",
+              "ps41_john"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Several writings associate Jesus with service, though they differ in genre and purpose.",
+            "source_ids": [
+              "ps24_phil",
+              "ps100_mark",
+              "ps41_john"
+            ]
+          },
+          "F2": {
+            "status": "satisfied",
+            "reason": "Matthew explicitly applies the same quality to teacher and mounted king.",
+            "source_ids": [
+              "z9_gent",
+              "z9_ags"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A teacher who commends service can readily be portrayed as gentle.",
+            "source_ids": [
+              "ps100_mark",
+              "i42_gent"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Matthew’s two uses belong to one work that explicitly quotes the oracle.",
+            "source_ids": [
+              "z9_gent",
+              "z9_ags"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The entry supplies the royal sense of the trait and is also counted for the mount.",
+            "source_ids": [
+              "messianic",
+              "ps118_mt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 9",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%209&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 11:25-30",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2011%3A25-30&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21:1-11",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2021%3A1-11&version=NRSVUE"
+        },
+        {
+          "reference": "1 Kings 1:32-40",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Kings%201%3A32-40&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 10:42-45",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2010%3A42-45&version=NRSVUE"
+        },
+        {
+          "reference": "John 13:1-17",
+          "url": "https://www.biblegateway.com/passage/?search=John%2013%3A1-17&version=NRSVUE"
+        },
+        {
+          "reference": "Philippians 2:5-11",
+          "url": "https://www.biblegateway.com/passage/?search=Philippians%202%3A5-11&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Jesus invites weary people to take his yoke and learn from him. His gentleness and lowliness of heart explain why they can find rest under his instruction.",
+      "literary_historical_context": "Zechariah presents the apparent tension of a triumphant king arriving in lowly fashion. The removal of warhorses in verse 10 sharpens the contrast. Solomon’s public ride on David’s mule shows that such a procession could also signal royal authority.",
+      "original_language": "Hebrew ʿānî can describe material poverty, affliction or lowliness. The Greek translation chooses praus, gentle. Matthew 11:29 pairs that adjective with tapeinos in heart and Matthew 21:5 retains praus in its quotation.",
+      "interpretation": "Matthew gives the reader a reason to interpret the procession through the character of the teacher. The verse about the yoke concerns how he treats learners. The oracle concerns how a ruler comes to his people.",
+      "empirical_verification": "There is evidence beyond a self-description. Mark contrasts service with domination, John depicts Jesus washing feet and Philippians celebrates his self-humbling. The letter supplies an early witness to this understanding of Jesus without attesting the procession.",
+      "logical_analysis": "The sources support a recurring portrait. An exhortation to imitate Christ, a lesson in service and a royal quotation each serve different purposes. Counting them as observations of an identical act would obscure that distinction.",
+      "counterargument": "The strongest case combines words and conduct. A leader could sincerely choose a peaceful public sign because it expresses his values. Deliberate imitation is compatible with humility, although it reduces the surprise of the match.",
+      "conclusion": "Matthew makes a close connection between gentleness and lowly kingship. Its value for identifying Jesus uniquely remains limited by the breadth of the trait and Matthew’s knowledge of the passage.",
+      "key_findings": [
+        "Matthew uses praus in both scenes.",
+        "Other writings also associate Jesus with service.",
+        "The mount conveys a public message while the saying concerns character."
+      ],
+      "open_questions": [
+        "What conduct would distinguish the king’s particular lowliness from a broader ideal of servant leadership?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z9_text",
+        "z9_he",
+        "z9_gr",
+        "jon_date",
+        "i42_gent",
+        "ps41_john",
+        "ps24_phil",
+        "ps100_mark",
+        "z9_gent",
+        "z9_ags",
+        "ps118_mt",
+        "z9_ani",
+        "z9_sol",
+        "z9_ivp",
+        "z9_tuell"
+      ]
+    },
+    "related_claims": [
+      "MP-324",
+      "MP-325",
+      "MP-328"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-328",
     "source_group": "messianic",
     "source_number": 328,
-    "title": "Jesus enters Jerusalem mounted on a donkey",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus enters Jerusalem mounted on a donkey.",
+    "title": "How closely does Jesus’ ride match Zechariah’s donkey?",
+    "source_claim_summary": "The catalogue cites Matthew’s procession as fulfillment of the king’s arrival in Jerusalem on a donkey.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -58610,16 +59353,171 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+21%3A6-9&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "potential_self_fulfilment",
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle pictures a coming king mounted on a donkey.",
+            "source_ids": [
+              "z9_text",
+              "z9_he"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The animal appears in the Greek Twelve before the Gospel period.",
+            "source_ids": [
+              "jon_date",
+              "z9_gr"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "The addressee, royal role and type of mount give concrete details.",
+            "source_ids": [
+              "z9_text"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "An arrival on foot or on a warhorse would fail the specified detail.",
+            "source_ids": [
+              "z9_he",
+              "z9_text"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "All four narratives report a ride. Literary relationships and explicit scriptural interpretation limit independent verification.",
+            "source_ids": [
+              "ps69_mark11",
+              "ps118_mt",
+              "ps118_lk19",
+              "ps72_jn12",
+              "messiah_intro"
+            ]
+          },
+          "F2": {
+            "status": "satisfied",
+            "reason": "Matthew and John explicitly identify a donkey, satisfying the narrow mount description.",
+            "source_ids": [
+              "ps118_mt",
+              "ps72_jn12"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A rider with access to the oracle could select this public symbol.",
+            "source_ids": [
+              "z9_ivp",
+              "ps69_mark11"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Jesus directs the preparations in the Synoptics. Matthew and John explicitly interpret the ride through scripture.",
+            "source_ids": [
+              "ps118_mt",
+              "ps72_jn12",
+              "ps118_lk19"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The ride, rejoicing and acclamation belong to one procession. Counting them separately exaggerates independent support.",
+            "source_ids": [
+              "messianic",
+              "ps118_mt",
+              "ps72_jn12"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 9",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%209&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 62:11",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2062%3A11&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21:1-11",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2021%3A1-11&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 11:1-11",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2011%3A1-11&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 19:28-44",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2019%3A28-44&version=NRSVUE"
+        },
+        {
+          "reference": "John 12:12-19",
+          "url": "https://www.biblegateway.com/passage/?search=John%2012%3A12-19&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew describes disciples collecting a donkey and her colt, placing cloaks on them and bringing Jesus into a crowd that honors him as David’s son. The narrator has already told readers how to interpret the preparations.",
+      "literary_historical_context": "Zechariah pairs the humble mount with the removal of chariots, warhorses and battle bows. Matthew introduces the king with language from Isaiah 62:11 and retains the donkey image from Zechariah. The procession communicates a claim about the kind of king who is arriving.",
+      "original_language": "The Hebrew describes a donkey and then a colt born of a female donkey. In poetic parallelism the second phrase can specify the first animal. Matthew clearly distinguishes two animals. The final Greek epanō autōn, on them, could refer to the cloaks or the animals.",
+      "interpretation": "The USCCB notes explain the pair as a misunderstanding of poetic parallelism. David Instone-Brewer argues instead for a deliberate reading in which each phrase contributes distinct information. Either account can explain why Matthew includes the mother. The grammar alone cannot establish that Jesus sat astride both animals simultaneously.",
+      "empirical_verification": "Mark and Luke focus on one previously unridden colt without naming its species. Their silence leaves room for a mother nearby. John describes Jesus finding a young donkey after the crowd goes out to meet him. Verse 16 explicitly places the disciples’ understanding of the scriptural connection later.",
+      "logical_analysis": "Three explanations remain viable. Jesus could have arranged a symbolic ride, a writer could have shaped the details around scripture, or a remembered demonstration could have been retold in scriptural language. Matthew’s use of Mark limits how much a second account adds.",
+      "counterargument": "A deliberate prophetic sign could be a sincere public claim to kingship. That is a strong explanation of the fit even if every preparation happened as narrated. Choosing the mount was within the participants’ control. Bringing peace to the nations was a different undertaking.",
+      "conclusion": "The donkey is the clearest concrete match among the six entries. The narratives support a royal demonstration more directly than they independently establish the identity or eventual achievements of the promised ruler.",
+      "key_findings": [
+        "Two animals appear explicitly in Matthew.",
+        "The referent of the final plural is disputed.",
+        "A genuine symbolic action and literary shaping can coexist."
+      ],
+      "open_questions": [
+        "Which details of the preparations can be recovered independently of the evangelists’ interpretation of the ride?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z9_text",
+        "z9_he",
+        "z9_gr",
+        "jon_date",
+        "ps69_mark11",
+        "ps118_mt",
+        "ps118_lk19",
+        "ps72_jn12",
+        "messiah_intro",
+        "z9_ivp",
+        "z9_ib",
+        "z9_cloak",
+        "z9_mt",
+        "z9_ags",
+        "z9_isa",
+        "messiah_entry_matthew",
+        "z9_synopt",
+        "z9_ui"
+      ]
+    },
+    "related_claims": [
+      "MP-323",
+      "MP-324",
+      "MP-326",
+      "MP-327"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-329",

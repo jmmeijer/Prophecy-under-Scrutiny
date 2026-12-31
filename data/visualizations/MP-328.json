@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-328",
+  "figures": [
+    {
+      "id": "mp328-zechariah-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "What does each Gospel say about the mount?",
+      "caption": "The number of animals mentioned and the number ridden are separate questions.",
+      "description": "The four narratives differ over the preparations, identification of the animal and explicit use of the oracle.",
+      "source_ids": [
+        "ps118_mt",
+        "ps69_mark11",
+        "ps118_lk19",
+        "ps72_jn12"
+      ],
+      "columns": [
+        "Account",
+        "Animals mentioned",
+        "Preparation or interpretation"
+      ],
+      "rows": [
+        [
+          "Mark 11:1–7",
+          "One unridden colt",
+          "Two disciples fetch it"
+        ],
+        [
+          "Matthew 21:1–7",
+          "Donkey and her colt",
+          "Two disciples fetch both after instructions. Matthew quotes scripture."
+        ],
+        [
+          "Luke 19:29–35",
+          "One unridden colt",
+          "Disciples explain the need to its owners"
+        ],
+        [
+          "John 12:12–16",
+          "One young donkey",
+          "Jesus finds it. Disciples understand later."
+        ]
+      ]
+    }
+  ]
+}
