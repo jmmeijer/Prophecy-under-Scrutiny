@@ -56859,8 +56859,8 @@
     "id": "MP-315",
     "source_group": "messianic",
     "source_number": 315,
-    "title": "Jonah as a type of Jesus' death and resurrection",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jonah as a type of Jesus' death and resurrection.",
+    "title": "Did Jonah’s three days and three nights predict Jesus’ resurrection?",
+    "source_claim_summary": "The catalogue pairs Jonah 1:17 with Matthew 12:40 and 16:4 as evidence for Christ’s death and resurrection. Matthew 12 gives the time comparison. Matthew 16:4 names the sign again.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -56878,16 +56878,212 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+16%3A4&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Jonah 1:17 narrates what happened to Jonah. Matthew gives the comparison a future tense when Jesus speaks about the Son of Man.",
+            "source_ids": [
+              "ps89_storm_jonah",
+              "jon_lxx",
+              "i11_mt12"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The duration appears in the Greek Twelve, whose translation Dogniez dates to the second century BCE. This establishes priority for Jonah’s wording.",
+            "source_ids": [
+              "jon_date",
+              "jon_lxx",
+              "jon_he"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Jonah specifies a period inside a fish. The proposed subject, burial and resurrection enter through the later comparison.",
+            "source_ids": [
+              "jon_he",
+              "jon_pray",
+              "i11_mt12",
+              "i28_m"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A requirement of three actual nights in a tomb can be tested. The result changes if the phrase is idiomatic or if the interval begins before death.",
+            "source_ids": [
+              "jon_pickup",
+              "jon_andrews",
+              "jon_waters"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Paul transmits an early third-day tradition. The Gospel narratives locate discovery of the empty tomb, leaving the moment of resurrection unobserved.",
+            "source_ids": [
+              "ps30_cor",
+              "i2_mt",
+              "ps110_mark16"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Friday to Sunday fits a third-day description. A burial beginning on Friday cannot supply three separate nights by Sunday dawn.",
+            "source_ids": [
+              "ps69b_mk15",
+              "i2_mt",
+              "i28_m",
+              "jon_pickup"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The specific period is striking in the comparison. Jonah supplies no advance reason to expect it to recur in a particular person’s death and return to life.",
+            "source_ids": [
+              "ps89_storm_jonah",
+              "i11_mt12"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Matthew explicitly uses Jonah’s wording. Paul attests the third-day belief separately but does not name Jonah or report three nights.",
+            "source_ids": [
+              "jon_lxx",
+              "jon_mtgr",
+              "ps30_cor"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Counting the shared duration while shifting the start from burial to distress requires a further argument. Matthew 16:4 repeats the sign without independently dating an event.",
+            "source_ids": [
+              "messianic",
+              "i28_m",
+              "jon_andrews",
+              "jon_waters"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Jonah 1",
+          "url": "https://www.biblegateway.com/passage/?search=Jonah%201&version=NRSVUE"
+        },
+        {
+          "reference": "Jonah 2",
+          "url": "https://www.biblegateway.com/passage/?search=Jonah%202&version=NRSVUE"
+        },
+        {
+          "reference": "Jonah 3",
+          "url": "https://www.biblegateway.com/passage/?search=Jonah%203&version=NRSVUE"
+        },
+        {
+          "reference": "Esther 4",
+          "url": "https://www.biblegateway.com/passage/?search=Esther%204&version=NRSVUE"
+        },
+        {
+          "reference": "Esther 5",
+          "url": "https://www.biblegateway.com/passage/?search=Esther%205&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 12",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2012&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 16",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2016&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2026&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2027&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 28",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2028&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2015&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 16",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2016&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 11",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2011&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2015&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Jonah spends three days and three nights inside a fish. Matthew has Jesus apply that interval to the Son of Man. Two questions follow. How closely does the burial narrative fit the interval? And even if the timing fits, what in Jonah would have led a reader to expect a Messiah to die and rise?",
+      "literary_historical_context": "The sailors throw Jonah overboard after he flees his assignment. The fish swallows him and holds him until God orders his release. In chapter 2 Jonah prays from inside the fish. He describes crying from Sheol, the realm of the dead, and having his life drawn up from the pit. This is strong imagery for a journey into death and back. The narrator never explicitly says Jonah died. Chapter 3 supplies the result of his rescue. Jonah finally preaches, Nineveh repents and God spares the city.",
+      "original_language": "The Hebrew counts days and nights separately. The Greek Jonah uses treis hēmeras kai treis nyktas, “three days and three nights.” Matthew 12:40 repeats that wording on both sides of the comparison. The grammar also marks a change. Jonah was inside the creature, while the Son of Man will be in the heart of the earth. The forecast belongs to the saying in Matthew. The expression for the earth’s interior leaves the precise starting event unstated.",
+      "interpretation": "The audience matters. In Matthew 12:41 Jesus contrasts his hearers with the Ninevites who repented at Jonah’s preaching. Luke 11:29–32 also makes Jonah himself a sign to Nineveh, without mentioning the fish or the duration. Jonah 3 never says the Ninevites witnessed his rescue. The challenge to respond to a messenger therefore makes sense independently of the time comparison. Matthew 16:4 repeats the sign. The explicit announcement of death and rising on the third day comes later, in 16:21.",
+      "empirical_verification": "Mark 15:42 identifies the burial setting as the day before the Sabbath. Matthew 27:57–61 places the burial in the evening, and 28:1–6 places the women’s visit around dawn on the first day of the week. By the time they hear the announcement, Jesus has already risen in the story. Friday night and Saturday night are the only two nights available between burial and discovery. Even these boundaries do not tell us how long the tomb was occupied. Paul’s earlier account in 1 Corinthians 15:3–8 reports burial, rising on the third day and appearances. He gives no hour and does not name Jonah.",
+      "logical_analysis": "Counting Friday as day one makes Saturday day two and Sunday day three. Matthew himself provides a reason to take this seriously. In 27:63–64 the authorities recall a prediction of rising after three days and ask for security until the third day. Esther 4:16 and 5:1 likewise pair a fast covering three days, night and day, with action on the third day. As Martin Pickup observes, flexible counting has textual support. Esther phrases the duration differently and gives no starting hour. The analogy supports an idiom without creating a third night in the burial interval.",
+      "counterargument": "Michael Andrews reads Jonah’s prayer as a model for descent into mortal distress. He starts Jesus’ ordeal in Gethsemane, where Matthew 26:38 describes sorrow to the point of death. Kenneth Waters instead understands the heart of the earth as Jerusalem and starts with the final supper. Both readings include Thursday night and take the suffering seriously. Their cost is that the measured event becomes a longer ordeal, only part of which Jesus spends dead. Matthew 12:40 itself names neither starting point. Even granting either reading, the analogy still runs from Jesus’ story back to Jonah’s rescue.",
+      "conclusion": "Matthew draws an explicit parallel. Inclusive counting makes a third-day resurrection compatible with the traditional chronology. Three actual nights in the tomb would require a different chronology. Neither the idiomatic reading nor an earlier start turns Jonah’s account into an advance prediction about the Messiah.",
+      "key_findings": [
+        "Matthew 16:4 repeats the sign. Verse 21 separately predicts rising on the third day.",
+        "The women’s visit dates the discovery of the empty tomb, leaving the hour of resurrection unspecified.",
+        "Including Thursday night changes the event being timed from burial to suffering."
+      ],
+      "open_questions": [
+        "What evidence would establish that Matthew intended readers to begin counting at supper, in Gethsemane or at burial?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps89_storm_jonah",
+        "i11_mt12",
+        "i28_m",
+        "ps69b_mt26",
+        "ps69b_mt27",
+        "i2_mt",
+        "ps69b_mk15",
+        "ps110_mark16",
+        "ps30_cor",
+        "jon_pray",
+        "jon_city",
+        "jon_luke",
+        "jon_fast",
+        "jon_king",
+        "jon_lxx",
+        "jon_mtgr",
+        "jon_he",
+        "jon_date",
+        "jon_pickup",
+        "jon_andrews",
+        "jon_waters"
+      ]
+    },
+    "related_claims": [
+      "MP-096",
+      "MP-139",
+      "MP-156",
+      "MP-280"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-316",
