@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-332",
+  "figures": [
+    {
+      "id": "mp332-shepherd-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Who exercises power over whom?",
+      "caption": "The two texts describe different actions. John’s handover comes one verse after the catalogue quotation.",
+      "description": "A comparison of the subjects and objects of the handover in Zechariah and the two actions in John.",
+      "source_ids": [
+        "z11_h6",
+        "pass_j19"
+      ],
+      "columns": [
+        "Text",
+        "Actor",
+        "Action"
+      ],
+      "rows": [
+        [
+          "Zechariah 11:6",
+          "God",
+          "Exposes inhabitants to neighbor and king"
+        ],
+        [
+          "John 19:15",
+          "Chief priests",
+          "Declare allegiance to Caesar"
+        ],
+        [
+          "John 19:16",
+          "Pilate",
+          "Hands Jesus over for crucifixion"
+        ]
+      ]
+    }
+  ]
+}

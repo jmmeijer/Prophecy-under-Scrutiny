@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-331",
+  "figures": [
+    {
+      "id": "mp331-shepherd-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "When does the conflict appear?",
+      "caption": "This is the order of the narration. An opening announcement can anticipate later actions.",
+      "description": "The announcement of judgment precedes the conflict and the breaking of the first staff. Luke supplies a distinct causal explanation.",
+      "source_ids": [
+        "z11_text",
+        "z11_h5",
+        "z11_h6",
+        "ps118_lk19"
+      ],
+      "columns": [
+        "Text",
+        "Action",
+        "Reason given or implied"
+      ],
+      "rows": [
+        [
+          "11:4–6",
+          "God announces no rescue",
+          "The flock is already exploited"
+        ],
+        [
+          "11:7–8",
+          "Shepherd takes charge",
+          "Hostility develops"
+        ],
+        [
+          "11:9–11",
+          "Care ends and Favor breaks",
+          "The covenant is annulled"
+        ],
+        [
+          "Luke 19:41–44",
+          "Jesus anticipates siege",
+          "Jerusalem missed its visitation"
+        ]
+      ]
+    }
+  ]
+}
