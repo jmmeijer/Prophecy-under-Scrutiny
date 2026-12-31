@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-307",
+  "figures": [
+    {
+      "id": "mp307-two-readings",
+      "type": "comparison",
+      "section": "original_language",
+      "title": "Where does the first ruler appear?",
+      "caption": "Both readings retain the same numbers. The pause changes which part of the sentence the sixty-two weeks belong to.",
+      "description": "The split reading places a ruler at seven weeks. The combined reading places a ruler after seven plus sixty-two weeks.",
+      "source_ids": [
+        "d9_text",
+        "d925_kj",
+        "d925_pierce",
+        "d925_tanner"
+      ],
+      "columns": [
+        "Reading",
+        "After seven weeks",
+        "After another sixty-two"
+      ],
+      "rows": [
+        [
+          "Split, as in the NRSVUE",
+          "An anointed ruler appears.",
+          "The rebuilding period ends. Verse 26 then mentions an anointed figure being cut off."
+        ],
+        [
+          "Combined, as in the KJV",
+          "One proposed explanation is that the rebuilding phase ends.",
+          "The anointed ruler appears. Verse 26 places the cutting off later."
+        ]
+      ]
+    },
+    {
+      "id": "mp307-daniel-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Which word starts the count?",
+      "caption": "The same royal name appears in Ezra and Nehemiah. The commissions concern different work. The dates below belong to the indicated models.",
+      "description": "A promise of rebuilding can start a short count to Cyrus. Other proposals begin with Persian measures and count 69 weeks.",
+      "source_ids": [
+        "jer31_n",
+        "d925_ez1",
+        "d925_ez7",
+        "d925_neh",
+        "d925_cam",
+        "d925_ez",
+        "d925_and",
+        "d925_day",
+        "d9_tan"
+      ],
+      "columns": [
+        "Proposed start",
+        "What the passage concerns",
+        "Result under that proposal"
+      ],
+      "rows": [
+        [
+          "Jeremiah 31:38–40, around 587 BCE",
+          "The city will be rebuilt.",
+          "Seven sevens lead to Cyrus around 538 BCE."
+        ],
+        [
+          "Ezra 1, around 538 BCE",
+          "Cyrus sponsors rebuilding the temple.",
+          "Counting 483 ordinary years from here reaches 55 BCE."
+        ],
+        [
+          "Ezra 7, 457 BCE model",
+          "Temple provisions, law and magistrates",
+          "483 years reach 27 CE, identified with baptism."
+        ],
+        [
+          "Nehemiah 2, 445 or 444 BCE",
+          "Rebuilding the city, gates and walls",
+          "483 ordinary years reach 39 or 40 CE. Shorter years shift the result to the early 30s."
+        ]
+      ]
+    },
+    {
+      "id": "mp307-day-count",
+      "type": "comparison",
+      "section": "logical_analysis",
+      "title": "Do the proposed entry dates give 173,880 days?",
+      "caption": "Both date pairs are tested as Julian calendar dates throughout. Elapsed days exclude the start day. Counting both endpoints adds one day.",
+      "description": "Using the Julian leap rule, the Anderson dates give 173,882 elapsed days. The Hoehner dates as presented by Tanner give 173,884. Neither total equals the target.",
+      "source_ids": [
+        "d925_and",
+        "d925_day",
+        "d925_jul"
+      ],
+      "columns": [
+        "Calculation",
+        "Anderson",
+        "Hoehner via Tanner"
+      ],
+      "rows": [
+        [
+          "Assumed start",
+          "14 March 445 BCE",
+          "5 March 444 BCE"
+        ],
+        [
+          "Proposed entry",
+          "6 April 32 CE",
+          "30 March 33 CE"
+        ],
+        [
+          "476 complete Julian years",
+          "173,859 days",
+          "173,859 days"
+        ],
+        [
+          "Additional elapsed days",
+          "23",
+          "25"
+        ],
+        [
+          "Elapsed total",
+          "173,882 (+2)",
+          "173,884 (+4)"
+        ],
+        [
+          "Both endpoints counted",
+          "173,883 (+3)",
+          "173,885 (+5)"
+        ]
+      ]
+    }
+  ]
+}
