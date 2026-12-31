@@ -63806,8 +63806,8 @@
     "id": "MP-354",
     "source_group": "messianic",
     "source_number": 354,
-    "title": "Jesus shares God's unchanging character",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus shares God's unchanging character.",
+    "title": "Does Malachi predict that Jesus will never change?",
+    "source_claim_summary": "The catalogue pairs the Lord’s declaration of constancy in Malachi 3:6 with Hebrews 13:8, which affirms that Jesus Christ remains the same.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -63821,23 +63821,154 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+13%3A8&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "contextual_misinterpretation",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The declaration explains an existing relationship and its consequences. It does not announce a future bearer of the attribute.",
+            "source_ids": [
+              "hg_mal",
+              "mal4_net3"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Malachi predates Hebrews. Priority of the text is distinct from predictive intent.",
+            "source_ids": [
+              "jon_date",
+              "mal4_h13"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The speaker is explicit, but the verse gives no identifying condition for a future Messiah.",
+            "source_ids": [
+              "mal4_lex0",
+              "hg_mal"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The catalogue supplies no defined observation that could test eternal constancy in both passages.",
+            "source_ids": [
+              "messianic",
+              "mal4_h13"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Hebrews attests the confession. Its unlimited duration exceeds the available historical record.",
+            "source_ids": [
+              "mal4_h13",
+              "mal4_note"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The shared theme leaves the identity of the subjects and the scope of constancy unproved.",
+            "source_ids": [
+              "hg_mal",
+              "mal4_h13"
+            ]
+          },
+          "E1": {
+            "status": "not_applicable",
+            "reason": "There is no predicted event for which to estimate the likelihood of an ordinary match.",
+            "source_ids": [
+              "hg_mal"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The theological assertion in Hebrews cannot independently verify the eternal property it attributes to Jesus.",
+            "source_ids": [
+              "mal4_h13"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The proposed identification depends on reading the earlier temple and covenant claims back into verse 6.",
+            "source_ids": [
+              "messianic",
+              "hg_mal"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Malachi 3:1-12",
+          "url": "https://www.biblegateway.com/passage/?search=Malachi%203%3A1-12&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 13:7-9",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%2013%3A7-9&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 1:8-12",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%201%3A8-12&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 102:25-27",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20102%3A25-27&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The Lord tells the descendants of Jacob why they have survived. Hebrews invites readers to remember former leaders and resist strange teachings. Both writers offer reassurance through constancy, but each gives that reassurance a different purpose.",
+      "literary_historical_context": "Malachi 3:5 announces judgment on wrongdoing. Verse 6 explains why judgment has not consumed Jacob’s descendants. Verse 7 calls them back despite generations of disobedience. The NET notes connect the Lord’s constancy with continuing commitment to Israel. That reading allows the Lord to respond differently when the people return.",
+      "original_language": "The Hebrew lōʾ šānîtî is a first-person denial of change. The speaker names himself as YHWH. Hebrews 13:8 names Jesus Christ and uses the Greek ho autos, “the same,” across past, present and future. Neither sentence says that someone will later acquire this attribute or that it will identify a coming Messiah.",
+      "interpretation": "The nearby promise of a temple visitation gives the catalogue a possible route to Jesus. If the arriving Lord in verse 1 is Jesus and the speaker of verse 6 is that same Lord, the description would apply to him. That argument depends on the identification already under examination in MP-352 and MP-353.",
+      "empirical_verification": "Hebrews 13:7–9 documents Christian confidence in Christ’s enduring reliability. The USCCB notes read it as assurance that the community can retain its faith after its earlier leaders have died. No finite record of conduct could verify the full duration claimed by the word “forever.”",
+      "logical_analysis": "Agreement about a quality cannot by itself establish that two descriptions refer to one person. The argument would need to show that both passages mean the same kind of constancy and that only one subject could possess it. Malachi offers no future event against which to test those premises.",
+      "counterargument": "Hebrews 1:10–12 is a stronger argument for divine identity. It applies the language of Psalm 102 about enduring beyond creation to the Son. That supports a reading of Hebrews 13:8 as more than reassurance about reliable teaching. It also shows why the distinction matters. Hebrews explicitly draws on the psalm there, while 13:8 gives no fulfilment citation of Malachi.",
+      "conclusion": "The parallel is theologically meaningful. Malachi explains the Lord’s continuing relationship with Jacob’s descendants. It supplies no prediction of a future Messiah whose constancy Hebrews could verify.",
+      "key_findings": [
+        "The speaker in Malachi identifies himself as YHWH.",
+        "The immediate issue is the survival of Jacob’s descendants.",
+        "Hebrews 1 offers a stronger textual link through Psalm 102."
+      ],
+      "open_questions": [
+        "What in Malachi 3:6 marks the statement as a prediction about a future individual?"
+      ],
+      "source_ids": [
+        "messianic",
+        "hg_mal",
+        "mal4_net3",
+        "mal4_lex0",
+        "mal4_h13",
+        "mal4_lex4",
+        "mal4_note",
+        "ps102_heb1",
+        "jon_date",
+        "ps102_text"
+      ]
+    },
+    "related_claims": [
+      "MP-149",
+      "MP-344",
+      "MP-352",
+      "MP-353"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-355",
     "source_group": "messianic",
     "source_number": 355,
-    "title": "John the Baptist associated with Elijah",
-    "source_claim_summary": "The source interprets this passage as referring to the following: John the Baptist associated with Elijah.",
+    "title": "Was John the Baptist the Elijah whom Malachi promised?",
+    "source_claim_summary": "The catalogue claims a forerunner in Elijah’s spirit. It cites John’s ministry in Matthew 3 and Jesus’ identification of John with Elijah in Matthew 11 and 17.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -63859,23 +63990,186 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+17%3A11-13&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "unresolved_theological_tension",
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Malachi anticipates sending Elijah before the day of the Lord.",
+            "source_ids": [
+              "mal4_all",
+              "mal4_lex1"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Malachi and the expectation reflected in Sirach precede John’s ministry.",
+            "source_ids": [
+              "jon_date",
+              "mal4_sir"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Naming Elijah is specific. A successor in his spirit is a broader reading with a precedent in Kings.",
+            "source_ids": [
+              "mal4_lex1",
+              "mp055_kings"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Personal identity and a comparable mission involve different tests. The catalogue uses the latter without specifying how much resemblance is required.",
+            "source_ids": [
+              "messianic",
+              "ps89roy_lk"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "John’s public ministry is independently attested. Matthew explicitly assigns him the role.",
+            "source_ids": [
+              "i40_aj",
+              "i50x_m11",
+              "mal4_mt17"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The role fits Luke and Matthew. The denial and the remaining work of restoration limit the match.",
+            "source_ids": [
+              "mp055_john_elijah",
+              "ps89roy_lk",
+              "mal4_mt17"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "The prior expectation is distinctive, but an analogous role can fit more people than the named individual.",
+            "source_ids": [
+              "mal4_sir",
+              "mp055_kings"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Josephus confirms the preacher. The Elijah identification comes from accounts interpreting him through Scripture.",
+            "source_ids": [
+              "i40_aj",
+              "mp055_miller"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue selects affirmations in Matthew. The denial and the larger day-of-the-Lord setting affect the test.",
+            "source_ids": [
+              "messianic",
+              "mp055_john_elijah",
+              "mal4_all"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Malachi 4:1-6",
+          "url": "https://www.biblegateway.com/passage/?search=Malachi%204%3A1-6&version=NRSVUE"
+        },
+        {
+          "reference": "2 Kings 1:7-8",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Kings%201%3A7-8&version=NRSVUE"
+        },
+        {
+          "reference": "2 Kings 2:9-15",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Kings%202%3A9-15&version=NRSVUE"
+        },
+        {
+          "reference": "Sirach 48:9-11",
+          "url": "https://www.biblegateway.com/passage/?search=Sirach%2048%3A9-11&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 3:1-12",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%203%3A1-12&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 11:7-15",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2011%3A7-15&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 17:1-13",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2017%3A1-13&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:19-23",
+          "url": "https://www.biblegateway.com/passage/?search=John%201%3A19-23&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:13-17",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201%3A13-17&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew says John fulfils the role of Elijah. In John’s Gospel the Baptist denies being Elijah. Luke describes a mission carried out with Elijah’s spirit and power. The catalogue adopts this last formulation, although its three references are all in Matthew.",
+      "literary_historical_context": "Malachi closes by recalling Moses and promising Elijah before the day of the Lord. The opening of chapter 4 describes judgment on the wicked and relief for those who fear the Lord. Sirach 48:9–10 already links the prophet taken up in a whirlwind with a future work of reconciliation and restoration. The expectation of Elijah therefore predates the Gospels.",
+      "original_language": "Malachi names ʾĒliyyāh hannābîʾ, Elijah the prophet. No equivalent of “in the spirit of” qualifies the name. There is, however, an earlier model for that idea. In 2 Kings 2:15 the prophets recognize Elijah’s spirit resting on Elisha while continuing to distinguish the two men. This gives Luke’s reading a genuine scriptural precedent.",
+      "interpretation": "Matthew 3:1–3 explicitly invokes Isaiah. The leather belt in verse 4 also recalls 2 Kings 1:8. Matthew 11:14 makes the Elijah identification conditional on the audience’s willingness to accept it. In 17:11–13 Jesus speaks both of Elijah coming to restore things and of his having come unrecognized. The disciples understand the latter as John. The same chapter has just depicted Elijah alongside Moses in a vision.",
+      "empirical_verification": "John 1:21 gives the Baptist a direct question and a negative answer. He then identifies himself through Isaiah’s wilderness voice. Josephus independently describes John’s preaching, baptism and influence, but supplies no identification with Elijah. His account confirms a public ministry without resolving how John understood his prophetic role.",
+      "logical_analysis": "If both Gospels mean personal identity, the answers conflict. If John denies being the ancient prophet in person while Matthew assigns him the prophet’s task, both statements can stand. John 1 does not expressly qualify the denial this way. Luke 1:17 gives positive grounds for the distinction, which remains a way of reading the accounts together.",
+      "counterargument": "The NET notes favor the role interpretation. David M. Miller’s study of reception also distinguishes Luke’s use of Elijah traditions from Kings and his presentation of John as Malachi’s forerunner. This explains why Christians could recognize John in the promise. It leaves another test. Did the restoration and judgment associated with Elijah’s coming occur? The cited scenes establish the identification more clearly than those outcomes.",
+      "conclusion": "Partial correspondence. The catalogue’s claim about an Elijah-like mission has strong Gospel support. The personal return suggested by the named prophet remains disputed, and the full sequence leading to the day of the Lord is unverified.",
+      "key_findings": [
+        "Malachi names Elijah. Luke explicitly describes his spirit and power.",
+        "Matthew identifies John with Elijah. John’s Gospel records a denial.",
+        "Elisha provides an earlier example of carrying Elijah’s spirit."
+      ],
+      "open_questions": [
+        "What evidence would distinguish the promised return of Elijah from the appearance of a later prophet like him?"
+      ],
+      "source_ids": [
+        "messianic",
+        "mal4_all",
+        "mal4_lex1",
+        "mal4_net4",
+        "mp055_malachi",
+        "mp055_kings",
+        "mal4_kings",
+        "mal4_sir",
+        "mal4_mt3",
+        "i50x_m11",
+        "mal4_mt17",
+        "mp055_john_elijah",
+        "ps89roy_lk",
+        "mp055_miller",
+        "i40_aj",
+        "jon_date"
+      ]
+    },
+    "related_claims": [
+      "MP-055",
+      "MP-209",
+      "MP-351",
+      "MP-356"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-356",
     "source_group": "messianic",
     "source_number": 356,
-    "title": "Jesus' forerunner leads people to righteousness",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' forerunner leads people to righteousness.",
+    "title": "Did John turn parents and children toward each other?",
+    "source_claim_summary": "The catalogue says the forerunner would turn many to righteousness. It cites Gabriel’s description of John’s future work in Luke 1:16–17.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -63889,15 +64183,166 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A16-17&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "translation_dependency",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Malachi anticipates a restorative task for the coming prophet and states what it is meant to avert.",
+            "source_ids": [
+              "mal4_all"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Malachi and its interpretation in Sirach precede John.",
+            "source_ids": [
+              "jon_date",
+              "mal4_sir"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The generations are named. Mutual reconciliation and a joint return to God are distinct plausible readings.",
+            "source_ids": [
+              "mal4_lex2",
+              "mal4_net4"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Changes in conduct or relationships could be observed, but the passage sets no numerical threshold.",
+            "source_ids": [
+              "mal4_all",
+              "ps89roy_lk"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The adult ministry and a substantial public response have support in Matthew and Josephus.",
+            "source_ids": [
+              "mal4_mt3",
+              "s53_mt21",
+              "i40_aj"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "A call to repentance and positive responses fit the moral reading. Restoration across generations remains undocumented.",
+            "source_ids": [
+              "i11_lk",
+              "s53_mt21",
+              "mal4_net4"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A specific reconciliation would be distinctive. A preacher encouraging moral reform is less unusual.",
+            "source_ids": [
+              "mal4_all",
+              "i11_lk"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Josephus independently reports a response to John. Luke’s announcement itself adapts Malachi.",
+            "source_ids": [
+              "i40_aj",
+              "ps89roy_lk",
+              "mal4_lex3"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue broadens the outcome to righteousness and cites a prediction. MP-355 draws on the same mission.",
+            "source_ids": [
+              "messianic",
+              "mal4_all",
+              "ps89roy_lk"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Malachi 3:6-7",
+          "url": "https://www.biblegateway.com/passage/?search=Malachi%203%3A6-7&version=NRSVUE"
+        },
+        {
+          "reference": "Malachi 4:4-6",
+          "url": "https://www.biblegateway.com/passage/?search=Malachi%204%3A4-6&version=NRSVUE"
+        },
+        {
+          "reference": "Sirach 48:9-10",
+          "url": "https://www.biblegateway.com/passage/?search=Sirach%2048%3A9-10&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1:13-20",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201%3A13-20&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3:3-18",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%203%3A3-18&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 3:5-10",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%203%3A5-10&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21:28-32",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2021%3A28-32&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue combines two elements of Luke’s account. Verse 16 says many Israelites will turn to their God. Verse 17 speaks of the wisdom of the righteous. Gabriel is telling Zechariah what his son will do before the child is born. The passage itself therefore supplies a second prediction.",
+      "literary_historical_context": "Malachi ends with an appeal to remember the law of Moses and the promise of Elijah. The turning of hearts is meant to avert a curse on the land. In 3:7 the Lord has already called the people to return. This background makes both family relationships and covenant loyalty relevant to the closing lines.",
+      "original_language": "The Hebrew repeats the relationship in reverse order, fathers toward children and children toward fathers. The NRSVUE renders the generations as parents and children. Luke keeps the first direction. In the corresponding second clause he pairs the disobedient with phronēsei dikaiōn, the practical wisdom of righteous people. This gives the second clause an explicitly moral interpretation.",
+      "interpretation": "Sirach 48:10 already pairs the turning of parents’ hearts with restoration of Jacob’s tribes. That earlier Jewish interpretation shows that the promise could be applied beyond individual households. Luke’s formulation has its own emphasis on making a people ready for the Lord.",
+      "empirical_verification": "The adult ministry provides a better test. Luke 3 records John urging people to share clothing and food, collect only authorized taxes and avoid extortion. Matthew 3 describes confession and baptism. Matthew 21:32 reports that tax collectors and prostitutes believed John, while some leaders did not. Josephus independently describes crowds moved by John’s teaching on justice and piety.",
+      "logical_analysis": "These accounts give evidence of instruction, public response and belief. None follows families through a process of mutual reconciliation. Nor does a crowd’s size measure how many changed their subsequent conduct. The available evidence supports a movement toward repentance more strongly than a sustained social outcome.",
+      "counterargument": "The NET notes favor a reading in which the generations turn together to God, drawing on Malachi 3:7. On that reading Luke 1:16 is particularly close, and Matthew’s account of people responding to John deserves real weight. The reading still requires an inference about both generations. The warning about the land is conditional, so a later disaster alone would not resolve the question.",
+      "conclusion": "Partial correspondence. John urged righteousness and attracted responsive audiences. Luke’s announcement closely interprets Malachi, while the later accounts leave the extent of intergenerational restoration unresolved.",
+      "key_findings": [
+        "Luke 1 describes a future mission before John’s birth.",
+        "The second half of Malachi’s reciprocal wording changes in Luke.",
+        "Matthew and Josephus give stronger evidence for a response than the cited announcement alone."
+      ],
+      "open_questions": [
+        "What evidence connects John’s ministry with reconciliation in both directions or a shared return to God across generations?"
+      ],
+      "source_ids": [
+        "messianic",
+        "hg_mal",
+        "mal4_all",
+        "mal4_lex2",
+        "mal4_lex3",
+        "mal4_net4",
+        "mal4_sir",
+        "ps89roy_lk",
+        "i11_lk",
+        "mal4_mt3",
+        "s53_mt21",
+        "i40_aj",
+        "jon_date"
+      ]
+    },
+    "related_claims": [
+      "MP-209",
+      "MP-351",
+      "MP-355"
+    ],
+    "reviewed_on": "2026-12-31"
   }
 ]

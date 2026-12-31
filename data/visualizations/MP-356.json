@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-356",
+  "figures": [
+    {
+      "id": "mp356-elijah-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "What follows the turning of parents’ hearts?",
+      "caption": "Each passage retains the first direction of the promise. The second part changes across the three texts.",
+      "description": "Comparison of family reconciliation, national restoration and moral change in three passages.",
+      "source_ids": [
+        "mal4_all",
+        "mal4_sir",
+        "ps89roy_lk"
+      ],
+      "columns": [
+        "Passage",
+        "Shared image",
+        "What follows"
+      ],
+      "rows": [
+        [
+          "Malachi 4:6",
+          "Parents turn toward children",
+          "Children turn toward parents"
+        ],
+        [
+          "Sirach 48:10",
+          "Parents turn toward children",
+          "Jacob’s tribes are restored"
+        ],
+        [
+          "Luke 1:17",
+          "Parents turn toward children",
+          "The disobedient turn to the wisdom of the righteous"
+        ]
+      ]
+    }
+  ]
+}
