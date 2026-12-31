@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-303",
+  "figures": [
+    {
+      "id": "mp303-daniel-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Which stage of the reign does each passage address?",
+      "caption": "A promise, an assertion of present authority and an account of future events answer different questions.",
+      "description": "Daniel and Luke specify permanence. Ephesians affirms present exaltation and Paul describes a future handover.",
+      "source_ids": [
+        "ps80_dan",
+        "is9_lk1",
+        "ps117_eph",
+        "is188_cor15"
+      ],
+      "columns": [
+        "Passage",
+        "Scope",
+        "What it says about time"
+      ],
+      "rows": [
+        [
+          "Daniel 7:14, 27",
+          "All peoples and dominions",
+          "The new rule survives the fall of other powers."
+        ],
+        [
+          "Luke 1:32–33",
+          "David’s throne and Jacob’s house",
+          "Gabriel promises an endless reign."
+        ],
+        [
+          "Ephesians 1:20–22",
+          "Every power",
+          "Christ is exalted in this age and the next."
+        ],
+        [
+          "1 Corinthians 15:24–28",
+          "All enemies, including death",
+          "After victory Christ hands the kingdom to the Father."
+        ]
+      ]
+    }
+  ]
+}

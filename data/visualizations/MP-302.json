@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-302",
+  "figures": [
+    {
+      "id": "mp302-daniel-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Follow the grant of authority through Daniel 7",
+      "caption": "The explanation returns to the same change of rule from the perspective of the persecuted community.",
+      "description": "A figure in the vision receives dominion. The explanation names the holy ones and their people as beneficiaries.",
+      "source_ids": [
+        "ps80_dan",
+        "beast_daniel7",
+        "d7_net"
+      ],
+      "columns": [
+        "Verses",
+        "Recipient",
+        "What changes?"
+      ],
+      "rows": [
+        [
+          "13–14",
+          "One like a human being",
+          "He receives glory and dominion over all peoples."
+        ],
+        [
+          "17–18",
+          "Holy ones of the Most High",
+          "They receive and keep the kingdom."
+        ],
+        [
+          "21–22",
+          "Holy ones attacked by the horn",
+          "Judgment goes in their favour and they take possession."
+        ],
+        [
+          "26–27",
+          "People of the holy ones",
+          "The oppressor loses power and the people receive rule under heaven."
+        ]
+      ]
+    }
+  ]
+}

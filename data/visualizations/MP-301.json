@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-301",
+  "figures": [
+    {
+      "id": "mp301-daniel-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Where does each account place the observer?",
+      "caption": "Follow the scene from the observer’s viewpoint. The connection between the departure and the audience before the judge is an inference.",
+      "description": "The vision shows an approach to a judge, the disciples see a departure and Peter later interprets the gift of the Spirit.",
+      "source_ids": [
+        "ps80_dan",
+        "ps24_acts",
+        "ps16_acts2"
+      ],
+      "columns": [
+        "Passage",
+        "Viewpoint",
+        "What the passage supplies"
+      ],
+      "rows": [
+        [
+          "Daniel 7:13–14",
+          "Daniel in a vision",
+          "The figure approaches the judge and receives authority."
+        ],
+        [
+          "Acts 1:9",
+          "Disciples on earth",
+          "Jesus rises and a cloud blocks their view."
+        ],
+        [
+          "Acts 1:10–11",
+          "Two men in white",
+          "They explain the destination and announce a return."
+        ],
+        [
+          "Acts 2:32–36",
+          "Peter addressing the crowd",
+          "He connects the Spirit with Jesus’ exaltation."
+        ]
+      ]
+    }
+  ]
+}
