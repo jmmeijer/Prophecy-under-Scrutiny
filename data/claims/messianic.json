@@ -59524,8 +59524,8 @@
     "id": "MP-329",
     "source_group": "messianic",
     "source_number": 329,
-    "title": "Jesus identified as the foundation stone",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus identified as the foundation stone.",
+    "title": "Does Zechariah’s cornerstone identify Jesus?",
+    "source_claim_summary": "The catalogue pairs the cornerstone in Zechariah 10:4 with Christ’s role in Ephesians 2:20.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -59539,16 +59539,159 @@
         "url": "https://www.biblegateway.com/passage/?search=Ephesians+2%3A20&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle looks forward to renewed leadership and military strength for Judah. Whether one individual is in view is a separate question.",
+            "source_ids": [
+              "z10_text",
+              "z10_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Twelve attests this oracle before Christianity, although its wording at verse 4 differs from the Hebrew.",
+            "source_ids": [
+              "jon_date",
+              "z10_gr",
+              "z10_he"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Judah narrows the source of leadership. The list ends with every commander and supplies no identifying detail unique to Jesus.",
+            "source_ids": [
+              "z10_text",
+              "z10_he"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Victory and return to named lands are open to historical testing. The catalogue isolates a metaphor without specifying what would disqualify a proposed cornerstone.",
+            "source_ids": [
+              "messianic",
+              "z10_text"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Ephesians explicitly assigns Christ the cornerstone role in its account of a community becoming a temple. This establishes the literary identification.",
+            "source_ids": [
+              "is185_eph2",
+              "z10_eph"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Ephesians describes reconciliation between Jews and gentiles. It supplies no account of Judah’s commanders defeating cavalry or scattered people returning to their lands.",
+            "source_ids": [
+              "is185_eph2",
+              "z10_text"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A writer describing a community as a building has a ready image for its central figure, already available in the language of Isaiah.",
+            "source_ids": [
+              "z10_isa",
+              "is185_eph2"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The evidence is the Christian author’s choice of a scriptural image. That choice cannot independently verify the intended referent of Zechariah.",
+            "source_ids": [
+              "z10_eph",
+              "z10_isa",
+              "z10_gr"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Counting the cornerstone while leaving the peg, bow and commanders untested privileges the selected resemblance. The same image also features in MP-202.",
+            "source_ids": [
+              "messianic",
+              "z10_text",
+              "i8_28"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 10",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2010&version=NRSVUE"
+        },
+        {
+          "reference": "Ephesians 2:11-22",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians%202%3A11-22&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 28:14-18",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2028%3A14-18&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 118:22-23",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20118%3A22-23&version=NRSVUE"
+        },
+        {
+          "reference": "1 Peter 2:4-8",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Peter%202%3A4-8&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Ephesians calls Christ the cornerstone. The question is whether Zechariah predicted that a particular person would join Jews and gentiles into one spiritual household. Reading the rest of the line changes what the image suggests.",
+      "literary_historical_context": "Zechariah 10:2–3 moves from misleading divination and a flock without a shepherd to God’s anger at its leaders. The house of Judah becomes God’s warhorse. Verse 4 lists a cornerstone, a peg, a battle bow and every commander. In verse 5 the people fight together with divine support. The sequence gives the neglected flock both leadership and the capacity to defend itself.",
+      "original_language": "Hebrew pinnāh means corner and can stand for a leading figure. The verse repeats mimmennû four times. Its singular form, from him or from it, marks the source of each item. The house of Judah in verse 3 is a natural collective antecedent, hence the NRSVUE’s plural rendering. The NET retains the singular. Even if God is the source, the grammar does not make the four things coming from him one person.",
+      "interpretation": "Ephesians 2:11–22 addresses gentiles who once stood outside Israel’s covenants. The apostles and prophets form the foundation, Christ is the cornerstone and the people together become God’s dwelling. The letter names no passage here. Its Greek akrogōniaios also appears in Isaiah 28:16 alongside foundation language. In Swete’s Greek Zechariah 10:4 the opening clauses use verbs for looking and arranging, with no cornerstone term. Isaiah offers a closer verbal parallel. That leaves open a connection through the Hebrew or a wider tradition of stone imagery.",
+      "empirical_verification": "The chapter supplies a way to test the identification beyond vocabulary. Verse 5 describes enemy riders put to shame. Verses 6–10 promise strength for Judah, rescue for Joseph and a return from Egypt and Assyria to Gilead and Lebanon. God undertakes the gathering. The question is what happened to the people under the promised leadership. Ephesians gives no evidence that the promised victory or return occurred under his leadership.",
+      "logical_analysis": "If a Christian author’s use of the title is the entire claim, Ephesians establishes it directly. Predictive fulfilment requires a further link between that title and Judah’s restoration. Compare MP-202 on Isaiah’s foundation and MP-157 on the rejected stone of Psalm 118. First Peter 2:4–8 combines those traditions explicitly. Several passages can inform one Christian image without supplying independent confirmations of Jesus’ identity.",
+      "counterargument": "Jamieson-Fausset-Brown sees Judah’s Maccabean leaders as an earlier example of a pattern completed in the Messiah. On this reading the cornerstone unites, the peg supports and the bow defends. Ephesians gives the first image particular force by describing two formerly hostile groups joined in Christ. This interpretation has a coherent theme. It also shifts from Judah’s military deliverance to reconciliation across peoples. The catalogue gives no criterion for deciding when that change of meaning counts as fulfilment.",
+      "conclusion": "Fulfilment is not demonstrated. Ephesians identifies Jesus as the cornerstone of a reconciled community. It neither attributes that image to Zechariah nor establishes the victory and restoration that give the image its setting in Zechariah 10.",
+      "key_findings": [
+        "The repeated phrase identifies a common source for several forms of leadership.",
+        "Greek Isaiah 28:16 is a closer verbal match to Ephesians 2:20.",
+        "The cited letter supplies no evidence for Judah’s military victory or the promised return."
+      ],
+      "open_questions": [
+        "What evidence would connect the community in Ephesians specifically to Zechariah’s promise of restored leadership in Judah?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z10_text",
+        "z10_net",
+        "jon_date",
+        "z10_gr",
+        "z10_he",
+        "is185_eph2",
+        "z10_eph",
+        "z10_isa",
+        "i8_28",
+        "z10_comm",
+        "ps7217_ps118",
+        "ps23_pet2"
+      ]
+    },
+    "related_claims": [
+      "MP-157",
+      "MP-202",
+      "MP-324"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-330",
