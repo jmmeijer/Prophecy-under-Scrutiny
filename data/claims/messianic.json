@@ -62408,8 +62408,8 @@
     "id": "MP-346",
     "source_group": "messianic",
     "source_number": 346,
-    "title": "Jesus' death for humanity accords with God's will",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' death for humanity accords with God's will.",
+    "title": "Does God command the shepherd to die for humanity?",
+    "source_claim_summary": "The catalogue reads Zechariah 13:7 as God willing the Messiah’s death for humanity. It cites Jesus accepting the Father’s cup in John 18:11.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -62423,23 +62423,170 @@
         "url": "https://www.biblegateway.com/passage/?search=John+18%3A11&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The oracle anticipates a blow and its consequences. Death on behalf of humanity is an additional interpretation.",
+            "source_ids": [
+              "z13_text"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Zechariah predates Jesus’ execution.",
+            "source_ids": [
+              "jon_date",
+              "mp_tacitus"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The speaker is clear but the shepherd’s identity and the proposed saving purpose are disputed.",
+            "source_ids": [
+              "z13_net",
+              "z13_const"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Execution is observable. A universal divine purpose cannot be isolated from the event by historical evidence.",
+            "source_ids": [
+              "mp_tacitus",
+              "ps69b_jn18"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The execution is attested and John portrays consent. The divine intention attributed to it remains beyond verification.",
+            "source_ids": [
+              "mp_tacitus",
+              "ps69b_jn18"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The flock suffers loss and testing. John 18:11 supplies no explanation of how that scene predicts death for humanity.",
+            "source_ids": [
+              "z13_text",
+              "ps69b_jn18"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The distinctive claim about beneficiaries lacks a corresponding condition in the oracle.",
+            "source_ids": [
+              "z13_text",
+              "z13_j3"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Evidence of execution does not independently establish the Gospel’s interpretation of its purpose.",
+            "source_ids": [
+              "mp_tacitus",
+              "ps31_plot_jn"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-268 invokes the same cup saying. It supplies no second witness to divine intent.",
+            "source_ids": [
+              "messianic",
+              "ps69b_jn18"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 11:15-17",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2011%3A15-17&version=NRSVUE"
+        },
+        {
+          "reference": "Zechariah 13:1-9",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2013%3A1-9&version=NRSVUE"
+        },
+        {
+          "reference": "John 18:1-12",
+          "url": "https://www.biblegateway.com/passage/?search=John%2018%3A1-12&version=NRSVUE"
+        },
+        {
+          "reference": "John 10:11-18",
+          "url": "https://www.biblegateway.com/passage/?search=John%2010%3A11-18&version=NRSVUE"
+        },
+        {
+          "reference": "John 11:45-53",
+          "url": "https://www.biblegateway.com/passage/?search=John%2011%3A45-53&version=NRSVUE"
+        },
+        {
+          "reference": "John 3:16-17",
+          "url": "https://www.biblegateway.com/passage/?search=John%203%3A16-17&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14:26-31",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2014%3A26-31&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The Lord calls for a sword to strike his shepherd. Jesus tells Peter to put his sword away and accepts the cup his Father has given him. Both passages allow a reader to see divine purpose in suffering. The catalogue adds a further claim about whom that suffering benefits.",
+      "literary_historical_context": "Zechariah opens the chapter with cleansing for David’s house and Jerusalem. Verses 2–6 remove idols and false prophets. Verses 7–9 describe a blow against a shepherd, a scattered flock, widespread death and the testing of survivors. The text never says the shepherd’s blood supplies the cleansing in verse 1.",
+      "original_language": "The Hebrew addresses the sword and then gives the imperative haḵ, “strike.” The ensuing lines identify the scattering of sheep and the Lord’s action toward the little ones. No phrase says that the blow takes the place of a penalty owed by the flock or names humanity as its beneficiary.",
+      "interpretation": "Constable distinguishes the Lord’s close associate here from the worthless shepherd threatened with a sword in 11:17. The NET note instead reads judgment on unfaithful rulers. The shared sword imagery supports comparison, while the description of the associate favors a close relationship. Even granting a faithful shepherd, the reason for striking him still needs evidence.",
+      "empirical_verification": "John 18:8–11 shows Jesus seeking his companions’ release and accepting arrest. The actual sword wound falls on Malchus. John 10:11–18 gives the stronger case for voluntary death on behalf of the sheep. John 11:51–52 extends its significance beyond the nation, and 3:16–17 speaks of saving the world. These passages establish the Gospel’s interpretation of the death.",
+      "logical_analysis": "The direction of the action matters. In Zechariah the blow scatters the flock. In John 11 the death gathers dispersed children of God. A reader can place the scattering first and reunion later, but that sequence alone does not establish that the shepherd dies on behalf of humanity.",
+      "counterargument": "A Christian reading can join the cleansing in verse 1 to the shepherd’s death and the restored relationship in verse 9. Mark 14:27 also gives God a direct speaking role in the blow. This makes a coherent reading across several texts. The intervening deaths and refinement still require explanation, and the oracle never connects the opening fountain explicitly to the shepherd’s death.",
+      "conclusion": "Divine initiative has substantial textual support. The purpose attributed to the death comes from reading Zechariah through John’s wider theology. The full claim remains undemonstrated.",
+      "key_findings": [
+        "The Lord initiates the blow.",
+        "John 18:11 concerns acceptance of the Father’s cup.",
+        "MP-268 already cites the same saying for Isaiah 53:10."
+      ],
+      "open_questions": [
+        "Which words in Zechariah identify humanity as the beneficiary of the blow?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z13_text",
+        "z13_heb",
+        "z13_net",
+        "z13_const",
+        "z11_text",
+        "z11_reception",
+        "jon_date",
+        "ps69b_jn18",
+        "ps23_john10",
+        "ps31_plot_jn",
+        "z13_j3",
+        "pass_mk14",
+        "mp_tacitus"
+      ]
+    },
+    "related_claims": [
+      "MP-268",
+      "MP-347",
+      "MP-349"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-347",
     "source_group": "messianic",
     "source_number": 347,
-    "title": "Jesus dies violently",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus dies violently.",
+    "title": "Does the struck shepherd predict a violent death?",
+    "source_claim_summary": "The catalogue gives Zechariah 13 without a verse number and cites Mark 14:27 for a violent death. Mark’s quotation identifies verse 7 as the likely intended reference.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -62453,24 +62600,169 @@
         "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A27&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "An impending attack is clear. Whether it anticipates the death of a particular Messiah remains open.",
+            "source_ids": [
+              "z13_text",
+              "z13_net",
+              "z13_const"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The shepherd oracle predates the execution under Pilate.",
+            "source_ids": [
+              "jon_date",
+              "mp_tacitus"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "A sword constrains the image to violence but gives no crucifixion, date or named victim.",
+            "source_ids": [
+              "z13_heb",
+              "z11_text"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A peaceful natural death would count against the proposed violent death.",
+            "source_ids": [
+              "messianic",
+              "z13_const"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Mark records a crucifixion. Tacitus confirms execution under Pilate outside the Gospel narrative.",
+            "source_ids": [
+              "ps22_mark15_full",
+              "mp_tacitus"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The violent outcome fits. The sheep scatter at arrest, before the death, and the identity of the shepherd is uncertain.",
+            "source_ids": [
+              "pass_mk14",
+              "ps22_mark15_full",
+              "z13_text"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A violent attack on a leader is compatible with many episodes of conflict.",
+            "source_ids": [
+              "z11_text",
+              "z13_text"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The execution has external support. Mark’s sequencing and identification of the shepherd are explicitly tied to Scripture.",
+            "source_ids": [
+              "mp_tacitus",
+              "pass_mk14"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "One quotation supplies the basis for both the violent death and the scattering claims. Matthew likely draws on Mark.",
+            "source_ids": [
+              "messianic",
+              "z11_reception"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null,
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 11:15-17",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2011%3A15-17&version=NRSVUE"
+        },
+        {
+          "reference": "Zechariah 13:7-9",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2013%3A7-9&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14:26-31",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2014%3A26-31&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14:43-52",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2014%3A43-52&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 15:21-39",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2015%3A21-39&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26:31-35",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2026%3A31-35&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The source prints “Zech. 13:” with the verse missing. Mark 14:27 quotes the shepherd and sheep of verse 7. That is a strong reason to examine this verse while preserving the original citation.",
+      "literary_historical_context": "A sword is summoned against the shepherd. Verses 8–9 then describe two portions of the land’s population perishing and a third surviving refinement. A lethal attack on the leader is a natural reading. The explicit division into dead and surviving groups concerns the people in the land.",
+      "original_language": "The Hebrew command to strike becomes a first-person future statement in Mark and Matthew. God now expressly says he will deliver the blow. The sword disappears from the quotation. In Zechariah 11:17 a sword threatens a shepherd’s arm and eye, illustrating why the weapon alone does not determine the precise injury.",
+      "interpretation": "Mark introduces the quotation to explain why the disciples will fall away. Jesus immediately promises to precede them to Galilee after being raised. His death is therefore part of Mark’s setting even though the quotation itself ends with the scattering.",
+      "empirical_verification": "The arrest in Mark 14:46–50 prompts the flight. The execution follows in chapter 15. Tacitus also reports Christ’s execution under Pilate. The historical case for a violent death is considerably stronger than the case that Zechariah identified this particular victim.",
+      "logical_analysis": "If the blow is the fatal act, the disciples flee before it. If the blow begins with the arrest, the order fits well, but the episode then demonstrates the loss of a leader more directly than a particular manner of death. The sword used at the arrest wounds the high priest’s slave.",
+      "counterargument": "Constable reads the sword figuratively as violent death. That avoids demanding death by a literal blade and gives the catalogue its strongest match. The NET note sees a different shepherd and a pattern applicable whenever a leader falls. Both readings explain why Mark could apply this image to the arrest.",
+      "conclusion": "Partial correspondence. The sword plausibly signals lethal violence and Jesus suffered a violent death. Mark’s explicit application concerns desertion, and the oracle leaves the victim and means of execution open.",
+      "key_findings": [
+        "Verse 7 is inferred from Mark’s quotation.",
+        "The flight precedes the execution.",
+        "Independent evidence for the death does not identify the shepherd."
+      ],
+      "open_questions": [
+        "What would identify this victim specifically before reading Mark’s application?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z13_text",
+        "z13_heb",
+        "z13_net",
+        "z13_const",
+        "z11_text",
+        "z11_reception",
+        "jon_date",
+        "pass_mk14",
+        "ps22_mark15_full",
+        "ps69b_mt26",
+        "mp_tacitus"
+      ]
+    },
+    "related_claims": [
+      "MP-098",
+      "MP-346",
+      "MP-349"
+    ],
+    "reviewed_on": "2026-12-31",
     "citation_note": "The table gives Zechariah 13: without a verse number. The link opens the chapter; no verse correction has been assumed."
   },
   {
     "id": "MP-348",
     "source_group": "messianic",
     "source_number": 348,
-    "title": "Jesus identified as human and divine",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus identified as human and divine.",
+    "title": "Does calling the shepherd God’s associate make him divine?",
+    "source_claim_summary": "The catalogue takes the description of the shepherd in Zechariah 13:7 as a prediction of both humanity and deity. It appeals to Jesus’ answer to Philip in John 14:9.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -62484,23 +62776,160 @@
         "url": "https://www.biblegateway.com/passage/?search=John+14%3A9&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "speculative_identification",
+        "overlapping_claims",
+        "retrospective_interpretation"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The title describes the target of an impending blow. The oracle gives no separate forecast of incarnation.",
+            "source_ids": [
+              "z13_text"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Zechariah predates John’s presentation of Jesus.",
+            "source_ids": [
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Humanity is explicit. The relation expressed by the second noun allows more than one inference.",
+            "source_ids": [
+              "z13_heb",
+              "z13_lex",
+              "z13_const"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A commissioned human and an incarnate figure could both occupy this role. The incident offers no test of their nature.",
+            "source_ids": [
+              "z13_text"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The Gospel documents belief in Jesus as divine and human. Its testimony cannot independently verify deity.",
+            "source_ids": [
+              "ps69_john1",
+              "ps22_john20"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "John 14 describes the Father’s revelation through Jesus. It never equates the shepherd’s title with a claim to two natures.",
+            "source_ids": [
+              "pw_j14",
+              "z13_heb"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The unusual title poses a genuine interpretive problem without specifying an observable mark unique to incarnation.",
+            "source_ids": [
+              "z13_lex",
+              "z13_const"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The Christian interpretation relies on John’s portrait to supply the meaning being tested.",
+            "source_ids": [
+              "pw_j14",
+              "z13_const"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-338 uses the same conversation with Philip. This is another reading of the same evidence for divine identity.",
+            "source_ids": [
+              "messianic",
+              "pw_j14"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 13:7-9",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2013%3A7-9&version=NRSVUE"
+        },
+        {
+          "reference": "Leviticus 19:11-18",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus%2019%3A11-18&version=NRSVUE"
+        },
+        {
+          "reference": "John 14:5-11",
+          "url": "https://www.biblegateway.com/passage/?search=John%2014%3A5-11&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:1-18",
+          "url": "https://www.biblegateway.com/passage/?search=John%201%3A1-18&version=NRSVUE"
+        },
+        {
+          "reference": "John 20:24-29",
+          "url": "https://www.biblegateway.com/passage/?search=John%2020%3A24-29&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The Lord describes the shepherd as a man in a close relationship with him. Philip asks to see the Father, and Jesus answers that seeing him reveals the Father. The argument depends on what kind of relationship the Hebrew word implies.",
+      "literary_historical_context": "The two lines of verse 7 identify the target first by office, as the Lord’s shepherd, and then by relationship, as his associate. This is stronger language than a generic reference to a ruler. The next lines move to the fate of the flock without explaining the shepherd’s nature.",
+      "original_language": "The Hebrew gever means a man. The second word, ʿămîtî, adds the first-person possessive to a noun that Brown–Driver–Briggs glosses as an associate or fellow. Its other biblical uses are in Leviticus, including rules on dealing honestly with one another and judging a neighbor fairly. These establish a relationship between parties. How far the analogy extends when God speaks is precisely the disputed point.",
+      "interpretation": "Constable quotes Joyce Baldwin’s argument that the shepherd stands alongside the Lord as an equal. The unusual use of this term by God gives that reading its force. To infer deity one must show that being a fellow requires sharing the speaker’s nature. The legal examples involve human peers, but their shared humanity is already known independently of the noun.",
+      "empirical_verification": "John 14:9–11 develops Philip’s request through the Father’s presence and work in Jesus. The Gospel’s prologue describes the Word becoming flesh, and Thomas addresses Jesus as God in 20:28. Together these offer stronger evidence for John’s understanding of Jesus than the isolated answer to Philip. None interprets the Hebrew term in Zechariah.",
+      "logical_analysis": "The two halves of the claim have unequal support. The text explicitly calls the shepherd a man. A commissioned human leader could also be close to the Lord. What would distinguish such a leader from a divine person sharing human life? The account of the blow and scattering does not decide between them.",
+      "counterargument": "A Christian reader can reasonably connect the exceptional title with John’s depiction of the Son. The NET note illustrates how far readings diverge by treating the shepherd as an unfaithful ruler. Even setting that reading aside and granting a uniquely favored shepherd, the step from closeness to shared deity still needs an argument.",
+      "conclusion": "Zechariah explicitly describes a man and gives him a remarkable relationship with the Lord. The title alone leaves his divinity unresolved. John supplies a theological interpretation, while a prediction of both natures remains unestablished.",
+      "key_findings": [
+        "The human description is explicit.",
+        "The same noun appears in Leviticus for a fellow member of the community.",
+        "John 14:9 does not identify or translate Zechariah’s shepherd."
+      ],
+      "open_questions": [
+        "What evidence requires the Lord’s associate to share the Lord’s nature?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z13_text",
+        "z13_heb",
+        "z13_lex",
+        "z13_lev",
+        "z13_const",
+        "z13_net",
+        "jon_date",
+        "pw_j14",
+        "ps69_john1",
+        "ps22_john20"
+      ]
+    },
+    "related_claims": [
+      "MP-338",
+      "MP-342",
+      "MP-344",
+      "MP-346"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-349",
     "source_group": "messianic",
     "source_number": 349,
-    "title": "Israel dispersed following rejection of Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Israel dispersed following rejection of Jesus.",
+    "title": "Who scatters in Matthew, and when did the Jewish diaspora begin?",
+    "source_claim_summary": "The catalogue claims that Israel was scattered for rejecting the Messiah. It pairs Zechariah 13:7 with Matthew 26:31–56, where Jesus predicts his disciples’ desertion.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -62514,16 +62943,165 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A31-56&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "causal_attribution_not_established",
+        "selective_correspondence",
+        "overlapping_claims",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The oracle anticipates scattering and a remnant. The national setting is plausible, but the stated religious cause is missing.",
+            "source_ids": [
+              "z13_text",
+              "z13_const"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Zechariah predates the arrest and the Roman war of 66–70 CE. The diaspora itself has earlier roots.",
+            "source_ids": [
+              "jon_date",
+              "judah_met",
+              "judah_diaspora"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "No destination, duration or rejection of Jesus is specified. Chapter 14 gives a distinct siege and exile scene.",
+            "source_ids": [
+              "z13_text",
+              "z13_exile"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "An origin after Jesus can be tested and fails. An unspecified later increment attributed to divine judgment is harder to isolate.",
+            "source_ids": [
+              "geo_diaspora_before",
+              "judah_diaspora"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew narrates flight and historians document displacement. Evidence for the claimed causal event remains missing.",
+            "source_ids": [
+              "ps69b_mt26",
+              "judah_diaspora"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The cited followers flee briefly and reunite. The passage never describes a people driven into exile for rejecting Jesus.",
+            "source_ids": [
+              "ps69b_mt26",
+              "i2_mt"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Followers fleeing an arrest is unsurprising. The catalogue names no specific later displacement that would narrow the test.",
+            "source_ids": [
+              "messianic",
+              "ps69b_mt26"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Independent historical sources confirm pre-existing communities and later war losses without establishing the proposed theological cause.",
+            "source_ids": [
+              "judah_met",
+              "geo_diaspora_before",
+              "judah_diaspora"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-098 uses the parallel flight in Mark. Switching from disciples to Israel changes the outcome under evaluation.",
+            "source_ids": [
+              "messianic",
+              "pass_mk14",
+              "z11_reception"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 13:7-9",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2013%3A7-9&version=NRSVUE"
+        },
+        {
+          "reference": "Zechariah 14:1-3",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2014%3A1-3&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26:31-56",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2026%3A31-56&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 28:16-20",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2028%3A16-20&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14:26-31",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2014%3A26-31&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14:43-52",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2014%3A43-52&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew identifies the people, the time and the action. Jesus addresses his disciples about that night. At his arrest they run away. The catalogue changes the group to Israel, the event to dispersion and the cause to rejection of Jesus.",
+      "literary_historical_context": "Zechariah itself gives the flock a wider horizon. Two-thirds in the land perish. The surviving third passes through a refining ordeal and renews its relationship with the Lord. Zechariah 14:2 explicitly describes half of Jerusalem going into exile during a siege. Neither passage says that rejecting a Messiah caused a worldwide diaspora.",
+      "original_language": "The Hebrew verb in 13:7 describes sheep dispersing after a blow to their shepherd. The image can cover people losing their leader without specifying where they go. Matthew 26:31 adds a precise time, that very night. Verse 56 identifies the people who flee as the disciples. Their flight follows the arrest, and Matthew 28:16 brings the eleven back together in Galilee.",
+      "interpretation": "Constable reads the sheep as Israel and also recognizes the disciples as the group Jesus addresses. The national dimension has support in verses 8–9. The question is whether Matthew’s temporary dispersal of followers establishes a further event affecting a population over generations. The cited passage never makes that move.",
+      "empirical_verification": "Judean communities outside the land predate Jesus by centuries. The Metropolitan Museum traces deportations to Babylonia in the sixth century BCE. The Cambridge History of Judaism describes the enlargement of Rome’s Jewish community after Pompey’s eastern campaigns in the first century BCE. Lee Levine documents the catastrophe of 70 CE, including captivity, while explaining that the diaspora was already extensive.",
+      "logical_analysis": "If the claim concerns the origin of the diaspora, the chronology rules it out. If it concerns additional displacement after Jesus’ death, the earlier communities do not refute it. War and captivity supply historical mechanisms for later displacement. Neither the timing nor Matthew’s account establishes collective rejection as the cause.",
+      "counterargument": "The disciples could represent Israel in a symbolic reading. Their temporary desertion and reunion would then illustrate loss and restoration. That proposal deserves consideration alongside the remnant in Zechariah. It cannot turn the disciples’ flight into independent documentation of a national exile or assign responsibility for Roman violence to an entire people.",
+      "conclusion": "Matthew gives a close narrative match for followers scattering when their leader is seized. The catalogue makes a different historical claim. The diaspora predates Jesus, and the proposed cause of later displacement remains unverified.",
+      "key_findings": [
+        "Matthew says the disciples flee that night.",
+        "Communities in Babylonia and Rome already existed before Jesus.",
+        "Later captivity is documented. The alleged religious cause is not."
+      ],
+      "open_questions": [
+        "Which specific displacement does the catalogue mean, and what evidence links its cause to rejection of Jesus?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z13_text",
+        "z13_heb",
+        "z13_exile",
+        "z13_const",
+        "z11_reception",
+        "jon_date",
+        "ps69b_mt26",
+        "i2_mt",
+        "pass_mk14",
+        "judah_met",
+        "geo_diaspora_before",
+        "judah_diaspora"
+      ]
+    },
+    "related_claims": [
+      "MP-098",
+      "MP-331",
+      "MP-337",
+      "MP-347"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-350",

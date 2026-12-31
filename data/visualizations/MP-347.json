@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-347",
+  "figures": [
+    {
+      "id": "mp347-shepherd-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "When do the sheep scatter?",
+      "caption": "Mark uses the quotation to explain desertion. Identifying the blow with the arrest preserves the order of events. Identifying it with the death reverses that order.",
+      "description": "The shepherd oracle followed by three moments in Mark’s account.",
+      "source_ids": [
+        "z13_text",
+        "pass_mk14",
+        "ps22_mark15_full"
+      ],
+      "columns": [
+        "Passage",
+        "Leader",
+        "Followers"
+      ],
+      "rows": [
+        [
+          "Zechariah 13:7",
+          "A blow is commanded",
+          "Sheep scatter"
+        ],
+        [
+          "Mark 14:27–28",
+          "Jesus quotes the oracle",
+          "He predicts desertion and reunion"
+        ],
+        [
+          "Mark 14:46–50",
+          "Jesus is seized",
+          "His companions flee"
+        ],
+        [
+          "Mark 15:37",
+          "Jesus dies",
+          "The flight has already happened"
+        ]
+      ]
+    }
+  ]
+}
