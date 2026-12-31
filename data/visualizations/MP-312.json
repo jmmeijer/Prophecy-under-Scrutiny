@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-312",
+  "figures": [
+    {
+      "id": "mp312-egypt-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Who comes out of Egypt, and when?",
+      "caption": "Follow the change from memory to promise within Hosea before comparing Matthew’s account.",
+      "description": "Hosea recalls the nation’s past and anticipates a collective return. Matthew applies the earlier words to one family.",
+      "source_ids": [
+        "hos11_text",
+        "ps72_mt2",
+        "hos11_beale"
+      ],
+      "columns": [
+        "Passage",
+        "Who moves?",
+        "What happens?"
+      ],
+      "rows": [
+        [
+          "Hosea 11:1",
+          "Israel as one child",
+          "God recalls the exodus."
+        ],
+        [
+          "Hosea 11:5",
+          "Unfaithful Israel",
+          "A return to Egypt under judgment in the NRSVUE. The translation is disputed."
+        ],
+        [
+          "Hosea 11:10–11",
+          "God’s scattered children",
+          "God promises to resettle them from several regions."
+        ],
+        [
+          "Matthew 2:13–15",
+          "Joseph, Mary and Jesus",
+          "They seek safety in Egypt. Matthew quotes Hosea 11:1 here."
+        ],
+        [
+          "Matthew 2:19–23",
+          "The same family",
+          "After Herod dies, they return to Israel and settle in Nazareth."
+        ]
+      ]
+    }
+  ]
+}
