@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-317",
+  "figures": [
+    {
+      "id": "mp317-micah-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "What does each passage establish about rule?",
+      "caption": "Follow the claim from the original expectation through the announcement and the later interpretation.",
+      "description": "Micah describes rule and security. Luke announces a reign. Acts interprets exaltation as royal authority. Hebrews still sees a gap in its visible effects.",
+      "source_ids": [
+        "ps90_micah",
+        "ps89roy_lk",
+        "ps110_acts",
+        "beast_authority_heb2"
+      ],
+      "columns": [
+        "Passage",
+        "What it says",
+        "Evidence provided"
+      ],
+      "rows": [
+        [
+          "Micah 5:2–5",
+          "A ruler shepherds Israel and the people live securely.",
+          "Expected role and outcome"
+        ],
+        [
+          "Luke 1:32–33",
+          "Jesus will receive David’s throne.",
+          "Promise about Jesus"
+        ],
+        [
+          "Acts 2:29–36",
+          "Peter connects David’s heir with Jesus’ exaltation.",
+          "Christian case for enthronement"
+        ],
+        [
+          "Hebrews 2:8–9",
+          "Jesus is crowned while full subjection remains unseen.",
+          "Distinction between status and visible results"
+        ]
+      ]
+    }
+  ]
+}

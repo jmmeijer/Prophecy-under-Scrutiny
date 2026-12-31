@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-318",
+  "figures": [
+    {
+      "id": "mp318-micah-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "How far back do the “days of old” reach?",
+      "caption": "The preposition changes. The shared Hebrew words for the days take their meaning from what each passage describes.",
+      "description": "Micah describes the origins of a ruler and former grazing lands. Amos recalls the earlier state of David’s dynasty.",
+      "source_ids": [
+        "ps90_hebmic",
+        "ps90_netmic",
+        "mi_past",
+        "mi_amos"
+      ],
+      "columns": [
+        "Passage",
+        "Time phrase",
+        "What reaches into the past?"
+      ],
+      "rows": [
+        [
+          "Micah 5:2",
+          "mîmê ʿōlām · from ancient days",
+          "The ruler’s origins or goings forth"
+        ],
+        [
+          "Micah 7:14",
+          "kîmê ʿōlām · as in former days",
+          "Grazing in Bashan and Gilead"
+        ],
+        [
+          "Amos 9:11",
+          "kîmê ʿōlām · as in former days",
+          "David’s fallen shelter before its collapse"
+        ]
+      ]
+    }
+  ]
+}
