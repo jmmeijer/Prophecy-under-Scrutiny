@@ -219,6 +219,20 @@ try {
           const expectedOrder=['Skip to content','Prophecy Under Scrutiny home',...(navigation.compact?[themeLabel,...destinations]:[...destinations,themeLabel])];
           assert.deepEqual(entry.keyboard.slice(0,7).map(x=>x.label),expectedOrder,'Header keyboard order');
           assert.ok(entry.keyboard.slice(0,7).every(x=>x.inViewport&&x.outline==='solid 2px'),'Header keyboard focus missing or obscured');
+          if(name==='passage-audit'){
+            const query=page.locator('#query');
+            await query.fill('mp-328');
+            const visible=page.locator('details.unit:visible');
+            assert.equal(await visible.count(),1);
+            assert.equal(await visible.getAttribute('id'),'unit-MP-323');
+            await visible.locator('summary').click();
+            assert.equal(await visible.locator('a[href*="/claims/MP-"]').count(),6);
+            assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Expanded passage overflow');
+            await visible.locator('summary').click();
+            await query.fill('');
+            assert.equal(await visible.count(),145);
+            await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+          }
           if(name==='calibration-252'||name==='interim-252'){
             assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Report overflow');
             const detail=page.locator('main article.calibration details').first();
