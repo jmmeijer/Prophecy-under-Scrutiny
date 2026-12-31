@@ -9,17 +9,18 @@ const mime = {html:'text/html; charset=utf-8',js:'text/javascript',mjs:'text/jav
 await Deno.mkdir(output, {recursive:true});
 const {claims} = await readClaims();
 const pending = claims.find(c => c.source_group === 'messianic' && c.research_status === 'not_reviewed');
-if (!pending) throw new Error('No unreviewed messianic claim available; update the audit fixture explicitly.');
+const fixture = pending ?? claims.find(c => c.id === 'MP-356');
+assert.ok(fixture, 'Expected a pending claim or the final messianic record');
 const cases = [
   ['home',''], ['claims','claims/'],
   ['filtered','claims/?group=messianic'],
   ['assessment','claims/MP-001/'],
   ['figures','claims/LD-003/'],
-  ['unreviewed','claims/'+pending.id+'/'],
+  [pending?'unreviewed':'final-claim','claims/'+fixture.id+'/'],
   ['methodology','methodology/'],
   ['glossary','methodology/issues/'],
   ['research','research/'], ['sources','sources/'], ['static-sources','sources/directory/1/'], ['passages','claims/passages/?q=Psalm+22%3A16'], ['comparison','claims/compare/?left=MP-001&right=LD-001'], ['relationships','claims/relationships/?claim=LD-001&kind=passage&edge=passage%3ADaniel+12%3A4'],
-  ['calibration-252','research/audit-252/'], ['interim-252','research/messianic-interim-252/'],
+  ['classification-356','research/audit-356/'], ['calibration-252','research/audit-252/'], ['interim-252','research/messianic-interim-252/'],
   ['interim-197','research/messianic-interim-197/'], ['interim-156','research/messianic-interim-156/'],
   ['messianic-synthesis','research/messianic-interim-096/'], ['last-days-synthesis','research/last-days-synthesis/']
 ];
@@ -34,7 +35,7 @@ const server = Deno.serve({hostname:'127.0.0.1',port:0,onListen:()=>{}},async re
   catch {return new Response('Not found',{status:404});}
 });
 const origin = 'http://127.0.0.1:'+server.addr.port;
-const report = {revision:Deno.env.get('AUDIT_REVISION')??'unspecified',head:Deno.env.get('AUDIT_PR_HEAD')??null,run:Deno.env.get('GITHUB_RUN_ID')??null,generatedAt:new Date().toISOString(),browser:null,unreviewedFixture:pending.id,captures:[],errors:[]};
+const report = {revision:Deno.env.get('AUDIT_REVISION')??'unspecified',head:Deno.env.get('AUDIT_PR_HEAD')??null,run:Deno.env.get('GITHUB_RUN_ID')??null,generatedAt:new Date().toISOString(),browser:null,unreviewedFixture:pending?.id??null,claimFixture:fixture.id,captures:[],errors:[]};
 let browser;
 async function save(page,name) {
   await page.screenshot({path:new URL(name+'.png',output).pathname,animations:'disabled',caret:'hide',timeout:30000});
@@ -294,7 +295,7 @@ try {
             entry.detailScreens.push(await save(page,key+'-filters-expanded'));
             assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Expanded filters overflow');
           }
-          if(['assessment','figures','unreviewed'].includes(name)){
+          if(['assessment','figures','unreviewed','final-claim'].includes(name)){
             const contents=page.locator('#claim-contents');
             const spacious=await page.evaluate(()=>matchMedia('(min-width: 70em) and (min-height: 32em)').matches);
             if(spacious)await page.waitForFunction(()=>document.querySelector('#claim-contents').open);
