@@ -1,0 +1,105 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {sitePath} from '../../lib/paths';
+import '../../styles/calibration.css';
+import audit from '../../../data/research/audit-passages.json';
+const {units,rows,labels,links}=audit;
+const row=(id:string)=>rows[Number(id.slice(3))-1];
+const claim=(id:string)=>sitePath('claims/'+id+'/');
+const bible=(passage:string)=>'https://www.biblegateway.com/passage/?search='+encodeURIComponent(passage)+'&version=NRSVUE';
+const grade:Record<string,string>={partial:'Partial',not_demonstrated:'Not demonstrated',pending:'Pending'};
+const names:Record<string,string>=labels;
+const biggest=units.slice().sort((a,b)=>b.ids.length-a.ids.length).slice(0,6);
+const royal=[
+ ['9:9 · Zion welcomes her king','Matthew reports a welcome and John a royal acclamation. A crowd can acclaim a claimant without installing him as ruler.','323–324'],
+ ['9:9 · Justice and victory','The accounts make claims about judgment and salvation. Whether the Hebrew describes a victor or one delivered matters. Neither establishes the exercise of royal justice.','325–326'],
+ ['9:9 · Humility and the donkey','A humble public demonstration fits the portrayal. Choosing the mount was within human control.','327–328'],
+ ['9:10 · Disarmament','Removal of chariots from Ephraim, warhorses from Jerusalem and the battle bow is absent from the entry accounts.','No separate entry'],
+ ['9:10 · Peace and dominion','The procession does not establish peace among nations or rule across the stated territory.','No separate entry']
+];
+---
+<BaseLayout title="Passage audit · 356 claims" description="Trace 356 catalogue entries to 145 source passages and compare individual matches with the complete expectations.">
+<article class="calibration">
+<p class="eyebrow">Methodology · Audit 03 · 1 January 2027</p>
+<h1>What does the whole passage require?</h1>
+<p class="lead">A rider can choose a donkey. Establishing that the rider governs the nations in peace takes different evidence. The same distinction applies across the catalogue.</p>
+<nav><a href="#king">The king</a><a href="#groups">Shared passages</a><a href="#overlap">Repeated evidence</a><a href="#map">Find any claim</a><a href="#method">Method</a></nav>
+<div class="numbers"><div><strong>356</strong> catalogue entries</div><div><strong>145</strong> passage groups</div><div><strong>266</strong> entries in 55 shared groups</div></div>
+<p>The other 90 groups contain one entry each. A passage may contain several predictions, a prayer or no prediction at all. The count of 145 describes an editorial map. It cannot serve as a count of independent prophecies.</p>
+<h2 id="king">One king, six entries</h2>
+<p><a href={bible('Zechariah 9:9-10')}>Zechariah 9:9–10</a> links a royal arrival to a program of peace. All six catalogue entries cite verse 9. Four received partial credit in the drafts. Even granting every detail they select would leave verse 10 to test.</p>
+{royal.map(([term,reason,ids])=><section class="condition"><h3>{term}</h3><small>{ids.startsWith('3')?'MP-'+ids:ids}</small><p>{reason}</p></section>)}
+<p><strong>Whole passage · fulfilment not demonstrated.</strong> The rider’s kingship is already material in verse 9. Even splitting off verse 10 would leave the royal identity unresolved. The surrounding victories involve the Lord’s intervention. The text does not expressly require the king to have personally defeated Israel’s enemies before riding in.</p>
+<p><strong>MP-328 · proposed resolution.</strong> Keep partial credit for the narrated ride. Retain uncertainty for historical occurrence (F1). For complete correspondence (F2), credit the mount at the narrative level and record the full royal arrival as unestablished. The <a href={sitePath('research/audit-356/')}>locked repeat</a> switched from king and mount to mount alone. Its six passes cannot justify a full verdict for the larger claim.</p>
+<p><a href={bible('Matthew 21:1-11')}>Matthew 21</a> brings a donkey and her colt into the scene. The final plural may refer to the cloaks or the animals. Mark and Luke describe a colt, and John a young donkey. These differences leave the precise staging open. Riding two animals simultaneously is only one possible reconstruction. See <a href={claim('MP-328')}>the Greek and competing readings</a>.</p>
+<p>A Christian reading may take the ride as an enacted sign and anticipate the reign later. That preserves a future expectation. The later outcome would still require evidence. Whether the rider deliberately enacted a sign is a further question about predictive value.</p>
+<h2 id="groups">Where the entries cluster</h2>
+<p>Bars count catalogue entries grouped together. Each link opens the passage record below.</p>
+{biggest.map(u=><a class="strip" href={'#unit-'+u.ids[0]}><span>{u.passage}</span><span class="track"><span style={'width:'+100*u.ids.length/39+'%'}></span></span><b>{u.ids.length}</b></a>)}
+<h3>What a narrower comparison misses</h3>
+<ul>
+<li><a href="#unit-MP-241">Isaiah 52:13–53:12</a> crosses a chapter boundary. Death, burial, bearing guilt and vindication are distinguishable claims about one servant. The poem also speaks of offspring and prolonged days. A resurrection reading needs to explain both. We do not assume biological offspring as the only interpretation.</li>
+<li><a href="#unit-MP-177">Isaiah 9</a> gives the child royal titles. Burning military equipment and ending oppression are distinct from a title about peace. The catalogue does include government and justice, so the gap concerns both selection and evidence.</li>
+<li><a href="#unit-MP-316">Micah 5</a> includes a ruler, security and a response to Assyria. The list includes rule as well as birthplace. It leaves the Assyrian crisis outside its three entries.</li>
+<li><a href="#unit-MP-076">Psalm 22</a> illustrates a different issue. The catalogue reaches the closing praise as well as the lament. The first question is why a prayer should be read as a forecast. A large group alone proves no omission.</li>
+</ul>
+<h2 id="overlap">What counts as repeated evidence?</h2>
+<p>Exact matching finds 48 repeated source citation lists covering 141 entries and 28 repeated fulfilment citation lists covering 59. The sets overlap. Only MP-339 and MP-340 repeat both lists exactly. Different references can still describe one event.</p>
+{links.map(link=><section><h3>{link.kind}</h3><p>{link.reason}</p><p>{link.ids.map(id=><a class="chip" href={claim(id)}>{id}</a>)}</p></section>)}
+<h2 id="map">Find any claim</h2>
+<div id="finder" hidden><label>Passage, claim number or keyword <input type="search" id="query" /></label> <output id="total" aria-live="polite"></output></div>
+{units.map(u=><details id={'unit-'+u.ids[0]} class="unit">
+<summary><strong>{u.passage}</strong> · {u.ids[0]}{u.ids.length>1?' – '+u.ids[u.ids.length-1]:''}</summary>
+<p><a href={bible(u.passage)}>Read the passage</a></p>
+<p>{u.scope}</p><p><strong>{names[u.type]}</strong><br/>{u.finding}</p>
+<h3>Original entries and draft grades</h3>
+{u.ids.map(id=><p><a href={claim(id)}>{id} · {row(id).title}</a><br/>{row(id).source} → {row(id).target}<br/><small>{grade[row(id).grade]}</small></p>)}
+</details>)}
+<h2 id="method">How to read the findings</h2>
+<p>This is a second reading of the <a href={'https://github.com/jmmeijer/Prophecy-under-Scrutiny/tree/'+audit.baseline}>frozen research</a> with targeted checks of disputed passages. Open each claim for its sources and competing readings. The original grades remain intact. This review uses the same evidence and is subject to the same selection effects.</p>
+<p>Group entries by the speech, scene or argument they invoke. Identify the subject, action and promised outcome before comparing the proposed evidence. Check what the list leaves out. Treat a neighbouring event as a requirement only when the text connects it to the same expectation. A change of speaker or time may justify a narrower boundary. An omitted feature calls for investigation. Omission alone cannot establish failure.</p>
+<ul>
+<li><strong>Forecast</strong> identifies a future expectation whose complete historical correspondence remains unverified. Its subject may be someone other than the Messiah.</li>
+<li><strong>Disputed application</strong> flags a material question about the referent or the proposed reading. Even granting that reading leaves the full match unverified.</li>
+<li><strong>No predictive test established</strong> covers cases where a further argument is needed to turn a law, prayer, narrative or analogy into a prediction of Jesus.</li>
+<li><strong>Open future claim</strong> leaves the decisive outcome for future assessment.</li>
+</ul>
+<p>These are editorial judgments. A typological interpretation can remain meaningful even where historical prediction is unestablished. Evaluate distinct propositions within a passage separately and check shared ancestry, sources and events across passages before treating any outcomes as independent. The group sizes supply no probability calculation.</p>
+<a href="https://github.com/jmmeijer/Prophecy-under-Scrutiny/blob/main/data/research/audit-passages.json">Inspect the passage data</a>
+</article>
+</BaseLayout>
+<style>
+.strip{display:grid;grid-template-columns:45% 1fr 2em;align-items:center;gap:.6rem;padding:.4rem 0}
+.track{background:#899aa433}.track span{display:block;height:.8rem;background:currentColor}
+.unit,.condition{border-top:1px solid #8798a477;padding:.85rem 0;overflow-wrap:anywhere;scroll-margin-top:6rem}
+summary{cursor:pointer}.chip{display:inline-block;margin-right:1rem;padding:.45rem 0}
+#query{font:inherit;padding:.45rem;max-width:100%;box-sizing:border-box}
+#finder{margin:1rem 0}.unit[hidden]{display:none}
+</style>
+<script>
+const input=document.querySelector<HTMLInputElement>('#query')!;
+const groups=Array.from(document.querySelectorAll<HTMLDetailsElement>('details.unit'));
+const filterGroups=()=>{
+ const term=input.value.trim().toLowerCase();
+ let count=0;
+ for(const group of groups){
+  group.hidden=!(group.textContent||'').toLowerCase().includes(term);
+  if(!group.hidden) count++;
+ }
+ document.querySelector('#total')!.textContent=count+' of '+groups.length+' passages';
+};
+function reveal(){
+ const target=document.getElementById(location.hash.slice(1));
+ if(target instanceof HTMLDetailsElement){
+  input.value='';
+  filterGroups();
+  target.open=true;
+  target.scrollIntoView();
+ }
+}
+document.getElementById('finder')!.hidden=false;
+input.addEventListener('input',filterGroups);
+window.addEventListener('hashchange',reveal);
+filterGroups();
+reveal();
+</script>
