@@ -54240,8 +54240,8 @@
     "id": "MP-301",
     "source_group": "messianic",
     "source_number": 301,
-    "title": "Jesus' ascent to heaven",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' ascent to heaven.",
+    "title": "Does Daniel describe an ascent from earth?",
+    "source_claim_summary": "The catalogue reads the cloud scene in Daniel 7:13–14 as a prediction of Jesus’ ascent into heaven and cites Acts 1:9–11.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -54255,23 +54255,172 @@
         "url": "https://www.biblegateway.com/passage/?search=Acts+1%3A9-11&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The court announces a future reversal of power. This establishes predictive intent for the vision as a whole.",
+            "source_ids": [
+              "ps80_dan",
+              "beast_daniel7"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The crisis reflected in the vision precedes Jesus even on the second-century BCE dating. The Christian identification comes later.",
+            "source_ids": [
+              "d7_segal",
+              "beast_daniel7"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The scene gives a destination but specifies neither an earthly origin nor a departure after resurrection.",
+            "source_ids": [
+              "d7_ar",
+              "d7_net",
+              "ps80_dan"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Visible upward movement could be witnessed. Daniel provides no criterion for connecting a particular disappearance to this court appearance.",
+            "source_ids": [
+              "ps24_acts",
+              "ps80_dan"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Acts reports an ascent and explains the destination. Observation ends at the cloud and the heavenly reception lacks independent confirmation.",
+            "source_ids": [
+              "ps24_acts",
+              "ps16_acts2"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The departure and the approach are compatible. The account of the departure does not establish that the presentation in Daniel occurred.",
+            "source_ids": [
+              "ps80_dan",
+              "ps24_acts",
+              "d7_graham"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A witnessed ascent would be distinctive. Daniel leaves the crucial earthly part of the journey unspecified.",
+            "source_ids": [
+              "d7_net",
+              "ps24_acts"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Acts does not explicitly cite Daniel here. Christian use of the cloud motif makes literary influence possible without proving direct borrowing.",
+            "source_ids": [
+              "ps24_acts",
+              "ps80_mark"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same departure appears in MP-095 and MP-146. Counting another comparison with Acts 1:11 does not add another observation.",
+            "source_ids": [
+              "messianic",
+              "ps24_acts"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Daniel 7",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%207&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%201&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 2",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%202&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2014&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 110",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20110&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 24",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2024&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Daniel sees a humanlike figure approach the Ancient of Days and receive authority. In Acts, the disciples see Jesus rise until a cloud hides him. The two scenes can be read as opposite ends of one journey. What connects them beyond the shared cloud?",
+      "literary_historical_context": "The setting is a judgment. Four beasts have come out of the sea, a horn boasts, the court sits and the fourth beast is destroyed. Michael Segal connects the horn with the persecution under Antiochus IV in 167–164 BCE. In that setting the movement toward the judge prepares the audience for a reversal of power. The vision can anticipate vindication without predicting a journey from earth.",
+      "original_language": "The Aramaic kĕbar ʾĕnāš describes someone resembling a human being, in contrast to the beasts. Verse 13 specifies the approach to the Ancient of Days and presentation before him. It supplies no point of departure. Theodotion follows that distinction. In the Old Greek reading preserved in Papyrus 967, the figure travels on the clouds and appears like an Ancient of Days. Whether this expresses resemblance or identity is debated. Neither form specifies a departure from earth after resurrection.",
+      "interpretation": "Acts 1:9 describes what the disciples see. Verse 11 gives the explanation of the two men in white and promises a return. That future return is a separate movement. In Daniel the figure approaches the judge. Reading the scene as arrival at the heavenly court fits the direction better than treating it as an explicit descent toward spectators on earth.",
+      "empirical_verification": "Acts explicitly affirms that Jesus went into heaven. The cloud marks the limit of what the disciples are said to have observed. Their sight of the departure and the claim about its destination therefore carry different evidential weight. Luke 24 and Acts 1 tell related versions within the same literary project. They cannot simply be counted as two independent eyewitness records.",
+      "logical_analysis": "Even a genuine departure into heaven would leave an identification to prove. A heavenly representative could approach the throne from within the court, and a symbol of the vindicated people could be presented there without any physical itinerary. Both readings preserve the grant of authority. Neither requires the journey described in Acts.",
+      "counterargument": "Wyatt Graham makes the stronger Christian argument by continuing into Acts 2. Jesus departs, receives honour beside God and pours out the Spirit on his followers. This gives content to both the figure’s exaltation and the community’s participation. Mark 14:62 also joins cloud imagery with a seat beside God. These links explain the Christian interpretation. Acts 2 explicitly appeals to Psalm 110, and no observer in Acts 1 describes the presentation before the Ancient of Days.",
+      "conclusion": "Daniel gives the destination within the vision. Acts supplies the earthly departure. Joining them yields a coherent interpretation, but Daniel does not specify the ascent that the catalogue counts as fulfilled.",
+      "key_findings": [
+        "The judge is the destination. The starting point remains unstated.",
+        "Acts distinguishes the visible departure from its explanation.",
+        "The strongest Christian comparison spans Acts 1 and 2."
+      ],
+      "open_questions": [
+        "What feature of the vision requires an earthly starting point rather than an approach within the court?"
+      ],
+      "source_ids": [
+        "messianic",
+        "d7_og",
+        "ps68_luke",
+        "mp055_acts",
+        "ps110_text",
+        "ps80_dan",
+        "beast_daniel7",
+        "d7_segal",
+        "d7_ar",
+        "d7_net",
+        "ps24_acts",
+        "ps16_acts2",
+        "d7_graham",
+        "ps80_mark"
+      ]
+    },
+    "related_claims": [
+      "MP-055",
+      "MP-095",
+      "MP-121",
+      "MP-146",
+      "MP-302",
+      "MP-303"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-302",
     "source_group": "messianic",
     "source_number": 302,
-    "title": "Jesus elevated to supreme status",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus elevated to supreme status.",
+    "title": "Who receives authority in Daniel’s court?",
+    "source_claim_summary": "The catalogue treats the grant of dominion in Daniel 7:13–14 as a prediction of Jesus’ exaltation and points to Ephesians 1:20–22.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -54285,23 +54434,175 @@
         "url": "https://www.biblegateway.com/passage/?search=Ephesians+1%3A20-22&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The court removes authority from an oppressor and grants power to a new recipient.",
+            "source_ids": [
+              "ps80_dan",
+              "d7_segal"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The vision addresses a pre-Christian crisis. The later application in Ephesians can be evaluated against that earlier expectation.",
+            "source_ids": [
+              "beast_daniel7",
+              "d7_segal"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "The grant of authority over all peoples is more specific than a general honour. The recipient’s identity requires interpretation.",
+            "source_ids": [
+              "ps80_dan",
+              "d7_net"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Public service by nations would have consequences open to examination. A rank among invisible powers is inaccessible to the same test.",
+            "source_ids": [
+              "ps80_dan",
+              "ps117_eph"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The letter is evidence for belief in the enthronement. It offers no independent means to establish the heavenly event.",
+            "source_ids": [
+              "ps117_eph"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Supreme rank fits the narrow claim. The identification of the recipient and the corresponding public transfer of power remain unresolved.",
+            "source_ids": [
+              "ps117_eph",
+              "ps80_dan"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Universal service would be distinctive. A declaration of exaltation has precedents in the royal imagery used here.",
+            "source_ids": [
+              "ps110_text",
+              "ps8_text",
+              "ps117_eph"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The psalm parallels are strong. A direct literary dependence of Ephesians on Daniel 7 is harder to show.",
+            "source_ids": [
+              "d7_kirk",
+              "ps117_eph",
+              "ps80_dan"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-146 already cites Ephesians 1:20 for Jesus’ elevation. Reusing the same assertion under another passage gives no further witness to the event.",
+            "source_ids": [
+              "messianic",
+              "ps117_eph"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Daniel 7",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%207&version=NRSVUE"
+        },
+        {
+          "reference": "Daniel 12",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%2012&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 8",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%208&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 110",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20110&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2014&version=NRSVUE"
+        },
+        {
+          "reference": "Ephesians 1",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians%201&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 2",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%202&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The vision singles out one humanlike figure. Its explanation repeatedly describes a community receiving royal power. Ephesians describes Christ seated above every power and relates his position to the church. The question is whether Daniel identifies the particular ruler named in the letter.",
+      "literary_historical_context": "The beasts provide a guide to how this vision uses individuals. Verse 17 explains them as kings and verse 23 calls the fourth a kingdom. One image can stand for a ruler and an entire political order. The horn attacks the holy ones until judgment goes in their favour (7:21–22). In the setting of Antiochus IV’s persecution, the transfer of power answers the plight of those under attack.",
+      "original_language": "Verse 14 gives dominion to him. Verse 27 first names the people of the holy ones as recipients. Its closing Aramaic forms for his kingdom and service to him are grammatically singular. The NET uses singular English pronouns, while the NRSVUE uses plural forms to convey a collective reading. The noun for people is grammatically singular, and the Most High is also a possible referent. The pronoun alone cannot identify Jesus or erase the explicit communal grant.",
+      "interpretation": "On a collective reading the human figure embodies the people just as beasts embody empires. On an angelic reading a heavenly protector represents them, with Michael in Daniel 12:1 offering a possible model. A royal reading allows a messianic individual to receive power on their behalf. The clouds, presentation at court and service from every nation give the individual reading substance. Sanhedrin 98a later applies the clouds to the Messiah, illustrating a Jewish messianic reading without establishing a pre-Christian identification with Jesus.",
+      "empirical_verification": "Ephesians 1:15–23 is a prayer that readers understand God’s power. It affirms that God raised Jesus and seated him above every authority. This directly attests Christian belief in exaltation. The passage supplies no separate observation of a heavenly hierarchy changing or of every nation entering the service of Jesus.",
+      "logical_analysis": "The seated position and everything placed beneath Christ’s feet have close verbal parallels in Psalm 110:1 and Psalm 8:6. David Kirk examines how these psalms work together in Ephesians. Daniel contributes a comparable pattern of universal authority. The right-hand seat itself comes from a different image. Multiple scriptural descriptions of one exaltation cannot serve as separate observations of it.",
+      "counterargument": "The strongest Christian reading takes seriously both halves of Daniel. Ephesians 1:22–23 gives Christ to the church as its head and describes the church as his body. A representative and a community can therefore share the benefits of the same victory. Mark 14:62 explicitly combines a seat beside God with the clouds. This makes the interpretation coherent. Hebrews 2:8–9 likewise affirms Jesus’ honour while acknowledging that universal subjection remains unseen. It still requires identifying Daniel’s persecuted beneficiaries with this community and the representative with Jesus.",
+      "conclusion": "Daniel clearly anticipates elevation to exceptional authority. The collective explanation permits a representative ruler, but does not uniquely identify one. Ephesians asserts Jesus’ exaltation without independently verifying the transfer of power depicted in the vision.",
+      "key_findings": [
+        "Daniel uses both king and kingdom to explain the beasts.",
+        "The communal grant survives either translation of verse 27.",
+        "Ephesians joins the authority of Christ to the life of the church."
+      ],
+      "open_questions": [
+        "What evidence would distinguish a specific messianic ruler from a heavenly patron or a personification of the people in this vision?"
+      ],
+      "source_ids": [
+        "messianic",
+        "d7_27",
+        "i59_san",
+        "ps80_mark",
+        "beast_authority_heb2",
+        "ps80_dan",
+        "d7_segal",
+        "beast_daniel7",
+        "d7_net",
+        "ps117_eph",
+        "ps110_text",
+        "ps8_text",
+        "d7_kirk",
+        "d7_michael"
+      ]
+    },
+    "related_claims": [
+      "MP-067",
+      "MP-146",
+      "MP-152",
+      "MP-275",
+      "MP-301",
+      "MP-303"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-303",
     "source_group": "messianic",
     "source_number": 303,
-    "title": "Jesus rules indefinitely",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus rules indefinitely.",
+    "title": "Does Luke establish that Jesus’ reign lasts forever?",
+    "source_claim_summary": "The catalogue takes the enduring dominion in Daniel 7:13–14 to be Jesus’ reign and cites Gabriel’s announcement to Mary in Luke 1:31–33.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -54315,16 +54616,171 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A31-33&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "unfulfilled_prediction",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The vision anticipates a transfer of power whose outcome will endure.",
+            "source_ids": [
+              "ps80_dan"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The expectation of permanent dominion precedes Luke and the ministry of Jesus even on a dating during the Antiochene crisis.",
+            "source_ids": [
+              "d7_segal",
+              "beast_daniel7"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "Daniel excludes loss of authority and destruction of the kingdom. The durability requirement is clear despite debate over the recipient.",
+            "source_ids": [
+              "ps80_dan",
+              "d7_net"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "The start and termination of public rule can be tested. No finite record establishes endless duration, and unseen rule introduces another limit.",
+            "source_ids": [
+              "ps80_dan",
+              "is9_lk1",
+              "ps117_eph"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "The cited scene announces future rule. The later question about restoration supplies no documented beginning of a public reign over Jacob.",
+            "source_ids": [
+              "is9_lk1",
+              "ps24_acts"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The promises agree on permanence. Luke supplies no observation of continuous rule or the service of all nations.",
+            "source_ids": [
+              "ps80_dan",
+              "is9_lk1"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A permanent universal reign would be remarkable. Promising a lasting throne has a clear precedent in the Davidic tradition.",
+            "source_ids": [
+              "is179_samuel",
+              "ps80_dan",
+              "is9_lk1"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Luke has access to a tradition of lasting royal promises. The specific contribution of Daniel alongside the Davidic tradition is uncertain.",
+            "source_ids": [
+              "is179_samuel",
+              "d7_cam",
+              "is9_lk1"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-188 already uses Luke 1:33 for unending rule. MP-299 cites the same announcement for descent. Neither reuse adds evidence of duration.",
+            "source_ids": [
+              "messianic",
+              "is9_lk1"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Daniel 7",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%207&version=NRSVUE"
+        },
+        {
+          "reference": "2 Samuel 7",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Samuel%207&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%201&version=NRSVUE"
+        },
+        {
+          "reference": "Ephesians 1",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians%201&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2015&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 2",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%202&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The verbal agreement is substantial. Daniel describes a dominion that will never pass away. Gabriel promises that Jesus will reign forever. The issue is what a second promise can establish about the realization of the first.",
+      "literary_historical_context": "Daniel contrasts the fate of the beasts with that of the humanlike figure. Verse 12 even distinguishes the loss of dominion from the continued life of earlier beasts. What endures in verse 14 is governing authority. Verses 18 and 27 extend that prospect to the holy ones and their people. In Luke the setting is David’s throne and the house of Jacob, recalling the promise of a lasting house and throne in 2 Samuel 7.",
+      "original_language": "Daniel 7:14 reinforces the duration of the rule by denying both its passing and its destruction. In Luke 1:33, basileusei is future, he will reign. Luke pairs eis tous aiōnas (forever) with an explicit denial that the kingdom will have an end. Both clauses support the strong reading of permanence.",
+      "interpretation": "Luke identifies the promised ruler by name. Daniel specifies a wider constituency of peoples, nations and languages. A Davidic king could rule Jacob and also exercise wider authority, so the difference in scope need not be a contradiction. Still, Luke’s announcement does not describe the nations serving Jesus or the persecuted community taking possession of the kingdom.",
+      "empirical_verification": "The test need not wait for an infinite span of time. A public reign could have a documented beginning, identifiable subjects and observable continuity. Its termination would count against an unbroken personal reign. Luke reports the promise before Jesus’ birth. In Acts 1:6–8, the disciples still ask about restoration to Israel and receive a commission to witness, with the timing withheld. Neither scene establishes the exercise of the promised rule.",
+      "logical_analysis": "Paul introduces a further question. In 1 Corinthians 15:24–28 Christ reigns until his enemies are subdued, hands the kingdom to the Father and is himself subjected. The word until alone would not prove his reign ceases. The explicit handover makes it necessary to explain what authority continues and in what capacity. The survival of a kingdom and the tenure of one ruler are distinguishable claims.",
+      "counterargument": "The Cambridge commentary on Luke distinguishes Christ’s work of overcoming opposition from his lasting kingship. Jamieson reads the Son’s submission as the completion of a human office. These readings allow a change of role without the destruction of the kingdom. Ephesians 1:20–22 also affirms authority in the present and coming ages. That is stronger evidence of belief in a reign already begun than the announcement alone. Hebrews 2:8–9 nevertheless distinguishes Jesus’ honour from the still unseen subjection of everything.",
+      "conclusion": "Luke expresses the lasting reign expected of Jesus with unusual clarity. It does not document the start or continuity of that rule. A heavenly reign awaiting public completion remains a theological interpretation, and a future completion cannot yet count as a verified outcome.",
+      "key_findings": [
+        "Daniel distinguishes the survival of rulers from the survival of their power.",
+        "Luke promises permanence in two ways.",
+        "Paul’s transfer of the kingdom requires an account of which role continues."
+      ],
+      "open_questions": [
+        "Which exercise of authority over Jacob and the nations would identify the beginning of this reign, and what would remain after the handover in 1 Corinthians 15?"
+      ],
+      "source_ids": [
+        "messianic",
+        "is188_lkgreek",
+        "is188_cor15",
+        "is188_jamieson",
+        "beast_authority_heb2",
+        "ps80_dan",
+        "d7_segal",
+        "beast_daniel7",
+        "d7_net",
+        "is9_lk1",
+        "ps117_eph",
+        "ps24_acts",
+        "is179_samuel",
+        "d7_cam"
+      ]
+    },
+    "related_claims": [
+      "MP-054",
+      "MP-142",
+      "MP-186",
+      "MP-188",
+      "MP-299",
+      "MP-300",
+      "MP-301",
+      "MP-302"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-304",
