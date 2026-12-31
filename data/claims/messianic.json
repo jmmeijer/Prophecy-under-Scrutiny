@@ -58040,8 +58040,8 @@
     "id": "MP-321",
     "source_group": "messianic",
     "source_number": 321,
-    "title": "Jesus serves God",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus serves God.",
+    "title": "Does completing God’s work identify Jesus as the Branch?",
+    "source_claim_summary": "The catalogue takes “my servant” from Zechariah 3:8 and cites John 17:4, where Jesus says he completed the work the Father gave him. Zechariah also calls this servant the Branch.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -58055,23 +58055,181 @@
         "url": "https://www.biblegateway.com/passage/?search=John+17%3A4&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "non_distinctive_prediction",
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "God announces that he will bring the Branch. Joshua and the priests serve as signs of something still to come.",
+            "source_ids": [
+              "z3_text",
+              "z3_he"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Twelve already includes both the servant and the Branch before the Gospel period.",
+            "source_ids": [
+              "jon_date",
+              "z3_gr"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The combined title and temple setting narrow the role considerably. The person’s name and the interval before his arrival remain open.",
+            "source_ids": [
+              "z3_text",
+              "z6_text",
+              "jer23_h"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A named rebuilding project provides a test of identity. The catalogue’s broader description of serving God could fit many different assignments.",
+            "source_ids": [
+              "z4_base",
+              "z6_text",
+              "messianic"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John presents Jesus as completing a divine commission. The text attests that portrayal, while the origin and completion of the commission are theological claims.",
+            "source_ids": [
+              "ps69b_jn17",
+              "z3_j"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The prayer describes faithful service. It supplies no identification as the Branch and no report of completing the Jerusalem temple.",
+            "source_ids": [
+              "ps69b_jn17",
+              "z6_text",
+              "z4_base"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A faithful religious leader would be expected to describe his work as service to God. Haggai already gives the same servant designation to Zerubbabel.",
+            "source_ids": [
+              "hg_text",
+              "ps69b_jn17"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John 17:4 does not quote Zechariah. There is no clear evidence of borrowing here, but the prayer cannot independently identify the person intended in Zechariah.",
+            "source_ids": [
+              "z3_gr",
+              "z3_j"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue separates service from the title that qualifies it. MP-322 returns to the same Branch tradition, so the two tests share an identification problem.",
+            "source_ids": [
+              "messianic",
+              "z3_text",
+              "z6_text"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 3",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%203&version=NRSVUE"
+        },
+        {
+          "reference": "Zechariah 4",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%204&version=NRSVUE"
+        },
+        {
+          "reference": "Zechariah 6",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%206&version=NRSVUE"
+        },
+        {
+          "reference": "Haggai 2",
+          "url": "https://www.biblegateway.com/passage/?search=Haggai%202&version=NRSVUE"
+        },
+        {
+          "reference": "Jeremiah 23",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah%2023&version=NRSVUE"
+        },
+        {
+          "reference": "Ezra 5",
+          "url": "https://www.biblegateway.com/passage/?search=Ezra%205&version=NRSVUE"
+        },
+        {
+          "reference": "John 17",
+          "url": "https://www.biblegateway.com/passage/?search=John%2017&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Jesus says he finished the task the Father gave him. That is a good description of service. Zechariah gives readers a more specific clue. The servant is called the Branch. Who would fit that description in the world of the prophet?",
+      "literary_historical_context": "The vision opens with Joshua the high priest facing an accuser. His dirty garments are removed, his guilt is taken away and he receives clean clothing. His charge concerns the temple and its courts. In verse 8 Joshua and his companions become signs of a coming figure. The scene closes with God promising to remove the land’s guilt in a single day and neighbours welcoming one another beneath vines and fig trees. The text assigns the removal of guilt to God without explaining a sacrificial death by the Branch.",
+      "original_language": "The Hebrew joins ʿabdî, “my servant,” to ṣemaḥ, a shoot or sprout. The Greek version likewise places the servant and the name Anatolē together. The same Greek name recurs in Zechariah 6:12. John 17:4 instead speaks of ergon, work, and uses teleiōsas for bringing it to completion. The catalogue has drawn a connection between ideas. John uses neither of Zechariah’s two designations in this verse.",
+      "interpretation": "Zerubbabel is a serious candidate. Haggai 2:23 calls him God’s servant, Zechariah 4:9 assigns him completion of the house he founded, and Zechariah 6:12 assigns temple building to the Branch. Ezra 5:2 also pairs him with Joshua in the work. Mark Boda favours Zerubbabel for the royal figure in chapter 6. The difficulty is that a governor already at work can seem an odd choice for someone still to be brought. Jakob Wöhrle reads 3:8 as a later addition pointing to a future Davidic leader and distinguishes it from 6:12. The conclusion need not depend on resolving the history of the text.",
+      "empirical_verification": "John 17 explains the work in the prayer itself. Jesus speaks of making the Father’s name known, giving his followers the words he received and sending them into the world. The prayer comes before the arrest. It presents Jesus’ mission from his own perspective within the Gospel. It supplies no account of the restoration work assigned to the Branch in Zechariah 6.",
+      "logical_analysis": "Try the comparison with the full description intact. A reader who accepts Jesus as a faithful servant still needs a reason to identify him as this servant. If the task is rebuilding the sanctuary, Zerubbabel has a direct connection to it. If the title points ahead to a Davidic deliverer, evidence of service alone cannot distinguish Jesus from other candidates. The second reading strengthens the messianic case while leaving the identification open.",
+      "counterargument": "The NET notes and Michael Barrett connect the title with the righteous shoot promised to David in Jeremiah 23:5. A restored priesthood that functions as a sign, followed by a promise of national forgiveness, gives a Christian reader reason to look beyond the immediate rebuilding. John’s depiction of Jesus as sent by the Father fits that theology. Yet John 17:4 never explains why finishing this mission fulfils the title. MP-322 examines a stronger Christian argument involving priesthood and temple imagery.",
+      "conclusion": "Zechariah makes a genuine announcement, and a future Davidic reading deserves weight. John depicts Jesus serving God. The general correspondence leaves the distinctive identity and task of the Branch unestablished.",
+      "key_findings": [
+        "The catalogue quotes the role while leaving out the identifying title.",
+        "Zerubbabel combines the servant designation with a documented rebuilding assignment.",
+        "A future Davidic reading still needs evidence identifying Jesus."
+      ],
+      "open_questions": [
+        "Does the announcement in 3:8 look ahead to the same builder as 6:12, or does it express a later hope for Davidic rule?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z3_text",
+        "z6_text",
+        "z3_he",
+        "jon_date",
+        "z3_gr",
+        "jer23_h",
+        "z4_base",
+        "ps69b_jn17",
+        "z3_j",
+        "hg_text",
+        "z6_gr",
+        "z6_ez",
+        "z6_boda",
+        "z3_sbl",
+        "z3_net",
+        "z6_tgc"
+      ]
+    },
+    "related_claims": [
+      "MP-128",
+      "MP-189",
+      "MP-297",
+      "MP-320",
+      "MP-322"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-322",
     "source_group": "messianic",
     "source_number": 322,
-    "title": "Jesus combines royal and priestly roles",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus combines royal and priestly roles.",
+    "title": "Does Zechariah put a priest and a king on one throne?",
+    "source_claim_summary": "The catalogue reads Zechariah 6:12–13 as predicting that one person would be both priest and king. It cites Hebrews 8:1, where Jesus is the high priest seated at the right hand of the heavenly throne.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -58085,16 +58243,203 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+8%3A1&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle anticipates temple construction, rule and peaceful cooperation. Whether one person holds both roles is a separate question.",
+            "source_ids": [
+              "z6_text",
+              "z6_he"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Twelve preserves the oracle before Christianity, including a reading that places the priest at the ruler’s right.",
+            "source_ids": [
+              "jon_date",
+              "z6_gr"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The offices and the temple project are specific. The Hebrew permits debate over whether the priest is also the ruler.",
+            "source_ids": [
+              "z6_he",
+              "z6_text",
+              "z6_kj"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Public rule and service at the altar can be checked. The claim in Hebrews concerns a heavenly sanctuary beyond direct historical observation.",
+            "source_ids": [
+              "z6_num",
+              "mp154_heb8"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Hebrews explicitly excludes service under the existing earthly arrangement. Its claim of a heavenly appointment has no independent verification here.",
+            "source_ids": [
+              "mp_mel_heb7",
+              "mp154_heb8"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Hebrews assigns Jesus royal dignity and priesthood. It does not show him building the sanctuary of Zechariah’s community or identify him as both parties to its agreement.",
+            "source_ids": [
+              "ps45_heb1",
+              "mp154_heb8",
+              "z6_text",
+              "z6_ez"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A Davidic monarch serving as high priest under the existing law would be exceptional. The cooperation of distinct leaders already has a precedent in the rebuilding community.",
+            "source_ids": [
+              "z6_num",
+              "hg_text",
+              "z6_ez"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Hebrews builds its argument explicitly from Psalm 110. Direct dependence on Zechariah 6 is uncertain, and heavenly ministry cannot be checked independently through the parallel.",
+            "source_ids": [
+              "ps110_text",
+              "mp_mel_heb7",
+              "mp154_heb8"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The closing reference to two parties and the temple project must be weighed alongside the crown. The catalogue also reuses the priesthood argument examined in MP-008 and MP-154.",
+            "source_ids": [
+              "z6_text",
+              "z6_gr",
+              "messianic",
+              "mp_mel_heb7"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 3",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%203&version=NRSVUE"
+        },
+        {
+          "reference": "Zechariah 4",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%204&version=NRSVUE"
+        },
+        {
+          "reference": "Zechariah 6",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%206&version=NRSVUE"
+        },
+        {
+          "reference": "Ezra 5",
+          "url": "https://www.biblegateway.com/passage/?search=Ezra%205&version=NRSVUE"
+        },
+        {
+          "reference": "Ezra 6",
+          "url": "https://www.biblegateway.com/passage/?search=Ezra%206&version=NRSVUE"
+        },
+        {
+          "reference": "Numbers 18",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers%2018&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 110",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20110&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 1",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%201&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 3",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%203&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 7",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%207&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 8",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%208&version=NRSVUE"
+        },
+        {
+          "reference": "Ephesians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians%202&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Joshua is the high priest, yet the prophet places a crown on his head. That is the strongest visual argument for a priest who also rules. The speech ends with a different clue. It describes peace between two parties. The question is whether these are two leaders or two offices united in one person.",
+      "literary_historical_context": "Returned exiles provide silver and gold. Zechariah is told to crown Joshua, address him about the Branch and leave the crown in the temple as a memorial. The Hebrew has a plural form for crowns in verses 11 and 14, where English versions differ. The instruction names only Joshua as the wearer. Counting crowns cannot settle how many officials the speech describes. Verse 15 expects help from people far away and closes with a condition of obedience. Ezra 5:1–2 describes Joshua and Zerubbabel working together, and Ezra 6 records the completion of the temple under Darius.",
+      "original_language": "Verse 13 repeats ʿal kisʾô, “on his throne.” The first occurrence describes the ruler. In the next clause, wəhāyâ kōhēn can continue with the same subject, “he shall be a priest,” or introduce another person, “there shall be a priest.” The KJV takes the first route. The NRSVUE places a priest by the throne. The final words bên šənêhem mean “between the two of them.” Swete’s Greek makes the distinction explicit by placing the priest at the ruler’s right hand and retaining the two parties. That is early evidence for a two-person interpretation, without settling every detail of the Hebrew.",
+      "interpretation": "The closest comparison is surprisingly easy to miss. In Greek Zechariah the priest is at the ruler’s right. In Hebrews 8:1 the high priest sits at the right hand of God’s throne. Similar placement does not by itself establish that the priest occupies the ruler’s own seat. Mark Boda argues that a crown can grant courtly honour and that a second seat can mark a privileged adviser. The agreement between ruler and priest fits the partnership of Zerubbabel and Joshua. A reader who instead sees a single priest-king must explain why two offices within one individual are described as parties making peace.",
+      "empirical_verification": "Numbers 18 distinguishes Aaron’s sons, entrusted with priestly duties, from other Levites who assist. Hebrews 7:11–17 explicitly acknowledges that Jesus came from Judah and that Moses assigned no altar service to that tribe. The author argues that a different priesthood requires a change in law. The warrant is the oath of Psalm 110:4 and the power of an indestructible life. Hebrews 8:4 even says that Jesus would have no priesthood on earth under the existing system. His ancestry therefore excludes the ordinary route. It does not refute the different appointment Hebrews proposes.",
+      "logical_analysis": "Grant that one person in Zechariah holds both offices. The oracle twice gives the Branch the task of building the temple. Hebrews 8:2 describes Jesus ministering in a tent that the Lord established. Hebrews 3:1–6 speaks of the faithful as God’s house, and Ephesians 2:19–22 describes a community growing into a temple with Christ as cornerstone. These passages support a Christian interpretation of the building image. They also change the object of the work from a Jerusalem sanctuary to a heavenly tent or a community. Zechariah would need to supply a reason for that change to function as an advance identifying condition.",
+      "counterargument": "Michael Barrett argues that the high priest’s coronation deliberately anticipates a Davidic priest-king. The NET notes likewise see a fuller messianic application beyond Joshua. Hebrews 1:8 supplies royal language about the Son, and Psalm 110 joins a seat at God’s right hand with enduring priesthood. Taken together, these texts form a coherent case for both roles in Christian theology. The strongest evidence for combining them comes from reading across these texts. Zechariah’s agreement between two parties remains more naturally explained by cooperation between leaders.",
+      "conclusion": "Hebrews presents Jesus as both exalted ruler and heavenly high priest. Zechariah more likely describes a ruler working with a priest. Even on the combined-office reading, the move to a heavenly ministry and a different temple requires further interpretation. Predictive fulfilment remains unestablished.",
+      "key_findings": [
+        "The crown supports the combined-office reading. The closing agreement favours two parties.",
+        "The Greek text places the priest at the ruler’s right hand. Hebrews places Jesus at God’s right hand.",
+        "Hebrews acknowledges the ancestry problem and argues for a different order of priesthood."
+      ],
+      "open_questions": [
+        "What in Zechariah would tell a reader to expect a change in priestly law and a sanctuary outside Jerusalem?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z3_text",
+        "z6_text",
+        "z6_he",
+        "jon_date",
+        "z6_gr",
+        "z6_kj",
+        "z6_num",
+        "mp154_heb8",
+        "mp_mel_heb7",
+        "ps45_heb1",
+        "z6_ez",
+        "hg_text",
+        "ps110_text",
+        "z6_boda",
+        "z6_tgc",
+        "z6_net",
+        "z4_base",
+        "hg_ez",
+        "mp049_heb3",
+        "is185_eph2"
+      ]
+    },
+    "related_claims": [
+      "MP-008",
+      "MP-049",
+      "MP-152",
+      "MP-154",
+      "MP-317",
+      "MP-320",
+      "MP-321"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-323",

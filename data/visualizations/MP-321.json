@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-321",
+  "figures": [
+    {
+      "id": "mp321-zechariah-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Which clues identify the servant?",
+      "caption": "Keep the title and the task together when comparing the candidates.",
+      "description": "Haggai names Zerubbabel as servant. Zechariah assigns him and the Branch closely related building tasks. John describes another kind of work.",
+      "source_ids": [
+        "z3_text",
+        "hg_text",
+        "z4_base",
+        "z6_text",
+        "ps69b_jn17"
+      ],
+      "columns": [
+        "Passage",
+        "Who appears?",
+        "What is said?"
+      ],
+      "rows": [
+        [
+          "Zechariah 3:8",
+          "The Branch",
+          "God will bring this servant."
+        ],
+        [
+          "Haggai 2:23",
+          "Zerubbabel",
+          "God calls the governor his servant."
+        ],
+        [
+          "Zechariah 4:9",
+          "Zerubbabel",
+          "He laid the foundation and will finish the house."
+        ],
+        [
+          "Zechariah 6:12–13",
+          "The Branch",
+          "He will build the temple and rule."
+        ],
+        [
+          "John 17:4–8",
+          "Jesus",
+          "He has made the Father known and given his words to the disciples."
+        ]
+      ]
+    }
+  ]
+}
