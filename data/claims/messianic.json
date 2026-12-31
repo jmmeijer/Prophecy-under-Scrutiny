@@ -55321,8 +55321,8 @@
     "id": "MP-307",
     "source_group": "messianic",
     "source_number": 307,
-    "title": "Public presentation of the Messiah",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Public presentation of the Messiah.",
+    "title": "Does Daniel date Jesus’ public entry into Jerusalem?",
+    "source_claim_summary": "The catalogue describes an announcement and cites the crowd greeting Jesus in John 12:12–13. The entry is therefore the event tested here. A separate article on the same site applies a precise chronology to the crucifixion.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -55336,16 +55336,215 @@
         "url": "https://www.biblegateway.com/passage/?search=John+12%3A12-13&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "temporal_selection_bias",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The explanation anticipates restoration and the appearance of an anointed ruler on a stated sequence of periods.",
+            "source_ids": [
+              "d9_text",
+              "d9_h"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Even a composition during the Antiochene crisis predates the proposed event in John. That does not establish priority over every proposed Persian or Hellenistic event.",
+            "source_ids": [
+              "d9_us",
+              "pass_j12"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The city and an anointed leader constrain the reading. The grouping and starting word are disputed, and a public procession is unspecified.",
+            "source_ids": [
+              "d9_h",
+              "d925_pierce",
+              "d925_tanner"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "Once a model fixes its dates, unit and counting rule, the interval can be checked against its own prediction.",
+            "source_ids": [
+              "d925_and",
+              "d925_day",
+              "d925_jul"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John and Mark attest a welcome. The exact civil day, the crowd’s words and the independence of the accounts remain uncertain.",
+            "source_ids": [
+              "pass_j12",
+              "pass_mk11",
+              "pass_chron"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "No cited passage anchors both endpoints. A consistent Julian count also fails to reproduce the proposed exact intervals.",
+            "source_ids": [
+              "d925_neh",
+              "d925_and",
+              "d925_day",
+              "d925_jul",
+              "pass_j12"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "An independently fixed day would be highly distinctive. The broader expectation of an anointed leader is compatible with several candidates.",
+            "source_ids": [
+              "i43x_h45",
+              "d9_us",
+              "d925_cam"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John identifies scriptural influences on the interpretation of the entry. Direct construction from Daniel’s timetable is not established.",
+            "source_ids": [
+              "pass_j12",
+              "ps7217_ps118",
+              "messiah_zechariah"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The proposed starts, calendar conventions and endpoints vary. MP-158 and MP-324 also draw on the welcome tradition. Repetition adds no independent date.",
+            "source_ids": [
+              "messianic",
+              "d925_ez",
+              "d925_and",
+              "d925_day",
+              "d925_site"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Daniel 9",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%209&version=NRSVUE"
+        },
+        {
+          "reference": "Jeremiah 29",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah%2029&version=NRSVUE"
+        },
+        {
+          "reference": "Jeremiah 31",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah%2031&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 45",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2045&version=NRSVUE"
+        },
+        {
+          "reference": "Ezra 1",
+          "url": "https://www.biblegateway.com/passage/?search=Ezra%201&version=NRSVUE"
+        },
+        {
+          "reference": "Ezra 7",
+          "url": "https://www.biblegateway.com/passage/?search=Ezra%207&version=NRSVUE"
+        },
+        {
+          "reference": "Nehemiah 2",
+          "url": "https://www.biblegateway.com/passage/?search=Nehemiah%202&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 118",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20118&version=NRSVUE"
+        },
+        {
+          "reference": "Zechariah 9",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%209&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 11",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2011&version=NRSVUE"
+        },
+        {
+          "reference": "John 12",
+          "url": "https://www.biblegateway.com/passage/?search=John%2012&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 11",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation%2011&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The crowd in John welcomes Jesus as Israel’s king. Daniel measures time from a word about restoring Jerusalem to an anointed ruler. To predict this particular welcome, the interval must end at the entry. A date for a baptism or an execution would answer a different question.",
+      "literary_historical_context": "Daniel begins by reading Jeremiah’s seventy years and praying for a ruined city. In 9:23 a word goes out as he begins to pray. Verse 25 again speaks of a word going out. The Hebrew dābār can therefore refer to a divine message. Jeremiah 29:10 promises return, and 31:38–40 explicitly describes rebuilding. A royal authorization is another serious possibility. Of the Persian texts usually proposed, Nehemiah 2 most directly describes a request to rebuild the city itself.",
+      "original_language": "The Hebrew māšîaḥ nāgîd has no definite article. An anointed ruler is a natural rendering. Isaiah 45:1 applies anointing language to Cyrus. The wording allows a messianic reading but cannot identify Jesus by itself. A major Masoretic pause (ʾatnāḥ) follows seven weeks. With that division, the ruler comes after seven and the sixty-two concern the rebuilt city. The NRSVUE follows this reading. The KJV joins the two periods before the ruler appears. The difference involves the grouping of the same words.",
+      "interpretation": "Pierce stresses the pause. Tanner replies that the accent signs are later than the consonants, that Theodotion supports joining the periods and that the first seven can mark a rebuilding phase. The distinction between seven and sixty-two therefore matters on either reading. Verse 26 locates a cutting off after the sixty-two. It leaves open whether the anointed figures are the same person. Even if they are, the word after gives no day for the death.\n\nThe split reading also faces a real numerical difficulty. In the Cambridge commentary’s reconstruction, a restoration promise around 587 BCE leads roughly 49 years to Cyrus in 538 BCE. The following interval to the death of the high priest Onias III in 171 BCE is 367 years. Sixty-two sevens require 434, a shortfall of 67 years. A schematic interpretation can accommodate approximate periods, but it gives up exact chronological confirmation.",
+      "empirical_verification": "John 12:1 places Jesus in Bethany six days before Passover. The welcome follows the next day (12:12). Mark 11 also reports a public welcome. The acclamation draws on Psalm 118:26, and the donkey scene invokes Zechariah 9:9. John 12:16 explicitly describes the disciples’ later recollection of Scripture. John supplies no absolute year or count from a Persian decree. Helen Bond argues that even the precise date of the crucifixion is unrecoverable. One need not accept her full argument to see that this passage cannot independently fix the civil date of the entry.",
+      "logical_analysis": "Combining the periods gives 69 × 7 = 483 years. From 445 BCE, 483 ordinary years reach 39 CE, allowing for no year zero. The proposed entry in 32 CE depends on changing the unit to 360 days. The resulting 173,880 days are about 476 solar years plus 25 days. A mean solar year and the actual sequence of Julian calendar dates are different measures.\n\nFor a reproducible check, keep the published date labels and extend the Julian calendar backwards. Both pairs span 476 anniversaries, including 119 leap days. That gives 476 × 365 + 119 = 173,859 days before the extra days in March or April. Anderson counts both endpoints but adds only 116 leap days. Tanner’s presentation of Hoehner converts through a mean solar year. The table shows what happens under one consistent rule. This checks the arithmetic conditional on those dates. It does not reconstruct the ancient lunar months.",
+      "counterargument": "The Roman-period case has genuine strengths. Nehemiah seeks permission for city works, a royal welcome suits the title, and the 42 months and 1,260 days in Revelation 11:2–3 offer a precedent for schematic 30-day months. But Daniel 9:25 does not prescribe that convention for 483 years. Nehemiah 2:1 gives Nisan and the king’s twentieth year without a day. Tanner acknowledges that Nisan 1 is assumed. Moving the start by a few days could remove a numerical discrepancy while leaving the new date without independent support.\n\nThe catalogue’s own row offers no calculation. Its publisher separately starts around 445 BCE, uses 360-day years and claims precision for the crucifixion. Anderson and Hoehner target the entry. The Biblical Research Institute instead starts in 457 BCE and identifies 27 CE with Jesus’ baptism. These are distinct proposals. Their endpoints cannot be exchanged after doing the arithmetic.",
+      "conclusion": "Daniel anticipates an anointed ruler. The Gospels attest a royal welcome, but Daniel gives no criterion that singles out that welcome as the endpoint. Neither the Hebrew grouping nor the surviving dates establish the proposed match. The failure of an exact calculation does not disprove the entry itself.",
+      "key_findings": [
+        "The placement of the pause changes which interval ends at the ruler.",
+        "Nehemiah gives a month without a day. John gives a festival sequence without an absolute year.",
+        "The split chronology and both exact entry calculations face numerical difficulties."
+      ],
+      "open_questions": [
+        "What independent evidence fixes both the day of the authorization and the public entry as the event ending the count?"
+      ],
+      "source_ids": [
+        "messianic",
+        "d925_kj",
+        "d925_jer",
+        "jer31_n",
+        "d925_ez1",
+        "d925_ez7",
+        "d9_tan",
+        "broadcast_rev11",
+        "d9_text",
+        "d9_h",
+        "d9_us",
+        "pass_j12",
+        "d925_pierce",
+        "d925_tanner",
+        "d925_and",
+        "d925_day",
+        "d925_jul",
+        "pass_mk11",
+        "pass_chron",
+        "d925_neh",
+        "i43x_h45",
+        "d925_cam",
+        "ps7217_ps118",
+        "messiah_zechariah",
+        "d925_ez",
+        "d925_site"
+      ]
+    },
+    "related_claims": [
+      "MP-050",
+      "MP-158",
+      "MP-304",
+      "MP-305",
+      "MP-306",
+      "MP-308",
+      "MP-309",
+      "MP-310",
+      "MP-323",
+      "MP-324"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-308",
