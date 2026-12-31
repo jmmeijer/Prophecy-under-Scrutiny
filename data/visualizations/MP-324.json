@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-324",
+  "figures": [
+    {
+      "id": "mp324-zechariah-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "What does the crowd actually say?",
+      "caption": "The accounts share a blessing associated with Psalm 118:26. Compare the royal language each adds.",
+      "description": "Mark speaks of a kingdom, Matthew of David’s son, Luke of a king and John of the king of Israel.",
+      "source_ids": [
+        "ps69_mark11",
+        "ps118_mt",
+        "ps118_lk19",
+        "ps72_jn12",
+        "ps7217_ps118"
+      ],
+      "columns": [
+        "Account",
+        "Royal wording",
+        "Who speaks?"
+      ],
+      "rows": [
+        [
+          "Mark 11:9–10",
+          "David’s coming kingdom",
+          "People ahead and behind"
+        ],
+        [
+          "Matthew 21:9–11",
+          "Son of David, then prophet",
+          "Procession responding to the city"
+        ],
+        [
+          "Luke 19:37–38",
+          "The king",
+          "The multitude of disciples"
+        ],
+        [
+          "John 12:12–13",
+          "King of Israel",
+          "Festival crowd coming out to meet him"
+        ]
+      ]
+    }
+  ]
+}

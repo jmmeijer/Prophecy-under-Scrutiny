@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-323",
+  "figures": [
+    {
+      "id": "mp323-zechariah-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "How six entries draw on one royal portrait",
+      "caption": "The first, second and last entries use the Jerusalem procession. The other citations concern different settings.",
+      "description": "Six catalogue rows draw on one verse. Three share one event and three use sayings about Jesus elsewhere.",
+      "source_ids": [
+        "messianic",
+        "ps118_mt",
+        "ps72_jn12",
+        "i2_j5",
+        "ps118_lk19",
+        "i42_gent"
+      ],
+      "columns": [
+        "Entry",
+        "Claim",
+        "Evidence cited"
+      ],
+      "rows": [
+        [
+          "MP-323",
+          "Joy",
+          "Matthew 21 · cheering crowd"
+        ],
+        [
+          "MP-324",
+          "Kingship",
+          "John 12 · royal greeting"
+        ],
+        [
+          "MP-325",
+          "Justice",
+          "John 5 · authority to judge"
+        ],
+        [
+          "MP-326",
+          "Salvation",
+          "Luke 19 · Zacchaeus in Jericho"
+        ],
+        [
+          "MP-327",
+          "Humility",
+          "Matthew 11 · invitation to learners"
+        ],
+        [
+          "MP-328",
+          "Donkey",
+          "Matthew 21 · mount and procession"
+        ]
+      ]
+    }
+  ]
+}

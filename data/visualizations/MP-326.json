@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-326",
+  "figures": [
+    {
+      "id": "mp326-zechariah-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Who saves whom?",
+      "caption": "The grammatical role of the king changes across readings. Luke also supplies a particular object of rescue.",
+      "description": "A comparison of the Hebrew form, the Greek translation and Luke’s mission saying.",
+      "source_ids": [
+        "z9_he",
+        "z9_net",
+        "z9_gr",
+        "z9_lk"
+      ],
+      "columns": [
+        "Text",
+        "Form",
+        "Role in the rescue"
+      ],
+      "rows": [
+        [
+          "Zechariah 9:9 · Hebrew",
+          "nôšaʿ",
+          "King receives deliverance on the passive reading"
+        ],
+        [
+          "Zechariah 9:9 · Greek",
+          "sōzōn",
+          "King acts to save"
+        ],
+        [
+          "Luke 19:10",
+          "sōsai",
+          "Son of Man seeks and saves the lost"
+        ]
+      ]
+    }
+  ]
+}
