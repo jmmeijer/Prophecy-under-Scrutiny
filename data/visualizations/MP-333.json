@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-333",
+  "figures": [
+    {
+      "id": "mp333-shepherd-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Who is present in the two scenes?",
+      "caption": "The disputed wording recurs when the first staff breaks. Reading verse 11 alongside verse 7 changes the case for a remnant.",
+      "description": "Two readings of Zechariah compared with the people in Matthew’s account.",
+      "source_ids": [
+        "z11_net",
+        "z11_kj",
+        "z11_text",
+        "mp155_mt"
+      ],
+      "columns": [
+        "Reading",
+        "Who appears?",
+        "What is established?"
+      ],
+      "rows": [
+        [
+          "KJV · 11:7, 11",
+          "Poor of the flock",
+          "Observers recognize God’s word"
+        ],
+        [
+          "NRSVUE · 11:7, 11",
+          "Sheep merchants",
+          "Dealers recognize God’s word"
+        ],
+        [
+          "Matthew 9:35–38",
+          "Distressed crowds",
+          "Jesus feels compassion and addresses disciples"
+        ]
+      ]
+    }
+  ]
+}

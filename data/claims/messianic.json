@@ -60200,8 +60200,8 @@
     "id": "MP-333",
     "source_group": "messianic",
     "source_number": 333,
-    "title": "Jesus ministers to the poor and faithful minority",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus ministers to the poor and faithful minority.",
+    "title": "Does the flock represent a believing remnant?",
+    "source_claim_summary": "The catalogue identifies the poor of Zechariah 11:7 with a faithful minority served by Jesus in Matthew 9:35–36.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -60215,23 +60215,153 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+9%3A35-36&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The speaker carries out a commission. Reading it as a preview of Jesus depends on the interpretation of the whole drama.",
+            "source_ids": [
+              "z11_text",
+              "z11_const",
+              "z11_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Twelve predates Matthew, though the relevant wording is disputed.",
+            "source_ids": [
+              "jon_date",
+              "z11_net"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Even the reading about affliction identifies vulnerability without specifying belief or a future teacher.",
+            "source_ids": [
+              "z11_h7",
+              "z11_kj"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "No independent criterion identifies which members of the crowds belong to the proposed remnant.",
+            "source_ids": [
+              "mp155_mt",
+              "messianic"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew reports compassionate care for crowds without establishing the narrower identity claimed for its recipients.",
+            "source_ids": [
+              "mp155_mt"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The neglected sheep make a meaningful parallel. The cited verses never describe a faithful minority.",
+            "source_ids": [
+              "mp155_mt",
+              "z11_text"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Concern for neglected sheep is already a familiar image in prophetic criticism of leadership.",
+            "source_ids": [
+              "ps23_ezek34"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew uses familiar shepherd language without identifying Zechariah as its source here.",
+            "source_ids": [
+              "mp155_mt",
+              "ps23_ezek34"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-155 already draws on this episode. The catalogue adds a characterization of the recipients that Matthew does not supply.",
+            "source_ids": [
+              "messianic",
+              "mp155_mt"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2011&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 9:35-38",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%209%3A35-38&version=NRSVUE"
+        },
+        {
+          "reference": "Ezekiel 34:1-10",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel%2034%3A1-10&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew describes Jesus travelling through towns and villages, teaching and healing. He feels compassion for crowds who resemble sheep left without a shepherd. The catalogue adds that these people are a believing remnant.",
+      "literary_historical_context": "Zechariah’s speaker takes charge of animals already marked for slaughter. The preceding scene features buyers, sellers and neglectful shepherds. The two staffs introduced in verse 7 will be broken in verses 10 and 14. The shepherd’s care is one stage in a story of collapsing protection and unity.",
+      "original_language": "The Masoretic reading separates lākēn and ʿaniyyê. The KJV addresses the poor of the flock and the NET emphasizes their affliction. A different division of the consonants, associated with the Greek tradition, yields a reference to dealers. Thomas Finley argues that the trading scene favors that reading. The NET notes defend the traditional division.",
+      "interpretation": "On the first reading, hardship describes the sheep. On the second, the disputed words identify the merchants on whose behalf the flock is tended. Neither expression itself denotes believers.",
+      "empirical_verification": "Matthew distinguishes the crowds from the disciples who hear the appeal for more workers in verses 37–38. He gives no count of believers among those helped. A distressed crowd could include faithful people without being defined by that trait.",
+      "logical_analysis": "MP-155 uses the same scene to illustrate compassion. That quality concerns the person giving care. It tells us little about the convictions of those receiving it.",
+      "counterargument": "The strongest case for a remnant comes from verse 11. In the KJV the poor who watch the shepherd recognize the Lord’s word. That response can suggest a receptive group. The competing reading makes the observers merchants, and even the traditional reading leaves the link to Matthew’s crowds unproved.",
+      "conclusion": "The compassion parallel survives the translation dispute. Identification of Matthew’s crowds as the faithful minority of Zechariah remains unestablished.",
+      "key_findings": [
+        "The Hebrew division affects who appears in the scene.",
+        "Verse 11 gives the remnant reading its strongest support.",
+        "Matthew describes distress without specifying belief."
+      ],
+      "open_questions": [
+        "What identifies the recipients of care in Matthew 9 with the observers of the broken staff in Zechariah 11:11?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z11_text",
+        "z11_net",
+        "z11_shep",
+        "jon_date",
+        "z11_const",
+        "z11_h7",
+        "z11_kj",
+        "mp155_mt",
+        "ps23_ezek34",
+        "z11_finley",
+        "z11_clark"
+      ]
+    },
+    "related_claims": [
+      "MP-155",
+      "MP-298",
+      "MP-330",
+      "MP-334"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-334",
     "source_group": "messianic",
     "source_number": 334,
-    "title": "Jesus rejects those who refuse belief",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus rejects those who refuse belief.",
+    "title": "Does unbelief cause the shepherd to dismiss three leaders?",
+    "source_claim_summary": "The catalogue reads the shepherd’s response in Zechariah 11:8 as rejection forced by unbelief and cites Jesus’ warning in Matthew 23:33.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -60245,23 +60375,155 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+23%3A33&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "causal_attribution_not_established",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The enacted removal has both historical and prospective interpretations. Its identification with Jesus is disputed.",
+            "source_ids": [
+              "z11_net",
+              "z11_const"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Twelve predates the Gospel accounts.",
+            "source_ids": [
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Three shepherds and one month give concrete limits. Their identities and the reason for removal remain unclear.",
+            "source_ids": [
+              "z11_h8",
+              "z11_clark"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A literal reading can be tested by looking for three removals within one month.",
+            "source_ids": [
+              "z11_text"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew records a denunciation. No corresponding dismissal of three leaders is documented there.",
+            "source_ids": [
+              "ps118_mt23"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "A warning about judgment establishes neither removal in a month nor unbelief as its necessary cause.",
+            "source_ids": [
+              "ps118_mt23",
+              "z11_h8"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Conflict with leaders already criticized throughout Matthew 23 is unsurprising.",
+            "source_ids": [
+              "ps118_mt23",
+              "z11_carey"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew gives no explicit citation tying the warning to the removal in Zechariah.",
+            "source_ids": [
+              "ps118_mt23",
+              "z11_text"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-334 and MP-335 split one conflict into two entries while leaving its numerical and temporal details untested.",
+            "source_ids": [
+              "messianic",
+              "z11_text"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2011&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 23:29-39",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2023%3A29-39&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 16:21",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2016%3A21&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 9:22",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%209%3A22&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Zechariah’s speaker removes three shepherds in one month. The catalogue focuses instead on why the speaker rejects others. Matthew 23:33 asks how the people Jesus addresses can escape judgment.",
+      "literary_historical_context": "The scene falls between taking charge of the flock and giving up its care. The NET notes suggest several possible successions of kings and take the month as a short period. Constable favors three groups of leaders in Jesus’ day. The difference concerns both the historical setting and what counts as a shepherd.",
+      "original_language": "The verb from kḥd describes removal or destruction. The speaker then describes his patience running out and the other party’s aversion. David J. Clark observes that Hebrew has no explicit causal conjunction before the second statement. Explaining the removal by hostility is plausible. Identifying the cause specifically as unbelief adds a further step.",
+      "interpretation": "Matthew 23:29–36 concerns complicity in violence against messengers. Verse 34 even presents Jesus sending more messengers to the people he has just denounced. A warning of judgment can coexist with continued outreach.",
+      "empirical_verification": "The strongest proposed trio appears outside the catalogue citation. Matthew 16:21 and Luke 9:22 name elders, chief priests and scribes. In those passages the leaders act against Jesus. Neither account describes Jesus removing the three groups within a month.",
+      "logical_analysis": "A literal month makes the correspondence vulnerable to evidence. A symbolic month can convey sudden upheaval, but then a suggested passion-week setting cannot also count as a precise chronological success. The same choice arises between three individuals and three classes.",
+      "counterargument": "On a messianic reading Jesus might invalidate leaders’ authority by publicly exposing their failure. Constable reports a proposal connecting the month with the period before the crucifixion. That reading needs a reason to count denunciation as removal and a basis for fixing its beginning and end. Matthew 23:33 supplies neither.",
+      "conclusion": "Matthew depicts a severe warning. The catalogue has not shown that unbelief compelled Jesus to remove three shepherds in a month.",
+      "key_findings": [
+        "The text gives a number and a time span.",
+        "The proposed trio appears in accounts of Jesus’ own rejection.",
+        "The warning does not specify unbelief as the cause of dismissal."
+      ],
+      "open_questions": [
+        "What event marks the removal of each proposed shepherd, and how can the interval be dated?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z11_text",
+        "z11_net",
+        "z11_shep",
+        "jon_date",
+        "z11_const",
+        "z11_h8",
+        "z11_clark",
+        "ps118_mt23",
+        "z11_carey",
+        "z11_lk9",
+        "i28_m"
+      ]
+    },
+    "related_claims": [
+      "MP-330",
+      "MP-333",
+      "MP-335",
+      "MP-336"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-335",
     "source_group": "messianic",
     "source_number": 335,
-    "title": "Jesus treated with contempt",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus treated with contempt.",
+    "title": "Who despises the shepherd in Zechariah 11:8?",
+    "source_claim_summary": "The catalogue links hostility toward the shepherd to the chief priests and elders persuading a crowd to seek Jesus’ death in Matthew 27:20.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -60275,23 +60537,155 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A20&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "non_distinctive_prediction",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "Mutual hostility belongs to an enacted conflict whose historical reference remains contested.",
+            "source_ids": [
+              "z11_shep",
+              "z11_net",
+              "z11_const"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Twelve predates Matthew.",
+            "source_ids": [
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue isolates a common reaction while leaving the hostile party unidentified.",
+            "source_ids": [
+              "messianic",
+              "z11_clark"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Open mockery is observable. Identifying the people involved with an ambiguous pronoun is harder to test.",
+            "source_ids": [
+              "ps69b_mt27",
+              "z11_h8"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew describes active opposition and later mockery. Verse 20 supplies no independent access to the participants’ motives.",
+            "source_ids": [
+              "ps69b_mt27"
+            ]
+          },
+          "F2": {
+            "status": "satisfied",
+            "reason": "The wider scene explicitly portrays contempt, satisfying the narrow description of Jesus as despised.",
+            "source_ids": [
+              "ps69b_mt27",
+              "z11_text"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Hostility toward someone whose death opponents are seeking is readily explicable within the trial narrative.",
+            "source_ids": [
+              "ps69b_mt27"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew gives no explicit citation of verse 8 here. The broad resemblance establishes little about transmission.",
+            "source_ids": [
+              "ps69b_mt27",
+              "z11_text"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-334 counts the other side of the same exchange. Reciprocal hostility should be evaluated together.",
+            "source_ids": [
+              "messianic",
+              "z11_h8"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2011&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27:15-26",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2027%3A15-26&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27:39-44",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2027%3A39-44&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 9:22",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%209%3A22&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue reduces this part of verse 8 to one word, despised. There is ample hostility in Matthew’s passion account. The harder question is whether the same parties stand on opposite sides in both passages.",
+      "literary_historical_context": "Zechariah moves quickly from the removal of three shepherds to mutual aversion and then abandonment of the flock. If the hostile people are the shepherds, their reaction may help explain their dismissal. If they are the sheep, their reaction helps explain the decision to stop tending them.",
+      "original_language": "The two Hebrew clauses pair the speaker’s impatience with the aversion of the other party. Clark notes that the masculine plural suffixes most naturally point to the nearby shepherds. A flock reading looks ahead to verse 9 despite the change in grammatical gender. On the merchant reading of verse 7, Clark also considers the dealers as possible participants.",
+      "interpretation": "Matthew distinguishes the chief priests and elders who persuade, the crowds who make the request and Pilate who decides the outcome. Selecting the leaders as shepherds or the crowd as sheep can produce different versions of the comparison. The interpretation needs to identify the relevant group before claiming a match.",
+      "empirical_verification": "Verse 20 describes conduct aimed at securing Jesus’ death. Matthew 27:41–43 gives stronger evidence for the narrow claim because the chief priests, scribes and elders openly ridicule Jesus. That later scene is worth including even though the catalogue does not cite it.",
+      "logical_analysis": "The reciprocal pattern matters. The catalogue uses a warning to scribes and Pharisees in chapter 23 for the shepherd’s response and a different scene involving chief priests, elders and a crowd in chapter 27 for the other response. It has not established that these are two sides of one encounter.",
+      "counterargument": "A defender can point to the three categories of mockers in Matthew 27:41, matching the categories in Luke 9:22. This makes the leadership reading more concrete. The mockers are still active in the narrative, and their presence does not establish when or how Jesus removed them.",
+      "conclusion": "Partial correspondence on contempt. Matthew makes mockery explicit. The identities, reciprocal action and timing that would connect this episode specifically to Zechariah’s shepherd remain unestablished.",
+      "key_findings": [
+        "The Hebrew permits debate over who reacts.",
+        "Matthew 27:41 is more direct evidence for contempt than verse 20.",
+        "The two entries divide one reciprocal conflict."
+      ],
+      "open_questions": [
+        "Which reading of the Hebrew identifies the opponents before comparison with Matthew?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z11_text",
+        "z11_net",
+        "z11_shep",
+        "jon_date",
+        "z11_const",
+        "z11_clark",
+        "ps69b_mt27",
+        "z11_h8",
+        "z11_lk9",
+        "ps118_mt23"
+      ]
+    },
+    "related_claims": [
+      "MP-233",
+      "MP-332",
+      "MP-334",
+      "MP-336"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-336",
     "source_group": "messianic",
     "source_number": 336,
-    "title": "Jesus withdraws ministry from those rejecting him",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus withdraws ministry from those rejecting him.",
+    "title": "Did Jesus stop ministering to those who rejected him?",
+    "source_claim_summary": "The catalogue equates the end of shepherding in Zechariah 11:9 with Jesus’ explanation of why he uses parables in Matthew 13:10–11.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -60305,16 +60699,159 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+13%3A10-11&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The refusal ends a stage of the shepherd drama. Its application to a later ministry depends on a typological reading.",
+            "source_ids": [
+              "z11_text",
+              "z11_net",
+              "z11_const"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Zechariah predates the Gospel.",
+            "source_ids": [
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The end of care is concrete within the scene. The verse does not specify instruction by parables.",
+            "source_ids": [
+              "z11_h9",
+              "z11_text"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "Continued care for the proposed audience counts against a claim of cessation.",
+            "source_ids": [
+              "ps78_mt13",
+              "z11_text"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Matthew explicitly contrasts public parables with private explanations. The teaching practice under discussion is clear in the narrative.",
+            "source_ids": [
+              "ps78_mt13"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The crowds continue to receive teaching. Withholding an explanation falls short of abandoning a flock to destruction.",
+            "source_ids": [
+              "ps78_mt13",
+              "z11_h9"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An inner group receiving more explanation than a public audience requires no distinctive prediction.",
+            "source_ids": [
+              "ps78_mt13"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Matthew interprets the audience’s response through Isaiah and supplies a second fulfilment formula for parables. These interpretive links cannot independently establish a Zechariah fulfilment.",
+            "source_ids": [
+              "ps78_mt13",
+              "i6_text"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-134 and MP-171 already address the parables and audience understanding. A stronger claim of cessation needs additional evidence.",
+            "source_ids": [
+              "messianic",
+              "ps78_mt13"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2011&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 13:1-17",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2013%3A1-17&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 13:31-36",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2013%3A31-36&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 13:53-58",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2013%3A53-58&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 14:13-21",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2014%3A13-21&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 6:9-10",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%206%3A9-10&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The disciples ask why Jesus speaks to the crowds in parables. His answer distinguishes who receives understanding of the kingdom. The question itself presupposes that Jesus is speaking to these people.",
+      "literary_historical_context": "Zechariah’s shepherd responds to a broken relationship by leaving the flock exposed to death, destruction and mutual violence. He then breaks the staff called Favor. These consequences indicate the scale of the withdrawal.",
+      "original_language": "The Hebrew verb from rʿh resumes the task undertaken in verse 7, now negated. The shepherd will no longer tend the flock. Matthew 13:11 instead contrasts what has been given to the disciples to know with what others have not been given. The object withheld is knowledge of the kingdom’s mysteries.",
+      "interpretation": "Matthew gives his own scriptural interpretation. Verses 14–15 invoke Isaiah 6 to explain failed understanding. Verses 34–35 connect the use of parables to another scriptural passage examined in MP-134. Neither identifies the cessation of shepherding as the reason for using parables.",
+      "empirical_verification": "In verses 31–34 Jesus continues addressing the crowds. Verse 36 distinguishes the later private explanation. In chapter 14 he heals and feeds a crowd. We cannot assume the same individuals attended both scenes, so the continued teaching within chapter 13 is the stronger test.",
+      "logical_analysis": "The proposed sequence also reverses the order of the catalogue’s Gospel examples. The parable discourse in Matthew 13 precedes the denunciation in chapter 23 and the trial in chapter 27. Those later episodes cannot themselves explain the earlier teaching decision.",
+      "counterargument": "A more plausible comparison comes at 13:58, where Matthew directly connects local unbelief to fewer deeds of power. The verse concerns one town and a reduction in miracles. A narrower claim about restricted access or judgment through parables has support, but neither establishes that all ministry to the people concerned ceased.",
+      "conclusion": "Matthew depicts selective explanation and continued public teaching. The cited passage fails to demonstrate the cessation of care described in Zechariah 11:9.",
+      "key_findings": [
+        "The question concerns how Jesus teaches.",
+        "Matthew explicitly appeals to Isaiah for the failure to understand.",
+        "The proposed withdrawal precedes the other cited conflicts in Matthew."
+      ],
+      "open_questions": [
+        "What evidence shows that Jesus stopped caring for the same people who heard these parables?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z11_text",
+        "z11_net",
+        "z11_shep",
+        "jon_date",
+        "z11_const",
+        "z11_h9",
+        "ps78_mt13",
+        "i6_text",
+        "ps118_mt23",
+        "ps69b_mt27",
+        "z11_mt14",
+        "mp155_mt"
+      ]
+    },
+    "related_claims": [
+      "MP-134",
+      "MP-171",
+      "MP-334",
+      "MP-335",
+      "MP-337"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-337",
