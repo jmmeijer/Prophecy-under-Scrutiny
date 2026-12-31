@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-343",
+  "figures": [
+    {
+      "id": "mp343-piercing-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "How much of the scene does John describe?",
+      "caption": "The spear wound is the clearest point of contact. The city’s rescue and the families’ grief are also part of the oracle.",
+      "description": "Four parts of Zechariah’s vision compared with the report of Jesus’ death.",
+      "source_ids": [
+        "z12_text",
+        "z12_clean",
+        "ps22_john19",
+        "ps22_luke23"
+      ],
+      "columns": [
+        "Zechariah",
+        "Promised scene",
+        "Gospel comparison"
+      ],
+      "rows": [
+        [
+          "12:2–9",
+          "Jerusalem defended against nations",
+          "John 19 reports a Roman execution."
+        ],
+        [
+          "12:10",
+          "People look toward the pierced figure",
+          "A soldier wounds Jesus after death. John cites the verse."
+        ],
+        [
+          "12:11–14",
+          "Households mourn separately",
+          "Luke 23:48 reports distressed spectators without naming these families."
+        ],
+        [
+          "13:1",
+          "Cleansing for David’s house and Jerusalem",
+          "John reports blood and water. He does not describe the city’s cleansing."
+        ]
+      ]
+    }
+  ]
+}
