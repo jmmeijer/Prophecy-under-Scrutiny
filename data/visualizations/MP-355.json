@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-355",
+  "figures": [
+    {
+      "id": "mp355-elijah-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "What does each text say about Elijah?",
+      "caption": "The distinction between personal identity and a prophetic role can reconcile the accounts. Luke makes the role explicit.",
+      "description": "Malachi’s promise compared with the descriptions of John in Matthew, John and Luke.",
+      "source_ids": [
+        "mal4_all",
+        "i50x_m11",
+        "mal4_mt17",
+        "mp055_john_elijah",
+        "ps89roy_lk"
+      ],
+      "columns": [
+        "Passage",
+        "Speaker",
+        "Claim"
+      ],
+      "rows": [
+        [
+          "Malachi 4:5",
+          "The Lord",
+          "Elijah will precede the day of the Lord."
+        ],
+        [
+          "Matthew 11:14",
+          "Jesus",
+          "John is the expected Elijah, if the hearers accept it."
+        ],
+        [
+          "Matthew 17:11–13",
+          "Jesus and the disciples",
+          "Elijah has come unrecognized. The disciples understand this as John."
+        ],
+        [
+          "John 1:21",
+          "John the Baptist",
+          "He denies being Elijah."
+        ],
+        [
+          "Luke 1:17",
+          "Gabriel",
+          "John will act in Elijah’s spirit and power."
+        ]
+      ]
+    }
+  ]
+}
