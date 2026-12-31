@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-320",
+  "figures": [
+    {
+      "id": "mp320-haggai-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Where do the family lists agree?",
+      "caption": "Read from older to younger. Luke’s order is reversed here. Salathiel and Shealtiel represent the same name. These are reported links, not verified paternity.",
+      "description": "Matthew and Luke agree on Shealtiel and Zerubbabel. Their surrounding names differ. The Hebrew and Greek texts of Chronicles also differ on Zerubbabel’s father.",
+      "source_ids": [
+        "i7_mt",
+        "i11_lk",
+        "hg_chr",
+        "hg_chrg",
+        "hg_text",
+        "dc_haggai_study"
+      ],
+      "columns": [
+        "Source",
+        "Line leading to Zerubbabel",
+        "Next name or role"
+      ],
+      "rows": [
+        [
+          "Haggai 2:23",
+          "Shealtiel → Zerubbabel",
+          "Zerubbabel is the chosen servant."
+        ],
+        [
+          "1 Chronicles 3:17–19 (NRSVUE)",
+          "Jeconiah → Pedaiah → Zerubbabel",
+          "Meshullam and Hananiah head the list of sons."
+        ],
+        [
+          "1 Chronicles 3:19 (Swete’s Greek)",
+          "Shealtiel → Zerubbabel",
+          "The father’s name agrees with Haggai."
+        ],
+        [
+          "Matthew 1:12–13",
+          "Jechoniah → Salathiel → Zerubbabel",
+          "Abiud"
+        ],
+        [
+          "Luke 3:27",
+          "Neri → Shealtiel → Zerubbabel",
+          "Rhesa"
+        ]
+      ]
+    }
+  ]
+}

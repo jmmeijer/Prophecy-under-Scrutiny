@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-319",
+  "figures": [
+    {
+      "id": "mp319-haggai-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Who receives the promised benefit?",
+      "caption": "The two passages share several themes. Follow the recipient of each promise through the full sentence.",
+      "description": "Haggai focuses on the house and its surroundings. Luke describes what the child means to Simeon, Israel and the nations.",
+      "source_ids": [
+        "hg_text",
+        "ps22_birth_luke",
+        "hg_net",
+        "i49b_tab"
+      ],
+      "columns": [
+        "Theme",
+        "Haggai 2:6–9",
+        "Luke 2:27–32"
+      ],
+      "rows": [
+        [
+          "Arrival",
+          "The nations’ treasure comes.",
+          "Parents bring Jesus into the temple."
+        ],
+        [
+          "Glory",
+          "God fills the house with splendour.",
+          "Simeon speaks of glory for Israel."
+        ],
+        [
+          "Peace",
+          "God grants well-being in this place.",
+          "Simeon can depart in peace."
+        ],
+        [
+          "Nations",
+          "The nations are shaken and their wealth comes.",
+          "The child brings revelation to gentiles."
+        ]
+      ]
+    }
+  ]
+}
