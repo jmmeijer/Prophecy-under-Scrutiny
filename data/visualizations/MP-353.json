@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-353",
+  "figures": [
+    {
+      "id": "mp353-malachi-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Where does the word “new” enter the argument?",
+      "caption": "Jeremiah and the later Christian texts explicitly use new covenant language. The two passages paired by the catalogue do not.",
+      "description": "The covenant and the commission described in each source.",
+      "source_ids": [
+        "mal3_ctx",
+        "hg_mal",
+        "jer31_n",
+        "ps91_luke",
+        "s5312_meal",
+        "pass_heb9"
+      ],
+      "columns": [
+        "Passage",
+        "Subject",
+        "What it says"
+      ],
+      "rows": [
+        [
+          "Malachi 2:4–8",
+          "Levi",
+          "Priests have corrupted their covenant"
+        ],
+        [
+          "Malachi 3:1–4",
+          "Covenant messenger",
+          "Levi’s descendants will again present acceptable offerings"
+        ],
+        [
+          "Jeremiah 31:31",
+          "New covenant",
+          "Promised to Israel and Judah"
+        ],
+        [
+          "Luke 4:43",
+          "Jesus’ mission",
+          "Proclaim God’s kingdom in other towns"
+        ],
+        [
+          "Luke 22:20",
+          "Cup at supper",
+          "Linked to a new covenant in Jesus’ blood"
+        ],
+        [
+          "Hebrews 9:15",
+          "Jesus’ role",
+          "Mediator of a new covenant"
+        ]
+      ]
+    }
+  ]
+}
