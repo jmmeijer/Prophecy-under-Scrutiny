@@ -56314,8 +56314,8 @@
     "id": "MP-312",
     "source_group": "messianic",
     "source_number": 312,
-    "title": "Jesus summoned from Egypt",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus summoned from Egypt.",
+    "title": "Whom did God call out of Egypt?",
+    "source_claim_summary": "The catalogue treats Hosea 11:1 as a prediction that Jesus would be called out of Egypt. It cites Matthew 2:15, where Matthew quotes the second half of the verse.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -56329,16 +56329,176 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A15&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "speculative_identification",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Verse 1 remembers the exodus. Verses 10–11 anticipate the return of dispersed people. Neither announces a future journey by a messianic child.",
+            "source_ids": [
+              "hos11_text",
+              "hos11_beale"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Hosea’s account of Israel’s childhood predates Jesus. The Hebrew singular and the Greek plural preserve the same earlier association of Israel with Egypt.",
+            "source_ids": [
+              "hos11_intro",
+              "hos11_kim"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Egypt is specific. Hosea names Israel as the son and supplies no criterion for selecting a particular child, family or reign.",
+            "source_ids": [
+              "hos11_text",
+              "hos11_one"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Evidence that Jesus never visited Egypt would count against the catalogue’s itinerary. Hosea gives no rule requiring a representative to repeat that journey literally.",
+            "source_ids": [
+              "messianic",
+              "ps72_mt2",
+              "hos11_beale"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew reports the trip. Luke gives a different sequence with no Egyptian episode. These accounts provide no independent confirmation of the trip.",
+            "source_ids": [
+              "ps72_mt2",
+              "ps22_birth_luke"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Matthew’s family leaves Egypt. The future event in Hosea involves people coming home from multiple regions. The family’s movement alone cannot establish that restoration.",
+            "source_ids": [
+              "hos11_text",
+              "ps72_mt2",
+              "hos11_beale"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A childhood flight during Herod’s reign would be a striking detail. Hosea supplies only a familiar national route, with Egypt already prominent in Israel’s history and politics.",
+            "source_ids": [
+              "hos11_intro",
+              "hos11_text",
+              "ps72_mt2"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Matthew explicitly quotes the passage in his account of the trip. The stated connection therefore depends on an author who knew the source.",
+            "source_ids": [
+              "ps72_mt2",
+              "hos11_kim"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The representative reading explains why obedience reverses Israel’s rebellion. It gives no independent basis for requiring geography to repeat literally while allowing conduct and scale to differ.",
+            "source_ids": [
+              "hos11_text",
+              "hos11_beale",
+              "hos11_schaser"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Exodus 4",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus%204&version=NRSVUE"
+        },
+        {
+          "reference": "Numbers 23",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers%2023&version=NRSVUE"
+        },
+        {
+          "reference": "Numbers 24",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers%2024&version=NRSVUE"
+        },
+        {
+          "reference": "Hosea 1",
+          "url": "https://www.biblegateway.com/passage/?search=Hosea%201&version=NRSVUE"
+        },
+        {
+          "reference": "Hosea 3",
+          "url": "https://www.biblegateway.com/passage/?search=Hosea%203&version=NRSVUE"
+        },
+        {
+          "reference": "Hosea 11",
+          "url": "https://www.biblegateway.com/passage/?search=Hosea%2011&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 2",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%202&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 4",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%204&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 2",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%202&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Hosea names the son in the first half of the verse. God remembers loving Israel as a child and calling that son out of Egypt. Matthew quotes the second half when Joseph takes Jesus to safety. The strongest case for connecting the two stories comes at the other end of Hosea’s chapter, where God promises to bring his children home again.",
+      "literary_historical_context": "Hosea spoke to northern Israel as Assyria gained power. His image of a parent teaching Ephraim to walk makes the people’s turn to the Baals especially painful (11:2–4). War follows, yet in verses 8–9 God recoils at abandoning the child. In verses 10–11 the children come home from the west, Egypt and Assyria. The opening memory and closing promise concern the same people. What changes is the direction of time.",
+      "original_language": "Exodus 4:22 already calls the nation God’s firstborn. In Hosea 11:1 the Hebrew לִבְנִי refers to “my son.” Matthew’s Greek ton huion mou preserves that singular, while the Septuagint reads ta tekna autou, “his children.” Seong-Kwang Kim compares these forms on pp. 103–104. The singular has a Hebrew basis. It works for a nation here just as it does in Exodus, so it cannot by itself decide between a collective and an individual.",
+      "interpretation": "Why quote a departure while the family is entering Egypt? Matthew 2:15 takes the reader through the stay until Herod’s death. Verses 19–21 then narrate the departure. G. K. Beale (pp. 705–708) argues that the placement does more than anticipate the return. On his reading, going into Egypt already begins the pattern in Hosea 11:5, completed by coming home in 11:11. The NRSVUE has Israel returning to Egypt in verse 5. Beale defends that disputed reading in his first appendix. Even if verse 5 denies a return to Egypt, verse 11 still names Egypt as a place from which people will come home.",
+      "empirical_verification": "Matthew says the family fled Herod, returned after his death and settled in Nazareth after Joseph learned that Archelaus ruled Judea. Luke 2:22–39 moves from the Jerusalem temple rites to the family’s return to their own town of Nazareth. Fitting Egypt between those events requires an interval Luke never mentions. Luke gives no independent support for the journey, though his silence alone cannot exclude it. Matthew’s explicit use of Hosea shows how he interpreted the trip. It cannot settle whether the trip happened or whether Scripture shaped the telling of an earlier family tradition.",
+      "logical_analysis": "Grant the journey for the sake of argument. A reader starting with Hosea could anticipate a dispersed people coming home. What would lead that reader to expect their future king to make the journey as a child, under the care of his parents, before leading anyone? A leader can represent returning people without having personally retraced their route in infancy. The distinction matters even if every detail of Matthew’s itinerary is historical.",
+      "counterargument": "Beale’s wider case (pp. 700–704, 708–711) gives the representative reading real support. Hosea 1:10–11 brings Judah and Israel together under one head. Hosea 3:5 connects restoration with David their king. Beale also sees a link between the exodus and lion imagery in Numbers 23–24 and Hosea 11:10–11, though he favours God as the roaring lion in Hosea. On his reading Jesus repeats Israel’s journey and succeeds where Israel disobeyed. Verse 2’s idolatry therefore poses no simple refutation. As Nicholas Schaser observes, Jesus can retrace Israel’s path while Israel remains the people he comes to save. The remaining difficulty is specificity. Hosea 1:11 leaves the land unnamed, and 3:5 describes the people seeking their king. Neither says that the king’s childhood return from Egypt will inaugurate their restoration.",
+      "conclusion": "Matthew offers a coherent typological reading. His account presents Jesus as living through part of Israel’s story. Hosea’s own promise of a future homecoming helps explain that reading. The further claim that Hosea predicted Jesus’ childhood itinerary remains unestablished.",
+      "key_findings": [
+        "Hosea names Israel before Matthew’s quotation begins.",
+        "The chapter looks back in verse 1 and forward in verses 10–11.",
+        "Even if the trip occurred, its role as the beginning of Israel’s restoration requires a further interpretation."
+      ],
+      "open_questions": [
+        "What evidence independent of Matthew would show that readers expected the Davidic king himself to return from Egypt as a child?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps72_mt2",
+        "ps22_birth_luke",
+        "balaam_num",
+        "hos11_text",
+        "hos11_intro",
+        "hos11_one",
+        "hos11_king",
+        "hos11_beale",
+        "hos11_kim",
+        "hos11_schaser",
+        "hos11_he",
+        "hos11_ex"
+      ]
+    },
+    "related_claims": [
+      "MP-041",
+      "MP-129",
+      "MP-189",
+      "MP-316"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-313",
