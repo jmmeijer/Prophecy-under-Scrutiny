@@ -61177,8 +61177,8 @@
     "id": "MP-339",
     "source_group": "messianic",
     "source_number": 339,
-    "title": "Payment of thirty silver pieces for Jesus' betrayal",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Payment of thirty silver pieces for Jesus' betrayal.",
+    "title": "Who receives the thirty pieces of silver?",
+    "source_claim_summary": "The catalogue links the shepherd’s pay in Zechariah 11:12–13 to the amount Judas receives for handing Jesus over in Matthew 26:14–15.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -61192,23 +61192,174 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A14-15&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "literary_shaping_of_fulfilment",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The wages belong to a symbolic action. A future repetition as a betrayal requires a further interpretation.",
+            "source_ids": [
+              "z11_text",
+              "z11_const"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Zechariah circulated before the Gospel accounts.",
+            "source_ids": [
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Number and metal are specific. A disciple, a betrayal and a separate victim are absent.",
+            "source_ids": [
+              "z11_h12",
+              "z11_g26"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A different recorded amount would count against the numerical claim. The recipient and purpose can also be compared.",
+            "source_ids": [
+              "z11_text",
+              "ps69b_mt26"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew reports thirty. The parallel accounts corroborate a proposed payment only at a general level.",
+            "source_ids": [
+              "ps69b_mt26",
+              "ps41_mark",
+              "s5312_meal"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The amount agrees, but the shepherd receives his own wages while Judas is paid for handing over Jesus.",
+            "source_ids": [
+              "z11_h12",
+              "ps69b_mt26"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Thirty in silver is unusually concrete. Its distinctiveness as a forecast depends on fixing the transaction beforehand.",
+            "source_ids": [
+              "z11_text",
+              "z11_ex"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The only Gospel specifying the amount explicitly reuses the silver passage. Independent confirmation of the sum is missing.",
+            "source_ids": [
+              "ps69b_mt27",
+              "z11_reception"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue separates the payment, rejection and disposal of the same money. Changing who represents the shepherd makes the comparison flexible.",
+            "source_ids": [
+              "messianic",
+              "ps69b_mt26",
+              "ps69b_mt27"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 11:4-17",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2011%3A4-17&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26:14-16",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2026%3A14-16&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26:47-50",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2026%3A47-50&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27:3-10",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2027%3A3-10&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 14:10-11",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2014%3A10-11&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 22:3-6",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2022%3A3-6&version=NRSVUE"
+        },
+        {
+          "reference": "Exodus 21:28-32",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus%2021%3A28-32&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Both scenes feature a request for payment and an answer of thirty in silver. In Zechariah the shepherd asks what his own work deserves. In Matthew Judas asks what the chief priests will give him to deliver someone else.",
+      "literary_historical_context": "The shepherd has already stopped tending the flock and broken Favor. He gives the people the option of withholding his wages. They weigh out the silver, and the Lord comments on the value they have placed on him. Nobody hires a third party to deliver the shepherd to his enemies.",
+      "original_language": "The Hebrew repeats śekharî, “my wages,” and describes weighing silver. The NRSVUE supplies the unit shekels. Matthew’s triakonta argyria gives a count of thirty silver pieces without naming their denomination. The number and metal agree. Exact purchasing power or coin type cannot be recovered from that agreement.",
+      "interpretation": "The strongest correspondence concerns valuation. Matthew 27:9 looks back on the payment to Judas as a price placed on Jesus. This explains how Jesus can occupy the shepherd’s position as the person valued while Judas takes the shepherd’s place as the person paid. Matthew’s own interpretation makes that distinction intelligible.",
+      "empirical_verification": "Mark 14:10–11 and Luke 22:3–6 both report a promise of money. Neither gives a figure. Among the canonical Gospels only Matthew supplies thirty, and the same author later interprets the silver through Scripture. The other accounts support the general transaction without independently confirming its most distinctive detail.",
+      "logical_analysis": "Exodus 21:32 also specifies thirty shekels when an ox gores an enslaved person. That legal compensation may sharpen the insult a reader hears in Zechariah. It cannot establish a universal market price or turn the shepherd’s wages into a fee for betrayal.",
+      "counterargument": "Constable defends a close fulfilment through the price put on the shepherd. An actual payment could have prompted Matthew to recall the passage. Conversely, the passage could have shaped how Matthew reported the amount. An explicit scriptural connection establishes that Matthew knew the motif, leaving the origin of the figure open.",
+      "conclusion": "Partial correspondence. Thirty and silver are striking shared details. The purpose and recipient change, and the exact sum lacks independent confirmation.",
+      "key_findings": [
+        "The shepherd receives wages. Judas receives a fee for handing Jesus over.",
+        "Matthew connects the fee with Jesus’ valuation.",
+        "Mark and Luke give no amount."
+      ],
+      "open_questions": [
+        "Is there evidence for the amount independent of Matthew’s use of the shepherd passage?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z11_text",
+        "z11_h12",
+        "z11_h13",
+        "z11_const",
+        "z11_reception",
+        "jon_date",
+        "ps69b_mt26",
+        "ps69b_mt27",
+        "ps41_mark",
+        "s5312_meal",
+        "z11_g26",
+        "z11_ex"
+      ]
+    },
+    "related_claims": [
+      "MP-112",
+      "MP-337",
+      "MP-340",
+      "MP-341",
+      "MP-342"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-340",
     "source_group": "messianic",
     "source_number": 340,
-    "title": "Jesus' rejection expressed through betrayal",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' rejection expressed through betrayal.",
+    "title": "Does the payment itself signify rejection?",
+    "source_claim_summary": "The catalogue treats rejection as a separate fulfilment of Zechariah 11:12–13, citing the same agreement between Judas and the chief priests as for the amount.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -61222,23 +61373,164 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A14-15&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The price illustrates an existing conflict. Its application to later rejection depends on a reading of the whole drama.",
+            "source_ids": [
+              "z11_text",
+              "z11_const"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The shepherd account predates Matthew.",
+            "source_ids": [
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Rejection leaves its agents and mechanism open. The passage gives no bargain to have someone arrested.",
+            "source_ids": [
+              "z11_text",
+              "ps69b_mt26"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Evidence of acceptance could challenge a claim about a specified group. The catalogue leaves the rejecting party open.",
+            "source_ids": [
+              "messianic",
+              "z11_text"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Matthew explicitly narrates the leaders’ plot and Judas’s offer. Their hostility is clear at the level of the cited narrative.",
+            "source_ids": [
+              "ps69b_mt26"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Contempt plausibly links the scenes. The shepherd receives payment for his own work and participates in the rupture.",
+            "source_ids": [
+              "z11_text",
+              "ps69b_mt26"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Opposition to a leader is broad enough to fit many conflicts. The distinctive amount belongs to MP-339.",
+            "source_ids": [
+              "messianic",
+              "z11_text"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The same narrative provides both the hostile bargain and its later scriptural interpretation.",
+            "source_ids": [
+              "ps69b_mt26",
+              "ps69b_mt27"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Both entries cite the same two verses on each side. Treating them as independent successes double-counts the evidence.",
+            "source_ids": [
+              "messianic"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 11:7-14",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2011%3A7-14&version=NRSVUE"
+        },
+        {
+          "reference": "Exodus 21:28-32",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus%2021%3A28-32&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26:1-5",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2026%3A1-5&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26:14-16",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2026%3A14-16&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26:47-50",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2026%3A47-50&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27:3-10",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2027%3A3-10&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The flock and shepherd have already fallen out by the time the silver changes hands. In Matthew the chief priests have already discussed killing Jesus before Judas approaches them. In each account a payment can reveal hostility that began earlier.",
+      "literary_historical_context": "Zechariah 11:8–9 describes reciprocal hostility and the shepherd’s refusal to continue. Verse 12 lets the people decide whether to pay. They do pay. To read this as rejection one must explain how their valuation expresses contempt even though they meet the request for wages.",
+      "original_language": "The phrase ʾeder hayqār in verse 13 praises the magnificence of the price on its surface. Constable hears sarcasm, a natural reading after the rupture and the command to throw the silver away. Matthew 26:15 uses paradōsō, “I will hand over.” The proposed service gives the payment its hostile meaning in Matthew.",
+      "interpretation": "Exodus 21:32 can lend the sum a degrading association. Yet the law concerns compensation to an owner after a goring. The NET notes discuss both a substantial wage and a conventional way to express low value. Whether the payment insults the shepherd depends on what his service was worth, something the text never prices separately.",
+      "empirical_verification": "Matthew 26:3–5 supplies direct evidence of the leaders’ intent within the story. Verses 14–16 show Judas volunteering to help. Verses 47–50 narrate the handover. This supports rejection by particular participants. Judas’s private bargain cannot stand for the response of every member of the flock or of an entire people.",
+      "logical_analysis": "Suppose Matthew had reported twenty pieces. Judas would still have offered to betray Jesus, and the priests would still have wanted him arrested. The rejection claim would survive the failure of the amount claim. That makes the two propositions distinguishable, but the same bargain remains the evidence offered for both.",
+      "counterargument": "A typological reading has a real point of contact. The people’s estimate of the shepherd’s service and the leaders’ willingness to pay for Jesus’ arrest both express how little they value him. Matthew 27:9 strengthens this reading by speaking of valuation. The earlier scene still offers no way to anticipate betrayal by an insider.",
+      "conclusion": "Partial correspondence on rejection. The theme fits the surrounding narratives. Counting it separately adds no new witness or second transaction to the case for thirty pieces of silver.",
+      "key_findings": [
+        "The conflict begins before payment in both accounts.",
+        "Sarcasm is plausible even if the sum was substantial.",
+        "A second interpretation of the bargain adds no independent event."
+      ],
+      "open_questions": [
+        "What feature of the wages would have identified betrayal by a disciple before reading Matthew?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z11_text",
+        "z11_h12",
+        "z11_h13",
+        "z11_net",
+        "z11_const",
+        "z11_ex",
+        "jon_date",
+        "ps69b_mt26",
+        "ps69b_mt27",
+        "z11_g26"
+      ]
+    },
+    "related_claims": [
+      "MP-112",
+      "MP-335",
+      "MP-336",
+      "MP-339",
+      "MP-341"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-341",
     "source_group": "messianic",
     "source_number": 341,
-    "title": "Betrayal payment thrown into the temple",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Betrayal payment thrown into the temple.",
+    "title": "Where does the silver go, and why does Matthew name Jeremiah?",
+    "source_claim_summary": "The catalogue compares the disposal of the shepherd’s wages in Zechariah 11:12–13 with Judas throwing the betrayal payment in the temple in Matthew 27:3–5.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -61252,23 +61544,168 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A3-5&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "literary_shaping_of_fulfilment",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "A command to the shepherd can function as a sign. Its application to a later betrayer is inferred.",
+            "source_ids": [
+              "z11_text",
+              "z11_const"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Zechariah predates the reported temple episode.",
+            "source_ids": [
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The act and setting are concrete. The recipient depends on a textual choice, and no field purchase is specified.",
+            "source_ids": [
+              "z11_h13",
+              "z11_text"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A different location or manner of disposal would weaken the narrow match. The final destination can be tested separately.",
+            "source_ids": [
+              "ps69b_mt27",
+              "z11_text"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew explicitly reports the act. Acts records a field tradition without confirming that Judas threw silver in the temple.",
+            "source_ids": [
+              "ps69b_mt27",
+              "ps68_acts"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The place and throwing agree. Neither reading reproduces the full chain of agents and destinations without added assumptions.",
+            "source_ids": [
+              "z11_text",
+              "ps69b_mt27"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "The combination is distinctive as a literary parallel. Its predictive force depends on a prior identification of the actor.",
+            "source_ids": [
+              "z11_text",
+              "ps69b_mt27"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The evangelist expressly interprets this episode through a quotation drawing on the same silver imagery.",
+            "source_ids": [
+              "ps69b_mt27",
+              "z11_reception"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Stopping at verse 5 omits the decision about the treasury and the attribution to Jeremiah. The payment also supplies MP-339.",
+            "source_ids": [
+              "messianic",
+              "ps69b_mt27"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 11:12-14",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2011%3A12-14&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 26:14-16",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2026%3A14-16&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27:3-10",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2027%3A3-10&version=NRSVUE"
+        },
+        {
+          "reference": "Jeremiah 19:1-13",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah%2019%3A1-13&version=NRSVUE"
+        },
+        {
+          "reference": "Jeremiah 32:6-15",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah%2032%3A6-15&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1:15-20",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%201%3A15-20&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue stops at Matthew 27:5, where Judas throws the money in the temple. The next five verses explain what the priests do with it. Only then does Matthew introduce a fulfilment quotation, naming Jeremiah and highlighting what the priests paid for the field.",
+      "literary_historical_context": "Zechariah’s shepherd obeys a divine command to dispose of wages. Judas acts after Jesus’ condemnation, confesses that he betrayed innocent blood and leaves the silver behind. The priests recover it, rule out the treasury and buy a burial site for foreigners. Matthew divides the action between Judas and the priests.",
+      "original_language": "Matthew’s naon designates the sanctuary. The temple setting survives both readings of Zechariah. The Masoretic Hebrew has ʾel hayyôtser, “to the potter.” The NRSVUE follows the Syriac reading “into the treasury” and flags the Hebrew in its notes. The distinction matters because Matthew 27:6 explicitly excludes the treasury as the money’s final destination.",
+      "interpretation": "Matthew 27:9 names Jeremiah alone. It never credits Zechariah, the closest source for the thirty pieces, the valuation and, in Hebrew, the potter. Jeremiah 19 brings a potter’s vessel, innocent blood and burial together in a judgment scene. Jeremiah 32 describes a field purchase, but Jeremiah pays seventeen shekels at Anathoth as a sign of restoration. No passage in Jeremiah supplies the quoted wording about thirty pieces of silver.",
+      "empirical_verification": "Acts 1:18–19 also connects Judas, wrongful gain and a field. It credits Judas with acquiring the property, whereas Matthew says the priests bought it. One can reconcile the agents by crediting the purchase to the source of the money. Acts never describes that arrangement, the amount or a temple deposit. It cannot independently verify the action singled out here.",
+      "logical_analysis": "On the treasury reading, the temple location matches and the final destination diverges. On the potter reading, a connection survives through the name of the field. Matthew does not identify its seller. Buying a field associated with a potter does not establish that the shepherd’s money went directly to a potter in the temple. Constable’s proposal that a potter indirectly received the money works if that potter owned and sold the field.",
+      "counterargument": "A composite quotation could explain the mixture. As the study in Religions reports, Robert Gundry suggests Matthew named Jeremiah to draw attention to the less obvious source. This would explain the omission of Zechariah if readers were expected to recognize him unaided. Matthew gives no such explanation, and an attribution error remains possible. The NRSVUE notes variant readings naming Zechariah or Isaiah instead. Neither alternative credits both prophets.",
+      "conclusion": "Partial correspondence. The silver thrown in the temple is a close match. The source attribution remains problematic even if Matthew combined passages. He credits Jeremiah alone for wording most closely tied to Zechariah. The quotation also shows why the narrative cannot independently confirm the details it shares with Scripture.",
+      "key_findings": [
+        "The temple setting is shared under either reading.",
+        "The priests refuse a treasury deposit.",
+        "Matthew names only Jeremiah and leaves the closest verbal source, Zechariah, uncredited."
+      ],
+      "open_questions": [
+        "What independent evidence connects Judas with a temple deposit?",
+        "Can the seller of the field be identified from evidence outside the proposed fulfilment?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z11_text",
+        "z11_h13",
+        "z11_const",
+        "z11_reception",
+        "jon_date",
+        "ps69b_mt26",
+        "ps69b_mt27",
+        "z11_g27",
+        "z11_jer19",
+        "z11_jer32",
+        "ps68_acts"
+      ]
+    },
+    "related_claims": [
+      "MP-119",
+      "MP-339",
+      "MP-340",
+      "MP-342"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-342",
     "source_group": "messianic",
     "source_number": 342,
-    "title": "Divine identity of the Messiah",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Divine identity of the Messiah.",
+    "title": "Whose value does the shepherd’s pay express?",
+    "source_claim_summary": "The catalogue takes the Lord’s response to the thirty pieces of silver as evidence that the Messiah would be God. It cites Jesus’ description of seeing the one who sent him in John 12:45.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -61282,16 +61719,155 @@
         "url": "https://www.biblegateway.com/passage/?search=John+12%3A45&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The Lord responds to a valuation inside the scene. The speech gives no forecast about a future Messiah’s nature.",
+            "source_ids": [
+              "z11_text",
+              "z11_h13"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Zechariah precedes John’s presentation of Jesus.",
+            "source_ids": [
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The first-person language permits representation as well as a christological reading.",
+            "source_ids": [
+              "z11_net",
+              "z11_h13"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Both a human representative and a divine Messiah could convey the sender’s authority. The passage supplies no discriminating test.",
+            "source_ids": [
+              "z11_text",
+              "pass_j12"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John documents a high view of Jesus. That testimony cannot independently verify divine nature.",
+            "source_ids": [
+              "ps69_john1",
+              "ps22_john20"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "John 12 describes revelation through a sender’s representative. It never connects that claim to the valuation of the shepherd.",
+            "source_ids": [
+              "pass_j12",
+              "z11_text"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A sender identifying with an agent’s treatment is already intelligible within the commission in verse 4.",
+            "source_ids": [
+              "z11_text",
+              "z11_net"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The proposed identity comes from a theological reading of John. The payment account does not independently establish it.",
+            "source_ids": [
+              "pass_j12",
+              "ps69b_mt27"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-338 invokes the same identity argument through John 14. Adjacent scenes and similar sayings give no independent test.",
+            "source_ids": [
+              "messianic",
+              "pw_j14",
+              "pass_j12"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 11:4-17",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2011%3A4-17&version=NRSVUE"
+        },
+        {
+          "reference": "John 12:37-50",
+          "url": "https://www.biblegateway.com/passage/?search=John%2012%3A37-50&version=NRSVUE"
+        },
+        {
+          "reference": "John 14:7-11",
+          "url": "https://www.biblegateway.com/passage/?search=John%2014%3A7-11&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:1-18",
+          "url": "https://www.biblegateway.com/passage/?search=John%201%3A1-18&version=NRSVUE"
+        },
+        {
+          "reference": "John 20:24-31",
+          "url": "https://www.biblegateway.com/passage/?search=John%2020%3A24-31&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The shepherd asks for his wages. The Lord then describes the payment as their valuation of him. This shift gives the catalogue a stronger starting point than a general resemblance between two shepherds. The question is whether sharing an insult establishes shared identity.",
+      "literary_historical_context": "In verse 4 the Lord directs the shepherd to take up his task. Verse 13 preserves a conversation between the one giving instructions and the one carrying them out. The NET notes read the shepherd as representing the Lord. On that reading, what people pay the shepherd reveals what they think of the one who appointed him.",
+      "original_language": "Verse 12 repeats the first-person possessive on the wages. In verse 13 the first-person verb yāqartî occurs within the Lord’s speech about the valuation. The narrator then resumes the first person when he handles the money. Tracking the speaker matters because the same pronoun can refer to different participants within a single verse.",
+      "interpretation": "John 12:45 describes seeing the one who sent Jesus. The Greek participle pempsanta identifies a sender. Verse 44 makes a parallel point about belief. Verses 49–50 explain that the Father directs what Jesus says. These statements support a close relationship between revelation and commission without defining the nature of the shepherd in Zechariah.",
+      "empirical_verification": "John’s prologue and Thomas’s address in 20:28 give strong grounds for reading Jesus as divine within this Gospel. John 12:45 itself mentions no shepherd, valuation or silver. Matthew 27 supplies the valuation parallel, while John supplies the claim about revelation. Neither author here explicitly draws the catalogue’s conclusion from the other passage.",
+      "logical_analysis": "Consider a prophet whose treatment God takes personally. The speaker can call the fee his own valuation even though the prophet received it. A divine Messiah could also represent God. Since both readings explain the wording, the movement between speakers cannot distinguish them by itself.",
+      "counterargument": "A Christian reading can bring the passages together. In John, seeing Jesus reveals the Father, and in Zechariah, dishonoring the shepherd dishonors the Lord. This is a coherent theological analogy. To turn it into a prediction one must still show that Zechariah expected a future shepherd who could only be divine.",
+      "conclusion": "The Lord identifies with the treatment of the shepherd. That supports the theme of representation. It leaves the claim that these verses predict a divine Messiah undemonstrated.",
+      "key_findings": [
+        "The Lord takes the shepherd’s valuation personally.",
+        "John explains seeing Jesus in terms of the one who sent him.",
+        "MP-338 makes the same identity claim from the preceding scene."
+      ],
+      "open_questions": [
+        "What in the first-person language would exclude a human prophet commissioned by God?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z11_text",
+        "z11_h12",
+        "z11_h13",
+        "z11_net",
+        "z11_const",
+        "jon_date",
+        "pass_j12",
+        "z11_gj",
+        "pw_j14",
+        "ps69_john1",
+        "ps22_john20",
+        "ps69b_mt27"
+      ]
+    },
+    "related_claims": [
+      "MP-338",
+      "MP-339",
+      "MP-341"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-343",

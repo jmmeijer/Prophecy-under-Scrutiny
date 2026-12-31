@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-339",
+  "figures": [
+    {
+      "id": "mp339-silver-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Who plays the shepherd’s role?",
+      "caption": "Jesus corresponds to the person valued. Judas performs the actions of requesting, receiving and throwing the silver.",
+      "description": "Comparison of the roles and payments in the two narratives.",
+      "source_ids": [
+        "z11_text",
+        "ps69b_mt26",
+        "ps69b_mt27"
+      ],
+      "columns": [
+        "Question",
+        "Zechariah 11:12–13",
+        "Matthew 26–27"
+      ],
+      "rows": [
+        [
+          "Who asks?",
+          "The shepherd",
+          "Judas"
+        ],
+        [
+          "For what?",
+          "Past service",
+          "Handing over Jesus"
+        ],
+        [
+          "How much?",
+          "Thirty in silver",
+          "Thirty silver pieces"
+        ],
+        [
+          "Who is valued?",
+          "The shepherd and the Lord he represents",
+          "Jesus (27:9)"
+        ],
+        [
+          "Who gets the silver?",
+          "The shepherd",
+          "Judas"
+        ],
+        [
+          "Who throws it?",
+          "The shepherd",
+          "Judas"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-341",
+  "figures": [
+    {
+      "id": "mp341-silver-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Which details come from which prophet?",
+      "caption": "Matthew names Jeremiah. The silver and valuation are closest to Zechariah. Possible echoes of Jeremiah help explain the field and burial motifs.",
+      "description": "Comparison of the actions and objects in three prophetic passages and Matthew’s account.",
+      "source_ids": [
+        "z11_text",
+        "z11_h13",
+        "z11_jer19",
+        "z11_jer32",
+        "ps69b_mt27",
+        "z11_reception"
+      ],
+      "columns": [
+        "Passage",
+        "Object or amount",
+        "What happens?"
+      ],
+      "rows": [
+        [
+          "Zechariah 11:12–13",
+          "Thirty in silver",
+          "Thrown in the Lord’s house, to the potter or treasury"
+        ],
+        [
+          "Jeremiah 19:1–13",
+          "Potter’s jug",
+          "Broken as a sign of judgment. Burial space runs out."
+        ],
+        [
+          "Jeremiah 32:6–15",
+          "Seventeen shekels",
+          "Jeremiah buys a field at Anathoth."
+        ],
+        [
+          "Matthew 27:3–5",
+          "Thirty silver pieces",
+          "Judas throws them in the temple."
+        ],
+        [
+          "Matthew 27:6–10",
+          "The same money",
+          "Priests buy the potter’s field for burials."
+        ]
+      ]
+    }
+  ]
+}
