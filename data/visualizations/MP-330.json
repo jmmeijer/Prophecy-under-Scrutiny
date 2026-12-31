@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-330",
+  "figures": [
+    {
+      "id": "mp330-shepherd-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Who harms the flock?",
+      "caption": "Verse 5 distributes responsibility. The closest comparison with Matthew concerns neglected care.",
+      "description": "Three roles in Zechariah compared with the misconduct in Matthew 23.",
+      "source_ids": [
+        "z11_text",
+        "z11_h5",
+        "z11_h6",
+        "ps118_mt23"
+      ],
+      "columns": [
+        "Zechariah 11:5",
+        "Conduct",
+        "Matthew 23:1–4"
+      ],
+      "rows": [
+        [
+          "Buyers",
+          "Kill without penalty",
+          "No corresponding charge"
+        ],
+        [
+          "Sellers",
+          "Celebrate their profit",
+          "No sale described"
+        ],
+        [
+          "Shepherds",
+          "Show no pity",
+          "Teachers refuse to help carry burdens"
+        ]
+      ]
+    }
+  ]
+}

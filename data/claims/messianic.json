@@ -59697,8 +59697,8 @@
     "id": "MP-330",
     "source_group": "messianic",
     "source_number": 330,
-    "title": "Unsuitable leaders govern Israel at Jesus' arrival",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Unsuitable leaders govern Israel at Jesus' arrival.",
+    "title": "Does Zechariah place failed leaders at the Messiah’s arrival?",
+    "source_claim_summary": "The catalogue takes Matthew’s criticism of scribes and Pharisees as evidence that Zechariah predicted unfit leaders when Jesus came.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -59712,23 +59712,159 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+23%3A1-4&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "non_distinctive_prediction",
+        "speculative_identification",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The shepherds’ neglect is the situation confronting the speaker. No arrival of a Messiah dates it.",
+            "source_ids": [
+              "z11_text",
+              "z11_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Twelve predates Matthew’s account.",
+            "source_ids": [
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Neglect by leaders recurs in Ezekiel and Zechariah. Neither office nor generation is specified here.",
+            "source_ids": [
+              "ps23_ezek34",
+              "z10_text",
+              "z11_text"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Abuse of authority can be investigated. The catalogue supplies no threshold for judging a whole generation of leaders.",
+            "source_ids": [
+              "messianic",
+              "ps118_mt23"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Matthew documents criticism of particular teachers. Its polemical setting limits generalization about their conduct.",
+            "source_ids": [
+              "ps118_mt23",
+              "z11_carey"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The refusal to help resembles the shepherds’ neglect. Matthew does not connect the teachers to the buyers or sellers.",
+            "source_ids": [
+              "z11_h5",
+              "ps118_mt23"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The prophetic tradition already provides repeated examples of leaders criticized for neglect.",
+            "source_ids": [
+              "ps23_ezek34",
+              "z10_text"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew gives no explicit citation here. The common ethical criticism cannot establish dependence or identify a unique event.",
+            "source_ids": [
+              "ps118_mt23",
+              "z11_text"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue adds a time marker and replaces the distinct roles in the passage with a broad verdict about leaders.",
+            "source_ids": [
+              "messianic",
+              "z11_text",
+              "z11_const"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2011&version=NRSVUE"
+        },
+        {
+          "reference": "Zechariah 10:2-5",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2010%3A2-5&version=NRSVUE"
+        },
+        {
+          "reference": "Ezekiel 34:1-10",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel%2034%3A1-10&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 23:1-12",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2023%3A1-12&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Zechariah’s shepherd receives a flock already marked for slaughter. The catalogue adds a further condition, that this leadership failure would coincide with the Messiah’s arrival. Where does the passage establish that timing?",
+      "literary_historical_context": "Zechariah 10:2–3 has already described misled sheep and divine anger at their shepherds. Chapter 11 turns the metaphor into a drama. The speaker takes up the task in verse 7, later abandons it and eventually takes up the equipment of a foolish shepherd. O’Kennedy distinguishes these roles. The word shepherd alone cannot settle which figure represents whom.",
+      "original_language": "Verse 5 distinguishes buyers, sellers and the flock’s own shepherds. The buyers kill with impunity, the sellers bless God for their profits and the shepherds withhold pity. The Hebrew repeats the root ḥml for showing pity when God speaks in verse 6. The parallel sharpens the threat to the flock.",
+      "interpretation": "Matthew 23:1–4 makes a more specific charge than general incompetence. Jesus acknowledges the teachers’ seat of authority and tells his listeners to follow their instruction. He criticizes the gap between teaching and conduct, particularly the refusal to help others carry the burdens imposed on them.",
+      "empirical_verification": "The last detail is a genuine point of contact. The people with responsibility fail to help. As Greg Carey observes, Matthew also shapes the speech around his own community’s concerns. Verses 8–12 turn the warning about status back on the disciples. This speech cannot establish that all Jewish teachers or political leaders behaved alike.",
+      "logical_analysis": "First identify the commissioned shepherd as Jesus and the other shepherds become plausible contemporaries. Using those contemporaries to prove the identification then depends on the very premise being tested. Ezekiel 34 shows how readily the same criticism fits another setting.",
+      "counterargument": "A Christian reading can see the prophet dramatizing the future work of Christ. It need only compare neglect with neglect, without assigning a Gospel counterpart to every merchant. Yet the NET notes read the drama as a retelling of past failure. The catalogue offers no independent way to choose the first-century setting over that alternative.",
+      "conclusion": "Matthew supplies a parallel in the abuse of authority. Zechariah gives no independent indication that these particular teachers would be in office when the Messiah arrived.",
+      "key_findings": [
+        "The flock is already in danger at the commission.",
+        "Matthew distinguishes teaching from conduct.",
+        "The proposed timing depends on identifying the shepherd first."
+      ],
+      "open_questions": [
+        "What feature of the commission independently dates the neglect to Jesus’ ministry?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z11_text",
+        "z11_net",
+        "z11_shep",
+        "jon_date",
+        "ps23_ezek34",
+        "z10_text",
+        "ps118_mt23",
+        "z11_carey",
+        "z11_h5",
+        "z11_const",
+        "z11_h6"
+      ]
+    },
+    "related_claims": [
+      "MP-298",
+      "MP-329",
+      "MP-331",
+      "MP-332"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-331",
     "source_group": "messianic",
     "source_number": 331,
-    "title": "Divine protection withdrawn following rejection of Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Divine protection withdrawn following rejection of Jesus.",
+    "title": "Does Zechariah blame Jerusalem’s fall on rejecting Jesus?",
+    "source_claim_summary": "The catalogue reads the loss of divine protection in Zechariah 11:4–6 as a consequence of rejecting Jesus and cites his lament over Jerusalem.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -59742,23 +59878,158 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+19%3A41-44&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "causal_attribution_not_established",
+        "unverifiable_supernatural_causation",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "Verse 6 announces judgment within the drama. Whether the drama anticipates a later event or portrays earlier history is disputed.",
+            "source_ids": [
+              "z11_text",
+              "z11_net",
+              "z11_const"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Zechariah predates the Roman destruction of Jerusalem. The date of Luke’s account is a separate matter.",
+            "source_ids": [
+              "jon_date",
+              "judah_diaspora",
+              "z11_weep"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Verse 6 names neither Jerusalem nor Rome and gives no rejection of Jesus as the cause.",
+            "source_ids": [
+              "z11_h6",
+              "z11_text"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A siege leaves evidence. Withdrawal of divine protection cannot be isolated from ordinary causes of defeat by that evidence.",
+            "source_ids": [
+              "judah_diaspora",
+              "ps118_lk19"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The destruction of Jerusalem in 70 CE is historically attested. Luke also explicitly gives an explanation for it.",
+            "source_ids": [
+              "judah_diaspora",
+              "ps118_lk19"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Both passages describe devastation. Luke supplies the missed visitation that the catalogue reads back into verse 6.",
+            "source_ids": [
+              "ps118_lk19",
+              "z11_text"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "An unspecified threat of abandonment can be matched to more than one military disaster.",
+            "source_ids": [
+              "z11_net",
+              "z11_const"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Evidence of destruction is independent of Luke. Evidence for the proposed divine motive comes from interpreting that event.",
+            "source_ids": [
+              "z11_weep",
+              "judah_diaspora"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-337 cites the same verses in Luke for the same cause and outcome. The second pairing adds no independent event.",
+            "source_ids": [
+              "messianic",
+              "ps118_lk19",
+              "z11_text"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2011&version=NRSVUE"
+        },
+        {
+          "reference": "Zechariah 9:8-10",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%209%3A8-10&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 19:37-44",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2019%3A37-44&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Luke’s Jesus weeps because Jerusalem has missed the way to peace. He attributes the coming siege to the city’s failure to recognize its visitation. The causal explanation is explicit in Luke. The question is whether Zechariah had already supplied it.",
+      "literary_historical_context": "The flock is destined for slaughter when the commission begins. After describing the lack of pity in verse 5, God announces in verse 6 that he too will withhold pity. The shepherd begins tending the flock in verse 7. Mutual hostility appears in verse 8, withdrawal in verse 9 and the breaking of Favor in verse 10.",
+      "original_language": "The Hebrew of verse 6 moves from refusing compassion to handing people over to neighbors and king, then refusing rescue. The noun ʾereṣ permits a local or wider scope, reflected in the NET’s land and the NRSVUE’s earth. Neither rendering identifies Jerusalem by name.",
+      "interpretation": "The order matters without requiring a rigid chronology. Verse 6 could announce the outcome before the drama enacts it. Even on that reading, verse 8 describes mutual hostility with a disputed referent for “they”. Moving from that conflict to a city rejecting Jesus takes an additional identification.",
+      "empirical_verification": "Rome’s destruction of Jerusalem in 70 CE can be established independently. The Harvard Theological Review study of Luke’s lament reads it as a response to that disaster, drawing on prophetic language and recognizable siege practices. This leaves open whether an earlier warning underlies the account. Even an earlier warning would establish a forecast of danger more readily than its divine cause.",
+      "logical_analysis": "Three questions need separate answers. Did the city fall? Yes. Does Luke interpret the fall as judgment? Yes. Can the fall itself distinguish that explanation from a Roman military victory without a change in divine protection? The cited evidence supplies no such test.",
+      "counterargument": "Constable reads the shepherd’s rejection and Roman devastation together. The later broken staff strengthens the case for linking abandonment to failed leadership across the drama. Yet MP-337 uses that same staff scene with exactly the same Lukan verses. Reading both together can clarify one interpretation without multiplying historical confirmations.",
+      "conclusion": "Luke offers a theological explanation of a real catastrophe. Zechariah 11:4–6 does not independently identify rejection of Jesus as its cause. Generalizing a lament over a city into collective guilt across generations would go beyond either citation.",
+      "key_findings": [
+        "Judgment is announced before the enacted conflict.",
+        "The fall of Jerusalem and its proposed divine cause have different evidential support.",
+        "MP-337 reuses Luke 19:41–44."
+      ],
+      "open_questions": [
+        "What evidence could distinguish the proposed withdrawal of protection from other explanations of the same defeat?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z11_text",
+        "z11_net",
+        "z11_shep",
+        "jon_date",
+        "z11_const",
+        "judah_diaspora",
+        "z11_weep",
+        "z11_h6",
+        "ps118_lk19",
+        "z11_h5"
+      ]
+    },
+    "related_claims": [
+      "MP-249",
+      "MP-324",
+      "MP-330",
+      "MP-332",
+      "MP-337"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-332",
     "source_group": "messianic",
     "source_number": 332,
-    "title": "Jesus rejected in favour of a rival ruler",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus rejected in favour of a rival ruler.",
+    "title": "Does Zechariah predict a choice of Caesar over Jesus?",
+    "source_claim_summary": "The catalogue connects the king in Zechariah 11:6 with the chief priests’ declaration of loyalty to Caesar before Pilate.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -59772,16 +60043,158 @@
         "url": "https://www.biblegateway.com/passage/?search=John+19%3A13-15&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The announced handover may anticipate judgment, but the NET reads the larger drama as retrospective.",
+            "source_ids": [
+              "z11_text",
+              "z11_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The oracle predates the trial scene and the later Roman siege.",
+            "source_ids": [
+              "jon_date",
+              "i11_lk",
+              "judah_diaspora"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The text identifies a king in relation to his subjects. It specifies no rival claimant, loyalty declaration or Roman office.",
+            "source_ids": [
+              "z11_h6"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Without a criterion for identifying the king, almost any destructive ruler could be fitted to the oracle after the event.",
+            "source_ids": [
+              "z11_text",
+              "z11_jfb"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John clearly attributes the answer to chief priests. The cited material provides no independent transcript of their words.",
+            "source_ids": [
+              "pass_j19",
+              "messiah_john_thirst"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Being handed over to a ruler and declaring allegiance to that ruler are different actions by different agents.",
+            "source_ids": [
+              "z11_h6",
+              "pass_j19"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Invoking Caesar is intelligible in a hearing before a Roman governor over a royal claim.",
+            "source_ids": [
+              "i11_lk",
+              "ps69b_jn18",
+              "pass_j19"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John gives no quotation of Zechariah here. The literary contrast between kings does not verify an independent historical utterance.",
+            "source_ids": [
+              "pass_j19",
+              "ps72_jn12"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-233 already uses the same reply as evidence of rejection. Reusing the scene cannot establish a second independent occurrence.",
+            "source_ids": [
+              "messianic",
+              "pass_j19"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 11",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2011&version=NRSVUE"
+        },
+        {
+          "reference": "John 12:12-16",
+          "url": "https://www.biblegateway.com/passage/?search=John%2012%3A12-16&version=NRSVUE"
+        },
+        {
+          "reference": "John 18:33-38",
+          "url": "https://www.biblegateway.com/passage/?search=John%2018%3A33-38&version=NRSVUE"
+        },
+        {
+          "reference": "John 19:10-22",
+          "url": "https://www.biblegateway.com/passage/?search=John%2019%3A10-22&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3:1-2",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%203%3A1-2&version=NRSVUE"
+        }
+      ],
+      "text_summary": "John gives the catalogue a striking contrast. Pilate presents Jesus as king and the chief priests insist that Caesar alone has their allegiance. Does Zechariah describe anyone making such a choice?",
+      "literary_historical_context": "Verse 6 explains what exposure to violence will mean for the people. They become vulnerable both to one another and to a ruler. The next clause describes devastation and the absence of rescue. The shepherd commissioned in verse 4 is never presented to the inhabitants as a rival candidate for the throne.",
+      "original_language": "Hebrew malkô means his king. The parallel phrases place a person in the hand of his neighbor and in the hand of his king. The possessive suffix expresses a relationship to the ruler. It tells us nothing about whether the subject chose him. The neighbor parallel makes the sense of exposure to power particularly clear.",
+      "interpretation": "John 18–19 builds the scene around the meaning of Jesus’ kingship. In 19:12 the prospect of disloyalty to Caesar puts pressure on Pilate. In verse 15 the chief priests answer his question about crucifying their king. In verse 16 Pilate hands Jesus over. The person handed over here is Jesus, whereas Zechariah describes what happens to the inhabitants.",
+      "empirical_verification": "Luke 3:1 already places Pilate’s governorship under Tiberius. The priests could affirm the existing emperor while rejecting a rival claim without installing a new ruler. John attributes the decisive answer specifically to the chief priests. His own account of a crowd acclaiming Jesus in 12:13 rules out treating that reply as a unanimous national vote.",
+      "logical_analysis": "John establishes a contrast between two claims to kingship in his narrative. Reading this exchange back into Zechariah adds a second king, an opportunity to choose and a declaration of loyalty. None of those elements follows from the possessive his.",
+      "counterargument": "Jamieson-Fausset-Brown proposes an ironic reversal. The imperial power the priests invoke later devastates the land. This gives the reference to a destructive ruler more force than a comparison of titles alone. It also requires a shift from Caesar in the trial to Roman power decades later. Zechariah never specifies that allegiance to an empire will lead to destruction by that empire.",
+      "conclusion": "John portrays a rejection of Jesus in favor of Caesar. Zechariah describes people exposed to their ruler’s power. The proposed link is a retrospective reading of the trial and the later war.",
+      "key_findings": [
+        "The Hebrew places neighbor and king in parallel.",
+        "John identifies the chief priests as the speakers.",
+        "The Roman interpretation connects the trial to a later generation."
+      ],
+      "open_questions": [
+        "What in Zechariah identifies the king as Rome and the handover as the result of a prior declaration of loyalty?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z11_text",
+        "z11_net",
+        "z11_shep",
+        "jon_date",
+        "i11_lk",
+        "judah_diaspora",
+        "z11_h6",
+        "z11_jfb",
+        "pass_j19",
+        "messiah_john_thirst",
+        "ps69b_jn18",
+        "ps72_jn12"
+      ]
+    },
+    "related_claims": [
+      "MP-233",
+      "MP-324",
+      "MP-330",
+      "MP-331"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-333",
