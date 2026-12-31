@@ -56144,8 +56144,8 @@
     "id": "MP-311",
     "source_group": "messianic",
     "source_number": 311,
-    "title": "Appearance of the glorified Messiah",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Appearance of the glorified Messiah.",
+    "title": "Did Daniel see the glorified Jesus?",
+    "source_claim_summary": "The catalogue identifies Daniel’s man in linen as the Messiah in glory and points to the figure among the lampstands in Revelation 1:13–16.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -56159,16 +56159,156 @@
         "url": "https://www.biblegateway.com/passage/?search=Revelation+1%3A13-16&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "retrospective_interpretation",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "Daniel describes the visitor he sees. Verse 14 directs the future message to what will happen to Daniel’s people.",
+            "source_ids": [
+              "d10_text",
+              "d10_us"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Even a date during the persecution under Antiochus IV places the description before the Christian vision on Patmos.",
+            "source_ids": [
+              "d10_date",
+              "ps89roy_rev1"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The eyes and limbs are described vividly. The passage gives no messianic title, future occasion or change from death to glory.",
+            "source_ids": [
+              "d10_text",
+              "d10_h"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "Readers can compare the portraits. Daniel supplies no test for deciding whether someone seen in a later vision is this same individual.",
+            "source_ids": [
+              "d10_text",
+              "ps89roy_rev1"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John reports a vision of the living Jesus. The report establishes what John claims to have seen. It leaves the external appearance of the risen Jesus unverified.",
+            "source_ids": [
+              "ps89roy_rev1",
+              "d10_allen"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Several features recur, but the speaker’s death and return to life appear only in the later account. Daniel gives no corresponding event to check.",
+            "source_ids": [
+              "d10_text",
+              "ps89roy_rev1"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The cluster is distinctive enough to signal an allusion. Even within Revelation, angels share the golden sashes, so the clothing cannot uniquely identify the wearer.",
+            "source_ids": [
+              "d10_allen",
+              "ps89roy_rev1"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The parallel extends to the seer’s collapse and the subsequent touch. John’s use of Daniel as a model readily accounts for this sequence.",
+            "source_ids": [
+              "d10_text",
+              "ps89roy_rev1",
+              "d10_allen"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue offers one comparison between visions. The eyes, limbs and clothing belong to the same portrait and provide no independent confirmations of identity.",
+            "source_ids": [
+              "messianic",
+              "d10_allen"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Daniel 7",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%207&version=NRSVUE"
+        },
+        {
+          "reference": "Daniel 10",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%2010&version=NRSVUE"
+        },
+        {
+          "reference": "Ezekiel 1",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel%201&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 1",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation%201&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 2",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation%202&version=NRSVUE"
+        },
+        {
+          "reference": "Revelation 15",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation%2015&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Two men see a radiant figure with fiery eyes and bronze-like limbs. Both collapse. In Revelation the figure explains that he died and now lives forever. Daniel gives no such identification. The key question is how far the resemblance lets us read back from John to Daniel.",
+      "literary_historical_context": "Daniel has mourned for three weeks when he sees the man by the Tigris. His companions flee in terror without seeing what Daniel sees. After Daniel collapses, a hand touches him. The speaker explains a delay of twenty-one days and describes Michael coming to his aid. Verse 14 tells Daniel what the revelation concerns. He will learn what lies ahead for his people. The introduction to that message contains the portrait in verses 5–6.",
+      "original_language": "The Hebrew introduces ʾîš ʾeḥād, literally “one man,” and describes his linen clothing. The noun identifies the form Daniel sees. It leaves open whether the visitor is human or heavenly. Daniel 10:5–6 uses no title māšîaḥ (anointed one). The expression in Revelation 1:13 about someone like a son of man has a closer verbal parallel in Daniel 7:13.",
+      "interpretation": "John brings together features that belong to different figures in Daniel. In the Aramaic court scene of Daniel 7, the Ancient of Days has wool-like hair and a humanlike figure approaches him. John gives the white hair to the humanlike figure himself. He adds the fiery eyes and gleaming extremities familiar from Daniel 10. Revelation 2:18 repeats the eyes and feet and explicitly calls the speaker the Son of God. That is strong evidence for how John understands Jesus.",
+      "empirical_verification": "The point at which the identification becomes clearest lies just beyond the catalogue’s quotation. In Revelation 1:17–18 the speaker recalls his own death and declares that he lives forever. Readers can verify that the book attributes these features to the risen Jesus. They have no second account of the Patmos encounter here with which to check his appearance.",
+      "logical_analysis": "Suppose Daniel and John encountered the same person. Similar descriptions would make sense. Now suppose John expressed his experience of Jesus through familiar scriptural images. That also explains the resemblance, including details about what the observers do. The second explanation accounts particularly well for the combination of several earlier portraits. It leaves open what prompted John’s experience.",
+      "counterargument": "A Christian reader can argue that Daniel saw Christ before his earthly life. One objection is that the messenger needed help from Michael. Frank Hardy argues that the hand entering the scene at verse 10 belongs to a second figure. On his reading, the first is Michael, whom he identifies with Christ. That would remove the objection about needing help. The text never announces a change of speaker or names the first figure Michael. The USCCB notes propose Gabriel by analogy with Daniel 9:21, also an inference. Even granting Hardy’s reading, a past encounter with Christ would still leave a separate question. Where does Daniel predict another appearance after Jesus’ death?",
+      "conclusion": "Revelation gives a clear Christian interpretation of Daniel’s imagery. The catalogue has identified a strong literary connection. Daniel 10 does not establish that its visitor is the Messiah or predict a later appearance of the risen Jesus.",
+      "key_findings": [
+        "The full parallel includes the observers’ collapse and a touch.",
+        "Revelation combines the imagery of Daniel 7 and 10 in one portrait.",
+        "Even a preincarnate appearance would differ from a forecast of a later one."
+      ],
+      "open_questions": [
+        "What clue within Daniel could distinguish a second messenger at verse 10 from a closer description of the first visitor’s actions?"
+      ],
+      "source_ids": [
+        "d10_text",
+        "d10_us",
+        "d10_date",
+        "d10_h",
+        "d10_hardy",
+        "d10_allen",
+        "ps80_dan",
+        "ps89roy_rev1",
+        "messianic"
+      ]
+    },
+    "related_claims": [
+      "MP-301",
+      "MP-302",
+      "MP-308"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-312",

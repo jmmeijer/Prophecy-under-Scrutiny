@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-311",
+  "figures": [
+    {
+      "id": "mp311-vision-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Which details does John carry over?",
+      "caption": "Read beyond the two cited passages to compare the observers as well as the figures they see.",
+      "description": "The eyes and metal imagery closely match. The white hair recalls Daniel 7. Only John’s visitor speaks of having died.",
+      "source_ids": [
+        "d10_text",
+        "ps80_dan",
+        "ps89roy_rev1",
+        "d10_allen"
+      ],
+      "columns": [
+        "Detail",
+        "Daniel 10:5–12",
+        "Revelation 1:13–18"
+      ],
+      "rows": [
+        [
+          "Clothing",
+          "Linen and gold at the waist",
+          "Long robe and gold across the chest"
+        ],
+        [
+          "Eyes and limbs",
+          "Torch-like eyes, bronze-like arms and legs",
+          "Fiery eyes and bronze-like feet"
+        ],
+        [
+          "Face and voice",
+          "Lightning and a crowd",
+          "Sunlight and rushing water"
+        ],
+        [
+          "White hair",
+          "Absent here. Compare the Ancient of Days in Daniel 7:9.",
+          "The humanlike figure has white hair."
+        ],
+        [
+          "After the collapse",
+          "A hand touches Daniel. Its owner goes unnamed.",
+          "The figure places his right hand on John."
+        ],
+        [
+          "Identity",
+          "The speaker says he was sent.",
+          "The speaker says he died and lives forever."
+        ]
+      ]
+    }
+  ]
+}
