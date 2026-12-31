@@ -63277,8 +63277,8 @@
     "id": "MP-351",
     "source_group": "messianic",
     "source_number": 351,
-    "title": "Herald prepares for Jesus' arrival",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Herald prepares for Jesus' arrival.",
+    "title": "Whose way does the messenger prepare?",
+    "source_claim_summary": "The catalogue identifies John the Baptist as the messenger who prepares the Messiah’s way, citing the opening of Mark.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -63292,23 +63292,174 @@
         "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A1-8&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Malachi expressly announces a messenger before a coming visitation.",
+            "source_ids": [
+              "hg_mal",
+              "mal3_heb"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Malachi predates John’s ministry and Mark’s account.",
+            "source_ids": [
+              "jon_date",
+              "i40_aj"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The role and sequence are clear. The verse names neither John nor Jesus.",
+            "source_ids": [
+              "hg_mal",
+              "mal3_end"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A herald must precede the arrival. Evidence that no such ministry preceded Jesus would challenge the comparison.",
+            "source_ids": [
+              "hg_mal",
+              "ps78_mark1"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Josephus attests John’s activity. Mark places it before Jesus’ public proclamation in Galilee.",
+            "source_ids": [
+              "i40_aj",
+              "ps78_mark1"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The preceding preacher fits. His identification with the herald of the Lord’s judicial visitation remains interpretive.",
+            "source_ids": [
+              "ps78_mark1",
+              "hg_mal"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A preceding preacher narrows the comparison, but Mark supplies the identification of the unnamed successor.",
+            "source_ids": [
+              "ps78_mark1"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John is independently attested. Mark explicitly uses Scripture to present him as the herald.",
+            "source_ids": [
+              "i40_aj",
+              "mal3_mix",
+              "ps78_mark1"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same introduction combines the passages counted here and in MP-209. They are not independent demonstrations.",
+            "source_ids": [
+              "messianic",
+              "mal3_mix"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Malachi 2:17",
+          "url": "https://www.biblegateway.com/passage/?search=Malachi%202%3A17&version=NRSVUE"
+        },
+        {
+          "reference": "Malachi 3:1-5",
+          "url": "https://www.biblegateway.com/passage/?search=Malachi%203%3A1-5&version=NRSVUE"
+        },
+        {
+          "reference": "Malachi 4:4-6",
+          "url": "https://www.biblegateway.com/passage/?search=Malachi%204%3A4-6&version=NRSVUE"
+        },
+        {
+          "reference": "Exodus 23:20-23",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus%2023%3A20-23&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 40:1-5",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2040%3A1-5&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 1:1-15",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%201%3A1-15&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 11:7-15",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2011%3A7-15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Malachi promises a messenger before the Lord comes to his temple. Mark introduces John preaching repentance and announcing someone more powerful. Jesus enters the story in verse 9, just beyond the catalogue’s citation, and John baptizes him.",
+      "literary_historical_context": "The question at the end of Malachi 2 is where the God of justice has gone. The answer warns the people asking it that they too will face scrutiny. The messenger prepares for a visitation involving the descendants of Levi, acceptable offerings and judgment on those who exploit others. The book’s closing promise of Elijah gives a further reason to expect a forerunner.",
+      "original_language": "In Malachi, malʾākhî means “my messenger.” The Lord says the way will be prepared before him, using the first person. Mark 1:2 addresses a second person whose way the messenger prepares. This shift lets Mark place Jesus in the role of the coming Lord. Malachi does not name a separate Messiah as the one arriving.",
+      "interpretation": "Mark introduces the quotation under Isaiah’s name. Its opening recalls the messenger sent ahead of Israel in Exodus 23:20 and the preparation in Malachi 3:1. The wilderness voice in verse 3 comes from Isaiah 40:3. Some manuscripts give a general attribution to the prophets. Either heading leaves the reader with a combination of texts, as Nicholas Frederick explains.",
+      "empirical_verification": "Josephus describes John teaching righteousness and administering baptism before Herod had him killed. This gives independent support for the preacher and his movement. Josephus does not identify Jesus as the stronger figure John announced. In Mark 1:7–8 John leaves that person unnamed. Mark supplies the connection through the sequence of his narrative.",
+      "logical_analysis": "MP-209 evaluates the wilderness voice in Isaiah through John 1:23. Here the focus is the preceding messenger. Mark joins the two motifs in a single introduction to John. Counting each source passage separately tells us how Mark reads Scripture, while the historical evidence still concerns one ministry.",
+      "counterargument": "Matthew 11:10 explicitly applies the messenger saying to John, and verse 14 associates him with Elijah. This strengthens the case for a deliberate Christian identification. Even if John expected a successor and directed people toward Jesus, that would establish the preparatory role more readily than the complete visitation Malachi describes.",
+      "conclusion": "Partial correspondence. A genuine preparatory role has strong narrative support, and John’s activity is historically attested. Identifying Jesus as the Lord whose judicial visit John prepared requires the Gospel’s interpretation and evidence for the rest of the scene.",
+      "key_findings": [
+        "Malachi’s speaker says the way is prepared before him.",
+        "Mark combines several passages to introduce one preacher.",
+        "Josephus supports John’s ministry without naming Jesus as its intended outcome."
+      ],
+      "open_questions": [
+        "What evidence independent of the Gospel framing identifies Jesus as the one John meant?"
+      ],
+      "source_ids": [
+        "messianic",
+        "mal3_ctx",
+        "hg_mal",
+        "mal3_end",
+        "mal3_heb",
+        "mal3_mix",
+        "mal3_ex",
+        "i40_is",
+        "ps78_mark1",
+        "i50x_m11",
+        "i40_aj",
+        "jon_date",
+        "mp055_miller",
+        "ps69_john1"
+      ]
+    },
+    "related_claims": [
+      "MP-209",
+      "MP-352",
+      "MP-353",
+      "MP-355",
+      "MP-356"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-352",
     "source_group": "messianic",
     "source_number": 352,
-    "title": "Jesus appears unexpectedly at the temple",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus appears unexpectedly at the temple.",
+    "title": "Did Jesus arrive suddenly at the temple?",
+    "source_claim_summary": "The catalogue cites Jesus driving buyers and sellers out of the temple in Mark 11:15–16 as the sudden arrival described in Malachi 3:1.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -63322,23 +63473,166 @@
         "url": "https://www.biblegateway.com/passage/?search=Mark+11%3A15-16&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Malachi anticipates a sudden arrival at the temple.",
+            "source_ids": [
+              "hg_mal",
+              "mal3_heb"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The oracle predates the reported intervention.",
+            "source_ids": [
+              "jon_date",
+              "ps41_saet"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Place and suddenness constrain the scene. The identification of the arriving Lord with Jesus needs a further argument.",
+            "source_ids": [
+              "hg_mal",
+              "pass_mk11"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "An announced arrival could weaken the claim. An earlier visit alone cannot settle what observers expected the next day.",
+            "source_ids": [
+              "pass_mk11"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The temple intervention has support in Mark and John and a plausible historical setting.",
+            "source_ids": [
+              "pass_mk11",
+              "ps69_john2",
+              "ps41_saet"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The place matches. Neither sudden arrival nor the restoration of priestly service is demonstrated.",
+            "source_ids": [
+              "hg_mal",
+              "pass_mk11"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A pilgrimage visit is unsurprising. The more distinctive restoration is absent from the reported action.",
+            "source_ids": [
+              "pass_mk11",
+              "hg_mal"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Jesus could choose the setting. The Gospel’s own scriptural framing concerns temple practice and gives no independent evidence of surprise.",
+            "source_ids": [
+              "pass_mk11"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Starting at verse 15 hides the earlier entry. MP-124 also examines the temple protest through John’s account.",
+            "source_ids": [
+              "messianic",
+              "pass_mk11",
+              "ps69_john2"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Malachi 2:17",
+          "url": "https://www.biblegateway.com/passage/?search=Malachi%202%3A17&version=NRSVUE"
+        },
+        {
+          "reference": "Malachi 3:1-5",
+          "url": "https://www.biblegateway.com/passage/?search=Malachi%203%3A1-5&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 11:1-25",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2011%3A1-25&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 11:27-33",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2011%3A27-33&version=NRSVUE"
+        },
+        {
+          "reference": "John 2:13-22",
+          "url": "https://www.biblegateway.com/passage/?search=John%202%3A13-22&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 56:6-7",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2056%3A6-7&version=NRSVUE"
+        },
+        {
+          "reference": "Jeremiah 7:1-11",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah%207%3A1-11&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Mark describes two temple entries on successive days. On the first visit Jesus looks around and leaves for Bethany with the Twelve. On the second he disrupts trade. The catalogue begins its quotation range with the second entry.",
+      "literary_historical_context": "Malachi answers a demand for justice. The Lord whom people claim to seek arrives at his own temple, and the next question is who can endure his coming. The effects include purification of Levi’s descendants, restored offerings from Judah and Jerusalem, and judgment against exploitation. The people who welcome the idea of justice may themselves face it.",
+      "original_language": "The Hebrew pitʾom, “suddenly,” modifies the coming to the temple. Mark 11:15 describes entering and beginning to drive people out. It gives no account of how much warning those present had. A disruptive action can take observers by surprise even when the person performing it has already been seen.",
+      "interpretation": "Mark 11:11 places the first visit after a public welcome. Verse 12 starts the following day. Between the visits Jesus encounters a fruitless fig tree, and the disciples see it withered afterward. In verse 17 Jesus explains the protest through Isaiah’s house of prayer and Jeremiah’s den of robbers. The arrangement supports a reading of judgment on temple practice.",
+      "empirical_verification": "The St Andrews Encyclopaedia of Theology treats the temple intervention as part of the historical explanation for opposition to Jesus. John 2 also reports an intervention, placing it early in Jesus’ ministry. Neither account establishes what the traders expected or documents the restoration of Levitical offerings described in Malachi.",
+      "logical_analysis": "The earlier visit rules out treating Mark 11:15 as the first entry of this trip. It cannot establish that the same people were present both days or knew what Jesus would do. The decisive gap is the move from forceful conduct to an unexpectedly arriving Lord. Mark describes the conduct in detail and leaves the timing of anyone’s expectations unstated.",
+      "counterargument": "The strongest parallel goes beyond a shared building. Jesus publicly challenges practices at the sanctuary and its leaders question his authority. A prophetic sign could enact judgment in advance. Driving out traders, however, leaves open whether priests were refined, offerings restored and vulnerable people vindicated. A symbolic warning would still need to be distinguished from the promised result.",
+      "conclusion": "Jesus’ temple intervention is well supported. The particular claim of a sudden arrival remains unverified. Mark gives evidence for an abrupt confrontation on a return visit, with no report of the wider restoration in Malachi.",
+      "key_findings": [
+        "Mark 11:11 reports a visit before the cited incident.",
+        "The suddenness in Malachi describes arrival.",
+        "The figures Malachi expects to be refined are the descendants of Levi."
+      ],
+      "open_questions": [
+        "What evidence establishes surprise at Jesus’ arrival independently of the disruption he caused?"
+      ],
+      "source_ids": [
+        "messianic",
+        "mal3_ctx",
+        "hg_mal",
+        "mal3_heb",
+        "pass_mk11",
+        "ps69_john2",
+        "ps41_saet",
+        "jon_date"
+      ]
+    },
+    "related_claims": [
+      "MP-124",
+      "MP-319",
+      "MP-351",
+      "MP-353"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-353",
     "source_group": "messianic",
     "source_number": 353,
-    "title": "Jesus heralds the renewed covenant",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus heralds the renewed covenant.",
+    "title": "Which covenant does Malachi’s messenger announce?",
+    "source_claim_summary": "The catalogue calls Jesus the messenger of the new covenant and cites Luke 4:43, where Jesus explains why he must preach in other towns.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -63352,16 +63646,161 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+4%3A43&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "selective_correspondence",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle expressly anticipates a covenant messenger.",
+            "source_ids": [
+              "hg_mal"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Malachi predates the Gospel and Hebrews.",
+            "source_ids": [
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The text leaves the messenger’s identity debated and never calls this covenant new.",
+            "source_ids": [
+              "mal3_heb",
+              "mal3_sil"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "One can check what Luke says Jesus announced. An unrestricted equation of kingdom and covenant is harder to test.",
+            "source_ids": [
+              "ps91_luke",
+              "mal3_greek"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "Luke records a preaching mission. Hebrews explicitly documents the later theological identification of Jesus as mediator.",
+            "source_ids": [
+              "ps91_luke",
+              "pass_heb9"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Luke 4:43 mentions neither the new covenant nor the restoration of Levitical service.",
+            "source_ids": [
+              "ps91_luke",
+              "hg_mal"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A general commission to preach does not uniquely distinguish a messenger of the new covenant.",
+            "source_ids": [
+              "mal3_greek"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The proposed identification depends on combining later theological descriptions. None independently establishes the earlier referent.",
+            "source_ids": [
+              "s5312_meal",
+              "pass_heb9",
+              "mal3_ctx"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The adjective comes from another prophecy. The catalogue counts several features of Malachi’s one visitation separately.",
+            "source_ids": [
+              "messianic",
+              "jer31_n",
+              "hg_mal"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Malachi 2:4-10",
+          "url": "https://www.biblegateway.com/passage/?search=Malachi%202%3A4-10&version=NRSVUE"
+        },
+        {
+          "reference": "Malachi 2:17",
+          "url": "https://www.biblegateway.com/passage/?search=Malachi%202%3A17&version=NRSVUE"
+        },
+        {
+          "reference": "Malachi 3:1-5",
+          "url": "https://www.biblegateway.com/passage/?search=Malachi%203%3A1-5&version=NRSVUE"
+        },
+        {
+          "reference": "Jeremiah 31:31-34",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah%2031%3A31-34&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 4:40-44",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%204%3A40-44&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 22:14-20",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2022%3A14-20&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 9:11-15",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%209%3A11-15&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The catalogue adds a decisive adjective. Malachi speaks of the messenger of the covenant. Jeremiah 31:31 explicitly announces a new covenant. Luke 4:43 names the kingdom of God as the subject of Jesus’ preaching. Linking the three requires an argument about which covenant Malachi means.",
+      "literary_historical_context": "Malachi has already brought messenger and covenant together. In 2:4–8 the Lord recalls his covenant with Levi, calls a priest his messenger and accuses the priests of corrupting that covenant. In 3:3–4 Levi’s descendants are purified so that offerings again please the Lord as they did in the past. This gives the covenant language a concrete setting in the repair of existing obligations.",
+      "original_language": "The Hebrew malʾakh habberît means “messenger of the covenant.” The noun carries the definite article and no adjective meaning new. In Luke 4:43 apestalēn means “I was sent.” Jesus explains the purpose of that commission by naming the good news of God’s kingdom. The language of sending fits a messenger, but Luke supplies no covenant title here.",
+      "interpretation": "The first messenger prepares the way. The Lord whom people seek and the covenant messenger in whom they delight appear in parallel expressions. SIL’s Christian translation notes favor identifying the latter two with Jesus while acknowledging a reading that links the messenger titles instead. Even these notes take the covenant primarily as the one made at Sinai. Identifying the messenger does not settle which covenant he serves.",
+      "empirical_verification": "In Luke 4 the crowds want Jesus to stay. He explains why his mission extends to other towns. Luke 22:20 gives a much closer connection to a new covenant through the cup saying, with a variant affecting the longer wording noted by the NRSVUE. Hebrews 9:15 explicitly calls Jesus its mediator. Neither text says Malachi 3:1 was predicting this role.",
+      "logical_analysis": "There are two distinct proposals. A messenger could restore fidelity to an existing covenant, or he could announce the establishment of a new one. Malachi’s language of restoration supports the first. The article alone cannot rule out the second, but the catalogue supplies no evidence from Luke 4 that would select it.",
+      "counterargument": "A Christian reader can understand the new covenant promised by Jeremiah as the means by which God renews his people and restores faithful worship. That makes a connection with Malachi possible. It still leaves the specific promise about Levi’s descendants and their offerings to be explained. MP-296 examines the separate case for Jesus’ role in Jeremiah’s promise.",
+      "conclusion": "Luke supports a preaching commission. The wider New Testament explicitly connects Jesus with a new covenant. The catalogue has not established that this is the covenant intended in Malachi or that Luke 4:43 records its fulfilment.",
+      "key_findings": [
+        "Malachi 2 already pairs a priestly messenger with the covenant of Levi.",
+        "Luke 4:43 identifies the message as God’s kingdom.",
+        "Hebrews 9:15 offers stronger evidence for Jesus as a new covenant mediator."
+      ],
+      "open_questions": [
+        "What in Malachi’s promise about renewed offerings identifies the covenant specifically as Jeremiah’s new one?"
+      ],
+      "source_ids": [
+        "messianic",
+        "mal3_ctx",
+        "hg_mal",
+        "mal3_heb",
+        "mal3_sil",
+        "jer31_n",
+        "ps91_luke",
+        "mal3_greek",
+        "s5312_meal",
+        "pass_heb9",
+        "jon_date"
+      ]
+    },
+    "related_claims": [
+      "MP-296",
+      "MP-351",
+      "MP-352"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-354",

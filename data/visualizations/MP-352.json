@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-352",
+  "figures": [
+    {
+      "id": "mp352-malachi-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Two visits on successive days",
+      "caption": "The catalogue cites the disruption on the second visit. Mark gives no account of what the traders expected.",
+      "description": "Mark’s sequence from the public entry through the confrontation and its explanation.",
+      "source_ids": [
+        "pass_mk11",
+        "hg_mal"
+      ],
+      "columns": [
+        "Mark 11",
+        "When",
+        "What happens"
+      ],
+      "rows": [
+        [
+          "1–11",
+          "First day",
+          "Public welcome, temple inspection and departure for Bethany"
+        ],
+        [
+          "12–14",
+          "Following day",
+          "Jesus leaves Bethany and addresses the fig tree"
+        ],
+        [
+          "15–16",
+          "Second visit",
+          "Jesus drives out buyers and sellers and stops people carrying goods through"
+        ],
+        [
+          "17–18",
+          "During the protest",
+          "Jesus explains his objection. The chief priests and scribes seek his death."
+        ]
+      ]
+    }
+  ]
+}

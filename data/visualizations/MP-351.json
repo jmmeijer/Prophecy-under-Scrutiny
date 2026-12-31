@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-351",
+  "figures": [
+    {
+      "id": "mp351-malachi-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "How Mark introduces John",
+      "caption": "Mark names Isaiah in the main text. The opening lines also recall Exodus and Malachi. Matthew 11:10 later applies the messenger saying directly to John.",
+      "description": "Three earlier passages compared with Mark’s introduction to John.",
+      "source_ids": [
+        "mal3_ex",
+        "hg_mal",
+        "i40_is",
+        "ps78_mark1",
+        "mal3_mix",
+        "i50x_m11"
+      ],
+      "columns": [
+        "Passage",
+        "Earlier setting",
+        "In Mark 1:2–3"
+      ],
+      "rows": [
+        [
+          "Exodus 23:20",
+          "A guide goes ahead of Israel",
+          "Messenger sent ahead of you"
+        ],
+        [
+          "Malachi 3:1",
+          "The Lord prepares for his own arrival",
+          "Messenger prepares your way"
+        ],
+        [
+          "Isaiah 40:3",
+          "A road for God in the wilderness",
+          "Wilderness voice introduces John"
+        ]
+      ]
+    }
+  ]
+}
