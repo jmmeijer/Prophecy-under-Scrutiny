@@ -55550,8 +55550,8 @@
     "id": "MP-308",
     "source_group": "messianic",
     "source_number": 308,
-    "title": "Messiah killed",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Messiah killed.",
+    "title": "Who is the anointed figure cut off in Daniel 9:26?",
+    "source_claim_summary": "The catalogue identifies the death of the anointed figure with Jesus’ execution. It cites the prediction in Matthew 16:21 and the killing of the heir in Matthew 21:38–39.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -55569,23 +55569,192 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+21%3A38-39&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The vision assigns a future place in its sequence to the cutting off of an anointed figure. Whether a particular event was already known is a separate dating question.",
+            "source_ids": [
+              "d9_text",
+              "d9_us"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Even a composition under Antiochus IV precedes Jesus’ death. It would not establish advance knowledge of the earlier murder of Onias.",
+            "source_ids": [
+              "d9_us",
+              "d926_on",
+              "mp_tacitus"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The description specifies an anointed person and a relative time. Both the office and the starting point admit competing readings.",
+            "source_ids": [
+              "d926_h",
+              "sv_lev4",
+              "i43x_h45",
+              "d925_cam"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "Death by violence is testable for a named candidate. Survival or a natural death would count against this reading.",
+            "source_ids": [
+              "d926_h",
+              "d926_on",
+              "mp_tacitus"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The Passion narrative, Paul’s received tradition and the later Roman report support Jesus’ death by execution.",
+            "source_ids": [
+              "ps22_matt",
+              "ps30_cor",
+              "mp_tacitus",
+              "d926_paul"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The execution fits the death component. Whether Jesus held the intended role at the specified time remains unresolved.",
+            "source_ids": [
+              "d9_text",
+              "d926_on",
+              "d925_tanner",
+              "ps22_matt"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "The office narrows the comparison, but the murder of an earlier high priest illustrates why a violent death alone is insufficient.",
+            "source_ids": [
+              "sv_lev4",
+              "d926_on",
+              "i28_m"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The execution is well supported beyond the two cited scenes. The independence of the identification with Daniel is harder to assess.",
+            "source_ids": [
+              "ps30_cor",
+              "mp_tacitus",
+              "i28_m",
+              "ps118_mt"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue counts the same death again for its purpose and timing. Selecting the death alone leaves the chronology and rival candidate unresolved.",
+            "source_ids": [
+              "messianic",
+              "d9_text",
+              "d925_cam"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Daniel 9",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%209&version=NRSVUE"
+        },
+        {
+          "reference": "Leviticus 4",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus%204&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 45",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2045&version=NRSVUE"
+        },
+        {
+          "reference": "2 Maccabees 4",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Maccabees%204&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 16",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2016&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 21",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2021&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2027&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2015&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Daniel places the loss of an anointed figure after the sixty-two weeks. Matthew presents Jesus as Messiah, has him anticipate his death and tells a story in which tenants kill the owner’s son. The evidence that Jesus was executed is stronger than the two selected verses alone would suggest.",
+      "literary_historical_context": "The question of identity begins one verse earlier. With a pause after the first seven weeks, an anointed ruler can appear at the end of the exile and a different figure can die after the next sixty-two. Joining the periods makes it easier to follow a single person through both verses. MP-307 examines the competing chronologies. Neither punctuation nor arithmetic alone establishes whether verse 26 resumes the earlier figure.",
+      "original_language": "The Hebrew yikkārēt is a passive form of the verb for cutting off. A violent death is a strong reading, although the verb gives no method of execution. The noun māšîaḥ occurs without the article. Its range includes priests, as in Leviticus 4:3, and rulers such as Cyrus in Isaiah 45:1. The absence of the article does not exclude a specific individual. It leaves the reader to identify that individual from the context.",
+      "interpretation": "The high priest Onias III is a concrete alternative. Second Maccabees 4 distinguishes the loss of his office, when Jason secured the high priesthood, from his later murder near Antioch. The latter event, conventionally placed around 171 BCE, fits the cutting off before the attack on worship under Antiochus IV. On a composition date during that persecution, the author could already have known of the murder. A good identification in that setting would therefore offer limited evidence of advance prediction.",
+      "empirical_verification": "Matthew 16:21 reports what Jesus said would happen. Matthew 21:38–39 describes a murder inside a parable. Neither passage narrates the execution. Matthew 27 does, and Paul transmits a tradition he had already received of Jesus’ death and burial in 1 Corinthians 15:3–4. Tacitus later places the execution under Pontius Pilate. The origin of his information is uncertain. Taken together, the evidence gives strong grounds for accepting the execution.",
+      "logical_analysis": "The same test applies to both candidates. Onias fits the priestly setting and the interruption of worship, but the interval from Cyrus to Onias is 67 years short of 434 on the reconstruction examined in MP-307. Jesus fits a violent death followed by the physical destruction of the temple, but the entry chronology fails to fix him as the intended ruler. A difficulty for one candidate does not settle the case for the other.",
+      "counterargument": "The Christian case gains force from the sequence within Matthew 16. Peter identifies Jesus as Messiah in verse 16. Jesus then explains that he will be killed. Daniel also places anointing and death together. If the city’s destruction refers specifically to the Roman siege, a first-century candidate becomes more attractive. The remaining difficulty is connecting this individual to Daniel’s periods and the crisis in verse 27.",
+      "conclusion": "Partial correspondence. Daniel plausibly describes the violent death of an anointed person and Jesus was executed. The office, chronology and surrounding conflict leave the identification unresolved. This judgment concerns the death alone. MP-309 tests its proposed purpose and MP-310 tests the sequence of events.",
+      "key_findings": [
+        "Onias lost office and was later murdered. These are separate events.",
+        "The cited passages are a prediction and a parable. Stronger evidence for execution exists elsewhere.",
+        "The title alone cannot choose between a priest and a royal claimant."
+      ],
+      "open_questions": [
+        "Which feature of the period or office would identify Jesus independently of knowing how he died?"
+      ],
+      "source_ids": [
+        "messianic",
+        "d926_tan",
+        "d925_pierce",
+        "d926_anti",
+        "d9_text",
+        "d9_us",
+        "d926_on",
+        "mp_tacitus",
+        "d926_h",
+        "sv_lev4",
+        "i43x_h45",
+        "d925_cam",
+        "ps22_matt",
+        "ps30_cor",
+        "d925_tanner",
+        "i28_m",
+        "ps118_mt",
+        "d926_paul"
+      ]
+    },
+    "related_claims": [
+      "MP-263",
+      "MP-305",
+      "MP-307",
+      "MP-309",
+      "MP-310"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-309",
     "source_group": "messianic",
     "source_number": 309,
-    "title": "Jesus' death on behalf of the world",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' death on behalf of the world.",
+    "title": "Does Daniel say the anointed figure dies for the world’s sins?",
+    "source_claim_summary": "The catalogue reads Daniel 9:26 as a prediction of death for the sins of the world and cites Hebrews 2:9.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -55599,23 +55768,182 @@
         "url": "https://www.biblegateway.com/passage/?search=Hebrews+2%3A9&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "conflation_of_passages",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The vision anticipates a cutting off. It does not present worldwide atonement through that death as the predicted outcome.",
+            "source_ids": [
+              "d9_text",
+              "d926_net"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Hebrew passage predates the Christian interpretation. This priority applies to the death and atonement clauses as written.",
+            "source_ids": [
+              "d9_us",
+              "d9_h",
+              "ps30_cor"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Neither the disputed negative phrase nor the designation of the anointed figure identifies the world’s sins as the purpose of death.",
+            "source_ids": [
+              "d926_h",
+              "d926_net",
+              "d925_cam"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "The historical death is testable. The proposed worldwide removal of guilt has no specified independent test in this verse.",
+            "source_ids": [
+              "d9_text",
+              "ps22_heb2"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The execution and early interpretation are attested. The sacrificial effect for all humanity cannot be independently established from those reports.",
+            "source_ids": [
+              "mp_tacitus",
+              "ps30_cor",
+              "d926_jn"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The beneficiary language occurs in Hebrews. Daniel lacks the corresponding specification of whose sins the death addresses.",
+            "source_ids": [
+              "d926_h",
+              "d926_gr",
+              "ps22_heb2"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "The potentially distinctive feature is supplied by the proposed fulfilment texts. Daniel gives no prior criterion for recognizing that purpose.",
+            "source_ids": [
+              "d9_text",
+              "d926_jn"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Hebrews explicitly develops Psalm 8 here. Direct dependence on Daniel remains uncertain, as does independent verification of the effect.",
+            "source_ids": [
+              "ps22_heb2",
+              "ps8_text"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Combining the goal from verse 24 with the death from verse 26 and counting the result again as a separate success duplicates the proposed atonement.",
+            "source_ids": [
+              "messianic",
+              "d9_text",
+              "ps30_cor"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Daniel 9",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%209&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 53",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2053&version=NRSVUE"
+        },
+        {
+          "reference": "Psalm 8",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%208&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 2",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%202&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2015&version=NRSVUE"
+        },
+        {
+          "reference": "1 John 2",
+          "url": "https://www.biblegateway.com/passage/?search=1%20John%202&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The claim adds a purpose and a group of beneficiaries to the death in MP-308. Hebrews says Jesus experienced death for everyone. Does Daniel tell readers that the person who is cut off dies on behalf of others, and specifically to deal with their sins?",
+      "literary_historical_context": "Daniel’s prayer confesses the sins of his people. The decree in 9:24 includes atonement for wrongdoing among six goals for the people and Jerusalem. Verse 26 then describes the loss of an anointed figure and devastation of the city and sanctuary. These clauses belong to one explanation. Their proximity makes a connection worth investigating, but the passage leaves the means of atonement unstated.",
+      "original_language": "After the verb for cutting off, the Hebrew reads wĕʾên lô, approximately and there is nothing for him. The negative expression ʾên indicates absence. The preposition with its suffix means to him or for him. The missing item is debated. The NET suggests a lack of support. The KJV’s “but not for himself” makes it easy to hear a statement about whom the death benefits. Both the NET note and the Cambridge commentary reject that inference from the Hebrew. No alternative beneficiary is named.",
+      "interpretation": "Even if one grants the KJV wording, a death that brings the victim no benefit could be a political assassination. To reach the catalogue’s claim one must still establish that others benefit, that their sins are the problem the death resolves and that the benefit extends to the world. The argument does not depend on resolving exactly what the anointed figure lacks.",
+      "empirical_verification": "Hebrews 2:9 supplies a genuine beneficiary phrase, hyper pantos, rendered for everyone in the NRSVUE. Its immediate argument concerns Psalm 8, suffering and honour. Verse 17 explicitly introduces priestly atonement for the people’s sins. First John 2:2 states the worldwide scope most directly. Paul’s earlier tradition in 1 Corinthians 15:3 confirms that the interpretation of Jesus’ death as dealing with sins was already circulating. These sources attest the belief. Historical evidence of execution alone cannot verify the cancellation of guilt.",
+      "logical_analysis": "It is possible to express the proposed causal relationship explicitly. Isaiah 53:5 connects suffering to transgressions. Even the English parallel between being cut off in Isaiah 53:8 and Daniel 9:26 uses different Hebrew roots, gzr and krt. The difference does not rule out a thematic connection. It cautions against importing all the surrounding language of Isaiah into Daniel on the strength of the English phrase.",
+      "counterargument": "Mitchell Chase reads Daniel’s atonement goal and the death of the Messiah together in light of Jesus’ ransom saying. This is a coherent Christian reading across several texts. The key test is whether a reader of Daniel alone could distinguish that solution from one in which a murdered priest is a casualty of the crisis and forgiveness comes through a separate act of restoration. Daniel does not make the death the necessary cause of the forgiveness.",
+      "conclusion": "Hebrews supports a Christian interpretation of Jesus’ death for others. Daniel 9:26 leaves the purpose of the death unspecified. The worldwide atonement claim therefore lacks an established prediction in the cited verse, even if Jesus is granted as the person who dies.",
+      "key_findings": [
+        "The Hebrew describes an absence without naming beneficiaries.",
+        "Hebrews 2:9 names beneficiaries and 2:17 addresses atonement.",
+        "The same proposed effect is assessed from Daniel 9:24 in MP-305."
+      ],
+      "open_questions": [
+        "What wording in Daniel connects the death causally to atonement and extends its beneficiaries beyond the people and city named in verse 24?"
+      ],
+      "source_ids": [
+        "messianic",
+        "jer11_dan",
+        "d2_chase",
+        "ps23_isa53",
+        "s53_h",
+        "d926_on",
+        "d9_text",
+        "d926_net",
+        "d9_us",
+        "d9_h",
+        "ps30_cor",
+        "d926_h",
+        "d925_cam",
+        "ps22_heb2",
+        "mp_tacitus",
+        "d926_jn",
+        "d926_gr",
+        "ps8_text"
+      ]
+    },
+    "related_claims": [
+      "MP-254",
+      "MP-263",
+      "MP-264",
+      "MP-269",
+      "MP-278",
+      "MP-305",
+      "MP-308",
+      "MP-310"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-310",
     "source_group": "messianic",
     "source_number": 310,
-    "title": "Jesus dies before the temple falls",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus dies before the temple falls.",
+    "title": "Does Daniel place Jesus’ death before the temple’s destruction?",
+    "source_claim_summary": "The catalogue reads Daniel 9:26 as predicting that Jesus would die before the temple was destroyed. It cites Matthew 27:50–51, the account of Jesus’ death and the tearing of the temple curtain.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -55629,16 +55957,188 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+27%3A50-51&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The vision anticipates the loss of an anointed person and an attack on Jerusalem and its sanctuary.",
+            "source_ids": [
+              "d9_text",
+              "d9_h"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Daniel text predates the execution under Pilate and the Roman siege even on a second-century BCE dating.",
+            "source_ids": [
+              "d9_us",
+              "mp_tacitus",
+              "d926_mount"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The city and sanctuary are specific. The ruler, the victim and the interval between death and destruction are less certain.",
+            "source_ids": [
+              "d926_h",
+              "d9_us",
+              "d926_tan"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "An execution after the fall of the proposed temple would falsify the catalogue’s ordering. Both events can be dated independently of that claim.",
+            "source_ids": [
+              "pass_chron",
+              "d926_mount"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The execution under Pilate precedes the temple fire and demolition during the Roman conquest in 70 CE.",
+            "source_ids": [
+              "mp_tacitus",
+              "ps30_cor",
+              "d926_fire",
+              "d926_city",
+              "d926_mount"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The sequence fits and the physical destruction is substantial. The link to the final week and the identification of the victim remain unsettled.",
+            "source_ids": [
+              "d9_text",
+              "d926_gap",
+              "d926_anti",
+              "d926_tan"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A sanctuary’s destruction is a significant event. An unspecified earlier death is a weaker constraint than a named victim or measured interval.",
+            "source_ids": [
+              "d9_text",
+              "d926_mount",
+              "d926_on"
+            ]
+          },
+          "E2": {
+            "status": "satisfied",
+            "reason": "Paul records the death before the siege. Josephus and material evidence corroborate the later destruction. There is no evidence that the Roman army acted to fulfil Daniel. This finding concerns the order alone.",
+            "source_ids": [
+              "ps30_cor",
+              "mp_tacitus",
+              "d926_fire",
+              "d926_city",
+              "d926_iaa",
+              "d926_paul"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "This is a timing constraint on the death in MP-308. Isolating it leaves rival historical settings and the final week unresolved.",
+            "source_ids": [
+              "messianic",
+              "d9_text",
+              "d926_anti",
+              "d926_gap"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Daniel 9",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%209&version=NRSVUE"
+        },
+        {
+          "reference": "1 Maccabees 1",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Maccabees%201&version=NRSVUE"
+        },
+        {
+          "reference": "1 Maccabees 4",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Maccabees%204&version=NRSVUE"
+        },
+        {
+          "reference": "2 Maccabees 4",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Maccabees%204&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 24",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2024&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 27",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%2027&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 15",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2015&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Jesus died before the Romans destroyed the Jerusalem temple in 70 CE. The historical order is secure. The interpretive question is whether Daniel’s sequence identifies this death and this destruction. The catalogue’s two verses in Matthew cover only the first event and a sign inside the temple.",
+      "literary_historical_context": "Daniel 9:24 assigns the period to the people and Jerusalem. The following verses move from rebuilding to violent loss, war and disruption of sacrifice. Verse 26 first mentions the cutting off and then describes an attack on both city and sanctuary. Verse 27 adds a covenant for one week, interruption of offerings for half a week and a desolating abomination. An interpretation of the pair of events needs to account for how the final week relates to them.",
+      "original_language": "The opening Hebrew preposition ʾaḥărê (after) places the cutting off after the sixty-two weeks. It does not measure the interval from the death to the attack. The next clause names the people of a coming ruler as agents of destruction. The anointed figure is the victim in the preceding clause. The verse does not explicitly identify the coming ruler by name. The verb yašḥît, from šḥt, applies to both city and sanctuary. A reading that reduces the entire episode to ceremonial impurity would miss the attack on the city.",
+      "interpretation": "The earlier comparison is substantial. After the murder of Onias III, Antiochus IV plundered the temple. First Maccabees 1 also describes fire, demolition of houses and walls, a ban on offerings and a desecrating installation in 167 BCE. The sanctuary was later cleansed and a replacement altar dedicated. This gives the interruption of worship a close setting. It also exposes a limitation. The sanctuary building survived to be restored.",
+      "empirical_verification": "Matthew 27:50–51 describes Jesus dying as the curtain tears. The curtain presupposes a functioning temple in the story. It does not supply a date for the building’s destruction. Matthew 24:1–2 separately anticipates the fall of the buildings. The historical sequence can be checked without relying on either sign or prediction. Paul already reports Jesus’ death in a letter written around 56 CE, before the siege. Tacitus later places the execution under Pilate. Josephus describes the temple fire and subsequent demolition orders. Excavations near Wilson’s Arch also document localized destruction associated with 70 CE. Those remains cannot identify Daniel’s ruler.",
+      "logical_analysis": "An exact crucifixion date is unnecessary. Even the range of 29–34 CE considered by Helen Bond places the death roughly 36–41 years before 70. That fits the catalogue’s simple before condition. It exceeds one seven-year period if both events must fall within the final week. The grammar of verse 26 does not itself impose that limit. The problem arises when mapping both events onto a continuous timetable.",
+      "counterargument": "J. Paul Tanner gives a strong reason to prefer Rome for the destruction clause. The temple actually burned and the city suffered extensive demolition. The earlier attack damaged Jerusalem severely but did not end the sanctuary in the same way. A gap before the final week can accommodate events separated by decades. Its duration must be supplied by the interpreter. A symbolic chronology, such as Mitchell Chase’s, also allows a broader fit but gives less basis for an exact date. The earlier reading faces its own 67-year discrepancy in the preceding period, examined in MP-307.",
+      "conclusion": "Partial correspondence. The order of Jesus’ death and the temple’s destruction matches the catalogue’s condition. Rome provides the stronger match for physical destruction of the sanctuary. The historical order alone does not determine the identity of the anointed figure, the relation to the last week or the intended crisis.",
+      "key_findings": [
+        "The torn curtain and the destruction of the building are separate events.",
+        "The Roman attack fits physical destruction especially well. The Seleucid crisis closely fits disrupted worship.",
+        "A date range for Jesus’ death suffices to establish the order."
+      ],
+      "open_questions": [
+        "What textual marker would independently establish whether verse 26 spans decades, describes events within the final week or summarizes a crisis developed in verse 27?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps31_matthew",
+        "final_matthew",
+        "d9_mac",
+        "d2_chase",
+        "d925_cam",
+        "d9_text",
+        "d9_h",
+        "d9_us",
+        "mp_tacitus",
+        "d926_mount",
+        "d926_h",
+        "d926_tan",
+        "pass_chron",
+        "ps30_cor",
+        "d926_fire",
+        "d926_city",
+        "d926_gap",
+        "d926_anti",
+        "d926_on",
+        "d926_iaa",
+        "d926_paul"
+      ]
+    },
+    "related_claims": [
+      "MP-159",
+      "MP-300",
+      "MP-307",
+      "MP-308",
+      "MP-309"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-311",
