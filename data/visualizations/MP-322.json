@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-322",
+  "figures": [
+    {
+      "id": "mp322-zechariah-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Who rules, and where is the priest?",
+      "caption": "Track the owner of the throne as well as the identity of the priest. The same seating image can express different relationships.",
+      "description": "The KJV combines the roles. The NRSVUE and Greek Zechariah distinguish two figures. Hebrews positions the high priest beside God’s throne.",
+      "source_ids": [
+        "z6_kj",
+        "z6_text",
+        "z6_gr",
+        "mp154_heb8",
+        "ps110_text"
+      ],
+      "columns": [
+        "Text",
+        "Position of the priest",
+        "Relationship"
+      ],
+      "rows": [
+        [
+          "Zechariah 6:13 · KJV",
+          "The ruler is a priest on his throne.",
+          "The closing pair still needs explanation."
+        ],
+        [
+          "Zechariah 6:13 · NRSVUE",
+          "A priest is by the ruler’s throne.",
+          "Two people cooperate."
+        ],
+        [
+          "Zechariah 6:13 · Greek",
+          "The priest is at the ruler’s right.",
+          "The two share peaceful counsel."
+        ],
+        [
+          "Psalm 110:1, 4",
+          "The person invited to God’s right hand receives a priestly oath.",
+          "God addresses the exalted figure."
+        ],
+        [
+          "Hebrews 8:1–2",
+          "Jesus sits at the right hand of the heavenly throne.",
+          "The high priest serves in God’s sanctuary."
+        ]
+      ]
+    }
+  ]
+}
