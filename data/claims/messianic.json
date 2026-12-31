@@ -57654,8 +57654,8 @@
     "id": "MP-319",
     "source_group": "messianic",
     "source_number": 319,
-    "title": "Jesus visits the Second Temple",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus visits the Second Temple.",
+    "title": "Did Haggai predict a visit by Jesus to the Second Temple?",
+    "source_claim_summary": "The catalogue reads Haggai 2:6–9 as predicting that Jesus would visit the Second Temple. Its example is Luke 2:27–32, where Simeon receives the infant Jesus in the temple.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -57669,23 +57669,185 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A27-32&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "speculative_identification",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Haggai expects God to shake the nations, fill the house with glory and grant well-being there. These are future claims.",
+            "source_ids": [
+              "hg_text"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Persian-period rebuilding setting and the Greek Twelve place the promise before Jesus.",
+            "source_ids": [
+              "hg_ez",
+              "hg_gk",
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The house is identifiable. The passage names no visiting Messiah and gives no test for recognizing a particular visitor as the source of greater glory.",
+            "source_ids": [
+              "hg_text",
+              "hg_net"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A visit is historically testable in principle. A visitor’s divine presence surpassing all former glory has no independent measure in this account.",
+            "source_ids": [
+              "ps22_birth_luke",
+              "hg_tgc"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "An adult visit is well supported by the temple incident. The infant presentation and Simeon’s words have less independent support.",
+            "source_ids": [
+              "ps69_mark11",
+              "ps69_john2",
+              "ps69_templehist",
+              "ps22_birth_luke"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Attendance alone does not demonstrate a gathering of the nations’ wealth, greater glory for the building or the promised peace.",
+            "source_ids": [
+              "hg_text",
+              "ps22_birth_luke"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Visiting Jerusalem’s functioning sanctuary was an ordinary possibility for a Jewish pilgrim. Luke even describes annual family visits.",
+            "source_ids": [
+              "ps22_birth_luke",
+              "d926_mount"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Mark and John give grounds for a visit beyond Luke’s scene. The identification of the child with Haggai’s glory depends on interpretation.",
+            "source_ids": [
+              "ps69_mark11",
+              "ps69_john2",
+              "hg_tgc"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue isolates attendance from the larger promise. The temple activity considered in MP-124 and MP-159 supports the visit without making it a new fulfilment here.",
+            "source_ids": [
+              "messianic",
+              "hg_text",
+              "ps69_mark11"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Haggai 2",
+          "url": "https://www.biblegateway.com/passage/?search=Haggai%202&version=NRSVUE"
+        },
+        {
+          "reference": "Ezra 6",
+          "url": "https://www.biblegateway.com/passage/?search=Ezra%206&version=NRSVUE"
+        },
+        {
+          "reference": "Malachi 3",
+          "url": "https://www.biblegateway.com/passage/?search=Malachi%203&version=NRSVUE"
+        },
+        {
+          "reference": "Isaiah 49",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah%2049&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 2",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%202&version=NRSVUE"
+        },
+        {
+          "reference": "Mark 11",
+          "url": "https://www.biblegateway.com/passage/?search=Mark%2011&version=NRSVUE"
+        },
+        {
+          "reference": "John 2",
+          "url": "https://www.biblegateway.com/passage/?search=John%202&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 12",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%2012&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Jesus very probably visited the Second Temple. The harder question is why a visit would fulfil a promise about the building’s future splendour. The answer turns partly on whether Haggai expects treasure from many nations or one person desired by them.",
+      "literary_historical_context": "In 520 BCE Haggai addresses people rebuilding the Jerusalem temple. Some remember the earlier house and find the present work unimpressive. God urges them to continue, assures them of his presence and promises a change soon. Silver and gold belong to him, the house will surpass its earlier glory and the place will enjoy peace or prosperity. Ezra 6 describes imperial funding, the return of temple vessels and completion under Darius. That gives the expectation of resources from abroad a concrete setting, without establishing that the entire promise was realized then.",
+      "original_language": "The KJV’s “desire of all nations” can sound like a personal title. The Hebrew noun ḥemdat is singular in form, but the verb ûḇāʾû, “they will come,” is plural. The NET notes favour a collective sense or a plural reading. Swete’s Greek text has ta eklekta, a neuter plural referring to choice things. The NRSVUE’s singular “treasure” can likewise cover many gifts. The reference to precious metals in the very next verse gives the collective reading additional weight.",
+      "interpretation": "Luke’s scene has real points of contact. The child enters the temple, Simeon speaks of peace, and the blessing embraces the nations. But notice who receives each benefit. Simeon can now depart in peace. Jesus brings revelation to gentiles and glory to Israel. Haggai promises glory for the house and well-being in that place. Brian Tabb also traces the light for the nations language to Isaiah 49:6. Luke gives readers no explicit instruction here to identify the child with Haggai’s treasure.",
+      "empirical_verification": "Luke describes an infant brought by his parents for a religious observance. The same chapter later describes the family’s Passover journeys. Stronger evidence for the catalogue’s broad claim comes from the adult temple incident. Mark 11 and John 2 place it at different points in Jesus’ ministry, yet both locate Jesus in the temple precincts. A historical core is widely accepted, as discussed in MP-124. This supports a visit before the Roman destruction in 70 CE. It cannot verify Simeon’s encounter.",
+      "logical_analysis": "Assume the presentation happened exactly as Luke describes. Anyone else brought to the sanctuary would also meet the bare condition of entering it. To distinguish this visit, the argument needs the further premise that Jesus embodies God’s presence and thereby makes the house more glorious. The historical evidence for attendance cannot establish that premise.",
+      "counterargument": "Michael Barrett argues that the owner of all silver and gold hardly needs foreign financing. On his reading, the decisive gift is Christ’s presence, and Malachi 3:1 supplies an explicit coming to the temple. Mark Whitters traces how the Latin rendering helped readers hear a personal title in Haggai. This explains the Christian association. Yet ownership of wealth also explains why God can direct it to the builders. Malachi supplies the language of a visit, while Hebrews 12:26–28 takes up Haggai’s shaking in connection with an enduring kingdom. Neither passage identifies Simeon’s encounter as the fulfilment.",
+      "conclusion": "The visit is historically credible. Haggai promises a transformation of the sanctuary, and the strongest contextual reading of verse 7 concerns the nations’ valuables. Identifying one visitor with the promised glory requires a further theological judgment.",
+      "key_findings": [
+        "The historical case for a visit is stronger than the case for the particular infant encounter.",
+        "A singular English noun can represent a collection of valuables.",
+        "Luke assigns glory to Israel and peace to Simeon. Haggai speaks of the house and its location."
+      ],
+      "open_questions": [
+        "What evidence would show that this particular visit gave the temple the greater glory Haggai promised?"
+      ],
+      "source_ids": [
+        "messianic",
+        "hg_text",
+        "ps22_birth_luke",
+        "hg_ez",
+        "hg_gk",
+        "jon_date",
+        "hg_net",
+        "hg_tgc",
+        "ps69_mark11",
+        "ps69_john2",
+        "ps69_templehist",
+        "d926_mount",
+        "hg_paper",
+        "hg_kj",
+        "hg_he",
+        "hg_mal",
+        "sv_h12",
+        "i49b_tab"
+      ]
+    },
+    "related_claims": [
+      "MP-124",
+      "MP-159",
+      "MP-310",
+      "MP-320"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-320",
     "source_group": "messianic",
     "source_number": 320,
-    "title": "Jesus from Zerubbabel's lineage",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus from Zerubbabel's lineage.",
+    "title": "Does the signet promise require a descendant of Zerubbabel?",
+    "source_claim_summary": "The catalogue claims that Jesus would descend from Zerubbabel. It repeats the citation used for the previous entry, Luke 2:27–32. That passage describes Simeon receiving Jesus. The relevant genealogies are Matthew 1:12–16 and Luke 3:23–27.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -57699,16 +57861,180 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A27-32&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "source_factual_errors",
+        "speculative_identification",
+        "overlapping_claims",
+        "textual_variant"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Haggai looks forward to upheaval and a new role for Zerubbabel. The future orientation belongs to the promise addressed to him.",
+            "source_ids": [
+              "hg_text",
+              "dc_haggai_study"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The oracle belongs to the Persian-period setting and is present in the pre-Christian Greek Twelve.",
+            "source_ids": [
+              "dc_haggai_study",
+              "hg_gk",
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The recipient is named precisely. No future descendant is named or required to qualify for office by descent.",
+            "source_ids": [
+              "hg_ring",
+              "hg_text"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A defined biological route could be checked against family evidence. The verse supplies no standard for choosing between biological descent, dynastic standing and typology.",
+            "source_ids": [
+              "dc_haggai",
+              "hg_tgc",
+              "i7_mt",
+              "i11_lk"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Both Gospel lists include the same pair of names. Neither the cited temple scene nor the lists establish an independently documented biological chain to Jesus.",
+            "source_ids": [
+              "ps22_birth_luke",
+              "i7_mt",
+              "i11_lk"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The verse promises signet status to Zerubbabel. Appearing as an ancestor in a later genealogy does not show how that promise was realized.",
+            "source_ids": [
+              "hg_ring",
+              "i7_mt",
+              "i11_lk"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Verified descent through a specified branch would narrow the claim. The oracle itself supplies no such branch requirement for a future Messiah.",
+            "source_ids": [
+              "hg_text",
+              "dc_haggai_study"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "The pair was available in earlier Scripture. Shared tradition could explain agreement, but the lists give no direct evidence of how their compilers obtained these names.",
+            "source_ids": [
+              "hg_text",
+              "hg_chrg",
+              "i7_mt",
+              "i11_lk"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The supplied citation misses the claim. Replacing it with the genealogies improves the evidence for a tradition while leaving the same unresolved Joseph link as MP-051.",
+            "source_ids": [
+              "messianic",
+              "ps22_birth_luke",
+              "i7_mt",
+              "i11_lk"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Haggai 2",
+          "url": "https://www.biblegateway.com/passage/?search=Haggai%202&version=NRSVUE"
+        },
+        {
+          "reference": "Jeremiah 22",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah%2022&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 3",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%203&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 1",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%201&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+1&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 2",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%202&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 3",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%203&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Luke 2:27–32 never mentions Zerubbabel. The strongest evidence for the catalogue’s claim is elsewhere. Matthew and Luke both include Zerubbabel in their genealogies. The first question is why Haggai’s promise to a governor should be read as a requirement for his descendant.",
+      "literary_historical_context": "Haggai’s final message in 520 BCE addresses Zerubbabel, governor of Judah under Persian rule. God announces that he will shake kingdoms and overthrow military power. The governor receives a promise of divine choice. The speaker who overturns the thrones is God. Zerubbabel receives no instruction to seize one. Daniel O’Kennedy reads the passage as hope for a restored Davidic kingdom through Zerubbabel, a substantial case for a royal horizon beyond routine administrative work.",
+      "original_language": "A signet authenticated its owner’s decisions. In Haggai 2:23 the comparison kaḥôtām, “like a signet,” concerns the person addressed. The repeated singular “you” identifies Zerubbabel son of Shealtiel as the servant whom God has chosen. Jeremiah 22:24–30 had pictured God tearing King Coniah, also called Jeconiah, from his hand even if he were a signet. The same image now honours a member of that family. The reversal is meaningful even though Haggai never says that the Messiah must descend from him.",
+      "interpretation": "Read both Gospel lists from earlier to later generations. Matthew goes from Jechoniah through Salathiel and Zerubbabel to Abiud. Luke, read in reverse, gives Neri, Shealtiel, Zerubbabel and Rhesa. Salathiel and Shealtiel are forms of the same name. The difference before the shared pair calls for explanation if both lists mean the same father and son. The difference after it is less troublesome on its own. A man can have several sons. Neither Abiud nor Rhesa appears under those names in the list of Zerubbabel’s children in 1 Chronicles 3:19–20.",
+      "empirical_verification": "There is an earlier textual complication. The Hebrew-based NRSVUE lists Zerubbabel among Pedaiah’s sons. Swete’s Greek edition of 1 Chronicles 3:19 reads Shealtiel, agreeing with Haggai on that link. O’Kennedy discusses both textual and family explanations in note 103. Choosing the Greek reading would remove one difficulty. It would leave the Neri and Jechoniah difference in the Gospels and supply no missing record of later generations.",
+      "logical_analysis": "Both lists reach Joseph. Matthew 1:16 changes its pattern at that point, identifying Joseph as Mary’s husband and Mary as the mother of Jesus. Luke 3:23 qualifies Joseph’s paternity as what people supposed. Within the virgin conception accounts, even a complete biological pedigree for Joseph would still require an additional argument to establish Jesus’ genetic descent. A legal or social relationship could convey a family identity. It answers a different question from biological ancestry. Luke never explicitly assigns his list to Mary.",
+      "counterargument": "The strongest dynastic case combines the reversal of Jeremiah’s signet image with the shared Gospel names. It weakens any claim that Jeremiah permanently excluded every future role for Jeconiah’s family. Jeremiah’s restriction concerns successful rule on David’s throne, however, and a governor could receive divine favour without becoming king. Michael Barrett takes Zerubbabel as a figure anticipating a greater Davidic servant and allows kingship through a different line. That Christian reading illustrates the distinction. Someone can foreshadow a future king without being his ancestor. The legal and maternal proposals examined in MP-051 remain possible explanations of family identity, with no independent demonstration of a biological route here.",
+      "conclusion": "The catalogue cites the wrong passage. The genealogies support a tradition linking Jesus’ family to Zerubbabel. Haggai’s promise of renewed favour supplies no explicit descent requirement, and the biological connection remains unverified. The available evidence does not establish that descent was impossible.",
+      "key_findings": [
+        "Simeon’s blessing supplies no genealogical information about Zerubbabel.",
+        "The Gospel lists converge for two names. Different sons alone would pose no contradiction.",
+        "Restored favour for a governor, succession to a throne and biological descent are separate claims."
+      ],
+      "open_questions": [
+        "What evidence could identify the basis of the shared Shealtiel–Zerubbabel pair and explain the different parent named for Shealtiel?"
+      ],
+      "source_ids": [
+        "messianic",
+        "hg_text",
+        "ps22_birth_luke",
+        "dc_haggai_study",
+        "hg_gk",
+        "jon_date",
+        "hg_ring",
+        "dc_haggai",
+        "hg_tgc",
+        "i7_mt",
+        "i11_lk",
+        "hg_chrg",
+        "dc_jeremiah",
+        "hg_chr",
+        "dc_matthew",
+        "dc_levin",
+        "dc_friedeman",
+        "dc_guignard",
+        "ps89roy_lk"
+      ]
+    },
+    "related_claims": [
+      "MP-051",
+      "MP-056",
+      "MP-299",
+      "MP-319"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-321",
