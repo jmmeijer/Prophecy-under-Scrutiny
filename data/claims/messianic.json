@@ -60857,8 +60857,8 @@
     "id": "MP-337",
     "source_group": "messianic",
     "source_number": 337,
-    "title": "God ends protection because Jesus is rejected",
-    "source_claim_summary": "The source interprets this passage as referring to the following: God ends protection because Jesus is rejected.",
+    "title": "Did breaking Favor predict the siege of Jerusalem?",
+    "source_claim_summary": "The catalogue reads the broken staff as God withdrawing protection because Jesus was rejected. It cites Jesus’ lament over Jerusalem in Luke 19:41–44.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -60872,23 +60872,152 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+19%3A41-44&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "causal_attribution_not_established",
+        "unverifiable_supernatural_causation",
+        "retrospective_interpretation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "uncertain",
+            "reason": "The shepherd enacts a cancellation. A future siege is one interpretation of the act.",
+            "source_ids": [
+              "z11_text",
+              "z11_const"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Zechariah predates the destruction in 70 CE.",
+            "source_ids": [
+              "jon_date",
+              "judah_diaspora"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Even the parties to the covenant are disputed. No city, army or generation is specified.",
+            "source_ids": [
+              "z11_clark",
+              "z11_h10"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "Jerusalem escaping siege would count against Luke’s warning. Military defeat alone cannot test a divine decision.",
+            "source_ids": [
+              "ps118_lk19",
+              "judah_diaspora"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "The siege and destruction are historically documented. Luke supplies the explanation under review.",
+            "source_ids": [
+              "judah_diaspora",
+              "ps118_lk19"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Loss of security fits both scenes, but Luke identifies no covenant with all peoples or witnesses to its cancellation.",
+            "source_ids": [
+              "z11_text",
+              "ps118_lk19"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Several defeats could illustrate a loss of protection once the parties and date are left open.",
+            "source_ids": [
+              "z11_clark",
+              "z11_text"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Independent evidence establishes destruction. The proposed cause relies on a theological interpretation of the disaster.",
+            "source_ids": [
+              "z11_weep",
+              "judah_diaspora"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-331 already cites Luke 19:41–44. The staff adds a symbol to the comparison without adding another historical outcome.",
+            "source_ids": [
+              "messianic",
+              "ps118_lk19"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 11:4-17",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2011%3A4-17&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 19:28-48",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2019%3A28-48&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 21:20-24",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%2021%3A20-24&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The shepherd breaks Favor, the first of two staffs. Those watching understand the act as a message from the Lord. In Luke, Jesus weeps because Jerusalem has missed an opportunity for peace and describes enemies encircling the city.",
+      "literary_historical_context": "The two staffs help interpret one another. Verse 10 concerns a covenant with all the peoples. Verse 14 identifies the bond broken by the second act as kinship between Judah and Israel. The first act could concern external security and the second internal cohesion. Only the second names the communities involved.",
+      "original_language": "The Hebrew kol hāʿammîm is plural. If it means foreign nations, the proposed covenant restrains outsiders from attacking. David J. Clark questions the evidence for such an agreement and prefers the tribes of Israel. The choice changes who is bound by the covenant and what its cancellation would do.",
+      "interpretation": "Thomas Constable understands Favor as the security God provided. Verse 9 supports that reading by exposing the flock to destruction. Luke also gives a reason for disaster, the city’s failure to recognize its divine visitation. Luke never identifies that failure with the cancellation of an agreement involving all peoples.",
+      "empirical_verification": "Roman forces destroyed Jerusalem in 70 CE. The siege provides a historical point of comparison. The Harvard Theological Review study reads Luke’s lament as a response to that catastrophe. An earlier warning remains possible. Neither the military evidence nor the date of the warning settles why God would allow the city to fall.",
+      "logical_analysis": "Which rejection comes first? Mutual hostility in verse 8 precedes the breaking of Favor. The insulting payment in verses 12–13 follows it. If the thirty pieces represent Judas’s betrayal, that particular act cannot explain an earlier cancellation in a strictly sequential reading. The date specified in verse 11 belongs to the symbolic act, giving no interval to a Roman siege.",
+      "counterargument": "A Christian reader can appeal to earlier hostility toward Jesus and distinguish a decision to withdraw protection from its later military consequences. This allows time between rejection and disaster. It still requires a reason to identify this flock with Jerusalem in Jesus’ generation. Luke itself depicts disciples praising Jesus as he approaches the city, so the lament cannot establish unanimous rejection.",
+      "conclusion": "Loss of protection is a plausible reading of Favor. The siege is historical. The proposed cause and the identification of this covenant with Jerusalem’s fate in 70 CE remain unverified.",
+      "key_findings": [
+        "The parties to the first covenant are disputed.",
+        "The payment follows the breaking of Favor.",
+        "MP-331 uses the same lament and the same disaster."
+      ],
+      "open_questions": [
+        "What evidence before the siege identifies the covenant in verse 10 with Jerusalem’s response to Jesus?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z11_text",
+        "z11_clark",
+        "z11_const",
+        "z11_h10",
+        "jon_date",
+        "ps118_lk19",
+        "judah_diaspora",
+        "z11_weep"
+      ]
+    },
+    "related_claims": [
+      "MP-331",
+      "MP-336",
+      "MP-338",
+      "MP-339"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-338",
     "source_group": "messianic",
     "source_number": 338,
-    "title": "Jesus identified as divine",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus identified as divine.",
+    "title": "Does the shepherd’s authority identify him as God?",
+    "source_claim_summary": "The catalogue reads Zechariah 11:10–11 as predicting a divine Messiah and cites Jesus’ statement about knowing the Father in John 14:7.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -60902,16 +61031,147 @@
         "url": "https://www.biblegateway.com/passage/?search=John+14%3A7&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "not_satisfied",
+            "reason": "The scene describes recognition of an enacted message. It gives no forecast about the nature of a coming Messiah.",
+            "source_ids": [
+              "z11_text",
+              "z11_h11"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The shepherd text precedes John’s account.",
+            "source_ids": [
+              "jon_date",
+              "pw_j14"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Both direct divine speech and prophetic representation explain the possessive in verse 10.",
+            "source_ids": [
+              "z11_h10",
+              "z11_clark"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "A commissioned human messenger could produce the same recognition. No observation here distinguishes the two readings.",
+            "source_ids": [
+              "z11_text",
+              "z11_clark"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John documents belief in Jesus’ divinity. The divine nature claimed goes beyond what that testimony can verify.",
+            "source_ids": [
+              "pw_j14",
+              "ps22_john20"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Knowing the Father through Jesus differs from recognizing the source of a message about a covenant.",
+            "source_ids": [
+              "pw_j14",
+              "z11_h11"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Divine authorization is expected within a prophetic commission and does not uniquely identify Jesus.",
+            "source_ids": [
+              "z11_text"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "John’s theological portrait supplies the proposed identification and cannot independently verify that interpretation of the shepherd.",
+            "source_ids": [
+              "ps69_john1",
+              "pw_j14"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "MP-342 repeats the divine identity claim using adjacent verses. Neither pairing establishes that readers could identify this prediction in advance.",
+            "source_ids": [
+              "messianic",
+              "z11_text"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Zechariah 11:4-17",
+          "url": "https://www.biblegateway.com/passage/?search=Zechariah%2011%3A4-17&version=NRSVUE"
+        },
+        {
+          "reference": "John 14:5-11",
+          "url": "https://www.biblegateway.com/passage/?search=John%2014%3A5-11&version=NRSVUE"
+        },
+        {
+          "reference": "John 1:1-18",
+          "url": "https://www.biblegateway.com/passage/?search=John%201%3A1-18&version=NRSVUE"
+        },
+        {
+          "reference": "John 20:24-31",
+          "url": "https://www.biblegateway.com/passage/?search=John%2020%3A24-31&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The shepherd claims the covenant as his own. The observers recognize a message from the Lord. In John, Jesus tells his disciples that knowing him gives them knowledge of his Father. The argument turns on what each group recognizes.",
+      "literary_historical_context": "In verse 4 the Lord commissions a speaker to tend the flock. In verse 7 the speaker takes the staffs. In verse 13 the Lord again gives him an instruction. Reading verse 10 between those commands allows a prophet to speak in the first person for the one who commissioned him.",
+      "original_language": "The first person in berîtî, “my covenant,” gives the divine reading its force. In verse 11 the expression devar YHWH means a word or message from the Lord. The observers recognize the source of the communication. The clause does not call the shepherd YHWH or give him the title Messiah.",
+      "interpretation": "Clark considers both a change to direct divine speech and a prophet speaking for God. He favors the latter on narrative grounds. Even if God speaks directly in verse 10, identifying the speaker as God at that moment leaves another question open. What identifies that voice as a future Messiah?",
+      "empirical_verification": "John 14:7 has variant readings concerning whether the disciples already know Jesus. Both relate knowledge of Jesus to knowledge of the Father. Philip’s request in verse 8 leads to the stronger language of seeing the Father in Jesus and their mutual indwelling in verses 9–11. This establishes what the Gospel teaches about revelation. It provides no independent test of Jesus’ divine nature.",
+      "logical_analysis": "The proposed parallel changes the object of recognition. In Zechariah observers understand an enacted message. In John disciples learn whom Jesus reveals. A messenger can communicate God’s own words under either a human or a divine interpretation of the messenger. That shared feature cannot decide between them.",
+      "counterargument": "The strongest Christian case draws on the whole Gospel. John 1:1, 14 connects the divine Word with embodied life, and Thomas addresses Jesus as God in 20:28. A reader who accepts that portrait can see the shepherd as anticipating Jesus. The argument still runs from John back to Zechariah unless the earlier text independently singles out a divine Messiah.",
+      "conclusion": "John offers substantial evidence for a Christian belief in Jesus’ divinity. Zechariah’s observers affirm the divine origin of a message. That recognition falls short of a prediction about the nature of a future Messiah.",
+      "key_findings": [
+        "The first-person covenant language deserves weight.",
+        "The Lord commissions and later instructs the shepherd.",
+        "John 20:28 is more explicit about Jesus’ identity than the cited verse."
+      ],
+      "open_questions": [
+        "What would distinguish a divine Messiah from a prophet speaking for God in this scene alone?"
+      ],
+      "source_ids": [
+        "messianic",
+        "z11_text",
+        "z11_h10",
+        "z11_h11",
+        "z11_clark",
+        "z11_const",
+        "jon_date",
+        "pw_j14",
+        "ps69_john1",
+        "ps22_john20"
+      ]
+    },
+    "related_claims": [
+      "MP-333",
+      "MP-337",
+      "MP-342"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-339",

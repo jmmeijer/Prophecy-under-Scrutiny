@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-337",
+  "figures": [
+    {
+      "id": "mp337-favor-order",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Which rejection precedes the broken staff?",
+      "caption": "The order tests a sequential reading. The catalogue could also treat the scenes as different aspects of rejection.",
+      "description": "Four moments in the shepherd drama compared with their proposed Gospel parallels.",
+      "source_ids": [
+        "messianic",
+        "z11_text",
+        "ps118_lk19"
+      ],
+      "columns": [
+        "Zechariah 11",
+        "Action",
+        "Proposed parallel"
+      ],
+      "rows": [
+        [
+          "8",
+          "Mutual hostility",
+          "MP-335 · contempt"
+        ],
+        [
+          "9",
+          "Shepherd stops tending",
+          "MP-336 · end of ministry"
+        ],
+        [
+          "10–11",
+          "Favor broken",
+          "MP-337 · loss of protection"
+        ],
+        [
+          "12–13",
+          "Wages paid",
+          "MP-339 · betrayal payment"
+        ]
+      ]
+    }
+  ]
+}
