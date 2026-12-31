@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-304",
+  "figures": [
+    {
+      "id": "mp304-daniel-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "What does the catalogue select from the six goals?",
+      "caption": "The entries draw on a single decree. The last row shows the difference between the action in Daniel and the description in the catalogue.",
+      "description": "The list selects the second, third and apparently sixth clauses. The other purposes remain part of the context.",
+      "source_ids": [
+        "d9_text",
+        "d9_net",
+        "messianic"
+      ],
+      "columns": [
+        "Clause",
+        "Goal in Daniel 9:24",
+        "Use in this batch"
+      ],
+      "rows": [
+        [
+          "1",
+          "Bring transgression to an end",
+          "Context for the next clause"
+        ],
+        [
+          "2",
+          "End sin or seal up sins",
+          "MP-304 asks whether sin ended."
+        ],
+        [
+          "3",
+          "Atone for wrongdoing",
+          "MP-305 asks about reconciliation."
+        ],
+        [
+          "4",
+          "Bring lasting righteousness",
+          "A wider outcome to explain"
+        ],
+        [
+          "5",
+          "Seal vision and prophet",
+          "A second use of sealing language"
+        ],
+        [
+          "6",
+          "Anoint a most holy place, thing or person",
+          "MP-306 describes Jesus as holy."
+        ]
+      ]
+    }
+  ]
+}

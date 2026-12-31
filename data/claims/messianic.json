@@ -54786,8 +54786,8 @@
     "id": "MP-304",
     "source_group": "messianic",
     "source_number": 304,
-    "title": "Jesus brings sin to an end",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus brings sin to an end.",
+    "title": "What would it mean for sin to end?",
+    "source_claim_summary": "The catalogue reads Daniel 9:24 as a prediction that Jesus would bring sins to an end and cites Galatians 1:3–5.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -54801,23 +54801,162 @@
         "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A3-5&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "selective_correspondence",
+        "textual_variant",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The six purposes describe outcomes anticipated for the allotted period.",
+            "source_ids": [
+              "d9_text",
+              "d9_gos"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Even the historical reading tied to the Antiochene crisis places the expectation before Paul’s account of Jesus.",
+            "source_ids": [
+              "d9_us",
+              "ps69_gal1"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The people and city are identified. The written and read forms and the possible senses of ending sin leave the outcome less precise.",
+            "source_ids": [
+              "d9_h",
+              "d9_net"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "A defined rebellion could cease observably. The cancellation of guilt before God has no equivalent public test.",
+            "source_ids": [
+              "d9_text",
+              "d9_gal",
+              "pass_heb9"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Paul describes rescue and still anticipates transgressions. No cessation among the named people is documented in the citation.",
+            "source_ids": [
+              "ps69_gal1",
+              "d9_gal"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "A self-offering for sins does not by itself establish the completion of the second goal within the specified period.",
+            "source_ids": [
+              "d9_text",
+              "ps69_gal1"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A demonstrable end to entrenched wrongdoing would be distinctive. A declaration of forgiveness is a different kind of evidence.",
+            "source_ids": [
+              "d9_text",
+              "ps69_gal1"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Galatians does not cite the seventy weeks. Its independent value for the effect of the sacrifice remains uncertain.",
+            "source_ids": [
+              "ps69_gal1",
+              "d9_text"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Treating the second and third clauses as the same removal of guilt counts the same proposed effect twice. Treating them separately leaves cessation unshown.",
+            "source_ids": [
+              "messianic",
+              "d9_h",
+              "ps69_gal1",
+              "pass_rom5"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Daniel 9",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%209&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 1",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians%201&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 6",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians%206&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 9",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%209&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Gabriel gives Daniel six goals for the period assigned to his people and Jerusalem. The catalogue takes the second goal as a prediction about Jesus. Paul says that Jesus gave himself for sins to rescue people from the present evil age. What, in that account, has come to an end?",
+      "literary_historical_context": "Daniel opens Jeremiah’s prophecy of seventy years and prays about the disobedience that led to Jerusalem’s ruin. He includes himself in the confession. Gabriel answers with seventy sevens, commonly understood as weeks of years. On the historical reading represented by the USCCB notes, the horizon extends to the persecution under Antiochus IV. Christian readings extend the horizon to Christ. Neither the number alone nor the six purpose clauses name the person who accomplishes each goal.",
+      "original_language": "The second clause has a written form (ketiv) meaning to seal up sins and a traditional reading (qere) meaning to bring sin to an end. The noun also changes from plural to singular. The NET notes favour the latter reading, as does the NRSVUE translation. The written form recalls the later sealing of vision and prophet. Even granting the stronger language of completion, the verse leaves open whether the focus is conduct, liability or a particular history of rebellion.",
+      "interpretation": "The neighbouring clauses matter. Ending transgression, ending sin and atoning for guilt can reinforce one another. If ending sin means removing guilt, MP-304 substantially overlaps MP-305. If it means that the rebellion itself ceases, evidence of forgiveness alone will not establish that result. The stated scope is Daniel’s people and city. A single modern example of unrelated wrongdoing would be a poor test.",
+      "empirical_verification": "Galatians 1:4 gives the purpose of Jesus’ self-gift. Paul still calls the age evil. In the same letter he tells believers how to restore a person caught in wrongdoing (6:1). That instruction makes a claim of immediate moral perfection unlikely even within the Christian community. It does not measure conduct across Jerusalem or establish when the city’s rebellion ended.",
+      "logical_analysis": "The catalogue cites a remedy for sins as evidence of their end. To establish a change in conduct, it would need to identify the relevant rebellion and show when it ceased among the intended people. To establish removal of guilt before God, it would need grounds for accepting the theological effect attributed to the death. Those are different tests.",
+      "counterargument": "The Gospel Coalition study appeals to Hebrews 9:26, a stronger verbal parallel than Galatians. Hebrews describes a decisive removal of sin through sacrifice while verse 28 still anticipates future salvation. Tanner likewise distinguishes the provision made by Jesus from a future national cleansing. Both readings explain why wrongdoing might continue. A future cleansing, however, remains outstanding on that account.",
+      "conclusion": "Daniel anticipates a decisive resolution of sin. Galatians attests belief in Jesus’ saving action. The letter neither documents the end of rebellion for Daniel’s people nor independently verifies the removal of guilt.",
+      "key_findings": [
+        "The Hebrew tradition preserves both sealing and ending language.",
+        "The same letter anticipates wrongdoing among believers.",
+        "A forgiveness reading overlaps the next catalogue entry."
+      ],
+      "open_questions": [
+        "Which rebellion or liability is meant, and what would show that it ended for the people and city named in the decree?"
+      ],
+      "source_ids": [
+        "messianic",
+        "d9_tgc",
+        "d9_tan",
+        "d9_text",
+        "d9_gos",
+        "d9_us",
+        "ps69_gal1",
+        "d9_h",
+        "d9_net",
+        "d9_gal",
+        "pass_heb9",
+        "pass_rom5"
+      ]
+    },
+    "related_claims": [
+      "MP-264",
+      "MP-290",
+      "MP-305",
+      "MP-306",
+      "MP-309"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-305",
     "source_group": "messianic",
     "source_number": 305,
-    "title": "Jesus makes atonement for wrongdoing",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus makes atonement for wrongdoing.",
+    "title": "Does Paul’s account of reconciliation fulfil Daniel’s atonement clause?",
+    "source_claim_summary": "The catalogue connects the third purpose in Daniel 9:24 with reconciliation through Jesus in Romans 5:10 and 2 Corinthians 5:18–21.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -54835,23 +54974,168 @@
         "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+5%3A18-21&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "unverifiable_supernatural_causation",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The decree explicitly anticipates atonement as one purpose of the period.",
+            "source_ids": [
+              "d9_text",
+              "d9_h"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The expectation precedes the execution of Jesus and the Pauline letters even under a second-century BCE reading.",
+            "source_ids": [
+              "d9_us",
+              "pass_rom5"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "The problem of guilt is specified. The agent, means and connection to the death in verse 26 are left open.",
+            "source_ids": [
+              "d9_h",
+              "d9_text"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "An execution can be investigated. Its efficacy before God cannot be read off the historical circumstances of death.",
+            "source_ids": [
+              "mp_tacitus",
+              "pass_rom5",
+              "ps22_paul"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "The death and Paul’s belief are attested. Whether the death actually removed the guilt specified by Daniel remains unresolved.",
+            "source_ids": [
+              "mp_tacitus",
+              "pass_rom5",
+              "ps22_paul"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Forgiveness and reconciliation correspond closely. The recipients, timing and proposed mechanism of fulfilment are not established by that parallel.",
+            "source_ids": [
+              "d9_text",
+              "ps22_paul"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Atonement already belongs to Israel’s ritual and prayer traditions. The specific death proposed as exceptional is not identified in the clause.",
+            "source_ids": [
+              "levbatch_lev16",
+              "d9_text"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Neither letter explicitly cites Daniel 9 here. Both express Paul’s interpretation and provide no independent check on its divine effect.",
+            "source_ids": [
+              "pass_rom5",
+              "ps22_paul"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same sacrificial interpretation recurs in earlier entries and MP-309. Reading the death back into the purpose clause supplies a link the text leaves unstated.",
+            "source_ids": [
+              "messianic",
+              "d9_text",
+              "pass_heb9"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Daniel 9",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%209&version=NRSVUE"
+        },
+        {
+          "reference": "Leviticus 16",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus%2016&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 5",
+          "url": "https://www.biblegateway.com/passage/?search=Romans%205&version=NRSVUE"
+        },
+        {
+          "reference": "2 Corinthians 5",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Corinthians%205&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 9",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%209&version=NRSVUE"
+        }
+      ],
+      "text_summary": "This entry has a closer conceptual match than a shared English word might suggest. Daniel anticipates a remedy for guilt. Paul says God reconciles people through Christ and explains that God no longer counts their trespasses against them. The harder question is whether Daniel specifies how this will happen.",
+      "literary_historical_context": "Daniel confesses the wrongdoing of the people and their ancestors. In verses 16–19 he asks God to forgive, look favourably on the ruined sanctuary and act for the sake of the divine name. Gabriel arrives at the time associated with the evening offering. Atonement answers the prayer directly. The six clauses in verse 24 set out purposes for the period without assigning them all to the anointed figure mentioned later.",
+      "original_language": "The Hebrew lĕkappēr ʿāwōn concerns making atonement for iniquity. Leviticus 16 illustrates how atonement can involve cleansing the sanctuary and the people. Paul uses forms of katallassō, to reconcile. In Romans the contrast is between enemies and a restored relationship. In 2 Corinthians the refusal to count trespasses supplies the strongest bridge to Daniel. The overlap is real even though the verbs emphasize different aspects of the remedy.",
+      "interpretation": "Romans 5:10 attributes reconciliation to the Son’s death and looks ahead to salvation through his life. In 2 Corinthians 5:18–21 God initiates reconciliation through Christ, entrusts the message to others and appeals to hearers to be reconciled. The move from the people of Jerusalem to the world broadens the scope. A wider offer could include Daniel’s people, but it does not document its realization for them within the allotted period.",
+      "empirical_verification": "The execution of Jesus and the effect attributed to it have different evidence. Paul provides early testimony to both the death and its interpretation. Tacitus later reports the execution under Pontius Pilate. His report supports the historical setting of the death. It offers no way to determine whose guilt God cancelled. The two letters are separate occasions on which the same author expresses his conviction.",
+      "logical_analysis": "One can read the cutting off of an anointed figure in 9:26 beside the atonement in 9:24. To infer a sacrificial death requires an additional link. Verse 26 does not say that the person dies for the sins of others or that this death causes the atonement. The catalogue makes that further claim separately in MP-309.",
+      "counterargument": "Calvin finds a promise of pardon surpassing earlier sacrifices in the connection between atonement and lasting righteousness. Hebrews 9 develops the case for Christ as priest and sacrifice. Together they explain why Christians could see a definitive solution to the guilt Daniel confesses. The sanctuary reading also has explanatory force. Leviticus already connects the removal of guilt with purification of sacred space, without requiring the execution of a messianic agent.",
+      "conclusion": "Paul offers substantial theological correspondence. The evidence supports Jesus’ death and early belief in its reconciling meaning. Daniel leaves the means open, and the divine effect claimed for that death remains unverified.",
+      "key_findings": [
+        "Non-imputation of trespasses gives the closest point of contact.",
+        "The two letters come from the same author.",
+        "Daniel 9:26 supplies no explicit causal link between the death and atonement."
+      ],
+      "open_questions": [
+        "What feature of the decree would distinguish atonement through the death of a particular person from forgiveness and restoration of the sanctuary?"
+      ],
+      "source_ids": [
+        "messianic",
+        "d9_rom",
+        "d9_cor",
+        "d9_cal",
+        "d9_gos",
+        "d9_text",
+        "d9_h",
+        "d9_us",
+        "pass_rom5",
+        "mp_tacitus",
+        "ps22_paul",
+        "levbatch_lev16",
+        "pass_heb9"
+      ]
+    },
+    "related_claims": [
+      "MP-034",
+      "MP-037",
+      "MP-264",
+      "MP-269",
+      "MP-304",
+      "MP-309"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-306",
     "source_group": "messianic",
     "source_number": 306,
-    "title": "Jesus' sacred status",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' sacred status.",
+    "title": "Does anointing the most holy mean that Jesus would be holy?",
+    "source_claim_summary": "The catalogue links Daniel 9:24 to the holiness of Jesus in Luke 1:35. It does not specify which words in the verse it has in mind. The final clause about anointing offers the closest connection.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -54865,16 +55149,173 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A35&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "selective_correspondence"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The last purpose clause anticipates an anointing within the period decreed for Jerusalem and the people.",
+            "source_ids": [
+              "d9_text",
+              "d9_h"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The wording belongs to a Jewish vision predating the account of Jesus’ birth.",
+            "source_ids": [
+              "d9_us",
+              "d9_gos"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "The clause specifies an action. It does not specify a child who will be holy from conception.",
+            "source_ids": [
+              "d9_h",
+              "d9_net",
+              "is9_lk1"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "An act of consecration could be reported. Holiness at conception supplies no independent criterion for detecting the proposed anointing.",
+            "source_ids": [
+              "d9_ex",
+              "d9_mac",
+              "is9_lk1"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Luke attests the attribution of holiness to Jesus. The sacred status itself is not independently measurable.",
+            "source_ids": [
+              "is9_lk1",
+              "d9_lk"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The announcement does not describe the act of anointing even if the disputed object is a person.",
+            "source_ids": [
+              "d9_h",
+              "is9_lk1"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "Holiness applies to numerous sacred persons and objects. The selected attribute does little to distinguish one candidate.",
+            "source_ids": [
+              "d9_ex",
+              "d9_chr",
+              "d9_us"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Luke 1:35 does not cite Daniel 9:24. Shared holiness language alone cannot establish direct literary dependence.",
+            "source_ids": [
+              "is9_lk1",
+              "d9_text"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "Moving between sacred status, commissioning and royal exaltation changes the proposed event. The citation gives no stable basis for that choice.",
+            "source_ids": [
+              "messianic",
+              "ps38_acts",
+              "d9_person",
+              "is9_lk1"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Daniel 9",
+          "url": "https://www.biblegateway.com/passage/?search=Daniel%209&version=NRSVUE"
+        },
+        {
+          "reference": "Exodus 30",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus%2030&version=NRSVUE"
+        },
+        {
+          "reference": "1 Chronicles 23",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2023&version=NRSVUE"
+        },
+        {
+          "reference": "1 Maccabees 4",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Maccabees%204&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 4",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%204&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 10",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%2010&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The last goal in Daniel 9:24 describes an action, the anointing of a most holy place, object or person. Gabriel tells Mary that her child will be holy. Even if both texts refer to a person, does the announcement describe that action?",
+      "literary_historical_context": "Daniel asks God to turn his attention to the desolate sanctuary (9:17). Gabriel arrives at the time of the evening offering (9:21). The explanation later mentions destruction of the city and sanctuary and the interruption of sacrifice (9:26–27). Greg Goswell argues that reconsecration of the sanctuary answers the problem running through the chapter. The reference to Jerusalem in the decree gives that reading a specific setting.",
+      "original_language": "The Hebrew limšōaḥ qōdeš qodāšîm combines an infinitive, to anoint, with an expression of the highest degree of holiness. The noun for place is supplied in the NRSVUE, which also allows thing or person in its footnote. Exodus 30:26–30 gives a close comparison. The tent and vessels are anointed and become most holy. Aaron and his sons are also anointed for priestly service. In Luke 1:35 the Greek hagion describes the child. No verb of anointing appears there.",
+      "interpretation": "The best argument for a person comes from the nearby anointed figures and the disputed parallel in 1 Chronicles 23:13. Tanner understands the latter to designate Aaron as most holy. The NRSVUE instead says Aaron was set apart to consecrate the most holy things. Even Tanner favours a sanctuary in Daniel. The shared Hebrew root for anointing in verses 24–26 invites comparison, but does not require the object in verse 24 to be the individual cut off in verse 26.",
+      "empirical_verification": "First Maccabees 4:36–59 recounts cleansing the sanctuary, replacing the defiled altar and dedicating the new one. It gives the sanctuary reading a historical comparison. The account does not explicitly report anointing the altar with oil, so it cannot settle the precise fulfilment question. Luke 1:35 reports an announcement about conception and the child’s status. It supplies no account of consecrating a sanctuary or installing a ruler.",
+      "logical_analysis": "Grant the catalogue the personal reading. A person can be called holy before receiving an appointment. Calling the child holy would therefore still leave the action in Daniel to be established. The difference matters even if one accepts every detail of the birth narrative.",
+      "counterargument": "Luke 4:18 and Acts 10:38 make a stronger Christian case because they explicitly associate Jesus with anointing by the Spirit. Luke 4 reads from Isaiah, while Acts relates the anointing to Jesus’ ministry. The Shepherding the Flock commentary considers that ministry and instead favours royal exaltation. These options require a further choice of event. The catalogue’s citation to Luke 1:35 cannot decide between them.",
+      "conclusion": "The sanctuary reading best fits Daniel’s prayer and the ensuing disruption of worship. A personal reading remains possible. On either reading the announcement of the child’s holiness fails to establish the predicted anointing.",
+      "key_findings": [
+        "The Hebrew leaves the precise object of anointing open.",
+        "The sanctuary context gives a reason to prefer a sacred place or object.",
+        "Luke and Acts use explicit anointing language elsewhere."
+      ],
+      "open_questions": [
+        "What would identify the object as a particular ruler and distinguish his conception, commissioning and enthronement as the intended event?"
+      ],
+      "source_ids": [
+        "messianic",
+        "d9_gos",
+        "d9_tan",
+        "ps45_luke4",
+        "d9_text",
+        "d9_h",
+        "d9_us",
+        "d9_net",
+        "is9_lk1",
+        "d9_ex",
+        "d9_mac",
+        "d9_lk",
+        "d9_chr",
+        "ps38_acts",
+        "d9_person"
+      ]
+    },
+    "related_claims": [
+      "MP-115",
+      "MP-191",
+      "MP-288",
+      "MP-304",
+      "MP-305",
+      "MP-307",
+      "MP-308"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-307",

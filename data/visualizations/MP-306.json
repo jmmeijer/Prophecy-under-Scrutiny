@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-306",
+  "figures": [
+    {
+      "id": "mp306-daniel-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Who or what is anointed?",
+      "caption": "Read the action and its object together. Luke describes holiness at conception and speaks of anointing elsewhere.",
+      "description": "Exodus gives examples of objects and priests. Daniel leaves the object debated. Luke and Acts distinguish the child’s status from a commission.",
+      "source_ids": [
+        "d9_ex",
+        "d9_h",
+        "d9_text",
+        "is9_lk1",
+        "ps38_acts"
+      ],
+      "columns": [
+        "Passage",
+        "Subject or object",
+        "Action or status"
+      ],
+      "rows": [
+        [
+          "Exodus 30:26–29",
+          "Tent and equipment",
+          "Anointed and consecrated as most holy"
+        ],
+        [
+          "Exodus 30:30",
+          "Aaron and his sons",
+          "Anointed to serve as priests"
+        ],
+        [
+          "Daniel 9:24",
+          "A most holy place, thing or person",
+          "Anointing is a goal of the decree."
+        ],
+        [
+          "Luke 1:35",
+          "The expected child",
+          "Gabriel calls the child holy."
+        ],
+        [
+          "Acts 10:38",
+          "Jesus of Nazareth",
+          "God anoints him with the Spirit and power."
+        ]
+      ]
+    }
+  ]
+}

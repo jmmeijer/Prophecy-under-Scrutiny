@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-305",
+  "figures": [
+    {
+      "id": "mp305-daniel-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "What does each source establish about the death?",
+      "caption": "The evidence for an execution and the evidence for its effect on guilt answer different questions.",
+      "description": "Daniel supplies a goal, Paul identifies a mechanism and Tacitus reports the execution.",
+      "source_ids": [
+        "d9_text",
+        "pass_rom5",
+        "ps22_paul",
+        "mp_tacitus"
+      ],
+      "columns": [
+        "Source",
+        "What it says",
+        "What remains open"
+      ],
+      "rows": [
+        [
+          "Daniel 9:24, 26",
+          "Atonement is a goal. An anointed figure is cut off.",
+          "Does the death achieve that goal?"
+        ],
+        [
+          "Romans 5:10",
+          "Paul connects reconciliation to the death of the Son.",
+          "Does Paul have Daniel’s decree in view?"
+        ],
+        [
+          "2 Corinthians 5:18–21",
+          "God no longer counts trespasses against people in Christ.",
+          "How does this apply to Daniel’s people and city?"
+        ],
+        [
+          "Tacitus, Annals 15.44",
+          "Christ suffered execution under Pilate.",
+          "The report says nothing about forgiveness."
+        ]
+      ]
+    }
+  ]
+}
