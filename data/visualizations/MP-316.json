@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-316",
+  "figures": [
+    {
+      "id": "mp316-micah-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "How does each family reach Nazareth?",
+      "caption": "Read the accounts in parallel. A missing episode is a gap in the account. The dates raise a separate problem.",
+      "description": "Matthew explains settlement in Nazareth after Egypt. Luke explains a journey from Nazareth to Bethlehem and back.",
+      "source_ids": [
+        "ps72_mt2",
+        "ps89roy_lk",
+        "ps22_birth_luke",
+        "judah_census",
+        "mi_jos",
+        "judah_roman"
+      ],
+      "columns": [
+        "Stage",
+        "Matthew 2",
+        "Luke 1–2"
+      ],
+      "rows": [
+        [
+          "Before birth",
+          "No prior town specified",
+          "Mary is in Nazareth."
+        ],
+        [
+          "Bethlehem",
+          "Birth under Herod. Visitors later enter a house.",
+          "Joseph travels for registration because of his Davidic ancestry."
+        ],
+        [
+          "After birth",
+          "Flight to Egypt, then return after Herod dies",
+          "Presentation in Jerusalem, then return to Nazareth"
+        ],
+        [
+          "Why Nazareth?",
+          "Joseph fears Archelaus in Judea and receives a warning.",
+          "The family already calls it home."
+        ],
+        [
+          "Dating problem",
+          "Herod dies around 4 BCE.",
+          "Luke opens under Herod but names a census usually dated to 6 CE."
+        ]
+      ]
+    }
+  ]
+}

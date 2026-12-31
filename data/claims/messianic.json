@@ -57089,8 +57089,8 @@
     "id": "MP-316",
     "source_group": "messianic",
     "source_number": 316,
-    "title": "Jesus' birthplace is Bethlehem",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus' birthplace is Bethlehem.",
+    "title": "Does Micah specify where Jesus would be born?",
+    "source_claim_summary": "The catalogue reads Micah 5:2 as a prediction of birth in Bethlehem. Matthew 2:1–6 names Bethlehem in Judea and presents the priests and scribes citing the prophet to answer Herod’s question about the Messiah’s birthplace.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -57104,23 +57104,190 @@
         "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A1-6&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "speculative_identification",
+        "literary_shaping_of_fulfilment",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Micah anticipates a ruler coming from Bethlehem. This is a genuine forward-looking claim even if the precise kind of origin is debated.",
+            "source_ids": [
+              "ps90_micah",
+              "mi_us"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Twelve already associates the ruler with Bethlehem before the Gospel accounts.",
+            "source_ids": [
+              "mi_gk",
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "uncertain",
+            "reason": "Bethlehem Ephrathah is a specific place with a Davidic family association. Coming from it could mark birthplace or ancestral origin.",
+            "source_ids": [
+              "ps90_hebmic",
+              "mi_tips",
+              "mi_david"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "On the catalogue’s literal reading, a securely established birth elsewhere would count against fulfilment. Later residence in Nazareth alone would not.",
+            "source_ids": [
+              "messianic",
+              "ps22_birth_luke",
+              "mi_birth"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "Two accounts place the birth in Bethlehem. The census chronology is difficult and the independence of their information about the town is unresolved.",
+            "source_ids": [
+              "ps72_mt2",
+              "ps22_birth_luke",
+              "mi_birth",
+              "judah_census"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "Both narratives match the named town exactly. The historical birthplace and the intended sense of origin remain separate uncertainties.",
+            "source_ids": [
+              "ps90_micah",
+              "ps72_mt2",
+              "ps22_birth_luke"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "A named town would narrow a birthplace prediction considerably. Its association with David also makes it a natural choice in an account of a Davidic claimant.",
+            "source_ids": [
+              "mi_david",
+              "mi_us",
+              "ps69_john7"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "Matthew explicitly uses Micah. Luke offers a different explanation without quoting it here. A shared expectation and a remembered location are both viable.",
+            "source_ids": [
+              "ps72_mt2",
+              "ps22_birth_luke",
+              "mi_birth"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The place belongs to the portrait of a ruler. A match in the narratives cannot resolve the historical difficulties or count as a second confirmation of his reign.",
+            "source_ids": [
+              "messianic",
+              "ps90_micah",
+              "judah_census"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Micah 5",
+          "url": "https://www.biblegateway.com/passage/?search=Micah%205&version=NRSVUE"
+        },
+        {
+          "reference": "1 Samuel 17",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Samuel%2017&version=NRSVUE"
+        },
+        {
+          "reference": "2 Samuel 5",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Samuel%205&version=NRSVUE"
+        },
+        {
+          "reference": "Matthew 2",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew%202&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 2",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%202&version=NRSVUE"
+        },
+        {
+          "reference": "John 7",
+          "url": "https://www.biblegateway.com/passage/?search=John%207&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Matthew and Luke both place Jesus’ birth in Bethlehem. Luke explains why a family from Nazareth travelled there. Matthew explains why a family returning from Egypt settled in Nazareth. Micah raises a prior question. Does a ruler coming from David’s town have to be born there?",
+      "literary_historical_context": "A siege and a blow to Israel’s ruler open the chapter in English numbering. Micah then turns to small Bethlehem Ephrathah. First Samuel 17:12 identifies David’s father Jesse as an Ephrathite from Bethlehem in Judah. The name therefore points both to a real locality and to the family from which Israel had once received a king. The next verse mentions a woman giving birth, which strengthens a natal reading, though it does not locate the delivery.",
+      "original_language": "Micah 5:2 (5:1 in Hebrew numbering) uses mimməkā, “from you,” with yēṣēʾ, “will come out.” The verb describes emergence. The birth language comes in the following verse. Bethlehem appears among Judah’s clans, social groups associated with places. Reading the name geographically is sound. Inferring the precise site of delivery adds a further step.",
+      "interpretation": "Matthew makes that step explicit. Herod asks where the Messiah is to be born. The answer replaces Ephrathah with the land of Judah and calls Bethlehem anything but least, reversing Micah’s emphasis on smallness. The coming ruler makes the small town significant. The ending about shepherding Israel echoes the charge to David in 2 Samuel 5:2. In John 7:41–43 some listeners raise Bethlehem against Jesus’ Galilean association. They attest the expectation. Whether the reader is meant to see irony in their objection depends on knowledge the scene itself never supplies.",
+      "empirical_verification": "Matthew places the birth under Herod. The visitors find the child in a house. After Egypt, fear of Archelaus in Judea helps explain the choice of Nazareth. Matthew never states where the parents lived before the birth. Luke starts Mary in Nazareth, takes the family to Bethlehem for registration and describes their return home after the Jerusalem rites. Luke mentions no trip to Egypt, although omission alone cannot exclude it. The harder problem is chronological. Luke 1:5 begins under Herod, whose death is usually dated to 4 BCE. Luke 2 links the registration to Quirinius. Josephus connects his assessment with Judea’s annexation and the disposal of Archelaus’s estate in 6 CE, roughly a decade later.",
+      "logical_analysis": "The two accounts could preserve a common fact through different traditions. They could also share a conviction that David’s heir should come from Bethlehem. Even independent authors could inherit that expectation. The census problem weakens Luke’s explanation of the journey. It cannot establish that the birth occurred in Nazareth. Equally, a house in Matthew cannot establish permanent prior residence in Bethlehem.",
+      "counterargument": "As Bruce Chilton recounts, Jerome Murphy-O’Connor argues that agreement across different sources favours memory of the birthplace. Luke’s failure to quote Micah here gives that case some weight. John Rhoads separately argues that Josephus misplaced the census, treating accounts of rebels named Judas as versions of one earlier episode. That proposal requires revising the link to annexation. Edward Dąbrowa’s study of a separate inscription-based argument found insufficient grounds to revise the established sequence of Syrian governors. Neither proposal supplies direct evidence of this family’s registration.",
+      "conclusion": "Bethlehem is a specific and plausible reading of the oracle. Both Gospels explicitly match it. The evidence leaves the historical birthplace uncertain, and the text’s Davidic association could itself have influenced the tradition. Predictive fulfilment remains unconfirmed.",
+      "key_findings": [
+        "Micah names Bethlehem. Matthew explicitly interprets the location as a birthplace.",
+        "The accounts agree on the town while giving different explanations for the family’s movements.",
+        "The conventional dates for Herod and the Quirinius census are roughly a decade apart."
+      ],
+      "open_questions": [
+        "What evidence independent of the Davidic expectation could distinguish a remembered birthplace from a location inferred from Scripture?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps90_micah",
+        "ps90_hebmic",
+        "ps90_netmic",
+        "mi_gk",
+        "jon_date",
+        "mi_us",
+        "mi_tips",
+        "mi_david",
+        "ps22_birth_luke",
+        "mi_birth",
+        "ps72_mt2",
+        "judah_census",
+        "ps69_john7",
+        "mi_mt",
+        "ps23_sam5",
+        "mi_jos",
+        "mi_rho",
+        "mi_crit",
+        "judah_roman",
+        "ps89roy_lk"
+      ]
+    },
+    "related_claims": [
+      "MP-017",
+      "MP-129",
+      "MP-189",
+      "MP-299",
+      "MP-312",
+      "MP-317",
+      "MP-318"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-317",
     "source_group": "messianic",
     "source_number": 317,
-    "title": "Jesus governs Israel",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus governs Israel.",
+    "title": "Does Luke report that Jesus ruled Israel?",
+    "source_claim_summary": "The catalogue identifies Jesus with the ruler of Israel expected in Micah 5:2. It cites Gabriel’s announcement in Luke 1:33 that Jesus will reign over Jacob’s house forever.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -57134,23 +57301,179 @@
         "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A33&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "unestablished_eschatological_timing",
+        "selective_correspondence",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Micah anticipates a ruler who will shepherd Israel and secure the people. This royal expectation is explicit.",
+            "source_ids": [
+              "ps90_micah",
+              "mi_us"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The Greek Twelve includes both Bethlehem and the ruler before the first century CE.",
+            "source_ids": [
+              "jon_date",
+              "mi_gk"
+            ]
+          },
+          "P3": {
+            "status": "satisfied",
+            "reason": "The people, royal role and intended benefit are identifiable. A precise accession date is unnecessary to recognize the office.",
+            "source_ids": [
+              "ps90_hebmic",
+              "ps90_micah"
+            ]
+          },
+          "P4": {
+            "status": "satisfied",
+            "reason": "A claim of realized public rule can be checked against who governed and what happened to the people. A future reign is a different timing claim.",
+            "source_ids": [
+              "judah_roman",
+              "ps90_micah"
+            ]
+          },
+          "F1": {
+            "status": "not_satisfied",
+            "reason": "Luke records an announcement. Roman and client government continued. The cited verse supplies no observation of Jesus exercising rule over Israel.",
+            "source_ids": [
+              "ps89roy_lk",
+              "judah_roman"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "The royal language closely matches. The promised public security and exercise of authority over Jacob’s house remain undemonstrated.",
+            "source_ids": [
+              "ps90_micah",
+              "ps89roy_lk",
+              "ps110_acts"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Effective rule and security would be substantial achievements. Expecting a Davidic claimant to receive a royal title is much less surprising.",
+            "source_ids": [
+              "mi_us",
+              "ps89roy_lk"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "Luke explicitly frames the promise in terms of David’s dynasty. This is testimony to a scriptural expectation, without independent evidence of accession.",
+            "source_ids": [
+              "ps89roy_lk",
+              "ps110_acts"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The same ruler supplies the catalogue’s birthplace and antiquity entries. Repeating Luke’s royal promise across several passages adds no further instance of rule.",
+            "source_ids": [
+              "messianic",
+              "ps90_micah",
+              "ps89roy_lk"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Micah 5",
+          "url": "https://www.biblegateway.com/passage/?search=Micah%205&version=NRSVUE"
+        },
+        {
+          "reference": "Luke 1",
+          "url": "https://www.biblegateway.com/passage/?search=Luke%201&version=NRSVUE"
+        },
+        {
+          "reference": "John 18",
+          "url": "https://www.biblegateway.com/passage/?search=John%2018&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 1",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%201&version=NRSVUE"
+        },
+        {
+          "reference": "Acts 2",
+          "url": "https://www.biblegateway.com/passage/?search=Acts%202&version=NRSVUE"
+        },
+        {
+          "reference": "Ephesians 1",
+          "url": "https://www.biblegateway.com/passage/?search=Ephesians%201&version=NRSVUE"
+        },
+        {
+          "reference": "Hebrews 2",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews%202&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Micah really does anticipate a ruler. Gabriel’s announcement in Luke closely matches that expectation. The evidential difficulty is that both passages look forward. What evidence would show that the promised reign began?",
+      "literary_historical_context": "Micah contrasts a ruler struck during a siege with a leader who tends the people in the strength of his God. Relatives return, the flock lives securely and the ruler’s greatness reaches far beyond Israel. Verses 5–6 imagine an Assyrian incursion and a response by several leaders. The invasion is conditional. The poem does not require the ruler personally to fight a particular battle. It does make the safety of the community a central result of leadership.",
+      "original_language": "The Hebrew mōšēl denotes someone exercising rule. The phrase bəyiśrāʾēl locates that rule in Israel. Luke 1:32 names David’s throne, and verse 33 uses basileusei, a future verb meaning “he will reign.” The house of Jacob supplies a close counterpart to Israel. Luke also adds endless duration. Micah 5:2 looks back to ancient origins, which is a separate question from how long the reign will last.",
+      "interpretation": "The strongest Christian argument continues into Acts. In Acts 1:6–8 the disciples ask about restoring the kingdom to Israel. Jesus leaves the timetable with the Father and commissions witnesses. In Acts 2:29–36 Peter links the promise of a descendant on David’s throne with the resurrection and exaltation of Jesus at God’s right hand. This gives a reason within Luke’s two-volume story to see royal authority as already inaugurated. It goes beyond a title or a future announcement.",
+      "empirical_verification": "During Jesus’ public activity Judea was under Roman administration. John 18:33–37 presents Jesus before Pilate explaining why his followers do not fight to prevent his arrest. His statement concerns the source of his kingship and does not by itself exclude earthly effects. The account provides no instance of Jesus taking over the government of Israel. Acts 2:36–41 documents the different claim that a growing community acknowledged him as Lord.",
+      "logical_analysis": "There are two distinct tests. Did early Christians understand the risen Jesus to possess authority? Acts and Ephesians give strong evidence that they did. Did Israel experience the security described by Micah under Jesus’ rule? The first finding cannot answer that question. Treating the growth of the movement as the promised security would change both the group under discussion and the benefit being measured.",
+      "counterargument": "A Christian reading can distinguish enthronement from the later public exercise of power. Ephesians 1:20–22 places Christ above all authorities already. Hebrews 2:8–9 acknowledges that universal subjection is still unseen while affirming that Jesus has been crowned. This explains how believers can affirm present kingship and expect more to come. It also identifies which part of the prediction remains to be demonstrated. A future completion cannot serve as present evidence for the entire claim.",
+      "conclusion": "Luke supplies a close royal parallel. Acts offers a theological account of enthronement. The evidence does not establish that Jesus exercised the promised rule over Israel and secured the people as Micah describes.",
+      "key_findings": [
+        "The royal prediction is explicit in Micah.",
+        "Luke 1:33 uses the future tense. Acts 2 supplies the stronger argument for an inaugurated reign.",
+        "The security of the people remains a separate test of fulfilment."
+      ],
+      "open_questions": [
+        "What observable outcome would distinguish the promised security of Israel from the continued existence of communities that confess Jesus as king?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps90_micah",
+        "ps90_hebmic",
+        "ps90_netmic",
+        "mi_gk",
+        "jon_date",
+        "mi_us",
+        "judah_roman",
+        "ps89roy_lk",
+        "ps110_acts",
+        "is188_lkgreek",
+        "ps24_acts",
+        "ps69b_jn18",
+        "ps117_eph",
+        "beast_authority_heb2"
+      ]
+    },
+    "related_claims": [
+      "MP-057",
+      "MP-152",
+      "MP-160",
+      "MP-186",
+      "MP-299",
+      "MP-303",
+      "MP-316",
+      "MP-318"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-318",
     "source_group": "messianic",
     "source_number": 318,
-    "title": "Jesus exists eternally",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Jesus exists eternally.",
+    "title": "Does Micah say the ruler has always existed?",
+    "source_claim_summary": "The catalogue takes the closing words of Micah 5:2 to mean that the ruler has existed eternally. It cites Jesus’ statement about Abraham in John 8:58.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -57164,16 +57487,168 @@
         "url": "https://www.biblegateway.com/passage/?search=John+8%3A58&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "not_demonstrated",
+      "evidential_value": "not_established",
+      "issues": [
+        "translation_dependency",
+        "speculative_identification",
+        "overlapping_claims"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "The oracle anticipates a future ruler and characterizes his origins. The prospective setting is genuine even though the meaning of the description is disputed.",
+            "source_ids": [
+              "ps90_micah",
+              "mi_us"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "The description of ancient origins is present in the pre-Christian Greek tradition of the Twelve.",
+            "source_ids": [
+              "mi_gk",
+              "jon_date"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Comparable phrases describe remembered periods of grazing and Davidic rule. They do not require personal existence without a beginning.",
+            "source_ids": [
+              "mi_past",
+              "mi_amos",
+              "ps90_netmic"
+            ]
+          },
+          "P4": {
+            "status": "not_satisfied",
+            "reason": "An ordinary birth date cannot distinguish incarnation from the beginning of a person’s existence. No finite period of prior existence establishes eternity.",
+            "source_ids": [
+              "mi_lig",
+              "ps69_john1"
+            ]
+          },
+          "F1": {
+            "status": "uncertain",
+            "reason": "John attests a claim to existence before Abraham. The Gospel is evidence for this belief, but there is no independent observation of beginningless existence.",
+            "source_ids": [
+              "i49b_j",
+              "ps69b_jn17"
+            ]
+          },
+          "F2": {
+            "status": "not_satisfied",
+            "reason": "Priority to Abraham alone cannot establish eternity. Nor does John 8:58 trace Jesus’ family to the ancient dynasty that fits Micah’s local context.",
+            "source_ids": [
+              "mp022_j8gr",
+              "ps90_netmic"
+            ]
+          },
+          "E1": {
+            "status": "uncertain",
+            "reason": "Eternal personal existence would be extraordinary. Ancient royal ancestry would be expected for a figure presented as David’s heir. The wording allows the latter.",
+            "source_ids": [
+              "mi_us",
+              "mi_lig",
+              "ps90_hebmic"
+            ]
+          },
+          "E2": {
+            "status": "uncertain",
+            "reason": "John 8:58 does not cite Micah. Direct borrowing is uncertain, and the saying supplies theological testimony rather than independent verification of eternity.",
+            "source_ids": [
+              "i49b_j",
+              "mp022_j8gr"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "The catalogue isolates a description of the same ruler counted twice already. Its preferred translation must also be tested against other occurrences of the time expression.",
+            "source_ids": [
+              "messianic",
+              "mi_past",
+              "mi_amos",
+              "mi_ever"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Micah 5",
+          "url": "https://www.biblegateway.com/passage/?search=Micah%205&version=NRSVUE"
+        },
+        {
+          "reference": "Micah 7",
+          "url": "https://www.biblegateway.com/passage/?search=Micah%207&version=NRSVUE"
+        },
+        {
+          "reference": "Amos 9",
+          "url": "https://www.biblegateway.com/passage/?search=Amos%209&version=NRSVUE"
+        },
+        {
+          "reference": "John 1",
+          "url": "https://www.biblegateway.com/passage/?search=John%201&version=NRSVUE"
+        },
+        {
+          "reference": "John 8",
+          "url": "https://www.biblegateway.com/passage/?search=John%208&version=NRSVUE"
+        },
+        {
+          "reference": "John 17",
+          "url": "https://www.biblegateway.com/passage/?search=John%2017&version=NRSVUE"
+        }
+      ],
+      "text_summary": "The King James Version ends the verse with “from everlasting.” The NRSVUE says “from ancient days.” A dynasty can have ancient roots even when its next king has yet to be born. The question is whether Micah gives a reason to require more than that.",
+      "literary_historical_context": "Bethlehem ties the coming ruler to the remembered beginnings of David’s house. After the humiliation of the present ruler, a return to those beginnings offers hope of renewed leadership. The USCCB notes and the NET notes both see a Davidic expectation here. The NET notes also illustrate an important possibility. A reader can expect a future Messiah while understanding the antiquity in this verse as a reference to David’s era.",
+      "original_language": "The verb yēṣēʾ describes someone coming forth. The related plural noun môṣāʾōtāyw can denote his origins or goings forth. The time phrases miqqedem and mîmê ʿōlām point back to the remote past. The Greek preserves the plural exodoi and a reference to days of an age. An English rendering such as “everlasting” makes one possible understanding sound decisive. The surrounding subject determines how far back the language reaches.",
+      "interpretation": "Micah 7:14 asks that the flock again graze in Bashan and Gilead as in former days. Amos 9:11 pictures the rebuilding of David’s fallen shelter as it once stood. Both use kîmê ʿōlām, “as in days of old.” Micah 5:2 uses “from” with the same expression for the days. Neither comparison proves that the ruler’s origins must be dynastic. They show why the time expression alone cannot require eternity.",
+      "empirical_verification": "John 8:56–59 turns on the contrast between Jesus’ apparent age and Abraham’s lifetime. The Greek contrasts genesthai, Abraham’s coming into being, with egō eimi, “I am.” The response is striking and supports a reading of personal preexistence. The hostile reaction shows the gravity of the exchange within the story. It does not measure how far back Jesus existed. The discussion never identifies Micah as its source.",
+      "logical_analysis": "Even a being who began to exist before Abraham could truthfully claim priority to him. That example tests the inference from the comparison alone. It leaves open whether the unusual present tense also evokes divine self-identification, examined in MP-022. Conversely, proving that Micah referred to David’s era would say little about what the author of John believed about Jesus’ nature.",
+      "counterargument": "Ligonier’s reading draws a contrast between the ruler’s humble appearance in Bethlehem and a personal existence reaching into eternity. Its strongest support comes from John as a whole. John 17:5 describes glory shared before the world existed. John 1:1–3, 14 places the Word at the beginning, attributes creation to him and identifies his coming in flesh. If everything that came into being came through the Word, it is difficult to place the Word among created things. This gives the Christian case more force than a comparison with Abraham alone. The extra premises come from John. Micah supplies no equivalent statement about creation.",
+      "conclusion": "A Davidic origin in the distant past fits Micah’s language and setting. John offers substantial grounds for a Christian belief in preexistence. The catalogue has not established that Micah specified beginningless personal existence or that John 8:58 independently verifies it.",
+      "key_findings": [
+        "The Hebrew expression for ancient days can refer to historical time.",
+        "Existence before Abraham and existence without a beginning are different claims.",
+        "John’s creation language gives the stronger Christian argument for eternity."
+      ],
+      "open_questions": [
+        "What feature of the ruler’s description would exclude a reference to the beginnings of David’s house?"
+      ],
+      "source_ids": [
+        "messianic",
+        "ps90_micah",
+        "ps90_hebmic",
+        "ps90_netmic",
+        "mi_gk",
+        "jon_date",
+        "mi_us",
+        "mi_past",
+        "mi_amos",
+        "mi_lig",
+        "ps69_john1",
+        "i49b_j",
+        "ps69b_jn17",
+        "mp022_j8gr",
+        "mi_ever",
+        "mi_david"
+      ]
+    },
+    "related_claims": [
+      "MP-022",
+      "MP-144",
+      "MP-184",
+      "MP-316",
+      "MP-317"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-319",
