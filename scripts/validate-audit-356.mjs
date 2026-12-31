@@ -1,0 +1,41 @@
+import assert from 'node:assert/strict';
+import {screen} from './screen-audit-356.mjs';
+const read=async file=>JSON.parse(await Deno.readTextFile(new URL('../data/research/'+file+'.json',import.meta.url)));
+const [a,p,old,pass]=await Promise.all(['audit-356','audit-356-pass','audit-252','audit-252-pass'].map(read));
+assert.equal(a.protocol,p.protocol);
+assert.equal(a.rows.length,356);
+const keys=p.order.split(' ');
+const codes={'+':'satisfied','-':'not_satisfied','?':'uncertain','/':'not_applicable'};
+const claims=a.rows.map(({id,scores,labels},i)=>{
+ assert.equal(id,'MP-'+String(i+1).padStart(3,'0'));
+ assert.equal(scores.length,9);
+ const criteria=Object.fromEntries(keys.map((k,j)=>[k,{status:codes[scores[j]]}]));
+ return {id,assessment:{textual_support:labels[0],fulfilment:labels[1],evidential_value:labels[2],standard_review:{criteria}}};
+});
+const replay=screen(claims,old,pass);
+assert.deepEqual(replay.rows,a.rows);
+assert.deepEqual(replay.sample,a.sample.map(({slot,id,group})=>({slot,id,group})));
+assert.equal(p.grades.length,44);
+const transitions={},changed=[],agree=keys.map(()=>0);
+let exact=0;
+for(const [i,x] of a.sample.entries()){
+ const r=a.rows.find(r=>r.id===x.id),g=p.grades[i];
+ assert.equal(g.slot,x.slot);
+ assert.equal(g.scores.length,9);
+ assert.ok(g.reason.trim());
+ const pair=r.labels[1][0].toUpperCase()+g.grade;
+ transitions[pair]=(transitions[pair]??0)+1;
+ if(pair[0]!==pair[1])changed.push(x.id);
+ if(r.scores===g.scores)exact++;
+ keys.forEach((_,j)=>{if(r.scores[j]===g.scores[j])agree[j]++});
+}
+assert.deepEqual(transitions,{PP:21,PN:5,NP:2,NN:16});
+assert.deepEqual(changed.sort(),Object.keys(a.notes).sort());
+assert.equal(exact,5);
+assert.deepEqual(agree,[36,44,24,29,35,27,29,32,42]);
+assert.equal(a.rows.slice(0,252).filter(r=>r.labels[1]==='partial').length,1);
+assert.equal(a.rows.filter(r=>r.labels[1]==='partial').length,26);
+assert.equal(a.rows.filter(r=>r.scores.startsWith('++++')).length,11);
+assert.deepEqual(a.rows.filter(r=>r.scores.slice(4,6)==='++').map(r=>r.id),['MP-289']);
+assert.deepEqual(p.grades.filter(g=>g.scores.startsWith('++++++')).map(g=>g.slot),[19]);
+console.log('Validated audit 02 selection, comparisons and locked exception.');

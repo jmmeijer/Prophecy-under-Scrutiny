@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {sitePath} from '../../lib/paths';
+import '../../styles/calibration.css';
+import audit from '../../../data/research/audit-356.json';
+import pass from '../../../data/research/audit-356-pass.json';
+const git='https://github.com/jmmeijer/Prophecy-under-Scrutiny/';
+const labels:Record<string,string>={partial:'Partial',not_demonstrated:'Not demonstrated',P:'Partial',N:'Not demonstrated'};
+const notes:Record<string,string>=audit.notes;
+const pairs=audit.sample.map(x=>({...x,prior:audit.rows.find(r=>r.id===x.id)!,repeat:pass.grades[x.slot-1]}));
+const mixed=audit.rows.filter(x=>audit.rows.some(y=>x.scores===y.scores&&x.labels[1]!==y.labels[1]));
+const criteria=['Intent','Priority','Specificity','Testability','Occurrence','Correspondence','Distinctiveness','Independence','Robustness'];
+---
+<BaseLayout title="Classification audit · 356 drafts" description="A full catalogue screen and a masked repeat of 44 judgements, including every partial correspondence.">
+<article class="calibration">
+<p class="eyebrow">Methodology · Audit 02 · 31 December 2026</p>
+<h1>Where does partial credit begin?</h1>
+<p class="lead">Seven of 44 classifications changed on a second reading. Two gained partial credit and five lost it. The original 356 drafts remain unchanged.</p>
+<nav><a href="#screen">Full screen</a><a href="#changes">Seven differences</a><a href="#tests">Criterion checks</a><a href="#cases">All 44 cases</a></nav>
+<h2 id="screen">A shift worth investigating</h2>
+<p>Only <strong>1 of the first 252</strong> drafts received partial credit, compared with <strong>25 of the last 104</strong>. The later group covers different passages and follows the first calibration exercise. This comparison alone cannot isolate a change in standards from a change in subject matter.</p>
+<p>The frozen baseline contains 329 cases without demonstrated fulfilment, 26 partial correspondences and one pending return. All are drafts. No case received full credit. For 11 claims all four prediction criteria were satisfied. Only MP-289 passed both fulfilment criteria, and its predictive intent remained uncertain. No claim passed all six together.</p>
+<h3>One clear inconsistency in the reasons</h3>
+<p>For biological ancestry, MP-018, MP-051 and MP-056 mark occurrence as unsatisfied. MP-190, MP-293 and MP-297 mark it uncertain. Both groups cite unresolved descent through Joseph. The first three should be reconsidered for uncertainty unless positive contrary evidence is identified. Keep a documented tradition, legal lineage and biological ancestry separate.</p>
+<details><summary>15 claims in four groups with matching scores but different outcomes</summary>
+<p>Identical scores can hide different reasons. Check the underlying conditions before changing any labels. MP-350, for example, has an open future window.</p>
+{[...new Set(mixed.map(r=>r.scores))].map(code=><p><code>{code}</code> {mixed.filter(r=>r.scores===code).map(r=><span><a href={sitePath('claims/'+r.id+'/')}>{r.id}</a> ({labels[r.labels[1]] ?? r.labels[1]}) </span>)}</p>)}</details>
+<h2 id="changes">Seven differences to adjudicate</h2>
+<p>All 26 partials were retested. Of these, 21 stayed partial. Among 18 comparison cases, 16 remained without demonstrated fulfilment. All six shuffled controls retained their labels. The other comparisons deliberately included two prior switches and ten higher scoring cases.</p>
+{Object.entries(notes).map(([id,note])=><section><h3><a href={sitePath('claims/'+id+'/')}>{id}</a> · {pairs.find(x=>x.id===id)?.title}</h3><p>{note}</p></section>)}
+<p><strong>Sensitivity only.</strong> Substituting these 44 readings would give 23 partial, 332 without demonstrated fulfilment and one pending. This is neither a correction nor an estimate for untested cases.</p>
+<h2 id="tests">Which decisions repeated?</h2>
+<p>Exact agreement out of 44 pairs per question, counting uncertainty as its own response. No pairs are missing. Specificity had the lowest agreement. The two readings agreed on the complete nine-question profile in five cases.</p>
+<ol>{criteria.map((name,i)=>{const count=pairs.filter(x=>x.prior.scores[i]===x.repeat.scores[i]).length;return <li>{pass.order.split(' ')[i]} · {name} <strong>{count}/44</strong> <meter min="0" max="44" value={count} aria-label={name}></meter></li>})}</ol>
+<h3>Could a claim pass?</h3>
+<p><strong>The repeat score for MP-328 is internally inconsistent.</strong> It gives all six prediction and fulfilment criteria a pass for the donkey ride, yet retains partial credit. The frozen draft leaves occurrence uncertain. If all six passes hold for the narrow action, demonstrated fulfilment deserves consideration for that action alone. If the wider royal program is required, the repeat correspondence score needs revision. The original slot remains visible. Evidence of deliberate enactment could weaken its value as evidence of foreknowledge while leaving the ride historical. A secure corroborating record of the ride could improve occurrence even if independence of the action remained weak. MP-088 deserves the same check for the distribution of clothing.</p>
+<p>Conversely, an earlier text that clearly fixes a future event and reliable evidence of every specified condition can meet the fulfilment test even if ordinary causes explain it. Requiring extraordinary causation before granting fulfilment would conflate two questions.</p>
+<h2 id="cases">Inspect the 44 repeat judgments</h2>
+<p>Each row gives the original and repeat scores in the order above. + means satisfied, − means unsatisfied, ? means uncertain and / means inapplicable. The reasoning shown here was recorded before comparison. Linked claims show current research.</p>
+{pairs.map(x=><details><summary>{x.id} · {x.title} · {labels[x.prior.labels[1]]} → {labels[x.repeat.grade]}</summary>
+<p>Slot {x.slot} · {x.group}</p><p>Original <code>{x.prior.scores}</code> · Repeat <code>{x.repeat.scores}</code></p><p>{x.repeat.reason}</p><p><a href={sitePath('claims/'+x.id+'/')}>Review evidence and citations</a></p></details>)}
+<h2>How to interpret this audit</h2>
+<p>The same assistant conducted both readings and knew the project and aggregate results. The repeat sheet showed the <a href="https://www.accordingtothescriptures.org/prophecy/353prophecies.html">catalogue propositions and references</a> without IDs, groups, grades or prior arguments. Some references were recognizable. The repeat used passage checks and selected historical sources, including <a href="https://lexundria.com/j_aj/18.116-18.119/wst">Josephus on John</a> and <a href="https://dcc.dickinson.edu/it/tacitus-annals/15-44">Tacitus on the execution</a>. It did not reproduce every source search. Familiarity and shared evidence limit independence.</p>
+<p>The screen covers 356 records. Only 44 received repeat scores. The other 312 have no second verdict in this exercise. This design cannot measure the catalogue-wide error rate or exclude confirmation bias. Independent review should include the seven disagreements, matched earlier and later cases and evidence outside the original citations.</p>
+<p><a href={git+'tree/'+audit.baseline}>Frozen baseline</a> · <a href={git+'blob/'+audit.protocol+'/research/audit-356-protocol.md'}>Protocol</a> · <a href={git+'blob/'+audit.protocol+'/scripts/screen-audit-356.mjs'}>Selection</a> · <a href={git+'blob/'+audit.locked+'/data/research/audit-356-pass.json'}>Locked scores</a> · <a href={git+'blob/main/data/research/audit-356.json'}>Key and baseline ratings</a></p>
+<p><a href={sitePath('research/audit-252/')}>Audit 01</a> · <a href={sitePath('methodology/')}>Methodology</a> · <a href={sitePath('research/')}>Research index</a></p>
+</article></BaseLayout>
