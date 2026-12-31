@@ -56683,8 +56683,8 @@
     "id": "MP-314",
     "source_group": "messianic",
     "source_number": 314,
-    "title": "Deliverance offered universally through Jesus",
-    "source_claim_summary": "The source interprets this passage as referring to the following: Deliverance offered universally through Jesus.",
+    "title": "Whom does Paul ask Jews and Greeks to call on?",
+    "source_claim_summary": "The catalogue reads Joel 2:32 as a prediction that Jesus would offer salvation to everyone. It cites Romans 10:9–13, where Paul extends the same invitation to Jews and Greeks.",
     "poster_claim_summary": null,
     "scripture_as_cited": [
       {
@@ -56698,16 +56698,162 @@
         "url": "https://www.biblegateway.com/passage/?search=Romans+10%3A9-13&version=NRSVUE"
       }
     ],
-    "research_status": "not_reviewed",
+    "research_status": "draft",
     "assessment": {
-      "textual_support": "not_assessed",
-      "fulfilment": "not_assessed",
-      "evidential_value": "not_assessed",
-      "issues": []
+      "textual_support": "interpretive_extension",
+      "fulfilment": "partial",
+      "evidential_value": "not_established",
+      "issues": [
+        "retrospective_interpretation",
+        "speculative_identification",
+        "literary_shaping_of_fulfilment"
+      ],
+      "standard_review": {
+        "version": "1.2.0",
+        "criteria": {
+          "P1": {
+            "status": "satisfied",
+            "reason": "Joel anticipates deliverance for those who call on YHWH when the day of YHWH comes. The promise looks forward even though the catalogue adds an agent.",
+            "source_ids": [
+              "jl_text",
+              "jl_he"
+            ]
+          },
+          "P2": {
+            "status": "satisfied",
+            "reason": "Joel predates Paul’s mission. The proposed Persian period setting and the Greek transmission of the oracle support priority without fixing an exact date.",
+            "source_ids": [
+              "jl_date",
+              "jl_gr",
+              "jl_span"
+            ]
+          },
+          "P3": {
+            "status": "not_satisfied",
+            "reason": "Joel identifies the divine name, the occasion and a place of refuge. He gives no identifying feature of a Messiah who will offer salvation across ethnic boundaries.",
+            "source_ids": [
+              "jl_text",
+              "jl_he",
+              "jl_nations"
+            ]
+          },
+          "P4": {
+            "status": "uncertain",
+            "reason": "An explicitly exclusive message would count against the proposed invitation. Joel gives no independent criterion for identifying a Christian proclamation as his promised rescue.",
+            "source_ids": [
+              "messianic",
+              "jl_text",
+              "i527_r"
+            ]
+          },
+          "F1": {
+            "status": "satisfied",
+            "reason": "For the offer itself, Paul’s letter is direct evidence. It publicly extends the same invitation to Jews and Greeks. Galatians also describes his work among gentiles.",
+            "source_ids": [
+              "i527_r",
+              "i427_g"
+            ]
+          },
+          "F2": {
+            "status": "uncertain",
+            "reason": "The open invitation corresponds to the breadth of Joel’s opening clause. Paul adds confession of Jesus and explicitly crosses an ethnic boundary that Joel leaves debated.",
+            "source_ids": [
+              "jl_text",
+              "i527_r",
+              "jl_bus"
+            ]
+          },
+          "E1": {
+            "status": "not_satisfied",
+            "reason": "A teacher applying an existing invitation to a wider audience needs no advance knowledge of a singular future event. The identification with Jesus comes from the later message.",
+            "source_ids": [
+              "jl_gr",
+              "i527_r",
+              "jl_span"
+            ]
+          },
+          "E2": {
+            "status": "not_satisfied",
+            "reason": "The person extending the invitation cites Joel as his reason for doing so. The quotation directly shapes the evidence offered for fulfilment.",
+            "source_ids": [
+              "i527_r",
+              "jl_rom",
+              "jl_gr"
+            ]
+          },
+          "E3": {
+            "status": "not_satisfied",
+            "reason": "A consistent comparison must include Joel’s surviving community and Paul’s conditions. The broad language alone cannot establish that Joel anticipated this particular proclamation.",
+            "source_ids": [
+              "jl_text",
+              "jl_nations",
+              "i527_r"
+            ]
+          }
+        }
+      }
     },
-    "analysis": null,
-    "related_claims": [],
-    "reviewed_on": null
+    "analysis": {
+      "biblical_context": [
+        {
+          "reference": "Joel 2",
+          "url": "https://www.biblegateway.com/passage/?search=Joel%202&version=NRSVUE"
+        },
+        {
+          "reference": "Joel 3",
+          "url": "https://www.biblegateway.com/passage/?search=Joel%203&version=NRSVUE"
+        },
+        {
+          "reference": "Romans 10",
+          "url": "https://www.biblegateway.com/passage/?search=Romans%2010&version=NRSVUE"
+        },
+        {
+          "reference": "1 Corinthians 1",
+          "url": "https://www.biblegateway.com/passage/?search=1%20Corinthians%201&version=NRSVUE"
+        },
+        {
+          "reference": "Galatians 2",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians%202&version=NRSVUE"
+        }
+      ],
+      "text_summary": "Paul makes the offer the catalogue describes. Anyone may respond, whether Jew or Greek. The question is how much of that message a reader could have found in Joel before reading Romans. Joel names YHWH. Paul begins by asking his readers to confess Jesus as Lord.",
+      "literary_historical_context": "Joel 2:27 identifies the speaker as Israel’s God. The promise of the spirit then reaches daughters and sons, old and young, enslaved women and men. After signs in the sky, verse 32 describes two calls. People call on YHWH, and YHWH calls survivors. Between those calls Joel locates escape on Mount Zion and in Jerusalem. Chapter 3 pictures nations facing judgment while Israel finds refuge. These details explain why Irv Busenitz reads the original promise as addressed to Israel. A broader reading also has a case. Joel speaks expansively of all flesh and gives no ancestry test in the opening clause of verse 32. The list clearly crosses social boundaries. Whether it also crosses national ones is less explicit.",
+      "original_language": "The Hebrew verse numbered Joel 3:5 in Jewish editions uses the divine name יהוה (YHWH) three times. In the first clause, the Greek edition of Joel printed by Swete has to onoma kyriou, “the name of the Lord.” Romans 10:13 uses the same phrase. Paul quotes the opening promise and stops before the reference to Jerusalem. Readers of an English Bible can miss a distinction here. The Hebrew identifies whom to invoke by name. The Greek title requires the reader to follow its use in each passage.",
+      "interpretation": "Romans 10:9 distinguishes Jesus, confessed as Lord, from God, who raised him. Verse 12 speaks of one Lord over both groups and repeats the act of calling that introduces Joel’s words in verse 13. Verse 14 then links calling to believing and hearing, and verse 17 brings the argument back to Christ. Span, Rochester and van Rensburg trace these connections through Paul’s repeated explanatory “for.” A useful check is 1 Corinthians 1:2, where Paul explicitly describes believers everywhere invoking Jesus Christ by name. Taken together, the evidence favours Jesus as the Lord invoked in Paul’s application.",
+      "empirical_verification": "The offer is unusually easy to verify because writing the invitation is itself a way of making it. Paul tells both groups how they may be saved. Galatians 2:1–9 describes his mission among gentiles and names Titus, a Greek participant. This supports a real practice of inclusion. The cited evidence comes from Paul. It does not record Jesus personally issuing this invitation during his ministry or establish the eventual fate of each person who responds. The catalogue claims an offer, so universal acceptance is unnecessary.",
+      "logical_analysis": "Suppose Joel’s invitation already included every nation. That would strengthen the correspondence in scope. It would still leave the identity of the proposed Messiah open. Now suppose Joel meant the surviving community of Israel. Paul would then be extending the invitation to a new audience. Under either reading the same letter both makes the offer and cites the passage that authorizes it. This makes Romans excellent evidence for the content of Paul’s preaching and weak independent evidence that Joel foresaw that preaching.",
+      "counterargument": "The New World Translation prints “Jehovah” in Romans 10:13, emphasizing the Hebrew source. A reader could understand God as the one who saves through the risen Jesus, especially given the distinction in verse 9. That reading must explain why the reference shifts away from Jesus across closely connected statements without an explicit signal. Conversely, applying to Jesus a form of invocation that Joel directs to YHWH is significant evidence for the status Paul gives Jesus. Even the strongest reading of that evidence concerns Paul’s understanding of Jesus. It cannot by itself show that Joel predicted a future Messiah would receive that invocation.",
+      "conclusion": "Partial correspondence. Paul offers salvation through Jesus without an ethnic restriction and most likely applies Joel’s language about YHWH to Jesus. Joel anticipates rescue for those who call on YHWH. The identification of the Lord with Jesus in this invitation depends on Paul’s argument.",
+      "key_findings": [
+        "Joel’s full verse includes both people calling on YHWH and YHWH calling survivors.",
+        "Paul’s own usage in 1 Corinthians 1:2 supports reading Jesus as the Lord invoked in Romans.",
+        "The invitation is historically attested. Its dependence on Joel limits its value as independent confirmation."
+      ],
+      "open_questions": [
+        "Even if Joel includes people from every nation, what would identify the one they invoke as a future Messiah?"
+      ],
+      "source_ids": [
+        "messianic",
+        "i527_r",
+        "i427_g",
+        "jl_text",
+        "jl_nations",
+        "jl_he",
+        "jl_gr",
+        "jl_rom",
+        "jl_cor",
+        "jl_span",
+        "jl_bus",
+        "jl_nwt",
+        "jl_date"
+      ]
+    },
+    "related_claims": [
+      "MP-153",
+      "MP-281",
+      "MP-287"
+    ],
+    "reviewed_on": "2026-12-31"
   },
   {
     "id": "MP-315",

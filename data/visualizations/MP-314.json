@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "MP-314",
+  "figures": [
+    {
+      "id": "mp314-joel-comparison",
+      "type": "comparison",
+      "section": "interpretation",
+      "title": "Where does Paul’s quotation end?",
+      "caption": "Romans 10:13 quotes the opening of Joel 2:32. The surrounding verses show how each author frames the invitation.",
+      "description": "Joel names YHWH and places survivors in Zion. Paul connects calling on the Lord with confessing Jesus and welcomes Jews and Greeks alike.",
+      "source_ids": [
+        "jl_text",
+        "jl_he",
+        "jl_gr",
+        "jl_rom",
+        "i527_r",
+        "jl_cor"
+      ],
+      "columns": [
+        "Question",
+        "Joel 2:27–32",
+        "Romans 10:9–17"
+      ],
+      "rows": [
+        [
+          "Who is named?",
+          "YHWH, Israel’s God",
+          "Jesus as Lord and God who raised him"
+        ],
+        [
+          "Who can respond?",
+          "Everyone who calls, in a passage addressed to Israel",
+          "Jew and Greek on equal terms"
+        ],
+        [
+          "Shared wording",
+          "The opening of verse 32 promises rescue to those invoking YHWH.",
+          "Verse 13 repeats that promise using the Greek title Lord."
+        ],
+        [
+          "What follows?",
+          "The rest of verse 32 names Zion, Jerusalem and survivors called by YHWH.",
+          "Verse 14 asks how people can call without believing and hearing."
+        ],
+        [
+          "Setting",
+          "The approaching day of YHWH",
+          "The proclamation of faith in Christ"
+        ]
+      ]
+    }
+  ]
+}
