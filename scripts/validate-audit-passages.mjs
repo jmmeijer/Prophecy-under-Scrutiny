@@ -37,3 +37,23 @@ assert.ok(decisions.flat().every(id=>ids.includes(id)));
 for(const repeat of repeats(r=>r.target)){
   assert.ok(decisions.some(d=>repeat.every(id=>d.includes(id))),repeat.join(' '));
 }
+
+const {compare}=await import('../src/lib/audit-boundaries.mjs');
+const boundaries=JSON.parse(await Deno.readTextFile(new URL('../data/research/audit-boundaries.json',import.meta.url)));
+const shared=units.filter(u=>u.ids.length>1);
+assert.deepEqual(boundaries.map(b=>b.passage),shared.map(u=>u.passage));
+boundaries.forEach((b,i)=>{
+  assert.ok(b.reason && b.parts.every(p=>p.label && p.ids.length));
+  assert.deepEqual(b.parts.flatMap(p=>p.ids),shared[i].ids,b.passage);
+});
+const {scenarios,crossings}=compare(units,groups,boundaries);
+assert.equal(crossings.length,16);
+assert.deepEqual(scenarios.map(s=>[s.include,s.entries,s.outcomes,s.passages,s.sections]),[
+  ['P',106,97,43,66],['PD',234,215,77,120],['PDO',235,216,78,121],['PDOR',356,323,145,206]
+]);
+for(const scenario of scenarios){
+  const kept=new Set(units.filter(u=>scenario.include.includes(u.type)).flatMap(u=>u.ids));
+  const removed=groups.reduce((sum,g)=>sum+Math.max(0,g.steps.flat().filter(id=>kept.has(id)).length-1),0);
+  assert.equal(scenario.outcomes,kept.size-removed);
+}
+assert.equal(boundaries.find(b=>b.parts[0].ids[0]==='MP-323').parts.length,1);
