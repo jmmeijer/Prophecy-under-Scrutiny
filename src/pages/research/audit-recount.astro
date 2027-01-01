@@ -1,0 +1,69 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {sitePath} from '../../lib/paths';
+import '../../styles/calibration.css';
+import audit from '../../../data/research/audit-passages.json';
+import ledger from '../../../data/research/audit-recount.json';
+const {groups,reserved}=ledger;
+const row=(id:string)=>audit.rows[Number(id.slice(3))-1];
+const claim=(id:string)=>sitePath('claims/'+id+'/');
+const bible=(passage:string)=>'https://www.biblegateway.com/passage/?search='+encodeURIComponent(passage)+'&version=NRSVUE';
+const steps=groups.flatMap(g=>g.steps);
+const merged=new Set(steps.flat());
+const remaining=audit.rows.filter(r=>!merged.has(r.id));
+const first=remaining.length+steps.length;
+const second=remaining.length+groups.length;
+const ladder=[
+ ['Abraham','Genesis 12:1-7',['MP-006','MP-007'],'The covenant and the identity of the offspring raise questions beyond ancestry. Neither receives a separate ancestry point.'],
+ ['Isaac','Genesis 17:19',['MP-011','MP-014'],'Selecting Isaac narrows Abraham’s family. Genesis 26 renews the promise to Isaac.'],
+ ['Jacob','Genesis 28:13-14',['MP-016'],'Jacob narrows Isaac’s line. The promise also concerns land and blessing.'],
+ ['Judah','Genesis 49:8-12',['MP-018'],'The royal imagery concerns one branch of Jacob’s family.'],
+ ['Jesse','Isaiah 11:1-9',['MP-190'],'A shoot from Jesse need not, by that wording alone, descend through David.'],
+ ['David','2 Samuel 7:12-16',groups[0].steps[4],'Every descendant of David in this genealogy also descends from Jesse. The reverse does not follow.']
+] as const;
+---
+<BaseLayout title="Recounting repeated claims" description="A reproducible count of repeated and nested claims, with the Davidic lineage as a worked example.">
+<article class="calibration">
+<p class="eyebrow">Methodology · Audit 04 · 1 January 2027</p>
+<h1>How many claims survive a recount?</h1>
+<p class="lead">If someone established descent from David tomorrow, what further evidence would we need to establish descent from Jesse? Within the same family tree, none. A single finding would settle both questions.</p>
+<nav><a href="#line">David’s line</a><a href="#ledger">All deductions</a><a href="#hold">Cases kept separate</a><a href="#synthesis">Final synthesis</a></nav>
+<div class="numbers">
+<div><b>{audit.rows.length}</b> original entries</div>
+<div><b>{first}</b> after repeated outcomes</div>
+<div><b>{second}</b> after nested conditions</div>
+</div>
+<p><strong>{second} is an interim count.</strong> The {merged.size} entries combined below contain {steps.length} formulations of {groups.length} proposed tests. The other {remaining.length} entries each keep one place for now. This calculation measures overlap in the catalogue. It cannot tell us how many genuine predictions were made or fulfilled.</p>
+<p>The <a href={sitePath('research/audit-passages/')}>145 passage groups</a> answer a different question. One passage can contain several conditions. Several passages can repeat a single condition. Subtracting these deductions from 145 would mix two different counts.</p>
+<h2 id="line">One bloodline, several promises</h2>
+<p>Read down for increasing specificity and up for what follows automatically. The order follows the family tree in <a href={bible('Matthew 1:1-17')}>Matthew 1</a> and <a href={bible('Luke 3:23-38')}>Luke 3</a>. It makes no claim about when the texts were composed or whether their authors had one future individual in mind.</p>
+<ol>{ladder.map(([name,ref,ids,reason])=><li><h3>{name}</h3><a href={bible(ref)}>{ref}</a><p>{reason}</p>{ids.map(id=><a class="tag" href={claim(id)}>{id}</a>)}</li>)}</ol>
+<p><strong>Ten entries → five formulations → one descent test.</strong> Two entries name Isaac, one each names Jacob, Judah and Jesse, and five invoke David. Abraham is already entailed. The two Abraham entries above retain their additional claims about blessing and identity. Genesis 3:15 does not earn an extra point for being human.</p>
+<p><a href={bible('2 Samuel 7:12-16')}>Samuel</a> and <a href={bible('1 Chronicles 17:11-14')}>Chronicles</a> recount the same promise to David. The house, the building of the temple and the duration of the throne require separate attention. A descendant can exist without reigning.</p>
+<p><a href={bible('Jeremiah 23:5-6')}>Jeremiah 23</a> and <a href={bible('Jeremiah 33:14-18')}>Jeremiah 33</a> both describe a righteous Davidic branch. Both catalogue entries cite Luke 3:23–31. Repeating the lineage supplies no further identification. The passages also concern justice and security. The second applies the name to Jerusalem and adds continuity of Davidic rule and Levitical service.</p>
+<p><strong>Does Jesus meet the test?</strong> Biological descent remains unestablished in this review. Matthew follows Solomon and Luke follows Nathan. Both name Joseph, while Matthew distinguishes his role from biological paternity and Luke qualifies the attribution. A legal claim through Joseph and a proposed maternal line need different evidence. Neither genealogy explicitly traces this line through Mary. See <a href={claim('MP-051')}>the competing explanations</a>.</p>
+<p>A narrower condition can add real information. Someone descended from Jesse could belong to another branch. Once David is established, Jesse adds no further identifying information. If David is unverified, record the strongest supported step separately without converting it into a successful Davidic prediction.</p>
+<h2 id="ledger">Every deduction</h2>
+<p>First ask whether the same finding answers two claims in both directions. Count those together on one line. Where a stronger version entails a weaker one, show them on successive lines, broadest first. A shared event or citation alone earns no deduction. These decisions concern the proposed outcomes, even when the source texts differ in genre or meaning.</p>
+{groups.map(g=><details id={'group-'+g.steps[0][0]}>
+<summary><strong>{g.name}</strong> · {g.steps.flat().length} → {g.steps.length} → 1</summary>
+<p>{g.reason}</p>
+<ol>{g.steps.map(step=><li>{step.map(id=><p><a href={claim(id)}>{id} · {row(id).title}</a><br/>{row(id).source} → {row(id).target}</p>)}</li>)}</ol>
+</details>)}
+<h2 id="hold">Where a shared reference is insufficient</h2>
+<p>All 28 exact matches of fulfilment citation lists have a decision here or above. The review also covers selected conceptual parallels with different citations. Further overlaps may remain. Entries mentioned again below incur no second deduction.</p>
+{reserved.map(g=><details><summary>{g.ids.join(' · ')}</summary><p>{g.reason}</p>{g.ids.map(id=><p><a href={claim(id)}>{row(id).title}</a> · {row(id).target}</p>)}</details>)}
+<h2 id="synthesis">How to use this in the final synthesis</h2>
+<p>Keep the original roster alongside the recount. Report repeated applications, nested conditions and complete source predictions separately. For a compound prediction, check the required outcomes together. A detail that fits can receive partial credit without counting as a fulfilled whole. Where the boundary is disputed, show how both readings change the total.</p>
+<p>Evaluate the strongest evidence for each combined claim once. Apply the same rule to favourable and unfavourable results. Do not copy the most favourable grade, add failures together or multiply probabilities. A second source can strengthen the evidence for one event without turning it into two events.</p>
+<p>Before publishing a fulfilment rate, resolve the remaining cases, identify which texts actually predict a future outcome and state how open or disputed cases enter the denominator. The original draft grades remain unchanged.</p>
+<p><a href="https://github.com/jmmeijer/Prophecy-under-Scrutiny/blob/main/data/research/audit-recount.json">Review the decisions in JSON</a></p>
+</article>
+</BaseLayout>
+<style>
+details{padding:.85rem 0;border-top:1px solid var(--line)}
+summary{cursor:pointer}
+.tag{display:inline-block;margin:0 1rem .5rem 0}
+ol{padding-inline-start:1.55rem}
+li::marker{font-weight:bold}
+</style>

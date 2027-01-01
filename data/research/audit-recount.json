@@ -1,0 +1,355 @@
+{
+  "groups": [
+    {
+      "name": "Descent through David",
+      "steps": [
+        [
+          "MP-011",
+          "MP-014"
+        ],
+        [
+          "MP-016"
+        ],
+        [
+          "MP-018"
+        ],
+        [
+          "MP-190"
+        ],
+        [
+          "MP-051",
+          "MP-056",
+          "MP-151",
+          "MP-293",
+          "MP-297"
+        ]
+      ],
+      "reason": "Isaac, Jacob, Judah, Jesse and David form one line within the stated genealogy. The five entries at David ask for the same ancestry. The two at Isaac repeat an earlier step. Keep the strongest condition for the combined test."
+    },
+    {
+      "name": "Virgin conception",
+      "steps": [
+        [
+          "MP-001",
+          "MP-173",
+          "MP-295"
+        ]
+      ],
+      "reason": "All three applications require the same conception. The woman’s offspring, the sign to Ahaz and Jeremiah’s new thing require separate interpretation before any qualifies as a forecast."
+    },
+    {
+      "name": "Ascent to heaven",
+      "steps": [
+        [
+          "MP-004",
+          "MP-055",
+          "MP-121"
+        ]
+      ],
+      "reason": "Enoch, Elijah and the psalm supply different analogies for one alleged ascent. MP-095 also asks about exaltation."
+    },
+    {
+      "name": "Melchizedek priesthood",
+      "steps": [
+        [
+          "MP-008",
+          "MP-154"
+        ]
+      ],
+      "reason": "The narrative and the oath support the same proposed priestly status. Both applications rely on Hebrews."
+    },
+    {
+      "name": "Unbroken bones",
+      "steps": [
+        [
+          "MP-027",
+          "MP-039",
+          "MP-101"
+        ]
+      ],
+      "reason": "The Passover rule recurs in Numbers. The psalm has a different setting. All three applications point to the same body in John."
+    },
+    {
+      "name": "Royal sonship",
+      "steps": [
+        [
+          "MP-053",
+          "MP-058"
+        ]
+      ],
+      "reason": "Samuel and Chronicles describe the same father–son relationship. Whether royal adoption implies divinity is a separate interpretive question."
+    },
+    {
+      "name": "Rising from death",
+      "steps": [
+        [
+          "MP-073",
+          "MP-074",
+          "MP-096",
+          "MP-156",
+          "MP-280"
+        ],
+        [
+          "MP-270"
+        ]
+      ],
+      "reason": "The first five ask whether Jesus rose. Rising never to die again entails rising and adds permanence. A three-day interval in MP-315 raises a different question about timing."
+    },
+    {
+      "name": "Darkness at the execution",
+      "steps": [
+        [
+          "MP-234"
+        ],
+        [
+          "MP-078"
+        ]
+      ],
+      "reason": "The three-hour claim includes darkness and adds duration. Matthew and Luke describe the same interval."
+    },
+    {
+      "name": "Taunts about rescue",
+      "steps": [
+        [
+          "MP-080",
+          "MP-100"
+        ]
+      ],
+      "reason": "Both applications use the taunt in Matthew 27:43. Only one instance of mockery needs to be explained."
+    },
+    {
+      "name": "Hostility without cause",
+      "steps": [
+        [
+          "MP-103",
+          "MP-122"
+        ]
+      ],
+      "reason": "Two psalms are matched to the same statement in John. Repeating the application supplies no fresh observation of motive."
+    },
+    {
+      "name": "Witnesses at a distance",
+      "steps": [
+        [
+          "MP-104",
+          "MP-138"
+        ]
+      ],
+      "reason": "Both point to the same group watching in Luke 23:49."
+    },
+    {
+      "name": "Silence before accusers",
+      "steps": [
+        [
+          "MP-106",
+          "MP-259"
+        ]
+      ],
+      "reason": "Both appeal to the same exchange before Pilate. Silence in another hearing would require its own comparison."
+    },
+    {
+      "name": "Betrayal by a close associate",
+      "steps": [
+        [
+          "MP-112",
+          "MP-118"
+        ]
+      ],
+      "reason": "Both identify the trusted person with Judas through John 13:18. The payment and its disposal are additional questions."
+    },
+    {
+      "name": "Sending the Spirit",
+      "steps": [
+        [
+          "MP-164",
+          "MP-221"
+        ]
+      ],
+      "reason": "The two entries require Jesus to send the Spirit. The extra citation about guidance concerns what the Spirit does."
+    },
+    {
+      "name": "Just judgment",
+      "steps": [
+        [
+          "MP-187",
+          "MP-325"
+        ]
+      ],
+      "reason": "Both use the same claim in John 5:30. A declaration about justice still leaves its exercise to be shown."
+    },
+    {
+      "name": "Bearing human sin",
+      "steps": [
+        [
+          "MP-256",
+          "MP-274",
+          "MP-278"
+        ]
+      ],
+      "reason": "These formulations attribute the same burden to Jesus. Reconciliation, healing and intercession make additional claims."
+    },
+    {
+      "name": "Violent death",
+      "steps": [
+        [
+          "MP-347"
+        ],
+        [
+          "MP-263"
+        ]
+      ],
+      "reason": "Execution entails a violent death in this case. Keep the method distinct from the question of who ordered it or why."
+    }
+  ],
+  "reserved": [
+    {
+      "ids": [
+        "MP-006",
+        "MP-007",
+        "MP-013",
+        "MP-132"
+      ],
+      "reason": "Blessing the nations and identifying the promised offspring go beyond naming an ancestor. Genesis 22 addresses Abraham, although the catalogue labels MP-013 with Isaac. A bloodline cannot establish either worldwide blessing or Paul’s interpretation."
+    },
+    {
+      "ids": [
+        "MP-005",
+        "MP-051",
+        "MP-153",
+        "MP-162",
+        "MP-298",
+        "MP-299",
+        "MP-320"
+      ],
+      "reason": "Descent occurs alongside other questions here. Divine identity, David’s address, foreign rulers, shepherding, restored rule and the signet each need argument. Do not award extra ancestry credit. Haggai addresses Zerubbabel. A prediction about his descendants would first need to be established."
+    },
+    {
+      "ids": [
+        "MP-052",
+        "MP-054",
+        "MP-057",
+        "MP-142",
+        "MP-160",
+        "MP-186",
+        "MP-188",
+        "MP-303"
+      ],
+      "reason": "A succession of rulers can sustain a dynasty without any one ruler living forever. Separate accession, dynastic continuity and personal duration before combining these entries."
+    },
+    {
+      "ids": [
+        "MP-047",
+        "MP-282"
+      ],
+      "reason": "A commander in Joshua and leadership of peoples in Isaiah involve different identifications even with the same Hebrews citation."
+    },
+    {
+      "ids": [
+        "MP-057",
+        "MP-141",
+        "MP-142",
+        "MP-188",
+        "MP-299",
+        "MP-303",
+        "MP-317"
+      ],
+      "reason": "Luke’s announcement is reused for duration, supremacy, succession and jurisdiction. The announcement alone cannot demonstrate the outcomes."
+    },
+    {
+      "ids": [
+        "MP-071",
+        "MP-194"
+      ],
+      "reason": "Judging the world at an appointed time adds jurisdiction and timing. Justice as a quality can be assessed separately."
+    },
+    {
+      "ids": [
+        "MP-089",
+        "MP-097",
+        "MP-276"
+      ],
+      "reason": "Committing one’s spirit and giving one’s life to save others make different claims. The same final saying is used for both."
+    },
+    {
+      "ids": [
+        "MP-161",
+        "MP-237"
+      ],
+      "reason": "Being struck on the back and being flogged overlap. The location and the means are distinguishable."
+    },
+    {
+      "ids": [
+        "MP-173",
+        "MP-306"
+      ],
+      "reason": "A conception and a claim of holiness can be separated even when both appeal to Luke 1:35."
+    },
+    {
+      "ids": [
+        "MP-198",
+        "MP-207"
+      ],
+      "reason": "A name and an act of rescue require different evidence."
+    },
+    {
+      "ids": [
+        "MP-242",
+        "MP-243"
+      ],
+      "reason": "Mistreatment and its effect on nations are different proposed outcomes."
+    },
+    {
+      "ids": [
+        "MP-255",
+        "MP-278"
+      ],
+      "reason": "Spiritual healing is a proposed consequence of sin-bearing. It needs its own argument."
+    },
+    {
+      "ids": [
+        "MP-268",
+        "MP-346"
+      ],
+      "reason": "A divine intention and a command addressed to a sword are different assertions even when both cite the cup."
+    },
+    {
+      "ids": [
+        "MP-307",
+        "MP-324"
+      ],
+      "reason": "Dating an entry and identifying the crowd’s acclamation are different tasks."
+    },
+    {
+      "ids": [
+        "MP-319",
+        "MP-320"
+      ],
+      "reason": "A temple visit cannot settle a genealogical question."
+    },
+    {
+      "ids": [
+        "MP-331",
+        "MP-337"
+      ],
+      "reason": "Rejection and withdrawal of protection are proposed explanations for one siege. A single event cannot by itself establish either cause."
+    },
+    {
+      "ids": [
+        "MP-339",
+        "MP-340"
+      ],
+      "reason": "The payment amount and the significance of the sum can vary independently even with identical source and target citations."
+    },
+    {
+      "ids": [
+        "MP-323",
+        "MP-324",
+        "MP-325",
+        "MP-326",
+        "MP-327",
+        "MP-328"
+      ],
+      "reason": "For the complete oracle these six details belong under one royal arrival. For a test of individual propositions, transport, public reception and royal authority remain distinguishable. Read Zechariah 9:10 before judging fulfilment."
+    }
+  ]
+}
