@@ -20,7 +20,7 @@ const cases = [
   ['methodology','methodology/'],
   ['glossary','methodology/issues/'],
   ['research','research/'], ['sources','sources/'], ['static-sources','sources/directory/1/'], ['passages','claims/passages/?q=Psalm+22%3A16'], ['comparison','claims/compare/?left=MP-001&right=LD-001'], ['relationships','claims/relationships/?claim=LD-001&kind=passage&edge=passage%3ADaniel+12%3A4'],
-  ['recount','research/audit-recount/'], ['passage-audit','research/audit-passages/'], ['classification-356','research/audit-356/'], ['calibration-252','research/audit-252/'], ['interim-252','research/messianic-interim-252/'],
+  ['boundaries','research/audit-boundaries/'], ['recount','research/audit-recount/'], ['passage-audit','research/audit-passages/'], ['classification-356','research/audit-356/'], ['calibration-252','research/audit-252/'], ['interim-252','research/messianic-interim-252/'],
   ['interim-197','research/messianic-interim-197/'], ['interim-156','research/messianic-interim-156/'],
   ['messianic-synthesis','research/messianic-interim-096/'], ['last-days-synthesis','research/last-days-synthesis/']
 ];
@@ -231,6 +231,17 @@ try {
             await visible.locator('summary').click();
             await query.fill('');
             assert.equal(await visible.count(),145);
+            await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+          }
+          if(name==='boundaries'){
+            assert.equal(await page.locator('details.case').count(),55);
+            await page.locator('a[href="#case-MP-241"]').click();
+            const poem=page.locator('#case-MP-241');
+            await page.waitForSelector('#case-MP-241[open]');
+            assert.equal(await poem.locator('a.tag').count(),39);
+            assert.equal(await poem.locator('li').count(),5);
+            assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Boundary report overflow');
+            await poem.locator('summary').click();
             await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
           }
           if(name==='recount'||name==='calibration-252'||name==='interim-252'){

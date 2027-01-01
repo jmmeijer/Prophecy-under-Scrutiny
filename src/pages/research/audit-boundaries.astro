@@ -1,0 +1,85 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {sitePath} from '../../lib/paths';
+import '../../styles/calibration.css';
+import audit from '../../../data/research/audit-passages.json';
+import ledger from '../../../data/research/audit-recount.json';
+import boundaries from '../../../data/research/audit-boundaries.json';
+import {compare} from '../../lib/audit-boundaries.mjs';
+const {scenarios,crossings}=compare(audit.units,ledger.groups,boundaries);
+const names=['Forecasts','Add disputed','Add open','All entries'];
+const source=(id:string)=>audit.units.find(u=>u.ids.includes(id))!;
+const route=(id:string)=>sitePath('research/audit-passages/')+'#unit-'+source(id).ids[0];
+const claim=(id:string)=>sitePath('claims/'+id+'/');
+const shared=audit.units.filter(u=>u.ids.length>1);
+const split=boundaries.filter(b=>b.parts.length>1).length;
+const labels:Record<string,string>=audit.labels;
+---
+<BaseLayout title="How passage boundaries change the recount" description="Compare the 356 catalogue entries by source, proposed outcome and smaller textual section. Review every shared passage and every overlap across sources.">
+<article class="calibration">
+<p class="eyebrow">Methodology · Audit 05 · 1 January 2027</p>
+<h1>What counts as one prediction?</h1>
+<p class="lead">Six entries describe the arrival of a king. Ten entries from different texts ask about one bloodline. Counting one passage at a time handles the first problem. Counting one outcome at a time handles the second.</p>
+<nav><a href="#compare">Compare counts</a><a href="#overlap">Overlapping sources</a><a href="#review">All shared passages</a><a href="#limits">Limits</a></nav>
+<h2 id="compare">How the count changes</h2>
+<p>Each row expands the selection. Read across to compare ways of counting the same material. Each column starts with the original claim IDs. None uses the preceding column as a deduction.</p>
+<table>
+<caption>Alternative counts for the same selection</caption>
+<thead><tr><th scope="col">Include</th><th scope="col">Entries</th><th scope="col">Outcomes</th><th scope="col">Passages</th><th scope="col">Sections</th></tr></thead>
+<tbody>{scenarios.map((s:{entries:number,outcomes:number,passages:number,sections:number},i:number)=><tr><th scope="row">{names[i]}</th><td>{s.entries}</td><td>{s.outcomes}</td><td>{s.passages}</td><td>{s.sections}</td></tr>)}</tbody>
+</table>
+<p><strong>Forecasts</strong> includes every entry in a passage classified as forward-looking in <a href={sitePath('research/audit-passages/')}>Audit 03</a>. A forecast may concern an ancient king or the people of Israel. Its presence does not establish a prediction about Jesus or make each detail predictive.</p>
+<p><strong>Add disputed</strong> includes contested applications. <strong>Add open</strong> also includes the future claim in Zechariah 14. <strong>All entries</strong> restores passages where a predictive test has yet to be established, including prayers, laws and narratives.</p>
+<p><strong>Outcomes</strong> uses the <a href={sitePath('research/audit-recount/')}>Audit 04 decisions</a>. A combined group counts once if any member survives the selection. Only surviving members contribute evidence. Each uncombined entry keeps one place. Further overlap may remain.</p>
+<p><strong>Passages</strong> follows the original editorial boundaries. <strong>Sections</strong> tries a finer reading where a shift in speaker, action, role or subject warrants it. We split {split} of the {shared.length} shared passages and leave the {audit.units.length-shared.length} single-entry passages intact. Only sections represented in the catalogue receive a count.</p>
+<aside><strong>Why 43 and 66 both appear.</strong> The same 106 entries fall into 43 passages classified as forecasts. Separating selected movements within them gives 66 sections. Both counts can include retellings, and either can miss additional requirements. They are editorial scenarios, not statistical bounds or fulfilment rates.</aside>
+<h2>Three checks on the method</h2>
+<h3><a href="#case-MP-323">Zechariah 9 · one arrival</a></h3>
+<p>Six catalogue entries cite verse 9. Both readings keep them together. A donkey, a royal welcome and a just ruler require different evidence. Verse 10 adds disarmament and peace to the wider assessment even though no separate catalogue entry cites it. A match for the mount leaves those outcomes unresolved.</p>
+<h3><a href="#case-MP-241">Isaiah 52–53 · one poem or five movements</a></h3>
+<p>The 39 entries become one passage or five sections. The servant’s burden returns in MP-256, MP-274 and MP-278, crossing the proposed section boundary. Counting five sections as independent successes would reintroduce the repetition that the outcome review removed.</p>
+<h3><a href="#case-MP-051">Samuel and Chronicles · two accounts</a></h3>
+<p>Both recount the promise to David. The passage column retains both texts so their differences can be inspected. The outcome column counts the proposed descent once. Collapsing the two complete accounts solely because of ancestry would also collapse the separate questions of succession, sonship and duration.</p>
+<h2 id="overlap">Where deductions would overlap</h2>
+<p>{crossings.length} of {ledger.groups.length} combined outcomes draw on multiple passages. For example, the forecasts row keeps <a href={claim('MP-347')}>MP-347</a> but leaves out the disputed <a href={claim('MP-263')}>MP-263</a>. The narrower selection retains a violent death claim. It cannot inherit execution from the excluded entry.</p>
+{crossings.map((item:{name:string,ids:string[]})=><details><summary>{item.name}</summary>
+{item.ids.map(id=><p><a href={claim(id)}>{id}</a> · <a href={route(id)}>{source(id).passage}</a><br/>{labels[source(id).type]}</p>)}</details>)}
+<h2 id="review">Review all shared passages</h2>
+<p>Open a passage to see each proposed division, its claim IDs and the wider context. An extra section never earns automatic credit. The original source assessment applies to the whole passage.</p>
+{boundaries.map(b=>{
+ const id=b.parts[0].ids[0];
+ const u=source(id);
+ return <details class="case" id={'case-'+id}>
+ <summary><strong>{b.passage}</strong> · {u.ids.length} entries · {b.parts.length===1?'1 section':b.parts.length+' sections'}</summary>
+ <p>{b.reason}</p>
+ <ol>{b.parts.map(part=><li><strong>{part.label}</strong><br/>{part.ids.map(key=><a class="tag" href={claim(key)}>{key}</a>)}</li>)}</ol>
+ <p><strong>Whole passage</strong> · {u.scope}</p><p>{u.finding}</p>
+ <a href={route(id)}>{labels[u.type]} · Review source</a>
+ </details>
+})}
+<h2 id="limits">What remains for the final synthesis?</h2>
+<p>For each candidate prediction, establish the original referent, the requirements that belong together and the evidence for each. Check parallel accounts and repeated promises before tallying whole predictions. A single matching detail cannot settle the rest. A missing detail can leave the question open without proving failure.</p>
+<p>These are alternative readings of the existing research by the same reviewer. They do not measure agreement between independent reviewers. The original grades are unchanged. No column here is a denominator for a success rate.</p>
+<p><a href="https://github.com/jmmeijer/Prophecy-under-Scrutiny/blob/main/data/research/audit-boundaries.json">Inspect the boundaries</a> · <a href="https://github.com/jmmeijer/Prophecy-under-Scrutiny/blob/main/src/lib/audit-boundaries.mjs">Reproduce the counts</a></p>
+</article>
+</BaseLayout>
+<style>
+details{padding:.8rem 0;border-top:1px solid var(--line)}
+summary{cursor:pointer}
+.tag{display:inline-block;padding:.35rem .7rem .35rem 0}
+ol{padding-inline-start:1.4rem}
+.calibration table :is(th,td){padding:.55rem .1rem;text-align:center;overflow-wrap:anywhere}
+.calibration table th:first-child{width:24%;text-align:left}
+@media(max-width:480px){.calibration table{font-size:.77rem;line-height:1.3}}
+</style>
+<script>
+function showCase(){
+ const item=document.getElementById(location.hash.slice(1));
+ if(item instanceof HTMLDetailsElement && item.classList.contains('case')){
+  item.open=true;
+  item.scrollIntoView();
+ }
+}
+window.addEventListener('hashchange',showCase);
+showCase();
+</script>
