@@ -20,3 +20,20 @@ for(const [field,n,total] of [['source',48,141],['target',28,59]]){
 }
 assert.deepEqual(repeats(r=>JSON.stringify([r.source,r.target])),[['MP-339','MP-340']]);
 assert.deepEqual(units.find(u=>u.passage==='Zechariah 9:9-10').ids,ids.slice(322,328));
+
+const {groups,reserved}=JSON.parse(await Deno.readTextFile(new URL('../data/research/audit-recount.json',import.meta.url)));
+const steps=groups.flatMap(g=>g.steps);
+const merged=steps.flat();
+assert.equal(new Set(merged).size,merged.length,'Double deduction');
+assert.equal(merged.length,50);
+assert.equal(rows.length-merged.length+steps.length,330);
+assert.equal(rows.length-merged.length+groups.length,323);
+assert.deepEqual(groups[0].steps.map(s=>s.length),[2,1,1,1,5]);
+assert.ok(steps.every(s=>s.length));
+assert.ok(groups.every(g=>g.reason&&g.name&&g.steps.flat().length>1));
+assert.ok(reserved.every(g=>g.reason&&g.ids.length>1));
+const decisions=[...groups.map(g=>g.steps.flat()),...reserved.map(g=>g.ids)];
+assert.ok(decisions.flat().every(id=>ids.includes(id)));
+for(const repeat of repeats(r=>r.target)){
+  assert.ok(decisions.some(d=>repeat.every(id=>d.includes(id))),repeat.join(' '));
+}
